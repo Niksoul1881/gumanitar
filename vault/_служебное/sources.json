@@ -1511,7 +1511,8 @@
     "url": "https://www.nato.int/en/about-us/official-texts-and-resources/official-texts/1949/04/04/the-north-atlantic-treaty?selectedLocale=ie",
     "kind": "договор или исследование",
     "coverage": {
-      "G-08": "Обязанность оказать помощь и территориальный охват статей 5 и 6."
+      "G-08": "Обязанность оказать помощь и территориальный охват статей 5 и 6.",
+      "G-11": "Консультации и коллективная оборона по договору."
     }
   },
   {
@@ -1557,6 +1558,33 @@
     "kind": "официальный документ",
     "coverage": {
       "G-10": "Источники права, юрисдикция и правовой эффект решений и заключений."
+    }
+  },
+  {
+    "id": "EU-CONFERRAL",
+    "title": "EUR-Lex. Principle of conferral",
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=LEGISSUM%3Aconferral",
+    "kind": "официальный документ",
+    "coverage": {
+      "G-11": "Принцип наделения ЕС компетенциями по договорам."
+    }
+  },
+  {
+    "id": "WTO-ABOUT",
+    "title": "WTO. About the organization",
+    "url": "https://www.wto.org/english/theWTO_e/thewto_e.htm",
+    "kind": "официальный документ",
+    "coverage": {
+      "G-11": "Торговые соглашения, переговоры и механизм споров членов."
+    }
+  },
+  {
+    "id": "IMF-LENDING",
+    "title": "IMF. IMF Lending",
+    "url": "https://www.imf.org/en/About/Factsheets/IMF-Lending",
+    "kind": "официальный документ",
+    "coverage": {
+      "G-11": "Финансирование при потребностях платёжного баланса и условия программ."
     }
   }
 ]
