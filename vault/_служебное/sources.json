@@ -1058,5 +1058,14 @@
     "coverage": {
       "P-07": "Принципы независимого и беспристрастного рассмотрения."
     }
+  },
+  {
+    "id": "IDEA-CONSTITUTIONAL-COURTS",
+    "title": "International IDEA. The Fundamentals of Constitutional Courts",
+    "url": "https://peacemaker.un.org/sites/default/files/document/files/2023/02/fundamentals-constitutional-courts.pdf",
+    "kind": "справочник",
+    "coverage": {
+      "P-08": "Сравнение моделей, способов запуска проверки и роли специализированных судов."
+    }
   }
 ]
