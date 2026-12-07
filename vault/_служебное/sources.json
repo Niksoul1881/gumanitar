@@ -725,5 +725,23 @@
     "coverage": {
       "E-21": "Тождество текущего, капитального и финансового счетов, конвенция знака."
     }
+  },
+  {
+    "id": "IMF-MONETARY-SYSTEM-STOCKTAKING",
+    "title": "Strengthening the International Monetary System: A Stocktaking",
+    "kind": "историко-методический обзор",
+    "url": "https://www.elibrary.imf.org/view/journals/007/2016/015/article-A001-en.xml",
+    "coverage": {
+      "E-22": "Сравнение золотого стандарта, Бреттон-Вудса и системы с множеством валютных режимов."
+    }
+  },
+  {
+    "id": "FED-HISTORY-BRETTON-WOODS",
+    "title": "Creation of the Bretton Woods System",
+    "kind": "историческое разъяснение",
+    "url": "https://www.federalreservehistory.org/essays/bretton-woods-created",
+    "coverage": {
+      "E-22": "Конференция 1944 года, паритет к золоту и прекращение конвертации."
+    }
   }
 ]
