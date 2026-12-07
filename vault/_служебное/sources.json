@@ -62,5 +62,14 @@
     "coverage": {
       "R-01": "Связка между основаниями и тезисом. Пример доставки вымышленный."
     }
+  },
+{
+  "id": "ONS-AXES",
+  "title": "Chart details: Axes and gridlines",
+  "kind": "методическое руководство",
+  "url": "https://service-manual.ons.gov.uk/data-visualisation/guidance/axes-and-gridlines",
+  "coverage": {
+    "O-03": "Нулевая отметка для столбцов, допустимое кадрирование линейного графика и единые шкалы при сравнении."
   }
+}
 ]
