@@ -98,5 +98,23 @@
   "coverage": {
     "M-01": "Связь проверяемых гипотез с ожидаемыми наблюдениями и сопоставлением с данными."
   }
-}
+},
+  {
+    "id": "WEBER-VOCATION",
+    "title": "Politics as a Vocation",
+    "kind": "первичный теоретический текст",
+    "url": "https://archive.blogs.harvard.edu/guorui/files/2007/11/weber.pdf",
+    "coverage": {
+      "O-07": "Определение государства через территорию и претензию на монополию легитимного физического принуждения."
+    }
+  },
+  {
+    "id": "OSTROM-POLYCENTRIC",
+    "title": "Beyond Markets and States",
+    "kind": "исследовательская лекция",
+    "url": "https://www.nobelprize.org/uploads/2018/06/ostrom_lecture.pdf",
+    "coverage": {
+      "O-07": "Управление общими ресурсами за пределами противопоставления рынка и единого центра."
+    }
+  }
 ]
