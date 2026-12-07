@@ -1530,5 +1530,23 @@
     "coverage": {
       "G-08": "Возникновение и прекращение Организации Варшавского договора."
     }
+  },
+  {
+    "id": "HARVARD-PON-PRINCIPLED",
+    "title": "Harvard Program on Negotiation. Principled Negotiation",
+    "url": "https://www.pon.harvard.edu/daily/negotiation-skills-daily/principled-negotiation-focus-interests-create-value/",
+    "kind": "методическое руководство",
+    "coverage": {
+      "G-09": "Интересы, критерии, варианты и альтернатива соглашению."
+    }
+  },
+  {
+    "id": "UN-GUIDANCE-MEDIATION",
+    "title": "United Nations Guidance for Effective Mediation",
+    "url": "https://peacemaker.un.org/sites/default/files/document/files/2022/10/guidanceeffectivemediationundpa2012english0.pdf",
+    "kind": "методическое руководство",
+    "coverage": {
+      "G-09": "Согласие, беспристрастность, включённость и качество соглашений."
+    }
   }
 ]
