@@ -1735,5 +1735,23 @@
     "coverage": {
       "G-19": "Мир-экономика как единица анализа и неравномерное разделение труда."
     }
+  },
+  {
+    "id": "OECD-STRATEGIC-FORESIGHT",
+    "title": "OECD. Strategic Foresight",
+    "url": "https://www.oecd.org/en/about/programmes/strategic-foresight.html",
+    "kind": "методическое руководство",
+    "coverage": {
+      "G-22": "Различие предвидения, сценариев и точечного прогноза."
+    }
+  },
+  {
+    "id": "OECD-FORESIGHT-TOOLKIT",
+    "title": "OECD OPSI. A Foresight Toolkit for Decision Makers",
+    "url": "https://oecd-opsi.org/wp-content/uploads/2023/04/Toolkit-Strategic-Foresight-Decision-Makers.pdf",
+    "kind": "методическое руководство",
+    "coverage": {
+      "G-22": "Выбор критических неопределённостей и сценарная рамка."
+    }
   }
 ]
