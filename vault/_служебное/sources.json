@@ -680,5 +680,23 @@
     "coverage": {
       "E-18": "Состав расходов и оценка стоимости на протяжении жизненного цикла."
     }
+  },
+  {
+    "id": "ILO-SOCIAL-SECURITY-RIGHT",
+    "title": "The Right to Social Security",
+    "kind": "методическое разъяснение",
+    "url": "https://www.ilo.org/sites/default/files/2025-02/OHCHR-ILO%20Fact%20Sheet%20Right%20to%20Social%20Security%20web.pdf",
+    "coverage": {
+      "E-19": "Базовые гарантии по жизненному циклу и сочетание страховых и нестраховых элементов."
+    }
+  },
+  {
+    "id": "OECD-PENSION-MARKETS-2024",
+    "title": "Pension Markets in Focus 2024",
+    "kind": "сравнительный обзор",
+    "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2024/11/pension-markets-in-focus-2024_54fb4783/b11473d3-en.pdf",
+    "coverage": {
+      "E-19": "Распределительное, накопительное и смешанное пенсионное финансирование."
+    }
   }
 ]
