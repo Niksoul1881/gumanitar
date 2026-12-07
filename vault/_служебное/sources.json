@@ -1204,5 +1204,23 @@
     "coverage": {
       "P-17": "Открытый набор по компетенциям и подотчётность госслужбы."
     }
+  },
+  {
+    "id": "HMT-GREEN-BOOK-2026",
+    "title": "HM Treasury. The Green Book (2026)",
+    "url": "https://www.gov.uk/government/publications/the-green-book--2/the-green-book-2026",
+    "kind": "методическое руководство",
+    "coverage": {
+      "P-18": "Сравнение вариантов по выгодам, затратам и рискам."
+    }
+  },
+  {
+    "id": "HMT-MAGENTA-BOOK",
+    "title": "HM Treasury. Magenta Book",
+    "url": "https://www.gov.uk/government/publications/the-magenta-book/magenta-book-central-government-guidance-on-evaluation-html",
+    "kind": "методическое руководство",
+    "coverage": {
+      "P-18": "Оценка процесса и воздействия, планирование проверки до запуска."
+    }
   }
 ]
