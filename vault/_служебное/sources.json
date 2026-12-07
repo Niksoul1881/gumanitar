@@ -599,5 +599,14 @@
   "coverage": {
     "E-12": "Индекс потребительских цен, причины инфляции и покупательная способность."
   }
+},
+{
+  "id": "ILOSTAT-UNEMPLOYMENT",
+  "title": "Unemployment rate",
+  "kind": "статистическая методика",
+  "url": "https://ilostat.ilo.org/data/snapshots/unemployment-rate/",
+  "coverage": {
+    "E-13": "Определения рабочей силы, безработных и уровня безработицы."
+  }
 }
 ]
