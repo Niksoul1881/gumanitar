@@ -1040,5 +1040,23 @@
     "coverage": {
       "P-06": "Международные пакты, даты и роль договорных органов."
     }
+  },
+  {
+    "id": "LII-SEPARATION",
+    "title": "Cornell LII. Separation of Powers and Checks and Balances",
+    "url": "https://www.law.cornell.edu/constitution-conan/article-1/section-1/separation-of-powers-and-checks-and-balances",
+    "kind": "справочник",
+    "coverage": {
+      "P-07": "Разделение функций и взаимные ограничения на примере США."
+    }
+  },
+  {
+    "id": "OHCHR-JUDICIAL-INDEPENDENCE",
+    "title": "УВКПЧ. Независимость судебной власти",
+    "url": "https://www.ohchr.org/sites/default/files/Documents/Publications/Handouts/Handout4-2.pdf",
+    "kind": "справочник",
+    "coverage": {
+      "P-07": "Принципы независимого и беспристрастного рассмотрения."
+    }
   }
 ]

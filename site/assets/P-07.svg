@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="250" viewBox="0 0 760 250" role="img" aria-labelledby="t">
+<title id="t">Три функции власти: общая норма, исполнение, проверка спора</title>
+<rect width="760" height="250" rx="18" fill="#f3f0e8"/>
+<g fill="#dbe8df"><rect x="22" y="77" width="218" height="89" rx="14"/><rect x="271" y="77" width="218" height="89" rx="14"/><rect x="520" y="77" width="218" height="89" rx="14"/></g>
+<g fill="#223f36" font-family="system-ui,sans-serif" text-anchor="middle"><text x="380" y="48" font-size="26" font-weight="700">Где проверяют пределы власти</text>
+<g font-size="22" font-weight="700"><text x="131" y="112">Законодатель</text><text x="380" y="112">Исполнитель</text><text x="629" y="112">Суд</text></g>
+<g font-size="17"><text x="131" y="141">Устанавливает норму</text><text x="380" y="141">Действует по норме</text><text x="629" y="141">Разрешает спор</text><text x="380" y="216">Сдержки позволяют проверять решения, а не подменять функции</text></g></g>
+<path d="M244 122h23m-7-6 7 6-7 6m233-6h23m-7-6 7 6-7 6" fill="none" stroke="#58776b" stroke-width="3"/>
+</svg>
