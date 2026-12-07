@@ -491,5 +491,32 @@
   "coverage": {
     "E-04": "Издержки использования ценового механизма и условия выбора границ фирмы."
   }
-}
+},
+  {
+    "id": "OPENSTAX-PERFECT-COMPETITION",
+    "title": "Perfect Competition and Why It Matters",
+    "kind": "учебник",
+    "url": "https://openstax.org/books/principles-economics-3e/pages/8-1-perfect-competition-and-why-it-matters",
+    "coverage": {
+      "E-05": "Условия конкурентной модели и принятие цены."
+    }
+  },
+  {
+    "id": "OPENSTAX-MONOPOLY",
+    "title": "How a Profit-Maximizing Monopoly Chooses Output and Price",
+    "kind": "учебник",
+    "url": "https://openstax.org/books/principles-economics-3e/pages/9-2-how-a-profit-maximizing-monopoly-chooses-output-and-price",
+    "coverage": {
+      "E-05": "Предельная выручка, выбор выпуска и цена по спросу."
+    }
+  },
+  {
+    "id": "OPENSTAX-OLIGOPOLY",
+    "title": "Oligopoly",
+    "kind": "учебник",
+    "url": "https://openstax.org/books/principles-economics-3e/pages/10-2-oligopoly",
+    "coverage": {
+      "E-05": "Взаимозависимость решений нескольких значимых фирм."
+    }
+  }
 ]
