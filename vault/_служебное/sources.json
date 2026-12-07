@@ -977,5 +977,23 @@
     "coverage": {
       "P-03": "Правовая и фискальная способность как результат инвестиций."
     }
+  },
+  {
+    "id": "SEP-NATIONALISM-2019",
+    "title": "Stanford Encyclopedia of Philosophy. Nationalism",
+    "url": "https://plato.stanford.edu/archives/spr2019/entries/nationalism/",
+    "kind": "справочник",
+    "coverage": {
+      "P-04": "Различие нации и государства."
+    }
+  },
+  {
+    "id": "IDEA-FEDERALISM",
+    "title": "International IDEA. Federalism",
+    "url": "https://www.idea.int/sites/default/files/publications/federalism-primer.pdf",
+    "kind": "справочник",
+    "coverage": {
+      "P-04": "Гарантированная автономия субъектов и участие в общих решениях."
+    }
   }
 ]
