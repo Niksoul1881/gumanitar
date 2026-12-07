@@ -1422,5 +1422,50 @@
     "coverage": {
       "G-04": "Историческое сравнение Мэхэна, Маккиндера и Спайкмена."
     }
+  },
+  {
+    "id": "WB-POP-TOTAL",
+    "title": "World Bank. Population, total",
+    "url": "https://data.worldbank.org/indicator/SP.POP.TOTL",
+    "kind": "статистический источник",
+    "coverage": {
+      "G-05": "Численность населения трёх стран за 2021 год."
+    }
+  },
+  {
+    "id": "WB-GDP-CURRENT",
+    "title": "World Bank. GDP (current US$)",
+    "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD",
+    "kind": "статистический источник",
+    "coverage": {
+      "G-05": "Размер экономики в текущих долларах США."
+    }
+  },
+  {
+    "id": "WB-GDP-PPP",
+    "title": "World Bank. GDP, PPP (current international $)",
+    "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.PP.CD",
+    "kind": "статистический источник",
+    "coverage": {
+      "G-05": "Сопоставление объёма выпуска с поправкой на уровни цен."
+    }
+  },
+  {
+    "id": "WB-RESOURCE-RENTS",
+    "title": "World Bank. Total natural resources rents (% of GDP)",
+    "url": "https://databank.worldbank.org/metadataglossary/world-development-indicators/series/NY.GDP.TOTL.RT.ZS",
+    "kind": "статистический источник",
+    "coverage": {
+      "G-05": "Определение ресурсной ренты и перечень компонентов показателя."
+    }
+  },
+  {
+    "id": "WB-RESOURCE-RENTS-DATA",
+    "title": "World Bank. Total natural resources rents (% of GDP), data",
+    "url": "https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS",
+    "kind": "статистический источник",
+    "coverage": {
+      "G-05": "Числовой ряд ресурсной ренты за 2021 год."
+    }
   }
 ]
