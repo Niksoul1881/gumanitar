@@ -171,5 +171,23 @@
   "coverage": {
     "O-10": "Модель спроса, предложения, равновесия и неудовлетворённого спроса при цене ниже равновесной."
   }
-}
+},
+  {
+    "id": "OPENSTAX-CULTURE",
+    "title": "Elements of Culture",
+    "kind": "учебник",
+    "url": "https://openstax.org/books/introduction-sociology-3e/pages/3-2-elements-of-culture",
+    "coverage": {
+      "O-08": "Ценности, нормы и санкции как элементы культуры."
+    }
+  },
+  {
+    "id": "NOBEL-INSTITUTIONS-2024",
+    "title": "Institutions and Prosperity",
+    "kind": "научное обоснование премии",
+    "url": "https://www.nobelprize.org/uploads/2024/10/advanced-economicsciencesprize2024.pdf",
+    "coverage": {
+      "O-08": "Формальные и неформальные ограничения в институциональном анализе."
+    }
+  }
 ]
