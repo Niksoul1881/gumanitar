@@ -1130,5 +1130,14 @@
     "coverage": {
       "P-11": "Состав электорального индекса и способ измерения."
     }
+  },
+  {
+    "id": "IDEA-ELECTORAL-CODEBOOK",
+    "title": "International IDEA. Electoral System Design Database Codebook",
+    "url": "https://www.idea.int/sites/default/files/publications/electoral-system-design-database-codebook.pdf",
+    "kind": "справочник",
+    "coverage": {
+      "P-12": "Относительное большинство, списочное представительство и разновидности смешанных систем."
+    }
   }
 ]
