@@ -1148,5 +1148,23 @@
     "coverage": {
       "P-13": "Индекс эффективного числа партий для сравнения концентрации голосов и мест."
     }
+  },
+  {
+    "id": "GEDDES-WRIGHT-FRANTZ",
+    "title": "Geddes, Wright and Frantz. Autocratic Breakdown and Regime Transitions",
+    "url": "https://doi.org/10.1017/s1537592714000851",
+    "kind": "исследование",
+    "coverage": {
+      "P-14": "Различение ухода лидера, падения режима и демократизации."
+    }
+  },
+  {
+    "id": "LEVITSKY-WAY-2002",
+    "title": "Levitsky and Way. The Rise of Competitive Authoritarianism",
+    "url": "https://www.journalofdemocracy.org/articles/elections-without-democracy-the-rise-of-competitive-authoritarianism/",
+    "kind": "исследование",
+    "coverage": {
+      "P-14": "Конкурентные площадки и неравные условия при авторитарном правлении."
+    }
   }
 ]
