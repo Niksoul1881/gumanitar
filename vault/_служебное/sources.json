@@ -993,7 +993,8 @@
     "url": "https://www.idea.int/sites/default/files/publications/federalism-primer.pdf",
     "kind": "справочник",
     "coverage": {
-      "P-04": "Гарантированная автономия субъектов и участие в общих решениях."
+      "P-04": "Гарантированная автономия субъектов и участие в общих решениях.",
+      "P-20": "Гарантированная автономия субъектов и участие в общем управлении."
     }
   },
   {
@@ -1239,6 +1240,15 @@
     "kind": "данные и исследования",
     "coverage": {
       "P-19": "Условный обмен политической поддержки на адресные выгоды и роль посредников."
+    }
+  },
+  {
+    "id": "CANADA-EQUALIZATION",
+    "title": "Department of Finance Canada. Equalization Program",
+    "url": "https://www.canada.ca/en/department-finance/programs/federal-transfers/equalization.html",
+    "kind": "официальный источник",
+    "coverage": {
+      "P-20": "Назначение и источник финансирования канадской программы выравнивания."
     }
   }
 ]
