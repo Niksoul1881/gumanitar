@@ -34,9 +34,25 @@ function render(){
 }
 function renderReading(markdown){
  const out=$('reading'); out.replaceChildren();
- let quote=null, list=null;
+ let quote=null, list=null, table=null;
  for(const raw of markdown.trim().split('\n')){
   const line=raw.trim();
+  if(line.startsWith('|') && line.endsWith('|')){
+   const cells=line.slice(1,-1).split('|').map(s=>s.trim());
+   if(cells.every(s=>/^:?-{3,}:?$/.test(s)))continue;
+   if(!table){
+    const wrapper=el('div','');wrapper.className='reading-table';
+    table=el('table','');wrapper.append(table);out.append(wrapper);
+   }
+   const head=table.children.length===0,row=el('tr','');
+   for(const cell of cells){
+    const item=el(head?'th':'td',cell);
+    if(head)item.setAttribute('scope','col');
+    row.append(item);
+   }
+   table.append(row);list=null;continue;
+  }
+  table=null;
   if(line.startsWith('# ') || line.startsWith('- ') && line.includes(' :: ')) continue;
   const call=line.match(/^> \[!([a-z]+)\](-?) (.+)$/i);
   if(call){

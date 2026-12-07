@@ -68,3 +68,9 @@ assert(links(get('source-list')).includes('https://www.loc.gov/item/mcc.061/'));
 location.hash='#H-01';handlers.hashchange();get('back').onclick();
 assert.equal(get('sources').hidden,false);
 console.log('Sources: external reference, chapter and return passed');
+
+location.hash='#R-02';handlers.hashchange();
+const readingTable=get('reading').children.find(e=>e.className==='reading-table').children[0];
+assert.equal(readingTable.tag,'table');
+assert.equal(readingTable.children.length,5);
+assert.equal(readingTable.children[0].children[0].attrs.scope,'col');
