@@ -1790,7 +1790,8 @@
     "url": "https://www.usgs.gov/water-science-school/science/watersheds-and-drainage-basins",
     "kind": "учебный источник",
     "coverage": {
-      "D-02": "Водосбор, водораздел и связь верхних и нижних участков."
+      "D-02": "Водосбор, водораздел и связь верхних и нижних участков.",
+      "D-04": "Физические связи в пределах водосбора."
     }
   },
   {
@@ -1818,6 +1819,15 @@
     "kind": "исследование",
     "coverage": {
       "D-03": "Количественная проверка экологических препятствий и вариация внутри континентов."
+    }
+  },
+  {
+    "id": "WB-WDR-2009",
+    "title": "World Bank. World Development Report 2009: Reshaping Economic Geography",
+    "url": "https://documents.worldbank.org/curated/en/420071468320712385/pdf/437380v20WDR0B0erview0200900PUBLIC0.pdf",
+    "kind": "учебный источник",
+    "coverage": {
+      "D-04": "Плотность, расстояние и барьеры в экономической географии."
     }
   }
 ]
