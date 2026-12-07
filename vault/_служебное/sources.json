@@ -833,5 +833,41 @@
     "coverage": {
       "E-27": "Мировое распределение доходов за 1988–2008 годы и сравнение групп."
     }
+  },
+  {
+    "id": "FED-GREAT-DEPRESSION",
+    "title": "The Great Depression",
+    "kind": "историческое или аналитическое разъяснение",
+    "url": "https://www.federalreservehistory.org/essays/great-depression",
+    "coverage": {
+      "E-28": "Крах 1929 года, банковские паники и углубление Великой депрессии."
+    }
+  },
+  {
+    "id": "IMF-ASIA-CRISIS-188",
+    "title": "Financial Sector Crisis and Restructuring: Lessons from Asia",
+    "kind": "исторический доклад",
+    "url": "https://www.imf.org/external/pubs/ft/op/opfinsec/op188.pdf",
+    "coverage": {
+      "E-28": "Таиланд, изменение валютного режима и краткосрочный долг."
+    }
+  },
+  {
+    "id": "FED-GREAT-RECESSION",
+    "title": "The Great Recession and Its Aftermath",
+    "kind": "историческое или аналитическое разъяснение",
+    "url": "https://www.federalreservehistory.org/essays/great-recession-and-its-aftermath",
+    "coverage": {
+      "E-28": "Ипотечные потери и финансовый стресс с 2007 года."
+    }
+  },
+  {
+    "id": "IMF-GREAT-LOCKDOWN-2020",
+    "title": "World Economic Outlook, April 2020: The Great Lockdown",
+    "kind": "историческое или аналитическое разъяснение",
+    "url": "https://www.imf.org/en/publications/weo/issues/2020/04/14/world-economic-outlook-april-2020-the-great-lockdown-49306",
+    "coverage": {
+      "E-28": "Пандемия и ограничения как первоначальные шоки, прогнозный статус апрельской оценки."
+    }
   }
 ]
