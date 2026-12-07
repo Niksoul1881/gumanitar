@@ -815,5 +815,23 @@
     "coverage": {
       "E-26": "Волатильность сырьевых поступлений, бюджетная политика и институциональные условия."
     }
+  },
+  {
+    "id": "PIKETTY-DISTRIBUTION-2015",
+    "title": "Putting Distribution Back at the Center of Economics",
+    "kind": "первичная исследовательская публикация",
+    "url": "https://doi.org/10.1257/jep.29.1.67",
+    "coverage": {
+      "E-27": "Роль соотношения r и g и оговорки автора о его применимости."
+    }
+  },
+  {
+    "id": "LAKNER-MILANOVIC-GLOBAL-INCOME",
+    "title": "Global Income Distribution: From the Fall of the Berlin Wall to the Great Recession",
+    "kind": "первичная исследовательская статья",
+    "url": "https://documents1.worldbank.org/curated/en/180011533276650040/pdf/129184-JRN-WBER-30-2-PUBLIC-Global-Income-Distribution.pdf",
+    "coverage": {
+      "E-27": "Мировое распределение доходов за 1988–2008 годы и сравнение групп."
+    }
   }
 ]
