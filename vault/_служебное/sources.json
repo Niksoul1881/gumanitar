@@ -427,5 +427,14 @@
     "coverage": {
       "F-15": "Общая воля, гражданское авторство закона и конкурирующие трактовки."
     }
+  },
+{
+  "id": "BOE-MONEY-CREATION-2014",
+  "title": "Money creation in the modern economy",
+  "kind": "исследовательский бюллетень",
+  "url": "https://www.bankofengland.co.uk/quarterly-bulletin/2014/q1/money-creation-in-the-modern-economy",
+  "coverage": {
+    "E-07": "Выдача кредитов и создание депозитов, погашение, межбанковские расчёты и ограничения."
   }
+}
 ]
