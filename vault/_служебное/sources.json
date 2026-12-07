@@ -1801,5 +1801,23 @@
     "coverage": {
       "D-02": "Различение погоды и многолетних климатических закономерностей."
     }
+  },
+  {
+    "id": "DIAMOND-GUNS-GERMS-STEEL",
+    "title": "Jared Diamond. Guns, Germs, and Steel",
+    "url": "https://www.jareddiamond.org/Jared_Diamond/Guns%2C_Germs%2C_and_Steel.html",
+    "kind": "исследование",
+    "coverage": {
+      "D-03": "Авторское изложение гипотезы об ориентации осей и распространении земледелия."
+    }
+  },
+  {
+    "id": "GEOGRAPHY-NOT-DESTINY",
+    "title": "Geography is not destiny: A quantitative test of Diamond’s axis of orientation hypothesis",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10808877/",
+    "kind": "исследование",
+    "coverage": {
+      "D-03": "Количественная проверка экологических препятствий и вариация внутри континентов."
+    }
   }
 ]
