@@ -1484,7 +1484,8 @@
     "url": "https://www.icrc.org/en/document/international-humanitarian-law-and-cyber-operations-during-armed-conflicts",
     "kind": "методический источник",
     "coverage": {
-      "G-06": "Риски для гражданских услуг и применимость гуманитарного права."
+      "G-06": "Риски для гражданских услуг и применимость гуманитарного права.",
+      "G-23": "Гражданские последствия, атрибуция и правовой контекст вооружённого конфликта."
     }
   },
   {
@@ -1752,6 +1753,15 @@
     "kind": "методическое руководство",
     "coverage": {
       "G-22": "Выбор критических неопределённостей и сценарная рамка."
+    }
+  },
+  {
+    "id": "EU-HYBRID-THREATS",
+    "title": "Council of the EU. Hybrid threats",
+    "url": "https://www.consilium.europa.eu/en/policies/hybrid-threats/",
+    "kind": "официальный источник",
+    "coverage": {
+      "G-23": "Различия определений гибридных угроз."
     }
   }
 ]
