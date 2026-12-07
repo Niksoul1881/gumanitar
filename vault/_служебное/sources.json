@@ -1164,7 +1164,17 @@
     "url": "https://www.journalofdemocracy.org/articles/elections-without-democracy-the-rise-of-competitive-authoritarianism/",
     "kind": "исследование",
     "coverage": {
-      "P-14": "Конкурентные площадки и неравные условия при авторитарном правлении."
+      "P-14": "Конкурентные площадки и неравные условия при авторитарном правлении.",
+      "P-15": "Реальная конкуренция при систематически неравных условиях."
+    }
+  },
+  {
+    "id": "LINZ-TOTALITARIAN",
+    "title": "Juan J. Linz. Totalitarian and Authoritarian Regimes",
+    "url": "https://www.rienner.com/title/Totalitarian_and_Authoritarian_Regimes",
+    "kind": "исследование",
+    "coverage": {
+      "P-15": "Различение типов по идеологии, мобилизации и плюрализму."
     }
   }
 ]
