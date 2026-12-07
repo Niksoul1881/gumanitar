@@ -1359,5 +1359,32 @@
     "coverage": {
       "P-24": "Взаимодействие налоговой, правовой и административной способностей."
     }
+  },
+  {
+    "id": "AJR-COLONIAL-ORIGINS",
+    "title": "Acemoglu, Johnson and Robinson. The Colonial Origins of Comparative Development",
+    "url": "https://www.nber.org/papers/w7771",
+    "kind": "исследование",
+    "coverage": {
+      "P-25": "Гипотеза об историческом происхождении институтов и инструментальная стратегия."
+    }
+  },
+  {
+    "id": "ALBOUY-SETTLER-MORTALITY",
+    "title": "David Albouy. An Investigation of the Settler Mortality Data",
+    "url": "https://www.nber.org/papers/w14130",
+    "kind": "исследование",
+    "coverage": {
+      "P-25": "Критика сопоставимости исторических данных и устойчивости оценок."
+    }
+  },
+  {
+    "id": "AJR-COLONIAL-REPLY",
+    "title": "Acemoglu, Johnson and Robinson. Reply",
+    "url": "https://dspace.mit.edu/entities/publication/3c5b2dac-64c9-4566-8a3e-7aba53c38941",
+    "kind": "исследование",
+    "coverage": {
+      "P-25": "Ответ авторов на замечания к данным и спецификациям."
+    }
   }
 ]
