@@ -2,3 +2,5 @@
 #reading{white-space:normal}#reading img{display:block;width:100%;margin:16px 0}#reading .callout{border-left:3px solid var(--accent);padding:10px 14px;background:#eee7d6;margin:14px 0}#reading h3{margin-top:2em}#reading h4{font:650 1rem/1.5 system-ui;margin-bottom:4px}
 
 .topic-link{font-weight:650;color:var(--ink)}.topic-link.planned{font-weight:400;text-decoration-style:dashed;color:#5d5c51}#weeks article p{margin:.65em 0}
+
+.review-actions{display:flex;flex-wrap:wrap;gap:8px;margin:.7rem 0}

@@ -94,12 +94,39 @@ for(const [id,title] of [['','Все области'],...Object.entries(d.areas)
 for(const w of d.weeks){
  const card=el('article',''); card.append(el('h3','Неделя '+w.week),linkedText(w.main),linkedText('Параллельно: '+w.parallel),el('p',w.practice));$('weeks').append(card);
 }
-for(const {chapter,question,answer} of d.cards){
- const item=el('details','');item.append(el('summary',question),el('p',answer));
- const link=topicLink(chapter,'Вернуться к '+chapter+' →');item.append(link);
- $('cards').append(item);
+const DAY=86400000;
+const reviewKey='eg-review-v1';
+let reviews={};
+try {const saved=JSON.parse(localStorage.getItem(reviewKey)||'{}'); if(saved && typeof saved==='object' && !Array.isArray(saved))reviews=saved;} catch {}
+const keyFor=card=>JSON.stringify([card.chapter,card.question]);
+function renderPractice(){
+ const now=Date.now();
+ const due=d.cards.filter(c=>!(reviews[keyFor(c)]?.due>now));
+ $('cards').replaceChildren(el('p',due.length+' / '+d.cards.length+' карточек к повторению'));
+ if(!due.length)$('cards').append(el('p','На сейчас всё. Загляни сюда позже.'));
+ for(const card of due){
+  const item=el('details','');
+  item.append(el('summary',card.question),el('p',card.answer));
+  const controls=el('div','');
+  controls.className='review-actions';
+  for(const [label,remembered] of [['Повторить через 10 мин',false],['Помню',true]]){
+   const b=el('button',label);
+   b.onclick=()=>{
+    const k=keyFor(card);
+    const previous=reviews[k]?.days;
+    const days=remembered?Math.min(30,Number.isInteger(previous)&&previous>0?previous*2:1):0;
+    reviews[k]={days,due:Date.now()+(remembered?days*DAY:600000)};
+    try {localStorage.setItem(reviewKey,JSON.stringify(reviews));}catch{}
+    renderPractice();
+   };
+   controls.append(b);
+  }
+  item.append(controls,topicLink(card.chapter,'К главе '+card.chapter+' →'));
+  $('cards').append(item);
+ }
 }
-document.querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>{history.replaceState(null,'',location.pathname);mode(b.dataset.mode);});
+renderPractice();
+document.querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>{history.replaceState(null,'',location.pathname);mode(b.dataset.mode);if(b.dataset.mode==='practice')renderPractice();});
 $('back').onclick=()=>{history.replaceState(null,'',location.pathname);mode(returnMode);};
 $('read').onclick=()=>{read[active]=true;try{localStorage.setItem('eg-read',JSON.stringify(read));}catch{} render();$('read').textContent='Прочитано ✓';};
 $('search').addEventListener('input',render);window.addEventListener('hashchange',chapter);render();chapter();
