@@ -216,5 +216,23 @@
   "coverage": {
     "O-14": "Боковое чтение и независимая проверка источников в открытом интернете."
   }
-}
+},
+  {
+    "id": "UPSUD-MIDDLE-AGES",
+    "title": "History of Science in Europe: Middle Ages",
+    "kind": "учебные материалы",
+    "url": "https://equipes.lps.u-psud.fr/wp-content/uploads/2026/09/Chapter2_MiddleAges.pdf",
+    "coverage": {
+      "H-02": "Условность исторических границ 476, 1453 и 1492."
+    }
+  },
+  {
+    "id": "MET-CHINA-TIMELINE",
+    "title": "China, 1000–1400 A.D.",
+    "kind": "музейная хронология",
+    "url": "https://www.metmuseum.org/fr/toah/ht/07/eac.html",
+    "coverage": {
+      "H-02": "Даты Сун, Южной Сун и Юань, перекрытие периодов."
+    }
+  }
 ]
