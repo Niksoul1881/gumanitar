@@ -234,5 +234,23 @@
     "coverage": {
       "H-02": "Даты Сун, Южной Сун и Юань, перекрытие периодов."
     }
+  },
+  {
+    "id": "UK-NATIONAL-ARCHIVES-FIRE",
+    "title": "Great Fire of London: Examine the Evidence",
+    "kind": "архивная подборка",
+    "url": "https://cdn.nationalarchives.gov.uk/documents/education/great-fire-of-london-examine-the-evidence.pdf",
+    "coverage": {
+      "H-03": "Официальное сообщение от 8 сентября 1666 года, застройка и ветер в объяснении современников."
+    }
+  },
+  {
+    "id": "LFB-GREAT-FIRE",
+    "title": "The Great Fire of London",
+    "kind": "музейный обзор",
+    "url": "https://www.london-fire.gov.uk/museum/london-fire-brigade-history-and-stories/fires-and-incidents-that-changed-history/the-great-fire-of-london/",
+    "coverage": {
+      "H-03": "Обзор условий лондонского пожара: сухое лето, вода и деревянные здания."
+    }
   }
 ]
