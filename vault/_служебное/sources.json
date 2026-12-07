@@ -398,5 +398,32 @@
     "coverage": {
       "P-01": "Сравнение моделей Даля и Бахраха с Барацем и внимание к отбору повестки."
     }
+  },
+  {
+    "id": "SEP-HOBBES-POLITICS",
+    "title": "Hobbes’s Moral and Political Philosophy",
+    "kind": "справочная статья",
+    "url": "https://plato.stanford.edu/archives/spr2024/entries/hobbes-moral/",
+    "coverage": {
+      "F-15": "Обоснование суверенитета защитой и пределы подчинения."
+    }
+  },
+  {
+    "id": "SEP-LOCKE-POLITICS",
+    "title": "Locke’s Political Philosophy",
+    "kind": "справочная статья",
+    "url": "https://plato.stanford.edu/entries/locke-political/",
+    "coverage": {
+      "F-15": "Согласие, права, доверенные полномочия и сопротивление."
+    }
+  },
+  {
+    "id": "SEP-ROUSSEAU",
+    "title": "Jean-Jacques Rousseau",
+    "kind": "справочная статья",
+    "url": "https://plato.stanford.edu/entries/rousseau/",
+    "coverage": {
+      "F-15": "Общая воля, гражданское авторство закона и конкурирующие трактовки."
+    }
   }
 ]
