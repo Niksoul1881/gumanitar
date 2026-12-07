@@ -24,13 +24,13 @@ assert.equal(get('weeks').children.length,12);
 assert(links(get('weeks')).includes('#O-01'));
 assert(links(get('weeks')).includes('#O-04'));
 buttons[1].onclick();
-for (const id of ['O-01','O-02','O-03','O-04','O-05','O-13','M-01','O-07','O-11','O-06','O-09','O-10','O-08','O-12','O-14','O-15','H-01','H-02','H-03','R-01','F-02','H-04','H-05','F-01','E-01','E-03','M-03','S-01','S-02','R-02','R-03','P-01','F-15','P-02','E-07','G-01','G-02','E-02','E-04','E-05','E-06','E-08','E-09','E-10','E-11','E-12','E-13','E-14','E-15','E-16','E-17','E-18','E-19','E-20','E-21','E-22','E-23','E-24','E-25']) {
+for (const id of ['O-01','O-02','O-03','O-04','O-05','O-13','M-01','O-07','O-11','O-06','O-09','O-10','O-08','O-12','O-14','O-15','H-01','H-02','H-03','R-01','F-02','H-04','H-05','F-01','E-01','E-03','M-03','S-01','S-02','R-02','R-03','P-01','F-15','P-02','E-07','G-01','G-02','E-02','E-04','E-05','E-06','E-08','E-09','E-10','E-11','E-12','E-13','E-14','E-15','E-16','E-17','E-18','E-19','E-20','E-21','E-22','E-23','E-24','E-25','E-26']) {
  location.hash='#'+id;handlers.hashchange();
  assert.equal(get('read').hidden,false);
  get('back').onclick();
  assert.equal(get('route').hidden,false);
 }
-location.hash='#E-26';handlers.hashchange();
+location.hash='#E-27';handlers.hashchange();
 assert.equal(get('chapter').hidden,false);
 assert.equal(get('read').hidden,true);
 get('back').onclick();
@@ -57,11 +57,11 @@ assert.equal(get('cards').children.length,count-1);
 now+=86400000;
 buttons[2].onclick();
 assert.equal(get('cards').children.length,count);
-assert.equal(fs.readFileSync('site/review.tsv','utf8').trim().split('\n').length,354);
+assert.equal(fs.readFileSync('site/review.tsv','utf8').trim().split('\n').length,360);
 console.log('Review: remembered, ten-minute retry, persisted schedule and TSV passed');
 buttons[3].onclick();
 assert.equal(get('sources').hidden,false);
-assert.equal(get('source-list').children.length,88);
+assert.equal(get('source-list').children.length,90);
 assert(links(get('source-list')).includes('#H-01'));
 assert(links(get('source-list')).includes('#O-03'));
 assert(links(get('source-list')).includes('https://www.loc.gov/item/mcc.061/'));
