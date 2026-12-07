@@ -24,7 +24,7 @@ assert.equal(get('weeks').children.length,12);
 assert(links(get('weeks')).includes('#O-01'));
 assert(links(get('weeks')).includes('#O-04'));
 buttons[1].onclick();
-for (const id of ['O-01','O-02','O-03']) {
+for (const id of ['O-01','O-02','O-03','O-04','O-05','O-13','M-01']) {
  location.hash='#'+id;handlers.hashchange();
  assert.equal(get('read').hidden,false);
  get('back').onclick();
@@ -57,11 +57,11 @@ assert.equal(get('cards').children.length,count-1);
 now+=86400000;
 buttons[2].onclick();
 assert.equal(get('cards').children.length,count);
-assert.equal(fs.readFileSync('site/review.tsv','utf8').trim().split('\n').length,54);
+assert.equal(fs.readFileSync('site/review.tsv','utf8').trim().split('\n').length,60);
 console.log('Review: remembered, ten-minute retry, persisted schedule and TSV passed');
 buttons[3].onclick();
 assert.equal(get('sources').hidden,false);
-assert.equal(get('source-list').children.length,10);
+assert.equal(get('source-list').children.length,11);
 assert(links(get('source-list')).includes('#H-01'));
 assert(links(get('source-list')).includes('#O-03'));
 assert(links(get('source-list')).includes('https://www.loc.gov/item/mcc.061/'));
