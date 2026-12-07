@@ -536,5 +536,14 @@
     "coverage": {
       "E-06": "Автоматическое зачисление, участие и сохранение настроек пенсионного плана."
     }
+  },
+{
+  "id": "ECB-MONETARY-TRANSMISSION",
+  "title": "Transmission mechanism of monetary policy",
+  "kind": "методическое разъяснение",
+  "url": "https://www.ecb.europa.eu/mopo/intro/transmission/html/index.en.html",
+  "coverage": {
+    "E-08": "Каналы передачи денежной политики, ожидания и переменные задержки."
   }
+}
 ]
