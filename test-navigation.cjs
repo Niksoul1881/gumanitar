@@ -24,7 +24,7 @@ assert.equal(get('weeks').children.length,12);
 assert(links(get('weeks')).includes('#O-01'));
 assert(links(get('weeks')).includes('#O-04'));
 buttons[1].onclick();
-for (const id of ['O-01','O-02','O-03','O-04','O-05','O-13','M-01','O-07','O-11','O-06','O-09','O-10','O-08','O-12','O-14','O-15','H-01','H-02','H-03','R-01','F-02','H-04','H-05','F-01','E-01','E-03','M-03','S-01','S-02','R-02','R-03','P-01','F-15','P-02','E-07','G-01','G-02','E-02','E-04','E-05','E-06','E-08','E-09','E-10','E-11','E-12','E-13','E-14','E-15','E-16','E-17','E-18','E-19','E-20','E-21','E-22','E-23','E-24','E-25','E-26','E-27','E-28','E-29','E-30','E-31','P-03','P-04','P-05','P-06','P-07','P-08','P-09','P-10','P-11','P-12','P-13','P-14','P-15','P-16','P-17','P-18','P-19','P-20','P-21']) {
+for (const id of ['O-01','O-02','O-03','O-04','O-05','O-13','M-01','O-07','O-11','O-06','O-09','O-10','O-08','O-12','O-14','O-15','H-01','H-02','H-03','R-01','F-02','H-04','H-05','F-01','E-01','E-03','M-03','S-01','S-02','R-02','R-03','P-01','F-15','P-02','E-07','G-01','G-02','E-02','E-04','E-05','E-06','E-08','E-09','E-10','E-11','E-12','E-13','E-14','E-15','E-16','E-17','E-18','E-19','E-20','E-21','E-22','E-23','E-24','E-25','E-26','E-27','E-28','E-29','E-30','E-31','P-03','P-04','P-05','P-06','P-07','P-08','P-09','P-10','P-11','P-12','P-13','P-14','P-15','P-16','P-17','P-18','P-19','P-20','P-21','P-22']) {
  location.hash='#'+id;handlers.hashchange();
  assert.equal(get('read').hidden,false);
  get('back').onclick();
@@ -57,11 +57,11 @@ assert.equal(get('cards').children.length,count-1);
 now+=86400000;
 buttons[2].onclick();
 assert.equal(get('cards').children.length,count);
-assert.equal(fs.readFileSync('site/review.tsv','utf8').trim().split('\n').length,504);
+assert.equal(fs.readFileSync('site/review.tsv','utf8').trim().split('\n').length,510);
 console.log('Review: remembered, ten-minute retry, persisted schedule and TSV passed');
 buttons[3].onclick();
 assert.equal(get('sources').hidden,false);
-assert.equal(get('source-list').children.length,140);
+assert.equal(get('source-list').children.length,144);
 assert(links(get('source-list')).includes('#H-01'));
 assert(links(get('source-list')).includes('#O-03'));
 assert(links(get('source-list')).includes('https://www.loc.gov/item/mcc.061/'));

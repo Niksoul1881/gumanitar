@@ -1268,5 +1268,41 @@
     "coverage": {
       "P-21": "Выбор похожих, разных и отклоняющихся случаев."
     }
+  },
+  {
+    "id": "USA-CONSTITUTION",
+    "title": "National Archives. Constitution of the United States",
+    "url": "https://www.archives.gov/founding-docs/constitution-transcript",
+    "kind": "официальный источник",
+    "coverage": {
+      "P-22": "Исполнительная власть, президентский срок и импичмент."
+    }
+  },
+  {
+    "id": "UK-CONFIDENCE",
+    "title": "House of Commons Library. Commanding confidence",
+    "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-10915/",
+    "kind": "официальный источник",
+    "coverage": {
+      "P-22": "Доверие Палаты общин и последствия его утраты."
+    }
+  },
+  {
+    "id": "FR-CONSTITUTION",
+    "title": "Légifrance. Constitution du 4 octobre 1958",
+    "url": "https://www.legifrance.gouv.fr/loda/texte_lc/LEGITEXT000006071194/",
+    "kind": "официальный источник",
+    "coverage": {
+      "P-22": "Назначение премьера и ответственность правительства по статьям 8, 20, 49 и 50."
+    }
+  },
+  {
+    "id": "GERMANY-BASIC-LAW",
+    "title": "Германия. Основной закон",
+    "url": "https://www.gesetze-im-internet.de/englisch_gg/englisch_gg.html",
+    "kind": "официальный источник",
+    "coverage": {
+      "P-22": "Избрание канцлера и конструктивный вотум по статьям 63 и 67."
+    }
   }
 ]
