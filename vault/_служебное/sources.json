@@ -1222,5 +1222,23 @@
     "coverage": {
       "P-18": "Оценка процесса и воздействия, планирование проверки до запуска."
     }
+  },
+  {
+    "id": "OWID-POLITICAL-CORRUPTION",
+    "title": "V-Dem / Our World in Data. Political Corruption Index",
+    "url": "https://ourworldindata.org/grapher/political-corruption-index",
+    "kind": "данные и исследования",
+    "coverage": {
+      "P-19": "Сравнительный ряд политической коррупции Эстонии и Грузии."
+    }
+  },
+  {
+    "id": "STOKES-CLIENTELISM",
+    "title": "Stokes et al. Brokers, Voters, and Clientelism",
+    "url": "https://www.cambridge.org/core/books/brokers-voters-and-clientelism/theory-of-brokermediated-distribution/566E9C417004308A8ED42FA33F569A03",
+    "kind": "данные и исследования",
+    "coverage": {
+      "P-19": "Условный обмен политической поддержки на адресные выгоды и роль посредников."
+    }
   }
 ]
