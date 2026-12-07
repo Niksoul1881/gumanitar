@@ -896,5 +896,23 @@
     "coverage": {
       "E-29": "Сочетание факторов восстановления после 1998 года."
     }
+  },
+  {
+    "id": "EIA-BRENT-ANNUAL",
+    "title": "Europe Brent Spot Price FOB",
+    "kind": "статистический ряд",
+    "url": "https://www.eia.gov/dnav/pet/hist/RBRTEA.htm",
+    "coverage": {
+      "E-30": "Годовые средние цены Brent в долларах за баррель за 2019–2024 годы."
+    }
+  },
+  {
+    "id": "EIA-NATURAL-GAS-PRICES",
+    "title": "Natural Gas Prices",
+    "kind": "методическое разъяснение",
+    "url": "https://www.eia.gov/energyexplained/natural-gas/prices.php",
+    "coverage": {
+      "E-30": "Транспортные ограничения и компоненты конечной цены газа."
+    }
   }
 ]
