@@ -1186,5 +1186,23 @@
     "coverage": {
       "P-16": "Различение резких и постепенных форм демократического отката."
     }
+  },
+  {
+    "id": "LIPSKY-STREET-LEVEL",
+    "title": "Michael Lipsky. Street-Level Bureaucracy",
+    "url": "https://www.russellsage.org/publications/book/street-level-bureaucracy",
+    "kind": "исследование и рекомендации",
+    "coverage": {
+      "P-17": "Усмотрение сотрудников на переднем крае государственных услуг."
+    }
+  },
+  {
+    "id": "OECD-PUBLIC-SERVICE",
+    "title": "OECD. Recommendation on Public Service Leadership and Capability",
+    "url": "https://legalinstruments.oecd.org/en/instruments/OECD-LEGAL-0445/",
+    "kind": "исследование и рекомендации",
+    "coverage": {
+      "P-17": "Открытый набор по компетенциям и подотчётность госслужбы."
+    }
   }
 ]
