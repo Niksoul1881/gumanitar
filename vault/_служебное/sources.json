@@ -662,5 +662,23 @@
   "coverage": {
     "E-17": "Первичное и общее сальдо, переоценки и связь потока дефицита с запасом долга."
   }
-}
+},
+  {
+    "id": "OECD-PROCUREMENT-INDUSTRIAL-POLICY",
+    "title": "Public Procurement, Trade and Industrial Policies",
+    "kind": "исследовательский обзор",
+    "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/06/public-procurement-trade-and-industrial-policies_e9b7ed1d/64f22ae6-en.pdf",
+    "coverage": {
+      "E-18": "Закупка как инструмент промышленной политики и её связь с конкуренцией и устойчивостью поставок."
+    }
+  },
+  {
+    "id": "OECD-PROCUREMENT-LIFE-CYCLE",
+    "title": "Harnessing Public Procurement for the Green Transition",
+    "kind": "методический обзор",
+    "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2024/06/harnessing-public-procurement-for-the-green-transition_ef16c8d4/e551f448-en.pdf",
+    "coverage": {
+      "E-18": "Состав расходов и оценка стоимости на протяжении жизненного цикла."
+    }
+  }
 ]
