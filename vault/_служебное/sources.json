@@ -698,5 +698,14 @@
     "coverage": {
       "E-19": "Распределительное, накопительное и смешанное пенсионное финансирование."
     }
+  },
+{
+  "id": "OPENSTAX-COMPARATIVE-ADVANTAGE",
+  "title": "Absolute and Comparative Advantage",
+  "kind": "учебник",
+  "url": "https://openstax.org/books/principles-economics-3e/pages/33-1-absolute-and-comparative-advantage",
+  "coverage": {
+    "E-20": "Альтернативные издержки и условия взаимной выгоды специализации."
   }
+}
 ]
