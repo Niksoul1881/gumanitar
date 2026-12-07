@@ -1829,5 +1829,23 @@
     "coverage": {
       "D-04": "Плотность, расстояние и барьеры в экономической географии."
     }
+  },
+  {
+    "id": "UNDESA-MIG-STOCK-2024-FACTS",
+    "title": "UN DESA. International Migrant Stock 2024: Key facts and figures",
+    "url": "https://www.un.org/development/desa/pd/sites/www.un.org.development.desa.pd/files/undesa_pd_2025_intlmigstock_2024_key_facts_and_figures_advance-unedited.pdf",
+    "kind": "статистический источник",
+    "coverage": {
+      "D-05": "Оценки численности и доли мигрантов в населении мира, 1990 и 2024."
+    }
+  },
+  {
+    "id": "UNDESA-MIG-STOCK",
+    "title": "UN DESA. International Migrant Stock",
+    "url": "https://www.un.org/development/desa/pd/content/international-migrant-stock/",
+    "kind": "статистический источник",
+    "coverage": {
+      "D-05": "Охват набора и методология оценки."
+    }
   }
 ]
