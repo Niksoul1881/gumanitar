@@ -64,42 +64,42 @@
       "R-03": "Шесть компонентов аргумента, роль основания, подкрепления, оговорки и исключения."
     }
   },
-{
-  "id": "ONS-AXES",
-  "title": "Chart details: Axes and gridlines",
-  "kind": "методическое руководство",
-  "url": "https://service-manual.ons.gov.uk/data-visualisation/guidance/axes-and-gridlines",
-  "coverage": {
-    "O-03": "Нулевая отметка для столбцов, допустимое кадрирование линейного графика и единые шкалы при сравнении."
-  }
-},
-{
-  "id": "DUNLOSKY-2013",
-  "title": "Improving Students’ Learning With Effective Learning Techniques",
-  "kind": "обзор исследований",
-  "url": "https://journals.sagepub.com/stoken/rbtfl/Z10jaVH/60XQM/full",
-  "coverage": {
-    "O-01": "Эффективность самопроверки и распределённой практики, границы обобщения и сравнение с перечитыванием."
-  }
-},
-{
-  "id": "USGS-MAP-PROJECTIONS",
-  "title": "How are different map projections used?",
-  "kind": "методическое руководство",
-  "url": "https://www.usgs.gov/faqs/how-are-different-map-projections-used",
-  "coverage": {
-    "O-02": "Назначение разных проекций и компромисс между сохранением площади и локальной формы."
-  }
-},
-{
-  "id": "NASEM-SCIENCE-WORKS",
-  "title": "How Science Works",
-  "kind": "исследовательское руководство",
-  "url": "https://www.ncbi.nlm.nih.gov/books/NBK621586/",
-  "coverage": {
-    "M-01": "Связь проверяемых гипотез с ожидаемыми наблюдениями и сопоставлением с данными."
-  }
-},
+  {
+    "id": "ONS-AXES",
+    "title": "Chart details: Axes and gridlines",
+    "kind": "методическое руководство",
+    "url": "https://service-manual.ons.gov.uk/data-visualisation/guidance/axes-and-gridlines",
+    "coverage": {
+      "O-03": "Нулевая отметка для столбцов, допустимое кадрирование линейного графика и единые шкалы при сравнении."
+    }
+  },
+  {
+    "id": "DUNLOSKY-2013",
+    "title": "Improving Students’ Learning With Effective Learning Techniques",
+    "kind": "обзор исследований",
+    "url": "https://journals.sagepub.com/stoken/rbtfl/Z10jaVH/60XQM/full",
+    "coverage": {
+      "O-01": "Эффективность самопроверки и распределённой практики, границы обобщения и сравнение с перечитыванием."
+    }
+  },
+  {
+    "id": "USGS-MAP-PROJECTIONS",
+    "title": "How are different map projections used?",
+    "kind": "методическое руководство",
+    "url": "https://www.usgs.gov/faqs/how-are-different-map-projections-used",
+    "coverage": {
+      "O-02": "Назначение разных проекций и компромисс между сохранением площади и локальной формы."
+    }
+  },
+  {
+    "id": "NASEM-SCIENCE-WORKS",
+    "title": "How Science Works",
+    "kind": "исследовательское руководство",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK621586/",
+    "coverage": {
+      "M-01": "Связь проверяемых гипотез с ожидаемыми наблюдениями и сопоставлением с данными."
+    }
+  },
   {
     "id": "WEBER-VOCATION",
     "title": "Politics as a Vocation",
@@ -120,16 +120,16 @@
       "O-07": "Управление общими ресурсами за пределами противопоставления рынка и единого центра."
     }
   },
-{
-  "id": "SEP-LEGITIMACY",
-  "title": "Political Legitimacy",
-  "kind": "справочная статья",
-  "url": "https://plato.stanford.edu/archives/fall2025/entries/legitimacy/",
-  "coverage": {
-    "O-11": "Различие между описательным признанием и нормативным оправданием политической власти.",
-    "P-02": "Описательная легитимность и нормативные проверки согласия, публичного оправдания и результатов."
-  }
-},
+  {
+    "id": "SEP-LEGITIMACY",
+    "title": "Political Legitimacy",
+    "kind": "справочная статья",
+    "url": "https://plato.stanford.edu/archives/fall2025/entries/legitimacy/",
+    "coverage": {
+      "O-11": "Различие между описательным признанием и нормативным оправданием политической власти.",
+      "P-02": "Описательная легитимность и нормативные проверки согласия, публичного оправдания и результатов."
+    }
+  },
   {
     "id": "OPENSTAX-WORLD-1",
     "title": "World History, Volume 1: to 1500",
@@ -166,15 +166,15 @@
       "O-09": "Современные формы денег, включая вклады в коммерческих банках."
     }
   },
-{
-  "id": "OPENSTAX-MARKET-EQUILIBRIUM",
-  "title": "Demand, Supply, and Equilibrium in Markets for Goods and Services",
-  "kind": "учебник",
-  "url": "https://openstax.org/books/principles-macroeconomics-3e/pages/3-1-demand-supply-and-equilibrium-in-markets-for-goods-and-services",
-  "coverage": {
-    "O-10": "Модель спроса, предложения, равновесия и неудовлетворённого спроса при цене ниже равновесной."
-  }
-},
+  {
+    "id": "OPENSTAX-MARKET-EQUILIBRIUM",
+    "title": "Demand, Supply, and Equilibrium in Markets for Goods and Services",
+    "kind": "учебник",
+    "url": "https://openstax.org/books/principles-macroeconomics-3e/pages/3-1-demand-supply-and-equilibrium-in-markets-for-goods-and-services",
+    "coverage": {
+      "O-10": "Модель спроса, предложения, равновесия и неудовлетворённого спроса при цене ниже равновесной."
+    }
+  },
   {
     "id": "OPENSTAX-CULTURE",
     "title": "Elements of Culture",
@@ -213,15 +213,15 @@
       "O-12": "Условия помощи, выбор формы действий и географический охват в статьях 5–6."
     }
   },
-{
-  "id": "MCGREW-BREAKSTONE-COR",
-  "title": "Civic Online Reasoning Across the Curriculum",
-  "kind": "исследовательская статья",
-  "url": "https://files.eric.ed.gov/fulltext/EJ1405276.pdf",
-  "coverage": {
-    "O-14": "Боковое чтение и независимая проверка источников в открытом интернете."
-  }
-},
+  {
+    "id": "MCGREW-BREAKSTONE-COR",
+    "title": "Civic Online Reasoning Across the Curriculum",
+    "kind": "исследовательская статья",
+    "url": "https://files.eric.ed.gov/fulltext/EJ1405276.pdf",
+    "coverage": {
+      "O-14": "Боковое чтение и независимая проверка источников в открытом интернете."
+    }
+  },
   {
     "id": "UPSUD-MIDDLE-AGES",
     "title": "History of Science in Europe: Middle Ages",
@@ -258,15 +258,15 @@
       "H-03": "Обзор условий лондонского пожара: сухое лето, вода и деревянные здания."
     }
   },
-{
-  "id": "SEP-ABDUCTION",
-  "title": "Abduction",
-  "kind": "справочная статья",
-  "url": "https://plato.stanford.edu/entries/abduction/",
-  "coverage": {
-    "F-02": "Абдукция как вывод к лучшему объяснению и отличие объяснительной поддержки от гарантии."
-  }
-},
+  {
+    "id": "SEP-ABDUCTION",
+    "title": "Abduction",
+    "kind": "справочная статья",
+    "url": "https://plato.stanford.edu/entries/abduction/",
+    "coverage": {
+      "F-02": "Абдукция как вывод к лучшему объяснению и отличие объяснительной поддержки от гарантии."
+    }
+  },
   {
     "id": "OPENSTAX-NEOLITHIC",
     "title": "The Neolithic Revolution",
@@ -312,24 +312,24 @@
       "H-05": "Предмет учёта и осторожное указание на происхождение таблички из Урука."
     }
   },
-{
-  "id": "OPENSTAX-BUDGET-CONSTRAINT",
-  "title": "How Individuals Make Choices Based on Their Budget Constraint",
-  "kind": "учебник",
-  "url": "https://openstax.org/books/principles-economics-2e/pages/2-1-how-individuals-make-choices-based-on-their-budget-constraint",
-  "coverage": {
-    "E-01": "Ограниченность ресурсов, альтернативные издержки и различие между невозвратными и будущими расходами."
-  }
-},
-{
-  "id": "OPENSTAX-MARKET-SHIFTS",
-  "title": "Changes in Equilibrium Price and Quantity: The Four-Step Process",
-  "kind": "учебник",
-  "url": "https://openstax.org/books/principles-economics-3e/pages/3-3-changes-in-equilibrium-price-and-quantity-the-four-step-process",
-  "coverage": {
-    "E-03": "Сдвиги кривых, совместные изменения и сравнение исходного и нового равновесия."
-  }
-},
+  {
+    "id": "OPENSTAX-BUDGET-CONSTRAINT",
+    "title": "How Individuals Make Choices Based on Their Budget Constraint",
+    "kind": "учебник",
+    "url": "https://openstax.org/books/principles-economics-2e/pages/2-1-how-individuals-make-choices-based-on-their-budget-constraint",
+    "coverage": {
+      "E-01": "Ограниченность ресурсов, альтернативные издержки и различие между невозвратными и будущими расходами."
+    }
+  },
+  {
+    "id": "OPENSTAX-MARKET-SHIFTS",
+    "title": "Changes in Equilibrium Price and Quantity: The Four-Step Process",
+    "kind": "учебник",
+    "url": "https://openstax.org/books/principles-economics-3e/pages/3-3-changes-in-equilibrium-price-and-quantity-the-four-step-process",
+    "coverage": {
+      "E-03": "Сдвиги кривых, совместные изменения и сравнение исходного и нового равновесия."
+    }
+  },
   {
     "id": "NIST-MEASURES-LOCATION",
     "title": "Measures of Location",
@@ -366,24 +366,24 @@
       "S-01": "Выбор опроса, наблюдения и других методов по исследовательскому вопросу."
     }
   },
-{
-  "id": "OPENSTAX-STATUS-ROLE",
-  "title": "Social Constructions of Reality",
-  "kind": "учебник",
-  "url": "https://openstax.org/books/introduction-sociology-3e/pages/4-3-social-constructions-of-reality",
-  "coverage": {
-    "S-02": "Статусы, ролевые ожидания, конфликт ролей и ролевое напряжение."
-  }
-},
-{
-  "id": "ARGUMENTATION-THEORY-SCHEMES",
-  "title": "Introduction to Argumentation Theory",
-  "kind": "учебный текст",
-  "url": "https://intrologic.stanford.edu/complaw/readings/introduction_to_argumentation_theory.pdf",
-  "coverage": {
-    "R-02": "Схемы доводов от свидетельства, мнения специалиста, примера и аналогии, их критические вопросы."
-  }
-},
+  {
+    "id": "OPENSTAX-STATUS-ROLE",
+    "title": "Social Constructions of Reality",
+    "kind": "учебник",
+    "url": "https://openstax.org/books/introduction-sociology-3e/pages/4-3-social-constructions-of-reality",
+    "coverage": {
+      "S-02": "Статусы, ролевые ожидания, конфликт ролей и ролевое напряжение."
+    }
+  },
+  {
+    "id": "ARGUMENTATION-THEORY-SCHEMES",
+    "title": "Introduction to Argumentation Theory",
+    "kind": "учебный текст",
+    "url": "https://intrologic.stanford.edu/complaw/readings/introduction_to_argumentation_theory.pdf",
+    "coverage": {
+      "R-02": "Схемы доводов от свидетельства, мнения специалиста, примера и аналогии, их критические вопросы."
+    }
+  },
   {
     "id": "DAHL-CONCEPT-POWER",
     "title": "The Concept of Power",
@@ -429,15 +429,15 @@
       "F-15": "Общая воля, гражданское авторство закона и конкурирующие трактовки."
     }
   },
-{
-  "id": "BOE-MONEY-CREATION-2014",
-  "title": "Money creation in the modern economy",
-  "kind": "исследовательский бюллетень",
-  "url": "https://www.bankofengland.co.uk/quarterly-bulletin/2014/q1/money-creation-in-the-modern-economy",
-  "coverage": {
-    "E-07": "Выдача кредитов и создание депозитов, погашение, межбанковские расчёты и ограничения."
-  }
-},
+  {
+    "id": "BOE-MONEY-CREATION-2014",
+    "title": "Money creation in the modern economy",
+    "kind": "исследовательский бюллетень",
+    "url": "https://www.bankofengland.co.uk/quarterly-bulletin/2014/q1/money-creation-in-the-modern-economy",
+    "coverage": {
+      "E-07": "Выдача кредитов и создание депозитов, погашение, межбанковские расчёты и ограничения."
+    }
+  },
   {
     "id": "YALE-WESTPHALIA",
     "title": "Treaty of Westphalia",
@@ -456,15 +456,15 @@
       "G-01": "Критика тезиса о едином вестфальском моменте рождения суверенной системы."
     }
   },
-{
-  "id": "JERVIS-SECURITY-DILEMMA",
-  "title": "Cooperation under the Security Dilemma",
-  "kind": "исследовательская статья",
-  "url": "https://doi.org/10.2307/2009958",
-  "coverage": {
-    "G-02": "Понятия международной анархии и дилеммы безопасности, связь с условиями сотрудничества."
-  }
-},
+  {
+    "id": "JERVIS-SECURITY-DILEMMA",
+    "title": "Cooperation under the Security Dilemma",
+    "kind": "исследовательская статья",
+    "url": "https://doi.org/10.2307/2009958",
+    "coverage": {
+      "G-02": "Понятия международной анархии и дилеммы безопасности, связь с условиями сотрудничества."
+    }
+  },
   {
     "id": "OPENSTAX-EXTERNALITIES",
     "title": "Environmental Protection and Negative Externalities",
@@ -483,15 +483,15 @@
       "E-02": "Неисключаемость, несоперничество и проблема безбилетника."
     }
   },
-{
-  "id": "COASE-NATURE-FIRM",
-  "title": "The Nature of the Firm",
-  "kind": "первичный теоретический текст",
-  "url": "https://doi.org/10.1111/j.1468-0335.1937.tb00002.x",
-  "coverage": {
-    "E-04": "Издержки использования ценового механизма и условия выбора границ фирмы."
-  }
-},
+  {
+    "id": "COASE-NATURE-FIRM",
+    "title": "The Nature of the Firm",
+    "kind": "первичный теоретический текст",
+    "url": "https://doi.org/10.1111/j.1468-0335.1937.tb00002.x",
+    "coverage": {
+      "E-04": "Издержки использования ценового механизма и условия выбора границ фирмы."
+    }
+  },
   {
     "id": "OPENSTAX-PERFECT-COMPETITION",
     "title": "Perfect Competition and Why It Matters",
@@ -537,15 +537,15 @@
       "E-06": "Автоматическое зачисление, участие и сохранение настроек пенсионного плана."
     }
   },
-{
-  "id": "ECB-MONETARY-TRANSMISSION",
-  "title": "Transmission mechanism of monetary policy",
-  "kind": "методическое разъяснение",
-  "url": "https://www.ecb.europa.eu/mopo/intro/transmission/html/index.en.html",
-  "coverage": {
-    "E-08": "Каналы передачи денежной политики, ожидания и переменные задержки."
-  }
-},
+  {
+    "id": "ECB-MONETARY-TRANSMISSION",
+    "title": "Transmission mechanism of monetary policy",
+    "kind": "методическое разъяснение",
+    "url": "https://www.ecb.europa.eu/mopo/intro/transmission/html/index.en.html",
+    "coverage": {
+      "E-08": "Каналы передачи денежной политики, ожидания и переменные задержки."
+    }
+  },
   {
     "id": "SEC-PRIMARY-MARKET",
     "title": "Primary Market",
@@ -582,33 +582,33 @@
       "E-10": "Роль кредита и исторический подход к маниям, паникам и кризисам."
     }
   },
-{
-  "id": "IMF-GDP-BASICS",
-  "title": "Gross Domestic Product: An Economy’s All",
-  "kind": "методическое разъяснение",
-  "url": "https://www.imf.org/en/Publications/fandd/issues/Series/Back-to-Basics/gross-domestic-product-gdp",
-  "coverage": {
-    "E-11": "Конечный выпуск, номинальный и реальный ВВП и ограничения при оценке благополучия."
-  }
-},
-{
-  "id": "IMF-INFLATION-BASICS",
-  "title": "Inflation: Prices on the Rise",
-  "kind": "методическое разъяснение",
-  "url": "https://www.imf.org/en/publications/fandd/issues/series/back-to-basics/inflation",
-  "coverage": {
-    "E-12": "Индекс потребительских цен, причины инфляции и покупательная способность."
-  }
-},
-{
-  "id": "ILOSTAT-UNEMPLOYMENT",
-  "title": "Unemployment rate",
-  "kind": "статистическая методика",
-  "url": "https://ilostat.ilo.org/data/snapshots/unemployment-rate/",
-  "coverage": {
-    "E-13": "Определения рабочей силы, безработных и уровня безработицы."
-  }
-},
+  {
+    "id": "IMF-GDP-BASICS",
+    "title": "Gross Domestic Product: An Economy’s All",
+    "kind": "методическое разъяснение",
+    "url": "https://www.imf.org/en/Publications/fandd/issues/Series/Back-to-Basics/gross-domestic-product-gdp",
+    "coverage": {
+      "E-11": "Конечный выпуск, номинальный и реальный ВВП и ограничения при оценке благополучия."
+    }
+  },
+  {
+    "id": "IMF-INFLATION-BASICS",
+    "title": "Inflation: Prices on the Rise",
+    "kind": "методическое разъяснение",
+    "url": "https://www.imf.org/en/publications/fandd/issues/series/back-to-basics/inflation",
+    "coverage": {
+      "E-12": "Индекс потребительских цен, причины инфляции и покупательная способность."
+    }
+  },
+  {
+    "id": "ILOSTAT-UNEMPLOYMENT",
+    "title": "Unemployment rate",
+    "kind": "статистическая методика",
+    "url": "https://ilostat.ilo.org/data/snapshots/unemployment-rate/",
+    "coverage": {
+      "E-13": "Определения рабочей силы, безработных и уровня безработицы."
+    }
+  },
   {
     "id": "NOBEL-GROWTH-2018",
     "title": "Integrating Nature and Knowledge into Economics",
@@ -645,24 +645,24 @@
       "E-15": "Роль денег, правила денежной политики и ограничения денежных агрегатов."
     }
   },
-{
-  "id": "OPENSTAX-TAX-INCIDENCE",
-  "title": "Elasticity and Pricing",
-  "kind": "учебник",
-  "url": "https://openstax.org/books/principles-economics-3e/pages/5-3-elasticity-and-pricing",
-  "coverage": {
-    "E-16": "Налоговый клин и распределение бремени в зависимости от эластичности."
-  }
-},
-{
-  "id": "IMF-BASIC-DEBT-DYNAMICS",
-  "title": "A Guide and Tool for Projecting Public Debt and Fiscal Adjustment Paths",
-  "kind": "методическое руководство",
-  "url": "https://www.imf.org/-/media/files/publications/tnm/2021/english/tnmea2021005.pdf",
-  "coverage": {
-    "E-17": "Первичное и общее сальдо, переоценки и связь потока дефицита с запасом долга."
-  }
-},
+  {
+    "id": "OPENSTAX-TAX-INCIDENCE",
+    "title": "Elasticity and Pricing",
+    "kind": "учебник",
+    "url": "https://openstax.org/books/principles-economics-3e/pages/5-3-elasticity-and-pricing",
+    "coverage": {
+      "E-16": "Налоговый клин и распределение бремени в зависимости от эластичности."
+    }
+  },
+  {
+    "id": "IMF-BASIC-DEBT-DYNAMICS",
+    "title": "A Guide and Tool for Projecting Public Debt and Fiscal Adjustment Paths",
+    "kind": "методическое руководство",
+    "url": "https://www.imf.org/-/media/files/publications/tnm/2021/english/tnmea2021005.pdf",
+    "coverage": {
+      "E-17": "Первичное и общее сальдо, переоценки и связь потока дефицита с запасом долга."
+    }
+  },
   {
     "id": "OECD-PROCUREMENT-INDUSTRIAL-POLICY",
     "title": "Public Procurement, Trade and Industrial Policies",
@@ -699,15 +699,15 @@
       "E-19": "Распределительное, накопительное и смешанное пенсионное финансирование."
     }
   },
-{
-  "id": "OPENSTAX-COMPARATIVE-ADVANTAGE",
-  "title": "Absolute and Comparative Advantage",
-  "kind": "учебник",
-  "url": "https://openstax.org/books/principles-economics-3e/pages/33-1-absolute-and-comparative-advantage",
-  "coverage": {
-    "E-20": "Альтернативные издержки и условия взаимной выгоды специализации."
-  }
-},
+  {
+    "id": "OPENSTAX-COMPARATIVE-ADVANTAGE",
+    "title": "Absolute and Comparative Advantage",
+    "kind": "учебник",
+    "url": "https://openstax.org/books/principles-economics-3e/pages/33-1-absolute-and-comparative-advantage",
+    "coverage": {
+      "E-20": "Альтернативные издержки и условия взаимной выгоды специализации."
+    }
+  },
   {
     "id": "RBA-EXCHANGE-RATE-EXPLAINER",
     "title": "Exchange Rates and the Australian Economy",
@@ -913,6 +913,51 @@
     "url": "https://www.eia.gov/energyexplained/natural-gas/prices.php",
     "coverage": {
       "E-30": "Транспортные ограничения и компоненты конечной цены газа."
+    }
+  },
+  {
+    "id": "SMITH-WEALTH",
+    "title": "Адам Смит. Богатство народов, книга I",
+    "kind": "первоисточник",
+    "url": "https://www.econlib.org/library/Smith/smWN.html?chapter_num=2",
+    "coverage": {
+      "E-31": "Разделение труда и границы специализации."
+    }
+  },
+  {
+    "id": "MARX-CAPITAL-7",
+    "title": "Карл Маркс. Капитал, том I, глава 7",
+    "kind": "первоисточник",
+    "url": "https://www.marxists.org/archive/marx/works/1867-c1/ch07.htm",
+    "coverage": {
+      "E-31": "Рабочая сила и прибавочная стоимость."
+    }
+  },
+  {
+    "id": "KEYNES-DEMAND",
+    "title": "Джон Мейнард Кейнс. Общая теория, глава 3",
+    "kind": "первоисточник",
+    "url": "https://www.marxists.org/reference/subject/economics/keynes/general-theory/ch03.htm",
+    "coverage": {
+      "E-31": "Эффективный спрос и занятость."
+    }
+  },
+  {
+    "id": "HAYEK-KNOWLEDGE",
+    "title": "Фридрих Хайек. Использование знания в обществе",
+    "kind": "первоисточник",
+    "url": "https://www.econlib.org/library/Essays/hykKnw.html",
+    "coverage": {
+      "E-31": "Рассеянное знание и цены."
+    }
+  },
+  {
+    "id": "FRIEDMAN-MONETARY",
+    "title": "Милтон Фридман. Роль денежной политики",
+    "kind": "первоисточник",
+    "url": "https://www.aeaweb.org/aer/top20/58.1.1-17.pdf",
+    "coverage": {
+      "E-31": "Ожидания и пределы денежной политики."
     }
   }
 ]
