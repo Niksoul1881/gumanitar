@@ -779,5 +779,23 @@
     "coverage": {
       "E-24": "Несовпадение валют и сроков, перенос шока между фирмами и банками."
     }
+  },
+  {
+    "id": "NOBEL-INSTITUTIONS-POPULAR-2024",
+    "title": "The Prize in Economic Sciences 2024: Popular Information",
+    "kind": "обзор научных вкладов",
+    "url": "https://www.nobelprize.org/uploads/2024/10/popular-economicsciencesprize2024.pdf",
+    "coverage": {
+      "E-25": "Институциональное объяснение долгосрочных различий и пример Ногалеса."
+    }
+  },
+  {
+    "id": "WDI-GDP-CAPITA-PPP",
+    "title": "GDP per capita, PPP (current international $)",
+    "kind": "набор данных и карта",
+    "url": "https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.CD",
+    "coverage": {
+      "E-25": "Сопоставление выпуска на душу в общем году и ограничения текущих международных долларов."
+    }
   }
 ]
