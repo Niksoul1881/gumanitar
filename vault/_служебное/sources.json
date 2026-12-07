@@ -1119,7 +1119,8 @@
     "url": "https://ourworldindata.org/grapher/electoral-democracy-index",
     "kind": "данные и методика",
     "coverage": {
-      "P-11": "Числовой ряд Испании и Португалии для графика."
+      "P-11": "Числовой ряд Испании и Португалии для графика.",
+      "P-16": "Исторические значения электорального индекса Польши и Венгрии."
     }
   },
   {
@@ -1175,6 +1176,15 @@
     "kind": "исследование",
     "coverage": {
       "P-15": "Различение типов по идеологии, мобилизации и плюрализму."
+    }
+  },
+  {
+    "id": "BERMEO-BACKSLIDING",
+    "title": "Nancy Bermeo. On Democratic Backsliding",
+    "url": "https://www.journalofdemocracy.org/articles/on-democratic-backsliding/",
+    "kind": "исследование",
+    "coverage": {
+      "P-16": "Различение резких и постепенных форм демократического отката."
     }
   }
 ]
