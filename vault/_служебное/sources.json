@@ -1085,5 +1085,32 @@
     "coverage": {
       "P-09": "Различие целей и процедур уголовного и гражданского разбирательства."
     }
+  },
+  {
+    "id": "BERKELEY-LEGAL-TRADITIONS",
+    "title": "Berkeley Law. The Common Law and Civil Law Traditions",
+    "url": "https://www.law.berkeley.edu/research/the-robbins-collection/resources-for-educators/",
+    "kind": "справочник",
+    "coverage": {
+      "P-10": "Исторические различия и роль кодексов и судебной практики."
+    }
+  },
+  {
+    "id": "JURIGLOBE-INDEX",
+    "title": "JuriGlobe. World Legal Systems",
+    "url": "https://www.juriglobe.ca/eng/syst-onu/index-alpha.php",
+    "kind": "справочник",
+    "coverage": {
+      "P-10": "Примеры Франции, Квебека и Египта."
+    }
+  },
+  {
+    "id": "JURIGLOBE-MUSLIM",
+    "title": "JuriGlobe. Muslim Law",
+    "url": "https://www.juriglobe.ca/eng/sys-juri/class-poli/droit-musulman.php",
+    "kind": "справочник",
+    "coverage": {
+      "P-10": "Исламская традиция и формы её сосуществования с другими системами."
+    }
   }
 ]
