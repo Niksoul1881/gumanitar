@@ -1467,5 +1467,23 @@
     "coverage": {
       "G-05": "Числовой ряд ресурсной ренты за 2021 год."
     }
+  },
+  {
+    "id": "SIPRI-MILEX-FAQ",
+    "title": "SIPRI. Military Expenditure FAQ",
+    "url": "https://www.sipri.org/databases/milex/frequently-asked-questions",
+    "kind": "методический источник",
+    "coverage": {
+      "G-06": "Расходы как поток ресурсов и ограничения международных сравнений."
+    }
+  },
+  {
+    "id": "ICRC-IHL-CYBER",
+    "title": "ICRC. International humanitarian law and cyber operations",
+    "url": "https://www.icrc.org/en/document/international-humanitarian-law-and-cyber-operations-during-armed-conflicts",
+    "kind": "методический источник",
+    "coverage": {
+      "G-06": "Риски для гражданских услуг и применимость гуманитарного права."
+    }
   }
 ]
