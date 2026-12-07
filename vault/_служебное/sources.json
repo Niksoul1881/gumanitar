@@ -1139,5 +1139,14 @@
     "coverage": {
       "P-12": "Относительное большинство, списочное представительство и разновидности смешанных систем."
     }
+  },
+  {
+    "id": "LAAKSO-TAAGEPERA-PARTIES",
+    "title": "Markku Laakso and Rein Taagepera. Effective Number of Parties",
+    "url": "https://journals.sagepub.com/doi/10.1177/001041407901200101",
+    "kind": "исследование",
+    "coverage": {
+      "P-13": "Индекс эффективного числа партий для сравнения концентрации голосов и мест."
+    }
   }
 ]
