@@ -74,3 +74,10 @@ const readingTable=get('reading').children.find(e=>e.className==='reading-table'
 assert.equal(readingTable.tag,'table');
 assert.equal(readingTable.children.length,5);
 assert.equal(readingTable.children[0].children[0].attrs.scope,'col');
+location.hash='#week-12';handlers.hashchange();
+assert.equal(get('route').hidden,false);
+const assessment=get('weeks').children.find(e=>e.id==='week-12');
+assert(links(assessment).includes('#O-03'));
+assert(links(assessment).includes('#R-03'));
+assert(assessment.children.find(e=>e.className==='reading-content').children.some(e=>e.className==='reading-table'));
+console.log('Week 12: deep link, revision links and assessment rubric passed');

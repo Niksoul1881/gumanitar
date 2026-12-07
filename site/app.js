@@ -32,8 +32,8 @@ function render(){
   $('topics').append(card);
  }
 }
-function renderReading(markdown){
- const out=$('reading'); out.replaceChildren();
+function renderReading(markdown, out=$('reading')){
+ out.replaceChildren();
  let quote=null, list=null, table=null;
  for(const raw of markdown.trim().split('\n')){
   const line=raw.trim();
@@ -85,6 +85,7 @@ function renderReading(markdown){
  }
 }
 function chapter(){
+ if(location.hash==='#week-12'){mode('route');$('week-12').scrollIntoView();return;}
  const r=d.records.find(r=>r.id===location.hash.slice(1));
  if(!r){if(currentMode==='chapter')mode(returnMode);return;}
  if(currentMode!=='chapter')returnMode=currentMode;
@@ -108,7 +109,15 @@ for(const [id,title] of [['','Все области'],...Object.entries(d.areas)
  b.onclick=()=>{area=id;for(const x of $('areas').children)x.setAttribute('aria-pressed',String(x===b));render();};$('areas').append(b);
 }
 for(const w of d.weeks){
- const card=el('article',''); card.append(el('h3','Неделя '+w.week),linkedText(w.main),linkedText('Параллельно: '+w.parallel),el('p',w.practice));$('weeks').append(card);
+ const card=el('article',''); card.append(el('h3','Неделя '+w.week),linkedText(w.main),linkedText('Параллельно: '+w.parallel),el('p',w.practice));
+ if(w.week===12){
+  card.id='week-12';
+  const link=el('a','Ссылка на контрольную');link.href='#week-12';card.append(link);
+  const assessment=el('div','');assessment.className='reading-content';
+  renderReading(d.assessment,assessment);
+  card.append(assessment);
+ }
+ $('weeks').append(card);
 }
 for(const source of d.sources){
  const row=el('article','');

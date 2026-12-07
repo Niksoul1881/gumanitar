@@ -60,7 +60,8 @@ for chapter, content in chapters.items():
     for url in re.findall(r"\]\((https://[^)]+)\)", content):
         if (chapter, url) not in covered:
             raise ValueError(f"Missing coverage note: {chapter} -> {url}")
-data = {"areas": areas, "chapters": chapters, "records": list(records.values()), "weeks": weeks, "cards": cards, "sources": sources}
+assessment = (vault / "06_Практика/Неделя-12.md").read_text(encoding="utf-8")
+data = {"assessment": assessment, "areas": areas, "chapters": chapters, "records": list(records.values()), "weeks": weeks, "cards": cards, "sources": sources}
 (root/"site/catalogue.js").write_text("window.CATALOGUE = " + json.dumps(data, ensure_ascii=False) + ";\n", encoding="utf-8")
 print(f"{len(records)} topics, {len(areas)} areas, {len(weeks)} weeks, {len(chapters)} drafts")
 for issue in issues:
