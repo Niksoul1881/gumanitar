@@ -436,5 +436,23 @@
   "coverage": {
     "E-07": "Выдача кредитов и создание депозитов, погашение, межбанковские расчёты и ограничения."
   }
-}
+},
+  {
+    "id": "YALE-WESTPHALIA",
+    "title": "Treaty of Westphalia",
+    "kind": "первичный договор, перевод",
+    "url": "https://avalon.law.yale.edu/17th_century/westphal.asp",
+    "coverage": {
+      "G-01": "Право имперских сословий заключать союзы и пределы этого права."
+    }
+  },
+  {
+    "id": "OSIANDER-WESTPHALIAN-MYTH",
+    "title": "Sovereignty, International Relations, and the Westphalian Myth",
+    "kind": "исследовательская статья",
+    "url": "https://www.cambridge.org/core/journals/international-organization/article/abs/sovereignty-international-relations-and-the-westphalian-myth/33B6B7773432BE494F31518952ABE881",
+    "coverage": {
+      "G-01": "Критика тезиса о едином вестфальском моменте рождения суверенной системы."
+    }
+  }
 ]
