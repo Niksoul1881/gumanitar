@@ -261,5 +261,23 @@
   "coverage": {
     "F-02": "Абдукция как вывод к лучшему объяснению и отличие объяснительной поддержки от гарантии."
   }
-}
+},
+  {
+    "id": "OPENSTAX-NEOLITHIC",
+    "title": "The Neolithic Revolution",
+    "kind": "учебник",
+    "url": "https://openstax.org/books/world-history-volume-1/pages/2-3-the-neolithic-revolution",
+    "coverage": {
+      "H-04": "Разные траектории земледелия, оседлости и смешанных источников пищи."
+    }
+  },
+  {
+    "id": "OPENSTAX-EARLY-CIVILIZATIONS",
+    "title": "Early Civilizations",
+    "kind": "учебник и карта",
+    "url": "https://openstax.org/books/world-history-volume-1/pages/3-1-early-civilizations",
+    "coverage": {
+      "H-04": "Карта ранних поселений и механизмы перехода от земледелия к более крупным обществам."
+    }
+  }
 ]
