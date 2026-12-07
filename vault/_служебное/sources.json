@@ -1485,5 +1485,23 @@
     "coverage": {
       "G-06": "Риски для гражданских услуг и применимость гуманитарного права."
     }
+  },
+  {
+    "id": "US-HISTORIAN-CUBAN-CRISIS",
+    "title": "Office of the Historian. The Cuban Missile Crisis",
+    "url": "https://history.state.gov/milestones/1961-1968/cuban-missile-crisis",
+    "kind": "исторический и методический источник",
+    "coverage": {
+      "G-07": "Хронология Карибского кризиса и дипломатического урегулирования."
+    }
+  },
+  {
+    "id": "ICRC-NUCLEAR-HUMANITARIAN",
+    "title": "ICRC. Humanitarian impacts and risks of use of nuclear weapons",
+    "url": "https://www.icrc.org/en/document/humanitarian-impacts-and-risks-use-nuclear-weapons",
+    "kind": "исторический и методический источник",
+    "coverage": {
+      "G-07": "Гуманитарные последствия для людей, среды и инфраструктуры."
+    }
   }
 ]
