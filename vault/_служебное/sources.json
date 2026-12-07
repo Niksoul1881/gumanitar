@@ -324,5 +324,23 @@
   "coverage": {
     "E-03": "Сдвиги кривых, совместные изменения и сравнение исходного и нового равновесия."
   }
-}
+},
+  {
+    "id": "NIST-MEASURES-LOCATION",
+    "title": "Measures of Location",
+    "kind": "статистический справочник",
+    "url": "https://itl.nist.gov/div898/handbook/eda/section3/eda351.htm",
+    "coverage": {
+      "M-03": "Среднее, медиана и чувствительность к крайним значениям."
+    }
+  },
+  {
+    "id": "WDI-LIFE-EXPECTANCY",
+    "title": "Life expectancy at birth, total (years)",
+    "kind": "набор данных",
+    "url": "https://data.worldbank.org/indicator/SP.DYN.LE00.IN",
+    "coverage": {
+      "M-03": "Учебная выгрузка реальных годовых значений и определение показателя."
+    }
+  }
 ]
