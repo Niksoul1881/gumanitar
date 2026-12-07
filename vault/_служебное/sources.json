@@ -1703,5 +1703,32 @@
     "coverage": {
       "G-18": "Появление, распространение и интернализация норм."
     }
+  },
+  {
+    "id": "COX-WORLD-ORDERS",
+    "title": "Robert W. Cox. Social Forces, States and World Orders",
+    "url": "https://doi.org/10.1177/03058298810100020501",
+    "kind": "исследование",
+    "coverage": {
+      "G-19": "Различение теории решения проблем и критического анализа исторического порядка."
+    }
+  },
+  {
+    "id": "CARDOso-FALETTO",
+    "title": "Cardoso and Faletto. Dependency and Development in Latin America",
+    "url": "https://www.ucpress.edu/books/dependency-and-development-in-latin-america",
+    "kind": "исследование",
+    "coverage": {
+      "G-19": "Связь внешней зависимости и внутренних политических коалиций."
+    }
+  },
+  {
+    "id": "WALLERSTEIN-WORLD-SYSTEMS",
+    "title": "Immanuel Wallerstein. World-Systems Analysis",
+    "url": "https://www.dukeupress.edu/world-systems-analysis",
+    "kind": "исследование",
+    "coverage": {
+      "G-19": "Мир-экономика как единица анализа и неравномерное разделение труда."
+    }
   }
 ]
