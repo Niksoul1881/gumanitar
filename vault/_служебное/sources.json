@@ -1613,5 +1613,23 @@
     "coverage": {
       "G-13": "Гуманитарное исключение к замораживанию активов в санкционных режимах ООН."
     }
+  },
+  {
+    "id": "EIA-LNG",
+    "title": "EIA. Liquefied natural gas",
+    "url": "https://www.eia.gov/energyexplained/natural-gas/liquefied-natural-gas.php",
+    "kind": "официальный источник",
+    "coverage": {
+      "G-14": "Физические звенья поставки СПГ и регазификация."
+    }
+  },
+  {
+    "id": "IEA-EU-GAS-2023",
+    "title": "IEA. How to Avoid Gas Shortages in the European Union in 2023",
+    "url": "https://www.iea.org/reports/how-to-avoid-gas-shortages-in-the-european-union-in-2023/executive-summary",
+    "kind": "официальный источник",
+    "coverage": {
+      "G-14": "Спрос, запасы и импорт СПГ в исторической оценке конца 2022 года."
+    }
   }
 ]
