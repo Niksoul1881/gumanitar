@@ -1004,5 +1004,41 @@
     "coverage": {
       "P-05": "Основные функции конституции и её отличие от обычного закона."
     }
+  },
+  {
+    "id": "UK-MAGNA-CARTA",
+    "title": "Парламент Великобритании. Magna Carta",
+    "url": "https://www.parliament.uk/magnacarta/",
+    "kind": "официальный источник",
+    "coverage": {
+      "P-06": "Исторический контекст хартии 1215 года и ограниченный круг её первоначальных целей."
+    }
+  },
+  {
+    "id": "FR-DDHC",
+    "title": "Елисейский дворец. Декларация прав человека и гражданина",
+    "url": "https://www.elysee.fr/en/french-presidency/the-declaration-of-the-rights-of-man-and-of-the-citizen",
+    "kind": "официальный источник",
+    "coverage": {
+      "P-06": "Текст и контекст декларации 1789 года."
+    }
+  },
+  {
+    "id": "UN-UDHR",
+    "title": "ООН. Всеобщая декларация прав человека",
+    "url": "https://www.un.org/about-us/universal-declaration-of-human-rights",
+    "kind": "официальный источник",
+    "coverage": {
+      "P-06": "Орган принятия, дата и содержание декларации 1948 года."
+    }
+  },
+  {
+    "id": "OHCHR-TREATY-BODIES",
+    "title": "УВКПЧ. Система договорных органов ООН",
+    "url": "https://www.ohchr.org/sites/default/files/Documents/Publications/FactSheet30Rev1.pdf",
+    "kind": "официальный источник",
+    "coverage": {
+      "P-06": "Международные пакты, даты и роль договорных органов."
+    }
   }
 ]
