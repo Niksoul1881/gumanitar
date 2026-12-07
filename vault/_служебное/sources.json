@@ -1404,5 +1404,23 @@
     "coverage": {
       "G-03": "Полярность, балансирование и примыкание."
     }
+  },
+  {
+    "id": "MACKINDER-PIVOT",
+    "title": "Halford Mackinder. The Geographical Pivot of History",
+    "url": "https://disp.web.uniroma1.it/sites/default/files/Mackinder_Geographical%2BPivot%2Bof%2BHistory.pdf",
+    "kind": "исследование",
+    "coverage": {
+      "G-04": "Географическая ось и значение сухопутной связанности."
+    }
+  },
+  {
+    "id": "GEOPOLITICS-INTELLECTUAL-HISTORY",
+    "title": "A brief intellectual history of geopolitical thought",
+    "url": "https://www.tandfonline.com/doi/full/10.1080/23340460.2018.1535256",
+    "kind": "исследование",
+    "coverage": {
+      "G-04": "Историческое сравнение Мэхэна, Маккиндера и Спайкмена."
+    }
   }
 ]
