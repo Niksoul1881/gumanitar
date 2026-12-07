@@ -464,5 +464,23 @@
   "coverage": {
     "G-02": "Понятия международной анархии и дилеммы безопасности, связь с условиями сотрудничества."
   }
-}
+},
+  {
+    "id": "OPENSTAX-EXTERNALITIES",
+    "title": "Environmental Protection and Negative Externalities",
+    "kind": "учебник",
+    "url": "https://openstax.org/books/principles-economics-3e/pages/12-key-concepts-and-summary",
+    "coverage": {
+      "E-02": "Различие между частными и общественными издержками, инструменты учёта ущерба."
+    }
+  },
+  {
+    "id": "OPENSTAX-PUBLIC-GOODS",
+    "title": "Public Goods",
+    "kind": "учебник",
+    "url": "https://openstax.org/books/principles-economics-3e/pages/13-3-public-goods",
+    "coverage": {
+      "E-02": "Неисключаемость, несоперничество и проблема безбилетника."
+    }
+  }
 ]
