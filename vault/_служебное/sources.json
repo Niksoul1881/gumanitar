@@ -1067,5 +1067,23 @@
     "coverage": {
       "P-08": "Сравнение моделей, способов запуска проверки и роли специализированных судов."
     }
+  },
+  {
+    "id": "OUP-PUBLIC-PRIVATE",
+    "title": "Oxford Academic. Rethinking the boundaries between public law and private law",
+    "url": "https://academic.oup.com/icon/article/11/1/125/776211",
+    "kind": "учебный источник",
+    "coverage": {
+      "P-09": "Различение частного и публичного права и пересечения между ними."
+    }
+  },
+  {
+    "id": "OPENSTAX-CRIMINAL-CIVIL",
+    "title": "OpenStax. Criminal versus Civil Laws",
+    "url": "https://openstax.org/books/introduction-political-science/pages/11-4-criminal-versus-civil-laws",
+    "kind": "учебный источник",
+    "coverage": {
+      "P-09": "Различие целей и процедур уголовного и гражданского разбирательства."
+    }
   }
 ]
