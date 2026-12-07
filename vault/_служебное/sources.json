@@ -1503,5 +1503,32 @@
     "coverage": {
       "G-07": "Гуманитарные последствия для людей, среды и инфраструктуры."
     }
+  },
+  {
+    "id": "NATO-NORTH-ATLANTIC-TREATY",
+    "title": "The North Atlantic Treaty",
+    "url": "https://www.nato.int/en/about-us/official-texts-and-resources/official-texts/1949/04/04/the-north-atlantic-treaty?selectedLocale=ie",
+    "kind": "договор или исследование",
+    "coverage": {
+      "G-08": "Обязанность оказать помощь и территориальный охват статей 5 и 6."
+    }
+  },
+  {
+    "id": "SNYDER-ALLIANCE-DILEMMA",
+    "title": "Glenn Snyder. The Security Dilemma in Alliance Politics",
+    "url": "https://www.cambridge.org/core/journals/world-politics/article/abs/security-dilemma-inalliance-politics/681B1AF11D96E61995028026205CE783",
+    "kind": "договор или исследование",
+    "coverage": {
+      "G-08": "Риски оставления и втягивания."
+    }
+  },
+  {
+    "id": "US-HISTORIAN-WARSAW",
+    "title": "Office of the Historian. The Warsaw Treaty Organization",
+    "url": "https://history.state.gov/milestones/1953-1960/warsaw-treaty",
+    "kind": "договор или исследование",
+    "coverage": {
+      "G-08": "Возникновение и прекращение Организации Варшавского договора."
+    }
   }
 ]
