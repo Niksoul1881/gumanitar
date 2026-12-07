@@ -342,5 +342,23 @@
     "coverage": {
       "M-03": "Учебная выгрузка реальных годовых значений и определение показателя."
     }
+  },
+  {
+    "id": "OPENSTAX-WHAT-SOCIOLOGY",
+    "title": "What Is Sociology?",
+    "kind": "учебник",
+    "url": "https://openstax.org/books/introduction-sociology-3e/pages/1-1-what-is-sociology",
+    "coverage": {
+      "S-01": "Социологическое воображение и переход между уровнями анализа."
+    }
+  },
+  {
+    "id": "OPENSTAX-SOCIOLOGY-METHODS",
+    "title": "Research Methods",
+    "kind": "учебник",
+    "url": "https://openstax.org/books/introduction-sociology-3e/pages/2-2-research-methods",
+    "coverage": {
+      "S-01": "Выбор опроса, наблюдения и других методов по исследовательскому вопросу."
+    }
   }
 ]
