@@ -126,5 +126,23 @@
   "coverage": {
     "O-11": "Различие между описательным признанием и нормативным оправданием политической власти."
   }
-}
+},
+  {
+    "id": "OPENSTAX-WORLD-1",
+    "title": "World History, Volume 1: to 1500",
+    "kind": "учебник, указатель",
+    "url": "https://openstax.org/books/world-history-volume-1/pages/index",
+    "coverage": {
+      "O-06": "Указатель разделов о земледелии, ранних государствах, исламе, торговых сетях и монгольских завоеваниях."
+    }
+  },
+  {
+    "id": "OPENSTAX-WORLD-2",
+    "title": "World History, Volume 2: from 1400",
+    "kind": "учебник, указатель",
+    "url": "https://openstax.org/books/world-history-volume-2/pages/index",
+    "coverage": {
+      "O-06": "Указатель разделов об Атлантике, революциях, индустриализации, империях, войнах и деколонизации."
+    }
+  }
 ]
