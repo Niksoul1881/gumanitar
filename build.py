@@ -1,4 +1,5 @@
 from pathlib import Path
+import csv
 import json
 import re
 
@@ -48,3 +49,8 @@ data = {"areas": areas, "chapters": chapters, "records": list(records.values()),
 print(f"{len(records)} topics, {len(areas)} areas, {len(weeks)} weeks, {len(chapters)} drafts")
 for issue in issues:
     print("Unresolved prerequisite:", issue)
+
+with (root / "site/review.tsv").open("w", encoding="utf-8", newline="") as stream:
+    writer = csv.writer(stream, delimiter="\t", lineterminator="\n")
+    for card in sorted(cards, key=lambda x: (x["chapter"], x["question"])):
+        writer.writerow((card["question"], card["answer"], card["chapter"]))
