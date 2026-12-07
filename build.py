@@ -25,11 +25,25 @@ for line in plan.splitlines():
 issues = [f"{i} → {dep}" for i, row in records.items() for dep in row["needs"] if dep not in records]
 assert len(weeks) == 12 and len(areas) == 14 and len(records) == 324
 chapters = {}
+cards = []
+assets = root / "site/assets"
+assets.mkdir(exist_ok=True)
 for path in (vault / "01_Области").rglob("*.md"):
     if path.stem not in records:
         raise ValueError(f"Unknown chapter: {path.name}")
-    chapters[path.stem] = path.read_text(encoding="utf-8")
-data = {"areas": areas, "chapters": chapters, "records": list(records.values()), "weeks": weeks}
+    text = path.read_text(encoding="utf-8")
+    if text.startswith("---\n"):
+        text = text.split("\n---\n", 1)[1]
+    chapters[path.stem] = text
+    match = re.search(r"^## Вопросы для повторения\n(.*?)(?=^## |\Z)", text, re.M | re.S)
+    if match:
+        for line in match[1].strip().splitlines():
+            if line.startswith("- ") and " :: " in line:
+                question, answer = line[2:].split(" :: ", 1)
+                cards.append({"chapter": path.stem, "question": question, "answer": answer})
+    for name in re.findall(r"!\[[^\]]+\]\(([A-Z]-\d+\.svg)\)", text):
+        (assets / name).write_bytes((path.parent / name).read_bytes())
+data = {"areas": areas, "chapters": chapters, "records": list(records.values()), "weeks": weeks, "cards": cards}
 (root/"site/catalogue.js").write_text("window.CATALOGUE = " + json.dumps(data, ensure_ascii=False) + ";\n", encoding="utf-8")
 print(f"{len(records)} topics, {len(areas)} areas, {len(weeks)} weeks, {len(chapters)} drafts")
 for issue in issues:
