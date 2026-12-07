@@ -4,3 +4,5 @@
 .topic-link{font-weight:650;color:var(--ink)}.topic-link.planned{font-weight:400;text-decoration-style:dashed;color:#5d5c51}#weeks article p{margin:.65em 0}
 
 .review-actions{display:flex;flex-wrap:wrap;gap:8px;margin:.7rem 0}
+
+#reading .reading-table{overflow-x:auto;margin:1rem 0}#reading table{border-collapse:collapse;min-width:32rem}#reading :is(th,td){text-align:left;vertical-align:top;padding:.45rem .65rem;border:1px solid var(--line)}#reading th{background:#e5e9d8}
