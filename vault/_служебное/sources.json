@@ -608,5 +608,23 @@
   "coverage": {
     "E-13": "Определения рабочей силы, безработных и уровня безработицы."
   }
-}
+},
+  {
+    "id": "NOBEL-GROWTH-2018",
+    "title": "Integrating Nature and Knowledge into Economics",
+    "kind": "обзор научных вкладов",
+    "url": "https://www.nobelprize.org/uploads/2018/10/popular-economicsciencesprize2018.pdf",
+    "coverage": {
+      "E-14": "Убывающая отдача накопления и различие между моделями Солоу и Ромера."
+    }
+  },
+  {
+    "id": "ROMER-ENDOGENOUS-TECHNOLOGY",
+    "title": "Endogenous Technological Change",
+    "kind": "первичная исследовательская работа",
+    "url": "https://www.nber.org/papers/w3210",
+    "coverage": {
+      "E-14": "Инвестиции в создание знаний, несоперничество и частичная исключаемость идей."
+    }
+  }
 ]
