@@ -644,5 +644,14 @@
     "coverage": {
       "E-15": "Роль денег, правила денежной политики и ограничения денежных агрегатов."
     }
+  },
+{
+  "id": "OPENSTAX-TAX-INCIDENCE",
+  "title": "Elasticity and Pricing",
+  "kind": "учебник",
+  "url": "https://openstax.org/books/principles-economics-3e/pages/5-3-elasticity-and-pricing",
+  "coverage": {
+    "E-16": "Налоговый клин и распределение бремени в зависимости от эластичности."
   }
+}
 ]
