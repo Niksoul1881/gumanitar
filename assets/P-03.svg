@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="344" viewBox="0 0 760 344" role="img" aria-labelledby="t d">
+<title id="t">Как государственное решение становится результатом</title><desc id="d">Правило, учёт, ресурсы и исполнение. Проверка результата возвращает сведения об ошибках.</desc>
+<rect width="760" height="344" rx="18" fill="#f3f0e8"/>
+<g fill="#223f36" font-family="system-ui,sans-serif" text-anchor="middle" font-size="24">
+<text x="380" y="46" font-weight="700">Где может оборваться исполнение</text>
+<g fill="#dbe9df"><rect x="30" y="82" width="150" height="86" rx="13"/><rect x="213" y="82" width="150" height="86" rx="13"/><rect x="396" y="82" width="150" height="86" rx="13"/><rect x="579" y="82" width="150" height="86" rx="13"/></g>
+<text x="105" y="119">Правило</text><text x="288" y="119">Учёт</text><text x="471" y="119">Ресурсы</text><text x="654" y="119">Исполнение</text>
+<g font-size="15"><text x="105" y="146">Кому положено?</text><text x="288" y="146">Кто в реестре?</text><text x="471" y="146">Есть ли деньги?</text><text x="654" y="146">Кому выплатили?</text></g>
+<text x="380" y="250" font-weight="700">Проверка результата</text><text x="380" y="279" font-size="19">Жалобы и аудит показывают, где исправлять процесс</text></g>
+<g fill="none" stroke="#58776b" stroke-width="3"><path d="M183 125h25m-7-6 7 6-7 6m165-6h25m-7-6 7 6-7 6m165-6h25m-7-6 7 6-7 6M654 174v37H288v-37m-6 8 6-8 6 8"/></g>
+</svg>
