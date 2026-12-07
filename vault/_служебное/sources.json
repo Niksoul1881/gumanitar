@@ -144,5 +144,23 @@
     "coverage": {
       "O-06": "Указатель разделов об Атлантике, революциях, индустриализации, империях, войнах и деколонизации."
     }
+  },
+  {
+    "id": "BOE-WHAT-MONEY",
+    "title": "What is money?",
+    "kind": "справочное разъяснение",
+    "url": "https://www.bankofengland.co.uk/explainers/what-is-money",
+    "coverage": {
+      "O-09": "Три функции денег и формы их хранения в современной экономике."
+    }
+  },
+  {
+    "id": "ECB-WHAT-MONEY",
+    "title": "What is money?",
+    "kind": "справочное разъяснение",
+    "url": "https://www.ecb.europa.eu/ecb-and-you/explainers/tell-me-more/html/what_is_money.en.html",
+    "coverage": {
+      "O-09": "Современные формы денег, включая вклады в коммерческих банках."
+    }
   }
 ]
