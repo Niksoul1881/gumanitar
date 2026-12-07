@@ -563,5 +563,23 @@
     "coverage": {
       "E-09": "Отличие купона от доходности и обратная связь цены с рыночной доходностью."
     }
+  },
+  {
+    "id": "MINSKY-FINANCIAL-INSTABILITY",
+    "title": "The Financial Instability Hypothesis",
+    "kind": "первичная исследовательская работа",
+    "url": "https://www.levyinstitute.org/pubs/wp74.pdf",
+    "coverage": {
+      "E-10": "Режимы финансирования по покрытию выплат и возможный переход к хрупкости."
+    }
+  },
+  {
+    "id": "MEHRLING-KINDLEBERGER-MINSKY",
+    "title": "История модели Киндлбергера — Мински",
+    "kind": "исследовательский обзор",
+    "url": "https://www.bu.edu/gdp/files/2023/03/GEGI_WP_059_FIN.pdf",
+    "coverage": {
+      "E-10": "Роль кредита и исторический подход к маниям, паникам и кризисам."
+    }
   }
 ]
