@@ -518,5 +518,23 @@
     "coverage": {
       "E-05": "Взаимозависимость решений нескольких значимых фирм."
     }
+  },
+  {
+    "id": "TVERSKY-KAHNEMAN-FRAMING",
+    "title": "The Framing of Decisions and the Psychology of Choice",
+    "kind": "исследовательская статья",
+    "url": "https://web.stanford.edu/class/psych205/papers/Tversky-Kahneman-1981.pdf",
+    "coverage": {
+      "E-06": "Зависимость выбора от формулировки задачи при эквивалентных исходах."
+    }
+  },
+  {
+    "id": "MADRIAN-SHEA-DEFAULTS",
+    "title": "The Power of Suggestion",
+    "kind": "исследовательская работа",
+    "url": "https://www.nber.org/papers/w7682",
+    "coverage": {
+      "E-06": "Автоматическое зачисление, участие и сохранение настроек пенсионного плана."
+    }
   }
 ]
