@@ -1783,5 +1783,23 @@
     "coverage": {
       "D-01": "Нормализация значений для заливки территорий."
     }
+  },
+  {
+    "id": "USGS-WATERSHEDS",
+    "title": "USGS. Watersheds and Drainage Basins",
+    "url": "https://www.usgs.gov/water-science-school/science/watersheds-and-drainage-basins",
+    "kind": "учебный источник",
+    "coverage": {
+      "D-02": "Водосбор, водораздел и связь верхних и нижних участков."
+    }
+  },
+  {
+    "id": "NOAA-WEATHER-CLIMATE",
+    "title": "NOAA. What is the difference between climate and weather?",
+    "url": "https://www.noaa.gov/explainers/what-s-difference-between-climate-and-weather",
+    "kind": "учебный источник",
+    "coverage": {
+      "D-02": "Различение погоды и многолетних климатических закономерностей."
+    }
   }
 ]
