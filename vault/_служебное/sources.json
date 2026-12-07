@@ -626,5 +626,23 @@
     "coverage": {
       "E-14": "Инвестиции в создание знаний, несоперничество и частичная исключаемость идей."
     }
+  },
+  {
+    "id": "IMF-KEYNESIAN-ECONOMICS",
+    "title": "What Is Keynesian Economics?",
+    "kind": "методическое разъяснение",
+    "url": "https://www.elibrary.imf.org/view/journals/022/0051/003/article-A015-en.xml",
+    "coverage": {
+      "E-15": "Совокупный спрос, краткий период и отличие от монетаристской позиции."
+    }
+  },
+  {
+    "id": "IMF-MONETARISM",
+    "title": "What Is Monetarism?",
+    "kind": "методическое разъяснение",
+    "url": "https://www.elibrary.imf.org/view/journals/022/0051/001/article-A012-en.xml",
+    "coverage": {
+      "E-15": "Роль денег, правила денежной политики и ограничения денежных агрегатов."
+    }
   }
 ]
