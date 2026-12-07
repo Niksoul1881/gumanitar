@@ -590,5 +590,14 @@
   "coverage": {
     "E-11": "Конечный выпуск, номинальный и реальный ВВП и ограничения при оценке благополучия."
   }
+},
+{
+  "id": "IMF-INFLATION-BASICS",
+  "title": "Inflation: Prices on the Rise",
+  "kind": "методическое разъяснение",
+  "url": "https://www.imf.org/en/publications/fandd/issues/series/back-to-basics/inflation",
+  "coverage": {
+    "E-12": "Индекс потребительских цен, причины инфляции и покупательная способность."
+  }
 }
 ]
