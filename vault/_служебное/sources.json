@@ -1112,5 +1112,23 @@
     "coverage": {
       "P-10": "Исламская традиция и формы её сосуществования с другими системами."
     }
+  },
+  {
+    "id": "OWID-VDEM-EDI",
+    "title": "V-Dem / Our World in Data. Electoral Democracy Index",
+    "url": "https://ourworldindata.org/grapher/electoral-democracy-index",
+    "kind": "данные и методика",
+    "coverage": {
+      "P-11": "Числовой ряд Испании и Португалии для графика."
+    }
+  },
+  {
+    "id": "OWID-VDEM-METHOD",
+    "title": "Our World in Data. How do researchers measure democracy?",
+    "url": "https://ourworldindata.org/vdem-electoral-democracy-data",
+    "kind": "данные и методика",
+    "coverage": {
+      "P-11": "Состав электорального индекса и способ измерения."
+    }
   }
 ]
