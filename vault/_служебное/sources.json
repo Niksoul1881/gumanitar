@@ -315,5 +315,14 @@
   "coverage": {
     "E-01": "Ограниченность ресурсов, альтернативные издержки и различие между невозвратными и будущими расходами."
   }
+},
+{
+  "id": "OPENSTAX-MARKET-SHIFTS",
+  "title": "Changes in Equilibrium Price and Quantity: The Four-Step Process",
+  "kind": "учебник",
+  "url": "https://openstax.org/books/principles-economics-3e/pages/3-3-changes-in-equilibrium-price-and-quantity-the-four-step-process",
+  "coverage": {
+    "E-03": "Сдвиги кривых, совместные изменения и сравнение исходного и нового равновесия."
+  }
 }
 ]
