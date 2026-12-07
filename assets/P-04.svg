@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="390" viewBox="0 0 700 390" role="img" aria-labelledby="t d">
+<title id="t">Политические границы и идентичность</title><desc id="d">Две вымышленные страны. Пунктир обозначает сообщество по обе стороны государственной границы.</desc>
+<rect width="700" height="390" rx="18" fill="#f3f0e8"/>
+<path d="M56 97 164 68 257 104 344 84 363 145 336 210 362 271 275 311 189 276 82 293 60 214Z" fill="#bed8e8" stroke="#283e49" stroke-width="3"/>
+<path d="M344 84 455 65 579 93 648 158 624 250 539 291 461 278 362 271 336 210 363 145Z" fill="#c6dfbd" stroke="#283e49" stroke-width="3"/>
+<path d="M249 170Q324 147 430 177Q480 199 446 235Q401 267 322 254Q234 246 220 213Q208 188 249 170Z" fill="#f2d89e" fill-opacity=".72" stroke="#734016" stroke-width="4" stroke-dasharray="9 6"/>
+<path d="M363 145 336 210 362 271" fill="none" stroke="#283e49" stroke-width="3"/>
+<g fill="#243b3d" text-anchor="middle" font-family="system-ui,sans-serif"><text x="350" y="40" font-weight="700" font-size="25">Две вымышленные страны</text><text x="175" y="135" font-size="22">Страна А</text><text x="516" y="133" font-size="22">Страна Б</text><text x="350" y="353" font-size="18">Пунктир — сообщество по обе стороны границы</text></g></svg>
