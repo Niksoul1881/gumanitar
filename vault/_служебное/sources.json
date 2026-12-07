@@ -959,5 +959,23 @@
     "coverage": {
       "E-31": "Ожидания и пределы денежной политики."
     }
+  },
+  {
+    "id": "TILLY-STATE-MAKING",
+    "title": "Чарльз Тилли. War Making and State Making as Organized Crime",
+    "kind": "исследование",
+    "url": "https://www.bmartin.cc/pubs/19sd/refs/Tilly1985.pdf",
+    "coverage": {
+      "P-03": "Мобилизация ресурсов и ограничения применимости европейского опыта."
+    }
+  },
+  {
+    "id": "BESLEY-PERSSON-CAPACITY",
+    "title": "Тимоти Бесли и Торстен Перссон. The Origins of State Capacity",
+    "kind": "исследование",
+    "url": "https://www.nber.org/papers/w13028",
+    "coverage": {
+      "P-03": "Правовая и фискальная способность как результат инвестиций."
+    }
   }
 ]
