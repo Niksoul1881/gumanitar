@@ -1595,5 +1595,23 @@
     "coverage": {
       "G-12": "Риск перебоя, значимость товара и ограниченная заменяемость."
     }
+  },
+  {
+    "id": "GSDB-FELBERMAYR",
+    "title": "Felbermayr et al. The Global Sanctions Data Base",
+    "url": "https://yotoyotov.com/files/GSDB_FKSYY_v13.pdf",
+    "kind": "исследование или документ",
+    "coverage": {
+      "G-13": "Различение типов, целей и степени успеха санкций."
+    }
+  },
+  {
+    "id": "UNSC-2664",
+    "title": "UN Security Council Resolution 2664 (2022)",
+    "url": "https://digitallibrary.un.org/record/3997259?ln=en",
+    "kind": "исследование или документ",
+    "coverage": {
+      "G-13": "Гуманитарное исключение к замораживанию активов в санкционных режимах ООН."
+    }
   }
 ]
