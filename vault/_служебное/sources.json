@@ -1386,5 +1386,23 @@
     "coverage": {
       "P-25": "Ответ авторов на замечания к данным и спецификациям."
     }
+  },
+  {
+    "id": "WALT-ORIGINS-ALLIANCES",
+    "title": "Stephen Walt. The Origins of Alliances",
+    "url": "https://web.stanford.edu/class/ips198/docs/Walt.pdf",
+    "kind": "учебный источник",
+    "coverage": {
+      "G-03": "Различение баланса возможностей и оценки угрозы."
+    }
+  },
+  {
+    "id": "SAGE-IR-POLARITY",
+    "title": "SAGE. How to Think about International Relations",
+    "url": "https://cmn-cdn-001.sagepub.com/books/titles/259272/att_sb1_108720.pdf",
+    "kind": "учебный источник",
+    "coverage": {
+      "G-03": "Полярность, балансирование и примыкание."
+    }
   }
 ]
