@@ -1,0 +1,66 @@
+[
+  {
+    "id": "SEP-ARG",
+    "title": "Argument and Argumentation",
+    "kind": "справочная статья",
+    "url": "https://plato.stanford.edu/entries/argument/",
+    "coverage": {
+      "O-04": "Посылки, вывод и сила поддержки в аргументе."
+    }
+  },
+  {
+    "id": "SEP-XPHI",
+    "title": "Experimental Philosophy",
+    "kind": "справочная статья",
+    "url": "https://plato.stanford.edu/entries/experimental-philosophy/",
+    "coverage": {
+      "F-01": "Эмпирические методы могут проверять предположения, возникающие в философии."
+    }
+  },
+  {
+    "id": "LOC-WRIGHT",
+    "title": "Телеграмма Орвилла Райта и архивная аннотация",
+    "kind": "первичный документ и каталог",
+    "url": "https://www.loc.gov/item/mcc.061/",
+    "coverage": {
+      "H-01": "Документ и объяснение расхождения в длительности полёта по версии каталога."
+    }
+  },
+  {
+    "id": "LOC-TRANSCRIPT",
+    "title": "Транскрипция телеграммы",
+    "kind": "публикация первичного документа",
+    "url": "https://www.loc.gov/static/classroom-materials/inventive-wright-brothers/documents/telegram.pdf",
+    "coverage": {
+      "H-01": "Позволяет сверить, какое число было в полученном сообщении."
+    }
+  },
+  {
+    "id": "LOC-GUIDES",
+    "title": "Руководства по анализу первоисточников",
+    "kind": "методическое руководство",
+    "url": "https://www.loc.gov/programs/teachers/getting-started-with-primary-sources/guides/",
+    "coverage": {
+      "H-01": "Методика отделения наблюдения от вывода.",
+      "O-05": "Основа для различения наблюдения и интерпретации. Числа возвратов — вымышленные."
+    }
+  },
+  {
+    "id": "WHATIF",
+    "title": "Causal Inference: What If — Hernán и Robins",
+    "kind": "учебник · используется глава 1",
+    "url": "https://miguelhernan.org/whatifbook",
+    "coverage": {
+      "O-13": "Контрфактическое сравнение. Кейс библиотеки придумали для главы."
+    }
+  },
+  {
+    "id": "PURDUE-TOULMIN",
+    "title": "Toulmin Argument — Purdue OWL",
+    "kind": "методическое руководство",
+    "url": "https://owl.purdue.edu/owl/general_writing/academic_writing/historical_perspectives_on_argumentation/toulmin_argument.html",
+    "coverage": {
+      "R-01": "Связка между основаниями и тезисом. Пример доставки вымышленный."
+    }
+  }
+]

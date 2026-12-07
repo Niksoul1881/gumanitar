@@ -44,7 +44,23 @@ for path in (vault / "01_Области").rglob("*.md"):
                 cards.append({"chapter": path.stem, "question": question, "answer": answer})
     for name in re.findall(r"!\[[^\]]+\]\(([A-Z]-\d+\.svg)\)", text):
         (assets / name).write_bytes((path.parent / name).read_bytes())
-data = {"areas": areas, "chapters": chapters, "records": list(records.values()), "weeks": weeks, "cards": cards}
+sources = json.loads((vault / "_служебное/sources.json").read_text(encoding="utf-8"))
+registered = set()
+covered = set()
+for source in sources:
+    url = source["url"]
+    if not url.startswith("https://") or url in registered:
+        raise ValueError(f"Invalid or duplicate source URL: {url}")
+    registered.add(url)
+    for chapter, note in source["coverage"].items():
+        if chapter not in chapters or f"]({url})" not in chapters[chapter] or not note.strip():
+            raise ValueError(f"Unverified coverage link: {source['id']} -> {chapter}")
+        covered.add((chapter, url))
+for chapter, content in chapters.items():
+    for url in re.findall(r"\]\((https://[^)]+)\)", content):
+        if (chapter, url) not in covered:
+            raise ValueError(f"Missing coverage note: {chapter} -> {url}")
+data = {"areas": areas, "chapters": chapters, "records": list(records.values()), "weeks": weeks, "cards": cards, "sources": sources}
 (root/"site/catalogue.js").write_text("window.CATALOGUE = " + json.dumps(data, ensure_ascii=False) + ";\n", encoding="utf-8")
 print(f"{len(records)} topics, {len(areas)} areas, {len(weeks)} weeks, {len(chapters)} drafts")
 for issue in issues:

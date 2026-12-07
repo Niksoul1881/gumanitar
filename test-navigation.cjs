@@ -11,7 +11,7 @@ class Element {
 }
 const els=new Map();
 const get=id=>{if(!els.has(id))els.set(id,new Element('div'));return els.get(id)};
-const buttons=['catalogue','route','practice'].map(mode=>Object.assign(new Element('button'),{dataset:{mode}}));
+const buttons=['catalogue','route','practice','sources'].map(mode=>Object.assign(new Element('button'),{dataset:{mode}}));
 const location={hash:'',pathname:'/gumanitar/'};
 const handlers={};
 let now=1000000;
@@ -53,3 +53,11 @@ buttons[2].onclick();
 assert.equal(get('cards').children.length,count);
 assert.equal(fs.readFileSync('site/review.tsv','utf8').trim().split('\n').length,36);
 console.log('Review: remembered, ten-minute retry, persisted schedule and TSV passed');
+buttons[3].onclick();
+assert.equal(get('sources').hidden,false);
+assert.equal(get('source-list').children.length,7);
+assert(links(get('source-list')).includes('#H-01'));
+assert(links(get('source-list')).includes('https://www.loc.gov/item/mcc.061/'));
+location.hash='#H-01';handlers.hashchange();get('back').onclick();
+assert.equal(get('sources').hidden,false);
+console.log('Sources: external reference, chapter and return passed');
