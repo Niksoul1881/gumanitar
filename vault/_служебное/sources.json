@@ -581,5 +581,14 @@
     "coverage": {
       "E-10": "Роль кредита и исторический подход к маниям, паникам и кризисам."
     }
+  },
+{
+  "id": "IMF-GDP-BASICS",
+  "title": "Gross Domestic Product: An Economy’s All",
+  "kind": "методическое разъяснение",
+  "url": "https://www.imf.org/en/Publications/fandd/issues/Series/Back-to-Basics/gross-domestic-product-gdp",
+  "coverage": {
+    "E-11": "Конечный выпуск, номинальный и реальный ВВП и ограничения при оценке благополучия."
   }
+}
 ]
