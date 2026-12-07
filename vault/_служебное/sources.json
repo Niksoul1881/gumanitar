@@ -975,7 +975,8 @@
     "kind": "исследование",
     "url": "https://www.nber.org/papers/w13028",
     "coverage": {
-      "P-03": "Правовая и фискальная способность как результат инвестиций."
+      "P-03": "Правовая и фискальная способность как результат инвестиций.",
+      "P-24": "Различение правовой и фискальной способности."
     }
   },
   {
@@ -1348,6 +1349,15 @@
     "kind": "документ или отчёт",
     "coverage": {
       "P-23": "Классификация Regimes of the World за 2025 год."
+    }
+  },
+  {
+    "id": "IMF-TAX-CAPACITY",
+    "title": "IMF. Political Institutions, State Building, and Tax Capacity",
+    "url": "https://www.elibrary.imf.org/view/journals/001/2016/233/article-A001-en.xml",
+    "kind": "исследование",
+    "coverage": {
+      "P-24": "Взаимодействие налоговой, правовой и административной способностей."
     }
   }
 ]
