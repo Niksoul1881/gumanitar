@@ -80,5 +80,14 @@
   "coverage": {
     "O-01": "Эффективность самопроверки и распределённой практики, границы обобщения и сравнение с перечитыванием."
   }
+},
+{
+  "id": "USGS-MAP-PROJECTIONS",
+  "title": "How are different map projections used?",
+  "kind": "методическое руководство",
+  "url": "https://www.usgs.gov/faqs/how-are-different-map-projections-used",
+  "coverage": {
+    "O-02": "Назначение разных проекций и компромисс между сохранением площади и локальной формы."
+  }
 }
 ]
