@@ -743,5 +743,23 @@
     "coverage": {
       "E-22": "Конференция 1944 года, паритет к золоту и прекращение конвертации."
     }
+  },
+  {
+    "id": "UN-CHARTER-CHAPTER-VII",
+    "title": "Устав ООН, глава VII",
+    "kind": "первичный международный документ",
+    "url": "https://www.un.org/about-us/un-charter/chapter-7",
+    "coverage": {
+      "E-23": "Меры Совета Безопасности без применения вооружённой силы по статье 41."
+    }
+  },
+  {
+    "id": "USITC-TARIFFS-232-301",
+    "title": "Economic Impact of Section 232 and 301 Tariffs",
+    "kind": "публичное резюме исследования",
+    "url": "https://www.usitc.gov/press_room/news_release/2023/er0315_63679.htm",
+    "coverage": {
+      "E-23": "Оценки бремени тарифа на границе, импорта и производственных последствий для конкретных мер."
+    }
   }
 ]
