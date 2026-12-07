@@ -1685,5 +1685,23 @@
     "coverage": {
       "G-17": "Формирование государственных предпочтений в либеральной теории."
     }
+  },
+  {
+    "id": "WENDT-ANARCHY",
+    "title": "Alexander Wendt. Anarchy is what states make of it",
+    "url": "https://www.cambridge.org/core/journals/international-organization/article/abs/anarchy-is-what-states-make-of-it-the-social-construction-of-power-politics/B03BC7C9AAC5211B6DC319C077C1A854",
+    "kind": "исследование",
+    "coverage": {
+      "G-18": "Взаимодействие, идентичности и формирование интересов при анархии."
+    }
+  },
+  {
+    "id": "FINNEMORE-SIKKINK-NORMS",
+    "title": "Martha Finnemore and Kathryn Sikkink. International Norm Dynamics and Political Change",
+    "url": "https://www.cambridge.org/core/journals/international-organization/article/abs/div-classtitleinternational-norm-dynamics-and-political-changediv/0A55ECBCC9E87EA49586E776EED8DB57",
+    "kind": "исследование",
+    "coverage": {
+      "G-18": "Появление, распространение и интернализация норм."
+    }
   }
 ]
