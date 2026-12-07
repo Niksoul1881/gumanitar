@@ -995,5 +995,14 @@
     "coverage": {
       "P-04": "Гарантированная автономия субъектов и участие в общих решениях."
     }
+  },
+  {
+    "id": "IDEA-CONSTITUTION",
+    "title": "International IDEA. What is a Constitution? Principles and Concepts",
+    "url": "https://www.idea.int/sites/default/files/publications/what-is-a-constitution-primer.pdf",
+    "kind": "справочник",
+    "coverage": {
+      "P-05": "Основные функции конституции и её отличие от обычного закона."
+    }
   }
 ]
