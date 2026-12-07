@@ -1304,5 +1304,50 @@
     "coverage": {
       "P-22": "Избрание канцлера и конструктивный вотум по статьям 63 и 67."
     }
+  },
+  {
+    "id": "CHINA-CONSTITUTION",
+    "title": "Госсовет КНР. Конституция КНР",
+    "url": "https://english.www.gov.cn/archive/lawsregulations/201911/20/content_WS5ed8856ec6d0b3f0e9499913.html",
+    "kind": "документ или отчёт",
+    "coverage": {
+      "P-23": "Руководящая роль КПК в статье 1."
+    }
+  },
+  {
+    "id": "RUSSIA-CONSTITUTION",
+    "title": "Минюст России. Конституция Российской Федерации",
+    "url": "https://minjust.gov.ru/ru/documents/8011/",
+    "kind": "документ или отчёт",
+    "coverage": {
+      "P-23": "Полномочия и статус президента, в том числе статьи 80–83."
+    }
+  },
+  {
+    "id": "IRAN-CONSTITUTION",
+    "title": "IHRDC. Конституция Исламской Республики Иран",
+    "url": "https://iranhrdc.org/the-constitution-of-the-islamic-republic-of-iran/",
+    "kind": "документ или отчёт",
+    "coverage": {
+      "P-23": "Компетенция верховного руководителя и надзор Совета стражей."
+    }
+  },
+  {
+    "id": "TURKEY-CONSTITUTION",
+    "title": "Конституционный суд Турции. Конституция",
+    "url": "https://www.anayasa.gov.tr/media/7258/anayasa_eng.pdf",
+    "kind": "документ или отчёт",
+    "coverage": {
+      "P-23": "Исполнительные полномочия президента и выборные институты."
+    }
+  },
+  {
+    "id": "VDEM-REPORT-2026",
+    "title": "V-Dem. Democracy Report 2026",
+    "url": "https://v-dem.net/documents/75/V-Dem_Institute_Democracy_Report_2026_lowres.pdf",
+    "kind": "документ или отчёт",
+    "coverage": {
+      "P-23": "Классификация Regimes of the World за 2025 год."
+    }
   }
 ]
