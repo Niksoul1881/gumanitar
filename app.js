@@ -19,7 +19,7 @@ function linkedText(text){
  for(const part of text.split(/([A-Z]-\d+)/))p.append(byId.has(part)?topicLink(part):document.createTextNode(part));
  return p;
 }
-function mode(name){currentMode=name;for(const id of ['catalogue','route','practice','chapter']) $(id).hidden=id!==name; document.querySelectorAll('[data-mode]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.mode===name)));}
+function mode(name){currentMode=name;for(const id of ['catalogue','route','practice','sources','chapter']) $(id).hidden=id!==name; document.querySelectorAll('[data-mode]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.mode===name)));}
 function render(){
  const q=$('search').value.toLowerCase().trim();
  $('topics').replaceChildren();
@@ -93,6 +93,17 @@ for(const [id,title] of [['','Все области'],...Object.entries(d.areas)
 }
 for(const w of d.weeks){
  const card=el('article',''); card.append(el('h3','Неделя '+w.week),linkedText(w.main),linkedText('Параллельно: '+w.parallel),el('p',w.practice));$('weeks').append(card);
+}
+for(const source of d.sources){
+ const row=el('article','');
+ const link=el('a',source.title);
+ link.href=source.url;
+ const heading=el('h3','');heading.append(link);
+ row.append(el('small',source.kind),heading);
+ for(const [chapter,note] of Object.entries(source.coverage)){
+  const use=el('p','');use.append(topicLink(chapter),document.createTextNode(' — '+note));row.append(use);
+ }
+ $('source-list').append(row);
 }
 const DAY=86400000;
 const reviewKey='eg-review-v1';
