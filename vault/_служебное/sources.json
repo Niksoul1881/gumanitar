@@ -370,5 +370,14 @@
   "coverage": {
     "S-02": "Статусы, ролевые ожидания, конфликт ролей и ролевое напряжение."
   }
+},
+{
+  "id": "ARGUMENTATION-THEORY-SCHEMES",
+  "title": "Introduction to Argumentation Theory",
+  "kind": "учебный текст",
+  "url": "https://intrologic.stanford.edu/complaw/readings/introduction_to_argumentation_theory.pdf",
+  "coverage": {
+    "R-02": "Схемы доводов от свидетельства, мнения специалиста, примера и аналогии, их критические вопросы."
+  }
 }
 ]
