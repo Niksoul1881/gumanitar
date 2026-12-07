@@ -1586,5 +1586,14 @@
     "coverage": {
       "G-11": "Финансирование при потребностях платёжного баланса и условия программ."
     }
+  },
+  {
+    "id": "OECD-SUPPLY-INTERDEPENDENCIES",
+    "title": "OECD. Supply chain interdependencies",
+    "url": "https://www.oecd.org/en/topics/supply-chain-interdependencies.html",
+    "kind": "методический источник",
+    "coverage": {
+      "G-12": "Риск перебоя, значимость товара и ограниченная заменяемость."
+    }
   }
 ]
