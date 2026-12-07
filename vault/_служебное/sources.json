@@ -653,5 +653,14 @@
   "coverage": {
     "E-16": "Налоговый клин и распределение бремени в зависимости от эластичности."
   }
+},
+{
+  "id": "IMF-BASIC-DEBT-DYNAMICS",
+  "title": "A Guide and Tool for Projecting Public Debt and Fiscal Adjustment Paths",
+  "kind": "методическое руководство",
+  "url": "https://www.imf.org/-/media/files/publications/tnm/2021/english/tnmea2021005.pdf",
+  "coverage": {
+    "E-17": "Первичное и общее сальдо, переоценки и связь потока дефицита с запасом долга."
+  }
 }
 ]
