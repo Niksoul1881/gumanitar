@@ -545,5 +545,23 @@
   "coverage": {
     "E-08": "Каналы передачи денежной политики, ожидания и переменные задержки."
   }
-}
+},
+  {
+    "id": "SEC-PRIMARY-MARKET",
+    "title": "Primary Market",
+    "kind": "справочное определение",
+    "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/primary-market",
+    "coverage": {
+      "E-09": "Первичный выпуск и перечисление средств эмитенту."
+    }
+  },
+  {
+    "id": "SEC-INTEREST-RATE-BOND-PRICE",
+    "title": "Fixed Income Investments: Interest Rates and Bond Prices",
+    "kind": "учебный бюллетень",
+    "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-86",
+    "coverage": {
+      "E-09": "Отличие купона от доходности и обратная связь цены с рыночной доходностью."
+    }
+  }
 ]
