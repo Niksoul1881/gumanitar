@@ -707,5 +707,23 @@
   "coverage": {
     "E-20": "Альтернативные издержки и условия взаимной выгоды специализации."
   }
-}
+},
+  {
+    "id": "RBA-EXCHANGE-RATE-EXPLAINER",
+    "title": "Exchange Rates and the Australian Economy",
+    "kind": "методическое разъяснение",
+    "url": "https://www.rba.gov.au/education/resources/explainers/exchange-rates-and-the-australian-economy.html",
+    "coverage": {
+      "E-21": "Котировка, изменение цен торговли и отложенная реакция объёмов."
+    }
+  },
+  {
+    "id": "IMF-GLOBAL-IMBALANCES-2026",
+    "title": "Understanding Global Imbalances",
+    "kind": "исследовательский доклад",
+    "url": "https://www.imf.org/-/media/files/publications/pp/2026/english/ppea2026006.pdf",
+    "coverage": {
+      "E-21": "Тождество текущего, капитального и финансового счетов, конвенция знака."
+    }
+  }
 ]
