@@ -1250,5 +1250,23 @@
     "coverage": {
       "P-20": "Назначение и источник финансирования канадской программы выравнивания."
     }
+  },
+  {
+    "id": "LIJPHART-COMPARATIVE",
+    "title": "Arend Lijphart. Comparative Politics and the Comparative Method",
+    "url": "https://www.cambridge.org/core/journals/american-political-science-review/article/abs/comparative-politics-and-the-comparative-method/A326138E114805EF7E1B72F60EBD4295",
+    "kind": "исследование",
+    "coverage": {
+      "P-21": "Логика сравнительного метода и выбор сопоставимых случаев."
+    }
+  },
+  {
+    "id": "GERRING-CASE-SELECTION",
+    "title": "John Gerring. Case Selection for Case-Study Analysis",
+    "url": "https://academic.oup.com/edited-volume/28340/chapter-abstract/215170571",
+    "kind": "исследование",
+    "coverage": {
+      "P-21": "Выбор похожих, разных и отклоняющихся случаев."
+    }
   }
 ]
