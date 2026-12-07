@@ -162,5 +162,14 @@
     "coverage": {
       "O-09": "Современные формы денег, включая вклады в коммерческих банках."
     }
+  },
+{
+  "id": "OPENSTAX-MARKET-EQUILIBRIUM",
+  "title": "Demand, Supply, and Equilibrium in Markets for Goods and Services",
+  "kind": "учебник",
+  "url": "https://openstax.org/books/principles-macroeconomics-3e/pages/3-1-demand-supply-and-equilibrium-in-markets-for-goods-and-services",
+  "coverage": {
+    "O-10": "Модель спроса, предложения, равновесия и неудовлетворённого спроса при цене ниже равновесной."
   }
+}
 ]
