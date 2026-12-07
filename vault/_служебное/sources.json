@@ -761,5 +761,23 @@
     "coverage": {
       "E-23": "Оценки бремени тарифа на границе, импорта и производственных последствий для конкретных мер."
     }
+  },
+  {
+    "id": "IMF-EXTERNAL-DEBT-DEFINITION",
+    "title": "The Measurement of External Debt",
+    "kind": "статистическая методика",
+    "url": "https://www.elibrary.imf.org/display/book/9781589060609/ch002.xml",
+    "coverage": {
+      "E-24": "Определение внешнего долга по резидентности и видам обязательств."
+    }
+  },
+  {
+    "id": "IMF-BALANCE-SHEET-CRISES",
+    "title": "Balance Sheet Shocks and Their Transmission in Capital Account Crises",
+    "kind": "методический обзор",
+    "url": "https://www.elibrary.imf.org/view/book/9781589064256/ch02.xml",
+    "coverage": {
+      "E-24": "Несовпадение валют и сроков, перенос шока между фирмами и банками."
+    }
   }
 ]
