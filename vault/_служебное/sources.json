@@ -279,5 +279,32 @@
     "coverage": {
       "H-04": "Карта ранних поселений и механизмы перехода от земледелия к более крупным обществам."
     }
+  },
+  {
+    "id": "OPENSTAX-MESOPOTAMIA",
+    "title": "Ancient Mesopotamia",
+    "kind": "учебник и карта",
+    "url": "https://openstax.org/books/world-history-volume-1/pages/3-2-ancient-mesopotamia",
+    "coverage": {
+      "H-05": "Карта Тигра и Евфрата, южные города, орошение и письменность."
+    }
+  },
+  {
+    "id": "OPENSTAX-EGYPT",
+    "title": "Ancient Egypt",
+    "kind": "учебник и карта",
+    "url": "https://openstax.org/books/world-history-volume-1/pages/3-3-ancient-egypt",
+    "coverage": {
+      "H-05": "Долина Нила, Верхний и Нижний Египет, формирование раннего царства."
+    }
+  },
+  {
+    "id": "MET-URUK-TABLET-327385",
+    "title": "Административная табличка с записями о солоде и ячменной крупе",
+    "kind": "артефакт и музейный каталог",
+    "url": "https://www.metmuseum.org/art/collection/search/327385",
+    "coverage": {
+      "H-05": "Предмет учёта и осторожное указание на происхождение таблички из Урука."
+    }
   }
 ]
