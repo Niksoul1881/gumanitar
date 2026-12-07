@@ -189,5 +189,23 @@
     "coverage": {
       "O-08": "Формальные и неформальные ограничения в институциональном анализе."
     }
+  },
+  {
+    "id": "UN-CHARTER",
+    "title": "Устав ООН",
+    "kind": "первичный международный документ",
+    "url": "https://www.un.org/en/about-us/un-charter/full-text",
+    "coverage": {
+      "O-12": "Суверенное равенство членов и рамка коллективной самообороны, статьи 2 и 51."
+    }
+  },
+  {
+    "id": "NATO-TREATY",
+    "title": "Североатлантический договор",
+    "kind": "первичный международный документ",
+    "url": "https://www.nato.int/en/about-us/official-texts-and-resources/official-texts/1949/04/04/the-north-atlantic-treaty",
+    "coverage": {
+      "O-12": "Условия помощи, выбор формы действий и географический охват в статьях 5–6."
+    }
   }
 ]
