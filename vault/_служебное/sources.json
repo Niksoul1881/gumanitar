@@ -71,5 +71,14 @@
   "coverage": {
     "O-03": "Нулевая отметка для столбцов, допустимое кадрирование линейного графика и единые шкалы при сравнении."
   }
+},
+{
+  "id": "DUNLOSKY-2013",
+  "title": "Improving Students’ Learning With Effective Learning Techniques",
+  "kind": "обзор исследований",
+  "url": "https://journals.sagepub.com/stoken/rbtfl/Z10jaVH/60XQM/full",
+  "coverage": {
+    "O-01": "Эффективность самопроверки и распределённой практики, границы обобщения и сравнение с перечитыванием."
+  }
 }
 ]
