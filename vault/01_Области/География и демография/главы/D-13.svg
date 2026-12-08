@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 395" role="img" aria-labelledby="t"><title id="t">Глобальная аномалия температуры, 2004–2025</title><rect width="760" height="395" rx="18" fill="#faf2e1"/><g font-family="system-ui" fill="#243633"><text x="35" y="39" font-size="24" font-weight="700">Глобальная температурная аномалия</text><text x="35" y="64" font-size="15">°C относительно среднего 1951–1980 годов</text>
+<path d="M72 312.0h610" stroke="#bab1a1"/><text x="62" y="316.0" text-anchor="end" font-size="13">0.0</text>
+<path d="M72 260.4h610" stroke="#bab1a1"/><text x="62" y="264.4" text-anchor="end" font-size="13">0.3</text>
+<path d="M72 208.8h610" stroke="#bab1a1"/><text x="62" y="212.8" text-anchor="end" font-size="13">0.6</text>
+<path d="M72 157.2h610" stroke="#bab1a1"/><text x="62" y="161.2" text-anchor="end" font-size="13">0.9</text>
+<path d="M72 105.6h610" stroke="#bab1a1"/><text x="62" y="109.6" text-anchor="end" font-size="13">1.2</text>
+<polyline fill="none" stroke="#a34832" stroke-width="3" points="72,220.84 101,195.04000000000002 130,201.92000000000002 159,198.48000000000002 188,219.12 217,198.48000000000002 246,188.16 275,207.07999999999998 304,201.92000000000002 333,196.76 362,183.0 391,157.2 420,138.28 449,155.48 478,165.8 507,143.44 536,138.28 565,165.8 594,158.92000000000002 623,110.75999999999999 652,91.84 681,107.32"/>
+<circle cx="72" cy="220.84" r="3" fill="#a34832"/>
+<circle cx="101" cy="195.04000000000002" r="3" fill="#a34832"/>
+<circle cx="130" cy="201.92000000000002" r="3" fill="#a34832"/>
+<circle cx="159" cy="198.48000000000002" r="3" fill="#a34832"/>
+<circle cx="188" cy="219.12" r="3" fill="#a34832"/>
+<circle cx="217" cy="198.48000000000002" r="3" fill="#a34832"/>
+<circle cx="246" cy="188.16" r="3" fill="#a34832"/>
+<circle cx="275" cy="207.07999999999998" r="3" fill="#a34832"/>
+<circle cx="304" cy="201.92000000000002" r="3" fill="#a34832"/>
+<circle cx="333" cy="196.76" r="3" fill="#a34832"/>
+<circle cx="362" cy="183.0" r="3" fill="#a34832"/>
+<circle cx="391" cy="157.2" r="3" fill="#a34832"/>
+<circle cx="420" cy="138.28" r="3" fill="#a34832"/>
+<circle cx="449" cy="155.48" r="3" fill="#a34832"/>
+<circle cx="478" cy="165.8" r="3" fill="#a34832"/>
+<circle cx="507" cy="143.44" r="3" fill="#a34832"/>
+<circle cx="536" cy="138.28" r="3" fill="#a34832"/>
+<circle cx="565" cy="165.8" r="3" fill="#a34832"/>
+<circle cx="594" cy="158.92000000000002" r="3" fill="#a34832"/>
+<circle cx="623" cy="110.75999999999999" r="3" fill="#a34832"/>
+<circle cx="652" cy="91.84" r="3" fill="#a34832"/>
+<circle cx="681" cy="107.32" r="3" fill="#a34832"/>
+<text x="72" y="337" text-anchor="middle" font-size="14">2004</text>
+<text x="217" y="337" text-anchor="middle" font-size="14">2009</text>
+<text x="362" y="337" text-anchor="middle" font-size="14">2014</text>
+<text x="507" y="337" text-anchor="middle" font-size="14">2019</text>
+<text x="681" y="337" text-anchor="middle" font-size="14">2025</text>
+<text x="35" y="371" font-size="14">NASA GISTEMP v4 · календарные годы · обновление по октябрь 2026</text></g></svg>

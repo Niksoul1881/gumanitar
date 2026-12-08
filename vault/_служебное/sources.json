@@ -1991,5 +1991,32 @@
     "coverage": {
       "D-12": "Перенаправление перевозок и водные ограничения Панамского канала."
     }
+  },
+  {
+    "id": "NASA-GISTEMP-GLB",
+    "title": "NASA GISTEMP v4. Global Land-Ocean Temperature Index",
+    "url": "https://data.giss.nasa.gov/gistemp/tabledata_v4/GLB.Ts%2BdSST.txt",
+    "kind": "справочный источник",
+    "coverage": {
+      "D-13": "Годовые глобальные температурные аномалии и база 1951–1980."
+    }
+  },
+  {
+    "id": "IPCC-AR6-WGII-KEY-CONCEPTS",
+    "title": "IPCC AR6 WGII. Point of Departure and Key Concepts",
+    "url": "https://www.ipcc.ch/report/ar6/wg2/chapter/chapter-1/",
+    "kind": "справочный источник",
+    "coverage": {
+      "D-13": "Взаимодействие климатических опасностей, экспозиции и уязвимости."
+    }
+  },
+  {
+    "id": "USGS-FLOOD-AEP",
+    "title": "USGS. Floods and Recurrence Intervals",
+    "url": "https://www.usgs.gov/water-science-school/science/floods-and-recurrence-intervals",
+    "kind": "справочный источник",
+    "coverage": {
+      "D-13": "Годовая вероятность превышения и интервал повторяемости паводков."
+    }
   }
 ]
