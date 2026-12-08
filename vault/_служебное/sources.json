@@ -2913,5 +2913,59 @@
     "coverage": {
       "L-15": "Дата на номере может не совпадать с началом его распространения."
     }
+  },
+  {
+    "id": "ACHEBE-PRH",
+    "title": "Penguin Random House. Things Fall Apart",
+    "kind": "источник или справочный материал",
+    "url": "https://www.penguinrandomhouse.com/books/565351/things-fall-apart-by-chinua-achebe/",
+    "coverage": {
+      "L-16": "Умуофия, общество игбо и колониальное вмешательство в романе."
+    }
+  },
+  {
+    "id": "ACHEBE-COMMISSIONER",
+    "title": "Montclair State University. The District Commissioner and His Book",
+    "kind": "источник или справочный материал",
+    "url": "https://msuweb.montclair.edu/~furrg/wl/achebeend.html",
+    "coverage": {
+      "L-16": "Заключительный абзац романа и замысел книги комиссара."
+    }
+  },
+  {
+    "id": "RHYS-NORTON",
+    "title": "Norton. Wide Sargasso Sea",
+    "kind": "источник или справочный материал",
+    "url": "https://wwnorton.co.uk/books/9780393960129-wide-sargasso-sea-f91be854-ca5e-4803-9804-0ba277579158",
+    "coverage": {
+      "L-16": "Связь с «Джейн Эйр», Карибский контекст и выход в 1966 году."
+    }
+  },
+  {
+    "id": "RHYS-WORLDCAT",
+    "title": "WorldCat. Wide Sargasso Sea",
+    "kind": "источник или справочный материал",
+    "url": "https://search.worldcat.org/title/2150020?tab=details",
+    "coverage": {
+      "L-16": "Антуанетта, переименование и перемещение из Карибского региона в Англию."
+    }
+  },
+  {
+    "id": "NGUGI-BOOK",
+    "title": "Нгуги ва Тхионго. Decolonising the Mind",
+    "kind": "источник или справочный материал",
+    "url": "https://books.google.com/books/about/Decolonising_the_Mind.html?id=z60udlv1F_cC",
+    "coverage": {
+      "L-16": "Театр, проза, аудитория и язык гикуйю в аргументации автора."
+    }
+  },
+  {
+    "id": "NE-LAND-110",
+    "title": "Natural Earth. Land, 1:110m",
+    "kind": "источник или справочный материал",
+    "url": "https://www.naturalearthdata.com/downloads/110m-physical-vectors/110m-land/",
+    "coverage": {
+      "L-16": "Источник береговых линий обзорной карты."
+    }
   }
 ]
