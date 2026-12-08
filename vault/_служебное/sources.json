@@ -5478,7 +5478,8 @@
     "kind": "методика",
     "url": "https://www.bls.gov/web/empsit/cesfaq.htm",
     "coverage": {
-      "O-14": "Предварительный, уточнённый и окончательный выборочный выпуск и ежегодная корректировка."
+      "O-14": "Предварительный, уточнённый и окончательный выборочный выпуск и ежегодная корректировка.",
+      "O-05": "Предварительный и уточнённый выпуск показателя занятости за один месяц."
     }
   },
   {
@@ -5650,6 +5651,24 @@
     "url": "https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-1/",
     "coverage": {
       "O-04": "Уверенность и количественная вероятность как разные элементы квалификации утверждений."
+    }
+  },
+  {
+    "id": "PEW-FACT-OPINION-METHODOLOGY",
+    "title": "Pew Research Center. Factual and Opinion Statements: Methodology",
+    "kind": "методика исследования",
+    "url": "https://www.pewresearch.org/journalism/2018/06/18/factual-opinion-methodology/",
+    "coverage": {
+      "O-05": "Различие проверяемого утверждения и оценки, включая пограничные формулировки."
+    }
+  },
+  {
+    "id": "USGS-MAGNITUDE-SHAKING-INTENSITY",
+    "title": "USGS. Earthquake Magnitude, Energy Release, and Shaking Intensity",
+    "kind": "научная справка",
+    "url": "https://www.usgs.gov/programs/earthquake-hazards/earthquake-magnitude-energy-release-and-shaking-intensity",
+    "coverage": {
+      "O-05": "Различие магнитуды события и интенсивности сотрясений в конкретном месте."
     }
   }
 ]
