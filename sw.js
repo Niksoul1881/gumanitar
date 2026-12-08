@@ -7,6 +7,11 @@ const scope=new URL(self.registration.scope);
 const url=path=>new URL(path,scope).href;
 const shell=['index.html','app.js','style.css','catalogue.js','review.tsv','manifest.webmanifest','icons/atlas.svg','assets/atlas-land.svg'];
 const shellUrls=new Set(shell.map(url));
+const lessonCache='eg-lesson-chunks-v1';
+const isLesson=address=>{
+ const u=new URL(address,scope);
+ return u.origin===scope.origin && u.pathname.startsWith(scope.pathname+'lessons/') && /^[A-Z]-\d+\.[0-9a-f]{12}\.js$/.test(u.pathname.split('/').pop());
+};
 const isImage=address=>{
  const u=new URL(address,scope);
  return u.origin===scope.origin && u.pathname.startsWith(scope.pathname+'assets/') && /\.(svg|png|webp|avif)$/i.test(u.pathname);
@@ -25,8 +30,8 @@ self.addEventListener('activate',event=>{
   await self.clients.claim();
  })());
 });
-async function saveImage(address){
- const cache=await caches.open(CACHE);
+async function saveFile(address){
+ const cache=await caches.open(isLesson(address)?lessonCache:CACHE);
  const existing=await cache.match(address);
  if(existing)return existing;
  const response=await fetch(address);
@@ -34,9 +39,9 @@ async function saveImage(address){
  return response;
 }
 self.addEventListener('message',event=>{
- if(event.data?.type!=='CACHE_LESSON_IMAGES'||!Array.isArray(event.data.urls))return;
- const images=event.data.urls.slice(0,20).filter(value=>typeof value==='string'&&isImage(value));
- const job=Promise.allSettled(images.map(value=>saveImage(url(value)))).then(results=>{
+ if(event.data?.type!=='CACHE_LESSON_FILES'||!Array.isArray(event.data.urls))return;
+ const files=event.data.urls.slice(0,24).filter(value=>typeof value==='string'&&(isImage(value)||isLesson(value)));
+ const job=Promise.allSettled(files.map(value=>saveFile(url(value)))).then(results=>{
   event.ports[0]?.postMessage({ok:results.every(item=>item.status==='fulfilled'&&item.value.ok)});
  });
  event.waitUntil(job);
@@ -48,7 +53,7 @@ self.addEventListener('fetch',event=>{
   event.respondWith(caches.open(CACHE).then(async cache=>(await cache.match(url('index.html')))||fetch(request)));
  }else if(shellUrls.has(u.origin+u.pathname)){
   event.respondWith(caches.open(CACHE).then(async cache=>(await cache.match(u.origin+u.pathname))||fetch(request)));
- }else if(isImage(request.url)){
-  event.respondWith(saveImage(request.url));
+ }else if(isImage(request.url)||isLesson(request.url)){
+  event.respondWith(saveFile(request.url));
  }
 });
