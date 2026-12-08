@@ -2161,10 +2161,15 @@ function reviewStatusByChapter(){
 }
 function updateToday(){
  const now=Date.now();
- const scheduled=Object.entries(reviews).filter(([key,score])=>score?.due>now&&currentCardHashes.has(hashReviewKey(key))).length;
- const count=Math.max(0,currentCardHashes.size-scheduled), tail=count%100, n=count%10;
+ let learned=0,count=0;
+ for(const [key,score] of Object.entries(reviews)){
+  if(!score||!currentCardHashes.has(hashReviewKey(key)))continue;
+  learned++;if(score.due<=now)count++;
+ }
+ const available=Math.max(0,currentCardHashes.size-learned),tail=count%100,n=count%10;
  const noun=tail>=11&&tail<=14?'карточек':n===1?'карточка':n>=2&&n<=4?'карточки':'карточек';
- $('today-review-count').textContent=count?count+' '+noun+' к повторению':'На сегодня всё';
+ $('today-review-count').textContent=count?count+' '+noun+' к повторению':available?'Начни с нескольких карточек':'На сегодня всё';
+ $('today-review-detail').textContent=count?'Сначала вспомни, потом сверь ответ.':available?'Новые карточки можно изучать в своём темпе.':'Тренажёр покажет карточки, когда наступит срок повторения.';
  const offset=typeof Date==='function'?new Date(now).getTimezoneOffset()*60000:0;
  const index=Math.floor((now-offset)/DAY)%d.dailyCards.length;
  const prompt=d.dailyCards[index];
@@ -2250,7 +2255,10 @@ function renderPractice(advance=false){
  const retry=scope.filter(c=>reviews[keyFor(c)]?.pending).length;
  $('review-strength').textContent='Устойчиво (интервал от 15 дней, срок не наступил): '+solid+' · На быстром повторе: '+retry;
 
- $('review-count').textContent=due.length+' к повторению · '+studied+' из '+scope.length+' уже оценено';
+ const dueNew=due.filter(c=>!Object.hasOwn(reviews,keyFor(c))).length;
+ const counter=$('review-count');
+ counter.dataset.due=String(due.length);
+ counter.textContent='Пора повторить: '+(due.length-dueNew)+' · Новых в очереди: '+dueNew+' · Уже оценено: '+studied+' / '+scope.length;
  const out=$('cards');out.replaceChildren();showAnswer=null;marks=[];activeAnswer=null;
  const card=due[0];
  if(!card){
