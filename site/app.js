@@ -178,6 +178,7 @@ updateContinue();
 $('hero-stats').textContent=d.records.length+' тем  ·  '+Object.keys(d.areas).length+' областей  ·  '+Object.keys(d.chapters).length+' доступных глав';
 const siteMenu=$('site-menu');
 const shortcuts=$('shortcut-dialog');
+let homePrefixAt=-Infinity;
 $('skip-to-main').onclick=e=>{
  e.preventDefault();
  const target=currentMode==='chapter'?$('chapter-title'):$('main');
@@ -186,8 +187,12 @@ $('skip-to-main').onclick=e=>{
 $('open-shortcuts').onclick=()=>{closeSiteMenu();shortcuts.showModal();};
 window.addEventListener('keydown',e=>{
  const target=e.target;
- if(e.altKey||e.ctrlKey||e.metaKey||shortcuts.open||$('command-search').open||
+ const prefixAt=homePrefixAt;homePrefixAt=-Infinity;
+ if(e.altKey||e.ctrlKey||e.metaKey||e.shiftKey&&e.key!=='?'||e.isComposing||e.repeat||document.querySelector('dialog[open]')||
   target?.isContentEditable||['INPUT','TEXTAREA','SELECT','BUTTON','A','SUMMARY'].includes(target?.tagName))return;
+ const key=e.key.toLowerCase(),now=performance.now();
+ if((key==='h'||key==='\u0440')&&now-prefixAt<900){e.preventDefault();$('site-home').click();return;}
+ if(key==='g'||key==='\u043f'){homePrefixAt=now;return;}
  if(e.key==='?'){e.preventDefault();shortcuts.showModal();return;}
  if(currentMode!=='chapter'||!['j','k','о','л'].includes(e.key.toLowerCase()))return;
  const headings=[...$('reading').querySelectorAll('h2')], y=105, forward=['j','о'].includes(e.key.toLowerCase());
