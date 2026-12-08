@@ -269,3 +269,18 @@ button[aria-pressed=true],button:hover{color:var(--paper)}
 .lesson-source-entries a{display:inline-flex;align-items:center;min-height:44px}
 .lesson-source-entries small{color:var(--muted)}
 .verify-mark{background:var(--wash);color:var(--ink);text-decoration:underline;text-decoration-color:var(--accent)}
+
+#debates{max-width:980px;margin-inline:auto}
+#debate-list{margin:1rem 0}
+#debate-list a{display:inline-flex;align-items:center;min-height:44px;padding:.3rem .6rem;border:1px solid var(--line);border-radius:10px;background:var(--surface);text-decoration:none}
+#debate-list a[aria-current=true]{background:var(--ink);color:var(--paper)}
+#debate-panel>h2{font-size:clamp(1.55rem,4vw,2.4rem);line-height:1.15}
+#debate-panel a{overflow-wrap:anywhere;display:inline-flex;align-items:center;min-height:44px}
+.debate-controls,.debate-compare{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.8rem;margin:1rem 0}
+.debate-controls label{display:grid;gap:.3rem;font-weight:650;min-width:0}
+.debate-controls select{width:100%;min-height:44px;background:var(--surface);border:1px solid var(--line);border-radius:10px;font:inherit;padding:.45rem}
+.debate-version{padding:1rem;border:1px solid var(--line);border-top:4px solid var(--accent);border-radius:16px;background:var(--surface);overflow-wrap:anywhere}
+.debate-version h3{line-height:1.18}
+.debate-version a{display:flex!important}
+.debate-practice{margin-inline:0}
+@media(max-width:600px){.debate-controls,.debate-compare{grid-template-columns:minmax(0,1fr)}}

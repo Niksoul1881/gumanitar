@@ -311,3 +311,17 @@ location.hash='#A-14';handlers.hashchange();
 assert.equal(get('editorial-badge').attrs['data-status'],'planned');
 assert.equal(get('lesson-evidence').hidden,true);
 console.log('Editorial status: shown independently of progress, sources linked and IDs unique');
+
+location.hash='#debate-legitimacy';handlers.hashchange();
+assert.equal(get('debates').hidden,false);
+assert.equal(get('debate-list').children.length,4);
+const debateControls=get('debate-panel').children.find(e=>e.className==='debate-controls');
+const firstSelect=debateControls.children[0].children[0];
+firstSelect.value='2';firstSelect.onchange();
+assert(links(get('debate-panel')).includes('#source-SEP-ROUSSEAU'));
+assert(links(get('debate-panel')).includes('#source-SEP-LOCKE-POLITICS'));
+location.hash='#F-15';handlers.hashchange();
+assert(links(get('chapter-context')).includes('#debate-legitimacy'));
+get('back').onclick();
+assert.equal(location.hash,'#debate-legitimacy');
+console.log('Debates: distinct positions, source links and reader return passed');

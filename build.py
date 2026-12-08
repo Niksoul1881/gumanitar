@@ -162,7 +162,15 @@ for (author, title), refs in coverage_refs.items():
                   "sources": refs, "chapters": lessons}
 assert all(b["chapters"] for b in books.values())
 source_index = [{k: s[k] for k in ("id", "title", "kind", "url")} for s in sources]
-data = {"books": list(books.values()), "payloads": payloads, "reviewChapters": sorted({c["chapter"] for c in cards}), "charts": charts, "terms": terms, "timeline": timeline, "assessment": assessment, "areas": areas, "chapters": lesson_index, "records": list(records.values()), "weeks": weeks, "sources": source_index}
+debates = json.loads((vault / "_служебное/debates.json").read_text(encoding="utf-8"))
+assert len({d["id"] for d in debates}) == len(debates)
+for debate in debates:
+    chapter = debate["chapter"]
+    assert chapter in chapters and len(debate["versions"]) >= 2
+    for version in debate["versions"]:
+        assert version["sources"]
+        assert all(chapter in source_by_id[id]["coverage"] for id in version["sources"])
+data = {"debates": debates, "books": list(books.values()), "payloads": payloads, "reviewChapters": sorted({c["chapter"] for c in cards}), "charts": charts, "terms": terms, "timeline": timeline, "assessment": assessment, "areas": areas, "chapters": lesson_index, "records": list(records.values()), "weeks": weeks, "sources": source_index}
 (root/"site/catalogue.js").write_text("window.CATALOGUE = " + json.dumps(data, ensure_ascii=False) + ";\n", encoding="utf-8")
 public_base = "https://niksoul1881.github.io/gumanitar/"
 site_dir = root / "site"
