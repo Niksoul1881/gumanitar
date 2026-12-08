@@ -3602,7 +3602,8 @@
     "coverage": {
       "H-06": "Береговая линия современной обзорной карты.",
       "H-08": "Современные берега на обзорной карте центров и памятника.",
-      "H-10": "Современная береговая основа карты."
+      "H-10": "Современная береговая основа карты.",
+      "H-11": "Современная береговая основа карты."
     }
   },
   {
@@ -3702,7 +3703,8 @@
     "url": "https://www.ocla.ox.ac.uk/the-late-roman-empire",
     "coverage": {
       "H-09": "Разные траектории Запада и Востока, 476 год как условная веха.",
-      "H-10": "Сравнение позднеримского Запада и Востока, продолжение Восточной империи."
+      "H-10": "Сравнение позднеримского Запада и Востока, продолжение Восточной империи.",
+      "H-11": "Сохранение восточного императорского центра после 476 года."
     }
   },
   {
@@ -3775,6 +3777,42 @@
     "url": "https://books.google.com/books?id=906egHJy0MEC",
     "coverage": {
       "H-10": "Интерпретация материальных потерь и разрывов на римском Западе."
+    }
+  },
+  {
+    "id": "MET-BYZ-ISLAM",
+    "title": "Metropolitan Museum. Byzantium and Islam",
+    "kind": "исторический, музейный или географический источник",
+    "url": "https://www.metmuseum.org/exhibitions/listings/2012/byzantium-and-islam",
+    "coverage": {
+      "H-11": "Территориальные перемены VII века и культурная преемственность в восточном Средиземноморье."
+    }
+  },
+  {
+    "id": "MET-UMAYYAD",
+    "title": "Metropolitan Museum. The Art of the Umayyad Period",
+    "kind": "исторический, музейный или географический источник",
+    "url": "https://www.metmuseum.org/essays/the-art-of-the-umayyad-period-661-750",
+    "coverage": {
+      "H-11": "Дамаск, Омейяды и использование предшествующих форм и площадок."
+    }
+  },
+  {
+    "id": "MET-ABBASID",
+    "title": "Metropolitan Museum. The Art of the Abbasid Period",
+    "kind": "исторический, музейный или географический источник",
+    "url": "https://www.metmuseum.org/es/essays/the-art-of-the-abbasid-period-750-1258",
+    "coverage": {
+      "H-11": "Смена династии в 750 году и основание Багдада в 762-м."
+    }
+  },
+  {
+    "id": "QM-STANDING-CALIPH",
+    "title": "Qatar Museums. Standing Caliph dinar",
+    "kind": "исторический, музейный или географический источник",
+    "url": "https://collections.qm.org.qa/en/objects/standing-caliph-dinar-g10517",
+    "coverage": {
+      "H-11": "Динар с фигурой правителя и византийские денежные образцы."
     }
   }
 ]
