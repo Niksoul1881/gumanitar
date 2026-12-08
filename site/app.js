@@ -3,7 +3,45 @@ const d=window.CATALOGUE, $=id=>document.getElementById(id);
 const siteRoot=document.currentScript?.src?new URL('.',document.currentScript.src):null;
 const sitePath=path=>siteRoot?new URL(path,siteRoot).href:path;
 const homePath=()=>siteRoot?.href||location.pathname;
-const personalKeys=['eg-read','eg-reader-v1','eg-position-v1','eg-exercises-v1','eg-review-v1','eg-theme','eg-latest'];
+const personalKeys=['eg-read','eg-reader-v1','eg-position-v1','eg-exercises-v1','eg-review-v1','eg-theme','eg-latest','eg-activity-v1'];
+
+const activityKey='eg-activity-v1';
+const activityKinds=[[1,'Чтение'],[2,'Повторение'],[4,'Практика']];
+let activity={};
+try{activity=JSON.parse(localStorage.getItem(activityKey)||'{}')||{};}catch{}
+function studyDay(date){
+ return [date.getFullYear(),date.getMonth()+1,date.getDate()].map(n=>String(n).padStart(2,'0')).join('-');
+}
+function activityValues(kind,values){
+ const day=studyDay(new Date());
+ activity={...activity,[day]:(activity[day]||0)|kind};
+ return {...values,[activityKey]:JSON.stringify(activity)};
+}
+function activityWindow(now=new Date()){
+ return Array.from({length:90},(_,i)=>{
+  const date=new Date(now.getFullYear(),now.getMonth(),now.getDate()+i-89,12);
+  return {date,key:studyDay(date),modes:activityKinds.filter(([bit])=>activity[studyDay(date)]&bit).map(([,label])=>label)};
+ });
+}
+function renderActivity(){
+ const days=activityWindow(), active=days.filter(day=>day.modes.length);
+ const grid=$('activity-grid'), table=$('activity-table');
+ grid.replaceChildren();table.replaceChildren();
+ $('activity-summary').textContent=active.length+' из 90 дней с занятиями. Учитываются отметки чтения, оценки карточек и сохранённая практика после появления этого графика.';
+ let streak=0;
+ for(let i=days.length-(days.at(-1).modes.length?1:2);i>=0&&days[i].modes.length;i--)streak++;
+ $('activity-streak').textContent='Текущая серия · '+streak+' дн.';
+ for(const day of days){
+  const block=el('span','');block.dataset.level=day.modes.length;
+  block.title=day.key+' · '+(day.modes.join(', ')||'Нет занятий');grid.append(block);
+ }
+ $('activity-start').textContent=days[0].date.toLocaleDateString('ru-RU');
+ $('activity-end').textContent=days.at(-1).date.toLocaleDateString('ru-RU');
+ if(!active.length){table.append(el('p','Записей пока нет.'));return;}
+ const list=el('ul','');
+ for(const day of active.reverse())list.append(el('li',day.date.toLocaleDateString('ru-RU')+' · '+day.modes.join(', ')));
+ table.append(list);
+}
 const personalClockKey='eg-personal-clock-v1';
 let personalDb=null, clock=0;
 function readClock(){
@@ -90,7 +128,7 @@ function hydratePersonal(values){
   try{const entry=JSON.parse(values[key]);return entry&&typeof entry==='object'&&!Array.isArray(entry)?entry:current;}catch{return current;}
  };
  read=obj('eg-read',read);reader=obj(readerKey,reader);positions=obj(positionKey,positions);
- exerciseAnswers=obj(exerciseKey,exerciseAnswers);reviews=obj(reviewKey,reviews);
+ exerciseAnswers=obj(exerciseKey,exerciseAnswers);reviews=obj(reviewKey,reviews);activity=obj(activityKey,activity);
  if(themeOptions.includes(values['eg-theme']))theme=values['eg-theme'];
  if(d.chapters[values['eg-latest']])latest=values['eg-latest'];
  applyTheme();updateContinue();renderSaved();updateRoute();
@@ -400,7 +438,7 @@ function saveReader(change){
  if(!d.chapters[active])return false;
  const record={...reader[active],...change}, next={...reader};
  if(record.bookmark||record.note)next[active]=record;else delete next[active];
- try{writePersonal({[readerKey]:JSON.stringify(next)});}catch{return false;}
+ try{writePersonal(change.applied?activityValues(4,{[readerKey]:JSON.stringify(next)}):{[readerKey]:JSON.stringify(next)});}catch{return false;}
  reader=next;renderSaved();return true;
 }
 function showBookmark(){
@@ -469,7 +507,7 @@ function exerciseEditor(id,slot,question){
  save.onclick=()=>{
   const text=field.value.trim(), next={...exerciseAnswers};
   if(text)next[key]={id,question,text};else delete next[key];
-  try{writePersonal({[exerciseKey]:JSON.stringify(next)});}
+  try{writePersonal(text?activityValues(4,{[exerciseKey]:JSON.stringify(next)}):{[exerciseKey]:JSON.stringify(next)});}
   catch{status.textContent='Сохранить не удалось. Текст остался в поле.';return;}
   exerciseAnswers=next;
   summary.textContent=text?'Ответ сохранён · изменить':'Записать свой ответ';
@@ -1686,7 +1724,7 @@ function renderPractice(advance=false){
    if(answer.hidden)return;
    const k=keyFor(card);
    reviews[k]=gradeReview(reviews[k],gradeValues[index],Date.now());
-   try {writePersonal({[reviewKey]:JSON.stringify(reviews)});}catch{}
+   try {writePersonal(activityValues(2,{[reviewKey]:JSON.stringify(reviews)}));}catch{}
    updateToday();renderPractice(true);
   };
   marks.push(b);controls.append(b);
@@ -1707,7 +1745,7 @@ window.addEventListener('keydown',e=>{
 const backupKeys={read:'eg-read',notes:readerKey,positions:positionKey,exercises:exerciseKey,reviews:reviewKey};
 function makeStudyBackup(){
  return {format:'gumanitar-study',version:1,exportedAt:Date.now(),
-  data:{read,notes:reader,positions,exercises:exerciseAnswers,reviews}};
+  data:{read,notes:reader,positions,exercises:exerciseAnswers,reviews,activity}};
 }
 function restoreStudyBackup(backup){
  const object=o=>!!o&&typeof o==='object'&&!Array.isArray(o);
@@ -1754,9 +1792,17 @@ function restoreStudyBackup(backup){
    next[k][key]=value;added++;
   }
  }
- try{writePersonal(Object.fromEntries(Object.entries(backupKeys).map(([kind,key])=>[key,JSON.stringify(next[kind])])));}
+ const nextActivity={...activity};
+ if(data.activity!==undefined){
+  if(!object(data.activity))throw new Error('Некорректные данные журнала занятий.');
+  for(const [day,bits] of Object.entries(data.activity)){
+   if(!/^\d{4}-\d{2}-\d{2}$/.test(day)||!Number.isInteger(bits)||bits<1||bits>7)throw new Error('Некорректные данные журнала занятий.');
+   nextActivity[day]=(nextActivity[day]||0)|bits;
+  }
+ }
+ try{writePersonal({...Object.fromEntries(Object.entries(backupKeys).map(([kind,key])=>[key,JSON.stringify(next[kind])])),[activityKey]:JSON.stringify(nextActivity)});}
  catch{throw new Error('Браузер не смог сохранить импорт. Проверь доступное место и настройки хранения.');}
- read=next.read;reader=next.notes;positions=next.positions;exerciseAnswers=next.exercises;reviews=next.reviews;
+ read=next.read;reader=next.notes;positions=next.positions;exerciseAnswers=next.exercises;reviews=next.reviews;activity=nextActivity;
  render();renderSaved();updateRoute();updateToday();
  if(currentMode==='progress')renderProgress();
  return {added,kept};
@@ -1780,6 +1826,7 @@ $('backup-file').onchange=async()=>{
  }catch(e){status.textContent=e.message;}finally{input.value='';}
 };
 function renderProgress(){
+ renderActivity();
  const cards=window.ENCYCLOPEDIA_DATA.review;
  if(!cards){
   awaitPayload('review',$('progress-summary'),renderProgress,()=>currentMode==='progress');
@@ -1808,7 +1855,11 @@ function renderProgress(){
   link.href='#area-'+code;bar.max=rows.length;bar.value=r;
   bar.setAttribute('aria-label',label+': прочитано '+r+' из '+rows.length);
   item.setAttribute('style','--subject:'+accent[code]);
-  item.append(link,bar,el('small',r+' / '+rows.length+' прочитано · '+c+' повторено · '+a+' применено'));areas.append(item);
+  const ring=el('span',Math.round(r/rows.length*100)+'%');
+  ring.className='area-progress-ring';ring.setAttribute('aria-hidden','true');
+  ring.setAttribute('style','--completion:'+Math.round(r/rows.length*100)+'%');
+  item.className='area-progress-tile';bar.className='sr';
+  item.append(ring,link,bar,el('small',r+' / '+rows.length+' прочитано · '+c+' повторено · '+a+' применено'));areas.append(item);
  }
  const journal=$('progress-journal');journal.replaceChildren();
  const answerRows=Object.values(exerciseAnswers).filter(a=>a&&d.chapters[a.id]&&typeof a.text==='string'&&typeof a.question==='string');
@@ -1845,7 +1896,7 @@ $('back').onclick=()=>{
  if(returnMode==='route'){location.hash=lastWeek?'#week-'+lastWeek:'#route';chapter();return;}
  history.replaceState(null,'',homePath());mode(returnMode);
 };
-$('read').onclick=()=>{read[active]=true;try{writePersonal({'eg-read':JSON.stringify(read)});}catch{} render();updateRoute();$('read').textContent='Прочитано ✓';};
+$('read').onclick=()=>{read[active]=true;try{writePersonal(activityValues(1,{'eg-read':JSON.stringify(read)}));}catch{} render();updateRoute();$('read').textContent='Прочитано ✓';};
 $('search').addEventListener('input',()=>{topicLimit=24;render();});window.addEventListener('hashchange',chapter);
 let homePrepared=false;
 function prepareHome(){

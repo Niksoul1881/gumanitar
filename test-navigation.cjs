@@ -20,7 +20,7 @@ const location={hash:'',pathname:'/gumanitar/'};
 const handlers={};
 let now=1000000;
 const saved=new Map();
-const env={window:{addEventListener:(name,fn)=>handlers[name]=fn},document:{getElementById:get,createElement:t=>new Element(t),createElementNS:(_,t)=>new Element(t),createTextNode:t=>t,querySelectorAll:()=>buttons},location,history:{replaceState(){location.hash=''}},Date:{now:()=>now},localStorage:{getItem:k=>saved.get(k)||null,setItem:(k,v)=>saved.set(k,v)}};
+const env={window:{addEventListener:(name,fn)=>handlers[name]=fn},document:{getElementById:get,createElement:t=>new Element(t),createElementNS:(_,t)=>new Element(t),createTextNode:t=>t,querySelectorAll:()=>buttons},location,history:{replaceState(){location.hash=''}},Date:class extends Date{constructor(...a){super(...(a.length?a:[now]));}static now(){return now;}},localStorage:{getItem:k=>saved.get(k)||null,setItem:(k,v)=>saved.set(k,v)}};
 vm.createContext(env);
 const zlib=require('node:zlib');
 const catalogue=fs.readFileSync('site/catalogue.js','utf8');
@@ -478,3 +478,15 @@ for(const code of Object.keys(env.window.CATALOGUE.areas)){
  assert(html.includes(env.window.CATALOGUE.areaGuides[code].why.replaceAll('&','&amp;')));
 }
 console.log('Area permalinks: static cover, canonical and explanatory text for all subjects');
+
+const activity=JSON.parse(saved.get('eg-activity-v1'));
+assert.equal(Object.values(activity).reduce((a,b)=>a|b,0),7);
+const calendar=vm.runInContext('activityWindow(new Date(2026, 2, 30, 12))',env);
+assert.equal(calendar.length,90);
+assert.equal(calendar.at(-1).key,'2026-03-30');
+assert.equal(new Set(calendar.map(d=>d.key)).size,90);
+assert.equal(JSON.stringify(vm.runInContext('makeStudyBackup().data.activity',env)),JSON.stringify(activity));
+const merged=vm.runInContext("const b=makeStudyBackup(); b.data.activity={'2026-03-30':5}; restoreStudyBackup(b); makeStudyBackup().data.activity",env);
+assert.equal(merged['2026-03-30'],5);
+assert(Object.keys(activity).every(day=>merged[day]===activity[day]));
+console.log('Study calendar: local days, study modes and backup export verified');
