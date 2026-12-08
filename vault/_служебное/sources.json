@@ -3228,7 +3228,8 @@
     "kind": "научная статья или методическое руководство",
     "url": "https://doi.org/10.1126/science.aac4716",
     "coverage": {
-      "M-09": "Основной пример: охват исследования и несколько критериев репликации."
+      "M-09": "Основной пример: охват исследования и несколько критериев репликации.",
+      "M-18": "2015 год, повторное исследование с новыми данными и несколько критериев согласованности."
     }
   },
   {
@@ -3519,6 +3520,33 @@
     "url": "https://www.cos.io/rpcb-v1",
     "coverage": {
       "M-17": "Предварительная запись гипотез и анализа, отличие проверки от разведки."
+    }
+  },
+  {
+    "id": "CDC-TUSKEGEE-TIMELINE",
+    "title": "CDC. Untreated Syphilis Study at Tuskegee Timeline",
+    "kind": "исторический или методический источник",
+    "url": "https://www.cdc.gov/tuskegee/about/timeline.html",
+    "coverage": {
+      "M-18": "Даты исследования, отсутствие информированного согласия и непредоставление доступного лечения."
+    }
+  },
+  {
+    "id": "HHS-BELMONT",
+    "title": "HHS. The Belmont Report",
+    "kind": "исторический или методический источник",
+    "url": "https://www.hhs.gov/ohrp/regulations-and-policy/belmont-report/read-the-belmont-report/index.html",
+    "coverage": {
+      "M-18": "1979 год и принципы уважения к людям, соотношения пользы и вреда и справедливости."
+    }
+  },
+  {
+    "id": "NASEM-REPRO-CONCEPTS",
+    "title": "National Academies. Reproducibility and Replicability in Science",
+    "kind": "исторический или методический источник",
+    "url": "https://www.nationalacademies.org/read/25303/chapter/3",
+    "coverage": {
+      "M-18": "Определения вычислительной воспроизводимости и реплицируемости."
     }
   }
 ]
