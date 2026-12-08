@@ -9,6 +9,8 @@ class Element {
  addEventListener(){}
  scrollIntoView(){}
  focus(){}
+ showModal(){this.open=true;}
+ close(){this.open=false;}
 }
 const els=new Map();
 const get=id=>{if(!els.has(id))els.set(id,new Element('div'));return els.get(id)};
@@ -23,6 +25,17 @@ for(const name of ['catalogue.js','app.js'])vm.runInContext(fs.readFileSync('sit
 const links=e=>typeof e==='string'?[]:[...(e.href?[e.href]:[]),...e.children.flatMap(links)];
 assert.equal(get('weeks').children.length,12);
 assert.equal(get('area-map').children.length,14);
+get('command-query').value='A-02';
+get('jump-search').onclick();
+assert.equal(get('command-search').open,true);
+assert.equal(links(get('command-results'))[0],'#A-02');
+get('command-query').value='статус:в-плане A-14';
+get('jump-search').onclick();
+get('command-close').onclick();
+get('jump-search').onclick();
+assert.equal(links(get('command-results'))[0],'#A-14');
+get('command-close').onclick();
+assert.equal(location.hash,'');
 get('theme').onclick();
 assert.equal(saved.get('eg-theme'),'light');
 assert.equal(get('continue-reading').href,'#O-01');
