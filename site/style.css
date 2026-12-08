@@ -92,3 +92,13 @@ button,input,.primary{min-height:44px;border-radius:12px}kbd{font-size:.72rem;co
 .route-lessons a{display:inline-flex;align-items:center;min-height:44px;overflow-wrap:anywhere}
 .route-week small{color:var(--muted)}
 #weeks{grid-template-columns:minmax(0,1fr)}.route-week,.route-lessons a{min-width:0}.route-week .reading-table{max-width:100%;overflow:auto}
+
+#reader-progress{display:block;position:sticky;top:0;z-index:6;width:100%;height:4px;border:0;accent-color:var(--subject)}
+#reader-dock{position:sticky;bottom:max(.5rem,env(safe-area-inset-bottom));z-index:4;width:max-content;max-width:100%;margin:1rem auto;justify-content:center;gap:.3rem;padding:.3rem;border:1px solid var(--line);border-radius:16px;background:var(--surface);box-shadow:0 10px 24px #0001}
+#reader-dock a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:.2rem .55rem;border-radius:10px;font-size:.88rem}
+#reader-dock button{font-size:.88rem}
+@supports(backdrop-filter:blur(24px)){#reader-dock{background:var(--glass);backdrop-filter:blur(24px) saturate(115%)}}
+@media(prefers-reduced-transparency:reduce){#reader-dock{background:var(--surface);backdrop-filter:none}}
+@media(min-width:701px){#reader-progress{top:68px}}
+#chapter[data-focus=true] .chapter-outline,#chapter[data-focus=true] .chapter-context{display:none}
+#chapter[data-focus=true] #reading{font-size:clamp(1.22rem,2vw,1.42rem)}
