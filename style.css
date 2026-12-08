@@ -530,3 +530,8 @@ button[aria-pressed=true],button:hover{color:var(--paper)}
 .reader-entry-nav{display:flex;align-items:center;gap:.45rem 1rem;flex-wrap:wrap}
 .chapter-crumbs{align-items:center;gap:.25rem .4rem;color:var(--muted);font-size:.875rem;min-width:0}
 .chapter-crumbs a{display:inline-flex;align-items:center;min-height:44px;overflow-wrap:anywhere}
+
+.inline-term-card{position:fixed;inset:auto;margin:0;left:var(--term-x,12px);top:var(--term-y,12px);width:min(19rem,calc(100vw - 24px));max-height:calc(100dvh - 24px);overflow:auto;z-index:12;box-shadow:0 12px 30px #0003}
+.inline-term-card .term-hint-close{border:1px solid var(--line);border-radius:8px;padding:.2rem .55rem;text-decoration:none;font-size:.85rem}
+.inline-term-card a{display:flex;align-items:center}
+@media(max-width:700px){.inline-term-card{inset:auto 12px calc(66px + env(safe-area-inset-bottom));width:auto;max-height:55dvh}}
