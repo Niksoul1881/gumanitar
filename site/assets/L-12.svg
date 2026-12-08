@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" role="img" aria-labelledby="t d">
+<title id="t">Три публикации русской прозы</title><desc id="d">1862, 1866 и 1895 годы. Даты первых публикаций отмечены на линейной шкале.</desc>
+<rect width="760" height="330" rx="22" fill="#f3eddf"/>
+<g font-family="Georgia,serif" fill="#222922">
+<text x="34" y="46" font-size="26">Три публикации русской прозы</text>
+<text x="34" y="75" font-size="15">Первые публикации, не даты сюжета</text>
+<path d="M56 133H704" stroke="#66786a" stroke-width="2"/>
+<path d="M59 133V170H50 M137 133V156H305V170 M701 133V170H540" fill="none" stroke="#66786a"/>
+<circle cx="59" cy="133" r="6" fill="#8a3c2b"/><circle cx="137" cy="133" r="6" fill="#8a3c2b"/><circle cx="701" cy="133" r="6" fill="#8a3c2b"/>
+<text x="50" y="196" font-size="16" fill="#783524">1862</text><text x="50" y="225" font-size="22">Тургенев</text><text x="50" y="251" font-size="16">Отцы и дети</text><text x="50" y="282" font-size="15">Спор об авторитете</text><text x="305" y="196" font-size="16" fill="#783524">1866</text><text x="305" y="225" font-size="22">Достоевский</text><text x="305" y="251" font-size="16">Преступление и наказание</text><text x="305" y="282" font-size="15">Решение признаться</text><text x="540" y="196" font-size="16" fill="#783524">1895</text><text x="540" y="225" font-size="22">Чехов</text><text x="540" y="251" font-size="16">Три года</text><text x="540" y="282" font-size="15">Вопрос о будущем</text>
+</g></svg>
