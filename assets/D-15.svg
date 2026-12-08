@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 408" role="img" aria-labelledby="t d"><title id="t">Три географических вопроса к Евразии</title><desc id="d">Внутренний материковый пояс, окраинный морской пояс и северный арктический фасад показаны без политических границ.</desc>
+<rect width="760" height="408" rx="18" fill="#e1edf0"/>
+<path d="M75 186l39-25 34 3 35-33 42 17 58-38 78 7 61-20 62 12 82-14 112 32 30 43-58 17-28 39-41 8-46 54-45-27-48 21-40-39-56 12-55-41-42 10-45-28-39 24-19-27-49 14Z" fill="#e6d9bb" stroke="#847861" stroke-width="2"/>
+<path d="M203 161Q335 112 501 126T654 149" fill="none" stroke="#2f7187" stroke-width="11" stroke-linecap="round"/>
+<path d="M122 187Q209 194 262 206T369 219L432 239 471 264 518 250 552 270 589 221 630 202" fill="none" stroke="#ae583a" stroke-width="15" opacity=".8" stroke-linecap="round"/>
+<ellipse cx="394" cy="177" rx="112" ry="33" fill="#7fa178" opacity=".9"/>
+<g fill="#203932" font-family="system-ui"><text x="34" y="46" font-size="24" font-weight="700">Евразия в трёх ракурсах</text><text x="352" y="183" font-size="17" font-weight="700">Хартленд</text>
+<text x="333" y="93" font-size="16" fill="#23556b">Арктический фасад</text><text x="298" y="272" font-size="16" fill="#8d422b">Римленд</text>
+<text x="34" y="337" font-size="15">Зелёный — внутренний материк · рыжий — пояс прибрежных связей</text>
+<text x="34" y="362" font-size="15">Синий — арктическая окраина · условные зоны, не политические границы</text>
+</g></svg>
