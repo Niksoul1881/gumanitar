@@ -68,7 +68,7 @@ function renderReading(markdown, out=$('reading')){
    list.append(el('li',line.slice(2)));continue;
   }
   list=null;
-  const im=line.match(/^!\[([^\]]+)\]\(([A-Z]-\d+\.svg)\)$/);
+  const im=line.match(/^!\[([^\]]+)\]\(([A-Z]-\d+(?:\.svg|-[a-z0-9]+\.png))\)$/);
   if(im){const img=el('img','');img.alt=im[1];img.src='assets/'+im[2];out.append(img);continue;}
   if(line.startsWith('### ')){out.append(el('h4',line.slice(4)));continue;}
   if(line.startsWith('## ')){out.append(el('h3',line.slice(3)));continue;}
