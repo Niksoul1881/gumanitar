@@ -3502,5 +3502,23 @@
     "coverage": {
       "M-16": "Различие проверки реализации, пригодности модели и качества данных."
     }
+  },
+  {
+    "id": "KOHAVI-WEB-GUIDE",
+    "title": "Kohavi et al. Practical Guide to Controlled Experiments on the Web",
+    "kind": "методическое руководство",
+    "url": "https://ai.stanford.edu/~ronnyk/GuideControlledExperiments.pdf",
+    "coverage": {
+      "M-17": "Рандомизация, сравнение групп и выбор критериев для онлайн-экспериментов."
+    }
+  },
+  {
+    "id": "COS-PREREG-PLAN",
+    "title": "Center for Open Science. Preregistration",
+    "kind": "методическое руководство",
+    "url": "https://www.cos.io/rpcb-v1",
+    "coverage": {
+      "M-17": "Предварительная запись гипотез и анализа, отличие проверки от разведки."
+    }
   }
 ]
