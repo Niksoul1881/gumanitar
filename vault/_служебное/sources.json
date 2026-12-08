@@ -862,7 +862,8 @@
     "url": "https://www.federalreservehistory.org/essays/great-recession-and-its-aftermath",
     "coverage": {
       "E-28": "Ипотечные потери и финансовый стресс с 2007 года.",
-      "H-38": "Финансовый стресс 2007 года, кризис 2008-го и международные связи."
+      "H-38": "Финансовый стресс 2007 года, кризис 2008-го и международные связи.",
+      "H-39": "Ипотечные активы, финансовый стресс, решения ФРС и последствия."
     }
   },
   {
@@ -4801,6 +4802,42 @@
     "url": "https://www.un.org/en/preventgenocide/rwanda/historical-background.shtml",
     "coverage": {
       "H-38": "Геноцид 1994 года и международная реакция."
+    }
+  },
+  {
+    "id": "BLS-FRED-UNRATE",
+    "title": "BLS / FRED. Unemployment Rate, UNRATE",
+    "kind": "статистический или исследовательский источник",
+    "url": "https://fred.stlouisfed.org/data/UNRATE",
+    "coverage": {
+      "H-39": "Месячный сезонно скорректированный ряд и точки для графика."
+    }
+  },
+  {
+    "id": "BLS-RECESSION-2007",
+    "title": "Bureau of Labor Statistics. The Recession of 2007–2009",
+    "kind": "статистический или исследовательский источник",
+    "url": "https://www.bls.gov/spotlight/2012/the-recession-of-2007-2009/home.htm",
+    "coverage": {
+      "H-39": "Границы рецессии и динамика рынка труда."
+    }
+  },
+  {
+    "id": "IMF-WEO-JAN-2010",
+    "title": "IMF. A Policy-Driven, Multispeed Recovery",
+    "kind": "статистический или исследовательский источник",
+    "url": "https://www.imf.org/en/publications/weo/issues/2016/12/31/a-policy-driven-multispeed-recovery",
+    "coverage": {
+      "H-39": "Неравномерное восстановление и оценка обвала мировой торговли."
+    }
+  },
+  {
+    "id": "FED-DODD-FRANK",
+    "title": "Federal Reserve History. Dodd-Frank Act",
+    "kind": "статистический или исследовательский источник",
+    "url": "https://www.federalreservehistory.org/essays/dodd-frank-act",
+    "coverage": {
+      "H-39": "Реформа надзора после кризиса."
     }
   }
 ]
