@@ -135,6 +135,8 @@ async function main(){
   await send('Emulation.setDeviceMetricsOverride',{width:1440,height:900,deviceScaleFactor:1,mobile:false});
   await send('Page.navigate',{url:origin+'/read/E-01.html?quiz-input=1'});
   await until('document.querySelectorAll(".chapter-quiz .quiz-drag-bank").length===2');
+  const chapterRequests=await evaluate('performance.getEntriesByType("resource").filter(e=>e.name.includes("/lessons/E-01.")).map(e=>e.initiatorType)');
+  assert.deepEqual(chapterRequests,['link'],'The lesson must reuse its preload without a second request');
   const quizCheck=`(()=>{
    const forms=[...document.querySelectorAll('.chapter-quiz')];
    return forms.map((form,i)=>{

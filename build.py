@@ -464,6 +464,11 @@ for id, text in sorted(chapters.items()):
     if len(re.findall(r"^## ", text, re.M)) >= 2:
         html = html.replace('aria-controls="reader-outline-sheet" aria-expanded="false" hidden>', 'aria-controls="reader-outline-sheet" aria-expanded="false" disabled>', 1)
     html = html.replace('<div id="reading">', f'<div id="reading"><p>{escape(excerpt)}</p><noscript><p>Для чтения полной главы включи JavaScript.</p></noscript>', 1)
+    entry_script = '<script defer src="../catalogue.js">'
+    preload = f'<link rel="preload" href="../{lesson_index[id]}" as="script" fetchpriority="low">'
+    if entry_script not in html:
+        raise ValueError(f"Missing reader entry script: {id}")
+    html = html.replace(entry_script, preload + entry_script, 1)
     (read_dir / f"{id}.html").write_text(html, encoding="utf-8")
 sitemap = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
 sitemap += ''.join(f'  <url><loc>{escape(link)}</loc></url>\n' for link in urls) + '</urlset>\n'
