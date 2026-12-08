@@ -622,3 +622,8 @@ button[aria-pressed=true],button:hover{color:var(--paper)}
 .data-swatch.series-1{border-top-style:dashed;border-color:var(--ink)}
 
 .historical-controls select{min-height:44px;padding:.3rem .6rem;color:var(--ink);background:var(--paper);border:1px solid var(--muted);border-radius:8px;font:inherit}
+
+.graph-lists li small{display:block;color:var(--muted);margin:0 0 .45rem}
+@media(max-width:600px){
+ #graph-neighborhood,#graph-overview{display:none}
+}

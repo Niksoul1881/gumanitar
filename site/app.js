@@ -1484,12 +1484,15 @@ function drawGraphOverview(rows, selected, route){
 }
 const graphSmallScreen=window.matchMedia?.('(max-width: 600px)');
 let graphOptionsKey='';
+function matchesGraphState(record,filter){
+ const id=record.id,published=!!d.chapters[id];
+ return !filter||filter==='ready'&&published||filter==='read'&&!!read[id]||
+  filter==='unread'&&published&&!read[id]||filter==='planned'&&!published;
+}
 function renderGraph(preferred=graphId){
  const opts=$('graph-topic'), panel=$('graph-panel'), filter=$('graph-state').value, areaCode=$('graph-area').value, step=$('graph-step').value;
  const showRoute=$('graph-route-mode').checked;
- const rows=d.records.filter(r=>(!areaCode||r.area===areaCode)&&(!step||stepOf(r)===step)&&(!filter||
-  filter==='ready'&&d.chapters[r.id]||filter==='read'&&read[r.id]||
-  filter==='unread'&&d.chapters[r.id]&&!read[r.id]||filter==='planned'&&!d.chapters[r.id]));
+ const rows=d.records.filter(r=>(!areaCode||r.area===areaCode)&&(!step||stepOf(r)===step)&&matchesGraphState(r,filter));
  panel.replaceChildren();
  const key=rows.map(r=>r.id).join(',');
  if(key!==graphOptionsKey){
@@ -1517,13 +1520,15 @@ function renderGraph(preferred=graphId){
   if(route.nodes.some(id=>!rows.some(r=>r.id===id)))box.append(el('p','Фильтры скрывают часть узлов на схеме. В списке цепочка приведена целиком.'));
   panel.append(box);
  }
- if(graphView!=='all'&&!showRoute&&(left.length>8||right.length>8))panel.append(el('p','На схеме показано до восьми тем с каждой стороны. Полные списки ниже.'));
+ if(!graphSmallScreen?.matches&&graphView!=='all'&&!showRoute&&(left.length>8||right.length>8))panel.append(el('p','На схеме показано до восьми тем с каждой стороны. Полные списки ниже.'));
  const lists=el('div','');lists.className='graph-lists';
  for(const [label,keys] of [['Сначала прочитай',left],['Открывает темы',right]]){
   const block=el('section','');block.append(el('h3',label));
   if(!keys.length)block.append(el('p','Нет прямых связей.'));
   else {const list=el('ul','');for(const key of keys){
-   const item=el('li',''), link=el('a',key+' · '+byId.get(key).title);link.href='#graph-'+key;item.append(link);list.append(item);
+   const item=el('li',''), related=byId.get(key), link=el('a',key+' ? '+related.title);link.href='#graph-'+key;
+   const progress=!d.chapters[key]?'В плане':read[key]?'Прочитано':readerOffset(positions[key])>0?'Начато':'Не начато';
+   item.append(link,el('small',d.areas[related.area]+' ? '+progress));list.append(item);
   }block.append(list);}
   lists.append(block);
  }
@@ -1989,7 +1994,12 @@ function chapter(initial=false){
  const graphMatch=location.hash.match(/^#graph(?:-([A-Z]-\d+))?$/);
  if(graphMatch){
   const id=graphMatch[1];
-  if(id&&byId.has(id)&&id!==graphId){$('graph-area').value='';$('graph-state').value='';$('graph-step').value='';}
+  if(id&&byId.has(id)&&id!==graphId){
+   const target=byId.get(id), area=$('graph-area'), state=$('graph-state'), step=$('graph-step');
+   if(area.value&&area.value!==target.area)area.value='';
+   if(state.value&&!matchesGraphState(target,state.value))state.value='';
+   if(step.value&&step.value!==stepOf(target))step.value='';
+  }
   mode('graph');renderGraph(id);$('graph-title').focus({preventScroll:true});$('graph').scrollIntoView();return;
  }
  if(location.hash.startsWith('#source-')){

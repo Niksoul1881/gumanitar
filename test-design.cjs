@@ -483,6 +483,21 @@ async function main(){
   assert.deepEqual(await evaluate(getMapYears),[1993,1950]);
   console.log('Historical atlas: comparison permalink, comparison control and chapter return preserve both years');
 
+  await send('Emulation.setDeviceMetricsOverride',{width:390,height:844,deviceScaleFactor:1,mobile:false});
+  await send('Page.navigate',{url:origin+'/?graph-mobile=1#graph-E-01'});
+  await until('!!document.querySelector(".graph-lists a[href=\\"#graph-E-02\\"]")');
+  assert(await evaluate('getComputedStyle(document.querySelector("#graph-overview")).display==="none" && !document.querySelector("#graph-panel svg")'));
+  await evaluate('document.querySelector("#graph-area").value="E";document.querySelector("#graph-state").value="ready";document.querySelector("#graph-state").onchange()');
+  await evaluate('document.querySelector(".graph-lists a[href=\\"#graph-E-02\\"]").click()');
+  await until('document.querySelector("#graph-topic").value==="E-02"');
+  assert(await evaluate('document.querySelector("#graph-area").value==="E" && document.querySelector("#graph-state").value==="ready" && !!document.querySelector(".graph-lists li small").textContent'));
+  await evaluate('document.querySelector(".graph-lists a[href=\\"#graph-E-01\\"]").click()');
+  await until('document.querySelector("#graph-topic").value==="E-01"');
+  await evaluate('document.querySelector(".graph-lists a[href=\\"#graph-O-10\\"]").click()');
+  await until('document.querySelector("#graph-topic").value==="O-10"');
+  assert(await evaluate('document.querySelector("#graph-area").value==="" && document.querySelector("#graph-state").value==="ready"'));
+  console.log('Mobile graph: list links show status and preserve compatible filters across topic navigation');
+
   if(process.env.INTERACTION_REPORT==='1'){
    await send('Page.enable');
    await send('Emulation.setDeviceMetricsOverride',{width:390,height:844,deviceScaleFactor:1,mobile:false});
