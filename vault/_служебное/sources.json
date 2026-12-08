@@ -3346,5 +3346,32 @@
     "coverage": {
       "M-11": "Шкала 0–100, доходы либо потребление и ограничения международной сопоставимости."
     }
+  },
+  {
+    "id": "OPENSTAX-PROBABILITY-34",
+    "title": "OpenStax. Probability Theory",
+    "kind": "методическое руководство или учебник",
+    "url": "https://openstax.org/books/principles-data-science/pages/3-4-probability-theory",
+    "coverage": {
+      "M-12": "Условная вероятность, различие направлений условия и формула Байеса."
+    }
+  },
+  {
+    "id": "STATCAN-CONFIDENCE-101",
+    "title": "Statistics Canada. Confidence intervals",
+    "kind": "методическое руководство или учебник",
+    "url": "https://www.statcan.gc.ca/en/wtc/data-literacy/catalogue/892000062022003",
+    "coverage": {
+      "M-12": "Доверительный интервал и неопределённость выборочной оценки."
+    }
+  },
+  {
+    "id": "BERKELEY-CI-STARK",
+    "title": "University of California, Berkeley. Confidence Intervals",
+    "kind": "методическое руководство или учебник",
+    "url": "https://www.stat.berkeley.edu/~stark/SticiGui/Text/confidenceIntervals.htm",
+    "coverage": {
+      "M-12": "Долговременное покрытие процедуры при повторении выборок."
+    }
   }
 ]
