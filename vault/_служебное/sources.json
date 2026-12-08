@@ -861,7 +861,8 @@
     "kind": "историческое или аналитическое разъяснение",
     "url": "https://www.federalreservehistory.org/essays/great-recession-and-its-aftermath",
     "coverage": {
-      "E-28": "Ипотечные потери и финансовый стресс с 2007 года."
+      "E-28": "Ипотечные потери и финансовый стресс с 2007 года.",
+      "H-38": "Финансовый стресс 2007 года, кризис 2008-го и международные связи."
     }
   },
   {
@@ -4764,6 +4765,42 @@
     "url": "https://documents1.worldbank.org/curated/en/558311468766241711/pdf/multi0page.pdf#page=44",
     "coverage": {
       "H-37": "Исторические оценки годового роста ВВП КНР для графика."
+    }
+  },
+  {
+    "id": "JSTOR-FUKUYAMA-1989",
+    "title": "Francis Fukuyama. The End of History?",
+    "kind": "первичный, библиотечный или исследовательский источник",
+    "url": "https://www.jstor.org/stable/24027184?seq=1",
+    "coverage": {
+      "H-38": "Исходный тезис об идеологической эволюции, опубликованный в 1989 году."
+    }
+  },
+  {
+    "id": "WTO-CHINA-2001",
+    "title": "WTO. China accession",
+    "kind": "первичный, библиотечный или исследовательский источник",
+    "url": "https://www.wto.org/English/thewto_e/acc_e/a1_chine_e.htm",
+    "coverage": {
+      "H-38": "Дата вступления Китая в ВТО."
+    }
+  },
+  {
+    "id": "EU-2004-ENLARGEMENT",
+    "title": "European Union. History of the EU, 2000–09",
+    "kind": "первичный, библиотечный или исследовательский источник",
+    "url": "https://european-union.europa.eu/principles-countries-history/history-eu/2000-09_en",
+    "coverage": {
+      "H-38": "Присоединение десяти стран к ЕС в 2004 году."
+    }
+  },
+  {
+    "id": "UN-RWANDA-1994",
+    "title": "United Nations. Rwanda genocide: historical background",
+    "kind": "первичный, библиотечный или исследовательский источник",
+    "url": "https://www.un.org/en/preventgenocide/rwanda/historical-background.shtml",
+    "coverage": {
+      "H-38": "Геноцид 1994 года и международная реакция."
     }
   }
 ]
