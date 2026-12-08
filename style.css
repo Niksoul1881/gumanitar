@@ -339,3 +339,5 @@ button[aria-pressed=true],button:hover{color:var(--paper)}
 @media(prefers-reduced-motion:reduce){
  ::view-transition-group(*),::view-transition-old(*),::view-transition-new(*){animation-duration:0s!important}
 }
+
+#personal-storage-status{padding:.75rem;border:1px solid var(--accent);border-radius:12px;background:var(--surface);color:var(--ink)}

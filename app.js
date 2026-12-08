@@ -3,6 +3,98 @@ const d=window.CATALOGUE, $=id=>document.getElementById(id);
 const siteRoot=document.currentScript?.src?new URL('.',document.currentScript.src):null;
 const sitePath=path=>siteRoot?new URL(path,siteRoot).href:path;
 const homePath=()=>siteRoot?.href||location.pathname;
+const personalKeys=['eg-read','eg-reader-v1','eg-position-v1','eg-exercises-v1','eg-review-v1','eg-theme','eg-latest'];
+const personalClockKey='eg-personal-clock-v1';
+let personalDb=null, clock=0;
+function readClock(){
+ try{const clocks=JSON.parse(localStorage.getItem(personalClockKey)||'{}');return clocks&&typeof clocks==='object'?clocks:{};}
+ catch{return {};}
+}
+function openPersonalDB(){
+ return new Promise(resolve=>{
+  let req;
+  try{req=window.indexedDB.open('gumanitar-personal',1);}catch{resolve(null);return;}
+  let finished=false;
+  const finish=db=>{if(finished){db?.close();return;}finished=true;resolve(db);};
+  req.onupgradeneeded=()=>{req.result.createObjectStore('records',{keyPath:'key'});};
+  req.onsuccess=()=>finish(req.result);
+  req.onerror=req.onblocked=()=>finish(null);
+ });
+}
+function personalTransaction(db,mode,run){
+ return new Promise((resolve,reject)=>{
+  try{
+   const tx=db.transaction('records',mode);
+   const getResult=run(tx.objectStore('records'));
+   tx.oncomplete=()=>resolve(getResult?.());
+   tx.onabort=tx.onerror=()=>reject(tx.error||new Error('Local database transaction failed'));
+  }catch(error){reject(error);}
+ });
+}
+function commitPersonal(db,records){
+ return personalTransaction(db,'readwrite',store=>{
+  for(const record of records){
+   const old=store.get(record.key);
+   old.onsuccess=()=>{if(!old.result||old.result.updatedAt<=record.updatedAt)store.put(record);};
+  }
+ });
+}
+function writePersonal(values){
+ const clocks=readClock(), snapshots={};
+ let localOK=true;
+ const now=clock=Math.max(Date.now(),clock+1,...Object.values(clocks).filter(Number.isSafeInteger).map(n=>n+1));
+ const records=Object.entries(values).map(([key,value])=>({key,value,updatedAt:now}));
+ try{
+  for(const {key} of records)snapshots[key]=localStorage.getItem(key);
+  snapshots[personalClockKey]=localStorage.getItem(personalClockKey);
+  for(const {key,value} of records){localStorage.setItem(key,value);clocks[key]=now;}
+  localStorage.setItem(personalClockKey,JSON.stringify(clocks));
+ }catch(e){
+  localOK=false;
+  try{for(const [key,value] of Object.entries(snapshots))value===null?localStorage.removeItem(key):localStorage.setItem(key,value);}catch{}
+  if(!personalDb)throw e;
+ }
+ if(personalDb)commitPersonal(personalDb,records).catch(()=>{
+  if(!localOK){
+   const status=$('personal-storage-status');
+   status.hidden=false;status.textContent='Не удалось сохранить данные в браузере. До закрытия страницы скачай копию из раздела «Мой прогресс».';
+  }
+ });
+}
+async function initializePersonalState(){
+ const db=await openPersonalDB();
+ if(!db)return;
+ try{
+  const stored=await personalTransaction(db,'readonly',store=>{const request=store.getAll();return ()=>request.result;});
+  const byKey=new Map(stored.map(record=>[record.key,record]));
+  const clocks=readClock(), merged={}, seed=[];
+  for(const key of personalKeys){
+   let value=null;
+   try{value=localStorage.getItem(key);}catch{}
+   const localStamp=Number.isSafeInteger(clocks[key])?clocks[key]:0;
+   const disk=byKey.get(key);
+   if(value!==null&&(!disk||localStamp>disk.updatedAt)){
+    seed.push({key,value,updatedAt:localStamp});merged[key]=value;
+   }else if(disk){
+    merged[key]=disk.value;clock=Math.max(clock,disk.updatedAt);
+   }
+  }
+  if(seed.length)await commitPersonal(db,seed);
+  personalDb=db;
+  db.onversionchange=()=>{db.close();if(personalDb===db)personalDb=null;};
+  hydratePersonal(merged);
+ }catch{db.close();}
+}
+function hydratePersonal(values){
+ const obj=(key,current)=>{
+  try{const entry=JSON.parse(values[key]);return entry&&typeof entry==='object'&&!Array.isArray(entry)?entry:current;}catch{return current;}
+ };
+ read=obj('eg-read',read);reader=obj(readerKey,reader);positions=obj(positionKey,positions);
+ exerciseAnswers=obj(exerciseKey,exerciseAnswers);reviews=obj(reviewKey,reviews);
+ if(themeOptions.includes(values['eg-theme']))theme=values['eg-theme'];
+ if(d.chapters[values['eg-latest']])latest=values['eg-latest'];
+ applyTheme();updateContinue();renderSaved();updateRoute();
+}
 function setupEvidence(r){
  const label=editorialLabel(r.id), key=editorialKey(r.id), ids=r.sources||[];
  const badge=$('editorial-badge'), details=$('lesson-evidence'), list=$('lesson-evidence-list');
@@ -76,7 +168,7 @@ try{theme=localStorage.getItem('eg-theme')||theme;latest=localStorage.getItem('e
 if(!themeOptions.includes(theme))theme='system';
 function applyTheme(){if(document.documentElement)document.documentElement.dataset.theme=theme;$('theme').textContent=themeLabels[theme];}
 applyTheme();
-$('theme').onclick=()=>{theme=themeOptions[(themeOptions.indexOf(theme)+1)%themeOptions.length];try{localStorage.setItem('eg-theme',theme);}catch{}applyTheme();};
+$('theme').onclick=()=>{theme=themeOptions[(themeOptions.indexOf(theme)+1)%themeOptions.length];try{writePersonal({'eg-theme':theme});}catch{}applyTheme();};
 function updateContinue(){const id=d.chapters[latest]?latest:'O-01';const c=$('continue-reading');c.href='#'+id;c.textContent=latest&&d.chapters[latest]?'Продолжить · '+id:'Начать читать';}
 updateContinue();
 $('hero-stats').textContent=d.records.length+' тем  ·  '+Object.keys(d.areas).length+' областей  ·  '+Object.keys(d.chapters).length+' доступных глав';
@@ -228,7 +320,7 @@ function saveReader(change){
  if(!d.chapters[active])return false;
  const record={...reader[active],...change}, next={...reader};
  if(record.bookmark||record.note)next[active]=record;else delete next[active];
- try{localStorage.setItem(readerKey,JSON.stringify(next));}catch{return false;}
+ try{writePersonal({[readerKey]:JSON.stringify(next)});}catch{return false;}
  reader=next;renderSaved();return true;
 }
 function showBookmark(){
@@ -297,7 +389,7 @@ function exerciseEditor(id,slot,question){
  save.onclick=()=>{
   const text=field.value.trim(), next={...exerciseAnswers};
   if(text)next[key]={id,question,text};else delete next[key];
-  try{localStorage.setItem(exerciseKey,JSON.stringify(next));}
+  try{writePersonal({[exerciseKey]:JSON.stringify(next)});}
   catch{status.textContent='Сохранить не удалось. Текст остался в поле.';return;}
   exerciseAnswers=next;
   summary.textContent=text?'Ответ сохранён · изменить':'Записать свой ответ';
@@ -549,7 +641,7 @@ try{positions=JSON.parse(localStorage.getItem(positionKey)||'{}')||{};}catch{}
 function savePosition(){
  if(!currentPosition||currentPosition.id!==active||!d.chapters[active])return;
  if(currentPosition.offset<1)delete positions[active];else positions[active]=currentPosition.offset;
- try{localStorage.setItem(positionKey,JSON.stringify(positions));}catch{}
+ try{writePersonal({[positionKey]:JSON.stringify(positions)});}catch{}
 }
 function measureReader(){
  motionFrame=0;
@@ -1055,7 +1147,7 @@ function chapter(){
  savePosition();currentPosition=null;renderedLesson='';focusBlocks=[];focusedBlock=null;
  foldReaderOutline();$('reader-outline-toggle').hidden=true;
  active=r.id; mode('chapter');applyFocus();
- if(ready){latest=r.id;try{localStorage.setItem('eg-latest',latest);}catch{}updateContinue();}
+ if(ready){latest=r.id;try{writePersonal({'eg-latest':latest});}catch{}updateContinue();}
  $('status').textContent=[r.id,d.areas[r.area],r.step].filter(Boolean).join(' · ');
  setupEvidence(r);
  $('chapter').setAttribute('style','--subject:'+accent[r.area]);
@@ -1271,7 +1363,7 @@ function renderPractice(advance=false){
    const k=keyFor(card), previous=reviews[k]?.days||0;
    const days=[0,1,Math.min(30,Math.max(1,previous*2)),Math.min(60,Math.max(3,previous*3))][index];
    reviews[k]={days,due:Date.now()+(days?days*DAY:600000)};
-   try {localStorage.setItem(reviewKey,JSON.stringify(reviews));}catch{}
+   try {writePersonal({[reviewKey]:JSON.stringify(reviews)});}catch{}
    renderPractice(true);
   };
   marks.push(b);controls.append(b);
@@ -1336,14 +1428,8 @@ function restoreStudyBackup(backup){
    next[k][key]=value;added++;
   }
  }
- const snapshots={};
- try{
-  for(const key of Object.values(backupKeys))snapshots[key]=localStorage.getItem(key);
-  for(const [kind,key] of Object.entries(backupKeys))localStorage.setItem(key,JSON.stringify(next[kind]));
- }catch{
-  try{for(const [key,value] of Object.entries(snapshots))value===null?localStorage.removeItem(key):localStorage.setItem(key,value);}catch{}
-  throw new Error('Браузер не смог сохранить импорт. Проверь доступное место и настройки хранения.');
- }
+ try{writePersonal(Object.fromEntries(Object.entries(backupKeys).map(([kind,key])=>[key,JSON.stringify(next[kind])])));}
+ catch{throw new Error('Браузер не смог сохранить импорт. Проверь доступное место и настройки хранения.');}
  read=next.read;reader=next.notes;positions=next.positions;exerciseAnswers=next.exercises;reviews=next.reviews;
  render();renderSaved();updateRoute();
  if(currentMode==='progress')renderProgress();
@@ -1433,5 +1519,7 @@ $('back').onclick=()=>{
  if(returnMode==='route'){location.hash=lastWeek?'#week-'+lastWeek:'#route';chapter();return;}
  history.replaceState(null,'',homePath());mode(returnMode);
 };
-$('read').onclick=()=>{read[active]=true;try{localStorage.setItem('eg-read',JSON.stringify(read));}catch{} render();updateRoute();$('read').textContent='Прочитано ✓';};
-$('search').addEventListener('input',()=>{topicLimit=24;render();});window.addEventListener('hashchange',chapter);renderConstellation();render();chapter();
+$('read').onclick=()=>{read[active]=true;try{writePersonal({'eg-read':JSON.stringify(read)});}catch{} render();updateRoute();$('read').textContent='Прочитано ✓';};
+$('search').addEventListener('input',()=>{topicLimit=24;render();});window.addEventListener('hashchange',chapter);renderConstellation();
+const boot=()=>{render();chapter();};
+if(window.indexedDB)initializePersonalState().then(boot,boot);else boot();
