@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 343" role="img" aria-labelledby="t d">
+<title id="t">Рамка и монтажное место отдельного плана</title><desc id="d">Схема крупности фигуры и двух допустимых мест плана: перед историей и после неё.</desc>
+<rect width="760" height="343" rx="22" fill="#f3eddf"/>
+<g font-family="Georgia,serif" fill="#222922">
+<text x="34" y="46" font-size="26">Рамка и монтажное место плана</text>
+<rect x="34" y="82" width="247" height="157" rx="12" fill="#d2ded3" stroke="#66786a"/>
+<circle cx="158" cy="128" r="31" fill="#66786a"/><path d="M92 229Q98 161 158 161Q218 161 225 229Z" fill="#66786a"/>
+<path d="M147 126h7m8 0h7" stroke="#f3eddf" stroke-width="2"/>
+<text x="34" y="262" font-size="15">Схема крупности, не кадр из фильма</text>
+<text x="331" y="106" font-size="17">В начале — ожидание угрозы</text>
+<rect x="331" y="119" width="155" height="45" rx="8" fill="#783524"/><rect x="508" y="119" width="192" height="45" rx="8" fill="#d2ded3"/>
+<text x="408" y="148" text-anchor="middle" fill="#fff">План</text><text x="604" y="148" text-anchor="middle">История</text>
+<text x="331" y="208" font-size="17">В конце — смена дистанции</text>
+<rect x="331" y="222" width="192" height="45" rx="8" fill="#d2ded3"/><rect x="545" y="222" width="155" height="45" rx="8" fill="#783524"/>
+<text x="427" y="251" text-anchor="middle">История</text><text x="622" y="251" text-anchor="middle" fill="#fff">План</text>
+<path d="M489 141h15m-4-4 4 4-4 4M526 244h15m-4-4 4 4-4 4" fill="none" stroke="#66786a" stroke-width="2"/>
+<text x="34" y="311" font-size="15">Содержание плана то же, а ближайший контекст и возможный эффект меняются.</text>
+</g></svg>
