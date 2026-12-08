@@ -524,3 +524,5 @@ button[aria-pressed=true],button:hover{color:var(--paper)}
 #reading .inline-debate :is(h3,h4){margin:.65rem 0 .35rem}
 .inline-debate .debate-controls{margin-top:.7rem}
 .inline-debate a{overflow-wrap:anywhere}
+
+#reading .reader-diagram{max-height:min(65svh,450px);object-fit:contain}
