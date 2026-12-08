@@ -1,5 +1,6 @@
 from pathlib import Path
 import csv
+import hashlib
 import json
 import re
 
@@ -71,3 +72,11 @@ with (root / "site/review.tsv").open("w", encoding="utf-8", newline="") as strea
     writer = csv.writer(stream, delimiter="\t", lineterminator="\n")
     for card in sorted(cards, key=lambda x: (x["chapter"], x["question"])):
         writer.writerow((card["question"], card["answer"], card["chapter"]))
+
+# Fingerprint the offline core so updated chapters install as one new edition.
+offline = hashlib.sha256()
+for name in ("index.html", "app.js", "style.css", "catalogue.js", "review.tsv",
+             "manifest.webmanifest", "icons/atlas.svg", "sw.js"):
+    offline.update((root / "site" / name).read_bytes().replace(b"\r\n", b"\n"))
+(root / "site/offline-version.js").write_text(
+    f'self.EG_OFFLINE_REV = "{offline.hexdigest()[:16]}";\n', encoding="utf-8")

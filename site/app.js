@@ -111,6 +111,31 @@ function renderReading(markdown, out=$('reading'), outline=null){
   out.append(para);
  }
 }
+function prepareOffline(){
+ const status=$('offline-status');
+ if(typeof navigator==='undefined'||!navigator.serviceWorker){
+  status.textContent='Офлайн-чтение недоступно в этом режиме.';
+  return;
+ }
+ status.textContent='Подготовка офлайн-копии…';
+ navigator.serviceWorker.ready.then(reg=>{
+  const channel=new MessageChannel();
+  const timer=setTimeout(()=>{channel.port1.close();if(!$('chapter').hidden&&active===lesson)status.textContent='Офлайн-копия ещё не подтверждена.';},12000);
+  const lesson=active;
+  channel.port1.onmessage=event=>{
+   clearTimeout(timer);
+   channel.port1.close();
+   if(!$('chapter').hidden&&active===lesson)status.textContent=event.data.ok?'Глава сохранена для офлайн-чтения':'Не все иллюстрации сохранены офлайн';
+  };
+  const urls=[...$('reading').querySelectorAll('img')].map(img=>img.src);
+  reg.active.postMessage({type:'CACHE_LESSON_IMAGES',urls},[channel.port2]);
+ });
+}
+if(typeof navigator!=='undefined'&&navigator.serviceWorker){
+ navigator.serviceWorker.register('./sw.js',{updateViaCache:'none'}).catch(()=>{
+  $('offline-status').textContent='Не удалось подготовить офлайн-копию.';
+ });
+}
 function chapter(){
  if(location.hash==='#week-12'){mode('route');$('week-12').scrollIntoView();return;}
  const r=d.records.find(r=>r.id===location.hash.slice(1));
@@ -129,7 +154,8 @@ function chapter(){
  $('read').hidden=!ready;
  const outline=$('chapter-outline');
  outline.replaceChildren();
- if(ready){renderReading(d.chapters[r.id], $('reading'), outline);}
+ $('offline-status').textContent='';
+ if(ready){renderReading(d.chapters[r.id], $('reading'), outline);if(typeof navigator!=='undefined')prepareOffline();}
  else{
   $('status').textContent=r.id+' ? В ПЛАНЕ';
   $('reading').replaceChildren(el('p','Эта глава ещё не написана.'));
