@@ -628,11 +628,36 @@ function addOutlineStop(outline, heading, title){
  jump.onclick=()=>{foldReaderOutline();heading.focus({preventScroll:true});heading.scrollIntoView({block:'start'});};
  outline.append(jump);outlineStops.push({heading,jump});
 }
+
+let webpCapability, webpSupported=false;
+function supportsWebp(){
+ if(webpCapability)return webpCapability;
+ webpCapability=new Promise(resolve=>{
+  const sample=new Image();
+  sample.onload=()=>resolve(webpSupported=sample.width===1);
+  sample.onerror=()=>resolve(false);
+  sample.src='data:image/webp;base64,UklGRh4AAABXRUJQVlA4TBEAAAAvAAAAAAfQ//73v/+BiOh/AAA=';
+ });
+ return webpCapability;
+}
 function figureFor(filename, alt, number){
  const figure=el('figure',''), img=el('img',''), size=d.assetSizes[filename];
  figure.className='reader-figure';
  img.alt=alt;if(size){[img.width,img.height]=size;img.setAttribute('style','aspect-ratio:'+size[0]+'/'+size[1]);}
- img.loading='lazy';img.decoding='async';img.src=sitePath('assets/'+filename);
+ img.loading='lazy';img.decoding='async';
+ const variants=d.mediaPreviews[filename];
+ let illustration=img;
+ if(variants?.length){
+  const picture=el('picture',''), source=el('source','');
+  source.type='image/webp';
+  source.srcset=variants.map(v=>sitePath('assets/'+v.file)+' '+v.width+'w').join(', ');
+  source.sizes='(max-width: 700px) calc(100vw - 42px), 680px';
+  const full=sitePath('assets/'+variants.at(-1).file);
+  img.setAttribute('data-webp-full',full);
+  picture.append(source,img);illustration=picture;
+ }
+ img.src=sitePath('assets/'+filename);
+
  const caption=el('figcaption','Рис. '+number+'. '+alt);
 
  const evidence=el('div','');evidence.className='figure-evidence';
@@ -659,7 +684,8 @@ function figureFor(filename, alt, number){
  zoom.setAttribute('aria-label','Увеличить рисунок '+number);
  zoom.onclick=()=>{
   const modal=$('figure-dialog'), preview=$('figure-dialog-image');
-  preview.src=img.src;preview.alt=img.alt;
+  const full=img.getAttribute('data-webp-full');
+  preview.src=full&&(webpSupported||img.currentSrc?.endsWith('.webp'))?full:img.src;preview.alt=img.alt;
   $('figure-dialog-caption').textContent=caption.textContent;
   $('figure-dialog-source').replaceChildren();
   if(evidence.children.length){
@@ -670,7 +696,7 @@ function figureFor(filename, alt, number){
   else $('figure-dialog-source').textContent='Сведения о происхождении и лицензии ещё не сверены.';
   modal.showModal();
  };
- figure.append(img,zoom,caption);if(evidence.children.length)figure.append(evidence);return {figure,caption};
+ figure.append(illustration,zoom,caption);if(evidence.children.length)figure.append(evidence);return {figure,caption};
 }
 $('figure-dialog').addEventListener('close',()=>{$('figure-dialog-image').removeAttribute('src');});
 
@@ -888,14 +914,17 @@ function renderReading(markdown, out=$('reading'), outline=null){
  }
  insertDebate();
 }
-function prepareOffline(){
+async function prepareOffline(){
  const status=$('offline-status'),lesson=active;
- const urls=[d.chapters[lesson],...$('reading').querySelectorAll('img')].map(img=>typeof img==='string'?new URL(sitePath(img),location.href).href:img.src);
+ const images=[...$('reading').querySelectorAll('img')];
  if(typeof navigator==='undefined'||!navigator.serviceWorker){
   status.textContent='Офлайн-чтение недоступно в этом режиме.';
   return;
  }
  status.textContent='Подготовка офлайн-копии…';
+ const useWebp=images.some(img=>img.hasAttribute('data-webp-full'))&&await supportsWebp();
+ if(active!==lesson||$('chapter').hidden)return;
+ const urls=[sitePath(d.chapters[lesson]),...images.map(img=>useWebp&&img.getAttribute('data-webp-full')||img.src)];
  navigator.serviceWorker.ready.then(reg=>{
   const channel=new MessageChannel();
   const timer=setTimeout(()=>{channel.port1.close();if(!$('chapter').hidden&&active===lesson)status.textContent='Офлайн-копия ещё не подтверждена.';},12000);

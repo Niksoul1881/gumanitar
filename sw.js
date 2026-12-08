@@ -25,6 +25,21 @@ const isImage=address=>{
  return u.origin===scope.origin && u.pathname.startsWith(scope.pathname+'assets/') && /\.(svg|png|webp|avif)$/i.test(u.pathname);
 };
 
+const previewGroup=address=>{
+ const u=new URL(address,scope);
+ if(!isImage(address))return null;
+ return u.pathname.match(/^(.*-[0-9a-f]{12})-\d+\.webp$/)?.[1]||null;
+};
+async function imageFallback(address,error){
+ const group=previewGroup(address);
+ if(!group)throw error;
+ const cache=await caches.open(lessonCache);
+ const choices=(await cache.keys()).filter(key=>previewGroup(key.url)===group);
+ choices.sort((a,b)=>parseInt(b.url.match(/-(\d+)\.webp$/)?.[1]||'0',10)-parseInt(a.url.match(/-(\d+)\.webp$/)?.[1]||'0',10));
+ if(choices.length)return cache.match(choices[0]);
+ throw error;
+}
+
 self.addEventListener('install',event=>{
  event.waitUntil((async()=>{
   const cache=await caches.open(CACHE);
@@ -39,7 +54,7 @@ self.addEventListener('activate',event=>{
  })());
 });
 async function saveFile(address){
- const cache=await caches.open(isLesson(address)||isData(address)||isSearchAsset(address)?lessonCache:CACHE);
+ const cache=await caches.open(isLesson(address)||isData(address)||isSearchAsset(address)||previewGroup(address)?lessonCache:CACHE);
  const existing=await cache.match(address);
  if(existing)return existing;
  const response=await fetch(address);
@@ -74,6 +89,6 @@ self.addEventListener('fetch',event=>{
  }else if(shellUrls.has(u.origin+u.pathname)){
   event.respondWith(caches.open(CACHE).then(async cache=>(await cache.match(u.origin+u.pathname))||fetch(request)));
  }else if(isImage(request.url)||isLesson(request.url)||isData(request.url)||isSearchAsset(request.url)){
-  event.respondWith(saveFile(request.url));
+  event.respondWith(saveFile(request.url).catch(error=>imageFallback(request.url,error)));
  }
 });
