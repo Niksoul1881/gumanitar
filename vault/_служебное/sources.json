@@ -2516,5 +2516,23 @@
     "coverage": {
       "L-02": "Различение вопросов о голосе и доступе к опыту."
     }
+  },
+  {
+    "id": "POE-TELL-TALE-HEART-UVA",
+    "title": "Edgar Allan Poe. The Tell-Tale Heart",
+    "url": "https://anthology.lib.virginia.edu/work/Poe/poe-tell-tale",
+    "kind": "первичный источник",
+    "coverage": {
+      "L-03": "Первичный текст для анализа самоописания, слуха и финала."
+    }
+  },
+  {
+    "id": "LHN-UNRELIABILITY",
+    "title": "Living Handbook of Narratology. Unreliability",
+    "url": "https://www-archiv.fdm.uni-hamburg.de/lhn/node/66.html",
+    "kind": "справочный источник",
+    "coverage": {
+      "L-03": "Текстовые признаки повествовательной ненадёжности."
+    }
   }
 ]
