@@ -64,5 +64,125 @@
     "kind": "data-figure",
     "credit": "Статистическое бюро Японии · население по возрасту на 1 октября 2024 года",
     "url": "https://www.stat.go.jp/english/data/jinsui/2024np/index.html"
+  },
+  "D-10.svg": {
+    "kind": "illustrative",
+    "credit": "Схема вымышленного водосбора, не карта реального места.",
+    "url": "https://github.com/Niksoul1881/gumanitar/commit/7b27a84666ee969148dd12c0c17410cb499e4f7a"
+  },
+  "D-14.svg": {
+    "kind": "illustrative",
+    "credit": "Учебная схема условного региона и связей между поселениями.",
+    "url": "https://github.com/Niksoul1881/gumanitar/commit/879599bfadc801b27cace452d9ef5a39cdd3fb05"
+  },
+  "E-03.svg": {
+    "kind": "illustrative",
+    "credit": "Учебные кривые спроса и предложения. Числа условные.",
+    "url": "https://github.com/Niksoul1881/gumanitar/commit/9f773819732b7e0d4e36e800a5da7e7092ed4ca3"
+  },
+  "E-05.svg": {
+    "kind": "illustrative",
+    "credit": "Схема конкурентного и монопольного исходов. Числа условные.",
+    "url": "https://github.com/Niksoul1881/gumanitar/commit/7fd0abf5159cb4db6a9cd10f70f641526c1da1c9"
+  },
+  "E-10.svg": {
+    "kind": "illustrative",
+    "credit": "Учебное сравнение трёх схем выплат при заданном денежном потоке.",
+    "url": "https://github.com/Niksoul1881/gumanitar/commit/e951597a1f0ddf125b0ff3227369e15f323a4f29"
+  },
+  "E-11.svg": {
+    "kind": "illustrative",
+    "credit": "Учебный пример расчёта номинального и реального выпуска.",
+    "url": "https://github.com/Niksoul1881/gumanitar/commit/804f6b020421e922b88c0bbcf89d58c440ac74e5"
+  },
+  "E-12.svg": {
+    "kind": "illustrative",
+    "credit": "Учебный пример роста индекса. Числа условные.",
+    "url": "https://github.com/Niksoul1881/gumanitar/commit/efc8cc2a667daad66c143730c671512a6f558402"
+  },
+  "E-14.svg": {
+    "kind": "illustrative",
+    "credit": "Теоретические кривые модели Солоу, не наблюдения по странам.",
+    "url": "https://github.com/Niksoul1881/gumanitar/commit/fe14823557b6d3e314092f60d49ff1d006e88f6f"
+  },
+  "E-18.svg": {
+    "kind": "illustrative",
+    "credit": "Учебное сравнение стоимости владения. Числа условные.",
+    "url": "https://github.com/Niksoul1881/gumanitar/commit/a540bbc84c4bc12abfa69ebd6d56b7a6ad09fdf4"
+  },
+  "E-19.svg": {
+    "kind": "illustrative",
+    "credit": "Учебный расчёт пенсионных взносов, не данные о пенсионной системе.",
+    "url": "https://github.com/Niksoul1881/gumanitar/commit/e0862ecd97b2456dc8ab9126cd494b55c3632a00"
+  },
+  "E-21.svg": {
+    "kind": "illustrative",
+    "credit": "Учебный расчёт стоимости платежа при двух заданных курсах.",
+    "url": "https://github.com/Niksoul1881/gumanitar/commit/90e0040785b56b5e10c6c1452525b28aa92a022b"
+  },
+  "E-24.svg": {
+    "kind": "illustrative",
+    "credit": "Учебный пример пересчёта долларового платежа в местную валюту.",
+    "url": "https://github.com/Niksoul1881/gumanitar/commit/a3cb69e3bf0c22bd5dab588ee1f8592aa747ac9c"
+  },
+  "E-26.svg": {
+    "kind": "illustrative",
+    "credit": "Учебный пример экспортного контракта, не статистика отрасли.",
+    "url": "https://github.com/Niksoul1881/gumanitar/commit/ebf46d63e918332f54d5182b40fd40bc539bfef4"
+  },
+  "E-27.svg": {
+    "kind": "illustrative",
+    "credit": "Учебные распределения доходов с одинаковым средним.",
+    "url": "https://github.com/Niksoul1881/gumanitar/commit/803e92b12a1c3efb4e10ac6f9ffbc4aa18b056e4"
+  },
+  "G-04.svg": {
+    "kind": "illustrative",
+    "credit": "Схема условного материка, не карта реального региона.",
+    "url": "https://github.com/Niksoul1881/gumanitar/commit/aadd59f95661b2d1dffba2b19e703533019fbfbf"
+  },
+  "M-03.svg": {
+    "kind": "illustrative",
+    "credit": "Учебные наборы значений для сравнения медианы и разброса.",
+    "url": "https://github.com/Niksoul1881/gumanitar/commit/433e287c4178dc4cc8725b2aa4483d7853fd9a0c"
+  },
+  "M-12.svg": {
+    "kind": "illustrative",
+    "credit": "Теоретический расчёт для учебной модели, не статистика заказов.",
+    "url": "https://github.com/Niksoul1881/gumanitar/commit/f2d7fe30f2f0607fa2fd1723f3e7493aefe31b28"
+  },
+  "M-16.svg": {
+    "kind": "illustrative",
+    "credit": "Результат учебной симуляции по заданным расписаниям, не статистика склада.",
+    "url": "https://github.com/Niksoul1881/gumanitar/commit/0cd5036ecf6410436eed1e7aa084a11aed732f84"
+  },
+  "O-01.svg": {
+    "kind": "illustrative",
+    "credit": "Схема забывания без числовой шкалы, не измеренная кривая.",
+    "url": "https://github.com/Niksoul1881/gumanitar/commit/2931c0d54fd230cc22a2828b0d4c1c380238f133"
+  },
+  "O-10.svg": {
+    "kind": "illustrative",
+    "credit": "Учебная модель спроса и предложения. Данные условные.",
+    "url": "https://github.com/Niksoul1881/gumanitar/commit/4faf40f80c12e00b95e51f069e2ffd42228c9026"
+  },
+  "O-12.svg": {
+    "kind": "illustrative",
+    "credit": "Учебная карта вымышленных стран А, Б и В.",
+    "url": "https://github.com/Niksoul1881/gumanitar/commit/8964ca86cae0f59157b47fdd3886a6592a2935b6"
+  },
+  "P-04.svg": {
+    "kind": "illustrative",
+    "credit": "Учебная карта вымышленных стран и условного сообщества.",
+    "url": "https://github.com/Niksoul1881/gumanitar/commit/6e47cca7e73b6ade935f099ccbfc02ddc1b19514"
+  },
+  "P-20.svg": {
+    "kind": "illustrative",
+    "credit": "Учебная схема бюджетов условной федерации.",
+    "url": "https://github.com/Niksoul1881/gumanitar/commit/48d9cdd4fce3c69823bc8d3fb50f2fa40e375120"
+  },
+  "S-19.svg": {
+    "kind": "illustrative",
+    "credit": "Карта вымышленного района для примера о доступе к поликлинике.",
+    "url": "https://github.com/Niksoul1881/gumanitar/commit/5235b11cfe5eb056a63ef0ff92bc3fb4c321deb3"
   }
 }
