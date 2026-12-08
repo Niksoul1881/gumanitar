@@ -178,6 +178,15 @@ async function main(){
 
   await send('Emulation.setTouchEmulationEnabled',{enabled:false});
   console.log('Reader quizzes: both drag exercises score correctly, native selects remain available on touch');
+  await send('Page.navigate',{url:origin+'/read/A-01.html?figure-credit=1'});
+  await until('!!document.querySelector(".figure-credit-pending")');
+  await evaluate('document.querySelector(".reader-figure button").click()');
+  assert(await evaluate('document.querySelector("#figure-dialog").open && !!document.querySelector("#figure-dialog-source .figure-credit-pending")'));
+  await send('Page.navigate',{url:origin+'/read/A-02.html?figure-credit=1'});
+  await until('!!document.querySelector(".figure-evidence a[href^=\\"https://creativecommons.org/\\"]")');
+  assert(await evaluate('!document.querySelector(".figure-credit-pending")'));
+  console.log('Figure credits: unverified status appears in reader and zoom, licensed scheme retains attribution');
+
   await send('Emulation.setDeviceMetricsOverride',{width:390,height:844,deviceScaleFactor:1,mobile:false});
   await send('Page.navigate',{url:origin+'/?contrast=1#progress'});
   await until('document.querySelector(".area-progress-ring")');

@@ -684,6 +684,9 @@ function figureFor(filename, alt, number){
   const license=el('a',credit.license);license.href=credit.url;
   evidence.append(el('span',credit.credit),license);
  }
+ if(!credit&&!chart&&!d.diagramFigures.includes(filename)){
+  const pending=el('small','Происхождение и лицензия рисунка пока не проверены.');pending.className='figure-credit-pending';evidence.append(pending);
+ }
  const zoom=el('button','Увеличить рисунок');zoom.type='button';
  zoom.setAttribute('aria-label','Увеличить рисунок '+number);
  zoom.onclick=()=>{
