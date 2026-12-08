@@ -332,6 +332,24 @@ async function main(){
   await until('location.hash==="#practice" && !!document.querySelector(".review-flashcard") && document.querySelector("#review-session-status").hidden');
   console.log('Short practice: starts from Today, stops after five grades, then offers the full queue');
 
+  await send('Emulation.setDeviceMetricsOverride',{width:390,height:844,deviceScaleFactor:1,mobile:false});
+  await send('Emulation.setTouchEmulationEnabled',{enabled:true,maxTouchPoints:1});
+  await send('Page.navigate',{url:origin+'/read/E-01.html?touch-preview=1'});
+  await until('!!document.querySelector("#reading .lesson-preview-toggle")');
+  const preview=await evaluate(`(()=>{
+   const wrap=document.querySelector('#reading .lesson-preview'), toggle=wrap.querySelector('button'), card=wrap.querySelector('[role=tooltip]');
+   const before=getComputedStyle(card).display;
+   toggle.click();
+   return {before,visible:getComputedStyle(card).visibility,expanded:toggle.getAttribute('aria-expanded'),width:toggle.getBoundingClientRect().width,height:toggle.getBoundingClientRect().height,hash:location.hash,status:!!card.querySelector('small').textContent};
+  })()`);
+  assert(preview.before==='none'&&preview.visible==='visible'&&preview.expanded==='true'&&preview.width>=44&&preview.height>=44&&preview.hash===''&&preview.status);
+  await evaluate('document.querySelector("#reading .lesson-preview-toggle").click()');
+  assert(await evaluate('getComputedStyle(document.querySelector("#reading .lesson-preview-card")).display==="none"'));
+  await evaluate('document.querySelector("#reading .lesson-preview a").click()');
+  await until('location.hash.length>0 && document.querySelector("#chapter-title").textContent!==""');
+  await send('Emulation.setTouchEmulationEnabled',{enabled:false});
+  console.log('Touch previews: separate button shows status, ordinary link navigates directly');
+
   if(process.env.INTERACTION_REPORT==='1'){
    await send('Page.enable');
    await send('Emulation.setDeviceMetricsOverride',{width:390,height:844,deviceScaleFactor:1,mobile:false});

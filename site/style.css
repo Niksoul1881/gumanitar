@@ -577,3 +577,10 @@ button[aria-pressed=true],button:hover{color:var(--paper)}
 @media(max-width:700px){
  .reader-tools #bookmark,.reader-tools #note-toggle{display:none}
 }
+
+.lesson-preview-toggle{display:none}
+@media(any-pointer:coarse){
+ .lesson-preview-toggle{display:inline-grid;place-items:center;min-width:44px;min-height:44px;padding:0;border-color:transparent;font:700 .88rem Inter,system-ui,sans-serif}
+ .lesson-preview-card{display:none}
+ .lesson-preview-card[data-pinned=true]{display:block;visibility:visible}
+}
