@@ -169,7 +169,11 @@ if(!themeOptions.includes(theme))theme='system';
 function applyTheme(){if(document.documentElement)document.documentElement.dataset.theme=theme;$('theme').textContent=themeLabels[theme];}
 applyTheme();
 $('theme').onclick=()=>{theme=themeOptions[(themeOptions.indexOf(theme)+1)%themeOptions.length];try{writePersonal({'eg-theme':theme});}catch{}applyTheme();};
-function updateContinue(){const id=d.chapters[latest]?latest:'O-01';const c=$('continue-reading');c.href='#'+id;c.textContent=latest&&d.chapters[latest]?'Продолжить · '+id:'Начать читать';}
+function updateContinue(){
+ const id=d.chapters[latest]?latest:'O-01', c=$('continue-reading');
+ c.href='#'+id;c.textContent=latest&&d.chapters[latest]?'Продолжить · '+id:'Начать читать';
+ $('continue-context').textContent=byId.get(id)?.title||'';
+}
 updateContinue();
 $('hero-stats').textContent=d.records.length+' тем  ·  '+Object.keys(d.areas).length+' областей  ·  '+Object.keys(d.chapters).length+' доступных глав';
 const siteMenu=$('site-menu');
@@ -1395,6 +1399,9 @@ function updateRoute(){
  const done=core.filter(id=>read[id]).length;
  const activeWeek=[...weekRows].find(([,w])=>w.main.some(id=>!read[id]))?.[0]||12;
  const next=weekRows.get(activeWeek).main.find(id=>!read[id]&&d.chapters[id]);
+ $('today-week').textContent='Неделя '+activeWeek+' из 12';
+ $('today-route-progress').textContent=done+' из '+core.length+' основных глав прочитано';
+ $('today-route-next').href='#week-'+activeWeek;
  $('route-label').textContent=done+' из '+core.length+' основных глав прочитано';
  $('route-progress').max=core.length;$('route-progress').value=done;
  $('route-next').href=next?'#'+next:'#week-'+activeWeek;
@@ -1451,6 +1458,25 @@ const reviewKey='eg-review-v1';
 let reviews={};
 try {const saved=JSON.parse(localStorage.getItem(reviewKey)||'{}'); if(saved && typeof saved==='object' && !Array.isArray(saved))reviews=saved;} catch {}
 const keyFor=card=>JSON.stringify([card.chapter,card.question]);
+const currentCardHashes=new Set(d.reviewHashes);
+function hashReviewKey(key){
+ let n=2166136261;
+ for(let i=0;i<key.length;i++)n=Math.imul(n^key.charCodeAt(i),16777619);
+ return n>>>0;
+}
+function updateToday(){
+ const now=Date.now();
+ const scheduled=Object.entries(reviews).filter(([key,score])=>score?.due>now&&currentCardHashes.has(hashReviewKey(key))).length;
+ const count=Math.max(0,currentCardHashes.size-scheduled), tail=count%100, n=count%10;
+ const noun=tail>=11&&tail<=14?'карточек':n===1?'карточка':n>=2&&n<=4?'карточки':'карточек';
+ $('today-review-count').textContent=count?count+' '+noun+' к повторению':'На сегодня всё';
+ const offset=typeof Date==='function'?new Date(now).getTimezoneOffset()*60000:0;
+ const index=Math.floor((now-offset)/DAY)%d.dailyCards.length;
+ const prompt=d.dailyCards[index];
+ $('today-question').textContent=prompt.question;$('today-answer').textContent=prompt.answer;
+ const link=$('today-question-link');link.href='#'+prompt.chapter;link.textContent='К главе '+prompt.chapter+' →';
+}
+document.addEventListener?.('visibilitychange',()=>{if(!document.hidden)updateToday();});
 const reviewSelect=$('review-chapter');
 const cardChapters=new Set(d.reviewChapters);
 $('review-export').onclick=e=>{
@@ -1507,7 +1533,7 @@ function renderPractice(advance=false){
    const k=keyFor(card);
    reviews[k]=gradeReview(reviews[k],gradeValues[index],Date.now());
    try {writePersonal({[reviewKey]:JSON.stringify(reviews)});}catch{}
-   renderPractice(true);
+   updateToday();renderPractice(true);
   };
   marks.push(b);controls.append(b);
  }
@@ -1577,7 +1603,7 @@ function restoreStudyBackup(backup){
  try{writePersonal(Object.fromEntries(Object.entries(backupKeys).map(([kind,key])=>[key,JSON.stringify(next[kind])])));}
  catch{throw new Error('Браузер не смог сохранить импорт. Проверь доступное место и настройки хранения.');}
  read=next.read;reader=next.notes;positions=next.positions;exerciseAnswers=next.exercises;reviews=next.reviews;
- render();renderSaved();updateRoute();
+ render();renderSaved();updateRoute();updateToday();
  if(currentMode==='progress')renderProgress();
  return {added,kept};
 }
@@ -1667,5 +1693,5 @@ $('back').onclick=()=>{
 };
 $('read').onclick=()=>{read[active]=true;try{writePersonal({'eg-read':JSON.stringify(read)});}catch{} render();updateRoute();$('read').textContent='Прочитано ✓';};
 $('search').addEventListener('input',()=>{topicLimit=24;render();});window.addEventListener('hashchange',chapter);renderConstellation();
-const boot=()=>{render();chapter();};
+const boot=()=>{render();updateToday();chapter();};
 if(window.indexedDB)initializePersonalState().then(boot,boot);else boot();

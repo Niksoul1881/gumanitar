@@ -434,3 +434,11 @@ assert(links(get('graph-panel')).includes('#A-01'));
 get('graph-step').value='1';get('graph-step').onchange();
 assert.equal(get('graph-topic').children.length,env.window.CATALOGUE.records.filter(r=>r.step.startsWith('Ступень 1.')).length);
 console.log('Knowledge graph: 324-node overview, shortest branch and level filter passed');
+
+assert.equal(env.window.CATALOGUE.reviewHashes.length,1448);
+assert.equal(new Set(env.window.CATALOGUE.reviewHashes).size,1448);
+const daily=new Set(env.window.CATALOGUE.dailyCards.map(c=>c.question));
+assert(daily.has(get('today-question').textContent));
+assert(/^#week-[0-9]+$/.test(get('today-route-next').href));
+assert(links(get('today-question-link')).every(url=>url in env.window.CATALOGUE.chapters||url.slice(1) in env.window.CATALOGUE.chapters));
+console.log('Today: exact review counts without full deck, daily question and next study week');

@@ -199,7 +199,19 @@ search_version = search_pointer.read_text(encoding="ascii").strip() if search_po
 search_entry = f"pagefind/{search_version}/pagefind.js"
 if not re.fullmatch(r"[0-9a-f]{12}", search_version) or not (root / "site" / search_entry).is_file():
     search_entry = ""
-data = {"fullText": search_entry, "people": people, "debates": debates, "books": list(books.values()), "payloads": payloads, "reviewChapters": sorted({c["chapter"] for c in cards}), "assetSizes": asset_sizes, "charts": charts, "terms": term_index, "timeline": timeline, "assessment": assessment, "areas": areas, "chapters": lesson_index, "records": list(records.values()), "weeks": weeks, "sources": source_index}
+def review_hash(card):
+    key = json.dumps([card["chapter"], card["question"]], ensure_ascii=False, separators=(",", ":"))
+    value = 2166136261
+    raw = key.encode("utf-16-le")
+    for pos in range(0, len(raw), 2):
+        value = (value ^ int.from_bytes(raw[pos:pos+2], "little")) * 16777619 & 0xFFFFFFFF
+    return value
+
+review_hashes = sorted({review_hash(c) for c in cards})
+assert len(review_hashes) == len(cards), "Duplicate review key or hash collision"
+daily_ids = ("O-01", "O-02", "O-03", "O-04", "O-05", "H-01", "H-03", "F-15", "E-01", "S-01", "A-02")
+daily_cards = [next(c for c in cards if c["chapter"] == id) for id in daily_ids]
+data = {"reviewHashes": review_hashes, "dailyCards": daily_cards, "fullText": search_entry, "people": people, "debates": debates, "books": list(books.values()), "payloads": payloads, "reviewChapters": sorted({c["chapter"] for c in cards}), "assetSizes": asset_sizes, "charts": charts, "terms": term_index, "timeline": timeline, "assessment": assessment, "areas": areas, "chapters": lesson_index, "records": list(records.values()), "weeks": weeks, "sources": source_index}
 (root/"site/catalogue.js").write_text("window.CATALOGUE = " + json.dumps(data, ensure_ascii=False) + ";\n", encoding="utf-8")
 public_base = "https://niksoul1881.github.io/gumanitar/"
 site_dir = root / "site"
