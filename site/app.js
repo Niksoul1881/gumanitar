@@ -1319,12 +1319,20 @@ function mountChart(group,id,title,chart){
   chartSvg.append(svgNode('text',{x:x(rows[i][0]),y:228,'text-anchor':'middle'},String(rows[i][0])));
  }
  const guide=svgNode('line',{y1:41,y2:207,class:'data-guide'});chartSvg.append(guide);
- const dots=[];
- for(const [i,label] of labels.entries()){
-  chartSvg.append(svgNode('polyline',{points:rows.map(r=>x(r[0])+','+y(r[i+1])).join(' '),class:'data-series series-'+i}));
+ const dots=[], lines=[], filters=[];
+ const legends=el('fieldset','');legends.className='data-legend';
+ legends.append(el('legend','Ряды на графике'));
+ for(const [i,name] of labels.entries()){
+  const line=svgNode('polyline',{points:rows.map(r=>x(r[0])+','+y(r[i+1])).join(' '),class:'data-series series-'+i});
+  lines.push(line);chartSvg.append(line);
   dots.push(svgNode('circle',{r:5,class:'data-dot series-'+i}));
+  const legend=el('label',''), check=el('input',''), swatch=el('span','');
+  check.type='checkbox';check.checked=true;
+  swatch.className='data-swatch series-'+i;swatch.setAttribute('aria-hidden','true');
+  legend.append(check,swatch,el('span',name));legends.append(legend);filters.push(check);
  }
  chartSvg.append(...dots);
+ if(labels.length>1)group.append(legends);
  const label=el('label','Год наблюдения'), range=el('input',''), year=el('output',''), values=el('ul','');
  range.type='range';range.min='0';range.max=String(rows.length-1);range.step='1';range.value=range.max;
  label.append(range); values.className='data-values';
@@ -1332,11 +1340,17 @@ function mountChart(group,id,title,chart){
   const row=rows[Number(range.value)]; if(!row)return;
   const px=x(row[0]);guide.setAttribute('x1',px);guide.setAttribute('x2',px);
   year.textContent=String(row[0]);range.setAttribute('aria-valuetext',year.textContent);values.replaceChildren();
+  const selected=filters.filter(check=>check.checked).length;
   for(const [i,name] of labels.entries()){
+   const shown=filters[i].checked;
+   filters[i].disabled=shown&&selected===1&&filters.length>1;
+   for(const node of [lines[i],dots[i]]){if(shown)node.removeAttribute?.('hidden');else node.setAttribute('hidden','');}
+   if(!shown)continue;
    dots[i].setAttribute('cx',px);dots[i].setAttribute('cy',y(row[i+1]));
-   values.append(el('li',name+' · '+fmt.format(row[i+1])+' '+chart.unit));
+   values.append(el('li',name+' ? '+fmt.format(row[i+1])+' '+chart.unit));
   }
  };
+ for(const filter of filters)filter.addEventListener('change',update);
  range.addEventListener('input',update);update();group.append(label,year,values);
  const links=el('div','');links.className='data-links';
  for(const [i,src] of chart.sources.entries()){

@@ -460,6 +460,12 @@ async function main(){
    assert(chartState.table>=6);
    assert.equal(chartState.scale[0],'0');assert.equal(chartState.scale[4],'1');
   }
+  await evaluate('document.querySelector(".data-legend input").focus()');
+  await press(' ','Space',32);
+  assert(await evaluate('document.querySelectorAll(".data-series[hidden]").length===1 && document.querySelectorAll(".data-values li").length===1 && !!document.querySelector(".data-legend input:checked:disabled")'));
+  assert(await evaluate('document.querySelectorAll(".chart-explorer table th").length===3 && getComputedStyle(document.querySelector(".data-swatch.series-1")).borderTopStyle==="dashed"'));
+  await press(' ','Space',32);
+  assert(await evaluate('document.querySelectorAll(".data-series[hidden]").length===0 && document.querySelectorAll(".data-values li").length===2'));
   console.log('V-Dem figures: three time sliders use original year rows, tables, sources and a fixed 0-1 scale');
 
   if(process.env.INTERACTION_REPORT==='1'){
