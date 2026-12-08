@@ -2498,5 +2498,23 @@
     "coverage": {
       "L-01": "Оригинальный текст для разбора повторов, точки зрения и интонации."
     }
+  },
+  {
+    "id": "TOLSTOY-AFTER-BALL",
+    "title": "Л. Н. Толстой. После бала",
+    "url": "https://ilibrary.ru/text/1005/p.1/index.html",
+    "kind": "первичный источник",
+    "coverage": {
+      "L-02": "Текст для анализа рамки, узнавания и перспективы."
+    }
+  },
+  {
+    "id": "TUEBINGEN-FOCALISATION",
+    "title": "University of Tübingen. Focalisation",
+    "url": "https://uni-tuebingen.de/en/233930",
+    "kind": "справочный источник",
+    "coverage": {
+      "L-02": "Различение вопросов о голосе и доступе к опыту."
+    }
   }
 ]
