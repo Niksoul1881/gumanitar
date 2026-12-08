@@ -94,10 +94,10 @@
     }
   },
   {
-    "id": "NASEM-SCIENCE-WORKS",
-    "title": "How Science Works",
+    "id": "BERKELEY-TESTING-IDEAS",
+    "title": "UC Berkeley. Testing scientific ideas",
     "kind": "исследовательское руководство",
-    "url": "https://www.ncbi.nlm.nih.gov/books/NBK621586/",
+    "url": "https://undsci.berkeley.edu/understanding-science-101/how-science-works/testing-scientific-ideas/",
     "coverage": {
       "M-01": "Связь проверяемых гипотез с ожидаемыми наблюдениями и сопоставлением с данными."
     }
