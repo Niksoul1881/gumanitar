@@ -2331,7 +2331,17 @@
     "url": "https://www.pon.harvard.edu/daily/negotiation-skills-daily/crafting-joint-gains-in-negotiation/",
     "kind": "учебный источник",
     "coverage": {
-      "R-13": "Выявление интересов и согласование критериев."
+      "R-13": "Выявление интересов и согласование критериев.",
+      "R-14": "Интересы, варианты и критерии оценки."
+    }
+  },
+  {
+    "id": "HARVARD-PON-BATNA-UNCERTAINTY",
+    "title": "Harvard PON. Learning from BATNA Examples in Negotiation",
+    "url": "https://www.pon.harvard.edu/daily/batna/is-your-batna-really-a-sure-thing-nb/",
+    "kind": "учебный источник",
+    "coverage": {
+      "R-14": "Проверка доступности альтернативы соглашению."
     }
   }
 ]
