@@ -481,3 +481,8 @@ button[aria-pressed=true],button:hover{color:var(--paper)}
  #reader-dock a{padding-inline:.25rem}
  #reader-dock .dock-direction{display:none}
 }
+
+.lesson-review{max-width:680px;margin:1.2rem auto;padding:1rem 1.15rem;border:1px solid var(--line);border-left:4px solid var(--subject);border-radius:16px;background:var(--surface)}
+.lesson-review h2{margin:.25rem 0;font-size:clamp(1.3rem,4vw,1.8rem)}
+.lesson-review p{margin:.4rem 0 .75rem;color:var(--muted)}
+#review-back-to-chapter{display:inline-flex;align-items:center;min-height:44px}
