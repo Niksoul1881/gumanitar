@@ -518,3 +518,16 @@ get('atlas-observation-year').value='0';vm.runInContext('paintAtlasData()',env);
 assert(get('atlas-observation').textContent.startsWith(String(env.window.CATALOGUE.charts['D-09'].rows[0][0])));
 assert.equal(get('atlas-observation-year').getAttribute('aria-valuetext'),String(env.window.CATALOGUE.charts['D-09'].rows[0][0]));
 console.log('Atlas data overlays: original country observations, selected year and registered source');
+
+const quizzes=vm.runInContext('chapterQuizzes["E-01"]',env);
+assert.equal(quizzes.length,3);
+for(const quiz of quizzes){
+ for(const caption of [quiz.type,quiz.question,quiz.why,...quiz.items.flat(2)]){
+  assert(/[\u0400-\u04ff]/.test(caption),caption);
+  assert(!/\?{2,}/.test(caption),caption);
+ }
+}
+location.hash='#D-09';handlers.hashchange();
+const dataFigure=get('reading').children.find(e=>e.className==='reader-figure');
+assert(links(dataFigure).includes('#source-WB-URBAN-BRA-IND'));
+console.log('Reader integrity: Russian quiz copy and source links on data figures verified');
