@@ -7,7 +7,9 @@ const {webkit,devices}=require(process.env.PLAYWRIGHT_MODULE||'playwright');
 const root=path.join(__dirname,'site');
 const mime={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.json':'application/json','.css':'text/css','.svg':'image/svg+xml','.woff2':'font/woff2','.webp':'image/webp','.png':'image/png','.wasm':'application/wasm'};
 (async()=>{
+ let cutNetwork=false;
  const server=http.createServer(async(req,res)=>{
+  if(cutNetwork){req.socket.destroy();return;}
   try{
    const url=new URL(req.url,'http://127.0.0.1');
    const file=path.resolve(root,'.'+decodeURIComponent(url.pathname==='/'?'/index.html':url.pathname));
@@ -60,6 +62,29 @@ const mime={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=u
   await page.locator('#review-answer').waitFor();
   await visit('/#source-OWID-POLITICAL-CORRUPTION','#source-OWID-POLITICAL-CORRUPTION');
   console.log('WebKit mobile: historical comparison, graph, review and source links');
+  await visit('/#practice-E-01','.review-flashcard');
+  await page.waitForFunction(()=>navigator.serviceWorker.controller);
+  const cached=fragment=>page.waitForFunction(async key=>{
+   const cache=await caches.open('eg-lesson-chunks-v1');
+   return (await cache.keys()).some(r=>r.url.includes(key));
+  },fragment);
+  await cached('/data/review.');
+  await visit('/read/E-01.html','.chapter-quiz');
+  await cached('/lessons/E-01.');
+  cutNetwork=true;
+  await visit('/read/E-01.html?webkit-offline=1','.chapter-quiz');
+  assert.equal(new URL(page.url()).hash,'#E-01');
+  await page.locator('#lesson-review-link').tap();
+  await page.locator('.review-flashcard').waitFor();
+  const graded=await page.locator('.review-flashcard h2').textContent();
+  await page.locator('button[aria-controls="review-answer"]').tap();
+  await page.locator('.review-actions button:nth-child(3)').tap();
+  assert(await page.evaluate(()=>Object.values(JSON.parse(localStorage.getItem('eg-review-v1'))).some(v=>v.days===1)));
+  await visit('/?webkit-offline-reload=1#practice-E-01','.review-flashcard');
+  assert.notEqual(await page.locator('.review-flashcard h2').textContent(),graded);
+  assert(await page.evaluate(()=>Object.values(JSON.parse(localStorage.getItem('eg-review-v1'))).some(v=>v.days===1)));
+  cutNetwork=false;
+  console.log('WebKit offline: cached lesson reopens and review grade persists');
   assert.deepEqual(errors,[]);
   await context.close();
   const desktop=await browser.newContext({viewport:{width:1440,height:900}});
