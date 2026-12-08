@@ -4839,5 +4839,32 @@
     "coverage": {
       "H-39": "Реформа надзора после кризиса."
     }
+  },
+  {
+    "id": "OPENSTAX-SOC-AGENTS",
+    "title": "OpenStax. Agents of Socialization",
+    "kind": "учебный или исследовательский источник",
+    "url": "https://openstax.org/books/introduction-sociology-3e/pages/5-3-agents-of-socialization",
+    "coverage": {
+      "S-03": "Агенты социализации, скрытая учебная программа и рабочая среда."
+    }
+  },
+  {
+    "id": "OPENSTAX-SOC-LIFECOURSE",
+    "title": "OpenStax. Socialization Across the Life Course",
+    "kind": "учебный или исследовательский источник",
+    "url": "https://openstax.org/books/introduction-sociology-3e/pages/5-4-socialization-across-the-life-course",
+    "coverage": {
+      "S-03": "Социализация на протяжении жизни и ресоциализация."
+    }
+  },
+  {
+    "id": "BAUER-2007-NEWCOMER",
+    "title": "Bauer et al. Newcomer adjustment during organizational socialization",
+    "kind": "учебный или исследовательский источник",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/17484552/",
+    "coverage": {
+      "S-03": "Метаанализ адаптации новичков, ясность роли, самоэффективность, принятие группой."
+    }
   }
 ]
