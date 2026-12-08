@@ -265,8 +265,13 @@ window.addEventListener('keydown',e=>{
  if(key==='g'||key==='\u043f'){homePrefixAt=now;return;}
  if(e.key==='?'){e.preventDefault();shortcuts.showModal();return;}
  if(currentMode!=='chapter'||!['j','k','о','л'].includes(e.key.toLowerCase()))return;
- const headings=[...$('reading').querySelectorAll('h2')], y=105, forward=['j','о'].includes(e.key.toLowerCase());
- const next=forward?headings.find(h=>h.getBoundingClientRect().top>y):headings.reverse().find(h=>h.getBoundingClientRect().top<y-25);
+ const headings=[...$('reading').querySelectorAll('h2')], y=readerHeadingCursor(), forward=['j','о'].includes(key);
+ const focused=headings.indexOf(document.activeElement);
+ const top=focused<0?Infinity:headings[focused].getBoundingClientRect().top;
+ const closeToCursor=top>=-24&&top<=y+24;
+ const next=closeToCursor?headings[focused+(forward?1:-1)]
+  :forward?headings.find(h=>h.getBoundingClientRect().top>y)
+  :headings.findLast(h=>h.getBoundingClientRect().top<y-25);
  if(next){e.preventDefault();next.focus({preventScroll:true});next.scrollIntoView({block:'start'});}
 });
 
@@ -1129,9 +1134,10 @@ for(const [id,layout] of [['area-view-ladder','ladder'],['area-view-list','list'
 const positionKey='eg-position-v1';
 let positions={}, currentPosition=null, motionFrame=0, focusMode=false, lessonView=0, renderedLesson='';
 let focusBlocks=[], focusedBlock=null, outlineStops=[], outlineCurrent=null;
+const readerHeadingCursor=()=>Math.min(170,window.innerHeight*.26);
 function markOutlineStop(){
  if(!outlineStops.length)return;
- const cursor=Math.min(170,window.innerHeight*.26);
+ const cursor=readerHeadingCursor();
  let left=0,right=outlineStops.length;
  while(left<right){
   const mid=(left+right)>>1;

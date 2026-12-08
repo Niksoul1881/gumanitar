@@ -58,7 +58,9 @@ async function main(){
    await delay(150);
   }
   assert(port,'Chrome DevTools port not available.');
-  const [page]=await (await fetch('http://127.0.0.1:'+port+'/json/list')).json();
+  const targets=await (await fetch('http://127.0.0.1:'+port+'/json/list')).json();
+  const page=targets.find(target=>target.type==='page'&&target.url==='about:blank');
+  assert(page,'Expected the dedicated about:blank browser page');
   socket=new WebSocket(page.webSocketDebuggerUrl);
   await new Promise((ok,no)=>{socket.onopen=ok;socket.onerror=no;});
   let id=0;const calls=new Map();
@@ -248,6 +250,30 @@ async function main(){
    }
   }
   console.log('Sidenotes: mobile overlay closes with Escape; text stays in place at 390, 1440 and 1920 px');
+
+  await send('Page.navigate',{url:origin+'/read/E-01.html?reader-keys=1'});
+  await until('document.querySelectorAll("#reading h2").length>=3');
+  const press=async(key,code,v,modifiers=0)=>{
+   const data={key,code,modifiers,windowsVirtualKeyCode:v};
+   await send('Input.dispatchKeyEvent',{type:'keyDown',...data});
+   await send('Input.dispatchKeyEvent',{type:'keyUp',...data});
+  };
+  await evaluate('window.scrollTo(0,0);document.querySelector("#chapter-title").focus({preventScroll:true})');
+  const headingIndex='[...document.querySelectorAll("#reading h2")].indexOf(document.activeElement)';
+  await press('j','KeyJ',74);
+  const first=await evaluate(headingIndex);
+  assert(first>=0);
+  await press('j','KeyJ',74);
+  assert.equal(await evaluate(headingIndex),first+1);
+  await press('k','KeyK',75);
+  assert.equal(await evaluate(headingIndex),first);
+  await press('?','Slash',191,8);
+  assert(await evaluate('document.querySelector("#shortcut-dialog").open'));
+  await press('Escape','Escape',27);
+  assert(await evaluate('!document.querySelector("#shortcut-dialog").open'));
+  await press('g','KeyG',71);await press('h','KeyH',72);
+  await until('location.pathname==="/" && document.activeElement.id==="hero-heading"');
+  console.log('Reader shortcuts: repeated j advances, k returns, ? opens help, g h returns home');
 
   if(process.env.INTERACTION_REPORT==='1'){
    await send('Page.enable');
