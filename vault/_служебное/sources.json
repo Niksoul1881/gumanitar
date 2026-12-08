@@ -2189,5 +2189,23 @@
     "coverage": {
       "R-05": "Переходы, отражающие конкретную логическую связь."
     }
+  },
+  {
+    "id": "AD-HERENNIUM-I",
+    "title": "Rhetorica ad Herennium. Book I",
+    "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Rhetorica_ad_Herennium/1%2A.html",
+    "kind": "первичный источник",
+    "coverage": {
+      "R-06": "Шесть частей и их функции."
+    }
+  },
+  {
+    "id": "AD-HERENNIUM-III",
+    "title": "Rhetorica ad Herennium. Book III",
+    "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Rhetorica_ad_Herennium/3%2A.html",
+    "kind": "первичный источник",
+    "coverage": {
+      "R-06": "Диспозиция по правилам и по ситуации."
+    }
   }
 ]
