@@ -291,6 +291,24 @@
     }
   },
   {
+    "id": "UNESCO-CATALHOYUK",
+    "title": "UNESCO. Neolithic Site of Çatalhöyük",
+    "kind": "описание памятника",
+    "url": "https://whc.unesco.org/en/list/1405/",
+    "coverage": {
+      "H-04": "Датировка слоёв восточного холма, плотность застройки и доступ к жилищам через крыши."
+    }
+  },
+  {
+    "id": "PNAS-KOHLER-HOUSING-INEQUALITY",
+    "title": "Kohler и соавторы. Economic inequality across the archaeological record",
+    "kind": "научная статья",
+    "url": "https://doi.org/10.1073/pnas.2400691122",
+    "coverage": {
+      "H-04": "Размеры жилищ как косвенная мера экономического неравенства и пределы интерпретации."
+    }
+  },
+  {
     "id": "OPENSTAX-EARLY-CIVILIZATIONS",
     "title": "Early Civilizations",
     "kind": "учебник и карта",
