@@ -209,6 +209,26 @@ async function main(){
     const slowest=entries.slice().sort((a,b)=>b[2]-a[2]).slice(0,4).map(([,name,n])=>name+':'+n).join(',');
     console.log('Event Timing '+name+': '+times.length+' observed interactions, max '+(times.at(-1)??'<16')+' ms'+(slowest?' ('+slowest+')':''));
    }
+   await send('Network.emulateNetworkConditions',{offline:false,latency:150,downloadThroughput:200000,uploadThroughput:90000});
+   await send('Page.navigate',{url:origin+'/?search-cold=1'});
+   await until('!!document.querySelector("#topics article")');
+   await activate('#mobile-search');
+   const open=await evaluate('document.querySelector("#command-search").open');
+   assert(open);
+   await send('Input.insertText',{text:'E-01'});
+   const titleStart=await evaluate('performance.now()');
+   await until('!!document.querySelector("#command-results a[href=\\"#E-01\\"]")');
+   const titles=await evaluate('performance.now()')-titleStart;
+   await key('Backspace','Backspace',8);
+   await key('Backspace','Backspace',8);
+   await key('Backspace','Backspace',8);
+   await key('Backspace','Backspace',8);
+   await send('Input.insertText',{text:'датасет'});
+   const fullStart=await evaluate('performance.now()');
+   await until('!!document.querySelector("#command-text-results a[href=\\"#E-01\\"]")');
+   const full=await evaluate('performance.now()')-fullStart;
+   console.log('Cold search: exact topic '+Math.round(titles)+' ms; Russian text result '+Math.round(full)+' ms (includes polling)');
+   await send('Network.emulateNetworkConditions',{offline:false,latency:0,downloadThroughput:-1,uploadThroughput:-1});
    await send('Emulation.setCPUThrottlingRate',{rate:1});
   }
   if(process.env.GRAPH_STRESS==='1'){
