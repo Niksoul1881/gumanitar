@@ -394,14 +394,27 @@ home_crumb = ("Элитный гуманитарий", public_base)
 urls = [public_base]
 area_dir = site_dir / "area"
 area_dir.mkdir(exist_ok=True)
+def initial_prerequisite(record, seen):
+    if record["id"] in seen:
+        return None
+    seen.add(record["id"])
+    for dep in record["needs"]:
+        if dep not in records or dep in seen:
+            continue
+        earlier = initial_prerequisite(records[dep], seen)
+        if earlier or dep in chapters:
+            return earlier or dep
+    return None
+
 for code, title in areas.items():
     link = f"{public_base}area/{code}.html"
     urls.append(link)
     guide = area_guides[code]["why"]
     rows = [r for r in records.values() if r["area"] == code]
     ready = [r for r in rows if r["id"] in chapters]
-    first = next((r for r in ready if not r["needs"]), None) or (ready or rows)[0]
-    start = f"../read/{first['id']}.html" if ready else f"../#{first['id']}"
+    first = (ready or rows)[0]
+    required = initial_prerequisite(first, set()) if ready else None
+    start = f"../read/{required or first['id']}.html" if ready else f"../#{first['id']}"
     html = page_template.replace("<title>Элитный гуманитарий</title>", f"<title>{escape(title)} — Элитный гуманитарий</title>", 1)
     html = re.sub(r'<meta name="description" content="[^"]*">', lambda _: f'<meta name="description" content="{escape(guide, quote=True)}">', html, count=1)
     html = html.replace(f'<link rel="canonical" href="{public_base}">', f'<link rel="canonical" href="{link}">', 1)
@@ -415,6 +428,9 @@ for code, title in areas.items():
     html = html.replace('id="area-progress-label"></p>', f'id="area-progress-label">Тем в области: {len(rows)} · доступно глав: {len(ready)}</p>', 1)
     html = html.replace('id="area-progress" aria-labelledby=', f'id="area-progress" max="{len(rows)}" value="0" aria-labelledby=', 1)
     html = html.replace('id="area-start" class="primary" href="#"', f'id="area-start" class="primary" href="{start}"', 1)
+    if required:
+        html = html.replace('>К первой главе</a><a id="area-start-skip"', '>Сначала база</a><a id="area-start-skip"')
+        html = html.replace('id="area-start-skip" href="#" hidden></a>', f'id="area-start-skip" href="../read/{first["id"]}.html">Сразу к главе · {first["id"]}</a>', 1)
     collection = {"@context": "https://schema.org", "@type": "CollectionPage", "@id": link,
                   "name": title, "description": guide, "inLanguage": "ru", "isPartOf": public_base}
     html = html.replace("</head>", json_ld(collection) + json_ld(breadcrumb([home_crumb, (title, link)])) + "</head>", 1)

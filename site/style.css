@@ -592,3 +592,5 @@ button[aria-pressed=true],button:hover{color:var(--paper)}
   to{opacity:1;transform:none}
  }
 }
+
+#area-start-skip{display:inline-flex;align-items:center;min-height:44px;margin-inline-start:.6rem}

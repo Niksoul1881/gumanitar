@@ -378,6 +378,25 @@ async function main(){
   await send('Emulation.setEmulatedMedia',{features:[]});
   console.log('Reduced effects: area navigation skips transitions, reader uses opaque surfaces, review animation is optional');
 
+  await send('Network.setBlockedURLs',{urls:['*app.js','*catalogue.js']});
+  await send('Page.navigate',{url:origin+'/area/E.html?prerequisite-static=1'});
+  await until('!!document.querySelector("[data-static-area]")');
+  assert(await evaluate('document.querySelector("#area-start").href.endsWith("/read/O-09.html") && document.querySelector("#area-start-skip").href.endsWith("/read/E-01.html")'));
+  await send('Network.setBlockedURLs',{urls:[]});
+  for(const [done,next] of [[null,'O-09'],['O-09','O-10'],['O-10','E-01']]){
+   if(done){
+    await send('Page.navigate',{url:origin+'/read/'+done+'.html?mark-foundation=1'});
+    await until('!document.querySelector("#read").hidden && !!document.querySelector("#reading h2")');
+    await evaluate('document.querySelector("#read").click()');
+    assert(await evaluate('JSON.parse(localStorage.getItem("eg-read"))['+JSON.stringify(done)+']===true'));
+   }
+   await send('Page.navigate',{url:origin+'/area/E.html?prerequisite='+next});
+   await until('!!document.querySelector("#area-steps li")');
+   assert.equal(await evaluate('document.querySelector("#area-start").hash'),'#'+next);
+   assert.equal(await evaluate('document.querySelector("#area-start-skip").hidden'),next==='E-01');
+  }
+  console.log('Area entry: static and interactive economics start offer the next unread prerequisite or the first chapter');
+
   if(process.env.INTERACTION_REPORT==='1'){
    await send('Page.enable');
    await send('Emulation.setDeviceMetricsOverride',{width:390,height:844,deviceScaleFactor:1,mobile:false});
