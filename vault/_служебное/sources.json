@@ -6032,5 +6032,95 @@
     "coverage": {
       "H-19": "Исторический текст закона о сборах."
     }
+  },
+  {
+    "id": "H20-SRC-02",
+    "title": "Museums of India. Ain-i-Akbari",
+    "kind": "исторический, музейный или географический источник",
+    "url": "https://museumsofindia.gov.in/repository/record/vmh_kol-R553-C205-2901",
+    "coverage": {
+      "H-20": "Музейная атрибуция рукописи."
+    }
+  },
+  {
+    "id": "H20-SRC-03",
+    "title": "Obligation, Exemption and Remission",
+    "kind": "исторический, музейный или географический источник",
+    "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/1468-229x.70141",
+    "coverage": {
+      "H-20": "Фискальное хозяйство и пределы демографического вывода."
+    }
+  },
+  {
+    "id": "H20-SRC-04",
+    "title": "Encyclopaedia Iranica. Safavid and Later Inscriptions",
+    "kind": "исторический, музейный или географический источник",
+    "url": "https://www.iranicaonline.org/articles/epigraphy-iv/",
+    "coverage": {
+      "H-20": "Надпись в Исфахане и публичное выражение религиозной политики."
+    }
+  },
+  {
+    "id": "H20-SRC-05",
+    "title": "Encyclopaedia Iranica. Shiism in Iran Since the Safavids",
+    "kind": "исторический, музейный или географический источник",
+    "url": "https://www.iranicaonline.org/articles/iran-ix1-religions-in-iran/iran-ix2-islam-in-iran/iran-ix23-shiism-in-iran-since-the-safavids/",
+    "coverage": {
+      "H-20": "Участие религиозных учёных и институтов."
+    }
+  },
+  {
+    "id": "H20-SRC-07",
+    "title": "LSE. Fiscal sources on Mughal India",
+    "kind": "исторический, музейный или географический источник",
+    "url": "https://www.lse.ac.uk/asset-library/information/gehnwp14-fe.pdf#page=10",
+    "coverage": {
+      "H-20": "Ограничения интерпретации данных о доходах."
+    }
+  },
+  {
+    "id": "H20-SRC-08",
+    "title": "The Met. Tughra of Sultan Süleyman",
+    "kind": "исторический, музейный или географический источник",
+    "url": "https://www.metmuseum.org/-/media/files/learn/for%20educators/publications%20for%20educators/islamic%20teacher%20resource/unit5.pdf#page=22",
+    "coverage": {
+      "H-20": "Официальный знак и придворное оформление."
+    }
+  },
+  {
+    "id": "H20-SRC-10",
+    "title": "The Met. The Shah Jahan Album",
+    "kind": "исторический, музейный или географический источник",
+    "url": "https://www.metmuseum.org/pt/essays/the-shah-jahan-album",
+    "coverage": {
+      "H-20": "Атрибуция листов и история сборки альбома."
+    }
+  },
+  {
+    "id": "H20-SRC-11",
+    "title": "Translating official documents in the Qing dynasty",
+    "kind": "исторический, музейный или географический источник",
+    "url": "https://www.nature.com/articles/s41599-024-03939-w",
+    "coverage": {
+      "H-20": "Многоязычные документы и работа перевода."
+    }
+  },
+  {
+    "id": "H20-SRC-12",
+    "title": "NCERT. Peasants, Zamindars and the State",
+    "kind": "исторический, музейный или географический источник",
+    "url": "https://www.ncert.nic.in/textbook/pdf/lehs204.pdf#page=22",
+    "coverage": {
+      "H-20": "Назначение административного описания двора Акбара."
+    }
+  },
+  {
+    "id": "H20-SRC-13",
+    "title": "Ottoman Tax Registers",
+    "kind": "исторический, музейный или географический источник",
+    "url": "https://www.tandfonline.com/doi/abs/10.3200/HMTS.37.2.87-102",
+    "coverage": {
+      "H-20": "Османские фискальные обследования."
+    }
   }
 ]
