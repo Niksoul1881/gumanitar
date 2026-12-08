@@ -1040,7 +1040,9 @@ function renderReading(markdown, out=$('reading'), outline=null){
  }
  insertDebate();
 }
+let offlineAttempt=0;
 async function prepareOffline(){
+ const attempt=++offlineAttempt;
  const status=$('offline-status'),lesson=active;
  const images=[...$('reading').querySelectorAll('img')];
  if(typeof navigator==='undefined'||!navigator.serviceWorker){
@@ -1050,17 +1052,22 @@ async function prepareOffline(){
  status.textContent='Подготовка офлайн-копии…';
  const useWebp=images.some(img=>img.hasAttribute('data-webp-full'))&&await supportsWebp();
  if(active!==lesson||$('chapter').hidden)return;
- const urls=[sitePath(d.chapters[lesson]),...images.map(img=>useWebp&&img.getAttribute('data-webp-full')||img.src)];
+ const urls=[...new Set([sitePath(d.chapters[lesson]),...images.map(img=>useWebp&&img.getAttribute('data-webp-full')||img.src)])];
+ const current=()=>attempt===offlineAttempt&&!$('chapter').hidden&&active===lesson;
+ let channel,finished=false;
+ const finish=message=>{
+  if(finished)return;
+  finished=true;clearTimeout(timer);channel?.port1.close();
+  if(current())status.textContent=message;
+ };
+ const timer=setTimeout(()=>finish('Офлайн-копия не подтверждена. Открой главу снова при наличии сети.'),12000);
  navigator.serviceWorker.ready.then(reg=>{
-  const channel=new MessageChannel();
-  const timer=setTimeout(()=>{channel.port1.close();if(!$('chapter').hidden&&active===lesson)status.textContent='Офлайн-копия ещё не подтверждена.';},12000);
-  channel.port1.onmessage=event=>{
-   clearTimeout(timer);
-   channel.port1.close();
-   if(!$('chapter').hidden&&active===lesson)status.textContent=event.data.ok?'Глава сохранена для офлайн-чтения':'Не все файлы главы сохранены офлайн';
-  };
-  if(reg.active)reg.active.postMessage({type:'CACHE_LESSON_FILES',urls},[channel.port2]);
- });
+  if(finished||!current())return finish('');
+  if(!reg.active)return finish('Офлайн-чтение пока недоступно.');
+  channel=new MessageChannel();
+  channel.port1.onmessage=event=>finish(event.data?.ok?'Глава сохранена для офлайн-чтения':'Не все файлы главы сохранены офлайн');
+  reg.active.postMessage({type:'CACHE_LESSON_FILES',urls},[channel.port2]);
+ }).catch(()=>finish('Не удалось подготовить офлайн-копию.'));
 }
 if(typeof navigator!=='undefined'&&navigator.serviceWorker){
  navigator.serviceWorker.register(sitePath('sw.js'),{updateViaCache:'none'}).catch(()=>{

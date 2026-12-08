@@ -69,10 +69,19 @@ self.addEventListener('message',event=>{
  }
 
  if(event.data?.type!=='CACHE_LESSON_FILES'||!Array.isArray(event.data.urls))return;
- const files=event.data.urls.slice(0,24).filter(value=>typeof value==='string'&&(isImage(value)||isLesson(value)));
- const job=Promise.allSettled(files.map(value=>saveFile(url(value)))).then(results=>{
-  event.ports[0]?.postMessage({ok:results.every(item=>item.status==='fulfilled'&&item.value.ok)});
- });
+ const files=[...new Set(event.data.urls)];
+ const job=(async()=>{
+  if(!files.length||files.length>256||!files.every(value=>typeof value==='string'&&(isImage(value)||isLesson(value)))){
+   event.ports[0]?.postMessage({ok:false});
+   return;
+  }
+  let ok=true;
+  for(let offset=0;offset<files.length;offset+=6){
+   const results=await Promise.allSettled(files.slice(offset,offset+6).map(value=>saveFile(url(value))));
+   if(!results.every(item=>item.status==='fulfilled'&&item.value.ok))ok=false;
+  }
+  event.ports[0]?.postMessage({ok});
+ })();
  event.waitUntil(job);
 });
 self.addEventListener('fetch',event=>{
