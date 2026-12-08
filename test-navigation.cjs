@@ -227,6 +227,22 @@ assert.equal(get('atlas').hidden,false);
 assert.equal(get('atlas-regions').children.length,8);
 assert(links(get('atlas-panel')).includes('#X-01'));
 assert(links(get('atlas-panel')).includes('#D-16'));
+const layers=get('atlas-panel').children.find(e=>e.className==='atlas-reading-start').children.find(e=>e.className==='atlas-layer-options');
+assert.equal(layers.children.length,4);
+layers.children[1].onclick();
+assert.equal(layers.children[1].getAttribute('aria-pressed'),'true');
+assert(links(get('atlas-panel')).includes('#E-29'));
+for(const [id,title,...ids] of vm.runInContext('regionSpecs',env)){
+ location.hash='#atlas-'+id;handlers.hashchange();
+ const panel=get('atlas-panel').children.find(e=>e.className==='atlas-reading-start');
+ const choices=panel.children.find(e=>e.className==='atlas-layer-options');
+ for(const choice of choices.children){
+  choice.onclick();
+  assert(links(panel).some(href=>env.window.CATALOGUE.chapters[href.slice(1)]),title);
+ }
+}
+location.hash='#atlas-russia';handlers.hashchange();
+
 location.hash='#D-16';handlers.hashchange();
 get('back').onclick();
 assert.equal(location.hash,'#atlas-russia');

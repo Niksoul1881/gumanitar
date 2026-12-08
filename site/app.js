@@ -1146,6 +1146,48 @@ for(const [i,[slug,title,lon,lat]] of regionSpecs.entries()){
  pin.setAttribute('style','--x:'+((lon+180)/360*100)+'%;--y:'+((90-lat)/180*100)+'%');
  $('atlas-markers').append(pin);$('atlas-regions').append(tab);
 }
+
+const atlasLayers=[
+ ['history','История'],['economy','Экономика'],['population','Демография'],['state','Государство']
+];
+const regionPaths={
+ russia:[['Как менялась система от империи к СССР и после его распада?','H-27','H-35','H-36'],['Как переход к рынку и экспорт сырья влияли на экономику?','E-29','E-26'],['Как читать возрастную структуру и не путать численность с расселением?','D-07','D-16'],['Какие решения зависят от отношений центра и регионов?','P-20','P-23']],
+ china:[['Что изменилось между 1949 годом и реформами Дэна?','H-37','H-08'],['Как отличить промышленную политику от действия торговых стимулов?','E-18','E-20'],['Что возрастная структура говорит и не говорит о будущем роста?','D-06','D-07','D-17'],['По каким признакам сравнивать государственное управление и политический режим?','P-17','P-23']],
+ europe:[['Как индустриализация и мировые войны изменили европейский порядок?','H-24','H-29','H-32'],['Как различать интеграцию рынков и работу общего валютного режима?','E-20','E-22','G-11'],['Как старение и миграция меняют состав населения?','D-08','D-05'],['Чем различаются политические системы Великобритании, Франции и Германии?','P-22','G-11']],
+ 'middle-east':[['Как менялись империи и государства региона?','H-11','H-20','H-33'],['Когда нефть и транспортные маршруты дают рычаг влияния?','E-30','D-12'],['Как различить миграцию населения и рост городов?','D-05','D-09','D-17'],['Что можно узнать из сравнения Ирана и Турции, а что нельзя переносить на весь регион?','P-23','P-21']],
+ usa:[['Как связать образование государства, Великую депрессию и послевоенный порядок?','H-23','H-31','H-34'],['Как соотносятся денежная политика, роль доллара и финансовые кризисы?','E-08','G-15','H-39'],['Как отличать эффект миграции от изменений рождаемости и возраста?','D-05','D-06','D-17'],['Что в американской системе определяют федерализм и разделение властей?','P-07','P-20','P-22']],
+ 'south-asia':[['Что связывает ранние государства, империю Моголов и деколонизацию?','H-08','H-20','H-33'],['Как торговля Индийского океана помогает понять современную роль связности?','H-14','E-20','D-12'],['При каких условиях молодое население становится преимуществом?','D-06','D-07','D-09'],['Как сравнивать государства региона по одним критериям?','P-04','P-21']],
+ africa:[['Как колониальная история и деколонизация повлияли на политические границы?','H-28','H-33'],['Какие вопросы проверить, прежде чем объяснять доходы ресурсами?','E-25','E-26'],['Почему демографический переход нужно смотреть по странам, а не лишь по континенту?','D-06','D-07','D-17'],['Как сравнивать институты, не превращая весь континент в один пример?','P-21','P-25']],
+ 'latin-america':[['Что изменили колумбов обмен и атлантическая торговля?','H-17','H-21'],['Как отличить валютный кризис от проблемы внешнего долга и сырьевой зависимости?','E-24','E-26'],['Как проверять данные о миграции и урбанизации?','D-05','D-09','D-17'],['Как сравнивать федерализм и демократические откаты?','P-16','P-20','P-21']]
+};
+let activeAtlasLayer='history';
+function atlasReadingStart(id){
+ const box=el('section',''), options=el('div',''), target=el('div','');
+ box.className='atlas-reading-start';options.className='atlas-layer-options';
+ options.setAttribute('role','group');options.setAttribute('aria-label','Тематический слой');
+ const buttons=[];
+ const show=()=>{
+  const idx=atlasLayers.findIndex(([key])=>key===activeAtlasLayer);
+  const [question,...keys]=regionPaths[id][idx], list=el('ul','');
+  for(const key of keys){
+   const item=el('li',''), r=byId.get(key);
+   if(!r||!d.chapters[key])continue;
+   item.append(topicLink(key,key+' · '+r.title),el('small',d.areas[r.area]));list.append(item);
+  }
+  for(const [key,button] of buttons)button.setAttribute('aria-pressed',String(key===activeAtlasLayer));
+  target.replaceChildren(el('h4',question),list);
+  if(activeAtlasLayer==='history'&&id==='europe'){
+   const historical=el('a','Сравнить европейские границы в разные годы →');historical.href='#historical-1914';target.append(historical);
+  }
+ };
+ for(const [key,label] of atlasLayers){
+  const button=el('button',label);button.type='button';
+  button.onclick=()=>{activeAtlasLayer=key;show();};buttons.push([key,button]);options.append(button);
+ }
+ target.setAttribute('aria-live','polite');
+ box.append(el('h3','Что посмотреть за 10 минут'),el('p','Выбери вопрос и начни с одной главы. Некоторые ссылки ведут к общим методам сравнения, а не к обзору региона.'),options,target);show();
+ return box;
+}
 function renderAtlas(slug=activeRegion){
  const [id,title,,,start,end]=regionSpecs.find(r=>r[0]===slug)||regionSpecs[0];
  activeRegion=id;atlasReturnHash='#atlas-'+id;
@@ -1164,7 +1206,7 @@ function renderAtlas(slug=activeRegion){
  for(const key of needed){
   const r=byId.get(key),item=el('li','');item.append(topicLink(key,key+' · '+r.title),el('small',d.areas[r.area]));prereqs.append(item);
  }
- panel.replaceChildren(heading,el('h3','Темы региона'),topics,el('h3','Что можно читать уже сейчас'),needed.size?prereqs:el('p','Связанные главы пока готовятся.'));
+ panel.replaceChildren(heading,atlasReadingStart(id),el('h3','Темы региона'),topics,el('h3','Что можно читать уже сейчас'),needed.size?prereqs:el('p','Связанные главы пока готовятся.'));
  return heading;
 }
 const eraNames={ancient:'Древние общества',medieval:'Средневековье',early:'Раннее Новое время',industrial:'Революции и индустриализация',wars:'Мировые войны и межвоенный период',modern:'Мир после 1945 года'};
