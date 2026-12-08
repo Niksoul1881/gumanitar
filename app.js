@@ -556,7 +556,7 @@ function addOutlineStop(outline, heading, title){
 function figureFor(filename, alt, number){
  const figure=el('figure',''), img=el('img',''), size=d.assetSizes[filename];
  figure.className='reader-figure';
- img.alt=alt;if(size)[img.width,img.height]=size;
+ img.alt=alt;if(size){[img.width,img.height]=size;img.setAttribute('style','aspect-ratio:'+size[0]+'/'+size[1]);}
  img.loading='lazy';img.decoding='async';img.src=sitePath('assets/'+filename);
  const caption=el('figcaption','Рис. '+number+'. '+alt);
 
@@ -1591,7 +1591,10 @@ function chapter(initial=false){
  if(currentMode!=='chapter')returnMode=currentMode;
  const ready=!!d.chapters[r.id], view=++lessonView;
  savePosition();currentPosition=null;renderedLesson='';focusBlocks=[];focusedBlock=null;outlineStops=[];outlineCurrent=null;
- foldReaderOutline();$('reader-outline-toggle').hidden=true;
+ const staticReader=$('chapter').dataset.staticReader!==undefined&&directChapter()===r.id;
+ foldReaderOutline();
+ $('reader-outline-toggle').disabled=true;
+ if(!staticReader)$('reader-outline-toggle').hidden=true;
  active=r.id; mode('chapter');applyFocus();
  if(ready){latest=r.id;try{writePersonal({'eg-latest':latest});}catch{}updateContinue();}
  $('status').textContent=[r.id,d.areas[r.area],r.step].filter(Boolean).join(' · ');
@@ -1641,7 +1644,6 @@ function chapter(initial=false){
  outline.hidden=true;
  $('back').textContent='← Назад';
  $('read').textContent=read[active]?'Прочитано ✓':'Отметить прочитанным';
- const staticReader=$('chapter').dataset.staticReader!==undefined&&directChapter()===r.id;
  delete $('chapter').dataset.staticReader;
  if(!staticReader)$('chapter').scrollIntoView();
  const reading=$('reading');
@@ -1657,7 +1659,7 @@ function chapter(initial=false){
   renderReading(text,reading,outline);renderedLesson=r.id;
   focusBlocks=reading.querySelectorAll?[...reading.querySelectorAll(':scope > p,:scope > .sidenote-row > p')]:[];
   outline.hidden=outline.children.length<2;
-  $('reader-outline-toggle').hidden=outline.hidden;
+  $('reader-outline-toggle').hidden=outline.hidden;$('reader-outline-toggle').disabled=outline.hidden;
   $('read').hidden=false;
   const offset=positions[r.id];
   if(Number.isFinite(offset)&&offset>0&&window.scrollTo){
