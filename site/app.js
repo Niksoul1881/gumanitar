@@ -767,7 +767,6 @@ function renderArea(code,navigation=true){
  }else for(const [name,items] of steps){
   const step=el('section',''),h=el('h2',name||'Темы'),list=el('ol','');
   step.className='area-step';
-  step.setAttribute('style','--step-rows:'+items.length);
   const index=el('span',String(++n).padStart(2,'0'));index.className='step-index';index.setAttribute('aria-hidden','true');
   addRows(list,items);
   const check=el('p','Этап освоен, если '+d.areaGuides[code].checks[name]+'.');check.className='area-check';
