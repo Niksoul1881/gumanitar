@@ -2625,5 +2625,32 @@
     "coverage": {
       "L-08": "Финальные формулировки и дистанция между героем и повествователем."
     }
+  },
+  {
+    "id": "HOMER-ODYSSEY-23",
+    "title": "Homer. Odyssey, Book 23",
+    "url": "https://en.mouseia.org/texts/odyssey/book-23",
+    "kind": "первичный источник",
+    "coverage": {
+      "L-09": "Сцена узнавания Одиссея Пенелопой."
+    }
+  },
+  {
+    "id": "SOPHOCLES-OEDIPUS-CHS",
+    "title": "Sophocles. Oedipus Tyrannus",
+    "url": "https://chs.harvard.edu/primary-source/sophocles-oedipus-tyrannus-sb/",
+    "kind": "первичный источник",
+    "coverage": {
+      "L-09": "Вестник, пастух и раскрытие происхождения Эдипа."
+    }
+  },
+  {
+    "id": "ARISTOTLE-POETICS-II",
+    "title": "Aristotle. Poetics, Parts VII–XX",
+    "url": "https://classics.mit.edu/Aristotle/poetics.2.2.html",
+    "kind": "первичный источник",
+    "coverage": {
+      "L-09": "Различие узнавания и поворота действия, пример Эдипа."
+    }
   }
 ]
