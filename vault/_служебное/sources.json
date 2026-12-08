@@ -5264,7 +5264,26 @@
     "kind": "учебный или исследовательский источник",
     "url": "https://americananthro.org/about/anthropological-ethics/",
     "coverage": {
-      "A-01": "Согласие, открытое объяснение работы и предотвращение вреда."
+      "A-01": "Согласие, открытое объяснение работы и предотвращение вреда.",
+      "A-02": "Согласие, права участников, предотвращение вреда."
+    }
+  },
+  {
+    "id": "GUTENBERG-MALINOWSKI",
+    "title": "Bronisław Malinowski. Argonauts of the Western Pacific",
+    "kind": "первичный или исследовательский источник",
+    "url": "https://www.gutenberg.org/cache/epub/55822/pg55822-images.html",
+    "coverage": {
+      "A-02": "Введение 1922 года, полевое наблюдение, разные виды материала."
+    }
+  },
+  {
+    "id": "GEERTZ-THICK-DESCRIPTION",
+    "title": "Clifford Geertz. Thick Description",
+    "kind": "первичный или исследовательский источник",
+    "url": "https://doi.org/10.4324/9781003483816-11",
+    "coverage": {
+      "A-02": "Плотное описание как интерпретация действия в контексте."
     }
   }
 ]
