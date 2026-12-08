@@ -2471,5 +2471,23 @@
     "coverage": {
       "R-21": "Адресат, доказательства, ограничения и ответственность."
     }
+  },
+  {
+    "id": "HARVARD-WC-COUNTERARGUMENT",
+    "title": "Harvard College Writing Center. Counterargument",
+    "url": "https://writingcenter.fas.harvard.edu/counterargument",
+    "kind": "учебный источник",
+    "coverage": {
+      "R-22": "Работа с сильным возражением и пересмотр тезиса."
+    }
+  },
+  {
+    "id": "HARVARD-WC-THESIS",
+    "title": "Harvard College Writing Center. Thesis",
+    "url": "https://writingcenter.fas.harvard.edu/thesis",
+    "kind": "учебный источник",
+    "coverage": {
+      "R-22": "Спорность, масштаб и опора тезиса."
+    }
   }
 ]
