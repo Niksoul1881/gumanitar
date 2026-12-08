@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 323" role="img" aria-labelledby="t d">
+<title id="t">Проверка числа в четыре шага</title><desc id="d">Записать тезис, найти первичный выпуск, проверить сравнение и пересчёт, затем указать версию и вынести вердикт.</desc>
+<rect width="760" height="323" rx="22" fill="#f3eddf"/>
+<g font-family="Georgia,serif" fill="#222922"><text x="34" y="46" font-size="26">Проверка числа в четыре шага</text>
+<rect x="32" y="104" width="157" height="89" rx="10" fill="#d2ded3"/><text x="44" y="139" font-size="18">1. Тезис</text><text x="44" y="170" font-size="13">Что утверждают?</text><rect x="211" y="104" width="157" height="89" rx="10" fill="#eed8bf"/><text x="223" y="139" font-size="18">2. Источник</text><text x="223" y="170" font-size="13">Где исходная строка?</text><rect x="390" y="104" width="157" height="89" rx="10" fill="#d2ded3"/><text x="402" y="139" font-size="18">3. Пересчёт</text><text x="402" y="170" font-size="13">Какая база и единица?</text><rect x="569" y="104" width="157" height="89" rx="10" fill="#eed8bf"/><text x="581" y="139" font-size="18">4. Вердикт</text><text x="581" y="170" font-size="13">Что верно и когда?</text>
+<path d="M191 148h18m-5-4 5 4-5 4M370 148h18m-5-4 5 4-5 4M549 148h18m-5-4 5 4-5 4" fill="none" stroke="#66786a" stroke-width="2"/>
+<text x="32" y="245" font-size="16">Квартальный темп в годовом выражении не равен изменению за год.</text>
+<text x="32" y="278" font-size="15">Версия публикации остаётся частью результата проверки.</text></g></svg>

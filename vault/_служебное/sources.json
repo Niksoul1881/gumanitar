@@ -3373,5 +3373,32 @@
     "coverage": {
       "M-12": "Долговременное покрытие процедуры при повторении выборок."
     }
+  },
+  {
+    "id": "CNN-GDP-JAN25",
+    "title": "CNN / KEYT. The US economy just had another robust year",
+    "kind": "новость или статистический выпуск",
+    "url": "https://keyt.com/news/money-and-business/cnn-business-consumer/2025/01/30/the-us-economy-just-had-another-robust-year/",
+    "coverage": {
+      "M-14": "Новостная публикация 30 января 2025 года с числом 2,3% в годовом выражении."
+    }
+  },
+  {
+    "id": "BEA-GDP4Q24-ADV",
+    "title": "BEA. GDP, 4th Quarter and Year 2024, Advance Estimate",
+    "kind": "новость или статистический выпуск",
+    "url": "https://www.bea.gov/news/2025/gross-domestic-product-4th-quarter-and-year-2024-advance-estimate",
+    "coverage": {
+      "M-14": "Первая версия: реальный ВВП, квартальный темп в годовом выражении и отдельная годовая оценка."
+    }
+  },
+  {
+    "id": "BEA-GDP4Q24-THIRD",
+    "title": "BEA. GDP, 4th Quarter and Year 2024, Third Estimate",
+    "kind": "новость или статистический выпуск",
+    "url": "https://www.bea.gov/news/2025/gross-domestic-product-4th-quarter-and-year-2024-third-estimate-gdp-industry-and",
+    "coverage": {
+      "M-14": "Третья оценка того же квартального показателя: 2,4% в годовом выражении."
+    }
   }
 ]
