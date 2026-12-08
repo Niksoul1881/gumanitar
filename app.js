@@ -1292,12 +1292,16 @@ function applyFocus(){
  $('lesson-focus').setAttribute('aria-pressed',String(focusMode));
 }
 $('lesson-focus').onclick=()=>{
- const y=$('reading').getBoundingClientRect().top+window.scrollY;
- const offset=window.scrollY-y;
+ const reading=$('reading');
+ const line=window.innerHeight*.42;
+ const anchor=Array.from(reading.children).find(block=>{
+  const box=block.getBoundingClientRect();
+  return box.height>0&&box.bottom>=line&&box.top<window.innerHeight;
+ })||reading;
+ const before=anchor.getBoundingClientRect().top;
  focusMode=!focusMode;applyFocus();
- if(!focusMode)markFocusBlock();
- const next=$('reading').getBoundingClientRect().top+window.scrollY;
- window.scrollTo(0,next+offset);scheduleMeasure();
+ window.scrollBy({top:anchor.getBoundingClientRect().top-before,behavior:'instant'});
+ markFocusBlock();scheduleMeasure();
 };
 const opens=new Map(d.records.map(r=>[r.id,[]]));
 for(const r of d.records)for(const dep of r.needs)opens.get(dep).push(r.id);

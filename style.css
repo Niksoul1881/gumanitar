@@ -113,7 +113,10 @@ button,input,.primary{min-height:44px;border-radius:12px}kbd{font-size:.72rem;co
 @media(prefers-reduced-transparency:reduce){#reader-dock{background:var(--surface);backdrop-filter:none}}
 @media(min-width:701px){#reader-progress{top:68px}}
 #chapter[data-focus=true] .chapter-outline,#chapter[data-focus=true] .chapter-context{display:none}
-#chapter[data-focus=true] #reading{font-size:clamp(1.22rem,2vw,1.42rem)}
+#chapter[data-focus=true] .reader-layout #reading{grid-column:1/-1;justify-self:center;width:100%;margin-inline:auto;font-size:clamp(1.22rem,2vw,1.42rem)}
+@media(prefers-contrast:no-preference) and (forced-colors:none){
+ #chapter[data-focus=true] #reading > p:not([data-reading-focus=true]),#chapter[data-focus=true] #reading .sidenote-row > p:not([data-reading-focus=true]){color:color-mix(in srgb,var(--ink) 80%,var(--paper))}
+}
 
 #graph{max-width:980px;margin-inline:auto;scroll-margin-top:6rem}
 .graph-cover{padding:clamp(1.25rem,5vw,3.8rem);border:1px solid var(--line);border-top:5px solid var(--accent);border-radius:26px;background:var(--surface)}
