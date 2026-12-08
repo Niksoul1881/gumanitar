@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 430" role="img" aria-labelledby="t d">
+<title id="t">Функциональная карта условного промышленного региона</title><desc id="d">В ядре сосредоточены покупатели, специалисты и лаборатория; соседний город поставляет детали, дальняя площадка связана с ядром транспортом.</desc>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse"><path d="M0 0L8 4L0 8Z" fill="#346658"/></marker></defs>
+<rect width="760" height="430" rx="18" fill="#f3ecd9"/>
+<path d="M0 180Q141 98 291 139T490 195Q600 205 760 119" fill="none" stroke="#92bfca" stroke-width="24" opacity=".8"/>
+<path d="M153 257Q270 310 352 229T608 281" fill="none" stroke="#a98666" stroke-width="8" stroke-dasharray="14 9"/>
+<circle cx="367" cy="208" r="118" fill="#d4e5cb" stroke="#84977a" stroke-dasharray="5 6" stroke-width="2"/>
+<path d="M210 238Q253 217 287 209M445 221Q495 235 551 250" fill="none" stroke="#346658" stroke-width="3" marker-end="url(#a)" marker-start="url(#a)"/>
+<g font-family="system-ui" fill="#243831"><text x="34" y="46" font-size="24" font-weight="700">Где находятся связи</text>
+<text x="99" y="212" font-size="17" font-weight="700">Соседний город</text><text x="102" y="281" font-size="15">Поставщики деталей</text>
+<text x="312" y="143" font-size="19" font-weight="700">Ядро</text><text x="305" y="186" font-size="15">Лаборатория</text><text x="305" y="214" font-size="15">Специалисты</text><text x="305" y="242" font-size="15">Покупатели</text>
+<text x="516" y="213" font-size="17" font-weight="700">Дальняя площадка</text><text x="525" y="307" font-size="15">Недорогая земля</text>
+<text x="34" y="388" font-size="15">Стрелки — связи фирм и работников · штриховая линия — дорога</text><text x="34" y="410" font-size="13">Условный регион, не в масштабе</text></g>
+<circle cx="163" cy="247" r="9" fill="#a54c32"/><circle cx="600" cy="271" r="9" fill="#a54c32"/>
+</svg>

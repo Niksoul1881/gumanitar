@@ -2018,5 +2018,32 @@
     "coverage": {
       "D-13": "Годовая вероятность превышения и интервал повторяемости паводков."
     }
+  },
+  {
+    "id": "DURANTON-PUGA-AGGLOMERATION",
+    "title": "Duranton and Puga. Micro-Foundations of Urban Agglomeration Economies",
+    "url": "https://www.nber.org/papers/w9931",
+    "kind": "исследование",
+    "coverage": {
+      "D-14": "Совместное использование ресурсов, подбор и обучение."
+    }
+  },
+  {
+    "id": "KRUGMAN-ECONOMIC-GEOGRAPHY",
+    "title": "Krugman. Increasing Returns and Economic Geography",
+    "url": "https://www.nber.org/papers/w3275",
+    "kind": "исследование",
+    "coverage": {
+      "D-14": "Модель эндогенного возникновения центра и периферии."
+    }
+  },
+  {
+    "id": "OECD-AGGLOMERATION-SORTING",
+    "title": "OECD. What Makes Cities More Productive?",
+    "url": "https://www.oecd.org/en/publications/2017/02/what-makes-cities-more-productive_5916f4ba.html",
+    "kind": "исследование",
+    "coverage": {
+      "D-14": "Эмпирическая оценка агломерационных преимуществ с учётом отбора."
+    }
   }
 ]
