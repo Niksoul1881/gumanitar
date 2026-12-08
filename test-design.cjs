@@ -423,6 +423,25 @@ async function main(){
   assert(Math.abs(restored.fraction-savedSpot.fraction)<.03);
   console.log('Reading position: note leaves scroll unchanged and desktop resumes the section saved at mobile width');
 
+  for(const [width,scale] of [[320,100],[390,200],[768,200]]){
+   await send('Emulation.setDeviceMetricsOverride',{width,height:844,deviceScaleFactor:1,mobile:false});
+   for(const [name,route,ready] of screens.filter(([n])=>['home','area','reader','search','review','progress','atlas'].includes(n))){
+    await send('Page.navigate',{url:origin+route+(route.includes('#')?'':'?a11y='+scale)});
+    await until(ready);
+    if(name==='search')await evaluate('document.querySelector("#mobile-search").click()');
+    await evaluate('document.documentElement.style.fontSize="'+scale+'%"');
+    const state=await evaluate(`(()=>{
+     const root=document.documentElement;
+     const controls=[...document.querySelectorAll('#site-header a,#site-header button,#site-header summary,#mobile-nav button,#reader-dock a,#reader-dock button,#command-search input,#command-search button')].filter(e=>e.getClientRects().length);
+     const bad=controls.filter(e=>{const r=e.getBoundingClientRect();return r.left<-.5||r.right>root.clientWidth+.5||e.scrollWidth>e.clientWidth+1;}).map(e=>[e.id||e.textContent,e.scrollWidth,e.clientWidth]);
+     return [root.scrollWidth,root.clientWidth,bad];
+    })()`);
+    assert.equal(state[0],state[1],name+' document width at '+width+' and '+scale+'%');
+    assert.deepEqual(state[2],[],name+' controls at '+width+' and '+scale+'%');
+   }
+  }
+  console.log('Reflow: seven screens fit at 320 px and at 200% root text size on 390 / 768 px');
+
   if(process.env.INTERACTION_REPORT==='1'){
    await send('Page.enable');
    await send('Emulation.setDeviceMetricsOverride',{width:390,height:844,deviceScaleFactor:1,mobile:false});
