@@ -2144,5 +2144,23 @@
     "coverage": {
       "D-18": "Естественное и миграционное сальдо за год."
     }
+  },
+  {
+    "id": "DENNETT-RAPOPORT-RULES",
+    "title": "Daniel Dennett. Follow Rapoport’s Rules",
+    "url": "https://bigthink.com/lessons/criticize-constructively/",
+    "kind": "учебный источник",
+    "coverage": {
+      "R-04": "Справедливый пересказ, согласие и критика."
+    }
+  },
+  {
+    "id": "PURDUE-ROGERIAN",
+    "title": "Purdue OWL. Rogerian Argument",
+    "url": "https://owl.purdue.edu/owl/general_writing/academic_writing/historical_perspectives_on_argumentation/rogerian_argument.html",
+    "kind": "учебный источник",
+    "coverage": {
+      "R-04": "Признание позиции другой стороны и условий её применимости."
+    }
   }
 ]

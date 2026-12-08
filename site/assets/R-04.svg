@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 318" role="img" aria-labelledby="t"><title id="t">Четыре шага честного возражения</title><rect width="760" height="318" rx="18" fill="#faf2e1"/>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#836a4f"/></marker></defs>
+<g fill="#283b35" font-family="system-ui"><text x="34" y="46" font-size="24" font-weight="700">Сначала пойми, затем возражай</text>
+<g stroke="#836a4f" stroke-width="2" marker-end="url(#a)"><path d="M187 156h23"/><path d="M364 156h23"/><path d="M541 156h23"/></g>
+<g fill="#d8e6d5"><rect x="34" y="97" width="151" height="122" rx="10"/><rect x="211" y="97" width="151" height="122" rx="10"/><rect x="388" y="97" width="151" height="122" rx="10"/><rect x="565" y="97" width="151" height="122" rx="10"/></g>
+<g font-size="17" font-weight="700"><text x="47" y="132">1 · Тезис</text><text x="224" y="132">2 · Опора</text><text x="401" y="132">3 · Несогласие</text><text x="578" y="132">4 · Проверка</text></g>
+<g font-size="14"><text x="47" y="163">Что именно</text><text x="47" y="184">утверждается?</text><text x="224" y="163">На чём держится</text><text x="224" y="184">вывод?</text><text x="401" y="163">Данные, вывод</text><text x="401" y="184">или цель?</text><text x="578" y="163">Что изменит</text><text x="578" y="184">решение?</text></g>
+<text x="34" y="269" font-size="16">Если автор не узнаёт своё утверждение, вернись к первому шагу.</text></g></svg>
