@@ -159,6 +159,7 @@ async function main(){
   await send('Page.navigate',{url:origin+'/?first-visit=1'});
   await until('document.querySelector("#hero-constellation svg")?.querySelectorAll(".constellation-node").length===14');
   assert(await evaluate('window.CATALOGUE===undefined'), 'First-visit check must not use the script');
+  assert(await evaluate(`[...document.querySelectorAll("#hero-constellation .constellation-link")].length===14 && !!document.querySelector('#hero-constellation a[href="area/E.html"][aria-label]')`));
   assert(await evaluate('document.querySelector("#hero-stats").textContent.includes("324")'));
   await evaluate('document.querySelector("#continue-reading").click()');
   await until('location.pathname.endsWith("/read/O-01.html") && !!document.querySelector("[data-static-reader] #reading p")');

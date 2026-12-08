@@ -1399,7 +1399,7 @@ function renderConstellation(){
   const angle=(i/names.length)*Math.PI*2-Math.PI/2;
   return {id,x:center+146*Math.cos(angle),y:center+146*Math.sin(angle)};
  });
- const svg=svgNode('svg',{viewBox:'0 0 410 410',class:'hero-constellation'});
+ const svg=svgNode('svg',{viewBox:'0 0 410 410',class:'hero-constellation',role:'group','aria-label':'Карта областей'});
  for(const r of [62,108,146,178]){
   svg.append(svgNode('circle',{cx:center,cy:center,r,class:'constellation-orbit'}));
  }
@@ -1415,8 +1415,12 @@ function renderConstellation(){
   svg.append(svgNode('line',{x1:a.x,y1:a.y,x2:b.x,y2:b.y,class:'constellation-line','stroke-width':Math.min(3,.45+n*.24)}));
  }
  for(const {id,x,y} of nodes){
-  svg.append(svgNode('circle',{cx:x,cy:y,r:12,fill:accent[id],class:'constellation-node'}));
-  svg.append(svgNode('text',{x,y:y+3.5,'text-anchor':'middle'},id));
+  const title=d.areas[id];
+  const link=svgNode('a',{href:sitePath('area/'+id+'.html'),class:'constellation-link','aria-label':title});
+  link.append(svgNode('title',{},title),svgNode('circle',{cx:x,cy:y,r:22,class:'constellation-target'}));
+  link.append(svgNode('circle',{cx:x,cy:y,r:12,fill:accent[id],class:'constellation-node'}));
+  link.append(svgNode('text',{x,y:y+3.5,'text-anchor':'middle'},id));
+  svg.append(link);
  }
  $('hero-constellation').append(svg);
 }

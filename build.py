@@ -351,6 +351,8 @@ def home_constellation():
         x2, y2 = points[b]
         chunks.append(f'<line x1="{x1:.2f}" y1="{y1:.2f}" x2="{x2:.2f}" y2="{y2:.2f}" class="constellation-line" stroke-width="{min(3, .45 + weight * .24):.2f}"/>')
     for code, (x, y) in points.items():
+        title = escape(areas[code], quote=True)
+        chunks.append(f'<a href="area/{code}.html" class="constellation-link" aria-label="{title}"><title>{title}</title><circle cx="{x:.2f}" cy="{y:.2f}" r="22" class="constellation-target"/>')
         chunks.append(f'<circle cx="{x:.2f}" cy="{y:.2f}" r="12" fill="{palette[code]}" class="constellation-node"/>')
         chunks.append(f'<text x="{x:.2f}" y="{y + 3.5:.2f}" text-anchor="middle">{code}</text></a>')
     return "".join(chunks) + '</svg>'

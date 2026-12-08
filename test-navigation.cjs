@@ -42,7 +42,7 @@ assert.equal(get('route-jumps').children.length,12);
 assert.equal(get('route-progress').value,0);
 assert.equal(get('route-next').href,'#O-01');
 assert.equal(get('area-map').children.length,14);
-assert.equal(get('hero-constellation').children[0].children.filter(e=>e.tag==='text').length,14);
+assert.equal(get('hero-constellation').children[0].children.filter(e=>e.tag==='a').length,14);
 assert(fs.statSync('site/fonts/inter-ru-en.woff2').size+fs.statSync('site/fonts/literata-ru-en.woff2').size<150000);
 
 get('command-query').value='A-02';
