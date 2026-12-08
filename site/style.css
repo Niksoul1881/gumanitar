@@ -321,3 +321,6 @@ button[aria-pressed=true],button:hover{color:var(--paper)}
 .chapter-people summary{min-height:44px;align-content:center}
 .chapter-people ul{margin:.2rem 0;padding-inline-start:1rem}
 @media(max-width:600px){.people-grid{grid-template-columns:minmax(0,1fr)}}
+
+#reading img{height:auto}
+#topics-more{display:block;margin:1rem auto}

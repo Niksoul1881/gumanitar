@@ -14,7 +14,7 @@ const isLesson=address=>{
 };
 const isData=address=>{
  const u=new URL(address,scope);
- return u.origin===scope.origin && u.pathname.startsWith(scope.pathname+'data/') && /^(review|sources)\.[0-9a-f]{12}\.js$/.test(u.pathname.split('/').pop());
+ return u.origin===scope.origin && u.pathname.startsWith(scope.pathname+'data/') && /^(review|sources|glossary)\.[0-9a-f]{12}\.js$/.test(u.pathname.split('/').pop());
 };
 const isImage=address=>{
  const u=new URL(address,scope);

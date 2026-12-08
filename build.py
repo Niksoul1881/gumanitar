@@ -1,6 +1,7 @@
 from pathlib import Path
 from math import isfinite
 from html import escape
+from struct import unpack
 import unicodedata
 import csv
 import hashlib
@@ -31,6 +32,7 @@ issues = [f"{i} → {dep}" for i, row in records.items() for dep in row["needs"]
 assert len(weeks) == 12 and len(areas) == 14 and len(records) == 324
 chapters = {}
 cards = []
+asset_sizes = {}
 assets = root / "site/assets"
 assets.mkdir(exist_ok=True)
 for path in (vault / "01_Области").rglob("*.md"):
@@ -57,7 +59,20 @@ for path in (vault / "01_Области").rglob("*.md"):
                 question, answer = line[2:].split(" :: ", 1)
                 cards.append({"chapter": path.stem, "question": question, "answer": answer})
     for name in re.findall(r"!\[[^\]]+\]\(([A-Z]-\d+(?:\.svg|-[a-z0-9]+\.png))\)", text):
-        (assets / name).write_bytes((path.parent / name).read_bytes())
+        raw_image = (path.parent / name).read_bytes()
+        (assets / name).write_bytes(raw_image)
+        if name.endswith(".png"):
+            assert raw_image[:8] == b"\x89PNG\r\n\x1a\n"
+            asset_sizes[name] = unpack(">II", raw_image[16:24])
+        else:
+            tag = re.search(rb"<svg\b[^>]+>", raw_image)[0]
+            box = re.search(rb"""\bviewBox\s*=\s*['"]([^'"]+)['"]""", tag, re.I)
+            explicit = [re.search(rb"\b"+key+rb"""\s*=\s*['"](\d+(?:\.\d+)?)(?:px)?['"]""", tag) for key in (b"width", b"height")]
+            if box:
+                sizes = re.split(rb"[\s,]+", box[1].strip())[-2:]
+                asset_sizes[name] = tuple(max(1, round(float(x))) for x in sizes)
+            elif all(explicit):
+                asset_sizes[name] = tuple(max(1, round(float(x[1]))) for x in explicit)
 sources = json.loads((vault / "_служебное/sources.json").read_text(encoding="utf-8"))
 registered = set()
 source_ids = set()
@@ -134,7 +149,9 @@ def write_payload(kind, value):
     )
     return f"data/{name}"
 
-payloads = {"review": write_payload("review", cards), "sources": write_payload("sources", sources)}
+payloads = {"review": write_payload("review", cards), "sources": write_payload("sources", sources),
+            "glossary": write_payload("glossary", terms)}
+term_index = [{k: t[k] for k in ("id", "title", "en", "area")} for t in terms]
 # Index works already cited in public lessons. Do not ingest a personal reading plan.
 coverage_refs = {
     ("Полибий", "Всеобщая история"): ["UCHICAGO-POLYBIUS-6"],
@@ -177,7 +194,7 @@ for person in people:
     assert set(person["chapters"]) <= evidence, (person["id"], set(person["chapters"]) - evidence)
     if person["debate"]:
         assert any(d["id"] == person["debate"] and d["chapter"] in person["chapters"] for d in debates)
-data = {"people": people, "debates": debates, "books": list(books.values()), "payloads": payloads, "reviewChapters": sorted({c["chapter"] for c in cards}), "charts": charts, "terms": terms, "timeline": timeline, "assessment": assessment, "areas": areas, "chapters": lesson_index, "records": list(records.values()), "weeks": weeks, "sources": source_index}
+data = {"people": people, "debates": debates, "books": list(books.values()), "payloads": payloads, "reviewChapters": sorted({c["chapter"] for c in cards}), "assetSizes": asset_sizes, "charts": charts, "terms": term_index, "timeline": timeline, "assessment": assessment, "areas": areas, "chapters": lesson_index, "records": list(records.values()), "weeks": weeks, "sources": source_index}
 (root/"site/catalogue.js").write_text("window.CATALOGUE = " + json.dumps(data, ensure_ascii=False) + ";\n", encoding="utf-8")
 public_base = "https://niksoul1881.github.io/gumanitar/"
 site_dir = root / "site"

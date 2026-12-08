@@ -376,3 +376,11 @@ assert(links(get('chapter-context')).includes('#person-locke'));
 get('back').onclick();
 assert.equal(location.hash,'#person-locke');
 console.log('People: linked biographies, source and debate links, reverse chapter navigation passed');
+
+assert(env.window.CATALOGUE.terms.every(t=>!('definition' in t)));
+assert(env.window.CATALOGUE.assetSizes['A-02.svg'].every(Number.isFinite));
+get('search').value='';buttons[0].onclick();
+assert.equal(get('topics').children.length,24);
+get('topics-more').onclick();
+assert.equal(get('topics').children.length,48);
+console.log('First render: page-size cap, separate glossary definitions and reserved image geometry passed');
