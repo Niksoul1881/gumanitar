@@ -3548,5 +3548,59 @@
     "coverage": {
       "M-18": "Определения вычислительной воспроизводимости и реплицируемости."
     }
+  },
+  {
+    "id": "PRINCETON-BIRTH-POLITICS",
+    "title": "Princeton University Press. The Birth of Politics, введение",
+    "kind": "исторический, учебный или географический источник",
+    "url": "https://assets.press.princeton.edu/chapters/i10422.pdf",
+    "coverage": {
+      "H-06": "Полис как коллектив, городской центр и окружающая территория."
+    }
+  },
+  {
+    "id": "MIT-ATHEN-CONSTITUTION",
+    "title": "Афинская полития. Internet Classics Archive",
+    "kind": "исторический, учебный или географический источник",
+    "url": "https://classics.mit.edu/Aristotle/athenian_const.2.2.html",
+    "coverage": {
+      "H-06": "Разделение работы собрания и совета, жребий и подготовка повестки."
+    }
+  },
+  {
+    "id": "WARWICK-PERICLEAN",
+    "title": "University of Warwick. Athens in the Age of Pericles",
+    "kind": "исторический, учебный или географический источник",
+    "url": "https://warwick.ac.uk/fac/arts/classics/warwickclassicsnetwork/stoa/anchist/gcse/pericles/teachersguide/",
+    "coverage": {
+      "H-06": "Афинские институты и границы политического участия."
+    }
+  },
+  {
+    "id": "CQ-SPARTA-POWER",
+    "title": "Classical Quarterly. Divided Power and Deliberative Procedures in Ancient Sparta",
+    "kind": "исторический, учебный или географический источник",
+    "url": "https://www.cambridge.org/core/journals/classical-quarterly/article/divided-power-and-deliberative-procedures-in-ancient-sparta/DB515806C3F3CFF62AEDA17A1E47A204",
+    "coverage": {
+      "H-06": "Взаимодействие совета старейшин, эфоров и собрания."
+    }
+  },
+  {
+    "id": "ASCSA-CORINTH-HISTORY",
+    "title": "American School of Classical Studies at Athens. History of Corinth",
+    "kind": "исторический, учебный или географический источник",
+    "url": "https://ascsa.org/excavations/ancient-corinth/about-the-excavations-1/history-timeline",
+    "coverage": {
+      "H-06": "Расположение Коринфа и перешейка между морскими и сухопутными путями."
+    }
+  },
+  {
+    "id": "NE-LAND-50",
+    "title": "Natural Earth. Land, 1:50m",
+    "kind": "исторический, учебный или географический источник",
+    "url": "https://www.naturalearthdata.com/downloads/50m-physical-vectors/50m-land/",
+    "coverage": {
+      "H-06": "Береговая линия современной обзорной карты."
+    }
   }
 ]
