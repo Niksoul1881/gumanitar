@@ -5542,5 +5542,50 @@
     "coverage": {
       "O-01": "Сравнение воспроизведения и составления карты понятий на учебных текстах."
     }
+  },
+  {
+    "id": "USGS-SNYDER-MAP-PROJECTIONS",
+    "title": "John P. Snyder. Map Projections: A Working Manual",
+    "kind": "справочник USGS",
+    "url": "https://pubs.usgs.gov/publication/pp1395",
+    "coverage": {
+      "O-02": "Свойства равновеликих, равноугольных и равноудалённых проекций."
+    }
+  },
+  {
+    "id": "OS-MAP-SCALE",
+    "title": "Ordnance Survey. Understanding Scale",
+    "kind": "руководство",
+    "url": "https://www.ordnancesurvey.co.uk/mapzone/map-skills/understanding-scale",
+    "coverage": {
+      "O-02": "Масштабное отношение и перевод измерений карты в наземные расстояния."
+    }
+  },
+  {
+    "id": "NOAA-MARINE-CARTOGRAPHY",
+    "title": "NOAA. Nautical Cartography",
+    "kind": "техническая справка",
+    "url": "https://www.nauticalcharts.noaa.gov/learn/nautical-cartography.html",
+    "coverage": {
+      "O-02": "Использование Меркатора для отображения постоянного курса."
+    }
+  },
+  {
+    "id": "USGS-SPATIAL-DATA-402",
+    "title": "USGS. Spatial Data Series 402 metadata",
+    "kind": "метаданные набора",
+    "url": "https://pubs.usgs.gov/ds/402/ds402_readme.htm",
+    "coverage": {
+      "O-02": "Применение проекции Альберса и указание отличающихся систем отдельных слоёв."
+    }
+  },
+  {
+    "id": "NATURAL-EARTH-BOUNDARIES",
+    "title": "Natural Earth. Disputed Boundaries Policy",
+    "kind": "документация набора",
+    "url": "https://www.naturalearthdata.com/about/disputed-boundaries-policy/",
+    "coverage": {
+      "O-02": "Отображение спорных границ, кодирование и варианты точки зрения."
+    }
   }
 ]
