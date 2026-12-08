@@ -397,6 +397,32 @@ async function main(){
   }
   console.log('Area entry: static and interactive economics start offer the next unread prerequisite or the first chapter');
 
+  await send('Emulation.setDeviceMetricsOverride',{width:390,height:844,deviceScaleFactor:1,mobile:false});
+  await send('Page.navigate',{url:origin+'/read/A-02.html?resume=mobile'});
+  await until('document.querySelectorAll("#reading h2").length>=4');
+  const sectionName=await evaluate(`(()=>{
+   const [,heading,next]=document.querySelectorAll('#reading h2');
+   const a=heading.getBoundingClientRect().top,b=next.getBoundingClientRect().top;
+   scrollTo(0,scrollY+a+.3*(b-a)-readerHeadingCursor());
+   return heading.textContent;
+  })()`);
+  const notePosition=await evaluate('scrollY');
+  await evaluate('document.querySelector("#dock-note").click()');
+  assert(await evaluate('document.querySelector("#note-dialog").open'));
+  await evaluate('document.querySelector("#note-dialog").close()');
+  assert(Math.abs(await evaluate('scrollY')-notePosition)<2);
+  await evaluate('document.querySelector("#site-home").click()');
+  const savedSpot=await evaluate('JSON.parse(localStorage.getItem("eg-position-v1"))["A-02"]');
+  assert.equal(savedSpot.heading,sectionName);
+  assert(Math.abs(savedSpot.fraction-.3)<.03);
+  await send('Emulation.setDeviceMetricsOverride',{width:1440,height:900,deviceScaleFactor:1,mobile:false});
+  await send('Page.navigate',{url:origin+'/read/A-02.html?resume=desktop'});
+  await until('document.querySelectorAll("#reading h2").length>=4');
+  const restored=await evaluate('readerSectionOffset(document.querySelector("#reading").getBoundingClientRect())');
+  assert.equal(restored.heading,sectionName);
+  assert(Math.abs(restored.fraction-savedSpot.fraction)<.03);
+  console.log('Reading position: note leaves scroll unchanged and desktop resumes the section saved at mobile width');
+
   if(process.env.INTERACTION_REPORT==='1'){
    await send('Page.enable');
    await send('Emulation.setDeviceMetricsOverride',{width:390,height:844,deviceScaleFactor:1,mobile:false});
