@@ -5587,5 +5587,41 @@
     "coverage": {
       "O-02": "Отображение спорных границ, кодирование и варианты точки зрения."
     }
+  },
+  {
+    "id": "CLEVELAND-MCGILL-GRAPHICAL-PERCEPTION",
+    "title": "Cleveland и McGill. Graphical Perception, 1984",
+    "kind": "научная статья",
+    "url": "https://faculty.washington.edu/aragon/classes/hcde511/s12/readings/cleveland84.pdf",
+    "coverage": {
+      "O-03": "Точность сравнения положений на общей шкале и других визуальных кодировок."
+    }
+  },
+  {
+    "id": "FRED-WORLD-POPULATION-GROWTH",
+    "title": "FRED / World Development Indicators. Population Growth for World",
+    "kind": "статистический ряд",
+    "url": "https://fred.stlouisfed.org/data/SPPOPGROWWLD",
+    "coverage": {
+      "O-03": "Годовой темп роста; источник чисел рисунка 4 за 1970–2020 годы с шагом в десятилетие."
+    }
+  },
+  {
+    "id": "FRED-CPIAUCSL",
+    "title": "FRED / BLS. Consumer Price Index for All Urban Consumers",
+    "kind": "статистический ряд",
+    "url": "https://fred.stlouisfed.org/series/CPIAUCSL",
+    "coverage": {
+      "O-03": "Индекс потребительских цен, сезонная корректировка и отличие уровня от изменения."
+    }
+  },
+  {
+    "id": "OWID-WORLD-POPULATION-GROWTH",
+    "title": "Our World in Data. Population Growth",
+    "kind": "аналитическая сводка",
+    "url": "https://ourworldindata.org/population-growth",
+    "coverage": {
+      "O-03": "Разделение исторических оценок и проекций численности и темпов роста."
+    }
   }
 ]

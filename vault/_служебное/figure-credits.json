@@ -179,5 +179,10 @@
     "kind": "illustrative",
     "credit": "Карта вымышленного района для примера о доступе к поликлинике.",
     "url": "https://github.com/Niksoul1881/gumanitar/commit/5235b11cfe5eb056a63ef0ff92bc3fb4c321deb3"
+  },
+  "O-03-mmd3.svg": {
+    "kind": "data-figure",
+    "credit": "Всемирный банк, World Development Indicators через FRED, SPPOPGROWWLD; выбранные годы 1970–2020, округлено",
+    "url": "https://fred.stlouisfed.org/data/SPPOPGROWWLD"
   }
 }
