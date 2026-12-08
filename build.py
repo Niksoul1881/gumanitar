@@ -343,7 +343,7 @@ def home_constellation():
         tuple(sorted((r["area"], records[dep]["area"])))
         for r in records.values() for dep in r["needs"]
         if dep in records and r["area"] != records[dep]["area"])
-    chunks = ['<svg viewBox="0 0 410 410" class="hero-constellation" aria-hidden="true">']
+    chunks = ['<svg viewBox="0 0 410 410" class="hero-constellation" role="group" aria-label="Карта областей">']
     for radius in (62, 108, 146, 178):
         chunks.append(f'<circle cx="205" cy="205" r="{radius}" class="constellation-orbit"/>')
     for (a, b), weight in sorted(weights.items(), key=lambda item: (item[1], item[0])):
@@ -352,7 +352,7 @@ def home_constellation():
         chunks.append(f'<line x1="{x1:.2f}" y1="{y1:.2f}" x2="{x2:.2f}" y2="{y2:.2f}" class="constellation-line" stroke-width="{min(3, .45 + weight * .24):.2f}"/>')
     for code, (x, y) in points.items():
         chunks.append(f'<circle cx="{x:.2f}" cy="{y:.2f}" r="12" fill="{palette[code]}" class="constellation-node"/>')
-        chunks.append(f'<text x="{x:.2f}" y="{y + 3.5:.2f}" text-anchor="middle">{code}</text>')
+        chunks.append(f'<text x="{x:.2f}" y="{y + 3.5:.2f}" text-anchor="middle">{code}</text></a>')
     return "".join(chunks) + '</svg>'
 
 def og_cover(id, title, area):
