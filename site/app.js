@@ -36,6 +36,55 @@ function linkedText(text){
  return p;
 }
 function mode(name){currentMode=name;$('home-hero').hidden=name!=='catalogue';for(const id of ['catalogue','route','practice','sources','chapter']) $(id).hidden=id!==name; document.querySelectorAll('[data-mode]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.mode===name)));}
+const readerKey='eg-reader-v1';
+let reader={};
+try{reader=JSON.parse(localStorage.getItem(readerKey)||'{}')||{};}catch{}
+function renderSaved(){
+ const panel=$('saved-lessons');panel.replaceChildren();
+ const rows=d.records.filter(r=>reader[r.id]?.bookmark||reader[r.id]?.note);
+ panel.hidden=!rows.length;
+ if(!rows.length)return;
+ panel.append(el('h3','Закладки и заметки'));
+ const list=el('ul','');
+ for(const r of rows){
+  const entry=el('li','');
+  entry.append(topicLink(r.id,r.id+' · '+r.title),el('small',reader[r.id].bookmark&&reader[r.id].note?'Закладка и заметка':reader[r.id].bookmark?'Закладка':'Заметка'));
+  list.append(entry);
+ }
+ panel.append(list);
+}
+function saveReader(change){
+ if(!d.chapters[active])return false;
+ const record={...reader[active],...change}, next={...reader};
+ if(record.bookmark||record.note)next[active]=record;else delete next[active];
+ try{localStorage.setItem(readerKey,JSON.stringify(next));}catch{return false;}
+ reader=next;renderSaved();return true;
+}
+function showBookmark(){
+ const marked=!!reader[active]?.bookmark;
+ $('bookmark').setAttribute('aria-pressed',String(marked));
+ $('bookmark').textContent=marked?'Закладка ✓':'В закладки';
+}
+$('bookmark').onclick=()=>{
+ if(saveReader({bookmark:!reader[active]?.bookmark})){showBookmark();return;}
+ $('bookmark').textContent='Не удалось сохранить';
+};
+function closeNote(){
+ $('note-toggle').setAttribute('aria-expanded','false');
+ $('note-panel').hidden=true;
+}
+$('note-toggle').onclick=()=>{
+ if(!$('note-panel').hidden){closeNote();return;}
+ $('note-toggle').setAttribute('aria-expanded','true');
+ $('note-panel').hidden=false;
+ $('note-text').focus();
+};
+$('note-save').onclick=()=>{
+ const note=$('note-text').value.trim();
+ $('note-status').textContent=saveReader({note})?(note?'Заметка сохранена в этом браузере.':'Заметка удалена.'):'Не удалось сохранить. Текст остался в поле.';
+};
+$('note-text').addEventListener('input',()=>{$('note-status').textContent='Есть несохранённые изменения.';});
+renderSaved();
 function render(){
  const q=$('search').value.toLowerCase().trim();
  $('topics').replaceChildren();
@@ -152,6 +201,11 @@ function chapter(){
  for(const [label,n] of [['Предыдущая тема',i-1],['Следующая тема',i+1]])if(areaRows[n])context.append(el('small',label),topicLink(areaRows[n].id));
  $('chapter-title').textContent=r.title;
  $('read').hidden=!ready;
+ $('reader-tools').hidden=!ready;
+ closeNote();
+ showBookmark();
+ $('note-text').value=reader[active]?.note||'';
+ $('note-status').textContent='Хранится только в этом браузере.';
  const outline=$('chapter-outline');
  outline.replaceChildren();
  $('offline-status').textContent='';

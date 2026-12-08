@@ -30,3 +30,13 @@ button,input,.primary{min-height:44px;border-radius:12px}kbd{font-size:.72rem;co
 @media(max-width:700px){header{position:relative}.hero{grid-template-columns:1fr}.hero-atlas{display:none}#area-map,#topics{grid-template-columns:repeat(2,minmax(0,1fr))}#area-map .area-tile:nth-child(3n+1){grid-column:auto}.reader-layout{display:block}.reader-layout .chapter-outline,.chapter-context{position:static;max-height:none}.reader-layout .chapter-outline{display:flex}.chapter-context{margin-bottom:1rem}}
 @media(max-width:400px){#topics{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:no-preference){button,.primary{transition:background-color .16s,color .16s,border-color .16s}}
+
+.reader-tools,.note-panel{max-width:680px;margin:0 auto 1rem}
+.reader-tools{display:flex;flex-wrap:wrap;gap:.5rem}
+.reader-tools button[aria-pressed=true]{border-color:var(--subject);font-weight:750}
+.note-panel,#saved-lessons{padding:1rem;border:1px solid var(--line);border-radius:14px;background:var(--surface)}
+.note-panel label{display:block;font-weight:650;margin-bottom:.5rem}
+.note-panel textarea{display:block;width:100%;box-sizing:border-box;resize:vertical;font:inherit;color:var(--ink);background:var(--paper);border:1px solid var(--muted);border-radius:10px;padding:.7rem;margin-bottom:.5rem}
+#note-status,#saved-lessons small{color:var(--muted)}
+#saved-lessons small{display:block}
+#saved-lessons a{display:inline-flex;align-items:center;min-height:44px}

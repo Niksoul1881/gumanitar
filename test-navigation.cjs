@@ -8,6 +8,7 @@ class Element {
  setAttribute(k,v){this.attrs[k]=v}
  addEventListener(){}
  scrollIntoView(){}
+ focus(){}
 }
 const els=new Map();
 const get=id=>{if(!els.has(id))els.set(id,new Element('div'));return els.get(id)};
@@ -47,7 +48,26 @@ assert(links(get('chapter-context')).includes('#A-02'));
 location.hash='#A-02';handlers.hashchange();
 assert.equal(get('chapter-outline').hidden,false);
 assert.equal(images(get('reading')).length,1);
+get('bookmark').onclick();
+assert.equal(get('bookmark').attrs['aria-pressed'],'true');
+get('note-toggle').onclick();
+assert.equal(get('note-panel').hidden,false);
+get('note-text').value='fieldwork example';
+get('note-save').onclick();
+assert.deepEqual(JSON.parse(saved.get('eg-reader-v1')),{'A-02':{bookmark:true,note:'fieldwork example'}});
+assert(links(get('saved-lessons')).includes('#A-02'));
+location.hash='#A-01';handlers.hashchange();
+assert.equal(get('note-panel').hidden,true);
+assert.equal(get('note-text').value,'');
+location.hash='#A-02';handlers.hashchange();
+assert.equal(get('note-text').value,'fieldwork example');
+get('bookmark').onclick();
+assert(links(get('saved-lessons')).includes('#A-02'));
+get('note-text').value='';
+get('note-save').onclick();
+assert.equal(get('saved-lessons').hidden,true);
 location.hash='#A-14';handlers.hashchange();
+assert.equal(get('reader-tools').hidden,true);
 assert.equal(get('chapter-outline').hidden,true);
 assert.equal(get('chapter').hidden,false);
 assert.equal(get('read').hidden,true);
