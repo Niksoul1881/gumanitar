@@ -4558,5 +4558,32 @@
     "coverage": {
       "H-31": "Сверка годовых исторических темпов."
     }
+  },
+  {
+    "id": "USHMM-WW2-DATES",
+    "title": "USHMM. World War II Dates and Timeline",
+    "kind": "первичный, библиотечный или исследовательский источник",
+    "url": "https://encyclopedia.ushmm.org/content/en/article/world-war-ii-key-dates",
+    "coverage": {
+      "H-32": "Глобальная хронология войны, 1937, 1939, 1941 и 1945 годы."
+    }
+  },
+  {
+    "id": "USHMM-HOLOCAUST-TIMELINE",
+    "title": "USHMM. Holocaust Timeline of Events",
+    "kind": "первичный, библиотечный или исследовательский источник",
+    "url": "https://encyclopedia.ushmm.org/content/en/timeline/holocaust",
+    "coverage": {
+      "H-32": "Приход нацистов к власти, преследование и геноцид европейских евреев."
+    }
+  },
+  {
+    "id": "UN-CHARTER-1945",
+    "title": "United Nations. UN Charter",
+    "kind": "первичный, библиотечный или исследовательский источник",
+    "url": "https://www.un.org/en/about-us/un-charter/",
+    "coverage": {
+      "H-32": "Текст и даты подписания и вступления Устава в силу."
+    }
   }
 ]
