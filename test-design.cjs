@@ -355,6 +355,29 @@ async function main(){
   await send('Emulation.setTouchEmulationEnabled',{enabled:false});
   console.log('Touch previews: separate button shows status, ordinary link navigates directly');
 
+  await send('Emulation.setEmulatedMedia',{features:[{name:'prefers-reduced-motion',value:'reduce'},{name:'prefers-reduced-transparency',value:'reduce'}]});
+  await send('Emulation.setDeviceMetricsOverride',{width:390,height:844,deviceScaleFactor:1,mobile:false});
+  await send('Page.navigate',{url:origin+'/?reduced-design=1'});
+  await until('!!document.querySelector("#area-map a")');
+  assert(await evaluate('matchMedia("(prefers-reduced-motion: reduce)").matches && matchMedia("(prefers-reduced-transparency: reduce)").matches'));
+  await evaluate('window.transitionsUnderReduce=0; document.startViewTransition=()=>{window.transitionsUnderReduce++;throw Error("unexpected transition")};document.querySelector("#area-map a").click()');
+  await until('!document.querySelector("#area-detail").hidden');
+  assert.equal(await evaluate('window.transitionsUnderReduce'),0);
+  await send('Page.navigate',{url:origin+'/read/E-01.html?reduced-design=2'});
+  await until('!!document.querySelector(".callout-summary h2, .chapter-quiz")');
+  await evaluate('document.querySelector("#reader-outline-toggle").click()');
+  assert(await evaluate('document.querySelector("#reader-outline-sheet").open && getComputedStyle(document.querySelector("#reader-outline-sheet")).animationName==="none" && getComputedStyle(document.querySelector(".callout-summary")).backdropFilter==="none"'));
+  for(const reduced of [true,false]){
+   await send('Emulation.setEmulatedMedia',{features:[{name:'prefers-reduced-motion',value:reduced?'reduce':'no-preference'}]});
+   await send('Page.navigate',{url:origin+'/?review-motion='+reduced+'#practice-E-01'});
+   await until('!!document.querySelector(".review-flashcard")');
+   await evaluate('document.querySelector("button[aria-controls=review-answer]").click()');
+   const state=await evaluate('({shown:!document.querySelector("#review-answer").hidden,motion:getComputedStyle(document.querySelector("#review-answer")).animationName})');
+   assert(state.shown&&state.motion===(reduced?'none':'review-answer-reveal'));
+  }
+  await send('Emulation.setEmulatedMedia',{features:[]});
+  console.log('Reduced effects: area navigation skips transitions, reader uses opaque surfaces, review animation is optional');
+
   if(process.env.INTERACTION_REPORT==='1'){
    await send('Page.enable');
    await send('Emulation.setDeviceMetricsOverride',{width:390,height:844,deviceScaleFactor:1,mobile:false});
