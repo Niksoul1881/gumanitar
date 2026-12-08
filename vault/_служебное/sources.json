@@ -4367,5 +4367,41 @@
     "coverage": {
       "H-25": "Преамбула, государства-участники и федеративное устройство империи."
     }
+  },
+  {
+    "id": "WB-GLOBAL-OUTPUT",
+    "title": "World Bank. Globalization and Development, figure 2.1",
+    "kind": "исследовательский или статистический источник",
+    "url": "https://documents1.worldbank.org/curated/en/754431468753017344/pdf/271600PAPER0Gl1tion0and0Development.pdf#page=35",
+    "coverage": {
+      "H-26": "Сопоставление темпов мирового ВВП и экспорта товаров."
+    }
+  },
+  {
+    "id": "WB-GLOBAL-MIGRATION",
+    "title": "World Bank. Globalization, Growth, and Poverty",
+    "kind": "исследовательский или статистический источник",
+    "url": "https://documents.worldbank.org/curated/en/954071468778196576/pdf/multi0page.pdf#page=19",
+    "coverage": {
+      "H-26": "Первая волна современной глобализации и миграции из Европы."
+    }
+  },
+  {
+    "id": "NBER-W7632",
+    "title": "O’Rourke and Williamson. When Did Globalization Begin?",
+    "kind": "исследовательский или статистический источник",
+    "url": "https://www.nber.org/papers/w7632",
+    "coverage": {
+      "H-26": "Различие между ростом объёма торговли и интеграцией рынков."
+    }
+  },
+  {
+    "id": "UNCTAD-GOLD-2015",
+    "title": "UNCTAD. Commodities at a Glance: Gold",
+    "kind": "исследовательский или статистический источник",
+    "url": "https://unctad.org/system/files/official-document/suc2015d3_en.pdf#page=14",
+    "coverage": {
+      "H-26": "Исторические рамки классического золотого стандарта и конвертируемость."
+    }
   }
 ]
