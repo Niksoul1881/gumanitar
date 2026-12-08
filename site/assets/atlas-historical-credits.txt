@@ -1,0 +1,7 @@
+Historical borders for these SVGs are adapted from CShapes 2.0.
+Guy Schvitz, Seraina Rüegger, Luc Girardin, Lars-Erik Cederman, Nils Weidmann and Kristian Skrede Gleditsch.
+Mapping The International System, 1886–2019: The CShapes 2.0 Dataset. DOI: 10.1177/00220027211013563.
+Data: https://icr.ethz.ch/data/cshapes/
+Source file: https://icr.ethz.ch/data/cshapes/CShapes-2.0.geojson
+License of data and map derivatives: https://creativecommons.org/licenses/by-nc-sa/4.0/
+Modifications: selected four dates, cropped to Europe and surroundings, simplified paths, projected coordinates to a planar display, recolored and exported as SVG.

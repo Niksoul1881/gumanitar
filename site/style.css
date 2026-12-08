@@ -284,3 +284,15 @@ button[aria-pressed=true],button:hover{color:var(--paper)}
 .debate-version a{display:flex!important}
 .debate-practice{margin-inline:0}
 @media(max-width:600px){.debate-controls,.debate-compare{grid-template-columns:minmax(0,1fr)}}
+
+.historical-atlas{margin:1rem 0;padding:1rem;border:1px solid var(--line);border-radius:16px;background:var(--surface);scroll-margin-top:6rem}
+.historical-atlas summary{font-weight:750;min-height:44px;align-content:center}
+.historical-controls{display:flex;flex-wrap:wrap;align-items:center;gap:.45rem 1rem}
+.historical-controls label{display:flex;align-items:center;gap:.45rem;min-height:44px}
+.historical-controls input[type=range]{width:clamp(7rem,18vw,16rem);accent-color:var(--accent)}
+#historical-maps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:.75rem}
+#historical-maps figure{margin:.65rem 0}
+#historical-maps img{display:block;width:100%;height:auto;border-radius:12px}
+#historical-links{display:flex;gap:.65rem 1rem;flex-wrap:wrap}
+#historical-links a{display:inline-flex;align-items:center;min-height:44px}
+.historical-credit{font-size:.87rem;color:var(--muted)}

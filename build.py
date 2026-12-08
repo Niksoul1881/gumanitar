@@ -218,7 +218,7 @@ with (root / "site/review.tsv").open("w", encoding="utf-8", newline="") as strea
 # Fingerprint the offline core so updated chapters install as one new edition.
 offline = hashlib.sha256()
 for name in ("index.html", "app.js", "style.css", "catalogue.js", "review.tsv",
-             "manifest.webmanifest", "icons/atlas.svg", "assets/atlas-land.svg", "fonts/inter-ru-en.woff2", "fonts/literata-ru-en.woff2", "sw.js"):
+             "manifest.webmanifest", "icons/atlas.svg", "assets/atlas-land.svg", "assets/atlas-europe-1914.svg", "assets/atlas-europe-1924.svg", "assets/atlas-europe-1950.svg", "assets/atlas-europe-1993.svg", "fonts/inter-ru-en.woff2", "fonts/literata-ru-en.woff2", "sw.js"):
     offline.update((root / "site" / name).read_bytes().replace(b"\r\n", b"\n"))
 (root / "site/offline-version.js").write_text(
     f'self.EG_OFFLINE_REV = "{offline.hexdigest()[:16]}";\n', encoding="utf-8")
