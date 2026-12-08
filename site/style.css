@@ -296,3 +296,10 @@ button[aria-pressed=true],button:hover{color:var(--paper)}
 #historical-links{display:flex;gap:.65rem 1rem;flex-wrap:wrap}
 #historical-links a{display:inline-flex;align-items:center;min-height:44px}
 .historical-credit{font-size:.87rem;color:var(--muted)}
+
+.exercise-editor,.journal-exercises{margin:.65rem 0;padding:.4rem .8rem;border:1px solid var(--line);border-radius:12px;background:var(--surface);font:.95rem/1.5 Inter,system-ui,sans-serif}
+.exercise-editor summary,.journal-exercises summary{min-height:44px;align-content:center;font-weight:650}
+.exercise-editor label{display:block;margin:.4rem 0}
+.exercise-editor textarea{display:block;width:100%;margin-bottom:.55rem;border:1px solid var(--muted);border-radius:10px;padding:.65rem;background:var(--paper);font:inherit;resize:vertical}
+.exercise-editor p{color:var(--muted);margin:.45rem 0}
+.journal-exercises p{white-space:pre-wrap;overflow-wrap:anywhere}
