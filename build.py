@@ -1,6 +1,7 @@
 from pathlib import Path
 from math import isfinite
 from html import escape
+import unicodedata
 import csv
 import hashlib
 import json
@@ -119,8 +120,34 @@ def write_payload(kind, value):
     return f"data/{name}"
 
 payloads = {"review": write_payload("review", cards), "sources": write_payload("sources", sources)}
+# Index works already cited in public lessons. Do not ingest a personal reading plan.
+coverage_refs = {
+    ("Полибий", "Всеобщая история"): ["UCHICAGO-POLYBIUS-6"],
+    ("Аристотель", "Риторика"): ["ARISTOTLE-RHETORIC-I", "ARISTOTLE-RHETORIC-III"],
+    ("Аристотель", "Поэтика"): ["ARISTOTLE-POETICS-I", "ARISTOTLE-POETICS-II"],
+    ("Адам Смит", "Исследование о природе и причинах богатства народов"): ["SMITH-WEALTH", "SMITH-DIVISION-LABOUR"],
+    ("Карл Маркс", "Капитал"): ["MARX-CAPITAL-7", "MARX-CAPITAL-III-52"],
+    ("Джон Мейнард Кейнс", "Общая теория занятости, процента и денег"): ["KEYNES-DEMAND"],
+    ("Макс Вебер", "Политика как призвание"): ["WEBER-VOCATION"],
+    ("Макс Вебер", "Хозяйство и общество"): ["WEBER-CLASS-STATUS-PARTY"],
+    ("", "Конституция США"): ["NARA-CONSTITUTION"],
+    ("", "Декларация прав человека и гражданина"): ["ELYSEE-DDHC"],
+    ("", "Всеобщая декларация прав человека"): ["UN-UDHR"],
+    ("", "Устав ООН"): ["UN-CHARTER", "UN-CHARTER-CHAPTER-VII", "UN-CHARTER-1945"],
+    ("Джордж Оруэлл", "1984"): ["ORWELL-1984-PGA"],
+    ("Евгений Замятин", "Мы"): ["ZAMYATIN-WE-4"],
+}
+books = {}
+for (author, title), refs in coverage_refs.items():
+    key = unicodedata.normalize("NFC", author).casefold().replace("ё", "е").strip(), unicodedata.normalize("NFC", title).casefold().replace("ё", "е").strip()
+    slug = hashlib.sha256("\0".join(key).encode("utf-8")).hexdigest()[:12]
+    lessons = sorted({id for src in refs for id in source_by_id[src]["coverage"]})
+    blocks = list(dict.fromkeys(areas[records[id]["area"]] for id in lessons))
+    books[key] = {"id": slug, "author": author, "title": title, "blocks": blocks, "notes": [],
+                  "sources": refs, "chapters": lessons}
+assert all(b["chapters"] for b in books.values())
 source_index = [{k: s[k] for k in ("id", "title", "kind", "url")} for s in sources]
-data = {"payloads": payloads, "reviewChapters": sorted({c["chapter"] for c in cards}), "charts": charts, "terms": terms, "timeline": timeline, "assessment": assessment, "areas": areas, "chapters": lesson_index, "records": list(records.values()), "weeks": weeks, "sources": source_index}
+data = {"books": list(books.values()), "payloads": payloads, "reviewChapters": sorted({c["chapter"] for c in cards}), "charts": charts, "terms": terms, "timeline": timeline, "assessment": assessment, "areas": areas, "chapters": lesson_index, "records": list(records.values()), "weeks": weeks, "sources": source_index}
 (root/"site/catalogue.js").write_text("window.CATALOGUE = " + json.dumps(data, ensure_ascii=False) + ";\n", encoding="utf-8")
 public_base = "https://niksoul1881.github.io/gumanitar/"
 site_dir = root / "site"

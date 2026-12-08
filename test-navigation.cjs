@@ -284,3 +284,20 @@ location.pathname='/gumanitar/read/A-02.html';location.hash='';handlers.hashchan
 assert.equal(get('chapter').hidden,false);
 assert.equal(get('lesson-permalink').href,'read/A-02.html');
 console.log('Permalinks: direct path, metadata, sitemap and old hashes passed');
+
+const books=env.window.CATALOGUE.books;
+assert.equal(books.length,14);
+assert(books.every(b=>b.chapters.length));
+const book=books.find(b=>b.sources.includes('ARISTOTLE-RHETORIC-I'));
+assert(book?.chapters.length);
+location.hash='#book-'+book.id;handlers.hashchange();
+assert.equal(get('library').hidden,false);
+assert(links(get('library-list')).includes('#source-ARISTOTLE-RHETORIC-I'));
+assert(links(get('library-list')).includes('#'+book.chapters[0]));
+location.hash='#'+book.chapters[0];handlers.hashchange();
+get('back').onclick();
+assert.equal(location.hash,'#book-'+book.id);
+location.hash='#library';handlers.hashchange();
+get('library-block').value=book.blocks[0];get('library-block').onchange();
+assert.equal(get('library-list').children.length,books.filter(b=>b.blocks.includes(book.blocks[0])).length);
+console.log('Library: exact-source coverage, area filter and chapter return passed');
