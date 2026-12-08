@@ -531,3 +531,17 @@ location.hash='#D-09';handlers.hashchange();
 const dataFigure=get('reading').children.find(e=>e.className==='reader-figure');
 assert(links(dataFigure).includes('#source-WB-URBAN-BRA-IND'));
 console.log('Reader integrity: Russian quiz copy and source links on data figures verified');
+
+location.hash='#E-01';handlers.hashchange();
+assert.equal(get('lesson-review').hidden,false);
+assert.equal(get('lesson-review-link').href,'#practice-E-01');
+location.hash='#practice-E-01';handlers.hashchange();
+assert.equal(get('review-chapter').value,'E-01');
+assert.equal(get('review-back-to-chapter').href,'#E-01');
+assert(links(get('cards')).every(href=>href==='#E-01'));
+location.hash='#E-01';handlers.hashchange();
+get('back').onclick();
+assert.equal(location.hash,'#practice-E-01');
+location.hash='#practice';handlers.hashchange();
+assert.equal(get('review-chapter').value,'');
+console.log('Chapter repetition: direct queue filter and return work without resetting scheduled cards');

@@ -1537,7 +1537,10 @@ function chapter(initial=false){
  const atlasMatch=location.hash.match(/^#atlas(?:-([a-z-]+))?$/);
  if(atlasMatch){mode('atlas');const heading=renderAtlas(atlasMatch[1]);const target=atlasMatch[1]?heading:$('atlas-title');target.focus({preventScroll:true});target.scrollIntoView();return;}
  if(location.hash==='#progress'){mode('progress');renderProgress();$('progress-title').focus();return;}
- if(location.hash==='#practice'){mode('practice');renderPractice();$('practice-title').focus();return;}
+ const reviewChapter=location.hash.match(/^#practice-([A-Z]-\d+)$/)?.[1];
+ if(location.hash==='#practice'||reviewChapter&&cardChapters.has(reviewChapter)){
+  reviewSelect.value=reviewChapter||'';mode('practice');renderPractice();$('practice-title').focus();return;
+ }
  const areaGraph=location.hash.match(/^#graph-area-([A-Z])$/)?.[1];
  if(areaGraph&&Object.hasOwn(d.areas,areaGraph)){
   $('graph-area').value=areaGraph;$('graph-state').value='';$('graph-step').value='';
@@ -1598,6 +1601,10 @@ function chapter(initial=false){
  $('read').hidden=!ready;
  $('reader-tools').hidden=!ready;
  $('reader-dock').hidden=!ready;
+ const reviewCount=d.reviewCounts[r.id]||0;
+ $('lesson-review').hidden=!ready||!reviewCount;
+ $('lesson-review-count').textContent='Карточек в главе: '+reviewCount+'. Тренажёр покажет те, чей срок повторения уже наступил.';
+ $('lesson-review-link').href='#practice-'+r.id;
  $('reader-progress').hidden=!ready;
  $('reader-progress').value=0;
  closeNote();
@@ -1799,8 +1806,8 @@ $('review-export').onclick=e=>{
 for(const [id,title] of [['','Все главы'],...d.records.filter(r=>cardChapters.has(r.id)).map(r=>[r.id,r.id+' · '+r.title])]){
  const o=el('option',title);o.value=id;reviewSelect.append(o);
 }
-reviewSelect.onchange=()=>renderPractice();
-let showAnswer=null, marks=[], activeAnswer=null;
+reviewSelect.onchange=()=>{history.replaceState(null,'',homePath()+(reviewSelect.value?'#practice-'+reviewSelect.value:'#practice'));renderPractice();};
+let lastReviewChapter='', showAnswer=null, marks=[], activeAnswer=null;
 let reviewMode='recall', reviewDraft='', draftKey='';
 for(const choice of ['recall','explain'])$('review-'+choice).onchange=()=>{
  if(!$('review-'+choice).checked)return;
@@ -1808,6 +1815,9 @@ for(const choice of ['recall','explain'])$('review-'+choice).onchange=()=>{
 };
 
 function renderPractice(advance=false){
+ lastReviewChapter=reviewSelect.value;
+ $('review-scope-note').hidden=!lastReviewChapter;
+ $('review-back-to-chapter').href=lastReviewChapter?'#'+lastReviewChapter:'#practice';
  const cards=window.ENCYCLOPEDIA_DATA.review;
  if(!cards){
   $('review-count').textContent='';$('review-strength').textContent='';showAnswer=null;marks=[];activeAnswer=null;
@@ -2030,6 +2040,7 @@ $('back').onclick=()=>{
   location.hash=atlasReturnHash;
   chapter();return;
  }
+ if(returnMode==='practice'){location.hash=lastReviewChapter?'#practice-'+lastReviewChapter:'#practice';chapter();return;}
  if(returnMode==='progress'){location.hash='#progress';chapter();return;}
  if(returnMode==='graph'){location.hash=graphId?'#graph-'+graphId:'#graph';chapter();return;}
  if(returnMode==='route'){location.hash=lastWeek?'#week-'+lastWeek:'#route';chapter();return;}
