@@ -2652,5 +2652,50 @@
     "coverage": {
       "L-09": "Различие узнавания и поворота действия, пример Эдипа."
     }
+  },
+  {
+    "id": "UT-DANTEWORLDS-PROLOGUE",
+    "title": "University of Texas. Danteworlds: Prologue",
+    "url": "https://danteworlds.laits.utexas.edu/prologue.html",
+    "kind": "справочный источник",
+    "coverage": {
+      "L-10": "Время действия, лес и историко-литературные параллели."
+    }
+  },
+  {
+    "id": "FOLGER-HAMLET-EDITIONS",
+    "title": "Folger Shakespeare Library. Hamlet editions",
+    "url": "https://www.folger.edu/explore/shakespeares-works/hamlet/",
+    "kind": "справочный источник",
+    "coverage": {
+      "L-10": "Печатные версии и дата второго кварто."
+    }
+  },
+  {
+    "id": "PRINCETON-DANTE-INF-I",
+    "title": "Princeton Dante Project. Inferno I summary",
+    "url": "https://dante.princeton.edu/cgi-bin/dante/DispSummaryByTitOrId.pl?INP_TITLE=S+Inf+I",
+    "kind": "справочный источник",
+    "coverage": {
+      "L-10": "Композиция первой песни и роль Вергилия."
+    }
+  },
+  {
+    "id": "FOLGER-HAMLET-2-2",
+    "title": "Shakespeare. Hamlet, Act 2, Scene 2",
+    "url": "https://www.folger.edu/explore/shakespeares-works/hamlet/read/2/2/",
+    "kind": "первичный источник",
+    "coverage": {
+      "L-10": "Замысел проверить рассказ Призрака."
+    }
+  },
+  {
+    "id": "FOLGER-HAMLET-3-2",
+    "title": "Shakespeare. Hamlet, Act 3, Scene 2",
+    "url": "https://www.folger.edu/explore/shakespeares-works/hamlet/read/3/2/",
+    "kind": "первичный источник",
+    "coverage": {
+      "L-10": "Спектакль, наблюдение Горацио и реакция Клавдия."
+    }
   }
 ]
