@@ -504,7 +504,7 @@ function lessonPreview(id){
  bubble.id='lesson-preview-'+(++previewSerial);bubble.setAttribute('role','tooltip');
  const facts=el('small','');
  const refresh=()=>{
-  const progress=!d.chapters[id]?'Ещё нет текста':read[id]?'Прочитано':positions[id]>0?'Начато':'Не начато';
+  const progress=!d.chapters[id]?'Ещё нет текста':read[id]?'Прочитано':readerOffset(positions[id])>0?'Начато':'Не начато';
   facts.textContent=[editorialLabel(id),progress,r.minutes?r.minutes+' мин чтения':''].filter(Boolean).join(' · ');
  };
  refresh();bubble.append(el('strong',r.title),facts);
@@ -1128,7 +1128,7 @@ function renderArea(code,navigation=true){
   if(reader[id]?.applied)return 'Применено';
   if(d.reviewCounts[id]&&reviewed.get(id)===d.reviewCounts[id])return 'Повторено';
   if(read[id])return 'Прочитано';
-  if(positions[id]>0||latest===id)return 'Начато';
+  if(readerOffset(positions[id])>0||latest===id)return 'Начато';
   return 'Не начато';
  };
  const addRows=(list,items)=>{
@@ -1173,6 +1173,32 @@ const positionKey='eg-position-v1';
 let positions={}, currentPosition=null, motionFrame=0, focusMode=false, lessonView=0, renderedLesson='';
 let focusBlocks=[], focusedBlock=null, outlineStops=[], outlineCurrent=null;
 const readerHeadingCursor=()=>Math.min(170,window.innerHeight*.26);
+const readerOffset=value=>typeof value==='number'?value:value?.offset||0;
+function readerSectionOffset(box){
+ const cursor=readerHeadingCursor();
+ const headings=outlineStops.map(stop=>stop.heading).filter(heading=>heading.tagName==='H2');
+ let section=null,next=null;
+ for(const heading of headings){
+  if(heading.getBoundingClientRect().top<=cursor)section=heading;
+  else{next=heading;break;}
+ }
+ if(!section)return null;
+ const top=section.getBoundingClientRect().top;
+ const span=Math.max(1,(next?.getBoundingClientRect().top??box.bottom)-top);
+ return {heading:section.textContent.trim().slice(0,240),fraction:Math.max(0,Math.min(1,(cursor-top)/span))};
+}
+function restoreReaderPosition(reading,value){
+ if(readerOffset(value)<1||!window.scrollTo)return;
+ const box=reading.getBoundingClientRect();
+ const headings=outlineStops.map(stop=>stop.heading).filter(heading=>heading.tagName==='H2');
+ const index=value?.heading?headings.findIndex(heading=>heading.textContent.trim().slice(0,240)===value.heading):-1;
+ if(index>=0){
+  const top=headings[index].getBoundingClientRect().top;
+  const bottom=headings[index+1]?.getBoundingClientRect().top??box.bottom;
+  window.scrollTo(0,window.scrollY+top+(bottom-top)*value.fraction-readerHeadingCursor());
+ }else window.scrollTo(0,window.scrollY+box.top+Math.min(readerOffset(value),box.height)-100);
+}
+
 function markOutlineStop(){
  if(!outlineStops.length)return;
  const cursor=readerHeadingCursor();
@@ -1226,8 +1252,9 @@ function markFocusBlock(){
 }
 try{positions=JSON.parse(localStorage.getItem(positionKey)||'{}')||{};}catch{}
 function savePosition(){
- if(!currentPosition||currentPosition.id!==active||!d.chapters[active])return;
- if(currentPosition.offset<1)delete positions[active];else positions[active]=currentPosition.offset;
+ if(currentMode!=='chapter'||renderedLesson!==active||!currentPosition||currentPosition.id!==active||!d.chapters[active])return;
+ const anchor=currentPosition.offset>0?readerSectionOffset($('reading').getBoundingClientRect()):null;
+ if(currentPosition.offset<1)delete positions[active];else positions[active]=anchor?{offset:currentPosition.offset,...anchor}:currentPosition.offset;
  try{writePersonal({[positionKey]:JSON.stringify(positions)});}catch{}
 }
 function measureReader(){
@@ -2035,11 +2062,7 @@ function chapter(initial=false){
   outline.hidden=outline.children.length<2;
   $('reader-outline-toggle').hidden=outline.hidden;$('reader-outline-toggle').disabled=outline.hidden;
   $('read').hidden=false;
-  const offset=positions[r.id];
-  if(Number.isFinite(offset)&&offset>0&&window.scrollTo){
-   const box=reading.getBoundingClientRect();
-   window.scrollTo(0,window.scrollY+box.top+Math.min(offset,box.height)-100);
-  }
+  restoreReaderPosition(reading,positions[r.id]);
   scheduleMeasure();
   if(typeof navigator!=='undefined')prepareOffline();
  };
@@ -2417,7 +2440,8 @@ function restoreStudyBackup(backup){
    if(k==='notes')valid=id(key)&&exact(value,['note','bookmark','applied'])&&
     (value.note===undefined||text(value.note))&&(value.bookmark===undefined||typeof value.bookmark==='boolean')&&
     (value.applied===undefined||typeof value.applied==='boolean')&&(!value.applied||!!value.note?.trim());
-   if(k==='positions')valid=id(key)&&Number.isSafeInteger(value)&&value>=0;
+   if(k==='positions')valid=id(key)&&((Number.isSafeInteger(value)&&value>=0)||
+    (object(value)&&Number.isSafeInteger(value.offset)&&value.offset>=0&&typeof value.heading==='string'&&value.heading.length<=240&&Number.isFinite(value.fraction)&&value.fraction>=0&&value.fraction<=1));
    if(k==='exercises'){
     const [chapter,question]=pair(key,'упражнения');
     valid=exact(value,['id','question','text'])&&value.id===chapter&&value.question===question&&text(value.text)&&!!value.text.trim();
