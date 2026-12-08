@@ -442,3 +442,17 @@ assert(daily.has(get('today-question').textContent));
 assert(/^#week-[0-9]+$/.test(get('today-route-next').href));
 assert(links(get('today-question-link')).every(url=>url in env.window.CATALOGUE.chapters||url.slice(1) in env.window.CATALOGUE.chapters));
 console.log('Today: exact review counts without full deck, daily question and next study week');
+
+location.hash='#area-A';handlers.hashchange();
+assert(get('area-why').textContent.length>20);
+assert.equal(get('area-view-graph').href,'#graph-area-A');
+assert(get('area-steps').children[0].children.some(c=>c.className==='area-check'));
+get('area-view-list').onclick();
+assert.equal(get('area-steps').children.length,1);
+get('area-view-ladder').onclick();
+assert.equal(get('area-steps').children.length,4);
+location.hash='#graph-area-A';handlers.hashchange();
+assert.equal(get('graph-area').value,'A');
+assert.equal(get('graph').hidden,false);
+assert.equal(get('graph-topic').children.length,env.window.CATALOGUE.records.filter(r=>r.area==='A').length);
+console.log('Area pages: learning outcomes, list and ladder, prerequisite info, scoped graph');

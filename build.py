@@ -1,3 +1,4 @@
+from collections import Counter
 from pathlib import Path
 from math import isfinite
 from html import escape
@@ -211,7 +212,13 @@ review_hashes = sorted({review_hash(c) for c in cards})
 assert len(review_hashes) == len(cards), "Duplicate review key or hash collision"
 daily_ids = ("O-01", "O-02", "O-03", "O-04", "O-05", "H-01", "H-03", "F-15", "E-01", "S-01", "A-02")
 daily_cards = [next(c for c in cards if c["chapter"] == id) for id in daily_ids]
-data = {"reviewHashes": review_hashes, "dailyCards": daily_cards, "fullText": search_entry, "people": people, "debates": debates, "books": list(books.values()), "payloads": payloads, "reviewChapters": sorted({c["chapter"] for c in cards}), "assetSizes": asset_sizes, "charts": charts, "terms": term_index, "timeline": timeline, "assessment": assessment, "areas": areas, "chapters": lesson_index, "records": list(records.values()), "weeks": weeks, "sources": source_index}
+area_guides = json.loads((vault / "_служебное/area-guides.json").read_text(encoding="utf-8"))
+assert set(area_guides) == set(areas)
+for code, guide in area_guides.items():
+    steps = dict.fromkeys(r["step"] for r in records.values() if r["area"] == code)
+    assert len(guide["checks"]) == len(steps), (code, len(steps))
+    guide["checks"] = dict(zip(steps, guide["checks"]))
+data = {"areaGuides": area_guides, "reviewCounts": Counter(c["chapter"] for c in cards), "reviewHashes": review_hashes, "dailyCards": daily_cards, "fullText": search_entry, "people": people, "debates": debates, "books": list(books.values()), "payloads": payloads, "reviewChapters": sorted({c["chapter"] for c in cards}), "assetSizes": asset_sizes, "charts": charts, "terms": term_index, "timeline": timeline, "assessment": assessment, "areas": areas, "chapters": lesson_index, "records": list(records.values()), "weeks": weeks, "sources": source_index}
 (root/"site/catalogue.js").write_text("window.CATALOGUE = " + json.dumps(data, ensure_ascii=False) + ";\n", encoding="utf-8")
 public_base = "https://niksoul1881.github.io/gumanitar/"
 site_dir = root / "site"
