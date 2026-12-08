@@ -288,6 +288,19 @@ async function main(){
   await until('location.pathname==="/" && document.activeElement.id==="hero-heading"');
   console.log('Reader shortcuts: repeated j advances, k returns, ? opens help, g h returns home');
 
+  await send('Page.navigate',{url:origin+'/?short-practice=1'});
+  await until('!!document.querySelector("#topics article")');
+  await evaluate('document.querySelector(".today-review a").click()');
+  await until('location.hash==="#practice-today" && !!document.querySelector(".review-flashcard")');
+  for(let i=0;i<5;i++){
+   await evaluate('document.querySelector("button[aria-controls=review-answer]").click();document.querySelector(".review-actions button:nth-child(3)").click()');
+  }
+  assert(await evaluate('document.querySelector("#review-session-status").textContent.endsWith("5 / 5") && !document.querySelector(".review-flashcard")'));
+  assert(await evaluate('Object.keys(JSON.parse(localStorage.getItem("eg-review-v1"))).length===5'));
+  await evaluate('document.querySelector("#cards a[href=\\"#practice\\"]").click()');
+  await until('location.hash==="#practice" && !!document.querySelector(".review-flashcard") && document.querySelector("#review-session-status").hidden');
+  console.log('Short practice: starts from Today, stops after five grades, then offers the full queue');
+
   if(process.env.INTERACTION_REPORT==='1'){
    await send('Page.enable');
    await send('Emulation.setDeviceMetricsOverride',{width:390,height:844,deviceScaleFactor:1,mobile:false});

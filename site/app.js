@@ -1895,8 +1895,10 @@ function chapter(initial=false){
  const atlasMatch=location.hash.match(/^#atlas(?:-([a-z-]+))?$/);
  if(atlasMatch){mode('atlas');const heading=renderAtlas(atlasMatch[1]);const target=atlasMatch[1]?heading:$('atlas-title');target.focus({preventScroll:true});target.scrollIntoView();return;}
  if(location.hash==='#progress'){mode('progress');renderProgress();$('progress-title').focus();return;}
+ const shortPractice=location.hash==='#practice-today';
  const reviewChapter=location.hash.match(/^#practice-([A-Z]-\d+)$/)?.[1];
- if(location.hash==='#practice'||reviewChapter&&cardChapters.has(reviewChapter)){
+ if(shortPractice||location.hash==='#practice'||reviewChapter&&cardChapters.has(reviewChapter)){
+  reviewSession=shortPractice?(reviewSession||new Set()):null;
   prepareReviewSelect();reviewSelect.value=reviewChapter||'';mode('practice');renderPractice();$('practice-title').focus();return;
  }
  const areaGraph=location.hash.match(/^#graph-area-([A-Z])$/)?.[1];
@@ -2195,7 +2197,9 @@ function prepareReviewSelect(){
   const o=el('option',title);o.value=id;reviewSelect.append(o);
  }
 }
-reviewSelect.onchange=()=>{history.replaceState(null,'',homePath()+(reviewSelect.value?'#practice-'+reviewSelect.value:'#practice'));renderPractice();};
+const reviewSessionLimit=5;
+let reviewSession=null;
+reviewSelect.onchange=()=>{reviewSession=null;history.replaceState(null,'',homePath()+(reviewSelect.value?'#practice-'+reviewSelect.value:'#practice'));renderPractice();};
 let lastReviewChapter='', showAnswer=null, marks=[], activeAnswer=null;
 let reviewMode='recall', reviewDraft='', draftKey='';
 for(const choice of ['recall','explain','choose'])$('review-'+choice).onchange=()=>{
@@ -2260,7 +2264,18 @@ function renderPractice(advance=false){
  counter.dataset.due=String(due.length);
  counter.textContent='Пора повторить: '+(due.length-dueNew)+' · Новых в очереди: '+dueNew+' · Уже оценено: '+studied+' / '+scope.length;
  const out=$('cards');out.replaceChildren();showAnswer=null;marks=[];activeAnswer=null;
- const card=due[0];
+ const sessionStatus=$('review-session-status');
+ sessionStatus.hidden=!reviewSession;
+ sessionStatus.textContent=reviewSession?'Короткий сеанс · '+reviewSession.size+' / '+reviewSessionLimit:'';
+ const card=reviewSession?due.find(c=>!reviewSession.has(keyFor(c))):due[0];
+ if(reviewSession&&(reviewSession.size>=reviewSessionLimit||!card&&reviewSession.size)){
+  const finished=el('h2','Короткий сеанс завершён');finished.tabIndex=-1;
+  const detail=el('p','Оценки сохранены. Можно вернуться позже или открыть полную очередь.');
+  const continueLink=el('a','Открыть полную очередь →');continueLink.href='#practice';
+  out.append(finished,detail,continueLink);
+  if(advance)finished.focus();
+  return;
+ }
  if(!card){
   const next=scope.reduce((min,c)=>Math.min(min,reviews[keyFor(c)]?.due??Infinity),Infinity);
   const empty=el('p',Number.isFinite(next)?'На сейчас всё. Следующая карточка: '+new Date(next).toLocaleString('ru-RU')+'.':'Нет карточек для выбранной главы.');
@@ -2284,6 +2299,7 @@ function renderPractice(advance=false){
    if(answer.hidden)return;
    const k=keyFor(card);
    draftKey='';reviewDraft='';
+   reviewSession?.add(k);
    reviews[k]=gradeReview(reviews[k],gradeValues[index],Date.now());
    try {writePersonal(activityValues(2,{[reviewKey]:JSON.stringify(reviews)}));}catch{}
    updateToday();renderPractice(true);
@@ -2475,7 +2491,7 @@ function renderProgress(){
  }
  if(!applied.size&&!answerRows.length)journal.append(el('p','Здесь появятся ответы к упражнениям и заметки, отмеченные как практические работы.'));
 }
-document.querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>{history.replaceState(null,'',homePath());mode(b.dataset.mode);if(b.dataset.mode==='catalogue'){$('hero-heading').focus({preventScroll:true});$('home-hero').scrollIntoView();}if(b.dataset.mode==='route'){lastWeek=0;updateRoute();$('route-title').focus();}if(b.dataset.mode==='practice'){renderPractice();$('practice-title').focus();}if(b.dataset.mode==='sources'){renderSources();$('sources-title').focus();}if(b.dataset.mode==='graph'){renderGraph();$('graph-title').focus();}if(b.dataset.mode==='progress'){renderProgress();$('progress-title').focus();}if(b.dataset.mode==='atlas'){renderAtlas();$('atlas-title').focus();}if(b.dataset.mode==='timeline'){renderTimeline();$('timeline-title').focus();}if(b.dataset.mode==='glossary'){renderGlossary();$('glossary-title').focus();}if(b.dataset.mode==='library'){renderLibrary();$('library-title').focus();}if(b.dataset.mode==='debates'){renderDebate();$('debates-title').focus();}if(b.dataset.mode==='people'){renderPeople();$('people-title').focus();}});
+document.querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>{history.replaceState(null,'',homePath());mode(b.dataset.mode);if(b.dataset.mode==='catalogue'){$('hero-heading').focus({preventScroll:true});$('home-hero').scrollIntoView();}if(b.dataset.mode==='route'){lastWeek=0;updateRoute();$('route-title').focus();}if(b.dataset.mode==='practice'){reviewSession=null;renderPractice();$('practice-title').focus();}if(b.dataset.mode==='sources'){renderSources();$('sources-title').focus();}if(b.dataset.mode==='graph'){renderGraph();$('graph-title').focus();}if(b.dataset.mode==='progress'){renderProgress();$('progress-title').focus();}if(b.dataset.mode==='atlas'){renderAtlas();$('atlas-title').focus();}if(b.dataset.mode==='timeline'){renderTimeline();$('timeline-title').focus();}if(b.dataset.mode==='glossary'){renderGlossary();$('glossary-title').focus();}if(b.dataset.mode==='library'){renderLibrary();$('library-title').focus();}if(b.dataset.mode==='debates'){renderDebate();$('debates-title').focus();}if(b.dataset.mode==='people'){renderPeople();$('people-title').focus();}});
 $('back').onclick=()=>{
  if(returnMode==='area-detail'&&lastArea){location.hash='#area-'+lastArea;renderArea(lastArea);return;}
  if(returnMode==='people'){location.hash=selectedPerson?'#person-'+selectedPerson:'#people';chapter();return;}
@@ -2487,7 +2503,7 @@ $('back').onclick=()=>{
   location.hash=atlasReturnHash;
   chapter();return;
  }
- if(returnMode==='practice'){location.hash=lastReviewChapter?'#practice-'+lastReviewChapter:'#practice';chapter();return;}
+ if(returnMode==='practice'){location.hash=reviewSession?'#practice-today':lastReviewChapter?'#practice-'+lastReviewChapter:'#practice';chapter();return;}
  if(returnMode==='progress'){location.hash='#progress';chapter();return;}
  if(returnMode==='graph'){location.hash=graphId?'#graph-'+graphId:'#graph';chapter();return;}
  if(returnMode==='route'){location.hash=lastWeek?'#week-'+lastWeek:'#route';chapter();return;}
