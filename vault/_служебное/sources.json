@@ -3484,5 +3484,23 @@
     "coverage": {
       "M-15": "Отношение правдоподобия, зависимость результата от исходных предпосылок и моделей."
     }
+  },
+  {
+    "id": "SIMPY-OVERVIEW",
+    "title": "SimPy. Overview",
+    "kind": "документация или исследование",
+    "url": "https://simpy.readthedocs.io/en/latest/",
+    "coverage": {
+      "M-16": "Дискретно-событийная симуляция и общие ресурсы ограниченной мощности."
+    }
+  },
+  {
+    "id": "SARGENT-VERIFY-VALIDATE",
+    "title": "Robert G. Sargent. Verification and validation of simulation models",
+    "kind": "документация или исследование",
+    "url": "https://doi.org/10.1057/JOS.2012.20",
+    "coverage": {
+      "M-16": "Различие проверки реализации, пригодности модели и качества данных."
+    }
   }
 ]
