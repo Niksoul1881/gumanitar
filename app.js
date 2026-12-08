@@ -2215,16 +2215,18 @@ function chapter(initial=false){
  if(typeof window.LESSONS[r.id]==='string')show(window.LESSONS[r.id]);
  else{$('read').hidden=true;start();}
 }
-for(const [id,title] of [['','Все области'],...Object.entries(d.areas)]){
- const b=el('button',title); b.setAttribute('aria-pressed',String(!id));
- b.onclick=()=>{area=id;topicLimit=24;for(const x of $('areas').children)x.setAttribute('aria-pressed',String(x===b));render();};$('areas').append(b);
-}
-for(const [id,title] of Object.entries(d.areas)){
- const rows=d.records.filter(r=>r.area===id);
- const tile=el('a','');tile.href=sitePath('area/'+id+'.html');tile.className='area-tile';tile.setAttribute('style','--subject:'+accent[id]);
- tile.append(el('span',id),el('strong',title),el('small',rows.filter(r=>d.chapters[r.id]).length+' / '+rows.length+' глав'));
- tile.onclick=e=>{if(e?.metaKey||e?.ctrlKey||e?.shiftKey||e?.altKey)return;e?.preventDefault();openAreaFromTile(id,tile);};
- $('area-map').append(tile);
+function buildCatalogueNavigation(){
+ for(const [id,title] of [['','Все области'],...Object.entries(d.areas)]){
+  const b=el('button',title); b.setAttribute('aria-pressed',String(!id));
+  b.onclick=()=>{area=id;topicLimit=24;for(const x of $('areas').children)x.setAttribute('aria-pressed',String(x===b));render();};$('areas').append(b);
+ }
+ for(const [id,title] of Object.entries(d.areas)){
+  const rows=d.records.filter(r=>r.area===id);
+  const tile=el('a','');tile.href=sitePath('area/'+id+'.html');tile.className='area-tile';tile.setAttribute('style','--subject:'+accent[id]);
+  tile.append(el('span',id),el('strong',title),el('small',rows.filter(r=>d.chapters[r.id]).length+' / '+rows.length+' глав'));
+  tile.onclick=e=>{if(e?.metaKey||e?.ctrlKey||e?.shiftKey||e?.altKey)return;e?.preventDefault();openAreaFromTile(id,tile);};
+  $('area-map').append(tile);
+ }
 }
 const routeIds=text=>[...new Set(text.match(/[A-Z]-\d+/g)||[])].filter(id=>byId.has(id));
 const routeWeeks=d.weeks.map(w=>({...w,mainIds:routeIds(w.main),optionalIds:routeIds(w.parallel)}));
@@ -2707,7 +2709,7 @@ $('search').addEventListener('input',()=>{topicLimit=24;render();});window.addEv
 let homePrepared=false;
 function prepareHome(){
  if(homePrepared)return;
- homePrepared=true;renderConstellation();updateToday();
+ homePrepared=true;buildCatalogueNavigation();renderConstellation();updateToday();
  // Let the already available hero paint before laying out the topic cards.
  if(typeof requestAnimationFrame==='function')requestAnimationFrame(()=>requestAnimationFrame(render));
  else render();
