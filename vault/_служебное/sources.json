@@ -2207,5 +2207,23 @@
     "coverage": {
       "R-06": "Диспозиция по правилам и по ситуации."
     }
+  },
+  {
+    "id": "DIGITAL-GOV-PLAIN-WRITING",
+    "title": "Digital.gov. Writing for understanding",
+    "url": "https://digital.gov/guides/plain-language/writing",
+    "kind": "учебный источник",
+    "coverage": {
+      "R-07": "Язык для аудитории и явное указание исполнителя."
+    }
+  },
+  {
+    "id": "PURDUE-CONCISION",
+    "title": "Purdue OWL. Concision",
+    "url": "https://owl.purdue.edu/owl/general_writing/academic_writing/conciseness/index.html",
+    "kind": "учебный источник",
+    "coverage": {
+      "R-07": "Точное слово и сокращение лишних конструкций."
+    }
   }
 ]
