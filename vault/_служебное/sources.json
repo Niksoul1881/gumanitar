@@ -3605,7 +3605,8 @@
       "H-10": "Современная береговая основа карты.",
       "H-11": "Современная береговая основа карты.",
       "H-13": "Современная береговая основа карты.",
-      "H-14": "Современная береговая основа карты."
+      "H-14": "Современная береговая основа карты.",
+      "H-16": "Береговая основа карты без реконструкции границ."
     }
   },
   {
@@ -4004,6 +4005,60 @@
     "url": "https://www.nature.com/articles/s41559-022-01862-4",
     "coverage": {
       "H-15": "Возражение против прямого переноса изменений пыльцевых данных на оценку смертности."
+    }
+  },
+  {
+    "id": "CAM-KIEVAN-RUS",
+    "title": "The Cambridge History of Russia. Kievan Rus’ (1015–1125)",
+    "kind": "историческое исследование, хронология или справочный источник",
+    "url": "https://www.cambridge.org/core/books/abs/cambridge-history-of-russia/kievan-rus-10151125/D84DCD4BF4D67941D79924E171F84775",
+    "coverage": {
+      "H-16": "Киевский центр и историографический вопрос о степени политического единства."
+    }
+  },
+  {
+    "id": "COLUMBIA-IMPERIAL-CHRONO",
+    "title": "Columbia University. Хронология истории Руси",
+    "kind": "историческое исследование, хронология или справочный источник",
+    "url": "https://www.columbia.edu/itc/history/wortman/courseref.html",
+    "coverage": {
+      "H-16": "988 год, регионализация княжеств и ключевые события ордынского периода."
+    }
+  },
+  {
+    "id": "CAM-RUS-PRINCIPALITIES",
+    "title": "The Cambridge History of the Mongol Empire. The Rus′ Principalities",
+    "kind": "историческое исследование, хронология или справочный источник",
+    "url": "https://www.cambridge.org/core/books/abs/cambridge-history-of-the-mongol-empire/rus-principalities/911C3421D072F30E76F46B3AD73DCA9D",
+    "coverage": {
+      "H-16": "Монгольское завоевание и различия в отношениях княжеств с Ордой."
+    }
+  },
+  {
+    "id": "CAM-MOSCOW-EMERGENCE",
+    "title": "Janet Martin. The emergence of Moscow",
+    "kind": "историческое исследование, хронология или справочный источник",
+    "url": "https://www.cambridge.org/core/books/abs/cambridge-history-of-russia/emergence-of-moscow-13591462/E3AEC1551CB231E0FCC15FD2D2C88EFE",
+    "coverage": {
+      "H-16": "Отношения Москвы с ханами, другими князьями и церковью."
+    }
+  },
+  {
+    "id": "CAM-MEDIEVAL-RUSSIA-CHRONO",
+    "title": "Cambridge. Medieval Russia, 980–1584, хронология",
+    "kind": "историческое исследование, хронология или справочный источник",
+    "url": "https://assets.cambridge.org/97805216/76366/frontmatter/9780521676366_frontmatter.pdf#page=22",
+    "coverage": {
+      "H-16": "Присоединение Новгорода в 1478-м и стояние на Угре в 1480-м."
+    }
+  },
+  {
+    "id": "UNESCO-NOVGOROD",
+    "title": "UNESCO. Historic Monuments of Novgorod and Surroundings",
+    "kind": "историческое исследование, хронология или справочный источник",
+    "url": "https://whc.unesco.org/en/list/604/",
+    "coverage": {
+      "H-16": "Торговые связи, памятники и особая политическая траектория Новгорода."
     }
   }
 ]
