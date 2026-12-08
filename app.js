@@ -639,7 +639,7 @@ const regionSpecs=[
  ['south-asia','Индия и Южная Азия',78,19,23,24],['africa','Африка',21,3,25,25],
  ['latin-america','Латинская Америка',-61,-13,26,26],
 ];
-let activeRegion=regionSpecs[0][0];
+let activeRegion=regionSpecs[0][0], atlasReturnHash='#atlas-'+activeRegion;
 for(const [i,[slug,title,lon,lat]] of regionSpecs.entries()){
  const pin=el('a',String(i+1)), tab=el('a',title);
  pin.href=tab.href='#atlas-'+slug;pin.setAttribute('aria-label',title);
@@ -648,7 +648,7 @@ for(const [i,[slug,title,lon,lat]] of regionSpecs.entries()){
 }
 function renderAtlas(slug=activeRegion){
  const [id,title,,,start,end]=regionSpecs.find(r=>r[0]===slug)||regionSpecs[0];
- activeRegion=id;
+ activeRegion=id;atlasReturnHash='#atlas-'+id;
  for(const node of [...$('atlas-markers').children,...$('atlas-regions').children]){
   node.setAttribute('aria-current',node.href.endsWith('#atlas-'+id)?'true':'false');
  }
@@ -825,7 +825,42 @@ function renderDebate(id=currentDebate){
  host.replaceChildren(title,topicLink(debate.chapter,'Читать главу '+debate.chapter+' →'),controls,compare,el('h3','Проверь на примере'),el('p',debate.test),practice);
  update();return title;
 }
+const historicalYears=[
+ {year:1914,id:'H-29',note:'До начала Первой мировой войны. Сравни, где проходят границы Австро-Венгрии и Германии.'},
+ {year:1924,id:'H-29',note:'После войны на карте уже видны Польша и Чехословакия, а Австро-Венгрии больше нет.'},
+ {year:1950,id:'H-34',note:'На карте видны два немецких государства. Сравни с картой до мировых войн.'},
+ {year:1993,id:'H-36',note:'После распада СССР на карте появились отдельные государства на территории бывшего Союза. Чехия и Словакия показаны отдельными территориями.'},
+];
+const historicalDetails=$('historical-atlas'), historicalInput=$('historical-year');
+function makeHistoricalMap(year){
+ const figure=el('figure',''), img=el('img','');
+ img.src=sitePath('assets/atlas-europe-'+year+'.svg');img.width=744;img.height=468;
+ img.alt='Карта границ Европы на 1 января '+year+' года по набору CShapes 2.0';
+ figure.append(img,el('figcaption','1 января '+year));return figure;
+}
+function renderHistorical(){
+ const frame=historicalYears[Number(historicalInput.value)]||historicalYears[0], maps=$('historical-maps');
+ $('historical-date').textContent='1 января '+frame.year;
+ historicalInput.setAttribute('aria-valuetext','1 января '+frame.year);
+ maps.replaceChildren();
+ if($('historical-compare').checked&&frame.year!==1914)maps.append(makeHistoricalMap(1914));
+ maps.append(makeHistoricalMap(frame.year));
+ $('historical-note').textContent=frame.note;
+ const a=el('a','Ссылка на этот срез');a.href='#historical-'+frame.year;
+ const lesson=topicLink(frame.id,'Связанная глава '+frame.id+' →');lesson.onclick=()=>{atlasReturnHash=a.hash||'#historical-'+frame.year;};
+ $('historical-links').replaceChildren(lesson,a);
+}
+historicalDetails.ontoggle=()=>{if(historicalDetails.open)renderHistorical();};
+historicalInput.addEventListener('input',renderHistorical);
+$('historical-compare').onchange=renderHistorical;
 function chapter(){
+ const historyMap=location.hash.match(/^#historical-(1914|1924|1950|1993)$/);
+ if(historyMap){
+  mode('atlas');renderAtlas();
+  historicalInput.value=String(historicalYears.findIndex(f=>f.year===Number(historyMap[1])));
+  historicalDetails.open=true;renderHistorical();historicalDetails.scrollIntoView();
+  historicalDetails.children[0]?.focus({preventScroll:true});return;
+ }
  const debateMatch=location.hash.match(/^#debate-([a-z-]+)$/);
  if(debateMatch&&debateById.has(debateMatch[1])){mode('debates');renderDebate(debateMatch[1]).focus();return;}
  if(location.hash==='#debates'){mode('debates');renderDebate();$('debates-title').focus();return;}
@@ -1134,7 +1169,10 @@ $('back').onclick=()=>{
  if(returnMode==='library'){location.hash=currentBook?'#book-'+currentBook:'#library';chapter();return;}
  if(returnMode==='glossary'){location.hash='#glossary';chapter();return;}
  if(returnMode==='timeline'){location.hash='#timeline';chapter();return;}
- if(returnMode==='atlas'){location.hash='#atlas-'+activeRegion;chapter();return;}
+ if(returnMode==='atlas'){
+  location.hash=atlasReturnHash;
+  chapter();return;
+ }
  if(returnMode==='progress'){location.hash='#progress';chapter();return;}
  if(returnMode==='graph'){location.hash=graphId?'#graph-'+graphId:'#graph';chapter();return;}
  if(returnMode==='route'){location.hash=lastWeek?'#week-'+lastWeek:'#route';chapter();return;}
