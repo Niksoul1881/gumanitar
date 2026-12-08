@@ -2697,5 +2697,68 @@
     "coverage": {
       "L-10": "Спектакль, наблюдение Горацио и реакция Клавдия."
     }
+  },
+  {
+    "id": "BALZAC-GORIOT",
+    "title": "Бальзак. Отец Горио",
+    "kind": "первичный текст",
+    "url": "https://www.gutenberg.org/files/1237/1237-h/1237-h.htm",
+    "coverage": {
+      "L-11": "Пансион Воке: описание комнат, проспект и цена жилья Горио."
+    }
+  },
+  {
+    "id": "DICKENS-HARD-TIMES",
+    "title": "Диккенс. Тяжёлые времена",
+    "kind": "первичный текст",
+    "url": "https://www.gutenberg.org/files/786/786-h/786-h.htm",
+    "coverage": {
+      "L-11": "Книга I, главы 1–2: Грэдграйнд, Сисси и Битцер."
+    }
+  },
+  {
+    "id": "TOLSTOY-ANNA",
+    "title": "Толстой. Анна Каренина",
+    "kind": "первичный текст",
+    "url": "https://www.gutenberg.org/cache/epub/1399/pg1399-images.html",
+    "coverage": {
+      "L-11": "Часть I, главы 1–2: разлад у Облонских, пробуждение Стивы и его самооправдание."
+    }
+  },
+  {
+    "id": "GUTENBERG-ANNA-DATES",
+    "title": "Project Gutenberg. Анна Каренина, карточка издания",
+    "kind": "библиографическая карточка",
+    "url": "https://www.gutenberg.org/ebooks/1399",
+    "coverage": {
+      "L-11": "Различение журнальной публикации и первого книжного издания."
+    }
+  },
+  {
+    "id": "GUTENBERG-DICKENS-DATES",
+    "title": "Project Gutenberg. Тяжёлые времена, карточка издания",
+    "kind": "библиографическая карточка",
+    "url": "https://www.gutenberg.org/ebooks/786",
+    "coverage": {
+      "L-11": "Год первой публикации романа."
+    }
+  },
+  {
+    "id": "GUTENBERG-BALZAC-DATES",
+    "title": "Бальзак. Отец Горио, французское издание",
+    "kind": "первичный текст",
+    "url": "https://fr.wikisource.org/wiki/Œuvres_complètes_de_H._de_Balzac/9/Le_Père_Goriot",
+    "coverage": {
+      "L-11": "Французский текст для сравнения с переводом."
+    }
+  },
+  {
+    "id": "BNF-GORIOT-DATES",
+    "title": "Gallica. Париж у Бальзака",
+    "kind": "библиографическая справка",
+    "url": "https://gallica.bnf.fr/selections/fr/html/paris-dans-loeuvre-dhonore-de-balzac",
+    "coverage": {
+      "L-11": "Журнальная публикация и книжный выход в 1835 году."
+    }
   }
 ]
