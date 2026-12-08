@@ -376,7 +376,7 @@ function linkedText(text){
  for(const part of text.split(/([A-Z]-\d+)/))p.append(byId.has(part)?topicLink(part):document.createTextNode(part));
  return p;
 }
-function mode(name){closeSiteMenu();if(currentMode==='chapter'&&name!=='chapter')savePosition();currentMode=name;$('home-hero').hidden=name!=='catalogue';for(const id of ['catalogue','route','practice','sources','chapter','area-detail','graph','progress','atlas','timeline','glossary','library','debates','people']) $(id).hidden=id!==name; document.querySelectorAll('[data-mode]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.mode===name)));$('mobile-areas').setAttribute('aria-pressed',String(name==='area-detail'));}
+function mode(name){closeSiteMenu();if(currentMode==='chapter'&&name!=='chapter')savePosition();currentMode=name;if(name==='route'){buildRoute();updateRoute();}if(name==='catalogue')prepareHome();$('home-hero').hidden=name!=='catalogue';for(const id of ['catalogue','route','practice','sources','chapter','area-detail','graph','progress','atlas','timeline','glossary','library','debates','people']) $(id).hidden=id!==name; document.querySelectorAll('[data-mode]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.mode===name)));$('mobile-areas').setAttribute('aria-pressed',String(name==='area-detail'));}
 const readerKey='eg-reader-v1';
 let reader={};
 try{reader=JSON.parse(localStorage.getItem(readerKey)||'{}')||{};}catch{}
@@ -1502,11 +1502,15 @@ for(const [id,title] of Object.entries(d.areas)){
  $('area-map').append(tile);
 }
 const routeIds=text=>[...new Set(text.match(/[A-Z]-\d+/g)||[])].filter(id=>byId.has(id));
+const routeWeeks=d.weeks.map(w=>({...w,mainIds:routeIds(w.main),optionalIds:routeIds(w.parallel)}));
+const coreRoute=[...new Set(routeWeeks.flatMap(w=>w.mainIds))];
 const weekRows=new Map();
 let lastWeek=0;
-for(const w of d.weeks){
+function buildRoute(){
+ if(weekRows.size)return;
+ for(const w of routeWeeks){
  const card=el('article',''), number=el('a',String(w.week)), badge=el('small','');
- const main=routeIds(w.main), optional=routeIds(w.parallel);
+ const main=w.mainIds, optional=w.optionalIds;
  card.id='week-'+w.week;card.tabIndex=-1;card.className='route-week';
  number.href='#'+card.id;number.setAttribute('aria-label','Неделя '+w.week);
  $('route-jumps').append(number);
@@ -1531,11 +1535,11 @@ for(const w of d.weeks){
  }
  $('weeks').append(card);weekRows.set(w.week,{card,number,badge,main,links});
 }
+}
 function updateRoute(){
- const core=[...new Set([...weekRows.values()].flatMap(w=>w.main))];
- const done=core.filter(id=>read[id]).length;
- const activeWeek=[...weekRows].find(([,w])=>w.main.some(id=>!read[id]))?.[0]||12;
- const next=weekRows.get(activeWeek).main.find(id=>!read[id]&&d.chapters[id]);
+ const core=coreRoute, done=core.filter(id=>read[id]).length;
+ const current=routeWeeks.find(w=>w.mainIds.some(id=>!read[id]))||routeWeeks.at(-1);
+ const activeWeek=current.week, next=current.mainIds.find(id=>!read[id]&&d.chapters[id]);
  $('today-week').textContent='Неделя '+activeWeek+' из 12';
  $('today-route-progress').textContent=done+' из '+core.length+' основных глав прочитано';
  $('today-route-next').href='#week-'+activeWeek;
@@ -1837,6 +1841,11 @@ $('back').onclick=()=>{
  history.replaceState(null,'',homePath());mode(returnMode);
 };
 $('read').onclick=()=>{read[active]=true;try{writePersonal({'eg-read':JSON.stringify(read)});}catch{} render();updateRoute();$('read').textContent='Прочитано ✓';};
-$('search').addEventListener('input',()=>{topicLimit=24;render();});window.addEventListener('hashchange',chapter);renderConstellation();
-const boot=()=>{render();updateToday();chapter();};
+$('search').addEventListener('input',()=>{topicLimit=24;render();});window.addEventListener('hashchange',chapter);
+let homePrepared=false;
+function prepareHome(){
+ if(homePrepared)return;
+ homePrepared=true;renderConstellation();render();updateToday();
+}
+const boot=()=>{chapter();if(currentMode==='catalogue')prepareHome();};
 if(window.indexedDB)initializePersonalState().then(boot,boot);else boot();
