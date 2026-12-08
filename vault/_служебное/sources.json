@@ -3407,7 +3407,8 @@
     "kind": "учебник",
     "url": "https://www.hsph.harvard.edu/miguel-hernan/wp-content/uploads/sites/1268/2024/04/hernanrobins_WhatIf_26apr24.pdf",
     "coverage": {
-      "M-05": "Различие ассоциации и причинного эффекта, смешение и смещение отбора, главы 1, 7 и 8."
+      "M-05": "Различие ассоциации и причинного эффекта, смешение и смещение отбора, главы 1, 7 и 8.",
+      "M-06": "Контрфактический результат и границы причинного сравнения."
     }
   },
   {
@@ -3417,6 +3418,24 @@
     "url": "https://openstax.org/books/psychology/pages/2-3-analyzing-findings",
     "coverage": {
       "M-05": "Корреляционное наблюдение и границы каузального вывода."
+    }
+  },
+  {
+    "id": "DIME-DID",
+    "title": "World Bank DIME Wiki. Difference-in-Differences",
+    "kind": "научная статья или методическое руководство",
+    "url": "https://dimewiki.worldbank.org/Difference-in-Differences",
+    "coverage": {
+      "M-06": "Алгебра разности разностей, допущение параллельных трендов и диагностические проверки."
+    }
+  },
+  {
+    "id": "CARD-KRUEGER-MINIMUM",
+    "title": "Card и Krueger. Minimum Wages and Employment",
+    "kind": "научная статья или методическое руководство",
+    "url": "https://eml.berkeley.edu/~card/papers/njmin-aer.pdf",
+    "coverage": {
+      "M-06": "Сравнение ресторанов Нью-Джерси и восточной Пенсильвании до и после изменения минимальной оплаты."
     }
   }
 ]

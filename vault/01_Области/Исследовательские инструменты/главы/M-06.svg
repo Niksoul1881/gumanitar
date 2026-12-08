@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 322" role="img" aria-labelledby="t d">
+<title id="t">Разность разностей на двух регионах</title><desc id="d">В регионе запуска конверсия увеличилась с 10 до 15 процентов, в регионе сравнения с 11 до 14. Разность приростов равна двум процентным пунктам.</desc>
+<rect width="760" height="322" rx="22" fill="#f3eddf"/>
+<g font-family="Georgia,serif" fill="#222922"><text x="34" y="46" font-size="26">Разность разностей на двух регионах</text>
+<text x="275" y="90" font-size="15">До</text><text x="422" y="90" font-size="15">После</text><text x="566" y="90" font-size="15">Изменение</text>
+<rect x="34" y="108" width="692" height="53" rx="9" fill="#d2ded3"/><rect x="34" y="174" width="692" height="53" rx="9" fill="#eed8bf"/>
+<text x="50" y="141" font-size="18">Новый интерфейс</text><text x="275" y="141" font-size="18">10%</text><text x="422" y="141" font-size="18">15%</text><text x="566" y="141" font-size="18">+5 п. п.</text>
+<text x="50" y="207" font-size="18">Прежний интерфейс</text><text x="275" y="207" font-size="18">11%</text><text x="422" y="207" font-size="18">14%</text><text x="566" y="207" font-size="18">+3 п. п.</text>
+<text x="34" y="276" font-size="19" fill="#783524">5 − 3 = 2 процентных пункта</text>
+<text x="34" y="301" font-size="14">Причинная интерпретация требует допущения о параллельных трендах.</text></g></svg>
