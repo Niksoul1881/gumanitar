@@ -55,6 +55,9 @@ self.addEventListener('fetch',event=>{
  if(request.method!=='GET'||u.origin!==scope.origin||!u.pathname.startsWith(scope.pathname))return;
  if(request.mode==='navigate'&&(u.pathname===scope.pathname||u.pathname===scope.pathname+'index.html')){
   event.respondWith(caches.open(CACHE).then(async cache=>(await cache.match(url('index.html')))||fetch(request)));
+ }else if(request.mode==='navigate'&&/^read\/[A-Z]-\d+\.html$/.test(u.pathname.slice(scope.pathname.length))){
+  const id=u.pathname.split('/').pop().slice(0,-5);
+  event.respondWith(fetch(request).catch(()=>Response.redirect(url('#'+id),302)));
  }else if(shellUrls.has(u.origin+u.pathname)){
   event.respondWith(caches.open(CACHE).then(async cache=>(await cache.match(u.origin+u.pathname))||fetch(request)));
  }else if(isImage(request.url)||isLesson(request.url)||isData(request.url)){
