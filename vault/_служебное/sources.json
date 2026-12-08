@@ -5987,5 +5987,50 @@
     "coverage": {
       "H-18": "Адресаты защиты и ограниченный конфессиональный порядок."
     }
+  },
+  {
+    "id": "H19-SRC-02",
+    "title": "Bank of England. Annual Report 1971",
+    "kind": "исторический, музейный или географический источник",
+    "url": "https://www.bankofengland.co.uk/-/media/boe/files/annual-report/1971/annual-report-1971.pdf#page=11",
+    "coverage": {
+      "H-19": "Историческая справка о процентах и плате за управление."
+    }
+  },
+  {
+    "id": "H19-SRC-03",
+    "title": "Bank of England. Index to Original Subscribers",
+    "kind": "исторический, музейный или географический источник",
+    "url": "https://www.bankofengland.co.uk/archive/index-to-original-subscribers-to-bank-stock-1694",
+    "coverage": {
+      "H-19": "Архив подписчиков и учреждение Банка."
+    }
+  },
+  {
+    "id": "H19-SRC-07",
+    "title": "Pincus and Robinson. Wars and State-Making Reconsidered",
+    "kind": "исторический, музейный или географический источник",
+    "url": "https://www.cambridge.org/core/journals/annales-histoire-sciences-sociales-english-edition/article/abs/wars-and-statemaking-reconsidered-the-rise-of-the-developmental-state/99D45EC02B7DB6911E750B6068183616",
+    "coverage": {
+      "H-19": "Возражение против объяснения государственных функций только войной."
+    }
+  },
+  {
+    "id": "H19-SRC-08",
+    "title": "Cox, Dincecco and Onorato. Warfare, Fiscal Gridlock, and State Formation",
+    "kind": "исторический, музейный или географический источник",
+    "url": "https://www.journals.uchicago.edu/doi/abs/10.1086/734269",
+    "coverage": {
+      "H-19": "Условия расширения финансовых возможностей под давлением войны."
+    }
+  },
+  {
+    "id": "H19-SRC-09",
+    "title": "Bank of England Act 1694",
+    "kind": "исторический, музейный или географический источник",
+    "url": "https://www.legislation.gov.uk/aep/WillandMar/5-6/20/england/enacted",
+    "coverage": {
+      "H-19": "Исторический текст закона о сборах."
+    }
   }
 ]
