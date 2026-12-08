@@ -5230,5 +5230,23 @@
     "coverage": {
       "S-21": "Различие между явными и скрытыми функциями."
     }
+  },
+  {
+    "id": "OPENSTAX-OBEDIENCE",
+    "title": "OpenStax. Conformity, Compliance, and Obedience",
+    "kind": "учебный или исследовательский источник",
+    "url": "https://openstax.org/books/psychology-2e/pages/12-4-conformity-compliance-and-obedience",
+    "coverage": {
+      "S-22": "Различие способов социального влияния."
+    }
+  },
+  {
+    "id": "SEP-AUTHORITY",
+    "title": "Stanford Encyclopedia of Philosophy. Authority",
+    "kind": "учебный или исследовательский источник",
+    "url": "https://plato.stanford.edu/entries/authority/",
+    "coverage": {
+      "S-22": "Различие фактической власти и нормативно оправданного авторитета."
+    }
   }
 ]
