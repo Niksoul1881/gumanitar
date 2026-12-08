@@ -503,3 +503,10 @@ button[aria-pressed=true],button:hover{color:var(--paper)}
  #site-header .brand span{min-width:0;overflow-wrap:anywhere}
  #site-header #theme{min-width:7rem}
 }
+
+.quiz-drag-bank{display:none;margin:.75rem 0}
+.quiz-drag-bank p{margin:.25rem 0 .45rem;color:var(--muted)}
+.quiz-drag-options{display:flex;flex-wrap:wrap;gap:.45rem}
+.quiz-drag-chip{display:inline-flex;align-items:center;padding:.35rem .65rem;min-height:44px;border:1px solid var(--line);border-radius:8px;background:var(--wash);color:var(--ink);cursor:grab}
+.chapter-quiz label[data-drop-ready=true]{outline:2px solid var(--accent);outline-offset:3px;border-radius:8px}
+@media(any-hover:hover) and (any-pointer:fine){.quiz-drag-bank{display:block}}
