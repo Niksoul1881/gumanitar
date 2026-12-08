@@ -2967,5 +2967,32 @@
     "coverage": {
       "L-16": "Источник береговых линий обзорной карты."
     }
+  },
+  {
+    "id": "PUSHKIN-WINTER-MORN",
+    "title": "Пушкин. Зимнее утро",
+    "kind": "первичный текст или учебный источник",
+    "url": "https://ilibrary.ru/text/684/p.1/index.html",
+    "coverage": {
+      "L-17": "Текст стихотворения для чтения, разметки и сопоставления строф."
+    }
+  },
+  {
+    "id": "POETRY-LINE",
+    "title": "Poetry Foundation. Learning the Poetic Line",
+    "kind": "первичный текст или учебный источник",
+    "url": "https://www.poetryfoundation.org/articles/70144/learning-the-poetic-line",
+    "coverage": {
+      "L-17": "Сопоставление синтаксической паузы и границы строки, приём переразбивки."
+    }
+  },
+  {
+    "id": "AAP-GLOSSARY",
+    "title": "Academy of American Poets. Glossary of Poetic Terms",
+    "kind": "первичный текст или учебный источник",
+    "url": "https://poets.org/glossary",
+    "coverage": {
+      "L-17": "Рабочие определения переноса, метрической организации и звуковых повторов."
+    }
   }
 ]

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 322" role="img" aria-labelledby="t d">
+<title id="t">Два слоя чтения фрагмента</title><desc id="d">В первой строке выделены слоги 2, 4, 6 и 8. Второй ряд показывает поворот от вчерашней вьюги к нынешнему окну.</desc>
+<rect width="760" height="322" rx="22" fill="#f3eddf"/>
+<g font-family="Georgia,serif" fill="#222922">
+<text x="34" y="46" font-size="26">Два слоя чтения фрагмента</text>
+<text x="34" y="85" font-size="17">Размер: четыре пары слогов и безударное окончание</text>
+<rect x="34" y="104" width="62" height="47" rx="7" fill="#e7decb"/><text x="65" y="134" font-size="19" text-anchor="middle" fill="#222922">мо</text><rect x="110" y="104" width="62" height="47" rx="7" fill="#783524"/><text x="141" y="134" font-size="19" text-anchor="middle" fill="#fff">роз</text><rect x="186" y="104" width="62" height="47" rx="7" fill="#e7decb"/><text x="217" y="134" font-size="19" text-anchor="middle" fill="#222922">и</text><rect x="262" y="104" width="62" height="47" rx="7" fill="#783524"/><text x="293" y="134" font-size="19" text-anchor="middle" fill="#fff">солн</text><rect x="338" y="104" width="62" height="47" rx="7" fill="#e7decb"/><text x="369" y="134" font-size="19" text-anchor="middle" fill="#222922">це</text><rect x="414" y="104" width="62" height="47" rx="7" fill="#783524"/><text x="445" y="134" font-size="19" text-anchor="middle" fill="#fff">день</text><rect x="490" y="104" width="62" height="47" rx="7" fill="#e7decb"/><text x="521" y="134" font-size="19" text-anchor="middle" fill="#222922">чу</text><rect x="566" y="104" width="62" height="47" rx="7" fill="#783524"/><text x="597" y="134" font-size="19" text-anchor="middle" fill="#fff">дес</text><rect x="642" y="104" width="62" height="47" rx="7" fill="#e7decb"/><text x="673" y="134" font-size="19" text-anchor="middle" fill="#222922">ный</text>
+<text x="34" y="175" font-size="15">Цветом отмечены сильные позиции, а не громкость произнесения.</text>
+<text x="34" y="226" font-size="17">Интонация: воспоминание, пауза, приглашение посмотреть</text>
+<text x="34" y="269" font-size="19">Вчерашняя вьюга</text><text x="278" y="269" font-size="19" fill="#783524">А нынче…</text><text x="500" y="269" font-size="19">Взгляд в окно</text>
+<path d="M206 263h55m-6-5 6 5-6 5M384 263h94m-6-5 6 5-6 5" fill="none" stroke="#66786a" stroke-width="2"/>
+</g></svg>
