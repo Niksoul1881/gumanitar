@@ -1151,7 +1151,7 @@ function renderArea(code,navigation=true){
  };
  const required=ready.length&&!read[next.id]?firstAvailablePrerequisite(next):null;
  $('area-start').href='#'+(required?.id||next.id);
- $('area-start').textContent=required?'Сначала база · '+required.id:(!ready.length?'Открыть первую тему':finished&&finished<ready.length?'Продолжить чтение':'Открыть первую главу')+' ? '+next.id;
+ $('area-start').textContent=required?'Сначала база · '+required.id:(!ready.length?'Открыть первую тему':finished&&finished<ready.length?'Продолжить чтение':'Открыть первую главу')+' · '+next.id;
  const skip=$('area-start-skip');skip.hidden=!required;skip.href='#'+next.id;skip.textContent='Сразу к главе · '+next.id;
  const steps=new Map();
  for(const r of rows){
@@ -1372,7 +1372,7 @@ function mountChart(group,id,title,chart){
    for(const node of [lines[i],dots[i]]){if(shown)node.removeAttribute?.('hidden');else node.setAttribute('hidden','');}
    if(!shown)continue;
    dots[i].setAttribute('cx',px);dots[i].setAttribute('cy',y(row[i+1]));
-   values.append(el('li',name+' ? '+fmt.format(row[i+1])+' '+chart.unit));
+   values.append(el('li',name+' · '+fmt.format(row[i+1])+' '+chart.unit));
   }
  };
  for(const filter of filters)filter.addEventListener('change',update);
@@ -1555,9 +1555,9 @@ function renderGraph(preferred=graphId){
   const block=el('section','');block.append(el('h3',label));
   if(!keys.length)block.append(el('p','Нет прямых связей.'));
   else {const list=el('ul','');for(const key of keys){
-   const item=el('li',''), related=byId.get(key), link=el('a',key+' ? '+related.title);link.href='#graph-'+key;
+   const item=el('li',''), related=byId.get(key), link=el('a',key+' · '+related.title);link.href='#graph-'+key;
    const progress=!d.chapters[key]?'В плане':read[key]?'Прочитано':readerOffset(positions[key])>0?'Начато':'Не начато';
-   item.append(link,el('small',d.areas[related.area]+' ? '+progress));list.append(item);
+   item.append(link,el('small',d.areas[related.area]+' · '+progress));list.append(item);
   }block.append(list);}
   lists.append(block);
  }
@@ -1713,11 +1713,31 @@ for(const [id,title] of [['','Все эпохи'],...Object.entries(eraNames)]){
 timelineSelect.onchange=()=>renderTimeline();
 
 let timelineReturnHash='#timeline';
-const timelineHeadings=new Map(),timelineTicks=new Map();
+const timelineHeadings=new Map(),timelineTicks=new Map(),timelineFrames=new Map();
+let timelinePreview=null,timelinePreviewKey='';
+function updateTimelinePreview(years=[]){
+ if(!timelinePreview||!window.matchMedia?.('(min-width: 1000px)').matches)return;
+ const key=years.join(',');
+ if(timelinePreviewKey===key&&timelinePreview.children.length)return;
+ timelinePreviewKey=key;
+ timelinePreview.replaceChildren(el('h2','Карта рядом с лентой'));
+ if(!years.length){
+  timelinePreview.append(el('p','Для выбранного события нет привязанного картографического среза.'));
+  return;
+ }
+ timelinePreview.append(makeHistoricalMap(years[0]));
+ timelinePreview.append(el('p','Срез для контекста, а не реконструкция границ на дату события.'));
+ const link=el('a',years.length>1?'Сравнить срезы в атласе':'Открыть срез в атласе');
+ link.href=years.length>1?'#historical-'+years[1]+'-vs-'+years[0]:'#historical-'+years[0];
+ const source=el('a','Источник данных · CShapes 2.0');source.href='https://icr.ethz.ch/data/cshapes/';
+ timelinePreview.append(link,source);
+}
 let timelineCurrent=null,timelineFrame=0;
 function selectTimelineDate(key){
  const tick=timelineTicks.get(key);
- if(!tick||tick===timelineCurrent)return;
+ if(!tick)return;
+ updateTimelinePreview(timelineFrames.get(key));
+ if(tick===timelineCurrent)return;
  timelineCurrent?.setAttribute('aria-current','false');
  timelineCurrent=tick;tick.setAttribute('aria-current','date');
  const ribbon=$('timeline-ribbon');
@@ -1762,7 +1782,12 @@ function focusTimelineEvent(event){
 function renderTimeline(){
  const events=d.timeline.filter(e=>!timelineSelect.value||e.era===timelineSelect.value);
  const list=$('timeline-events'), ribbon=$('timeline-ribbon');
- list.replaceChildren();ribbon.replaceChildren();timelineHeadings.clear();timelineTicks.clear();timelineCurrent=null;ribbon.scrollLeft=0;
+ if(!timelinePreview&&list.before){
+  const grid=el('div',''), aside=el('aside','');
+  grid.className='timeline-layout';aside.className='timeline-preview';aside.setAttribute('aria-label','Историческая карта');
+  list.before(grid);grid.append(list,aside);timelinePreview=aside;
+ }
+ list.replaceChildren();ribbon.replaceChildren();timelineHeadings.clear();timelineTicks.clear();timelineFrames.clear();timelineCurrent=null;ribbon.scrollLeft=0;
  $('timeline-count').textContent='Событий: '+events.length;
  for(const e of events){
   const item=el('li',''), meta=el('span',e.date), body=el('div',''), nav=el('div','');
@@ -1775,7 +1800,8 @@ function renderTimeline(){
   const chapter=topicLink(e.chapter,'Читать '+e.chapter);
   chapter.onclick=()=>{timelineReturnHash='#'+id;};
   nav.append(chapter,ref);
-  for(const year of mapFramesFor(e)){
+  const frames=mapFramesFor(e);timelineFrames.set(timelineKey(e),frames);
+  for(const year of frames){
    const map=el('a','Карта для контекста · 1 января '+year);
    map.className='timeline-map-link';map.href='#historical-'+year;nav.append(map);
   }
@@ -1963,8 +1989,8 @@ function renderHistorical(){
  choice.value=String(baseline.year);$('historical-compare-label').hidden=!enabled;
  if(enabled)maps.append(makeHistoricalMap(baseline.year));
  maps.append(makeHistoricalMap(frame.year));
- $('historical-note').textContent=frame.year+' ? '+frame.note;
- const prior=$('historical-compare-note');prior.hidden=!enabled;prior.textContent=baseline.year+' ? '+baseline.note;
+ $('historical-note').textContent=frame.year+' · '+frame.note;
+ const prior=$('historical-compare-note');prior.hidden=!enabled;prior.textContent=baseline.year+' · '+baseline.note;
  const a=el('a',enabled?'Ссылка на это сравнение':'Ссылка на этот срез');a.href='#historical-'+frame.year+(enabled?'-vs-'+baseline.year:'');
  const lesson=topicLink(frame.id,'Связанная глава '+frame.id+' →');lesson.onclick=()=>{atlasReturnHash=a.hash||'#historical-'+frame.year;};
  $('historical-links').replaceChildren(lesson,a);
@@ -2279,7 +2305,7 @@ function renderSources(selected){
   const heading=el('h2','');heading.append(link);
   row.append(el('small',source.kind),heading);
   for(const [chapter,note] of Object.entries(source.coverage)){
-   const use=el('p','');use.append(topicLink(chapter),document.createTextNode(' ? '+note));row.append(use);
+   const use=el('p','');use.append(topicLink(chapter),document.createTextNode(' · '+note));row.append(use);
   }
   host.append(row);
   if(selected){row.focus({preventScroll:true});row.scrollIntoView();}

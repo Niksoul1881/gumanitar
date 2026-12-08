@@ -104,6 +104,14 @@ const mime={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=u
   const widths=await wide.locator('.sidenote-card:not([hidden])').first().evaluate(card=>[card.getBoundingClientRect().left,document.querySelector('#reading').getBoundingClientRect().right]);
   assert(widths[0]>widths[1]);
   console.log('WebKit desktop: sidenote opens in the right margin');
+  await wide.goto(origin+'/#timeline');
+  await wide.locator('#timeline-events h2').first().waitFor();
+  assert.equal(await wide.locator('.timeline-preview img').count(),0);
+  await wide.locator('#timeline-event-H-29-1914 h2').evaluate(heading=>heading.scrollIntoView({block:'start'}));
+  await wide.locator('.timeline-preview img[src$="atlas-europe-1914.svg"]').waitFor();
+  assert.equal(await wide.locator('.timeline-preview a[href="#historical-1924-vs-1914"]').count(),1);
+  assert.equal(await wide.locator('.timeline-preview a[href="https://icr.ethz.ch/data/cshapes/"]').count(),1);
+  console.log('WebKit desktop: timeline changes the attributed map only when a source frame exists');
   await desktop.close();
  }finally{if(browser)await browser.close();server.close();}
 })().catch(err=>{console.error(err);process.exitCode=1;});
