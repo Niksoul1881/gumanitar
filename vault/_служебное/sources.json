@@ -5028,5 +5028,23 @@
     "coverage": {
       "S-09": "Сопоставление доходов и ограничения реконструкции ранних поколений."
     }
+  },
+  {
+    "id": "BOURDIEU-FORMS-1986",
+    "title": "Pierre Bourdieu. The Forms of Capital",
+    "kind": "первичный или исследовательский источник",
+    "url": "https://web.stanford.edu/~eckert/Courses/ParisPapers/Bourdieu1986.pdf",
+    "coverage": {
+      "S-10": "Формы капитала, три состояния культурного капитала и условия преобразования."
+    }
+  },
+  {
+    "id": "LAREAU-UNEQUAL-CHILDHOODS",
+    "title": "Annette Lareau. Unequal Childhoods",
+    "kind": "первичный или исследовательский источник",
+    "url": "https://www.ucpress.edu/books/unequal-childhoods/paper",
+    "coverage": {
+      "S-10": "Этнографическое исследование семейных практик и классовых различий."
+    }
   }
 ]
