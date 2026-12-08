@@ -414,3 +414,5 @@ button[aria-pressed=true],button:hover{color:var(--paper)}
 .chapter-quiz button{min-height:44px}
 .quiz-feedback:empty{margin:0}
 .quiz-feedback[data-correct=true]{font-weight:650}
+
+#area-map a.area-tile{text-decoration:none}

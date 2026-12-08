@@ -283,7 +283,7 @@ const direct=fs.readFileSync('site/read/A-02.html','utf8');
 assert(direct.includes('/read/A-02.html'));
 assert(direct.includes('src="../app.js"'));
 assert(direct.includes('"@type": "LearningResource"'));
-assert.equal((fs.readFileSync('site/sitemap.xml','utf8').match(/<loc>/g)||[]).length,242);
+assert.equal((fs.readFileSync('site/sitemap.xml','utf8').match(/<loc>/g)||[]).length,242+Object.keys(env.window.CATALOGUE.areas).length);
 location.pathname='/gumanitar/read/A-02.html';location.hash='';handlers.hashchange();
 assert.equal(get('chapter').hidden,false);
 assert.equal(get('lesson-permalink').href,'read/A-02.html');
@@ -470,3 +470,11 @@ assert.equal(get('figure-dialog').open,true);
 assert.equal(get('figure-dialog-image').src,'assets/A-02.svg');
 assert(get('chapter-outline').children.length>=3);
 console.log('Reader: reading estimate, contextual outline, caption and figure zoom');
+
+for(const code of Object.keys(env.window.CATALOGUE.areas)){
+ const html=fs.readFileSync('site/area/'+code+'.html','utf8');
+ assert(html.includes('id="area-detail" data-static-area'));
+ assert(html.includes('area/'+code+'.html">'));
+ assert(html.includes(env.window.CATALOGUE.areaGuides[code].why.replaceAll('&','&amp;')));
+}
+console.log('Area permalinks: static cover, canonical and explanatory text for all subjects');

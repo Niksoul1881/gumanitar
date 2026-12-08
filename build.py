@@ -258,6 +258,30 @@ if home_cover:
         home_path.write_text(new_home, encoding="utf-8")
 page_template = re.sub(cover_marker, "", page_template, count=1)
 urls = [public_base]
+area_dir = site_dir / "area"
+area_dir.mkdir(exist_ok=True)
+for code, title in areas.items():
+    link = f"{public_base}area/{code}.html"
+    urls.append(link)
+    guide = area_guides[code]["why"]
+    rows = [r for r in records.values() if r["area"] == code]
+    ready = [r for r in rows if r["id"] in chapters]
+    first = next((r for r in ready if not r["needs"]), None) or (ready or rows)[0]
+    start = f"../read/{first['id']}.html" if ready else f"../#{first['id']}"
+    html = page_template.replace("<title>Элитный гуманитарий</title>", f"<title>{escape(title)} — Элитный гуманитарий</title>", 1)
+    html = re.sub(r'<meta name="description" content="[^"]*">', lambda _: f'<meta name="description" content="{escape(guide, quote=True)}">', html, count=1)
+    html = html.replace(f'<link rel="canonical" href="{public_base}">', f'<link rel="canonical" href="{link}">', 1)
+    html = html.replace('<section class="hero" id="home-hero">', '<section class="hero" id="home-hero" hidden>', 1)
+    html = html.replace('<section id="catalogue">', '<section id="catalogue" hidden>', 1)
+    html = html.replace('<section id="area-detail" hidden', '<section id="area-detail" data-static-area', 1)
+    html = html.replace('id="area-back" href="#"', 'id="area-back" href="../"', 1)
+    html = html.replace('id="area-code"></p>', f'id="area-code">ОБЛАСТЬ · {code}</p>', 1)
+    html = html.replace('id="area-title" tabindex="-1"></h1>', f'id="area-title" tabindex="-1">{escape(title)}</h1>', 1)
+    html = html.replace('id="area-why"></p>', f'id="area-why">{escape(guide)}</p>', 1)
+    html = html.replace('id="area-progress-label"></p>', f'id="area-progress-label">Тем в области: {len(rows)} · доступно глав: {len(ready)}</p>', 1)
+    html = html.replace('id="area-progress" aria-labelledby=', f'id="area-progress" max="{len(rows)}" value="0" aria-labelledby=', 1)
+    html = html.replace('id="area-start" class="primary" href="#"', f'id="area-start" class="primary" href="{start}"', 1)
+    (area_dir / f"{code}.html").write_text(html, encoding="utf-8")
 for id, text in sorted(chapters.items()):
     title = records[id]["title"]
     opening = next((line for line in text.splitlines() if line.strip() and not line.startswith(("#",">","!","|","-","["))), "")
