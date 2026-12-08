@@ -496,25 +496,41 @@ function topicLink(id, label){
  a.href='#'+id; a.className=planned?'topic-link planned':'topic-link';
  return a;
 }
-let previewSerial=0;
+let previewSerial=0, pinnedLessonPreview=null;
 function lessonPreview(id){
  const r=byId.get(id);if(!r)return topicLink(id);
- const wrap=el('span',''), link=topicLink(id), bubble=el('span','');
+ const wrap=el('span',''), link=topicLink(id), bubble=el('span',''), toggle=el('button','i');
  wrap.className='lesson-preview';bubble.className='lesson-preview-card';
  bubble.id='lesson-preview-'+(++previewSerial);bubble.setAttribute('role','tooltip');
- const facts=[editorialLabel(id),read[id]?'Прочитано':positions[id]>0?'Начато':'',r.minutes?r.minutes+' мин чтения':''].filter(Boolean).join(' · ');
- bubble.append(el('strong',r.title),el('small',facts));
+ const facts=el('small','');
+ const refresh=()=>{
+  const progress=!d.chapters[id]?'Ещё нет текста':read[id]?'Прочитано':positions[id]>0?'Начато':'Не начато';
+  facts.textContent=[editorialLabel(id),progress,r.minutes?r.minutes+' мин чтения':''].filter(Boolean).join(' · ');
+ };
+ refresh();bubble.append(el('strong',r.title),facts);
  link.setAttribute('aria-describedby',bubble.id);
- wrap.append(link,bubble);
+ toggle.type='button';toggle.className='lesson-preview-toggle';toggle.setAttribute('aria-label','Превью главы: '+r.title);
+ toggle.setAttribute('aria-controls',bubble.id);toggle.setAttribute('aria-expanded','false');
+ wrap.append(link,toggle,bubble);
  const adjust=()=>{
+  refresh();
   if(!bubble.getBoundingClientRect)return;
   bubble.style.removeProperty('--preview-shift');
   const box=bubble.getBoundingClientRect();
   const shift=Math.min(window.innerWidth-14-box.right,0);
   if(shift<0)bubble.style.setProperty('--preview-shift',shift+'px');
  };
- wrap.onpointerenter=adjust;link.onfocus=adjust;
- wrap.onkeydown=e=>{if(e.key==='Escape'){bubble.hidden=true;}};
+ const dismiss=()=>{
+  delete bubble.dataset.pinned;toggle.setAttribute('aria-expanded','false');
+  if(pinnedLessonPreview===dismiss)pinnedLessonPreview=null;
+ };
+ toggle.onclick=()=>{
+  if(pinnedLessonPreview===dismiss){dismiss();return;}
+  pinnedLessonPreview?.();bubble.hidden=false;bubble.dataset.pinned='true';
+  pinnedLessonPreview=dismiss;toggle.setAttribute('aria-expanded','true');adjust();
+ };
+ wrap.onpointerenter=adjust;link.onfocus=adjust;link.onclick=()=>pinnedLessonPreview?.();
+ wrap.onkeydown=e=>{if(e.key==='Escape'){dismiss();bubble.hidden=true;e.stopPropagation();}};
  wrap.onpointerleave=()=>{bubble.hidden=false;};link.onblur=()=>{bubble.hidden=false;};
  return wrap;
 }
