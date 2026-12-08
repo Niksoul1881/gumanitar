@@ -594,3 +594,23 @@ button[aria-pressed=true],button:hover{color:var(--paper)}
 }
 
 #area-start-skip{display:inline-flex;align-items:center;min-height:44px;margin-inline-start:.6rem}
+
+@media(max-width:850px){
+ #site-header{display:flex;flex-wrap:wrap}
+ #site-header .brand{flex:1 1 auto;max-width:100%}
+ #site-header .header-tools{max-width:100%;flex-wrap:wrap}
+ #mobile-nav button{min-width:0}
+ #mobile-nav button span{width:100%;min-width:0;overflow-wrap:anywhere;hyphens:auto}
+}
+@media(max-width:700px){
+ .section-head{flex-wrap:wrap}
+ .section-head>*{min-width:0;max-width:100%;overflow-wrap:anywhere}
+ .hero>div{min-width:0}
+ .hero h1{overflow-wrap:anywhere}
+}
+@media(max-width:440px){
+ #site-header #theme{display:grid;place-items:center;min-height:44px;padding-inline:0}
+}
+
+.command-head h2{min-width:0;overflow-wrap:anywhere}
+.command-head button{flex-shrink:0}
