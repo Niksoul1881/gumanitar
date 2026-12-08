@@ -2225,5 +2225,23 @@
     "coverage": {
       "R-07": "Точное слово и сокращение лишних конструкций."
     }
+  },
+  {
+    "id": "PURDUE-WRITING-FEEDBACK",
+    "title": "Purdue OWL. Writing with Feedback",
+    "url": "https://owl.purdue.edu/owl/general_writing/the_writing_process/feedback/editor-reviewer_feedback.html",
+    "kind": "учебный источник",
+    "coverage": {
+      "R-08": "Приоритет смысловых и структурных исправлений."
+    }
+  },
+  {
+    "id": "PURDUE-PROOFREADING-ERRORS",
+    "title": "Purdue OWL. Proofreading for Errors",
+    "url": "https://owl.purdue.edu/owl/general_writing/the_writing_process/proofreading/proofreading_for_errors.html",
+    "kind": "учебный источник",
+    "coverage": {
+      "R-08": "Способы отдельной финальной вычитки."
+    }
   }
 ]
