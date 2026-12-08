@@ -179,7 +179,10 @@ assert.equal(fs.readFileSync('site/review.tsv','utf8').trim().split('\n').length
 console.log('Review: remembered, ten-minute retry, persisted schedule and TSV passed');
 buttons[3].onclick();
 assert.equal(get('sources').hidden,false);
-assert.equal(get('source-list').children.length,582);
+assert.equal(get('source-list').children.length,24);
+assert(get('source-count').textContent.endsWith('582'));
+get('source-more').onclick();
+assert.equal(get('source-list').children.length,48);
 assert(links(get('source-list')).includes('#H-01'));
 assert(links(get('source-list')).includes('#O-03'));
 assert(links(get('source-list')).includes('https://www.loc.gov/item/mcc.061/'));

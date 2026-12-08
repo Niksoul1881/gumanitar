@@ -498,6 +498,17 @@ async function main(){
   assert(await evaluate('document.querySelector("#graph-area").value==="" && document.querySelector("#graph-state").value==="ready"'));
   console.log('Mobile graph: list links show status and preserve compatible filters across topic navigation');
 
+  await send('Page.navigate',{url:origin+'/?source-registry=1#source-OWID-POLITICAL-CORRUPTION'});
+  await until('!!document.querySelector("#source-OWID-POLITICAL-CORRUPTION")');
+  assert(await evaluate('document.querySelector("#source-list").children.length===1 && !!document.querySelector("#source-list a[href=\\"#P-19\\"]") && document.activeElement.id==="source-OWID-POLITICAL-CORRUPTION"'));
+  await evaluate('document.querySelector("#source-all").click()');
+  await until('document.querySelector("#source-list").children.length===24');
+  await evaluate('document.querySelector("#source-more").click()');
+  assert.equal(await evaluate('document.querySelector("#source-list").children.length'),48);
+  await evaluate('const q=document.querySelector("#source-query");q.value="P-19";q.dispatchEvent(new Event("input",{bubbles:true}))');
+  assert(await evaluate('!!document.querySelector("#source-OWID-POLITICAL-CORRUPTION") && [...document.querySelectorAll("#source-list article")].every(e=>e.querySelector(\'a[href="#P-19"]\'))'));
+  console.log('Sources: direct share link opens one card, list paginates, chapter search returns coverage');
+
   if(process.env.INTERACTION_REPORT==='1'){
    await send('Page.enable');
    await send('Emulation.setDeviceMetricsOverride',{width:390,height:844,deviceScaleFactor:1,mobile:false});
