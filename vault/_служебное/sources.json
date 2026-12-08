@@ -2243,5 +2243,23 @@
     "coverage": {
       "R-08": "Способы отдельной финальной вычитки."
     }
+  },
+  {
+    "id": "ARISTOTLE-RHETORIC-I",
+    "title": "Aristotle. Rhetoric, Book I",
+    "url": "https://classics.mit.edu/Aristotle/rhetoric.1.i.html",
+    "kind": "первичный источник",
+    "coverage": {
+      "R-09": "Три средства убеждения, создаваемые речью."
+    }
+  },
+  {
+    "id": "SEP-ARISTOTLE-RHETORIC",
+    "title": "Stanford Encyclopedia of Philosophy. Aristotle’s Rhetoric",
+    "url": "https://plato.stanford.edu/archives/spr2018/entries/aristotle-rhetoric/",
+    "kind": "справочный источник",
+    "coverage": {
+      "R-09": "Разбор этоса, логоса и патоса в структуре трактата."
+    }
   }
 ]
