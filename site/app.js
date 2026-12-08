@@ -5,7 +5,7 @@ let read={};
 try {read=JSON.parse(localStorage.getItem('eg-read')||'{}')||{};} catch {}
 const el=(tag,text)=>Object.assign(document.createElement(tag),{textContent:text});
 const byId=new Map(d.records.map(r=>[r.id,r]));
-let currentMode='catalogue', returnMode='catalogue';
+let currentMode='catalogue', returnMode='catalogue', lastArea='';
 const accent={H:'#C7822B',F:'#4B4FD1',E:'#16A06B',P:'#A8324A',G:'#1F5FBF',S:'#E4572E',A:'#8A5A3C',D:'#6C8E2E',R:'#8E44C9',L:'#D14A8B',M:'#5F6B7A',K:'#00A5B5',X:'#B8923A',O:'#665943'};
 const themeOptions=['system','light','dark'];
 const themeLabels={system:'Системная',light:'Светлая',dark:'Тёмная'};
@@ -35,7 +35,7 @@ function linkedText(text){
  for(const part of text.split(/([A-Z]-\d+)/))p.append(byId.has(part)?topicLink(part):document.createTextNode(part));
  return p;
 }
-function mode(name){currentMode=name;$('home-hero').hidden=name!=='catalogue';for(const id of ['catalogue','route','practice','sources','chapter']) $(id).hidden=id!==name; document.querySelectorAll('[data-mode]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.mode===name)));}
+function mode(name){currentMode=name;$('home-hero').hidden=name!=='catalogue';for(const id of ['catalogue','route','practice','sources','chapter','area-detail']) $(id).hidden=id!==name; document.querySelectorAll('[data-mode]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.mode===name)));}
 const readerKey='eg-reader-v1';
 let reader={};
 try{reader=JSON.parse(localStorage.getItem(readerKey)||'{}')||{};}catch{}
@@ -215,7 +215,43 @@ if(typeof navigator!=='undefined'&&navigator.serviceWorker){
   $('offline-status').textContent='Не удалось подготовить офлайн-копию.';
  });
 }
+function renderArea(code){
+ lastArea=code;mode('area-detail');
+ const rows=d.records.filter(r=>r.area===code);
+ const ready=rows.filter(r=>d.chapters[r.id]);
+ const finished=ready.filter(r=>read[r.id]).length;
+ $('area-detail').setAttribute('style','--subject:'+accent[code]);
+ $('area-code').textContent='ОБЛАСТЬ · '+code;
+ $('area-title').textContent=d.areas[code];
+ $('area-progress-label').textContent='Прочитано '+finished+' из '+rows.length+' тем · доступно '+ready.length+' глав';
+ $('area-progress').max=rows.length;$('area-progress').value=finished;
+ const next=ready.find(r=>!read[r.id])||ready[0]||rows[0];
+ $('area-start').href='#'+next.id;
+ $('area-start').textContent=(!ready.length?'Открыть первую тему':finished&&finished<ready.length?'Продолжить чтение':'Открыть первую главу')+' · '+next.id;
+ const steps=new Map();
+ for(const r of rows){
+  if(!steps.has(r.step))steps.set(r.step,[]);
+  steps.get(r.step).push(r);
+ }
+ const out=$('area-steps');out.replaceChildren();
+ let n=0;
+ for(const [name,items] of steps){
+  const step=el('section',''),h=el('h3',name||'Темы'),list=el('ol','');
+  step.className='area-step';
+  const index=el('span',String(++n).padStart(2,'0'));index.className='step-index';index.setAttribute('aria-hidden','true');
+  for(const r of items){
+   const item=el('li','');
+   item.append(topicLink(r.id,r.id+' · '+r.title),el('small',!d.chapters[r.id]?'В плане':read[r.id]?'Прочитано':'Черновик'));
+   list.append(item);
+  }
+  step.append(index,h,el('p',items.filter(r=>d.chapters[r.id]&&read[r.id]).length+' / '+items.length+' прочитано'),list);out.append(step);
+ }
+ $('area-title').focus({preventScroll:true});$('area-detail').scrollIntoView();
+}
 function chapter(){
+ const code=location.hash.match(/^#area-([A-Z])$/)?.[1];
+ if(code&&Object.hasOwn(d.areas,code)){renderArea(code);return;}
+ if(!location.hash&&currentMode==='area-detail'){mode('catalogue');$('area-map').scrollIntoView();return;}
  if(location.hash==='#week-12'){mode('route');$('week-12').scrollIntoView();return;}
  const r=d.records.find(r=>r.id===location.hash.slice(1));
  if(!r){if(currentMode==='chapter')mode(returnMode);return;}
@@ -258,7 +294,7 @@ for(const [id,title] of Object.entries(d.areas)){
  const rows=d.records.filter(r=>r.area===id);
  const tile=el('button','');tile.className='area-tile';tile.setAttribute('style','--subject:'+accent[id]);
  tile.append(el('span',id),el('strong',title),el('small',rows.filter(r=>d.chapters[r.id]).length+' / '+rows.length+' глав'));
- tile.onclick=()=>{area=id;for(const x of $('areas').children)x.setAttribute('aria-pressed',String(x.textContent===title));render();$('topics').scrollIntoView();};
+ tile.onclick=()=>{location.hash='#area-'+id;};
  $('area-map').append(tile);
 }
 for(const w of d.weeks){
@@ -316,6 +352,9 @@ function renderPractice(){
 }
 renderPractice();
 document.querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>{history.replaceState(null,'',location.pathname);mode(b.dataset.mode);if(b.dataset.mode==='practice')renderPractice();});
-$('back').onclick=()=>{history.replaceState(null,'',location.pathname);mode(returnMode);};
+$('back').onclick=()=>{
+ if(returnMode==='area-detail'&&lastArea){location.hash='#area-'+lastArea;renderArea(lastArea);return;}
+ history.replaceState(null,'',location.pathname);mode(returnMode);
+};
 $('read').onclick=()=>{read[active]=true;try{localStorage.setItem('eg-read',JSON.stringify(read));}catch{} render();$('read').textContent='Прочитано ✓';};
 $('search').addEventListener('input',render);window.addEventListener('hashchange',chapter);render();chapter();

@@ -46,3 +46,17 @@ button,input,.primary{min-height:44px;border-radius:12px}kbd{font-size:.72rem;co
 .sidenote-card{display:block;color:var(--ink);background:var(--surface);border-left:3px solid var(--subject,var(--line));padding:.7rem;font: .92rem/1.5 system-ui;border-radius:4px 10px 10px 4px;margin:.3rem 0 1rem}
 .sidenote-card[hidden]{display:none}
 @supports(width:1cqw){@media(min-width:1250px){.reader-layout{container-type:inline-size}.sidenote-row{display:grid;grid-template-columns:minmax(0,680px) minmax(0,1fr);column-gap:clamp(1rem,3vw,2.4rem);width:calc((100% + 100cqw)/2)}.sidenote-row>p{margin-top:0}.sidenote-rail{min-width:0}}}
+
+#area-detail{scroll-margin-top:6rem;max-width:920px;margin-inline:auto}
+#area-back{display:inline-flex;align-items:center;min-height:44px}
+.area-cover{margin:1rem 0 2.5rem;padding:clamp(1.25rem,5vw,4rem);border:1px solid var(--line);border-top:5px solid var(--subject);border-radius:26px;background:var(--surface);background:linear-gradient(145deg,color-mix(in srgb,var(--subject) 9%,var(--surface)),var(--surface) 72%)}
+.area-cover h2{max-width:20ch;font:750 clamp(2.15rem,6vw,4.35rem)/1.04 system-ui;letter-spacing:-.05em;overflow-wrap:anywhere}
+.area-cover progress{width:min(100%,24rem);height:.65rem;accent-color:var(--subject)}
+#area-steps{display:grid;gap:1.15rem}
+.area-step{position:relative;padding:1.1rem 1.15rem 1.15rem clamp(3.1rem,7vw,5rem);border:1px solid var(--line);border-left:3px solid var(--subject);background:var(--surface);border-radius:18px}
+.area-step h3{margin:.25rem 0;overflow-wrap:anywhere}.area-step p,.area-step small{color:var(--muted)}
+.step-index{position:absolute;left:1rem;top:1.4rem;color:var(--muted);font:700 .88rem ui-monospace,monospace}
+.area-step ol{list-style:none;padding:0;margin:0}
+.area-step li{display:flex;align-items:center;justify-content:space-between;gap:.2rem 1rem;flex-wrap:wrap;border-top:1px solid var(--line)}
+.area-step li a{display:flex;align-items:center;min-height:44px;overflow-wrap:anywhere}
+@media(max-width:480px){.area-step li{display:block}.area-step small{display:block;margin-bottom:.5rem}}
