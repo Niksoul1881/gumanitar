@@ -4097,5 +4097,50 @@
     "coverage": {
       "H-17": "Различие задокументированных рейсов, реконструкции и оценки принудительного перемещения."
     }
+  },
+  {
+    "id": "BNF-JIKJI",
+    "title": "BnF. Jikji, a treasure of world printing",
+    "kind": "первичный, библиотечный или исследовательский источник",
+    "url": "https://www.bnf.fr/en/jikji-treasure-world-printing",
+    "coverage": {
+      "H-18": "Корейское издание 1377 года, напечатанное подвижным металлическим шрифтом."
+    }
+  },
+  {
+    "id": "LOC-GUTENBERG-BIBLE",
+    "title": "Library of Congress. The Gutenberg Bible",
+    "kind": "первичный, библиотечный или исследовательский источник",
+    "url": "https://www.loc.gov/exhibits/bibles/the-gutenberg-bible.html",
+    "coverage": {
+      "H-18": "Майнц и приблизительная датировка печатной Библии серединой XV века."
+    }
+  },
+  {
+    "id": "LOC-LUTHER-THESES",
+    "title": "Library of Congress. Ninety-Five Theses",
+    "kind": "первичный, библиотечный или исследовательский источник",
+    "url": "https://www.loc.gov/item/2021667736/",
+    "coverage": {
+      "H-18": "Тезисы 1517 года, контекст диспута и распространение через печать."
+    }
+  },
+  {
+    "id": "UC-LUTHER-PRINT",
+    "title": "Mark U. Edwards Jr. Printing, Propaganda, and Martin Luther",
+    "kind": "первичный, библиотечный или исследовательский источник",
+    "url": "https://publishing.cdlib.org/ucpressebooks/public/book/printing-propaganda-and-martin-luther.html",
+    "coverage": {
+      "H-18": "Роль памфлетов, печатников, языка и издания Нового Завета в 1522 году."
+    }
+  },
+  {
+    "id": "GHDI-AUGSBURG-1555",
+    "title": "German History in Documents and Images. The Religious Peace of Augsburg",
+    "kind": "первичный, библиотечный или исследовательский источник",
+    "url": "https://germanhistorydocs.org/en/from-the-reformations-to-the-thirty-years-war-1500-1648/ghdi%3Adocument-4386",
+    "coverage": {
+      "H-18": "Положения мира 1555 года и ограниченный круг признанных конфессий."
+    }
   }
 ]
