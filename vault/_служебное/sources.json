@@ -3264,5 +3264,23 @@
     "coverage": {
       "M-13": "Как нераскрытая гибкость решений об анализе и остановке сбора повышает риск ложных находок."
     }
+  },
+  {
+    "id": "AAPOR-JOURNALIST-POLLS",
+    "title": "AAPOR. A Journalist’s Guide to Understanding Polls & Surveys",
+    "kind": "методическое руководство или исследование",
+    "url": "https://aapor.org/journalist-guide-to-understanding-polls-surveys/",
+    "coverage": {
+      "M-04": "Вероятностный отбор, веса и границы стандартной выборочной погрешности."
+    }
+  },
+  {
+    "id": "PEW-LOW-RESPONSE",
+    "title": "Pew Research Center. What Low Response Rates Mean for Telephone Surveys",
+    "kind": "методическое руководство или исследование",
+    "url": "https://www.pewresearch.org/2017/05/15/what-low-response-rates-mean-for-telephone-surveys/",
+    "coverage": {
+      "M-04": "Почему доля ответивших сама по себе не измеряет смещение ответов."
+    }
   }
 ]
