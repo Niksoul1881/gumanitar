@@ -3319,5 +3319,32 @@
     "coverage": {
       "M-10": "Раздел статистики занятости, безработицы и методологии."
     }
+  },
+  {
+    "id": "VDEM-V15-CODEBOOK",
+    "title": "V-Dem. Codebook, Electoral Democracy Index",
+    "kind": "методическое описание индикатора",
+    "url": "https://www.v-dem.net/documents/55/codebook.pdf",
+    "coverage": {
+      "M-11": "Определение v2x_polyarchy и комбинация взвешенного среднего с произведением компонентов."
+    }
+  },
+  {
+    "id": "WHR-LADDER-FAQ",
+    "title": "World Happiness Report. FAQ",
+    "kind": "методическое описание индикатора",
+    "url": "https://www.worldhappiness.report/faq/",
+    "coverage": {
+      "M-11": "Шкала Кантрила и различие между оценкой жизни и объясняющими факторами."
+    }
+  },
+  {
+    "id": "WB-GINI-META",
+    "title": "World Bank DataBank. Gini Index",
+    "kind": "методическое описание индикатора",
+    "url": "https://databank.worldbank.org/metadataglossary/world-development-indicators/series/SI.POV.GINI",
+    "coverage": {
+      "M-11": "Шкала 0–100, доходы либо потребление и ограничения международной сопоставимости."
+    }
   }
 ]
