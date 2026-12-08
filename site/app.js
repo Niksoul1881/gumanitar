@@ -767,6 +767,7 @@ function renderArea(code,navigation=true){
  }else for(const [name,items] of steps){
   const step=el('section',''),h=el('h2',name||'Темы'),list=el('ol','');
   step.className='area-step';
+  step.setAttribute('style','--step-rows:'+items.length);
   const index=el('span',String(++n).padStart(2,'0'));index.className='step-index';index.setAttribute('aria-hidden','true');
   addRows(list,items);
   const check=el('p','Этап освоен, если '+d.areaGuides[code].checks[name]+'.');check.className='area-check';
@@ -1360,7 +1361,7 @@ function renderPeople(id){
  if(p.debate){const debate=el('a','Сравнить с другими подходами →');debate.href='#debate-'+p.debate;card.append(debate);}
  host.append(back,card);heading.focus();
 }
-function chapter(){
+function chapter(initial=false){
  const personMatch=location.hash.match(/^#person-([a-z-]+)$/);
  if(personMatch&&peopleById.has(personMatch[1])){mode('people');renderPeople(personMatch[1]);return;}
  if(location.hash==='#people'){mode('people');renderPeople();$('people-title').focus();return;}
@@ -1402,7 +1403,7 @@ function chapter(){
   return;
  }
  const code=location.hash.match(/^#area-([A-Z])$/)?.[1]||(!location.hash&&directArea());
- if(code&&Object.hasOwn(d.areas,code)){renderArea(code);return;}
+ if(code&&Object.hasOwn(d.areas,code)){renderArea(code,initial!==true);return;}
  if(!location.hash&&currentMode==='area-detail'){mode('catalogue');$('area-map').scrollIntoView();return;}
  const week=location.hash.match(/^#week-([1-9]|1[0-2])$/)?.[1];
  if(week){mode('route');lastWeek=Number(week);const target=weekRows.get(lastWeek).card;target.focus({preventScroll:true});target.scrollIntoView();return;}
@@ -1852,5 +1853,5 @@ function prepareHome(){
  if(homePrepared)return;
  homePrepared=true;renderConstellation();render();updateToday();
 }
-const boot=()=>{chapter();if(currentMode==='catalogue')prepareHome();};
+const boot=()=>{chapter(true);if(currentMode==='catalogue')prepareHome();};
 if(window.indexedDB)initializePersonalState().then(boot,boot);else boot();
