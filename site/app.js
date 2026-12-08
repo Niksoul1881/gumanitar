@@ -406,7 +406,7 @@ function appendSourceMatches(words,token,out,total,shown){
 function paintSearch(){
  const input=norm(searchInput.value.trim()),filters={};
  const words=input.replace(/(область|статус):(?:"([^"]+)"|(\S+))/g,(_,key,q,w)=>{filters[key]=q||w;return '';}).trim().split(/\s+/).filter(Boolean);
- const rows=d.records.filter(r=>(!filters.область||searchRank(r.area+' '+d.areas[r.area],filters.область.split(/\s+/))>=0)&&(!filters.статус||norm(editorialLabel(r.id)).replaceAll(' ','-')===filters.статус.replaceAll(' ','-')))
+ const rows=(input?d.records:d.records.slice(0,8)).filter(r=>(!filters.область||searchRank(r.area+' '+d.areas[r.area],filters.область.split(/\s+/))>=0)&&(!filters.статус||norm(editorialLabel(r.id)).replaceAll(' ','-')===filters.статус.replaceAll(' ','-')))
   .map(r=>({name:r.title,tag:r.id+' · '+d.areas[r.area]+(' · '+editorialLabel(r.id)),url:'#'+r.id,score:searchRank(r.id+' '+r.title,words)+(words.join(' ')===norm(r.id)?100:0)}));
  const groups=[['Главы и темы',rows]];
  if(!filters.область&&!filters.статус&&words.length){
@@ -421,7 +421,7 @@ function paintSearch(){
  if(fullSearchTimer)clearTimeout(fullSearchTimer);
  if(sourceSearchTimer)clearTimeout(sourceSearchTimer);
  const fullToken=++fullSearchToken,headline=new Set();
- let total=0;
+ let total=input?0:d.records.length-rows.length;
  for(const [label,items] of groups){
   const ranked=items.filter(x=>x.score>=0).sort((a,b)=>b.score-a.score);total+=ranked.length;
   if(!ranked.length)continue;
