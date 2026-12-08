@@ -566,3 +566,14 @@ button[aria-pressed=true],button:hover{color:var(--paper)}
  .area-progress-ring{border:2px solid CanvasText}
  #chapter-outline [aria-current=location],#reader-outline-sheet-stops [aria-current=location]{border:2px solid Highlight;text-decoration:underline}
 }
+
+@media(max-width:440px){
+ #site-header .brand span{max-width:none;overflow-wrap:normal}
+ #site-header #theme{min-width:44px;width:44px;font-size:0}
+ #site-header #theme::before{content:'\25d0';font:1.15rem/1 system-ui}
+ :root[data-theme=light] #site-header #theme::before{content:'\2600'}
+ :root[data-theme=dark] #site-header #theme::before{content:'\263e'}
+}
+@media(max-width:700px){
+ .reader-tools #bookmark,.reader-tools #note-toggle{display:none}
+}
