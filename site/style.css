@@ -534,7 +534,9 @@ button[aria-pressed=true],button:hover{color:var(--paper)}
 #timeline-ribbon{display:flex;flex-wrap:nowrap;gap:.45rem;overflow:auto;max-width:100%;padding:.4rem .3rem .6rem;border-bottom:1px solid var(--line);scrollbar-width:thin}
 #timeline-ribbon button{flex:0 0 auto;min-height:44px;font-size:.88rem}
 .timeline-date{align-self:start}
-#timeline-events h2{scroll-margin-top:7rem}
+#timeline-ribbon{position:sticky;top:var(--timeline-top,0px);z-index:2;background:var(--paper)}
+#timeline-ribbon button[aria-current=date]{background:var(--ink);color:var(--paper);font-weight:750}
+#timeline-events h2{scroll-margin-top:calc(var(--timeline-offset,6rem) + 1rem)}
 .timeline-map-link{font-size:.88rem}
 @media(min-width:700px){.timeline-date{position:sticky;top:6rem}}
 

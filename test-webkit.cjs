@@ -53,6 +53,13 @@ const mime={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=u
   await page.locator('.lesson-preview-card[data-pinned]').first().waitFor();
   await page.locator('.lesson-preview-toggle').first().tap();
   console.log('WebKit mobile: area entry, sidenotes and lesson previews');
+  await visit('/#timeline','#timeline-events h2');
+  await page.locator('#timeline-events h2').nth(10).evaluate(heading=>heading.scrollIntoView({block:'start'}));
+  await page.waitForFunction(()=>document.querySelectorAll('#timeline-ribbon button')[10]?.getAttribute('aria-current')==='date');
+  assert(await page.locator('#timeline-ribbon').evaluate(r=>Math.abs(r.getBoundingClientRect().top)<2));
+  await page.locator('#timeline-ribbon button').nth(11).tap();
+  await page.waitForFunction(()=>document.activeElement===document.querySelectorAll('#timeline-events h2')[11]);
+  console.log('WebKit timeline: sticky dates follow scrolling and date buttons focus events');
   await visit('/#historical-1950-vs-1924','#historical-maps img');
   assert.equal(await page.locator('#historical-maps img').count(),2);
   await visit('/#graph-E-01','.graph-lists a');

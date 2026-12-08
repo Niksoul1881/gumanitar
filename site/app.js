@@ -1713,7 +1713,40 @@ for(const [id,title] of [['','Все эпохи'],...Object.entries(eraNames)]){
 timelineSelect.onchange=()=>renderTimeline();
 
 let timelineReturnHash='#timeline';
-const timelineHeadings=new Map();
+const timelineHeadings=new Map(),timelineTicks=new Map();
+let timelineCurrent=null,timelineFrame=0;
+function selectTimelineDate(key){
+ const tick=timelineTicks.get(key);
+ if(!tick||tick===timelineCurrent)return;
+ timelineCurrent?.setAttribute('aria-current','false');
+ timelineCurrent=tick;tick.setAttribute('aria-current','date');
+ const ribbon=$('timeline-ribbon');
+ if(!ribbon.getBoundingClientRect)return;
+ const r=ribbon.getBoundingClientRect(),t=tick.getBoundingClientRect();
+ if(t.left<r.left||t.right>r.right)ribbon.scrollLeft+=t.left-r.left-(r.width-t.width)/2;
+}
+function updateTimelineCursor(){
+ timelineFrame=0;
+ if($('timeline').hidden||!timelineHeadings.size||typeof getComputedStyle!=='function')return;
+ const header=$('site-header'), ribbon=$('timeline-ribbon');
+ const h=getComputedStyle(header).position==='sticky'?Math.ceil(header.getBoundingClientRect().height):0;
+ const top=h+'px';
+ if(ribbon.style.getPropertyValue('--timeline-top')!==top)ribbon.style.setProperty('--timeline-top',top);
+ const height=Math.ceil(ribbon.getBoundingClientRect().height)+'px';
+ if($('timeline').style.getPropertyValue('--timeline-offset')!=='calc('+top+' + '+height+')')$('timeline').style.setProperty('--timeline-offset','calc('+top+' + '+height+')');
+ let last;
+ const probe=Math.max(h,ribbon.getBoundingClientRect().bottom)+22;
+ for(const [key,heading] of timelineHeadings){
+  if(last&&heading.getBoundingClientRect().top>probe)break;
+  last=key;
+ }
+ if(last)selectTimelineDate(last);
+}
+function scheduleTimelineCursor(){
+ if(!$('timeline').hidden&&!timelineFrame&&typeof requestAnimationFrame==='function')timelineFrame=requestAnimationFrame(updateTimelineCursor);
+}
+window.addEventListener('scroll',scheduleTimelineCursor,{passive:true});
+window.addEventListener('resize',scheduleTimelineCursor);
 function timelineKey(event){return event.chapter+'-'+String(event.year).replace(/^-/,'m');}
 function mapFramesFor(event){
  if(event.chapter==='H-29')return [1914,1924];
@@ -1724,19 +1757,19 @@ function mapFramesFor(event){
 }
 function focusTimelineEvent(event){
  const heading=timelineHeadings.get(timelineKey(event));
- heading?.focus({preventScroll:true});heading?.scrollIntoView({block:'start'});
+ selectTimelineDate(timelineKey(event));heading?.focus({preventScroll:true});heading?.scrollIntoView({block:'start'});
 }
 function renderTimeline(){
  const events=d.timeline.filter(e=>!timelineSelect.value||e.era===timelineSelect.value);
  const list=$('timeline-events'), ribbon=$('timeline-ribbon');
- list.replaceChildren();ribbon.replaceChildren();timelineHeadings.clear();
+ list.replaceChildren();ribbon.replaceChildren();timelineHeadings.clear();timelineTicks.clear();timelineCurrent=null;ribbon.scrollLeft=0;
  $('timeline-count').textContent='Событий: '+events.length;
  for(const e of events){
   const item=el('li',''), meta=el('span',e.date), body=el('div',''), nav=el('div','');
   const id='timeline-event-'+timelineKey(e), heading=el('h2',e.event);
   heading.tabIndex=-1;item.id=id;timelineHeadings.set(timelineKey(e),heading);
   const jump=el('button',e.date);jump.type='button';jump.setAttribute('aria-label',e.date+' · '+e.event);
-  jump.onclick=()=>focusTimelineEvent(e);ribbon.append(jump);
+  jump.onclick=()=>focusTimelineEvent(e);ribbon.append(jump);timelineTicks.set(timelineKey(e),jump);
   meta.className='timeline-date';nav.className='timeline-links';
   const ref=el('a','Источник');ref.href='#source-'+e.source;
   const chapter=topicLink(e.chapter,'Читать '+e.chapter);
@@ -1749,6 +1782,8 @@ function renderTimeline(){
   body.append(el('small',eraNames[e.era]),heading,nav);
   item.append(meta,body);list.append(item);
  }
+ if(events.length)selectTimelineDate(timelineKey(events[0]));
+ scheduleTimelineCursor();
 }
 const termsById=new Map(d.terms.map(t=>[t.id,t]));
 let glossaryDetailMap=null, glossaryView=0;
