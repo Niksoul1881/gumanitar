@@ -417,7 +417,7 @@ button[aria-pressed=true],button:hover{color:var(--paper)}
 #area-map a.area-tile{text-decoration:none}
 /* Fixed mobile chrome stays opaque to avoid recompositing its background on scroll. */
 @media(max-width:850px){
- #site-header,#mobile-nav,#reader-dock{background:var(--surface);backdrop-filter:none}
+ #site-header,#mobile-nav,#reader-dock,#command-search{background:var(--surface);backdrop-filter:none}
 }
 
 .study-activity{margin:1rem 0;padding:1rem;border:1px solid var(--line);border-radius:16px;background:var(--surface)}
