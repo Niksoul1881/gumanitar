@@ -1686,10 +1686,16 @@ for(const [id,title] of [['','Все главы'],...d.records.filter(r=>cardCha
 }
 reviewSelect.onchange=()=>renderPractice();
 let showAnswer=null, marks=[], activeAnswer=null;
+let reviewMode='recall', reviewDraft='', draftKey='';
+for(const choice of ['recall','explain'])$('review-'+choice).onchange=()=>{
+ if(!$('review-'+choice).checked)return;
+ reviewMode=choice;renderPractice();
+};
+
 function renderPractice(advance=false){
  const cards=window.ENCYCLOPEDIA_DATA.review;
  if(!cards){
-  $('review-count').textContent='';showAnswer=null;marks=[];activeAnswer=null;
+  $('review-count').textContent='';$('review-strength').textContent='';showAnswer=null;marks=[];activeAnswer=null;
   awaitPayload('review',$('cards'),()=>renderPractice(advance),()=>currentMode==='practice');
   return;
  }
@@ -1699,6 +1705,10 @@ function renderPractice(advance=false){
  // Overdue reviews take priority over new material.
  due.sort((a,b)=>(reviews[keyFor(a)]?.due??Infinity)-(reviews[keyFor(b)]?.due??Infinity));
  const studied=scope.filter(c=>Object.hasOwn(reviews,keyFor(c))).length;
+ const solid=scope.filter(c=>reviews[keyFor(c)]?.days>=15&&!reviews[keyFor(c)].pending&&reviews[keyFor(c)].due>now).length;
+ const retry=scope.filter(c=>reviews[keyFor(c)]?.pending).length;
+ $('review-strength').textContent='Устойчиво (интервал от 15 дней, срок не наступил): '+solid+' · На быстром повторе: '+retry;
+
  $('review-count').textContent=due.length+' к повторению · '+studied+' из '+scope.length+' уже оценено';
  const out=$('cards');out.replaceChildren();showAnswer=null;marks=[];activeAnswer=null;
  const card=due[0];
@@ -1723,6 +1733,7 @@ function renderPractice(advance=false){
   b.onclick=()=>{
    if(answer.hidden)return;
    const k=keyFor(card);
+   draftKey='';reviewDraft='';
    reviews[k]=gradeReview(reviews[k],gradeValues[index],Date.now());
    try {writePersonal(activityValues(2,{[reviewKey]:JSON.stringify(reviews)}));}catch{}
    updateToday();renderPractice(true);
@@ -1730,7 +1741,20 @@ function renderPractice(advance=false){
   marks.push(b);controls.append(b);
  }
  answer.append(el('h3','Пример ответа'),el('p',card.answer),controls);
- face.append(topicLink(card.chapter,'Из главы '+card.chapter+' →'),question,flip,answer);
+ face.append(topicLink(card.chapter,'Из главы '+card.chapter+' →'),question);
+ const cardKey=keyFor(card);
+ let own=null;
+ if(reviewMode==='explain'){
+  const label=el('label','Твой ответ');
+  label.className='review-own-answer';
+  own=el('textarea','');own.rows=4;own.maxLength=4000;
+  own.value=draftKey===cardKey?reviewDraft:'';
+  own.addEventListener('input',()=>{draftKey=cardKey;reviewDraft=own.value;});
+  label.append(own,el('small','Черновик не оценивается автоматически и исчезнет после оценки карточки.'));
+  face.append(label);
+ }
+ face.append(flip,answer);
+
  out.append(face);if(advance)question.focus();
 }
 window.addEventListener('keydown',e=>{
