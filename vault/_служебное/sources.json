@@ -2868,5 +2868,50 @@
     "coverage": {
       "L-14": "Демонстрация условного отвращения к книгам и цветам, объяснение директора."
     }
+  },
+  {
+    "id": "LOC-ZHIVAGO",
+    "title": "Библиотека Конгресса. Русские коллекции",
+    "kind": "архив или справочный материал",
+    "url": "https://guides.loc.gov/russian-collections/special-collections/european",
+    "coverage": {
+      "L-15": "Итальянское издание «Доктора Живаго» в ноябре 1957 года."
+    }
+  },
+  {
+    "id": "ARZ-ZHIVAGO",
+    "title": "Arzamas. Приключения рукописи «Доктора Живаго»",
+    "kind": "архив или справочный материал",
+    "url": "https://arzamas.academy/materials/390",
+    "coverage": {
+      "L-15": "Движение рукописи и публикация в № 1–4 «Нового мира» в 1988 году."
+    }
+  },
+  {
+    "id": "SOLZH-ONE-DAY",
+    "title": "Центр Солженицына. История «Одного дня Ивана Денисовича»",
+    "kind": "архив или справочный материал",
+    "url": "https://www.solzhenitsyncenter.org/one-day-in-the-life-of-ivan-denisovich",
+    "coverage": {
+      "L-15": "Работа Твардовского и выпуск журнала за ноябрь 1962 года."
+    }
+  },
+  {
+    "id": "SAKH-CHRONICLE",
+    "title": "Архив Сахаровского центра. Хроника текущих событий",
+    "kind": "архив или справочный материал",
+    "url": "https://museum.sakharov-center.ru/SamIzdat/index.php?p=148430%3A149018%2C149018%3A149346%2C149346%3A154920",
+    "coverage": {
+      "L-15": "Машинописный бюллетень, его характер и дата первого выпуска."
+    }
+  },
+  {
+    "id": "CHRONICLE-DATES",
+    "title": "A Chronicle of Current Events. Как пользоваться архивом",
+    "kind": "архив или справочный материал",
+    "url": "https://chronicle-of-current-events.com/using-this-website-2025/",
+    "coverage": {
+      "L-15": "Дата на номере может не совпадать с началом его распространения."
+    }
   }
 ]
