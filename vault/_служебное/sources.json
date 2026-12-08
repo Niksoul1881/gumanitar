@@ -5192,5 +5192,23 @@
     "coverage": {
       "S-18": "Связи внутри групп и мосты между группами."
     }
+  },
+  {
+    "id": "OPENSTAX-URBANIZATION",
+    "title": "OpenStax. Urbanization",
+    "kind": "учебный или исследовательский источник",
+    "url": "https://openstax.org/books/introduction-sociology-2e/pages/20-2-urbanization",
+    "coverage": {
+      "S-19": "Подходы городской социологии к пространству и распределению ресурсов."
+    }
+  },
+  {
+    "id": "ITF-URBAN-ACCESSIBILITY",
+    "title": "International Transport Forum. Benchmarking Accessibility in Cities",
+    "kind": "учебный или исследовательский источник",
+    "url": "https://www.oecd.org/en/publications/benchmarking-accessibility-in-cities_4b1f722b-en.html",
+    "coverage": {
+      "S-19": "Различие между близостью, доступностью и работой транспорта."
+    }
   }
 ]
