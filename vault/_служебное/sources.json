@@ -2045,5 +2045,32 @@
     "coverage": {
       "D-14": "Эмпирическая оценка агломерационных преимуществ с учётом отбора."
     }
+  },
+  {
+    "id": "MACKINDER-GEOGR-PIVOT",
+    "title": "Mackinder. The Geographical Pivot of History",
+    "url": "https://www.jstor.org/stable/1775498",
+    "kind": "справочный источник",
+    "coverage": {
+      "D-15": "Исходная статья об осевой области Евразии."
+    }
+  },
+  {
+    "id": "SPYKMAN-GEOGRAPHY-PEACE",
+    "title": "Spykman. The Geography of the Peace",
+    "url": "https://books.google.co.in/books/about/The_Geography_of_the_Peace.html?id=YpWDAAAAMAAJ",
+    "kind": "справочный источник",
+    "coverage": {
+      "D-15": "Библиографическая карточка и указатель понятий, включая Римленд."
+    }
+  },
+  {
+    "id": "PAME-ARCTIC-UNIQUE-SHIPS",
+    "title": "PAME. Arctic Shipping: Small vessels in the Arctic",
+    "url": "https://www.pame.is/news/arctic-shipping-pame-publishes-report-on-small-vessels-in-the-arctic/",
+    "kind": "справочный источник",
+    "coverage": {
+      "D-15": "Число уникальных судов в 2013 и 2023 годах."
+    }
   }
 ]
