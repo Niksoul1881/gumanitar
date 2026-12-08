@@ -205,7 +205,7 @@ function linkedText(text){
  for(const part of text.split(/([A-Z]-\d+)/))p.append(byId.has(part)?topicLink(part):document.createTextNode(part));
  return p;
 }
-function mode(name){closeSiteMenu();if(currentMode==='chapter'&&name!=='chapter')savePosition();currentMode=name;$('home-hero').hidden=name!=='catalogue';for(const id of ['catalogue','route','practice','sources','chapter','area-detail','graph','progress','atlas','timeline','glossary','library']) $(id).hidden=id!==name; document.querySelectorAll('[data-mode]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.mode===name)));$('mobile-areas').setAttribute('aria-pressed',String(name==='area-detail'));}
+function mode(name){closeSiteMenu();if(currentMode==='chapter'&&name!=='chapter')savePosition();currentMode=name;$('home-hero').hidden=name!=='catalogue';for(const id of ['catalogue','route','practice','sources','chapter','area-detail','graph','progress','atlas','timeline','glossary','library','debates']) $(id).hidden=id!==name; document.querySelectorAll('[data-mode]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.mode===name)));$('mobile-areas').setAttribute('aria-pressed',String(name==='area-detail'));}
 const readerKey='eg-reader-v1';
 let reader={};
 try{reader=JSON.parse(localStorage.getItem(readerKey)||'{}')||{};}catch{}
@@ -780,7 +780,55 @@ function resetLibrary(){
 libraryQuery.addEventListener('input',resetLibrary);
 libraryBlock.onchange=resetLibrary;
 $('library-more').onclick=()=>{const index=libraryLimit;libraryLimit+=24;renderLibrary();$('library-list').children[index]?.children[1].focus();};
+const debateById=new Map(d.debates.map(x=>[x.id,x]));
+const debateByChapter=new Map(d.debates.map(x=>[x.chapter,x.id]));
+let currentDebate=d.debates[0].id;
+const debateChoices=new Map();
+for(const d of debateById.values()){
+ const a=el('a',d.question);a.href='#debate-'+d.id;$('debate-list').append(a);
+}
+function renderDebate(id=currentDebate){
+ const debate=debateById.get(id)||d.debates[0];
+ currentDebate=debate.id;
+ for(const a of $('debate-list').children)a.setAttribute('aria-current',a.href.endsWith('#debate-'+currentDebate)?'true':'false');
+ const host=$('debate-panel'), title=el('h2',debate.question);
+ title.tabIndex=-1;
+ const controls=el('div',''), compare=el('div','');
+ controls.className='debate-controls';compare.className='debate-compare';
+ const current=debateChoices.get(debate.id)||[0,1];
+ debateChoices.set(debate.id,current);
+ const selects=['Первая версия','Вторая версия'].map((name,col)=>{
+  const label=el('label',name), select=el('select','');
+  for(const [i,v] of debate.versions.entries()){const o=el('option',v.name);o.value=String(i);select.append(o);}
+  select.value=String(current[col]);
+  label.append(select);controls.append(label);return select;
+ });
+ function update(){
+  compare.replaceChildren();
+  for(const index of current){
+   const v=debate.versions[index], card=el('article','');
+   card.className='debate-version';
+   card.append(el('h3',v.name),el('p',v.claim),el('h4','Что объясняет'),el('p',v.helps),el('h4','Границы объяснения'),el('p',v.limit));
+   for(const id of v.sources){
+    const ref=el('a',sourceById.get(id).title);ref.href='#source-'+id;card.append(ref);
+   }
+   compare.append(card);
+  }
+ }
+ for(const [col,select] of selects.entries())select.onchange=()=>{
+  const next=Number(select.value), other=1-col;
+  if(next===current[other]){current[other]=current[col];selects[other].value=String(current[other]);}
+  current[col]=next;update();
+ };
+ const practice=el('details','');practice.className='lesson-evidence debate-practice';
+ practice.append(el('summary','Сверить своё рассуждение'),el('p',debate.hint));
+ host.replaceChildren(title,topicLink(debate.chapter,'Читать главу '+debate.chapter+' →'),controls,compare,el('h3','Проверь на примере'),el('p',debate.test),practice);
+ update();return title;
+}
 function chapter(){
+ const debateMatch=location.hash.match(/^#debate-([a-z-]+)$/);
+ if(debateMatch&&debateById.has(debateMatch[1])){mode('debates');renderDebate(debateMatch[1]).focus();return;}
+ if(location.hash==='#debates'){mode('debates');renderDebate();$('debates-title').focus();return;}
  const bookMatch=location.hash.match(/^#book-([0-9a-f]{12})$/);
  if(bookMatch&&booksById.has(bookMatch[1])){mode('library');renderLibrary(bookMatch[1]);return;}
  if(location.hash==='#library'){mode('library');renderLibrary();$('library-title').focus();return;}
@@ -829,6 +877,9 @@ function chapter(){
   if(neighbor){context.append(el('small',label),topicLink(neighbor.id));link.href='#'+neighbor.id;link.setAttribute('aria-label',label+' · '+neighbor.title);}
  }
  context.append(graphLink);
+ if(debateByChapter.has(r.id)){
+  const debateLink=el('a','Сравнить объяснения →');debateLink.href='#debate-'+debateByChapter.get(r.id);context.append(debateLink);
+ }
  $('chapter-title').textContent=r.title;
  $('lesson-permalink').href=sitePath('read/'+r.id+'.html');
  $('read').hidden=!ready;
@@ -1076,9 +1127,10 @@ function renderProgress(){
   item.append(topicLink(r.id,r.id+' · '+r.title),el('p',excerpt.length>260?excerpt.slice(0,260)+'…':excerpt));journal.append(item);
  }
 }
-document.querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>{history.replaceState(null,'',homePath());mode(b.dataset.mode);if(b.dataset.mode==='catalogue'){$('hero-heading').focus({preventScroll:true});$('home-hero').scrollIntoView();}if(b.dataset.mode==='route'){lastWeek=0;updateRoute();$('route-title').focus();}if(b.dataset.mode==='practice'){renderPractice();$('practice-title').focus();}if(b.dataset.mode==='sources'){renderSources();$('sources-title').focus();}if(b.dataset.mode==='graph'){renderGraph();$('graph-title').focus();}if(b.dataset.mode==='progress'){renderProgress();$('progress-title').focus();}if(b.dataset.mode==='atlas'){renderAtlas();$('atlas-title').focus();}if(b.dataset.mode==='timeline'){renderTimeline();$('timeline-title').focus();}if(b.dataset.mode==='glossary'){renderGlossary();$('glossary-title').focus();}if(b.dataset.mode==='library'){renderLibrary();$('library-title').focus();}});
+document.querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>{history.replaceState(null,'',homePath());mode(b.dataset.mode);if(b.dataset.mode==='catalogue'){$('hero-heading').focus({preventScroll:true});$('home-hero').scrollIntoView();}if(b.dataset.mode==='route'){lastWeek=0;updateRoute();$('route-title').focus();}if(b.dataset.mode==='practice'){renderPractice();$('practice-title').focus();}if(b.dataset.mode==='sources'){renderSources();$('sources-title').focus();}if(b.dataset.mode==='graph'){renderGraph();$('graph-title').focus();}if(b.dataset.mode==='progress'){renderProgress();$('progress-title').focus();}if(b.dataset.mode==='atlas'){renderAtlas();$('atlas-title').focus();}if(b.dataset.mode==='timeline'){renderTimeline();$('timeline-title').focus();}if(b.dataset.mode==='glossary'){renderGlossary();$('glossary-title').focus();}if(b.dataset.mode==='library'){renderLibrary();$('library-title').focus();}if(b.dataset.mode==='debates'){renderDebate();$('debates-title').focus();}});
 $('back').onclick=()=>{
  if(returnMode==='area-detail'&&lastArea){location.hash='#area-'+lastArea;renderArea(lastArea);return;}
+ if(returnMode==='debates'){location.hash='#debate-'+currentDebate;chapter();return;}
  if(returnMode==='library'){location.hash=currentBook?'#book-'+currentBook:'#library';chapter();return;}
  if(returnMode==='glossary'){location.hash='#glossary';chapter();return;}
  if(returnMode==='timeline'){location.hash='#timeline';chapter();return;}
