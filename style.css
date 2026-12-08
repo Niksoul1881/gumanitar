@@ -251,3 +251,11 @@ button[aria-pressed=true],button:hover{color:var(--paper)}
 .shortcut-list dt{font-weight:750;margin-top:.7rem}.shortcut-list dd{margin-inline-start:0}
 
 .reader-tools a{display:inline-flex;align-items:center;min-height:44px;padding:.45rem .8rem;border:1px solid var(--line);border-radius:12px}
+
+#library{max-width:920px;margin-inline:auto}
+#library-count,.library-card small{color:var(--muted)}
+.library-coverage{display:flex;align-items:center;gap:.45rem;min-height:44px}
+.library-card{padding:1rem;margin:.75rem 0;border:1px solid var(--line);border-radius:16px;background:var(--surface);overflow-wrap:anywhere}
+.library-card h2{font-size:clamp(1.3rem,3vw,1.8rem);line-height:1.15;margin:.25rem 0}
+.library-card a{display:inline-flex;align-items:center;min-height:44px}
+.library-card h3{margin-top:1.4rem}

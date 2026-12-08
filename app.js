@@ -120,6 +120,7 @@ function paintSearch(){
  if(!filters.область&&!filters.статус&&words.length){
   groups.push(['Области',Object.entries(d.areas).map(([code,name])=>({name,tag:code,url:'#area-'+code,score:searchRank(code+' '+name,words)}))]);
   groups.push(['Термины',d.terms.map(t=>({name:t.title,tag:t.en+' · '+t.area,url:'#term-'+t.id,score:searchRank(t.id+' '+t.title+' '+t.en,words)}))]);
+  groups.push(['Библиотека',d.books.map(b=>({name:b.title,tag:b.author||b.blocks[0],url:'#book-'+b.id,score:searchRank(b.title+' '+b.author,words)}))]);
   groups.push(['Источники',d.sources.map(s=>({name:s.title,tag:s.kind,url:'#source-'+s.id,score:searchRank(s.title,words)}))]);
  }
  const out=$('command-results');out.replaceChildren();searchItems=[];searchAt=-1;
@@ -178,7 +179,7 @@ function linkedText(text){
  for(const part of text.split(/([A-Z]-\d+)/))p.append(byId.has(part)?topicLink(part):document.createTextNode(part));
  return p;
 }
-function mode(name){closeSiteMenu();if(currentMode==='chapter'&&name!=='chapter')savePosition();currentMode=name;$('home-hero').hidden=name!=='catalogue';for(const id of ['catalogue','route','practice','sources','chapter','area-detail','graph','progress','atlas','timeline','glossary']) $(id).hidden=id!==name; document.querySelectorAll('[data-mode]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.mode===name)));$('mobile-areas').setAttribute('aria-pressed',String(name==='area-detail'));}
+function mode(name){closeSiteMenu();if(currentMode==='chapter'&&name!=='chapter')savePosition();currentMode=name;$('home-hero').hidden=name!=='catalogue';for(const id of ['catalogue','route','practice','sources','chapter','area-detail','graph','progress','atlas','timeline','glossary','library']) $(id).hidden=id!==name; document.querySelectorAll('[data-mode]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.mode===name)));$('mobile-areas').setAttribute('aria-pressed',String(name==='area-detail'));}
 const readerKey='eg-reader-v1';
 let reader={};
 try{reader=JSON.parse(localStorage.getItem(readerKey)||'{}')||{};}catch{}
@@ -698,7 +699,64 @@ $('glossary-more').onclick=()=>{
  const index=glossaryLimit;glossaryLimit+=24;renderGlossary();
  $('glossary-list').children[index]?.children[1].focus();
 };
+const booksById=new Map(d.books.map(b=>[b.id,b])), libraryQuery=$('library-query'), libraryBlock=$('library-block');
+let libraryLimit=24, currentBook='';
+for(const name of ['',...new Set(d.books.flatMap(b=>b.blocks))]){
+ const o=el('option',name||'Все области');o.value=name;libraryBlock.append(o);
+}
+function bookCard(b, full){
+ const card=el('article',''), heading=el('h2',''), open=el('a',b.title);
+ card.className='library-card';heading.tabIndex=-1;
+ open.href='#book-'+b.id;heading.append(open);
+ card.append(el('small',b.blocks.join(' · ')),heading);
+ if(b.author)card.append(el('p',b.author));
+ card.append(el('p',b.chapters.length?'Связано с главами: '+b.chapters.length:'Связи пока не размечены'));
+ if(full){
+  for(const note of b.notes)card.append(el('p',note));
+  if(b.chapters.length){
+   const chapters=el('ul',''), sources=el('ul','');
+   for(const id of b.chapters){const li=el('li','');li.append(topicLink(id,id+' · '+byId.get(id).title));chapters.append(li);}
+   for(const id of b.sources){
+    const ref=d.sources.find(s=>s.id===id), a=el('a',ref.title), li=el('li','');
+    a.href='#source-'+id;li.append(a);sources.append(li);
+   }
+   card.append(el('h3','Где разобраны фрагменты'),chapters,el('h3','Какие издания и фрагменты использованы'),sources);
+  }else card.append(el('p','Запись перенесена из программы чтения. Прямых связей с главами пока нет.'));
+  const more=d.books.filter(x=>x.author&&x.author===b.author&&x.id!==b.id);
+  if(more.length){
+   const list=el('ul','');
+   for(const x of more){const a=el('a',x.title),li=el('li','');a.href='#book-'+x.id;li.append(a);list.append(li);}
+   card.append(el('h3','Другие процитированные тексты автора'),list);
+  }
+ }
+ return {card,heading};
+}
+function renderLibrary(id){
+ currentBook=id||'';
+ const list=$('library-list'), book=booksById.get(id);
+ list.replaceChildren();
+ if(book){
+  const back=el('a','← К списку книг');back.href='#library';
+  const {card,heading}=bookCard(book,true);
+  list.append(back,card);$('library-more').hidden=true;$('library-count').textContent='Карточка книги';heading.focus();return;
+ }
+ const words=norm(libraryQuery.value.trim()).split(/\s+/).filter(Boolean);
+ const matches=d.books.filter(b=>(!libraryBlock.value||b.blocks.includes(libraryBlock.value))&&searchRank(b.title+' '+b.author,words)>=0);
+ for(const b of matches.slice(0,libraryLimit))list.append(bookCard(b,false).card);
+ $('library-count').textContent='Показано '+Math.min(libraryLimit,matches.length)+' из '+matches.length;
+ $('library-more').hidden=libraryLimit>=matches.length;
+}
+function resetLibrary(){
+ if(location.hash.startsWith('#book-'))history.replaceState(null,'','#library');
+ libraryLimit=24;renderLibrary();
+}
+libraryQuery.addEventListener('input',resetLibrary);
+libraryBlock.onchange=resetLibrary;
+$('library-more').onclick=()=>{const index=libraryLimit;libraryLimit+=24;renderLibrary();$('library-list').children[index]?.children[1].focus();};
 function chapter(){
+ const bookMatch=location.hash.match(/^#book-([0-9a-f]{12})$/);
+ if(bookMatch&&booksById.has(bookMatch[1])){mode('library');renderLibrary(bookMatch[1]);return;}
+ if(location.hash==='#library'){mode('library');renderLibrary();$('library-title').focus();return;}
  const termMatch=location.hash.match(/^#term-(T-\d+)$/);
  if(termMatch&&termsById.has(termMatch[1])){mode('glossary');renderGlossary(termMatch[1]);return;}
  if(location.hash==='#glossary'){mode('glossary');renderGlossary();$('glossary-title').focus();return;}
@@ -990,9 +1048,10 @@ function renderProgress(){
   item.append(topicLink(r.id,r.id+' · '+r.title),el('p',excerpt.length>260?excerpt.slice(0,260)+'…':excerpt));journal.append(item);
  }
 }
-document.querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>{history.replaceState(null,'',homePath());mode(b.dataset.mode);if(b.dataset.mode==='catalogue'){$('hero-heading').focus({preventScroll:true});$('home-hero').scrollIntoView();}if(b.dataset.mode==='route'){lastWeek=0;updateRoute();$('route-title').focus();}if(b.dataset.mode==='practice'){renderPractice();$('practice-title').focus();}if(b.dataset.mode==='sources'){renderSources();$('sources-title').focus();}if(b.dataset.mode==='graph'){renderGraph();$('graph-title').focus();}if(b.dataset.mode==='progress'){renderProgress();$('progress-title').focus();}if(b.dataset.mode==='atlas'){renderAtlas();$('atlas-title').focus();}if(b.dataset.mode==='timeline'){renderTimeline();$('timeline-title').focus();}if(b.dataset.mode==='glossary'){renderGlossary();$('glossary-title').focus();}});
+document.querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>{history.replaceState(null,'',homePath());mode(b.dataset.mode);if(b.dataset.mode==='catalogue'){$('hero-heading').focus({preventScroll:true});$('home-hero').scrollIntoView();}if(b.dataset.mode==='route'){lastWeek=0;updateRoute();$('route-title').focus();}if(b.dataset.mode==='practice'){renderPractice();$('practice-title').focus();}if(b.dataset.mode==='sources'){renderSources();$('sources-title').focus();}if(b.dataset.mode==='graph'){renderGraph();$('graph-title').focus();}if(b.dataset.mode==='progress'){renderProgress();$('progress-title').focus();}if(b.dataset.mode==='atlas'){renderAtlas();$('atlas-title').focus();}if(b.dataset.mode==='timeline'){renderTimeline();$('timeline-title').focus();}if(b.dataset.mode==='glossary'){renderGlossary();$('glossary-title').focus();}if(b.dataset.mode==='library'){renderLibrary();$('library-title').focus();}});
 $('back').onclick=()=>{
  if(returnMode==='area-detail'&&lastArea){location.hash='#area-'+lastArea;renderArea(lastArea);return;}
+ if(returnMode==='library'){location.hash=currentBook?'#book-'+currentBook:'#library';chapter();return;}
  if(returnMode==='glossary'){location.hash='#glossary';chapter();return;}
  if(returnMode==='timeline'){location.hash='#timeline';chapter();return;}
  if(returnMode==='atlas'){location.hash='#atlas-'+activeRegion;chapter();return;}
