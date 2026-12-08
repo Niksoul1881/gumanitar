@@ -2426,5 +2426,32 @@
     "coverage": {
       "R-19": "Метод проверки происхождения и контекста."
     }
+  },
+  {
+    "id": "COE-INFORMATION-DISORDER",
+    "title": "Wardle and Derakhshan. Information Disorder",
+    "url": "https://edoc.coe.int/en/media/7495-information-disorder-toward-an-interdisciplinary-framework-for-research-and-policy-making.html",
+    "kind": "исследование",
+    "coverage": {
+      "R-20": "Различие ошибочной, намеренно ложной и вредящей подлинной информации."
+    }
+  },
+  {
+    "id": "VOSOUGHI-ROY-ARAL-DIFFUSION",
+    "title": "Vosoughi, Roy and Aral. The Spread of True and False News Online",
+    "url": "https://doi.org/10.1126/science.aap9559",
+    "kind": "исследование",
+    "coverage": {
+      "R-20": "Распространение проверенных сообщений в исторической выборке Twitter."
+    }
+  },
+  {
+    "id": "PENNYCOOK-ACCURACY-PROMPT",
+    "title": "Pennycook et al. Shifting attention to accuracy can reduce misinformation online",
+    "url": "https://doi.org/10.1038/s41586-021-03344-2",
+    "kind": "исследование",
+    "coverage": {
+      "R-20": "Эксперименты с напоминанием о точности перед распространением."
+    }
   }
 ]
