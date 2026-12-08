@@ -257,18 +257,24 @@ $('note-save').onclick=()=>{
 };
 $('note-text').addEventListener('input',()=>{$('note-status').textContent='Есть несохранённые изменения.';});
 renderSaved();
+let topicLimit=24;
 function render(){
  const q=$('search').value.toLowerCase().trim();
  $('topics').replaceChildren();
  const rows=d.records.filter(r=>(!area||r.area===area)&&[r.title,r.id,d.areas[r.area]].join(' ').toLowerCase().includes(q));
- $('count').textContent=rows.length+' / '+d.records.length+' тем';
- for(const r of rows){
-  const card=el('article',''); const title=el('h3',r.title); const meta=el('small',r.id+' · '+d.areas[r.area]+' · '+editorialLabel(r.id)+(read[r.id]?' · Прочитано':''));
+ $('count').textContent='Показано '+Math.min(rows.length,topicLimit)+' из '+rows.length+' тем';
+ $('topics-more').hidden=topicLimit>=rows.length;
+ for(const r of rows.slice(0,topicLimit)){
+  const card=el('article',''); const title=el('h3',r.title);title.tabIndex=-1; const meta=el('small',r.id+' · '+d.areas[r.area]+' · '+editorialLabel(r.id)+(read[r.id]?' · Прочитано':''));
   card.append(meta,title,linkedText(r.needs.length?'Нужно до: '+r.needs.join(', '):'Можно начать сразу'));
   {const link=el('a','Открыть главу →');link.textContent=d.chapters[r.id]?link.textContent:'О теме →';link.href='#'+r.id;card.append(link);}
   $('topics').append(card);
  }
 }
+$('topics-more').onclick=()=>{
+ const index=topicLimit;topicLimit+=24;render();
+ $('topics').children[index]?.children[1].focus();
+};
 function configureTableRegion(wrapper,label){wrapper.className='reading-table';wrapper.tabIndex=0;wrapper.setAttribute('role','region');wrapper.setAttribute('aria-label',label);}
 const exerciseKey='eg-exercises-v1';
 let exerciseAnswers={};
@@ -351,7 +357,9 @@ function renderReading(markdown, out=$('reading'), outline=null){
   list=null;
   const im=line.match(/^!\[([^\]]+)\]\(([A-Z]-\d+(?:\.svg|-[a-z0-9]+\.png))\)$/);
   if(im){
-   const img=el('img','');img.alt=im[1];img.src=sitePath('assets/'+im[2]);out.append(img);
+   const img=el('img',''), size=d.assetSizes[im[2]];
+   img.alt=im[1];if(size)[img.width,img.height]=size;
+   img.loading='lazy';img.decoding='async';img.src=sitePath('assets/'+im[2]);out.append(img);
    const id=im[2].replace(/\.svg$/,'');
    if(d.charts[id])out.append(chartExplorer(id,im[1],d.charts[id]));
    continue;
@@ -389,8 +397,14 @@ function renderReading(markdown, out=$('reading'), outline=null){
     holder.className='inline-term';toggle.type='button';toggle.setAttribute('aria-expanded','false');
     box.className='inline-term-card';box.hidden=true;
     const link=el('a','В словарь →');link.href='#term-'+t.id;
-    box.append(el('strong',t.title),el('span',t.definition),link);
-    toggle.onclick=()=>{box.hidden=!box.hidden;toggle.setAttribute('aria-expanded',String(!box.hidden));};
+    const text=el('span','');box.append(el('strong',t.title),text,link);
+    toggle.onclick=()=>{
+     box.hidden=!box.hidden;toggle.setAttribute('aria-expanded',String(!box.hidden));
+     if(box.hidden)return;
+     const show=()=>{text.textContent=glossaryDetails().get(t.id)?.definition||'Определение не найдено.';};
+     if(window.ENCYCLOPEDIA_DATA.glossary)show();
+     else{ text.textContent='Загружаю определение…';loadPayload('glossary').then(show,()=>{text.textContent='Определение не загрузилось. Попробуй открыть его ещё раз при подключении к сети.';}); }
+    };
     holder.append(toggle,box);para.append(holder);continue;
    }
    if(part.startsWith('[^')){
@@ -730,6 +744,11 @@ function renderTimeline(){
  }
 }
 const termsById=new Map(d.terms.map(t=>[t.id,t]));
+let glossaryDetailMap=null, glossaryView=0;
+function glossaryDetails(){
+ if(!glossaryDetailMap)glossaryDetailMap=new Map((window.ENCYCLOPEDIA_DATA.glossary||[]).map(t=>[t.id,t]));
+ return glossaryDetailMap;
+}
 const glossarySearch=$('glossary-query'), glossaryArea=$('glossary-area');
 let glossaryLimit=24;
 for(const name of ['',...new Set(d.terms.map(t=>t.area))]){
@@ -744,18 +763,24 @@ function glossaryCard(t){
  return {card,heading};
 }
 function renderGlossary(id){
- const list=$('glossary-list'), selected=termsById.get(id);
+ const list=$('glossary-list'), selected=termsById.get(id), view=++glossaryView;
  list.replaceChildren();
+ if(!window.ENCYCLOPEDIA_DATA.glossary){
+  $('glossary-more').hidden=true;$('glossary-count').textContent='';
+  awaitPayload('glossary',list,()=>renderGlossary(id),()=>currentMode==='glossary'&&view===glossaryView);
+  return;
+ }
+ const details=glossaryDetails();
  if(selected){
   const back=el('a','← Все термины');back.href='#glossary';
-  const {card,heading}=glossaryCard(selected);
+  const {card,heading}=glossaryCard(details.get(selected.id));
   list.append(back,card);$('glossary-more').hidden=true;$('glossary-count').textContent='Карточка термина';
   heading.focus();return;
  }
  const words=norm(glossarySearch.value.trim()).split(/\s+/).filter(Boolean);
  const matches=d.terms.filter(t=>(!glossaryArea.value||t.area===glossaryArea.value)&&searchRank(t.id+' '+t.title+' '+t.en,words)>=0);
  const start=list.children.length;
- for(const t of matches.slice(0,glossaryLimit))list.append(glossaryCard(t).card);
+ for(const t of matches.slice(0,glossaryLimit))list.append(glossaryCard(details.get(t.id)).card);
  $('glossary-count').textContent='Показано '+Math.min(glossaryLimit,matches.length)+' из '+matches.length;
  $('glossary-more').hidden=glossaryLimit>=matches.length;
 }
@@ -1054,7 +1079,7 @@ function chapter(){
 }
 for(const [id,title] of [['','Все области'],...Object.entries(d.areas)]){
  const b=el('button',title); b.setAttribute('aria-pressed',String(!id));
- b.onclick=()=>{area=id;for(const x of $('areas').children)x.setAttribute('aria-pressed',String(x===b));render();};$('areas').append(b);
+ b.onclick=()=>{area=id;topicLimit=24;for(const x of $('areas').children)x.setAttribute('aria-pressed',String(x===b));render();};$('areas').append(b);
 }
 for(const [id,title] of Object.entries(d.areas)){
  const rows=d.records.filter(r=>r.area===id);
@@ -1355,4 +1380,4 @@ $('back').onclick=()=>{
  history.replaceState(null,'',homePath());mode(returnMode);
 };
 $('read').onclick=()=>{read[active]=true;try{localStorage.setItem('eg-read',JSON.stringify(read));}catch{} render();updateRoute();$('read').textContent='Прочитано ✓';};
-$('search').addEventListener('input',render);window.addEventListener('hashchange',chapter);renderConstellation();render();chapter();
+$('search').addEventListener('input',()=>{topicLimit=24;render();});window.addEventListener('hashchange',chapter);renderConstellation();render();chapter();
