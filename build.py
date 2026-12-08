@@ -280,7 +280,16 @@ for id, text in sorted(chapters.items()):
     html = html.replace('<section class="hero" id="home-hero">', '<section class="hero" id="home-hero" hidden>', 1)
     html = html.replace('<section id="catalogue">', '<section id="catalogue" hidden>', 1)
     html = html.replace('id="chapter-title" tabindex="-1"></h1>',f'id="chapter-title" tabindex="-1">{escape(title)}</h1>',1)
-    html = html.replace('<main id="main" tabindex="-1">', f'<main id="main" tabindex="-1"><noscript><article><h1>{escape(title)}</h1><p>{escape(excerpt)}</p><p>Для чтения полной главы включи JavaScript.</p></article></noscript>', 1)
+    record = records[id]
+    state = record["editorial"]
+    badge = {"draft": "Черновик", "checked": "Проверен", "compared": "Сверен с текстом"}[state]
+    status = " \u00b7 ".join(str(part) for part in (id, areas[record["area"]], record.get("step")) if part)
+    html = html.replace('<section id="chapter" hidden>', '<section id="chapter" data-static-reader>', 1)
+    html = re.sub(r'(<progress id="reader-progress"[^>]+) hidden>', r'\1>', html, count=1)
+    html = html.replace('id="status"></p>', f'id="status">{escape(status)}</p>', 1)
+    html = html.replace('id="editorial-badge" class="editorial-badge"></span>', f'id="editorial-badge" class="editorial-badge" data-status="{state}">{badge}</span>', 1)
+    html = html.replace('id="lesson-reading-time" class="lesson-reading-time" hidden></span>', f'id="lesson-reading-time" class="lesson-reading-time">около {record["minutes"]} мин без практики</span>', 1)
+    html = html.replace('<div id="reading">', f'<div id="reading"><p>{escape(excerpt)}</p><noscript><p>Для чтения полной главы включи JavaScript.</p></noscript>', 1)
     (read_dir / f"{id}.html").write_text(html, encoding="utf-8")
 sitemap = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
 sitemap += ''.join(f'  <url><loc>{escape(link)}</loc></url>\n' for link in urls) + '</urlset>\n'

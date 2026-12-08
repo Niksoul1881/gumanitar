@@ -1453,7 +1453,9 @@ function chapter(){
  outline.hidden=true;
  $('back').textContent='← Назад';
  $('read').textContent=read[active]?'Прочитано ✓':'Отметить прочитанным';
- $('chapter').scrollIntoView();
+ const staticReader=$('chapter').dataset.staticReader!==undefined&&directChapter()===r.id;
+ delete $('chapter').dataset.staticReader;
+ if(!staticReader)$('chapter').scrollIntoView();
  const reading=$('reading');
  if(!ready){
   $('status').textContent=r.id+' · В ПЛАНЕ';
@@ -1478,7 +1480,7 @@ function chapter(){
   if(typeof navigator!=='undefined')prepareOffline();
  };
  const start=()=>{
-  reading.replaceChildren(el('p','Загружаю главу…'));
+  if(!staticReader)reading.replaceChildren(el('p','Загружаю главу…'));
   loadLesson(r.id).then(show,()=>{
    if(!current())return;
    const retry=el('button','Попробовать ещё раз');retry.onclick=start;
