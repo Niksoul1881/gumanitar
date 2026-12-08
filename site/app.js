@@ -6,6 +6,22 @@ try {read=JSON.parse(localStorage.getItem('eg-read')||'{}')||{};} catch {}
 const el=(tag,text)=>Object.assign(document.createElement(tag),{textContent:text});
 const byId=new Map(d.records.map(r=>[r.id,r]));
 let currentMode='catalogue', returnMode='catalogue';
+const accent={H:'#C7822B',F:'#4B4FD1',E:'#16A06B',P:'#A8324A',G:'#1F5FBF',S:'#E4572E',A:'#8A5A3C',D:'#6C8E2E',R:'#8E44C9',L:'#D14A8B',M:'#5F6B7A',K:'#00A5B5',X:'#B8923A',O:'#665943'};
+const themeOptions=['system','light','dark'];
+const themeLabels={system:'Системная',light:'Светлая',dark:'Тёмная'};
+let theme='system',latest='';
+try{theme=localStorage.getItem('eg-theme')||theme;latest=localStorage.getItem('eg-latest')||'';}catch{}
+if(!themeOptions.includes(theme))theme='system';
+function applyTheme(){if(document.documentElement)document.documentElement.dataset.theme=theme;$('theme').textContent=themeLabels[theme];}
+applyTheme();
+$('theme').onclick=()=>{theme=themeOptions[(themeOptions.indexOf(theme)+1)%themeOptions.length];try{localStorage.setItem('eg-theme',theme);}catch{}applyTheme();};
+function updateContinue(){const id=d.chapters[latest]?latest:'O-01';const c=$('continue-reading');c.href='#'+id;c.textContent=latest&&d.chapters[latest]?'Продолжить · '+id:'Начать читать';}
+updateContinue();
+$('hero-stats').textContent=d.records.length+' тем  ·  '+Object.keys(d.areas).length+' областей  ·  '+Object.keys(d.chapters).length+' доступных глав';
+$('open-map').onclick=()=>{mode('catalogue');$('area-map').scrollIntoView();};
+function jumpSearch(){history.replaceState(null,'',location.pathname);mode('catalogue');$('search').focus();$('search').scrollIntoView({block:'center'});}
+$('jump-search').onclick=jumpSearch;
+window.addEventListener('keydown',e=>{if((e.metaKey||e.ctrlKey)&&e.key.toLowerCase()==='k'){e.preventDefault();jumpSearch();}});
 function topicLink(id, label){
  const r=byId.get(id);
  if(!r)return el('span',id);
@@ -19,7 +35,7 @@ function linkedText(text){
  for(const part of text.split(/([A-Z]-\d+)/))p.append(byId.has(part)?topicLink(part):document.createTextNode(part));
  return p;
 }
-function mode(name){currentMode=name;for(const id of ['catalogue','route','practice','sources','chapter']) $(id).hidden=id!==name; document.querySelectorAll('[data-mode]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.mode===name)));}
+function mode(name){currentMode=name;$('home-hero').hidden=name!=='catalogue';for(const id of ['catalogue','route','practice','sources','chapter']) $(id).hidden=id!==name; document.querySelectorAll('[data-mode]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.mode===name)));}
 function render(){
  const q=$('search').value.toLowerCase().trim();
  $('topics').replaceChildren();
@@ -102,7 +118,13 @@ function chapter(){
  if(currentMode!=='chapter')returnMode=currentMode;
  const ready=!!d.chapters[r.id];
  active=r.id; mode('chapter');
- $('status').textContent=r.id+' · ПИЛОТНЫЙ ЧЕРНОВИК';
+ if(ready){latest=r.id;try{localStorage.setItem('eg-latest',latest);}catch{}updateContinue();}
+ $('status').textContent=[r.id,d.areas[r.area],r.step,'Черновик'].filter(Boolean).join(' · ');
+ $('chapter').setAttribute('style','--subject:'+accent[r.area]);
+ const context=$('chapter-context');
+ context.replaceChildren(el('strong','В маршруте'),linkedText(r.needs.length?'Нужно до: '+r.needs.join(', '):'Можно начать сразу'));
+ const areaRows=d.records.filter(item=>item.area===r.area),i=areaRows.findIndex(item=>item.id===r.id);
+ for(const [label,n] of [['Предыдущая тема',i-1],['Следующая тема',i+1]])if(areaRows[n])context.append(el('small',label),topicLink(areaRows[n].id));
  $('chapter-title').textContent=r.title;
  $('read').hidden=!ready;
  const outline=$('chapter-outline');
@@ -121,6 +143,13 @@ function chapter(){
 for(const [id,title] of [['','Все области'],...Object.entries(d.areas)]){
  const b=el('button',title); b.setAttribute('aria-pressed',String(!id));
  b.onclick=()=>{area=id;for(const x of $('areas').children)x.setAttribute('aria-pressed',String(x===b));render();};$('areas').append(b);
+}
+for(const [id,title] of Object.entries(d.areas)){
+ const rows=d.records.filter(r=>r.area===id);
+ const tile=el('button','');tile.className='area-tile';tile.setAttribute('style','--subject:'+accent[id]);
+ tile.append(el('span',id),el('strong',title),el('small',rows.filter(r=>d.chapters[r.id]).length+' / '+rows.length+' глав'));
+ tile.onclick=()=>{area=id;for(const x of $('areas').children)x.setAttribute('aria-pressed',String(x.textContent===title));render();$('topics').scrollIntoView();};
+ $('area-map').append(tile);
 }
 for(const w of d.weeks){
  const card=el('article',''); card.append(el('h3','Неделя '+w.week),linkedText(w.main),linkedText('Параллельно: '+w.parallel),el('p',w.practice));
