@@ -3969,5 +3969,41 @@
     "coverage": {
       "H-14": "Керамика, датировка находки и ограничения при восстановлении рейса."
     }
+  },
+  {
+    "id": "LSE-WP379-WAGES",
+    "title": "London School of Economics. Working Paper 379, таблица A7",
+    "kind": "исторический или исследовательский источник",
+    "url": "https://www.lse.ac.uk/Economic-History/Assets/Documents/WorkingPapers/Economic-History/2025/WP-379.pdf#page=56",
+    "coverage": {
+      "H-15": "Десятилетние оценки реальной оплаты труда, график использует столбец Clark Labourer (Forward)."
+    }
+  },
+  {
+    "id": "TNA-PLAGUE-LABOUR",
+    "title": "Национальный архив Великобритании. Plague",
+    "kind": "исторический или исследовательский источник",
+    "url": "https://www.nationalarchives.gov.uk/explore-the-collection/explore-by-time-period/early-modern/plague/",
+    "coverage": {
+      "H-15": "Ордонанс 1349 года, Статут о работниках 1351 года и регуляция рынка труда."
+    }
+  },
+  {
+    "id": "IZDEBSKI-POLLEN",
+    "title": "Izdebski et al. Palaeoecological data indicates land-use changes across Europe",
+    "kind": "исторический или исследовательский источник",
+    "url": "https://iris.uniroma1.it/retrieve/e383532e-0515-15e8-e053-a505fe0a3de9/Izdebski-Palaeoecological-data-indicates_2022.pdf",
+    "coverage": {
+      "H-15": "Региональные различия, реконструируемые по данным об изменениях землепользования."
+    }
+  },
+  {
+    "id": "NATURE-POLLEN-CRITIQUE",
+    "title": "Nature Ecology & Evolution. Reduction in grain pollen indicates population decline, but not necessarily Black Death mortality",
+    "kind": "исторический или исследовательский источник",
+    "url": "https://www.nature.com/articles/s41559-022-01862-4",
+    "coverage": {
+      "H-15": "Возражение против прямого переноса изменений пыльцевых данных на оценку смертности."
+    }
   }
 ]

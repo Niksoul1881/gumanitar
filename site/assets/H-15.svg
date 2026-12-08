@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 391" role="img" aria-labelledby="t d">
+<title id="t">Реальная оплата труда в Англии по десятилетиям</title><desc id="d">Индекс 1330–1339 равен 100. Значения по десятилетиям 100, 94, 135, 165, 171, 171, 171. Источник: LSE Working Paper 379, таблица A7, Clark Labourer Forward.</desc>
+<rect width="760" height="391" rx="22" fill="#f3eddf"/>
+<g font-family="Georgia,serif" fill="#222922"><text x="34" y="46" font-size="25">Реальная оплата труда в Англии</text><text x="34" y="76" font-size="15">Работники, десятилетние оценки. Индекс 1330–1339 = 100.</text>
+<path d="M75 286.0H705" stroke="#a9b5a7"/><text x="65" y="291.0" font-size="14" text-anchor="end">80</text>
+<path d="M75 243.6H705" stroke="#a9b5a7"/><text x="65" y="248.6" font-size="14" text-anchor="end">100</text>
+<path d="M75 201.2H705" stroke="#a9b5a7"/><text x="65" y="206.2" font-size="14" text-anchor="end">120</text>
+<path d="M75 158.8H705" stroke="#a9b5a7"/><text x="65" y="163.8" font-size="14" text-anchor="end">140</text>
+<path d="M75 116.4H705" stroke="#a9b5a7"/><text x="65" y="121.4" font-size="14" text-anchor="end">160</text>
+<path d="M75 74.0H705" stroke="#a9b5a7"/><text x="65" y="79.0" font-size="14" text-anchor="end">180</text>
+<path d="M85.00 243.60L186.67 256.07L288.33 168.78L390.00 106.42L491.67 93.95L593.33 93.95L695.00 93.95" fill="none" stroke="#783524" stroke-width="3"/>
+<circle cx="85.00" cy="243.60" r="5" fill="#783524"/><text x="85.00" y="232.60" font-size="14" text-anchor="middle">100</text><text x="85.00" y="309" font-size="14" text-anchor="middle">1330</text>
+<circle cx="186.67" cy="256.07" r="5" fill="#783524"/><text x="186.67" y="245.07" font-size="14" text-anchor="middle">94</text><text x="186.67" y="309" font-size="14" text-anchor="middle">1340</text>
+<circle cx="288.33" cy="168.78" r="5" fill="#783524"/><text x="288.33" y="157.78" font-size="14" text-anchor="middle">135</text><text x="288.33" y="309" font-size="14" text-anchor="middle">1350</text>
+<circle cx="390.00" cy="106.42" r="5" fill="#783524"/><text x="390.00" y="95.42" font-size="14" text-anchor="middle">165</text><text x="390.00" y="309" font-size="14" text-anchor="middle">1360</text>
+<circle cx="491.67" cy="93.95" r="5" fill="#783524"/><text x="491.67" y="82.95" font-size="14" text-anchor="middle">171</text><text x="491.67" y="309" font-size="14" text-anchor="middle">1370</text>
+<circle cx="593.33" cy="93.95" r="5" fill="#783524"/><text x="593.33" y="82.95" font-size="14" text-anchor="middle">171</text><text x="593.33" y="309" font-size="14" text-anchor="middle">1380</text>
+<circle cx="695.00" cy="93.95" r="5" fill="#783524"/><text x="695.00" y="82.95" font-size="14" text-anchor="middle">171</text><text x="695.00" y="309" font-size="14" text-anchor="middle">1390</text>
+<text x="705" y="335" text-anchor="end" font-size="14">Первый год десятилетия</text><text x="34" y="365" font-size="14">Источник: LSE WP 379, таблица A7, Clark Labourer (Forward).</text></g></svg>
