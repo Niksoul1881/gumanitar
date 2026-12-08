@@ -405,3 +405,12 @@ button[aria-pressed=true],button:hover{color:var(--paper)}
 .lesson-preview-card small{display:block;color:var(--muted);margin-top:.25rem}
 .lesson-preview:hover .lesson-preview-card,.lesson-preview:focus-within .lesson-preview-card{visibility:visible}
 @media(max-width:850px){.lesson-preview-card{position:fixed;inset:auto 12px calc(66px + env(safe-area-inset-bottom));width:auto;transform:none}}
+
+.chapter-quiz{margin:1rem 0;font:1rem/1.5 Inter,system-ui,sans-serif}
+.chapter-quiz fieldset{min-width:0;margin:0;padding:.75rem 1rem;border:1px solid var(--line);border-radius:14px;background:var(--surface)}
+.chapter-quiz legend{padding:0 .4rem;color:var(--ink);font-weight:750}
+.chapter-quiz label{display:grid;gap:.25rem;margin:.75rem 0}
+.chapter-quiz select{width:100%;min-height:44px;background:var(--paper);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:.4rem;font:inherit}
+.chapter-quiz button{min-height:44px}
+.quiz-feedback:empty{margin:0}
+.quiz-feedback[data-correct=true]{font-weight:650}
