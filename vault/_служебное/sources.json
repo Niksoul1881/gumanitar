@@ -2805,5 +2805,41 @@
     "coverage": {
       "L-12": "Глава о первых откликах на роман в 1866 году."
     }
+  },
+  {
+    "id": "JAMES-STREAM",
+    "title": "Уильям Джеймс. The Stream of Thought",
+    "kind": "первичный текст",
+    "url": "https://psychclassics.yorku.ca/James/Principles/prin9.htm",
+    "coverage": {
+      "L-13": "Глава IX «Принципов психологии», 1890 год, описание непрерывности мысли."
+    }
+  },
+  {
+    "id": "WOOLF-DALLOWAY",
+    "title": "Вирджиния Вулф. Миссис Дэллоуэй",
+    "kind": "первичный текст",
+    "url": "https://www.gutenberg.org/cache/epub/71865/pg71865-images.html",
+    "coverage": {
+      "L-13": "Начало романа: цветы, звук петель, Бортон. Библиографическая дата 1925."
+    }
+  },
+  {
+    "id": "JOYCE-ULYSSES",
+    "title": "Джеймс Джойс. Улисс",
+    "kind": "первичный текст",
+    "url": "https://www.gutenberg.org/files/4300/4300-h/4300-h.htm",
+    "coverage": {
+      "L-13": "Контраст предпоследнего эпизода и заключительного монолога Молли."
+    }
+  },
+  {
+    "id": "TIME-ULYSSES-1922",
+    "title": "TIME. История книжного издания «Улисса»",
+    "kind": "библиографическая справка",
+    "url": "https://time.com/2881457/ulysses-lands/",
+    "coverage": {
+      "L-13": "Первое книжное издание в Париже, 1922 год."
+    }
   }
 ]
