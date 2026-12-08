@@ -5064,5 +5064,23 @@
     "coverage": {
       "S-11": "Динамика заработков после рождения ребёнка по административным данным Дании."
     }
+  },
+  {
+    "id": "OPENSTAX-ETHNIC-GROUPS",
+    "title": "OpenStax. Racial, Ethnic, and Minority Groups",
+    "kind": "учебный или исследовательский источник",
+    "url": "https://openstax.org/books/introduction-sociology-3e/pages/11-1-racial-ethnic-and-minority-groups",
+    "coverage": {
+      "S-12": "Различие между этничностью и расовыми категориями."
+    }
+  },
+  {
+    "id": "BERTRAND-MULLAINATHAN-2004",
+    "title": "Bertrand and Mullainathan. A Field Experiment on Labor Market Discrimination",
+    "kind": "учебный или исследовательский источник",
+    "url": "https://jenni.uchicago.edu/econ341/readings/Bertrand_Mullainathan_2004_AER_v94_n4.pdf",
+    "coverage": {
+      "S-12": "Дизайн полевого эксперимента и доли ответов в таблице 1."
+    }
   }
 ]
