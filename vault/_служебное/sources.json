@@ -4340,5 +4340,32 @@
     "coverage": {
       "H-24": "Выбранные региональные данные о добыче из таблицы на основе оценок Полларда."
     }
+  },
+  {
+    "id": "USH-PAPAL-STATES",
+    "title": "Office of the Historian. Papal States",
+    "kind": "первичный, библиотечный или исследовательский источник",
+    "url": "https://history.state.gov/countries/papal-states",
+    "coverage": {
+      "H-25": "Итальянское объединение, провозглашение королевства и переход Рима."
+    }
+  },
+  {
+    "id": "USH-NORTH-GERMAN",
+    "title": "Office of the Historian. North German Confederation",
+    "kind": "первичный, библиотечный или исследовательский источник",
+    "url": "https://history.state.gov/countries/north-german-confederation",
+    "coverage": {
+      "H-25": "Федеративное устройство Северогерманского союза и переход к империи."
+    }
+  },
+  {
+    "id": "GHDI-CONSTITUTION-1871",
+    "title": "German History in Documents and Images. Constitution of the German Empire",
+    "kind": "первичный, библиотечный или исследовательский источник",
+    "url": "https://germanhistorydocs.org/en/forging-an-empire-bismarckian-germany-1866-1890/constitution-of-the-german-empire-april-16-1871",
+    "coverage": {
+      "H-25": "Преамбула, государства-участники и федеративное устройство империи."
+    }
   }
 ]
