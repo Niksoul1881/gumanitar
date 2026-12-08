@@ -295,9 +295,6 @@ public_base = "https://niksoul1881.github.io/gumanitar/"
 site_dir = root / "site"
 read_dir = site_dir / "read"
 read_dir.mkdir(exist_ok=True)
-page_template = (site_dir / "index.html").read_text(encoding="utf-8")
-page_template = re.sub(r'\b(src|href)="((?:fonts|icons|assets)/[^"]+|(?:manifest\.webmanifest|style\.css|catalogue\.js|app\.js|review\.tsv))"', r'\1="../\2"', page_template)
-
 def home_constellation():
     points = {}
     for i, code in enumerate(areas):
@@ -343,10 +340,8 @@ if home_cover:
     new_home = re.sub(cover_marker, lambda _: "<!-- home-cover:start -->"+home_tags+"<!-- home-cover:end -->", raw_home, count=1)
     if new_home != raw_home:
         home_path.write_text(new_home, encoding="utf-8")
-page_template = re.sub(cover_marker, "", page_template, count=1)
 
 hero_marker = r"<!-- constellation:start -->.*?<!-- constellation:end -->"
-page_template = re.sub(hero_marker, "", page_template, count=1)
 home_path = site_dir / "index.html"
 raw_home = home_path.read_text(encoding="utf-8")
 new_home = re.sub(hero_marker, lambda _: "<!-- constellation:start -->" + home_constellation() + "<!-- constellation:end -->", raw_home, count=1)
@@ -356,6 +351,9 @@ new_home = re.sub(r'(<p id="continue-context" class="continue-context">).*?(</p>
                   lambda m: m[1]+escape(records["O-01"]["title"])+m[2], new_home, count=1)
 if new_home != raw_home:
     home_path.write_text(new_home, encoding="utf-8")
+page_template = re.sub(cover_marker, "", new_home, count=1)
+page_template = re.sub(hero_marker, "", page_template, count=1)
+page_template = re.sub(r'\b(src|href)="((?:fonts|icons|assets)/[^"]+|(?:manifest\.webmanifest|style\.css|catalogue\.js|app\.js|review\.tsv))"', r'\1="../\2"', page_template)
 urls = [public_base]
 area_dir = site_dir / "area"
 area_dir.mkdir(exist_ok=True)
