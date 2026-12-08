@@ -4241,5 +4241,32 @@
     "coverage": {
       "H-21": "Оцифрованное издание автобиографического свидетельства."
     }
+  },
+  {
+    "id": "SEP-ENLIGHTENMENT",
+    "title": "Stanford Encyclopedia of Philosophy. Enlightenment",
+    "kind": "библиотечный или исследовательский источник",
+    "url": "https://plato.stanford.edu/entries/enlightenment/",
+    "coverage": {
+      "H-22": "Роль ньютоновского примера и разнообразие программ Просвещения."
+    }
+  },
+  {
+    "id": "ARTFL-ENCYCLOPEDIE",
+    "title": "University of Chicago. ARTFL Encyclopédie",
+    "kind": "библиотечный или исследовательский источник",
+    "url": "https://encyclopedie.uchicago.edu/",
+    "coverage": {
+      "H-22": "Даты, редакторы, текстовые тома и иллюстрации."
+    }
+  },
+  {
+    "id": "LOC-ENCYCLOPEDIE",
+    "title": "Library of Congress. Encyclopédie",
+    "kind": "библиотечный или исследовательский источник",
+    "url": "https://www.loc.gov/item/04021811/",
+    "coverage": {
+      "H-22": "Библиографическое описание исторического издания."
+    }
   }
 ]
