@@ -627,3 +627,8 @@ button[aria-pressed=true],button:hover{color:var(--paper)}
 @media(max-width:600px){
  #graph-neighborhood,#graph-overview{display:none}
 }
+
+#sources label{display:block;font-weight:650}
+#source-query{width:min(100%,36rem);min-height:44px;background:var(--surface);color:var(--ink);border:1px solid var(--muted);border-radius:12px;padding:.45rem .7rem}
+#source-all{display:inline-flex;align-items:center;min-height:44px;margin-inline-start:.5rem}
+#source-count{color:var(--muted)}

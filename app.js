@@ -2002,6 +2002,7 @@ function chapter(initial=false){
   }
   mode('graph');renderGraph(id);$('graph-title').focus({preventScroll:true});$('graph').scrollIntoView();return;
  }
+ if(location.hash==='#sources'){sourceLimit=24;$('source-query').value='';mode('sources');renderSources();$('sources-title').focus();return;}
  if(location.hash.startsWith('#source-')){
   const id=location.hash.slice('#source-'.length);
   if(sourceIds.has(id)){mode('sources');renderSources(id);}
@@ -2191,28 +2192,43 @@ function updateRoute(){
  }
 }
 updateRoute();
-const sourceNodes=new Map();
+let sourceLimit=24;
 function renderSources(selected){
  const host=$('source-list'), sources=window.ENCYCLOPEDIA_DATA.sources;
+ const query=$('source-query'), count=$('source-count'), more=$('source-more');
+ $('source-all').hidden=!selected;
  if(!sources){
+  count.textContent='';more.hidden=true;
   awaitPayload('sources',host,()=>renderSources(selected),()=>currentMode==='sources'&&(!selected||location.hash==='#source-'+selected));
   return;
  }
- if(!sourceNodes.size){
-  host.replaceChildren();
-  for(const source of sources){
-   const row=el('article','');row.id='source-'+source.id;row.tabIndex=-1;
-   const link=el('a',source.title);link.href=source.url;
-   const heading=el('h2','');heading.append(link);
-   row.append(el('small',source.kind),heading);
-   for(const [chapter,note] of Object.entries(source.coverage)){
-    const use=el('p','');use.append(topicLink(chapter),document.createTextNode(' — '+note));row.append(use);
-   }
-   host.append(row);sourceNodes.set(source.id,row);
+ const words=norm((query.value||'').trim()).split(/\s+/).filter(Boolean);
+ const exactChapter=words.length===1&&/^[a-z]-\d+$/.test(words[0])?words[0].toUpperCase():'';
+ const matching=selected?sources.filter(source=>source.id===selected):sources.filter(source=>exactChapter
+  ?Object.hasOwn(source.coverage,exactChapter)
+  :!words.length||searchRank([source.title,source.id,source.kind,...Object.keys(source.coverage)].join(' '),words)>=0);
+ const visible=matching.slice(0,sourceLimit);
+ host.replaceChildren();
+ for(const source of visible){
+  const row=el('article','');row.id='source-'+source.id;row.tabIndex=-1;
+  const link=el('a',source.title);link.href=source.url;
+  const heading=el('h2','');heading.append(link);
+  row.append(el('small',source.kind),heading);
+  for(const [chapter,note] of Object.entries(source.coverage)){
+   const use=el('p','');use.append(topicLink(chapter),document.createTextNode(' ? '+note));row.append(use);
   }
+  host.append(row);
+  if(selected){row.focus({preventScroll:true});row.scrollIntoView();}
  }
- if(selected){const row=sourceNodes.get(selected);row?.focus({preventScroll:true});row?.scrollIntoView();}
+ count.textContent=matching.length?'Показано '+visible.length+' из '+matching.length:'Совпадений нет.';
+ more.hidden=visible.length>=matching.length;
 }
+$('source-query').oninput=()=>{
+ sourceLimit=24;
+ history.replaceState(null,'',homePath()+'#sources');
+ renderSources();
+};
+$('source-more').onclick=()=>{sourceLimit+=24;renderSources();};
 const DAY=86400000, RETRY=600000, MAX_REVIEW_DAYS=36500;
 const gradeValues=[2,3,4,5];
 function gradeReview(previous, grade, now){
