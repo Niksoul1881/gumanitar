@@ -119,6 +119,26 @@ async function main(){
   await send('Network.setBlockedURLs',{urls:[]});
   console.log('First visit: one click to a first lesson with catalogue and application scripts blocked');
 
+
+  await send('Emulation.setDeviceMetricsOverride',{width:390,height:844,deviceScaleFactor:1,mobile:false});
+  await send('Page.navigate',{url:origin+'/?contrast=1#progress'});
+  await until('document.querySelector(".area-progress-ring")');
+  await send('Emulation.setEmulatedMedia',{features:[{name:'prefers-contrast',value:'more'}]});
+  assert(await evaluate('matchMedia("(prefers-contrast: more)").matches'));
+  for(const [theme,color] of [['light','#28231e'],['dark','#ece4d9']]){
+   await evaluate('document.documentElement.dataset.theme='+JSON.stringify(theme));
+   assert.equal(await evaluate('getComputedStyle(document.documentElement).getPropertyValue("--muted").trim()'),color);
+   assert.equal(await evaluate('getComputedStyle(document.querySelector("#site-header")).backdropFilter'),'none');
+  }
+  await send('Emulation.setEmulatedMedia',{features:[{name:'forced-colors',value:'active'}]});
+  assert(await evaluate('matchMedia("(forced-colors: active)").matches'));
+  assert.equal(await evaluate('getComputedStyle(document.querySelector(".area-progress-ring")).borderTopWidth'),'2px');
+  assert.equal(await evaluate('getComputedStyle(document.querySelector("#mobile-progress")).borderTopWidth'),'2px');
+  const tab={key:'Tab',code:'Tab',windowsVirtualKeyCode:9};
+  await send('Input.dispatchKeyEvent',{type:'keyDown',...tab});await send('Input.dispatchKeyEvent',{type:'keyUp',...tab});
+  assert(await evaluate('document.activeElement.matches(":focus-visible") && getComputedStyle(document.activeElement).outlineStyle==="solid"'));
+  await send('Emulation.setEmulatedMedia',{features:[]});
+  console.log('System contrast: both themes, forced-color selection, visible focus and progress rings verified');
   if(process.env.INTERACTION_REPORT==='1'){
    await send('Page.enable');
    await send('Emulation.setDeviceMetricsOverride',{width:390,height:844,deviceScaleFactor:1,mobile:false});

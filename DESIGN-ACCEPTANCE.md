@@ -65,3 +65,5 @@ npx.cmd --yes lighthouse@12.8.2 'https://niksoul1881.github.io/gumanitar/area/E.
 `$env:INTERACTION_REPORT='1'; node test-design.cjs` добавляет к проверке мобильной ширины 390 px сценарии Event Timing в Chrome с четырёхкратным замедлением CPU. Тест использует настоящие события клика и ввода через DevTools. Он измеряет наблюдаемые действия длительностью от 16 мс, а не суммарное время появления отложенных результатов и не полевой INP.
 
 В прогоне после оптимизации поиска максимумы были: поиск 136 мс (11 действий), урок 152 мс (4), граф 96 мс (1), атлас 56 мс (1), повторение 64 мс (2). До изменений поиска один прогон показал 240 мс. Разовые результаты чувствительны к нагрузке машины; требование полевого INP из ТЗ остаётся открытым.
+
+System contrast: `test-design.cjs` now verifies `prefers-contrast: more` in both themes and `forced-colors: active` for keyboard focus, active navigation, and progress rings. This is Chrome emulation, not an operating-system or assistive-technology certification.
