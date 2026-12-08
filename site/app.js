@@ -426,6 +426,7 @@ for(const [id,label] of [['','Все области'],...Object.entries(d.areas)
 for(const id of ['graph-area','graph-state'])$(id).onchange=()=>renderGraph();
 $('graph-topic').onchange=()=>{graphId=$('graph-topic').value;location.hash='#graph-'+graphId;};
 function chapter(){
+ if(location.hash==='#practice'){mode('practice');renderPractice();$('practice-title').focus();return;}
  const graphMatch=location.hash.match(/^#graph(?:-([A-Z]-\d+))?$/);
  if(graphMatch){
   const id=graphMatch[1];
@@ -568,34 +569,63 @@ const reviewKey='eg-review-v1';
 let reviews={};
 try {const saved=JSON.parse(localStorage.getItem(reviewKey)||'{}'); if(saved && typeof saved==='object' && !Array.isArray(saved))reviews=saved;} catch {}
 const keyFor=card=>JSON.stringify([card.chapter,card.question]);
-function renderPractice(){
- const now=Date.now();
- const due=d.cards.filter(c=>!(reviews[keyFor(c)]?.due>now));
- $('cards').replaceChildren(el('p',due.length+' / '+d.cards.length+' карточек к повторению'));
- if(!due.length)$('cards').append(el('p','На сейчас всё. Загляни сюда позже.'));
- for(const card of due){
-  const item=el('details','');
-  item.append(el('summary',card.question),el('p',card.answer));
-  const controls=el('div','');
-  controls.className='review-actions';
-  for(const [label,remembered] of [['Повторить через 10 мин',false],['Помню',true]]){
-   const b=el('button',label);
-   b.onclick=()=>{
-    const k=keyFor(card);
-    const previous=reviews[k]?.days;
-    const days=remembered?Math.min(30,Number.isInteger(previous)&&previous>0?previous*2:1):0;
-    reviews[k]={days,due:Date.now()+(remembered?days*DAY:600000)};
-    try {localStorage.setItem(reviewKey,JSON.stringify(reviews));}catch{}
-    renderPractice();
-   };
-   controls.append(b);
-  }
-  item.append(controls,topicLink(card.chapter,'К главе '+card.chapter+' →'));
-  $('cards').append(item);
- }
+const reviewSelect=$('review-chapter');
+const cardChapters=new Set(d.cards.map(card=>card.chapter));
+for(const [id,title] of [['','Все главы'],...d.records.filter(r=>cardChapters.has(r.id)).map(r=>[r.id,r.id+' · '+r.title])]){
+ const o=el('option',title);o.value=id;reviewSelect.append(o);
 }
+reviewSelect.onchange=()=>renderPractice();
+let showAnswer=null, marks=[], activeAnswer=null;
+function renderPractice(advance=false){
+ const now=Date.now(), chapter=reviewSelect.value;
+ const scope=d.cards.filter(c=>!chapter||c.chapter===chapter);
+ const due=scope.filter(c=>!(reviews[keyFor(c)]?.due>now));
+ // Overdue reviews take priority over new material.
+ due.sort((a,b)=>(reviews[keyFor(a)]?.due??Infinity)-(reviews[keyFor(b)]?.due??Infinity));
+ const studied=scope.filter(c=>Object.hasOwn(reviews,keyFor(c))).length;
+ $('review-count').textContent=due.length+' к повторению · '+studied+' из '+scope.length+' уже оценено';
+ const out=$('cards');out.replaceChildren();showAnswer=null;marks=[];activeAnswer=null;
+ const card=due[0];
+ if(!card){
+  const next=scope.reduce((min,c)=>Math.min(min,reviews[keyFor(c)]?.due??Infinity),Infinity);
+  const empty=el('p',Number.isFinite(next)?'На сейчас всё. Следующая карточка: '+new Date(next).toLocaleString('ru-RU')+'.':'Нет карточек для выбранной главы.');
+  empty.tabIndex=-1;out.append(empty);if(advance)empty.focus();return;
+ }
+ const face=el('article','');face.className='review-flashcard';
+ const question=el('h3',card.question);question.tabIndex=-1;
+ const flip=el('button','Показать ответ · пробел');flip.type='button';
+ flip.setAttribute('aria-controls','review-answer');flip.setAttribute('aria-expanded','false');
+ const answer=el('div','');answer.id='review-answer';answer.hidden=true;activeAnswer=answer;
+ const controls=el('div','');controls.className='review-actions';
+ showAnswer=()=>{answer.hidden=false;flip.setAttribute('aria-expanded','true');flip.hidden=true;controls.children[0].focus();};
+ flip.onclick=showAnswer;
+ for(const [index,label] of ['Не помню','С трудом','Помню','Легко'].entries()){
+  const b=el('button',(index+1)+' · '+label);b.type='button';
+  b.onclick=()=>{
+   if(answer.hidden)return;
+   const k=keyFor(card), previous=reviews[k]?.days||0;
+   const days=[0,1,Math.min(30,Math.max(1,previous*2)),Math.min(60,Math.max(3,previous*3))][index];
+   reviews[k]={days,due:Date.now()+(days?days*DAY:600000)};
+   try {localStorage.setItem(reviewKey,JSON.stringify(reviews));}catch{}
+   renderPractice(true);
+  };
+  marks.push(b);controls.append(b);
+ }
+ answer.append(el('h4','Пример ответа'),el('p',card.answer),controls);
+ face.append(topicLink(card.chapter,'Из главы '+card.chapter+' →'),question,flip,answer);
+ out.append(face);if(advance)question.focus();
+}
+window.addEventListener('keydown',e=>{
+ if(currentMode!=='practice'||searchDialog.open||e.altKey||e.ctrlKey||e.metaKey||e.repeat)return;
+ const target=e.target;
+ if(target?.isContentEditable||['INPUT','TEXTAREA','SELECT'].includes(target?.tagName))return;
+ if(e.code==='Space'&&showAnswer&&!activeAnswer.hidden)return;
+ if(e.code==='Space'&&showAnswer&&target?.tagName!=='A'&&target?.tagName!=='BUTTON'){e.preventDefault();showAnswer();}
+ if(/^[1-4]$/.test(e.key)&&marks.length&&!activeAnswer.hidden){e.preventDefault();marks[Number(e.key)-1].click();}
+});
+
 renderPractice();
-document.querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>{history.replaceState(null,'',location.pathname);mode(b.dataset.mode);if(b.dataset.mode==='route'){lastWeek=0;updateRoute();$('route-title').focus();}if(b.dataset.mode==='practice')renderPractice();if(b.dataset.mode==='graph'){renderGraph();$('graph-title').focus();}});
+document.querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>{history.replaceState(null,'',location.pathname);mode(b.dataset.mode);if(b.dataset.mode==='route'){lastWeek=0;updateRoute();$('route-title').focus();}if(b.dataset.mode==='practice'){renderPractice();$('practice-title').focus();}if(b.dataset.mode==='graph'){renderGraph();$('graph-title').focus();}});
 $('back').onclick=()=>{
  if(returnMode==='area-detail'&&lastArea){location.hash='#area-'+lastArea;renderArea(lastArea);return;}
  if(returnMode==='graph'){location.hash=graphId?'#graph-'+graphId:'#graph';chapter();return;}
