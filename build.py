@@ -1,4 +1,5 @@
 from pathlib import Path
+from math import isfinite
 import csv
 import hashlib
 import json
@@ -78,7 +79,22 @@ for id, content in chapters.items():
     for key, title in set(re.findall(r"\[\[Словарь#(T-\d+) · ([^|\]]+)\|[^\]]+\]\]", content)):
         assert term_ids[key]["title"] == title, (id, key, title)
         term_ids[key]["chapters"].append(id)
-data = {"terms": terms, "timeline": timeline, "assessment": assessment, "areas": areas, "chapters": chapters, "records": list(records.values()), "weeks": weeks, "cards": cards, "sources": sources}
+charts = json.loads((vault / "_служебное/charts.json").read_text(encoding="utf-8"))
+for id, chart in charts.items():
+    assert f"]({id}.svg)" in chapters[id]
+    dataset, = (vault / "01_Области").rglob(chart["file"])
+    raw = dataset.read_text(encoding="utf-8")
+    fields, *values = list(csv.reader(raw.splitlines()))
+    assert fields[0] == "year" and len(fields) == len(chart["labels"]) + 1
+    assert len(values) >= 2 and all(len(row) == len(fields) for row in values)
+    chart["rows"] = [[int(year), *map(float, numbers)] for year, *numbers in values]
+    assert all(isfinite(number) for row in chart["rows"] for number in row)
+    years = [row[0] for row in chart["rows"]]
+    assert years == sorted(set(years))
+    for src in chart["sources"]:
+        assert id in source_by_id[src]["coverage"]
+    chart["raw"] = raw
+data = {"charts": charts, "terms": terms, "timeline": timeline, "assessment": assessment, "areas": areas, "chapters": chapters, "records": list(records.values()), "weeks": weeks, "cards": cards, "sources": sources}
 (root/"site/catalogue.js").write_text("window.CATALOGUE = " + json.dumps(data, ensure_ascii=False) + ";\n", encoding="utf-8")
 print(f"{len(records)} topics, {len(areas)} areas, {len(weeks)} weeks, {len(chapters)} drafts")
 for issue in issues:

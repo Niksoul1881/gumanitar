@@ -232,7 +232,12 @@ function renderReading(markdown, out=$('reading'), outline=null){
   }
   list=null;
   const im=line.match(/^!\[([^\]]+)\]\(([A-Z]-\d+(?:\.svg|-[a-z0-9]+\.png))\)$/);
-  if(im){const img=el('img','');img.alt=im[1];img.src='assets/'+im[2];out.append(img);continue;}
+  if(im){
+   const img=el('img','');img.alt=im[1];img.src='assets/'+im[2];out.append(img);
+   const id=im[2].replace(/\.svg$/,'');
+   if(d.charts[id])out.append(chartExplorer(id,im[1],d.charts[id]));
+   continue;
+  }
   if(line.startsWith('### ')){out.append(el('h4',line.slice(4)));continue;}
   if(line.startsWith('## ')){
    const heading=el('h3',line.slice(3));
@@ -392,6 +397,71 @@ function svgNode(tag,attrs,value){
  for(const [k,v] of Object.entries(attrs))e.setAttribute(k,String(v));
  if(value)e.textContent=value;
  return e;
+}
+function chartExplorer(id,title,chart){
+ const group=el('details','');group.className='chart-explorer';
+ group.append(el('summary','Исследовать данные графика'));
+ let mounted=false;
+ group.ontoggle=()=>{
+  if(!group.open||mounted)return;
+  mounted=true;mountChart(group,id,title,chart);
+ };
+ return group;
+}
+function mountChart(group,id,title,chart){
+ const {rows, labels}=chart, first=rows[0][0], last=rows.at(-1)[0], all=rows.flatMap(row=>row.slice(1));
+ const min=Math.min(0,...all), max=Math.max(0,...all), span=max-min||1;
+ const x=year=>70+(year-first)/(last-first)*510, y=v=>207-(v-min)/span*166;
+ const fmt=new Intl.NumberFormat('ru-RU',{maximumFractionDigits:3});
+ const chartSvg=svgNode('svg',{viewBox:'0 0 640 244',class:'data-plot','aria-hidden':'true'});
+ group.append(el('h4',title),el('p',chart.unit+' · линии соединяют имеющиеся наблюдения.'),chartSvg);
+ for(let i=0;i<=4;i++){
+  const n=min+span*i/4, cy=y(n);
+  chartSvg.append(svgNode('line',{x1:70,x2:580,y1:cy,y2:cy,class:'data-grid'}),svgNode('text',{x:63,y:cy+4,'text-anchor':'end'},fmt.format(n)));
+ }
+ for(const i of [0,Math.floor((rows.length-1)/2),rows.length-1].filter((n,i,a)=>a.indexOf(n)===i)){
+  chartSvg.append(svgNode('text',{x:x(rows[i][0]),y:228,'text-anchor':'middle'},String(rows[i][0])));
+ }
+ const guide=svgNode('line',{y1:41,y2:207,class:'data-guide'});chartSvg.append(guide);
+ const dots=[];
+ for(const [i,label] of labels.entries()){
+  chartSvg.append(svgNode('polyline',{points:rows.map(r=>x(r[0])+','+y(r[i+1])).join(' '),class:'data-series series-'+i}));
+  dots.push(svgNode('circle',{r:5,class:'data-dot series-'+i}));
+ }
+ chartSvg.append(...dots);
+ const label=el('label','Год наблюдения'), range=el('input',''), year=el('output',''), values=el('ul','');
+ range.type='range';range.min='0';range.max=String(rows.length-1);range.step='1';range.value=range.max;
+ label.append(range); values.className='data-values';
+ const update=()=>{
+  const row=rows[Number(range.value)]; if(!row)return;
+  const px=x(row[0]);guide.setAttribute('x1',px);guide.setAttribute('x2',px);
+  year.textContent=String(row[0]);range.setAttribute('aria-valuetext',year.textContent);values.replaceChildren();
+  for(const [i,name] of labels.entries()){
+   dots[i].setAttribute('cx',px);dots[i].setAttribute('cy',y(row[i+1]));
+   values.append(el('li',name+' · '+fmt.format(row[i+1])+' '+chart.unit));
+  }
+ };
+ range.addEventListener('input',update);update();group.append(label,year,values);
+ const links=el('div','');links.className='data-links';
+ for(const [i,src] of chart.sources.entries()){
+  const link=el('a',chart.sources.length===1?'Источник':'Источник '+(i+1));link.href='#source-'+src;links.append(link);
+ }
+ const csv=el('button','Скачать CSV');
+ csv.onclick=()=>{
+  const url=URL.createObjectURL(new Blob([chart.raw],{type:'text/csv;charset=utf-8'}));
+  const link=el('a','');link.href=url;link.download=chart.file;link.click();setTimeout(()=>URL.revokeObjectURL(url),1000);
+ };
+ links.append(csv);group.append(links);
+ const details=el('details',''), wrap=el('div',''), table=el('table',''), header=el('tr','');
+ details.append(el('summary','Таблица всех значений'));wrap.className='reading-table';
+ table.append(el('caption',chart.unit));
+ for(const name of ['Год',...labels]){const cell=el('th',name);cell.setAttribute('scope','col');header.append(cell);}
+ table.append(header);
+ for(const values of rows){
+  const row=el('tr','');
+  values.forEach((value,i)=>row.append(el('td',i?fmt.format(value):String(value))));table.append(row);
+ }
+ wrap.append(table);details.append(wrap);group.append(details);
 }
 const drawGraph=(row,left,right)=>{
  const svg=svgNode('svg',{viewBox:'0 0 640 290',class:'graph-svg','aria-hidden':'true'});

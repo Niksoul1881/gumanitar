@@ -1,0 +1,77 @@
+{
+  "D-06": {
+    "file": "D-06-wdi.csv",
+    "unit": "На 1 000 жителей",
+    "labels": [
+      "Рождаемость",
+      "Смертность"
+    ],
+    "sources": [
+      "WB-KOR-BIRTH-RATE",
+      "WB-KOR-DEATH-RATE"
+    ]
+  },
+  "D-08": {
+    "file": "D-08-wdi.csv",
+    "unit": "% жителей",
+    "labels": [
+      "Япония",
+      "Италия"
+    ],
+    "sources": [
+      "WB-AGE-65-JPN-ITA"
+    ]
+  },
+  "D-09": {
+    "file": "D-09-wdi.csv",
+    "unit": "% жителей",
+    "labels": [
+      "Бразилия",
+      "Индия"
+    ],
+    "sources": [
+      "WB-URBAN-BRA-IND"
+    ]
+  },
+  "D-13": {
+    "file": "D-13-gistemp.csv",
+    "unit": "°C относительно 1951–1980",
+    "labels": [
+      "Глобальная аномалия"
+    ],
+    "sources": [
+      "NASA-GISTEMP-GLB"
+    ]
+  },
+  "G-15": {
+    "file": "G-15-cofer.csv",
+    "unit": "% раскрытых резервов",
+    "labels": [
+      "Доллар США",
+      "Евро"
+    ],
+    "sources": [
+      "FED-COFER-2025-DATA"
+    ]
+  },
+  "E-29": {
+    "file": "E-29-wdi.csv",
+    "unit": "% к предыдущему году",
+    "labels": [
+      "Реальный ВВП России"
+    ],
+    "sources": [
+      "WB-RUS-REAL-GDP-GROWTH"
+    ]
+  },
+  "E-30": {
+    "file": "E-30-eia.csv",
+    "unit": "Долл. США за баррель",
+    "labels": [
+      "Brent"
+    ],
+    "sources": [
+      "EIA-BRENT-ANNUAL"
+    ]
+  }
+}

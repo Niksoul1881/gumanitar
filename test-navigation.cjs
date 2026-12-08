@@ -254,3 +254,13 @@ get('mobile-search').onclick();
 assert.equal(get('command-search').open,true);
 get('command-close').onclick();
 console.log('Navigation: mobile catalogue and search shortcuts passed');
+
+location.hash='#D-08';handlers.hashchange();
+const explorer=get('reading').children.find(e=>e.className==='chart-explorer');
+assert(explorer);
+assert.equal(explorer.children.length,1);
+explorer.open=true;explorer.ontoggle();
+assert.equal(explorer.children.find(e=>e.tag==='output').textContent,'2023');
+assert(links(explorer).includes('#source-WB-AGE-65-JPN-ITA'));
+assert(explorer.children.find(e=>e.tag==='svg'));
+console.log('Charts: lazy explorer, year selection and registered source passed');
