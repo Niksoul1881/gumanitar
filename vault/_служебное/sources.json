@@ -5100,5 +5100,32 @@
     "coverage": {
       "S-13": "Смещение целей и превращение дисциплины в источник негибкости."
     }
+  },
+  {
+    "id": "MIT-SCHEIN-CULTURE",
+    "title": "MIT Sloan. Edgar Schein’s management ideas",
+    "kind": "учебный или исследовательский источник",
+    "url": "https://mitsloan.mit.edu/ideas-made-to-matter/5-enduring-management-ideas-mit-sloans-edgar-schein",
+    "coverage": {
+      "S-14": "Артефакты, заявленные ценности и базовые предположения."
+    }
+  },
+  {
+    "id": "OPENSTAX-ORG-POWER",
+    "title": "OpenStax. Power in Interpersonal Relations",
+    "kind": "учебный или исследовательский источник",
+    "url": "https://openstax.org/books/organizational-behavior/pages/13-1-power-in-interpersonal-relations",
+    "coverage": {
+      "S-14": "Роль зависимости и ресурсов во влиянии."
+    }
+  },
+  {
+    "id": "OPENSTAX-ORG-GROUPS",
+    "title": "OpenStax. Organizational Behavior, Chapter 9 Key Terms",
+    "kind": "учебный или исследовательский источник",
+    "url": "https://openstax.org/books/organizational-behavior/pages/9-key-terms",
+    "coverage": {
+      "S-14": "Формальные и неформальные группы."
+    }
   }
 ]
