@@ -1352,7 +1352,22 @@ function renderSources(selected){
  }
  if(selected){const row=sourceNodes.get(selected);row?.focus({preventScroll:true});row?.scrollIntoView();}
 }
-const DAY=86400000;
+const DAY=86400000, RETRY=600000, MAX_REVIEW_DAYS=36500;
+const gradeValues=[2,3,4,5];
+function gradeReview(previous, grade, now){
+ // The original SM-2 repeats grades below four in the same session.
+ // Here they re-enter the queue after ten minutes so other due cards can come first.
+ const oldEase=Number.isFinite(previous?.ease)?previous.ease:2.5;
+ const oldDays=Number.isInteger(previous?.days)?previous.days:0;
+ const oldReps=Number.isInteger(previous?.reps)?previous.reps:oldDays>=6?2:oldDays>0?1:0;
+ if(grade<3)return {days:0,due:now+RETRY,reps:0,ease:oldEase,pending:true};
+ const ease=Math.max(1.3,Math.round((oldEase+.1-(5-grade)*(.08+(5-grade)*.02))*100)/100);
+ const stays=previous?.pending&&oldDays>0&&oldReps>0;
+ const reps=stays?oldReps:oldReps+1;
+ const days=stays?oldDays:reps===1?1:reps===2?6:Math.min(MAX_REVIEW_DAYS,Math.ceil(oldDays*ease));
+ const pending=grade===3;
+ return {days,due:now+(pending?RETRY:days*DAY),reps,ease,pending};
+}
 const reviewKey='eg-review-v1';
 let reviews={};
 try {const saved=JSON.parse(localStorage.getItem(reviewKey)||'{}'); if(saved && typeof saved==='object' && !Array.isArray(saved))reviews=saved;} catch {}
@@ -1405,11 +1420,13 @@ function renderPractice(advance=false){
  flip.onclick=showAnswer;
  for(const [index,label] of ['Не помню','С трудом','Помню','Легко'].entries()){
   const b=el('button',(index+1)+' · '+label);b.type='button';
+  const next=gradeReview(reviews[keyFor(card)],gradeValues[index],now);
+  const hint=el('small',next.pending?'через 10 мин':next.days===1?'через день':'через '+next.days+' дн.');
+  b.append(hint);
   b.onclick=()=>{
    if(answer.hidden)return;
-   const k=keyFor(card), previous=reviews[k]?.days||0;
-   const days=[0,1,Math.min(30,Math.max(1,previous*2)),Math.min(60,Math.max(3,previous*3))][index];
-   reviews[k]={days,due:Date.now()+(days?days*DAY:600000)};
+   const k=keyFor(card);
+   reviews[k]=gradeReview(reviews[k],gradeValues[index],Date.now());
    try {writePersonal({[reviewKey]:JSON.stringify(reviews)});}catch{}
    renderPractice(true);
   };
@@ -1468,7 +1485,10 @@ function restoreStudyBackup(backup){
    }
    if(k==='reviews'){
     pair(key,'карточки');
-    valid=exact(value,['days','due'])&&Number.isInteger(value.days)&&value.days>=0&&value.days<=60&&Number.isSafeInteger(value.due)&&value.due>=0;
+    valid=exact(value,['days','due','reps','ease','pending'])&&Number.isInteger(value.days)&&value.days>=0&&value.days<=MAX_REVIEW_DAYS&&
+     Number.isSafeInteger(value.due)&&value.due>=0&&(value.reps===undefined||Number.isSafeInteger(value.reps)&&value.reps>=0)&&
+     (value.ease===undefined||Number.isFinite(value.ease)&&value.ease>=1.3&&value.ease<=100)&&
+     (value.pending===undefined||typeof value.pending==='boolean');
    }
    if(!valid)throw new Error('Файл содержит недопустимую запись в разделе '+k+'.');
    if(Object.hasOwn(next[k],key)){kept++;continue;}
@@ -1511,7 +1531,7 @@ function renderProgress(){
   const key=keyFor(c), review=reviews[key];
   needed.set(c.chapter,(needed.get(c.chapter)||0)+1);
   if(review)rated.add(c.chapter);
-  if(review?.days>0)successes.set(c.chapter,(successes.get(c.chapter)||0)+1);
+  if(review?.days>0&&!review.pending)successes.set(c.chapter,(successes.get(c.chapter)||0)+1);
  }
  for(const r of d.records)if(reader[r.id]?.applied&&reader[r.id]?.note)applied.add(r.id);
  const repeated=new Set([...needed].filter(([id,n])=>successes.get(id)===n).map(([id])=>id));

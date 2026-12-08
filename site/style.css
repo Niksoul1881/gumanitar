@@ -349,3 +349,5 @@ button[aria-pressed=true],button:hover{color:var(--paper)}
 #command-text-results small,#command-text-results span{color:var(--muted);font-size:.85rem}
 
 #command-text-results mark{color:var(--ink);background:var(--wash);font-weight:750}
+
+.review-actions button small{display:block;color:inherit;font-size:.78rem}
