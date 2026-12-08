@@ -2162,5 +2162,32 @@
     "coverage": {
       "R-04": "Признание позиции другой стороны и условий её применимости."
     }
+  },
+  {
+    "id": "PURDUE-PARAGRAPHS",
+    "title": "Purdue OWL. On Paragraphs",
+    "url": "https://owl.purdue.edu/owl/general_writing/academic_writing/paragraphs_and_paragraphing/",
+    "kind": "учебный источник",
+    "coverage": {
+      "R-05": "Единство, связность и развитие абзаца."
+    }
+  },
+  {
+    "id": "PURDUE-REVERSE-OUTLINING",
+    "title": "Purdue OWL. Reverse Outlining",
+    "url": "https://owl.purdue.edu/owl/general_writing/the_writing_process/reverse_outlining.html",
+    "kind": "учебный источник",
+    "coverage": {
+      "R-05": "Тема и функция абзаца в обратном плане."
+    }
+  },
+  {
+    "id": "PURDUE-TRANSITIONS",
+    "title": "Purdue OWL. Transitions",
+    "url": "https://owl.purdue.edu/owl/general_writing/mechanics/transitions_and_transitional_devices/",
+    "kind": "учебный источник",
+    "coverage": {
+      "R-05": "Переходы, отражающие конкретную логическую связь."
+    }
   }
 ]
