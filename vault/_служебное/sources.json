@@ -1973,5 +1973,23 @@
     "coverage": {
       "D-11": "Группировка возобновляемых источников и атомной генерации как низкоэмиссионных."
     }
+  },
+  {
+    "id": "IMF-PORTWATCH-RED-SEA-2024",
+    "title": "IMF. Red Sea Attacks Disrupt Global Trade",
+    "url": "https://www.imf.org/en/Blogs/Articles/2024/03/07/Red-Sea-Attacks-Disrupt-Global-Trade",
+    "kind": "аналитический источник",
+    "coverage": {
+      "D-12": "Оценка потока Суэца за январь–февраль 2024 года."
+    }
+  },
+  {
+    "id": "UNCTAD-RMT-2024-OVERVIEW",
+    "title": "UNCTAD. Review of Maritime Transport 2024: Overview",
+    "url": "https://unctad.org/system/files/official-document/rmt2024overview_en.pdf",
+    "kind": "аналитический источник",
+    "coverage": {
+      "D-12": "Перенаправление перевозок и водные ограничения Панамского канала."
+    }
   }
 ]
