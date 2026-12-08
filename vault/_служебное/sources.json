@@ -61,7 +61,8 @@
     "url": "https://owl.purdue.edu/owl/general_writing/academic_writing/historical_perspectives_on_argumentation/toulmin_argument.html",
     "coverage": {
       "R-01": "Связка между основаниями и тезисом. Пример доставки вымышленный.",
-      "R-03": "Шесть компонентов аргумента, роль основания, подкрепления, оговорки и исключения."
+      "R-03": "Шесть компонентов аргумента, роль основания, подкрепления, оговорки и исключения.",
+      "O-04": "Тезис, данные, правило перехода и элементы ограничения и возражения."
     }
   },
   {
@@ -5622,6 +5623,33 @@
     "url": "https://ourworldindata.org/population-growth",
     "coverage": {
       "O-03": "Разделение исторических оценок и проекций численности и темпов роста."
+    }
+  },
+  {
+    "id": "NARA-BROWN-1954",
+    "title": "National Archives. Brown v. Board of Education",
+    "kind": "судебный первоисточник",
+    "url": "https://www.archives.gov/milestone-documents/brown-v-board-of-education",
+    "coverage": {
+      "O-04": "Недостаточность сравнения материальных условий для вывода о равных образовательных возможностях."
+    }
+  },
+  {
+    "id": "HMT-MAGENTA-TEST-AND-LEARN",
+    "title": "HM Treasury. Test and Learn",
+    "kind": "методика оценки",
+    "url": "https://www.gov.uk/government/publications/the-magenta-book/test-and-learn-html",
+    "coverage": {
+      "O-04": "Различие между доработкой проекта, ограниченным экспериментом и оценкой эффекта при расширении."
+    }
+  },
+  {
+    "id": "IPCC-AR6-WGI-FRAMING",
+    "title": "IPCC AR6 WGI. Framing, Context and Methods",
+    "kind": "научный отчёт",
+    "url": "https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-1/",
+    "coverage": {
+      "O-04": "Уверенность и количественная вероятность как разные элементы квалификации утверждений."
     }
   }
 ]
