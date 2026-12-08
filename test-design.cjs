@@ -120,6 +120,18 @@ async function main(){
   console.log('First visit: one click to a first lesson with catalogue and application scripts blocked');
 
 
+  await send('Network.setCacheDisabled',{cacheDisabled:true});
+  await send('Network.setBypassServiceWorker',{bypass:true});
+  await send('Network.setBlockedURLs',{urls:['*/lessons/E-01.*.js']});
+  await send('Page.navigate',{url:origin+'/read/E-01.html?retry=1'});
+  await until('!!document.querySelector(".reader-load-notice button")');
+  assert(await evaluate('document.querySelector("#reading > p").textContent.startsWith("Представь,")'));
+  await send('Network.setBlockedURLs',{urls:[]});
+  await evaluate('document.querySelector(".reader-load-notice button").focus(); document.activeElement.click()');
+  await until('!!document.querySelector("#reading h2") && !document.querySelector(".reader-load-notice")');
+  assert(await evaluate('document.activeElement.id==="chapter-title"'));
+  console.log('Reader recovery: preview retained on failed lesson request, retry renders chapter and restores focus');
+
   await send('Emulation.setDeviceMetricsOverride',{width:390,height:844,deviceScaleFactor:1,mobile:false});
   await send('Page.navigate',{url:origin+'/?contrast=1#progress'});
   await until('document.querySelector(".area-progress-ring")');
