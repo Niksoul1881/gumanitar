@@ -92,7 +92,7 @@ for (const id of ['O-01','O-02','O-03','O-04','O-05','O-13','M-01','O-07','O-11'
 }
 location.hash='#M-10';handlers.hashchange();
 const images=e=>typeof e==='string'?[]:[...(e.tag==='img'?[e.src]:[]),...e.children.flatMap(images)];
-assert.deepEqual(images(get('reading')),['assets/M-10-wb.png','assets/M-10-owid.png','assets/M-10-fred.png','assets/M-10-rosstat.png']);
+assert.deepEqual(images(get('reading')).filter(src=>src.endsWith('.png')),['assets/M-10-wb.png','assets/M-10-owid.png','assets/M-10-fred.png','assets/M-10-rosstat.png']);
 for(const asset of images(get('reading'))) assert(fs.existsSync('site/'+asset));
 get('back').onclick();
 location.hash='#A-01';handlers.hashchange();
@@ -620,7 +620,7 @@ for(const [filename,variants] of Object.entries(env.window.CATALOGUE.mediaPrevie
  for(const variant of variants)assert(fs.existsSync('site/assets/'+variant.file));
 }
 location.hash='#M-10';handlers.hashchange();
-assert(get('reading').children.find(e=>e.className==='reader-figure').children[0].tag==='picture');
+assert.equal(get('reading').children.filter(e=>e.className==='reader-figure'&&e.children[0]?.tag==='picture').length,4);
 console.log('Responsive images: every screenshot has a full-resolution WebP and a PNG fallback');
 
 const origin='https://niksoul1881.github.io/gumanitar/';
