@@ -293,9 +293,17 @@ function ruStem(token){
  const base=token.replace(ruEndings,'');
  return base.length>=4?base:token;
 }
+const searchLabels=new Map();
 function searchRank(text,words){
- const value=norm(text),tokens=value.split(/[^\p{L}\d]+/u);
- const stems=tokens.map(ruStem);
+ if(!words.length)return 0;
+ let parts=searchLabels.get(text);
+ if(!parts){
+  const value=norm(text),tokens=value.split(/[^\p{L}\d]+/u);
+  parts={value,tokens,stems:tokens.map(ruStem)};
+  if(searchLabels.size>=5000)searchLabels.clear();
+  searchLabels.set(text,parts);
+ }
+ const {value,tokens,stems}=parts;
  let total=0;
  for(const word of words){
   if(tokens.includes(word)){total+=6;continue;}
@@ -364,6 +372,29 @@ function fullTextResults(query, eligible, headline, token){
   if(current())status.textContent='Поиск по тексту недоступен. Поиск по названиям продолжает работать.';
  });
 }
+
+let sourceSearchTimer=0;
+function appendSourceMatches(words,token,out,total,shown){
+ const current=()=>token===fullSearchToken&&searchDialog.open;
+ const insert=()=>{
+  if(!current())return;
+  const items=window.ENCYCLOPEDIA_DATA.sources
+   .map(s=>({name:s.title,tag:s.kind,url:'#source-'+s.id,score:searchRank(s.title,words)}))
+   .filter(s=>s.score>=0).sort((a,b)=>b.score-a.score);
+  if(!items.length)return;
+  const section=el('section','');section.append(el('h3','Источники'),...items.slice(0,8).map(commandResult));
+  out.append(section);
+  $('command-count').textContent='Показано '+(shown+Math.min(items.length,8))+' из '+(total+items.length);
+  if(out.querySelectorAll){
+   const active=document.activeElement;
+   searchItems=[...out.querySelectorAll('a'),...$('command-text-results').querySelectorAll('a')];
+   selectSearch(searchItems.indexOf(active));
+  }
+ };
+ if(!current())return;
+ if(window.ENCYCLOPEDIA_DATA.sources)insert();
+ else loadPayload('sources').then(insert,()=>{});
+}
 function paintSearch(){
  const input=norm(searchInput.value.trim()),filters={};
  const words=input.replace(/(область|статус):(?:"([^"]+)"|(\S+))/g,(_,key,q,w)=>{filters[key]=q||w;return '';}).trim().split(/\s+/).filter(Boolean);
@@ -375,17 +406,13 @@ function paintSearch(){
   groups.push(['Термины',d.terms.map(t=>({name:t.title,tag:t.en+' · '+t.area,url:'#term-'+t.id,score:searchRank(t.id+' '+t.title+' '+t.en,words)}))]);
   groups.push(['Мыслители',d.people.map(p=>({name:p.name,tag:p.area,url:'#person-'+p.id,score:searchRank(p.name+' '+p.area,words)}))]);
   groups.push(['Библиотека',d.books.map(b=>({name:b.title,tag:b.author||b.blocks[0],url:'#book-'+b.id,score:searchRank(b.title+' '+b.author,words)}))]);
-  const refs=window.ENCYCLOPEDIA_DATA.sources;
-  if(refs){groups.push(['Источники',refs.map(s=>({name:s.title,tag:s.kind,url:'#source-'+s.id,score:searchRank(s.title,words)}))]);}
-  else if(input.length>=3&&!/^[a-z]-\d+$/i.test(input)){
-   loadPayload('sources').then(()=>{
-    if(searchDialog.open&&searchAt<0&&norm(searchInput.value.trim())===input)paintSearch();
-   },()=>{});
-  }
+
  }
  const out=$('command-results');out.replaceChildren();searchItems=[];searchAt=-1;
  $('command-text-results').replaceChildren();$('command-text-status').textContent='';
- if(fullSearchTimer)clearTimeout(fullSearchTimer);const fullToken=++fullSearchToken,headline=new Set();
+ if(fullSearchTimer)clearTimeout(fullSearchTimer);
+ if(sourceSearchTimer)clearTimeout(sourceSearchTimer);
+ const fullToken=++fullSearchToken,headline=new Set();
  let total=0;
  for(const [label,items] of groups){
   const ranked=items.filter(x=>x.score>=0).sort((a,b)=>b.score-a.score);total+=ranked.length;
@@ -399,6 +426,11 @@ function paintSearch(){
  }
  $('command-count').textContent=total?('Показано '+searchItems.length+' из '+total):'По названиям совпадений нет.';
  const query=words.join(' ');
+ if(!filters.область&&!filters.статус&&query.length>=2&&!/^[a-z]-\d+$/i.test(query)&&typeof setTimeout==='function'){
+  const shown=searchItems.length;
+  sourceSearchTimer=setTimeout(()=>appendSourceMatches(words,fullToken,out,total,shown),120);
+ }
+
  if(d.fullText&&siteRoot&&query.length>=3&&!/^[a-z]-\d+$/i.test(query)&&filters.статус!=='в-плане'){
   const eligible=new Set(rows.filter(r=>d.chapters[r.url.slice(1)]).map(r=>r.url.slice(1)));
   fullSearchTimer=setTimeout(()=>fullTextResults(query,eligible,headline,fullToken),180);
@@ -411,7 +443,11 @@ function selectSearch(i){
 function jumpSearch(){
  if(!searchDialog.open){
   searchOrigin=document.activeElement;
-  paintSearch();searchDialog.showModal();
+  searchDialog.showModal();
+  if(siteRoot){
+   if(searchPaintTimer)clearTimeout(searchPaintTimer);
+   searchPaintTimer=setTimeout(flushSearchInput,60);
+  }else paintSearch();
  }
  searchInput.focus();
 }
@@ -419,8 +455,21 @@ $('jump-search').onclick=jumpSearch;
 $('mobile-search').onclick=jumpSearch;
 $('command-close').onclick=()=>searchDialog.close();
 searchDialog.addEventListener('close',()=>{searchOrigin?.focus();searchOrigin=null;});
-searchInput.addEventListener('input',paintSearch);
+let searchPaintTimer=0;
+function flushSearchInput(){
+ if(!searchPaintTimer)return;
+ clearTimeout(searchPaintTimer);searchPaintTimer=0;paintSearch();
+}
+searchInput.addEventListener('input',()=>{
+ if(searchPaintTimer)clearTimeout(searchPaintTimer);
+ if(fullSearchTimer)clearTimeout(fullSearchTimer);
+ if(sourceSearchTimer)clearTimeout(sourceSearchTimer);
+ fullSearchToken++;
+ searchPaintTimer=setTimeout(flushSearchInput,60);
+});
+searchDialog.addEventListener('close',()=>{if(searchPaintTimer)clearTimeout(searchPaintTimer);searchPaintTimer=0;});
 searchDialog.addEventListener('keydown',e=>{
+ if(e.target===searchInput&&['Enter','ArrowDown','ArrowUp'].includes(e.key))flushSearchInput();
  if(e.key==='ArrowDown'||e.key==='ArrowUp'){
   if(!searchItems.length)return;
   e.preventDefault();

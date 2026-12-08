@@ -118,6 +118,67 @@ async function main(){
   await until('location.pathname.endsWith("/read/O-01.html") && !!document.querySelector("[data-static-reader] #reading p")');
   await send('Network.setBlockedURLs',{urls:[]});
   console.log('First visit: one click to a first lesson with catalogue and application scripts blocked');
+
+  if(process.env.INTERACTION_REPORT==='1'){
+   await send('Page.enable');
+   await send('Emulation.setDeviceMetricsOverride',{width:390,height:844,deviceScaleFactor:1,mobile:false});
+   await send('Emulation.setCPUThrottlingRate',{rate:4});
+   await send('Page.addScriptToEvaluateOnNewDocument',{source:"window.designEvents=[]; new PerformanceObserver(list=>{for(const e of list.getEntries())if(e.interactionId)designEvents.push([e.interactionId,e.name,e.duration])}).observe({type:'event',durationThreshold:16,buffered:true})"});
+   const key=async(key,code,v,text)=>{
+    const event={key,code,windowsVirtualKeyCode:v};if(text)event.text=text;
+    await send('Input.dispatchKeyEvent',{type:'keyDown',...event});
+    delete event.text;await send('Input.dispatchKeyEvent',{type:'keyUp',...event});
+   };
+
+   const activate=async selector=>{
+    const point=await evaluate('(()=>{const e=document.querySelector('+JSON.stringify(selector)+'); e.scrollIntoView({block:"center"});const r=e.getBoundingClientRect();return {x:r.x+r.width/2,y:r.y+r.height/2};})()');
+    for(const type of ['mousePressed','mouseReleased'])await send('Input.dispatchMouseEvent',{type,button:'left',clickCount:1,...point});
+   };
+   const scenarios=[
+    ['search','/?interaction=search','!!document.querySelector("#topics article")',async()=>{
+     await activate('#mobile-search');
+     await until('document.querySelector("#command-search").open');
+     for(const c of 'inflation')await key(c,'Key'+c.toUpperCase(),c.toUpperCase().charCodeAt(0),c);
+     assert.equal(await evaluate('document.querySelector("#command-query").value'),'inflation');
+     await activate('#command-close');await until('!document.querySelector("#command-search").open');
+    }],
+    ['reader','/read/E-01.html?interaction=reader','!!document.querySelector(".chapter-quiz")',async()=>{
+     await activate('#dock-note');
+     await until('document.querySelector("#note-dialog").open');
+     await activate('#note-dialog form button');await until('!document.querySelector("#note-dialog").open');
+     await activate('#reader-outline-toggle');
+     await until('document.querySelector("#reader-outline-sheet").open');
+     await activate('#reader-outline-sheet form button');await until('!document.querySelector("#reader-outline-sheet").open');
+    }],
+    ['graph','/?interaction=graph#graph-A-02','document.querySelector("#graph-topic")?.options.length>1',async()=>{
+     await activate('#graph-route-mode');
+     await until('document.querySelector("#graph-route-mode").checked');
+    }],
+    ['atlas','/?interaction=atlas#atlas-russia','!!document.querySelector(".atlas-layer-options button")',async()=>{
+     await activate('.atlas-layer-options button:nth-child(2)');
+     await until('document.querySelector(".atlas-layer-options button:nth-child(2)").getAttribute("aria-pressed")==="true"');
+    }],
+    ['review','/?interaction=review#practice-E-01','!!document.querySelector(".review-flashcard")',async()=>{
+     await activate('button[aria-controls="review-answer"]');
+     await until('!document.querySelector("#review-answer").hidden');
+     await key('3','Digit3',51,'3');
+     await until('!document.querySelector("#review-answer")||document.querySelector("#review-answer").hidden');
+    }],
+   ];
+   for(const [name,route,ready,run] of scenarios){
+    await send('Page.navigate',{url:origin+route});
+    await until(ready);await delay(200);
+    await run();await delay(250);
+    const entries=await evaluate('window.designEvents');
+    assert(Array.isArray(entries));
+    const sample=new Map();
+    for(const [id,,duration] of entries)sample.set(id,Math.max(sample.get(id)||0,duration));
+    const times=[...sample.values()].sort((a,b)=>a-b);
+    const slowest=entries.slice().sort((a,b)=>b[2]-a[2]).slice(0,4).map(([,name,n])=>name+':'+n).join(',');
+    console.log('Event Timing '+name+': '+times.length+' observed interactions, max '+(times.at(-1)??'<16')+' ms'+(slowest?' ('+slowest+')':''));
+   }
+   await send('Emulation.setCPUThrottlingRate',{rate:1});
+  }
   if(process.env.GRAPH_STRESS==='1'){
    stressGraph=true;
    await send('Network.enable');
