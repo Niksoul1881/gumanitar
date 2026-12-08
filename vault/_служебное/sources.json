@@ -2453,5 +2453,23 @@
     "coverage": {
       "R-20": "Эксперименты с напоминанием о точности перед распространением."
     }
+  },
+  {
+    "id": "DUKE-POLICY-MEMOS",
+    "title": "Duke University Libraries. Memos and Media Tips",
+    "url": "https://guides.library.duke.edu/c.php?g=289484&p=1933488",
+    "kind": "учебный источник",
+    "coverage": {
+      "R-21": "Структура записки, варианты и рекомендация."
+    }
+  },
+  {
+    "id": "CHICAGO-HARRIS-POLICY-MEMO",
+    "title": "Chicago Harris. How to Write a Policy Memo That Matters",
+    "url": "https://writingworkshop.harris.uchicago.edu/2024/01/24/how-to-write-a-policy-memo-that-matters/",
+    "kind": "учебный источник",
+    "coverage": {
+      "R-21": "Адресат, доказательства, ограничения и ответственность."
+    }
   }
 ]
