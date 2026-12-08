@@ -4738,5 +4738,32 @@
     "coverage": {
       "H-36": "Августовский путч и декабрьские решения о новом порядке."
     }
+  },
+  {
+    "id": "UK-CHINA-HISTORICAL-PROFILE",
+    "title": "UK Home Office. China, historical chronology",
+    "kind": "статистический или исследовательский источник",
+    "url": "https://www.justice.gov/file/265741/dl?inline=#page=164",
+    "coverage": {
+      "H-37": "Провозглашение КНР и основные рубежи эпохи Мао."
+    }
+  },
+  {
+    "id": "WB-CHINA-REFORMS",
+    "title": "World Bank. Reflections on forty years of China’s reforms",
+    "kind": "статистический или исследовательский источник",
+    "url": "https://blogs.worldbank.org/en/eastasiapacific/reflections-on-forty-years-of-china-reforms",
+    "coverage": {
+      "H-37": "Семейный подряд, экспериментирование и особые экономические зоны."
+    }
+  },
+  {
+    "id": "WB-CHINA-HISTORIC-GDP",
+    "title": "World Bank. China — Main Economic Indicators",
+    "kind": "статистический или исследовательский источник",
+    "url": "https://documents1.worldbank.org/curated/en/558311468766241711/pdf/multi0page.pdf#page=44",
+    "coverage": {
+      "H-37": "Исторические оценки годового роста ВВП КНР для графика."
+    }
   }
 ]
