@@ -105,7 +105,21 @@ for id, text in chapters.items():
         "window.LESSONS ||= {};\nwindow.LESSONS[" + json.dumps(id) + "] = " + json.dumps(text, ensure_ascii=False) + ";\n",
         encoding="utf-8",
     )
-data = {"charts": charts, "terms": terms, "timeline": timeline, "assessment": assessment, "areas": areas, "chapters": lesson_index, "records": list(records.values()), "weeks": weeks, "cards": cards, "sources": sources}
+payload_dir = root / "site/data"
+payload_dir.mkdir(exist_ok=True)
+def write_payload(kind, value):
+    body = json.dumps(value, ensure_ascii=False)
+    revision = hashlib.sha256(body.encode("utf-8")).hexdigest()[:12]
+    name = f"{kind}.{revision}.js"
+    (payload_dir / name).write_text(
+        f'window.ENCYCLOPEDIA_DATA ||= {{}};\nwindow.ENCYCLOPEDIA_DATA[{json.dumps(kind)}] = {body};\n',
+        encoding="utf-8",
+    )
+    return f"data/{name}"
+
+payloads = {"review": write_payload("review", cards), "sources": write_payload("sources", sources)}
+source_index = [{k: s[k] for k in ("id", "title", "kind", "url")} for s in sources]
+data = {"payloads": payloads, "reviewChapters": sorted({c["chapter"] for c in cards}), "charts": charts, "terms": terms, "timeline": timeline, "assessment": assessment, "areas": areas, "chapters": lesson_index, "records": list(records.values()), "weeks": weeks, "sources": source_index}
 (root/"site/catalogue.js").write_text("window.CATALOGUE = " + json.dumps(data, ensure_ascii=False) + ";\n", encoding="utf-8")
 print(f"{len(records)} topics, {len(areas)} areas, {len(weeks)} weeks, {len(chapters)} drafts")
 for issue in issues:

@@ -23,10 +23,12 @@ const env={window:{addEventListener:(name,fn)=>handlers[name]=fn},document:{getE
 vm.createContext(env);
 const zlib=require('node:zlib');
 const catalogue=fs.readFileSync('site/catalogue.js','utf8');
-assert(zlib.gzipSync(catalogue).length<250000);
+assert(zlib.gzipSync(catalogue).length<130000);
 vm.runInContext(catalogue,env);
 assert(Object.values(env.window.CATALOGUE.chapters).every(path=>/^lessons\/[A-Z]-\d+\.[0-9a-f]{12}\.js$/.test(path)));
-for(const name of Object.values(env.window.CATALOGUE.chapters))vm.runInContext(fs.readFileSync('site/'+name,'utf8'),env);
+assert.equal(env.window.CATALOGUE.cards,undefined);
+assert(env.window.CATALOGUE.sources.every(s=>!('coverage' in s)));
+for(const name of [...Object.values(env.window.CATALOGUE.chapters),...Object.values(env.window.CATALOGUE.payloads)])vm.runInContext(fs.readFileSync('site/'+name,'utf8'),env);
 vm.runInContext(fs.readFileSync('site/app.js','utf8'),env);
 const links=e=>typeof e==='string'?[]:[...(e.href?[e.href]:[]),...e.children.flatMap(links)];
 assert.equal(get('weeks').children.length,12);
