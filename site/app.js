@@ -146,6 +146,7 @@ function paintSearch(){
  if(!filters.область&&!filters.статус&&words.length){
   groups.push(['Области',Object.entries(d.areas).map(([code,name])=>({name,tag:code,url:'#area-'+code,score:searchRank(code+' '+name,words)}))]);
   groups.push(['Термины',d.terms.map(t=>({name:t.title,tag:t.en+' · '+t.area,url:'#term-'+t.id,score:searchRank(t.id+' '+t.title+' '+t.en,words)}))]);
+  groups.push(['Мыслители',d.people.map(p=>({name:p.name,tag:p.area,url:'#person-'+p.id,score:searchRank(p.name+' '+p.area,words)}))]);
   groups.push(['Библиотека',d.books.map(b=>({name:b.title,tag:b.author||b.blocks[0],url:'#book-'+b.id,score:searchRank(b.title+' '+b.author,words)}))]);
   groups.push(['Источники',d.sources.map(s=>({name:s.title,tag:s.kind,url:'#source-'+s.id,score:searchRank(s.title,words)}))]);
  }
@@ -205,7 +206,7 @@ function linkedText(text){
  for(const part of text.split(/([A-Z]-\d+)/))p.append(byId.has(part)?topicLink(part):document.createTextNode(part));
  return p;
 }
-function mode(name){closeSiteMenu();if(currentMode==='chapter'&&name!=='chapter')savePosition();currentMode=name;$('home-hero').hidden=name!=='catalogue';for(const id of ['catalogue','route','practice','sources','chapter','area-detail','graph','progress','atlas','timeline','glossary','library','debates']) $(id).hidden=id!==name; document.querySelectorAll('[data-mode]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.mode===name)));$('mobile-areas').setAttribute('aria-pressed',String(name==='area-detail'));}
+function mode(name){closeSiteMenu();if(currentMode==='chapter'&&name!=='chapter')savePosition();currentMode=name;$('home-hero').hidden=name!=='catalogue';for(const id of ['catalogue','route','practice','sources','chapter','area-detail','graph','progress','atlas','timeline','glossary','library','debates','people']) $(id).hidden=id!==name; document.querySelectorAll('[data-mode]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.mode===name)));$('mobile-areas').setAttribute('aria-pressed',String(name==='area-detail'));}
 const readerKey='eg-reader-v1';
 let reader={};
 try{reader=JSON.parse(localStorage.getItem(readerKey)||'{}')||{};}catch{}
@@ -895,7 +896,44 @@ function renderHistorical(){
 historicalDetails.ontoggle=()=>{if(historicalDetails.open)renderHistorical();};
 historicalInput.addEventListener('input',renderHistorical);
 $('historical-compare').onchange=renderHistorical;
+const peopleById=new Map(d.people.map(p=>[p.id,p]));
+const peopleLink=p=>{const a=el('a',p.name);a.href='#person-'+p.id;return a;};
+let selectedPerson='';
+function renderPeople(id){
+ const host=$('people-list'), p=peopleById.get(id);
+ selectedPerson=p?.id||'';
+ host.replaceChildren();
+ if(!p){
+  const grid=el('div','');grid.className='people-grid';
+  for(const person of d.people){
+   const card=el('article',''), heading=el('h2','');heading.append(peopleLink(person));
+   card.append(el('small',person.area),heading,el('p',person.idea));grid.append(card);
+  }
+  host.append(grid);return;
+ }
+ const back=el('a','← Все мыслители');back.href='#people';
+ const card=el('article',''), heading=el('h2',p.name);heading.tabIndex=-1;
+ card.className='person-card';card.append(el('small',p.area),heading,el('p',p.idea),el('h3','Важное различие'),el('p',p.distinction));
+ const chapters=el('ul',''), refs=el('ul','');
+ for(const id of p.chapters){const item=el('li','');item.append(topicLink(id,id+' · '+byId.get(id).title));chapters.append(item);}
+ for(const key of p.sources){
+  const li=el('li',''), ref=sourceById.get(key), a=el('a',ref.title);
+  a.href='#source-'+ref.id;li.append(a);refs.append(li);
+ }
+ card.append(el('h3','В каких главах читать'),chapters,el('h3','Источники'),refs);
+ const books=d.books.filter(b=>b.author===p.name);
+ if(books.length){
+  const list=el('ul','');
+  for(const b of books){const li=el('li',''), a=el('a',b.title);a.href='#book-'+b.id;li.append(a);list.append(li);}
+  card.append(el('h3','Тексты в библиотеке'),list);
+ }
+ if(p.debate){const debate=el('a','Сравнить с другими подходами →');debate.href='#debate-'+p.debate;card.append(debate);}
+ host.append(back,card);heading.focus();
+}
 function chapter(){
+ const personMatch=location.hash.match(/^#person-([a-z-]+)$/);
+ if(personMatch&&peopleById.has(personMatch[1])){mode('people');renderPeople(personMatch[1]);return;}
+ if(location.hash==='#people'){mode('people');renderPeople();$('people-title').focus();return;}
  const historyMap=location.hash.match(/^#historical-(1914|1924|1950|1993)$/);
  if(historyMap){
   mode('atlas');renderAtlas();
@@ -954,6 +992,12 @@ function chapter(){
   if(neighbor){context.append(el('small',label),topicLink(neighbor.id));link.href='#'+neighbor.id;link.setAttribute('aria-label',label+' · '+neighbor.title);}
  }
  context.append(graphLink);
+ const people=d.people.filter(p=>p.chapters.includes(r.id));
+ if(people.length){
+  const panel=el('details',''), list=el('ul','');panel.className='chapter-people';
+  for(const person of people){const li=el('li','');li.append(peopleLink(person));list.append(li);}
+  panel.append(el('summary','Мыслители · '+people.length),list);context.append(panel);
+ }
  if(debateByChapter.has(r.id)){
   const debateLink=el('a','Сравнить объяснения →');debateLink.href='#debate-'+debateByChapter.get(r.id);context.append(debateLink);
  }
@@ -1293,9 +1337,10 @@ function renderProgress(){
  }
  if(!applied.size&&!answerRows.length)journal.append(el('p','Здесь появятся ответы к упражнениям и заметки, отмеченные как практические работы.'));
 }
-document.querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>{history.replaceState(null,'',homePath());mode(b.dataset.mode);if(b.dataset.mode==='catalogue'){$('hero-heading').focus({preventScroll:true});$('home-hero').scrollIntoView();}if(b.dataset.mode==='route'){lastWeek=0;updateRoute();$('route-title').focus();}if(b.dataset.mode==='practice'){renderPractice();$('practice-title').focus();}if(b.dataset.mode==='sources'){renderSources();$('sources-title').focus();}if(b.dataset.mode==='graph'){renderGraph();$('graph-title').focus();}if(b.dataset.mode==='progress'){renderProgress();$('progress-title').focus();}if(b.dataset.mode==='atlas'){renderAtlas();$('atlas-title').focus();}if(b.dataset.mode==='timeline'){renderTimeline();$('timeline-title').focus();}if(b.dataset.mode==='glossary'){renderGlossary();$('glossary-title').focus();}if(b.dataset.mode==='library'){renderLibrary();$('library-title').focus();}if(b.dataset.mode==='debates'){renderDebate();$('debates-title').focus();}});
+document.querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>{history.replaceState(null,'',homePath());mode(b.dataset.mode);if(b.dataset.mode==='catalogue'){$('hero-heading').focus({preventScroll:true});$('home-hero').scrollIntoView();}if(b.dataset.mode==='route'){lastWeek=0;updateRoute();$('route-title').focus();}if(b.dataset.mode==='practice'){renderPractice();$('practice-title').focus();}if(b.dataset.mode==='sources'){renderSources();$('sources-title').focus();}if(b.dataset.mode==='graph'){renderGraph();$('graph-title').focus();}if(b.dataset.mode==='progress'){renderProgress();$('progress-title').focus();}if(b.dataset.mode==='atlas'){renderAtlas();$('atlas-title').focus();}if(b.dataset.mode==='timeline'){renderTimeline();$('timeline-title').focus();}if(b.dataset.mode==='glossary'){renderGlossary();$('glossary-title').focus();}if(b.dataset.mode==='library'){renderLibrary();$('library-title').focus();}if(b.dataset.mode==='debates'){renderDebate();$('debates-title').focus();}if(b.dataset.mode==='people'){renderPeople();$('people-title').focus();}});
 $('back').onclick=()=>{
  if(returnMode==='area-detail'&&lastArea){location.hash='#area-'+lastArea;renderArea(lastArea);return;}
+ if(returnMode==='people'){location.hash=selectedPerson?'#person-'+selectedPerson:'#people';chapter();return;}
  if(returnMode==='debates'){location.hash='#debate-'+currentDebate;chapter();return;}
  if(returnMode==='library'){location.hash=currentBook?'#book-'+currentBook:'#library';chapter();return;}
  if(returnMode==='glossary'){location.hash='#glossary';chapter();return;}

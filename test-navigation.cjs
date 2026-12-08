@@ -366,3 +366,13 @@ env.incoming.data.read['bad-id']=true;
 assert.throws(()=>vm.runInContext('restoreStudyBackup(incoming)',env));
 assert.equal(JSON.stringify([...saved]),stored);
 console.log('Backups: export schema, import merge, conflict preservation and invalid-file rejection passed');
+
+location.hash='#person-locke';handlers.hashchange();
+assert.equal(get('people').hidden,false);
+assert(links(get('people-list')).includes('#source-SEP-LOCKE-POLITICS'));
+assert(links(get('people-list')).includes('#debate-legitimacy'));
+location.hash='#F-15';handlers.hashchange();
+assert(links(get('chapter-context')).includes('#person-locke'));
+get('back').onclick();
+assert.equal(location.hash,'#person-locke');
+console.log('People: linked biographies, source and debate links, reverse chapter navigation passed');

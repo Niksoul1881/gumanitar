@@ -308,3 +308,16 @@ button[aria-pressed=true],button:hover{color:var(--paper)}
 .progress-backup summary{min-height:44px;align-content:center;font-weight:650}
 .progress-backup p{max-width:65ch;color:var(--muted)}
 .backup-actions{display:flex;flex-wrap:wrap;gap:.45rem}
+
+#people{max-width:920px;margin-inline:auto}
+#people-list{margin-top:1rem}
+.people-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.8rem;margin:1rem 0}
+.people-grid article,.person-card{padding:1rem;border:1px solid var(--line);border-radius:16px;background:var(--surface);overflow-wrap:anywhere}
+.person-card{margin:1rem 0}
+.people-grid h2,.person-card h2{font-size:clamp(1.3rem,3vw,1.8rem);line-height:1.15;margin:.25rem 0}
+.people-grid small,.person-card small{color:var(--muted)}
+#people-list a,.chapter-people a{display:inline-flex;align-items:center;min-height:44px}
+.chapter-people{padding:0 .45rem;border:1px solid var(--line);border-radius:8px}
+.chapter-people summary{min-height:44px;align-content:center}
+.chapter-people ul{margin:.2rem 0;padding-inline-start:1rem}
+@media(max-width:600px){.people-grid{grid-template-columns:minmax(0,1fr)}}
