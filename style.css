@@ -465,3 +465,6 @@ button[aria-pressed=true],button:hover{color:var(--paper)}
 #reader-outline-sheet-stops button{min-height:44px;text-align:left;overflow-wrap:anywhere}
 #reader-outline-sheet-stops [aria-current=location]{border-color:var(--accent);background:var(--wash);color:var(--ink);font-weight:750}
 @media(prefers-reduced-motion:no-preference){#reader-outline-sheet[open]{animation:outline-rise .2s ease-out}@keyframes outline-rise{from{transform:translateY(12px);opacity:.7}to{transform:none;opacity:1}}}
+
+.figure-evidence{display:flex;flex-wrap:wrap;column-gap:.6rem;font:.8rem/1.5 Inter,system-ui,sans-serif;color:var(--muted)}
+.figure-evidence a{display:inline-flex;align-items:center;min-height:44px}
