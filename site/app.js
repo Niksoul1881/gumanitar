@@ -494,6 +494,34 @@ function mountChart(group,id,title,chart){
  }
  wrap.append(table);details.append(wrap);group.append(details);
 }
+function renderConstellation(){
+ const names=Object.keys(d.areas), index=new Map(names.map((id,i)=>[id,i]));
+ const center=205;
+ const nodes=names.map((id,i)=>{
+  const angle=(i/names.length)*Math.PI*2-Math.PI/2;
+  return {id,x:center+146*Math.cos(angle),y:center+146*Math.sin(angle)};
+ });
+ const svg=svgNode('svg',{viewBox:'0 0 410 410',class:'hero-constellation'});
+ for(const r of [62,108,146,178]){
+  svg.append(svgNode('circle',{cx:center,cy:center,r,class:'constellation-orbit'}));
+ }
+ const weights=new Map();
+ for(const r of d.records)for(const dep of r.needs){
+  const area=byId.get(dep).area;
+  if(area===r.area)continue;
+  const key=[r.area,area].sort().join('');
+  weights.set(key,(weights.get(key)||0)+1);
+ }
+ for(const [key,n] of [...weights].sort((a,b)=>a[1]-b[1])){
+  const [a,b]=[...key].map(id=>nodes[index.get(id)]);
+  svg.append(svgNode('line',{x1:a.x,y1:a.y,x2:b.x,y2:b.y,class:'constellation-line','stroke-width':Math.min(3,.45+n*.24)}));
+ }
+ for(const {id,x,y} of nodes){
+  svg.append(svgNode('circle',{cx:x,cy:y,r:12,fill:accent[id],class:'constellation-node'}));
+  svg.append(svgNode('text',{x,y:y+3.5,'text-anchor':'middle'},id));
+ }
+ $('hero-constellation').append(svg);
+}
 const drawGraph=(row,left,right)=>{
  const svg=svgNode('svg',{viewBox:'0 0 640 290',class:'graph-svg','aria-hidden':'true'});
  const points=(ids,x)=>ids.slice(0,8).map((id,i,arr)=>({id,x,y:145+(i-(arr.length-1)/2)*33}));
@@ -950,4 +978,4 @@ $('back').onclick=()=>{
  history.replaceState(null,'',location.pathname);mode(returnMode);
 };
 $('read').onclick=()=>{read[active]=true;try{localStorage.setItem('eg-read',JSON.stringify(read));}catch{} render();updateRoute();$('read').textContent='Прочитано ✓';};
-$('search').addEventListener('input',render);window.addEventListener('hashchange',chapter);render();chapter();
+$('search').addEventListener('input',render);window.addEventListener('hashchange',chapter);renderConstellation();render();chapter();

@@ -223,3 +223,18 @@ button,input,.primary{min-height:44px;border-radius:12px}kbd{font-size:.72rem;co
 .data-series.series-1{stroke:var(--ink);stroke-dasharray:7 4}.data-dot.series-1{fill:var(--ink)}
 .data-links{display:flex;align-items:center;gap:.45rem 1rem;flex-wrap:wrap}
 .data-links a{display:inline-flex;align-items:center;min-height:44px}
+
+@font-face{font-family:Inter;src:url('fonts/inter-ru-en.woff2') format('woff2');font-style:normal;font-weight:400 800;font-display:swap}
+@font-face{font-family:Literata;src:url('fonts/literata-ru-en.woff2') format('woff2');font-style:normal;font-weight:400 750;font-display:swap}
+body,.hero h1,.area-cover h2,.route-cover h2,.graph-cover h2,.practice-cover h2{font-family:Inter,system-ui,sans-serif}
+h2,h3,.hero h1 em,.reader-layout #reading{font-family:Literata,Georgia,serif}
+.hero h1 em{font-style:normal;font-weight:550;letter-spacing:-.07em}
+.hero-constellation{width:100%;height:auto;grid-area:1/1}
+.constellation-orbit{fill:none;stroke:var(--line);stroke-width:1}
+.constellation-line{stroke:var(--muted);opacity:.37}
+.constellation-node{stroke:var(--paper);stroke-width:1.75}
+.hero-constellation text{fill:white;stroke:#201a15;paint-order:stroke;stroke-width:2;font:750 11px Inter,system-ui,sans-serif}
+.hero-atlas small{bottom:4%;padding:0 .4rem;background:var(--paper)}
+.reader-layout #reading>p:first-child:first-letter{font-size:2.55em;font-weight:650;float:left;line-height:.98;margin:.04em .11em 0 0;color:var(--accent)}
+@media(prefers-reduced-motion:no-preference){.hero-constellation{transition:transform .35s cubic-bezier(.2,.8,.2,1)}.hero-atlas:hover .hero-constellation{transform:scale(1.02)}}
+#area-map .area-tile{min-width:0;overflow-wrap:anywhere;hyphens:auto}

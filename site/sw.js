@@ -5,7 +5,7 @@ const PREFIX='eg-offline-';
 const CACHE=PREFIX+self.EG_OFFLINE_REV;
 const scope=new URL(self.registration.scope);
 const url=path=>new URL(path,scope).href;
-const shell=['index.html','app.js','style.css','catalogue.js','manifest.webmanifest','icons/atlas.svg','assets/atlas-land.svg'];
+const shell=['index.html','app.js','style.css','catalogue.js','manifest.webmanifest','icons/atlas.svg','assets/atlas-land.svg','fonts/inter-ru-en.woff2','fonts/literata-ru-en.woff2'];
 const shellUrls=new Set(shell.map(url));
 const lessonCache='eg-lesson-chunks-v1';
 const isLesson=address=>{
