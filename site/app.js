@@ -1867,7 +1867,7 @@ function chapter(initial=false){
  if(location.hash==='#progress'){mode('progress');renderProgress();$('progress-title').focus();return;}
  const reviewChapter=location.hash.match(/^#practice-([A-Z]-\d+)$/)?.[1];
  if(location.hash==='#practice'||reviewChapter&&cardChapters.has(reviewChapter)){
-  reviewSelect.value=reviewChapter||'';mode('practice');renderPractice();$('practice-title').focus();return;
+  prepareReviewSelect();reviewSelect.value=reviewChapter||'';mode('practice');renderPractice();$('practice-title').focus();return;
  }
  const areaGraph=location.hash.match(/^#graph-area-([A-Z])$/)?.[1];
  if(areaGraph&&Object.hasOwn(d.areas,areaGraph)){
@@ -2154,8 +2154,11 @@ $('review-export').onclick=e=>{
  const url=URL.createObjectURL(new Blob([output],{type:'text/tab-separated-values;charset=utf-8'}));
  const link=el('a','');link.href=url;link.download='review.tsv';link.click();setTimeout(()=>URL.revokeObjectURL(url),1000);
 };
-for(const [id,title] of [['','Все главы'],...d.records.filter(r=>cardChapters.has(r.id)).map(r=>[r.id,r.id+' · '+r.title])]){
- const o=el('option',title);o.value=id;reviewSelect.append(o);
+function prepareReviewSelect(){
+ if(reviewSelect.children.length)return;
+ for(const [id,title] of [['','Все главы'],...d.records.filter(r=>cardChapters.has(r.id)).map(r=>[r.id,r.id+' · '+r.title])]){
+  const o=el('option',title);o.value=id;reviewSelect.append(o);
+ }
 }
 reviewSelect.onchange=()=>{history.replaceState(null,'',homePath()+(reviewSelect.value?'#practice-'+reviewSelect.value:'#practice'));renderPractice();};
 let lastReviewChapter='', showAnswer=null, marks=[], activeAnswer=null;
@@ -2197,6 +2200,7 @@ function reviewSwipe(face,answer,controls){
  });
 }
 function renderPractice(advance=false){
+ prepareReviewSelect();
  lastReviewChapter=reviewSelect.value;
  $('review-scope-note').hidden=!lastReviewChapter;
  $('review-back-to-chapter').href=lastReviewChapter?'#'+lastReviewChapter:'#practice';

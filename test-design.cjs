@@ -135,6 +135,7 @@ async function main(){
   await send('Emulation.setDeviceMetricsOverride',{width:1440,height:900,deviceScaleFactor:1,mobile:false});
   await send('Page.navigate',{url:origin+'/read/E-01.html?quiz-input=1'});
   await until('document.querySelectorAll(".chapter-quiz .quiz-drag-bank").length===2');
+  assert.equal(await evaluate('document.querySelector("#review-chapter").options.length'),0);
   const chapterRequests=await evaluate('performance.getEntriesByType("resource").filter(e=>e.name.includes("/lessons/E-01.")).map(e=>e.initiatorType)');
   assert.deepEqual(chapterRequests,['link'],'The lesson must reuse its preload without a second request');
   const quizCheck=`(()=>{
@@ -179,6 +180,9 @@ async function main(){
   assert.equal(await evaluate('document.querySelector(".chapter-quiz select").selectedIndex'),1);
 
   await send('Emulation.setTouchEmulationEnabled',{enabled:false});
+  await send('Page.navigate',{url:origin+'/?review-select=1#practice-E-01'});
+  await until('document.querySelector("#review-chapter").value==="E-01" && !!document.querySelector(".review-flashcard")');
+  assert(await evaluate('document.querySelector("#review-chapter").options.length===window.CATALOGUE.reviewChapters.length+1'));
   console.log('Reader quizzes: both drag exercises score correctly, native selects remain available on touch');
   await send('Page.navigate',{url:origin+'/read/A-01.html?figure-credit=1'});
   await until('!!document.querySelector(".figure-credit-pending")');
