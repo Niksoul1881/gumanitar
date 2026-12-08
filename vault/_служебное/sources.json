@@ -1260,7 +1260,8 @@
     "url": "https://www.cambridge.org/core/journals/american-political-science-review/article/abs/comparative-politics-and-the-comparative-method/A326138E114805EF7E1B72F60EBD4295",
     "kind": "исследование",
     "coverage": {
-      "P-21": "Логика сравнительного метода и выбор сопоставимых случаев."
+      "P-21": "Логика сравнительного метода и выбор сопоставимых случаев.",
+      "M-07": "Сравнимость случаев и проблема множества объяснений при малом числе наблюдений."
     }
   },
   {
@@ -3436,6 +3437,15 @@
     "url": "https://eml.berkeley.edu/~card/papers/njmin-aer.pdf",
     "coverage": {
       "M-06": "Сравнение ресторанов Нью-Джерси и восточной Пенсильвании до и после изменения минимальной оплаты."
+    }
+  },
+  {
+    "id": "SEAWRIGHT-GERRING-CASE",
+    "title": "Seawright и Gerring. Case Selection Techniques in Case Study Research",
+    "kind": "научная статья",
+    "url": "https://journals.sagepub.com/doi/pdf/10.1177/1065912907313077",
+    "coverage": {
+      "M-07": "Отбор наиболее сходных и наиболее различных случаев и его связь с исследовательской задачей."
     }
   }
 ]
