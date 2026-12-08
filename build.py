@@ -72,6 +72,7 @@ chapters = {}
 chapter_quizzes = {}
 cards = []
 asset_sizes = {}
+figure_chapters = {}
 assets = root / "site/assets"
 assets.mkdir(exist_ok=True)
 for path in (vault / "01_Области").rglob("*.md"):
@@ -107,6 +108,7 @@ for path in (vault / "01_Области").rglob("*.md"):
                 question, answer = line[2:].split(" :: ", 1)
                 cards.append({"chapter": path.stem, "question": question, "answer": answer})
     for name in re.findall(r"!\[[^\]]+\]\(([A-Z]-\d+(?:\.svg|-[a-z0-9]+\.png))\)", text):
+        figure_chapters.setdefault(name, set()).add(path.stem)
         raw_image = (path.parent / name).read_bytes()
         (assets / name).write_bytes(raw_image)
         if name.endswith(".png"):
@@ -174,6 +176,22 @@ for id, chart in charts.items():
     for src in chart["sources"]:
         assert id in source_by_id[src]["coverage"]
     chart["raw"] = raw
+
+figure_credits = json.loads((vault / "_служебное/figure-credits.json").read_text(encoding="utf-8"))
+for name, credit in figure_credits.items():
+    if (name not in figure_chapters or credit["kind"] not in {"scheme", "capture"}
+            or not credit["credit"] or not credit["url"].startswith("https://")
+            or credit["kind"] == "scheme" and not credit.get("license")):
+        raise ValueError(f"Unverified or unused figure credit: {name}")
+with (root / "figure-inventory.csv").open("w", encoding="utf-8", newline="") as stream:
+    writer = csv.writer(stream, lineterminator="\n")
+    writer.writerow(["asset", "chapters", "provenance", "credit", "source", "license"])
+    for name in sorted(figure_chapters):
+        credit = figure_credits.get(name, {})
+        chart = charts.get(name.removesuffix(".svg"), {}) if name.endswith(".svg") else {}
+        kind = credit.get("kind") or ("data-chart" if chart else "needs-review")
+        source = credit.get("url") or " ".join(chart.get("sources", []))
+        writer.writerow([name, " ".join(sorted(figure_chapters[name])), kind, credit.get("credit", ""), source, credit.get("license", "")])
 lesson_dir = root / "site/lessons"
 lesson_dir.mkdir(exist_ok=True)
 lesson_index = {}
@@ -268,7 +286,7 @@ for code, guide in area_guides.items():
     steps = dict.fromkeys(r["step"] for r in records.values() if r["area"] == code)
     assert len(guide["checks"]) == len(steps), (code, len(steps))
     guide["checks"] = dict(zip(steps, guide["checks"]))
-data = {"areaGuides": area_guides, "reviewCounts": Counter(c["chapter"] for c in cards), "reviewHashes": review_hashes, "dailyCards": daily_cards, "fullText": search_entry, "people": people, "debates": debates, "books": list(books.values()), "payloads": payloads, "reviewChapters": sorted({c["chapter"] for c in cards}), "assetSizes": asset_sizes, "charts": charts, "terms": term_index, "timeline": timeline, "assessment": assessment, "areas": areas, "chapters": lesson_index, "records": list(records.values()), "weeks": weeks, "sourceIds": source_ids}
+data = {"areaGuides": area_guides, "reviewCounts": Counter(c["chapter"] for c in cards), "reviewHashes": review_hashes, "dailyCards": daily_cards, "fullText": search_entry, "people": people, "debates": debates, "books": list(books.values()), "payloads": payloads, "reviewChapters": sorted({c["chapter"] for c in cards}), "assetSizes": asset_sizes, "figureCredits": figure_credits, "charts": charts, "terms": term_index, "timeline": timeline, "assessment": assessment, "areas": areas, "chapters": lesson_index, "records": list(records.values()), "weeks": weeks, "sourceIds": source_ids}
 (root/"site/catalogue.js").write_text("window.CATALOGUE = " + json.dumps(data, ensure_ascii=False) + ";\n", encoding="utf-8")
 public_base = "https://niksoul1881.github.io/gumanitar/"
 site_dir = root / "site"

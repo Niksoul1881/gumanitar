@@ -1,0 +1,28 @@
+{
+  "A-02.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема по подходам Малиновского и Гирца",
+    "license": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "M-10-wb.png": {
+    "kind": "capture",
+    "credit": "World Bank DataBank · метаданные SP.POP.TOTL",
+    "url": "https://databank.worldbank.org/metadataglossary/world-development-indicators/series/SP.POP.TOTL"
+  },
+  "M-10-owid.png": {
+    "kind": "capture",
+    "credit": "Our World in Data · Population",
+    "url": "https://ourworldindata.org/grapher/population"
+  },
+  "M-10-fred.png": {
+    "kind": "capture",
+    "credit": "FRED · карточка UNRATE",
+    "url": "https://fred.stlouisfed.org/series/UNRATE"
+  },
+  "M-10-rosstat.png": {
+    "kind": "capture",
+    "credit": "Росстат · трудовые ресурсы, занятость и безработица",
+    "url": "https://rosstat.gov.ru/labour_force"
+  }
+}
