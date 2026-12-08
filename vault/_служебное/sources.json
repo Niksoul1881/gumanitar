@@ -3603,7 +3603,8 @@
       "H-06": "Береговая линия современной обзорной карты.",
       "H-08": "Современные берега на обзорной карте центров и памятника.",
       "H-10": "Современная береговая основа карты.",
-      "H-11": "Современная береговая основа карты."
+      "H-11": "Современная береговая основа карты.",
+      "H-13": "Современная береговая основа карты."
     }
   },
   {
@@ -3849,6 +3850,60 @@
     "url": "https://discovery.nationalarchives.gov.uk/manor-search",
     "coverage": {
       "H-12": "Архивный указатель документов о границах, обычаях и судах маноров."
+    }
+  },
+  {
+    "id": "RA-MONGOLS-RISE",
+    "title": "Royal Armouries. Rise of the Mongols",
+    "kind": "исторический, музейный или географический источник",
+    "url": "https://royalarmouries.org/objects-and-stories/stories/the-mongols/rise-of-the-mongols",
+    "coverage": {
+      "H-13": "Провозглашение Чингисхана в 1206 году и развитие империи."
+    }
+  },
+  {
+    "id": "UNESCO-ORKHON",
+    "title": "UNESCO. Orkhon Valley Cultural Landscape",
+    "kind": "исторический, музейный или географический источник",
+    "url": "https://whc.unesco.org/en/list/1081/",
+    "coverage": {
+      "H-13": "Каракорум и связь оседлых центров со степными обществами."
+    }
+  },
+  {
+    "id": "CAM-KARAKORUM-COSMO",
+    "title": "Modern Asian Studies. The cosmopolitanism of Karakorum",
+    "kind": "исторический, музейный или географический источник",
+    "url": "https://doi.org/10.1017/S0026749X23000343",
+    "coverage": {
+      "H-13": "Рассказ Рубрука и сопоставление его свидетельства с археологией."
+    }
+  },
+  {
+    "id": "MET-CHINGGIS-LEGACY",
+    "title": "Metropolitan Museum. The Legacy of Genghis Khan",
+    "kind": "исторический, музейный или географический источник",
+    "url": "https://www.metmuseum.org/ja/essays/the-legacy-of-genghis-khan",
+    "coverage": {
+      "H-13": "Багдад, ильханы, улус Джучи, Чагатайские владения и Юань."
+    }
+  },
+  {
+    "id": "SMITHSONIAN-YUAN",
+    "title": "Smithsonian. Yuan Dynasty",
+    "kind": "исторический, музейный или географический источник",
+    "url": "https://asia-archive.si.edu/learn/for-educators/teaching-china-with-the-smithsonian/explore-by-dynasty/yuan-dynasty/",
+    "coverage": {
+      "H-13": "Различие между провозглашением Юань в 1271 году и падением Южной Сун в 1279-м."
+    }
+  },
+  {
+    "id": "IRANICA-RELAY",
+    "title": "Encyclopaedia Iranica. Čāpār",
+    "kind": "исторический, музейный или географический источник",
+    "url": "https://www.iranicaonline.org/articles/capar-or-capar-turk/",
+    "coverage": {
+      "H-13": "Станции смены лошадей, официальные поездки и содержание инфраструктуры."
     }
   }
 ]
