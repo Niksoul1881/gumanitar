@@ -520,8 +520,10 @@ assert(get('atlas-observation').textContent.startsWith(String(env.window.CATALOG
 assert.equal(get('atlas-observation-year').getAttribute('aria-valuetext'),String(env.window.CATALOGUE.charts['D-09'].rows[0][0]));
 console.log('Atlas data overlays: original country observations, selected year and registered source');
 
-const quizzes=vm.runInContext('chapterQuizzes["E-01"]',env);
+const quizzes=env.window.LESSON_QUIZZES['E-01'];
 assert.equal(quizzes.length,3);
+assert(!env.window.LESSONS['E-01'].includes('quiz:json'));
+assert(!env.window.LESSON_QUIZZES['A-02']);
 for(const quiz of quizzes){
  for(const caption of [quiz.type,quiz.question,quiz.why,...quiz.items.flat(2)]){
   assert(/[\u0400-\u04ff]/.test(caption),caption);

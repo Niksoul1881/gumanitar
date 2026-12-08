@@ -31,7 +31,45 @@ for line in plan.splitlines():
                       "needs": re.findall(r"[A-Z]-\d+", depends), "visual": visual}
 issues = [f"{i} → {dep}" for i, row in records.items() for dep in row["needs"] if dep not in records]
 assert len(weeks) == 12 and len(areas) == 14 and len(records) == 324
+
+quiz_block = re.compile(r"(?ms)^<!-- quiz:json[ \t]*\n(.*?)^-->[ \t]*(?:\n|$)")
+quiz_types = {"Выбор", "Соответствие", "Последовательность"}
+
+def extract_quiz(text, chapter):
+    matches = list(quiz_block.finditer(text))
+    if not matches and "<!-- quiz:json" not in text:
+        return text, []
+    if len(matches) != 1 or text.count("<!-- quiz:json") != 1:
+        raise ValueError(f"{chapter}: expected one closed quiz:json block")
+    if not re.search(r"(?m)^## (?:Практика|Тренажёр)(?::|\s|$)", text[:matches[0].start()]):
+        raise ValueError(f"{chapter}: quiz requires a preceding practice section")
+    quiz = json.loads(matches[0][1])
+    def copy(value):
+        return isinstance(value, str) and bool(value.strip()) and not re.search(r"\?{3,}", value)
+    if not isinstance(quiz, list) or not 1 <= len(quiz) <= 16:
+        raise ValueError(f"{chapter}: quiz must contain 1–16 exercises")
+    for number, item in enumerate(quiz, 1):
+        err = ValueError(f"{chapter}: invalid quiz exercise {number}")
+        if (not isinstance(item, dict) or set(item) != {"type", "question", "items", "keys", "why"}
+                or not copy(item["type"]) or item["type"] not in quiz_types
+                or not copy(item["question"]) or not copy(item["why"])):
+            raise err
+        items, keys = item["items"], item["keys"]
+        if not isinstance(items, list) or not isinstance(keys, list) or len(items) != len(keys):
+            raise err
+        if not (len(items) == 1 if item["type"] == "Выбор" else 2 <= len(items) <= 12):
+            raise err
+        for line, key in zip(items, keys):
+            if (not isinstance(line, list) or len(line) != 2 or not copy(line[0])
+                    or not isinstance(line[1], list) or not 2 <= len(line[1]) <= 12
+                    or not all(copy(choice) for choice in line[1])
+                    or len(set(line[1])) != len(line[1])
+                    or type(key) is not int or not 0 <= key < len(line[1])):
+                raise err
+    return quiz_block.sub("", text), quiz
+
 chapters = {}
+chapter_quizzes = {}
 cards = []
 asset_sizes = {}
 assets = root / "site/assets"
@@ -43,6 +81,9 @@ for path in (vault / "01_Области").rglob("*.md"):
     frontmatter = ""
     if text.startswith("---\n"):
         frontmatter, text = text[4:].split("\n---\n", 1)
+    text, quiz = extract_quiz(text, path.stem)
+    if quiz:
+        chapter_quizzes[path.stem] = quiz
     def flag(name):
         match = re.search(rf"^{re.escape(name)}:\s*(true|false)\s*(?:#.*)?$", frontmatter, re.M)
         return bool(match and match[1] == "true")
@@ -137,13 +178,16 @@ lesson_dir = root / "site/lessons"
 lesson_dir.mkdir(exist_ok=True)
 lesson_index = {}
 for id, text in chapters.items():
-    revision = hashlib.sha256(text.encode("utf-8")).hexdigest()[:12]
+    quiz = chapter_quizzes.get(id)
+    representation = json.dumps(quiz, ensure_ascii=False) if quiz else ""
+    identity = text + ("\0quiz:json\0" + representation if quiz else "")
+    revision = hashlib.sha256(identity.encode("utf-8")).hexdigest()[:12]
     name = f"{id}.{revision}.js"
     lesson_index[id] = f"lessons/{name}"
-    (lesson_dir / name).write_text(
-        "window.LESSONS ||= {};\nwindow.LESSONS[" + json.dumps(id) + "] = " + json.dumps(text, ensure_ascii=False) + ";\n",
-        encoding="utf-8",
-    )
+    body = "window.LESSONS ||= {};\nwindow.LESSONS[" + json.dumps(id) + "] = " + json.dumps(text, ensure_ascii=False) + ";\n"
+    if quiz:
+        body += "window.LESSON_QUIZZES ||= {};\nwindow.LESSON_QUIZZES[" + json.dumps(id) + "] = " + representation + ";\n"
+    (lesson_dir / name).write_text(body, encoding="utf-8")
 payload_dir = root / "site/data"
 payload_dir.mkdir(exist_ok=True)
 def write_payload(kind, value):
