@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 366" role="img" aria-labelledby="t d">
+<title id="t">Три причины не доверять прямой стрелке</title><desc id="d">Праздник влияет на скидки и продажи. Прошлые продажи влияют на последующее решение о рекламе. Экспресс-доставка и жалоба влияют на попадание в общую очередь.</desc>
+<rect width="760" height="366" rx="22" fill="#f3eddf"/>
+<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#66786a"/></marker></defs>
+<g font-family="Georgia,serif" fill="#222922"><text x="34" y="46" font-size="26">Три причины не доверять прямой стрелке</text>
+<text x="34" y="111" font-size="17">Общая причина</text><text x="273" y="96" font-size="17">Праздник</text><text x="488" y="88" font-size="17">Скидка</text><text x="488" y="128" font-size="17">Продажи</text>
+<text x="34" y="193" font-size="17">Обратная стрелка</text><text x="273" y="193" font-size="17">Ранние продажи</text><text x="488" y="193" font-size="17">Назначение рекламы</text>
+<text x="34" y="277" font-size="17">Смещение отбора</text><text x="273" y="255" font-size="17">Экспресс</text><text x="273" y="299" font-size="17">Жалоба</text><text x="488" y="277" font-size="17">В очереди проверки</text>
+<g stroke="#66786a" stroke-width="2" fill="none" marker-end="url(#arrow)"><path d="M354 88L470 82"/><path d="M354 94L470 120"/><path d="M413 185H470"/><path d="M355 249L470 267"/><path d="M355 291L470 272"/></g>
+<text x="34" y="334" font-size="14">Стрелки показывают гипотезы о механизме, а не измеренный эффект.</text></g></svg>
