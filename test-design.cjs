@@ -162,6 +162,7 @@ async function main(){
   assert(await evaluate('document.querySelector("#hero-stats").textContent.includes("324")'));
   await evaluate('document.querySelector("#continue-reading").click()');
   await until('location.pathname.endsWith("/read/O-01.html") && !!document.querySelector("[data-static-reader] #reading p")');
+  assert(await evaluate('document.querySelector("[data-static-summary] p").textContent.trim().length>20'));
   await send('Network.setBlockedURLs',{urls:[]});
   console.log('First visit: one click to a first lesson with catalogue and application scripts blocked');
 
@@ -171,11 +172,15 @@ async function main(){
   await send('Network.setBlockedURLs',{urls:['*/lessons/E-01.*.js']});
   await send('Page.navigate',{url:origin+'/read/E-01.html?retry=1'});
   await until('!!document.querySelector(".reader-load-notice button")');
+  const previewSummary=await evaluate('document.querySelector("[data-static-summary] p").textContent');
+  assert(previewSummary.trim().length>20);
   assert(await evaluate('document.querySelector("#reading > p").textContent.startsWith("Представь,")'));
   await send('Network.setBlockedURLs',{urls:[]});
   await evaluate('document.querySelector(".reader-load-notice button").focus(); document.activeElement.click()');
   await until('!!document.querySelector("#reading h2") && !document.querySelector(".reader-load-notice")');
   assert(await evaluate('document.activeElement.id==="chapter-title"'));
+  assert.equal(await evaluate('document.querySelector("#reading .callout-summary p").textContent'),previewSummary);
+  assert(await evaluate('document.querySelectorAll("#reading .callout-summary").length===1 && !document.querySelector("[data-static-summary]")'));
   console.log('Reader recovery: preview retained on failed lesson request, retry renders chapter and restores focus');
 
   await send('Emulation.setDeviceMetricsOverride',{width:1440,height:900,deviceScaleFactor:1,mobile:false});

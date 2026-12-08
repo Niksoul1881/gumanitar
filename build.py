@@ -419,6 +419,30 @@ for code, title in areas.items():
                   "name": title, "description": guide, "inLanguage": "ru", "isPartOf": public_base}
     html = html.replace("</head>", json_ld(collection) + json_ld(breadcrumb([home_crumb, (title, link)])) + "</head>", 1)
     (area_dir / f"{code}.html").write_text(html, encoding="utf-8")
+
+def preview_inline(text):
+    """Render only the safe inline markup understood by the lesson preview."""
+    def part(value):
+        if value.startswith("**") and value.endswith("**"):
+            return "<strong>" + escape(value[2:-2]) + "</strong>"
+        if value.startswith("\x60") and value.endswith("\x60"):
+            return "<code>" + escape(value[1:-1]) + "</code>"
+        return escape(value)
+    text = re.sub(r"\[\[([^\]]+)\]\]", lambda m: m[1].split("|")[-1], text)
+    text = re.sub(r"\[([^\]]+)\]\(https://[^)]+\)", r"\1", text)
+    return "".join(part(value) for value in re.split(r"(\*\*[^*\n]+\*\*|\x60[^\x60\n]+\x60)", text) if value)
+
+
+def preview_summary(text):
+    match = re.search(r"(?m)^> \[!summary\] ([^\n]+)\n((?:>[^\n]*(?:\n|$))+)", text)
+    if not match:
+        return ""
+    paragraphs = [line[1:].strip() for line in match[2].splitlines() if line[1:].strip()]
+    if not paragraphs:
+        return ""
+    body = "".join("<p>" + preview_inline(line) + "</p>" for line in paragraphs)
+    return '<div class="callout callout-summary" data-static-summary><strong>' + preview_inline(match[1]) + "</strong>" + body + "</div>"
+
 for id, text in sorted(chapters.items()):
     title = records[id]["title"]
     opening = next((line for line in text.splitlines() if line.strip() and not line.startswith(("#",">","!","|","-","["))), "")
@@ -463,7 +487,7 @@ for id, text in sorted(chapters.items()):
     html = html.replace('id="back">← К каталогу</button>', 'id="back">← Назад</button>', 1)
     if len(re.findall(r"^## ", text, re.M)) >= 2:
         html = html.replace('aria-controls="reader-outline-sheet" aria-expanded="false" hidden>', 'aria-controls="reader-outline-sheet" aria-expanded="false" disabled>', 1)
-    html = html.replace('<div id="reading">', f'<div id="reading"><p>{escape(excerpt)}</p><noscript><p>Для чтения полной главы включи JavaScript.</p></noscript>', 1)
+    html = html.replace('<div id="reading">', f'<div id="reading"><p>{preview_inline(excerpt)}</p>{preview_summary(text)}<noscript><p>Для чтения полной главы включи JavaScript.</p></noscript>', 1)
     entry_script = '<script defer src="../catalogue.js">'
     preload = f'<link rel="preload" href="../{lesson_index[id]}" as="script" fetchpriority="low">'
     if entry_script not in html:
