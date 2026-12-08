@@ -538,6 +538,17 @@ button[aria-pressed=true],button:hover{color:var(--paper)}
 #timeline-ribbon button[aria-current=date]{background:var(--ink);color:var(--paper);font-weight:750}
 #timeline-events h2{scroll-margin-top:calc(var(--timeline-offset,6rem) + 1rem)}
 .timeline-map-link{font-size:.88rem}
+.timeline-preview{display:none}
+@media(min-width:1000px){
+ #timeline:has(.timeline-layout){max-width:1120px}
+ .timeline-layout{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);align-items:start;gap:1.15rem}
+ .timeline-preview{display:block;position:sticky;top:calc(var(--timeline-offset,6rem) + 1rem);margin-block:1rem;padding:1rem;border:1px solid var(--line);border-radius:16px;background:var(--surface);min-width:0}
+ .timeline-preview h2{margin:0 0 .65rem;font-size:1.25rem}
+ .timeline-preview figure{margin:0}
+ .timeline-preview img{display:block;width:100%;height:auto;border-radius:8px}
+ .timeline-preview :is(figcaption,p){font-size:.86rem;color:var(--muted)}
+ .timeline-preview a{display:flex;align-items:center;min-height:44px}
+}
 @media(min-width:700px){.timeline-date{position:sticky;top:6rem}}
 
 .inline-debate{margin:1.3rem 0;padding:.75rem 1rem;border:1px solid var(--line);border-left:4px solid var(--subject,var(--accent));border-radius:16px;background:var(--surface);font:1rem/1.5 Inter,system-ui,sans-serif}
