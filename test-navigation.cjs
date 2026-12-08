@@ -583,3 +583,14 @@ assert(links(get('timeline-events')).includes('#historical-1993'));
 location.hash='#historical-1993';handlers.hashchange();
 assert(links(get('historical-links')).includes('#timeline-event-H-36-1991'));
 console.log('Timeline: date ribbon, exact event links and two-way historical map navigation');
+
+for(const item of env.window.CATALOGUE.debates){
+ location.hash='#'+item.chapter;handlers.hashchange();
+ const inline=get('reading').children.find(e=>e.className==='inline-debate');
+ assert(inline,item.chapter);
+ assert(!inline.open);
+ inline.open=true;inline.ontoggle();
+ assert(inline.children[1].children.some(e=>e.className==='debate-compare'));
+ assert(links(inline).includes('#debate-'+item.id));
+}
+console.log('Reader debates: all editorial comparisons load inline on demand');
