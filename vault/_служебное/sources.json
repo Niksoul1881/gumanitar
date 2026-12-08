@@ -4675,5 +4675,32 @@
     "coverage": {
       "H-34": "Распад СССР как один из рубежей конца холодной войны и спор о его причинах."
     }
+  },
+  {
+    "id": "ELLMAN-SOVIET-INDUSTRY",
+    "title": "Michael Ellman. Russia as a great power, Part II, table 2",
+    "kind": "библиотечный или исследовательский источник",
+    "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/2BE4B2C257D034D55DE23522E4B29B0D/S1744137422000388a.pdf/russia-as-a-great-power-from-1815-to-the-present-day-part-ii.pdf#page=8",
+    "coverage": {
+      "H-35": "Оценки Ханина по промышленному выпуску и контекст изменения условий жизни."
+    }
+  },
+  {
+    "id": "LOC-SOVIET-ARCHIVES",
+    "title": "Library of Congress. Internal Workings of the Soviet Union",
+    "kind": "библиотечный или исследовательский источник",
+    "url": "https://www.loc.gov/exhibits/archives/intn.html",
+    "coverage": {
+      "H-35": "Документы о принудительной коллективизации и репрессиях."
+    }
+  },
+  {
+    "id": "HARRISON-HIDDEN-INFLATION",
+    "title": "Mark Harrison. Soviet Industrial Production, 1928 to 1955",
+    "kind": "библиотечный или исследовательский источник",
+    "url": "https://warwick.ac.uk/fac/soc/economics/staff/mharrison/public/jce00.pdf",
+    "coverage": {
+      "H-35": "Методы оценки промышленного роста и скрытая инфляция."
+    }
   }
 ]
