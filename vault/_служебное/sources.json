@@ -2099,5 +2099,32 @@
     "coverage": {
       "D-16": "Роль транспортной доступности, положения и природной зональности."
     }
+  },
+  {
+    "id": "USCB-MODERNIZING-BASE",
+    "title": "U.S. Census Bureau. Modernizing the Population Estimates Base",
+    "url": "https://www.census.gov/content/dam/Census/newsroom/press-kits/2024/paa/paa2024-paper-modernizing-popestimates-base.pdf#page=11",
+    "kind": "методический источник",
+    "coverage": {
+      "D-17": "Таблица 2, версии базы на одну дату."
+    }
+  },
+  {
+    "id": "USCB-PEP-GUIDANCE",
+    "title": "U.S. Census Bureau. Guidance for Data Users",
+    "url": "https://www.census.gov/programs-surveys/popest/guidance.html",
+    "kind": "методический источник",
+    "coverage": {
+      "D-17": "Оценки, версии и межпереписной пересчёт."
+    }
+  },
+  {
+    "id": "UN-WPP-2024-METHODOLOGY",
+    "title": "UN DESA. World Population Prospects 2024 Methodology",
+    "url": "https://population.un.org/wpp/assets/Files/WPP2024_Methodology.pdf",
+    "kind": "методический источник",
+    "coverage": {
+      "D-17": "Когортно-компонентный метод и граница оценок и проекций."
+    }
   }
 ]
