@@ -212,6 +212,7 @@ async function main(){
    await send('Network.emulateNetworkConditions',{offline:false,latency:150,downloadThroughput:200000,uploadThroughput:90000});
    await send('Page.navigate',{url:origin+'/?search-cold=1'});
    await until('!!document.querySelector("#topics article")');
+   assert(!await evaluate('performance.getEntriesByType("resource").some(r=>r.name.endsWith("/pagefind.js"))'));
    await activate('#mobile-search');
    const open=await evaluate('document.querySelector("#command-search").open');
    assert(open);
@@ -227,6 +228,9 @@ async function main(){
    const fullStart=await evaluate('performance.now()');
    await until('!!document.querySelector("#command-text-results a[href=\\"#E-01\\"]")');
    const full=await evaluate('performance.now()')-fullStart;
+   const requestStart=await evaluate('performance.getEntriesByType("resource").find(r=>r.name.endsWith("/pagefind.js"))?.startTime');
+   assert(Number.isFinite(requestStart)&&requestStart<fullStart, 'Full-text index should start loading when search opens');
+
    console.log('Cold search: exact topic '+Math.round(titles)+' ms; Russian text result '+Math.round(full)+' ms (includes polling)');
    await send('Network.emulateNetworkConditions',{offline:false,latency:0,downloadThroughput:-1,uploadThroughput:-1});
    await send('Emulation.setCPUThrottlingRate',{rate:1});
