@@ -5843,5 +5843,32 @@
     "coverage": {
       "H-14": "Обходной маршрут и удлинение сроков при перебоях в Красном море."
     }
+  },
+  {
+    "id": "H15-SRC-02",
+    "title": "MIT OpenCourseWare. Ordinance of Laborers",
+    "kind": "исторический, музейный или географический источник",
+    "url": "https://ocw.mit.edu/courses/21h-311-the-renaissance-1300-1600-fall-2004/be2387bbaa5b337632fc498f67d91b2f_ordinance.pdf#page=1",
+    "coverage": {
+      "H-15": "Перевод Ордонанса о работниках 1349 года."
+    }
+  },
+  {
+    "id": "H15-SRC-03",
+    "title": "Mark Bailey. The implementation of national labour legislation",
+    "kind": "исторический, музейный или географический источник",
+    "url": "https://onlinelibrary.wiley.com/doi/epdf/10.1111/ehr.13355",
+    "coverage": {
+      "H-15": "Исполнение норм найма и характер местных свидетельств."
+    }
+  },
+  {
+    "id": "H15-SRC-06",
+    "title": "Izdebski et al. Palaeoecological data",
+    "kind": "исторический, музейный или географический источник",
+    "url": "https://www.nature.com/articles/s41559-021-01652-4",
+    "coverage": {
+      "H-15": "Региональное землепользование и интерпретация пыльцевых данных."
+    }
   }
 ]
