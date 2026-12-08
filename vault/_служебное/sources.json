@@ -172,7 +172,7 @@
     "id": "OPENSTAX-MARKET-EQUILIBRIUM",
     "title": "Demand, Supply, and Equilibrium in Markets for Goods and Services",
     "kind": "учебник",
-    "url": "https://openstax.org/books/principles-macroeconomics-3e/pages/3-1-demand-supply-and-equilibrium-in-markets-for-goods-and-services",
+    "url": "https://openstax.org/books/principles-economics-3e/pages/3-1-demand-supply-and-equilibrium-in-markets-for-goods-and-services",
     "coverage": {
       "O-10": "Модель спроса, предложения, равновесия и неудовлетворённого спроса при цене ниже равновесной."
     }
@@ -492,7 +492,8 @@
     "kind": "первичный теоретический текст",
     "url": "https://doi.org/10.1111/j.1468-0335.1937.tb00002.x",
     "coverage": {
-      "E-04": "Издержки использования ценового механизма и условия выбора границ фирмы."
+      "E-04": "Издержки использования ценового механизма и условия выбора границ фирмы.",
+      "O-10": "Издержки сделок и сравнение рыночной и внутрифирменной координации."
     }
   },
   {
@@ -954,7 +955,8 @@
     "kind": "первоисточник",
     "url": "https://www.econlib.org/library/Essays/hykKnw.html",
     "coverage": {
-      "E-31": "Рассеянное знание и цены."
+      "E-31": "Рассеянное знание и цены.",
+      "O-10": "Цены как сигнал для участников с рассеянным знанием."
     }
   },
   {
@@ -5284,6 +5286,69 @@
     "url": "https://doi.org/10.4324/9781003483816-11",
     "coverage": {
       "A-02": "Плотное описание как интерпретация действия в контексте."
+    }
+  },
+  {
+    "id": "SMITH-WEALTH-MARKET-PRICE",
+    "title": "Адам Смит. Богатство народов, I.7",
+    "kind": "первоисточник",
+    "url": "https://www.gutenberg.org/files/38194/38194-h/38194-h.htm",
+    "coverage": {
+      "O-10": "Различие естественной и рыночной цены, действенный спрос."
+    }
+  },
+  {
+    "id": "MARSHALL-PRINCIPLES-V",
+    "title": "Альфред Маршалл. Принципы экономической науки, V",
+    "kind": "первоисточник",
+    "url": "https://www.marxists.org/reference/subject/economics/marshall/bk5ch01.htm",
+    "coverage": {
+      "O-10": "Равновесие, совместное действие спроса и предложения, роль периода."
+    }
+  },
+  {
+    "id": "USDA-ERS-EGG-PRICE-2025",
+    "title": "USDA ERS. Retail egg prices fall",
+    "kind": "данные",
+    "url": "https://ers.usda.gov/data-products/charts-of-note/112677",
+    "coverage": {
+      "O-10": "Потери несушек и запаздывание розничных цен относительно оптовых."
+    }
+  },
+  {
+    "id": "NYC-TLC-CONGESTION-24-10",
+    "title": "NYC TLC. Congestion Pricing Toll",
+    "kind": "официальный документ",
+    "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/industry-notices/industry_notice_24_10_english.pdf",
+    "coverage": {
+      "O-10": "Дата запуска программы взимания платы за въезд."
+    }
+  },
+  {
+    "id": "NORD-POOL-DAY-AHEAD-PRICE",
+    "title": "Nord Pool. Day-ahead price formation",
+    "kind": "документация рынка",
+    "url": "https://www.nordpoolgroup.com/en/the-power-market/Day-ahead-market/Price-formation/",
+    "coverage": {
+      "O-10": "Аукцион заявок на электричество и роль физической передачи энергии."
+    }
+  },
+  {
+    "id": "NORD-POOL-PRICE-CALCULATION",
+    "title": "Nord Pool. System and Area price",
+    "kind": "документация рынка",
+    "url": "https://www.nordpoolgroup.com/en/trading/Day-ahead-trading/Price-calculation/",
+    "coverage": {
+      "O-10": "Различие системной и зональных цен и учёт сетевых ограничений."
+    }
+  },
+  {
+    "id": "FTC-SURVEILLANCE-PRICING-2025",
+    "title": "FTC. Surveillance Pricing Study",
+    "kind": "официальный отчёт",
+    "url": "https://www.ftc.gov/news-events/news/press-releases/2025/01/ftc-surveillance-pricing-study-indicates-wide-range-personal-data-used-set-individualized-consumer",
+    "coverage": {
+      "O-10": "Промежуточные выводы о данных для персонализированных цен."
     }
   }
 ]
