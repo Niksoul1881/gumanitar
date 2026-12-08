@@ -1,10 +1,10 @@
 asset,chapters,provenance,credit,source,license
 A-01.svg,A-01,needs-review,,,
 A-02.svg,A-02,scheme,Авторская схема по подходам Малиновского и Гирца,https://creativecommons.org/licenses/by/4.0/,CC BY 4.0
-D-01.svg,D-01,needs-review,,,
-D-02.svg,D-02,needs-review,,,
-D-03.svg,D-03,needs-review,,,
-D-04.svg,D-04,needs-review,,,
+D-01.svg,D-01,illustrative,Учебная карта вымышленных районов. Числа условные.,https://github.com/Niksoul1881/gumanitar/commit/80cc562890c589aa55545ba3d8e2d264b7b40a21,
+D-02.svg,D-02,illustrative,Учебная схема вымышленного речного бассейна.,https://github.com/Niksoul1881/gumanitar/commit/6c158f47fb0d6b55232268a9ca18f4662c363e63,
+D-03.svg,D-03,illustrative,Учебная схема условных маршрутов между поселениями.,https://github.com/Niksoul1881/gumanitar/commit/8d4f5cefc1cdc870232074a67975a2cd6f2d89cf,
+D-04.svg,D-04,illustrative,Учебная карта вымышленных поселений и связей между ними.,https://github.com/Niksoul1881/gumanitar/commit/25cdfa88c090026e5695f45c3cf0cdbd0b78fa43,
 D-05.svg,D-05,needs-review,,,
 D-06.svg,D-06,data-chart,,WB-KOR-BIRTH-RATE WB-KOR-DEATH-RATE,
 D-07.svg,D-07,needs-review,,,

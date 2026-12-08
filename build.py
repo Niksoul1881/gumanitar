@@ -200,7 +200,7 @@ for id, chart in charts.items():
 
 figure_credits = json.loads((vault / "_служебное/figure-credits.json").read_text(encoding="utf-8"))
 for name, credit in figure_credits.items():
-    if (name not in figure_chapters or credit["kind"] not in {"scheme", "capture"}
+    if (name not in figure_chapters or credit["kind"] not in {"scheme", "capture", "illustrative"}
             or not credit["credit"] or not credit["url"].startswith("https://")
             or credit["kind"] == "scheme" and not credit.get("license")):
         raise ValueError(f"Unverified or unused figure credit: {name}")

@@ -684,6 +684,10 @@ function figureFor(filename, alt, number){
   const license=el('a',credit.license);license.href=credit.url;
   evidence.append(el('span',credit.credit),license);
  }
+ if(credit?.kind==='illustrative'){
+  const history=el('a','История рисунка в репозитории');history.href=credit.url;
+  evidence.append(el('span',credit.credit),history,el('small','Лицензия не указана в материалах главы.'));
+ }
  if(!credit&&!chart&&!d.diagramFigures.includes(filename)){
   const pending=el('small','Происхождение и лицензия рисунка пока не проверены.');pending.className='figure-credit-pending';evidence.append(pending);
  }

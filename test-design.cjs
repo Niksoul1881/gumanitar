@@ -185,6 +185,11 @@ async function main(){
   await send('Page.navigate',{url:origin+'/read/A-02.html?figure-credit=1'});
   await until('!!document.querySelector(".figure-evidence a[href^=\\"https://creativecommons.org/\\"]")');
   assert(await evaluate('!document.querySelector(".figure-credit-pending")'));
+  for(const id of ['D-01','D-02','D-03','D-04']){
+   await send('Page.navigate',{url:origin+'/read/'+id+'.html?figure-credit=1'});
+   await until(`!!document.querySelector('.figure-evidence a[href*="/commit/"]')`);
+   assert(await evaluate('!!document.querySelector(".figure-evidence small") && !document.querySelector(".figure-credit-pending")'));
+  }
   console.log('Figure credits: unverified status appears in reader and zoom, licensed scheme retains attribution');
 
   await send('Emulation.setDeviceMetricsOverride',{width:390,height:844,deviceScaleFactor:1,mobile:false});
