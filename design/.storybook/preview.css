@@ -1,0 +1,1 @@
+body{margin:0}.specimen{padding:clamp(1rem,4vw,2.2rem);max-width:760px;margin:auto;--subject:#16a06b}.specimen h1{font-size:clamp(1.75rem,4vw,2.65rem);letter-spacing:-.03em}.specimen #reading{max-width:none}.specimen svg,.specimen img{max-width:100%;height:auto}.specimen .component-note{color:var(--muted);font-size:.875rem}.specimen .area-progress-ring{margin-block:1rem}

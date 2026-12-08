@@ -1,0 +1,14 @@
+{
+  "name": "gumanitar-design",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "storybook dev --host 127.0.0.1 --port 6006",
+    "build": "storybook build --disable-telemetry"
+  },
+  "devDependencies": {
+    "@storybook/html-vite": "10.6.10",
+    "storybook": "10.6.10",
+    "vite": "8.4.2"
+  }
+}

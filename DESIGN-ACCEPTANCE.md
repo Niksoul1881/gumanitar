@@ -55,3 +55,7 @@ node test-offline.cjs
 ```powershell
 npx.cmd --yes lighthouse@12.8.2 'https://niksoul1881.github.io/gumanitar/area/E.html' --chrome-flags='--headless=new' --output=json --output-path=area-lighthouse.json
 ```
+
+## Дополнение к срезу
+
+Библиотека примеров добавлена в [design/](design/README.md). Локальная сборка Storybook содержит 13 компонентов на стилях сайта. Все 13 открылись в Chrome на 390 px в тёмной теме и на 1440 px в светлой. Отдельно проверены раскрытие карточки, отправка квиза и увеличение рисунка. Это проверка фикстур; формальная приёмка макетов и испытание с новыми читателями всё ещё открыты.
