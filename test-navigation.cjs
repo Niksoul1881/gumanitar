@@ -415,12 +415,14 @@ console.log('Share covers: one valid JPEG for home and every published lesson');
 
 location.hash='#A-02';handlers.hashchange();
 assert.equal(get('reader-outline-toggle').hidden,false);
-assert.equal(get('chapter-outline').attrs['data-folded'],'true');
+assert.equal(get('reader-outline-toggle').getAttribute('aria-expanded'),'false');
 get('reader-outline-toggle').onclick();
 assert.equal(get('reader-outline-toggle').attrs['aria-expanded'],'true');
-assert.equal(get('chapter-outline').attrs['data-folded'],'false');
+assert.equal(get('reader-outline-sheet').open,true);
+assert(get('reader-outline-sheet-stops').children.length>=3);
 get('reader-outline-toggle').onclick();
-assert.equal(get('chapter-outline').attrs['data-folded'],'true');
+assert.equal(get('reader-outline-toggle').getAttribute('aria-expanded'),'false');
+assert.equal(get('reader-outline-sheet').open,false);
 console.log('Reader outline: collapsed by default and accessible toggle');
 
 assert(/^pagefind\/[a-f0-9]{12}\/pagefind\.js$/.test(env.window.CATALOGUE.fullText));

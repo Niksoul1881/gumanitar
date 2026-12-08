@@ -831,15 +831,26 @@ function markOutlineStop(){
  outlineCurrent?.removeAttribute('aria-current');
  outlineCurrent=next;outlineCurrent.setAttribute('aria-current','location');
 }
+
+const outlineSheet=$('reader-outline-sheet');
 function foldReaderOutline(open=false){
  const toggle=$('reader-outline-toggle');
  toggle.setAttribute('aria-expanded',String(open));
- $('chapter-outline').setAttribute('data-folded',String(!open));
+ if(!open){if(outlineSheet.open)outlineSheet.close();return;}
+ const list=$('reader-outline-sheet-stops');
+ list.replaceChildren();
+ let current=null;
+ for(const {jump} of outlineStops){
+  const button=el('button',jump.textContent);
+  button.type='button';button.onclick=jump.onclick;
+  if(jump===outlineCurrent){button.setAttribute('aria-current','location');current=button;}
+  list.append(button);
+ }
+ if(!outlineSheet.open)outlineSheet.showModal();
+ (current||list.children[0])?.focus();
 }
-$('reader-outline-toggle').onclick=()=>{
- const open=$('reader-outline-toggle').getAttribute('aria-expanded')==='true';
- foldReaderOutline(!open);
-};
+outlineSheet.addEventListener('close',()=>$('reader-outline-toggle').setAttribute('aria-expanded','false'));
+$('reader-outline-toggle').onclick=()=>foldReaderOutline(!outlineSheet.open);
 function markFocusBlock(){
  let next=null;
  if(focusMode&&focusBlocks.length&&typeof window.innerHeight==='number'){
