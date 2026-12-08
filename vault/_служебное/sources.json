@@ -2270,5 +2270,32 @@
     "coverage": {
       "R-10": "Выявление потребностей читателей и адаптация текста к разным аудиториям."
     }
+  },
+  {
+    "id": "ARISTOTLE-RHETORIC-III",
+    "title": "Aristotle. Rhetoric, Book III",
+    "url": "https://classics.mit.edu/Aristotle/rhetoric.3.iii.html",
+    "kind": "первичный источник",
+    "coverage": {
+      "R-11": "Метафора, ясность и уместность стиля."
+    }
+  },
+  {
+    "id": "THIBODEAU-BORODITSKY-METAPHORS",
+    "title": "Thibodeau and Boroditsky. Metaphors We Think With",
+    "url": "https://doi.org/10.1371/journal.pone.0016782",
+    "kind": "исследование",
+    "coverage": {
+      "R-11": "Эксперименты с влиянием метафорической рамки."
+    }
+  },
+  {
+    "id": "STEEN-METAPHOR-FOLLOWUP",
+    "title": "Steen et al. When Do Natural Language Metaphors Influence Reasoning?",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25490704/",
+    "kind": "исследование",
+    "coverage": {
+      "R-11": "Последующая проверка условий эффекта."
+    }
   }
 ]
