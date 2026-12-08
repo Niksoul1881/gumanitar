@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 322" role="img" aria-labelledby="t"><title id="t">От вопроса читателя к обратному плану</title><rect width="760" height="322" rx="18" fill="#faf2e1"/>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#886b52"/></marker></defs>
+<g fill="#283b35" font-family="system-ui"><text x="34" y="46" font-size="24" font-weight="700">Собери черновик и проверь его ход</text>
+<g stroke="#886b52" stroke-width="2" marker-end="url(#a)"><path d="M185 153h24"/><path d="M362 153h24"/><path d="M539 153h24"/><path d="M642 206v53H287v-50" fill="none"/></g>
+<g fill="#dbe8d5"><rect x="34" y="93" width="151" height="112" rx="10"/><rect x="211" y="93" width="151" height="112" rx="10"/><rect x="388" y="93" width="151" height="112" rx="10"/><rect x="565" y="93" width="151" height="112" rx="10"/></g>
+<g font-size="17" font-weight="700"><text x="46" y="127">Вопрос</text><text x="223" y="127">Тезис</text><text x="400" y="127">Абзацы</text><text x="577" y="127">Обратный план</text></g>
+<g font-size="14"><text x="46" y="158">Что нужно</text><text x="46" y="178">решить?</text><text x="223" y="158">Какой ответ</text><text x="223" y="178">предлагаем?</text><text x="400" y="158">Опора, предел,</text><text x="400" y="178">действие</text><text x="577" y="158">Что каждый</text><text x="577" y="178">делает?</text></g>
+<text x="307" y="288" font-size="15">Вернись к тезису, если черновик доказал другое.</text></g></svg>
