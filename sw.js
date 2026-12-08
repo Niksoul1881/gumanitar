@@ -47,6 +47,12 @@ async function saveFile(address){
  return response;
 }
 self.addEventListener('message',event=>{
+ if(event.data?.type==='CACHE_STUDY_PAYLOAD'){
+  const address=event.data.url;
+  if(typeof address==='string'&&isData(address))event.waitUntil(saveFile(address).catch(()=>{}));
+  return;
+ }
+
  if(event.data?.type!=='CACHE_LESSON_FILES'||!Array.isArray(event.data.urls))return;
  const files=event.data.urls.slice(0,24).filter(value=>typeof value==='string'&&(isImage(value)||isLesson(value)));
  const job=Promise.allSettled(files.map(value=>saveFile(url(value)))).then(results=>{

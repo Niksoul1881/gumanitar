@@ -193,11 +193,23 @@ const editorialKey=id=>byId.get(id)?.editorial||'planned';
 const editorialLabel=id=>editorialLabels[editorialKey(id)];
 window.ENCYCLOPEDIA_DATA||={};
 const payloadRequests=new Map();
+function rememberUncontrolledPayload(src){
+ const workers=typeof navigator!=='undefined'&&navigator.serviceWorker;
+ if(!workers)return;
+ workers.ready.then(reg=>reg.active?.postMessage({type:'CACHE_STUDY_PAYLOAD',url:src})).catch(()=>{});
+}
+
 function loadPayload(kind){
  if(payloadRequests.has(kind))return payloadRequests.get(kind);
  const promise=new Promise((resolve,reject)=>{
   const script=el('script','');script.src=sitePath(d.payloads[kind]);
-  script.onload=()=>{script.remove();if(Array.isArray(window.ENCYCLOPEDIA_DATA[kind]))resolve();else reject();};
+  const uncontrolled=typeof navigator!=='undefined'&&navigator.serviceWorker&&!navigator.serviceWorker.controller;
+  script.onload=()=>{
+   const address=script.src;script.remove();
+   if(!Array.isArray(window.ENCYCLOPEDIA_DATA[kind])){reject();return;}
+   if(uncontrolled)rememberUncontrolledPayload(address);
+   resolve();
+  };
   script.onerror=()=>{script.remove();reject();};
   document.head.append(script);
  }).finally(()=>payloadRequests.delete(kind));
