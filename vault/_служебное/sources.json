@@ -1847,5 +1847,32 @@
     "coverage": {
       "D-05": "Охват набора и методология оценки."
     }
+  },
+  {
+    "id": "WB-KOR-BIRTH-RATE",
+    "title": "World Bank. Birth rate, crude (Republic of Korea)",
+    "url": "https://data.worldbank.org/indicator/SP.DYN.CBRT.IN?locations=KR",
+    "kind": "статистический и учебный источник",
+    "coverage": {
+      "D-06": "Рождения на тысячу жителей в Республике Корея."
+    }
+  },
+  {
+    "id": "WB-KOR-DEATH-RATE",
+    "title": "World Bank. Death rate, crude (Republic of Korea)",
+    "url": "https://data.worldbank.org/indicator/SP.DYN.CDRT.IN?locations=KR",
+    "kind": "статистический и учебный источник",
+    "coverage": {
+      "D-06": "Смерти на тысячу жителей в Республике Корея."
+    }
+  },
+  {
+    "id": "OWID-DEMOGRAPHIC-TRANSITION",
+    "title": "Our World in Data. Demographic transition",
+    "url": "https://ourworldindata.org/demographic-transition",
+    "kind": "статистический и учебный источник",
+    "coverage": {
+      "D-06": "Несинхронное снижение смертности и рождаемости и динамика роста населения."
+    }
   }
 ]
