@@ -468,6 +468,21 @@ async function main(){
   assert(await evaluate('document.querySelectorAll(".data-series[hidden]").length===0 && document.querySelectorAll(".data-values li").length===2'));
   console.log('V-Dem figures: three time sliders use original year rows, tables, sources and a fixed 0-1 scale');
 
+  await send('Emulation.setDeviceMetricsOverride',{width:390,height:844,deviceScaleFactor:1,mobile:false});
+  await send('Page.navigate',{url:origin+'/?historical-compare=1#historical-1950-vs-1924'});
+  await until('document.querySelectorAll("#historical-maps img").length===2');
+  const getMapYears='[...document.querySelectorAll("#historical-maps img")].map(e=>Number(e.src.match(/europe-(\\d+)\\.svg/)[1]))';
+  assert.deepEqual(await evaluate(getMapYears),[1924,1950]);
+  assert(await evaluate('document.querySelector(".historical-credit a").href.includes("cshapes") && document.querySelectorAll("#historical-links a[href^=\\"#timeline-event-\\"]").length>=2'));
+  await evaluate('const y=document.querySelector("#historical-compare-year");y.value="1993";y.dispatchEvent(new Event("change"))');
+  assert.deepEqual(await evaluate(getMapYears),[1993,1950]);
+  await evaluate('document.querySelector("#historical-links a[href=\\"#H-34\\"]").click()');
+  await until('!document.querySelector("#chapter").hidden');
+  await evaluate('document.querySelector("#back").click()');
+  await until('location.hash==="#historical-1950-vs-1993" && document.querySelectorAll("#historical-maps img").length===2');
+  assert.deepEqual(await evaluate(getMapYears),[1993,1950]);
+  console.log('Historical atlas: comparison permalink, comparison control and chapter return preserve both years');
+
   if(process.env.INTERACTION_REPORT==='1'){
    await send('Page.enable');
    await send('Emulation.setDeviceMetricsOverride',{width:390,height:844,deviceScaleFactor:1,mobile:false});

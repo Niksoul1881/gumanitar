@@ -620,3 +620,5 @@ button[aria-pressed=true],button:hover{color:var(--paper)}
 .data-legend input{accent-color:var(--accent)}
 .data-swatch{flex:0 0 1.5rem;border-top:3px solid var(--accent)}
 .data-swatch.series-1{border-top-style:dashed;border-color:var(--ink)}
+
+.historical-controls select{min-height:44px;padding:.3rem .6rem;color:var(--ink);background:var(--paper);border:1px solid var(--muted);border-radius:8px;font:inherit}
