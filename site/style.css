@@ -45,7 +45,13 @@ button,input,.primary{min-height:44px;border-radius:12px}kbd{font-size:.72rem;co
 .sidenote-marker{display:inline-grid;place-items:center;min-width:44px;min-height:44px;padding:0 .4rem;font:700 .85rem system-ui;vertical-align:baseline}
 .sidenote-card{display:block;color:var(--ink);background:var(--surface);border-left:3px solid var(--subject,var(--line));padding:.7rem;font: .92rem/1.5 system-ui;border-radius:4px 10px 10px 4px;margin:.3rem 0 1rem}
 .sidenote-card[hidden]{display:none}
-@supports(width:1cqw){@media(min-width:1250px){.reader-layout{container-type:inline-size}.sidenote-row{display:grid;grid-template-columns:minmax(0,680px) minmax(0,1fr);column-gap:clamp(1rem,3vw,2.4rem);width:calc((100% + 100cqw)/2)}.sidenote-row>p{margin-top:0}.sidenote-rail{min-width:0}}}
+@supports(width:1cqw){
+ @media(min-width:1250px){
+  .reader-layout{container-type:inline-size}
+  .sidenote-row{position:relative;display:flow-root;--note-gap:clamp(1rem,3vw,2.4rem)}
+  .sidenote-rail{position:absolute;inset-block-start:0;inset-inline-start:calc(100% + var(--note-gap));width:calc((100cqw - 100%) / 2 - var(--note-gap));z-index:1}
+ }
+}
 
 #area-detail{scroll-margin-top:6rem;max-width:920px;margin-inline:auto}
 #area-back{display:inline-flex;align-items:center;min-height:44px}

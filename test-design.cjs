@@ -223,6 +223,26 @@ async function main(){
   assert(await evaluate('document.activeElement.matches(":focus-visible") && getComputedStyle(document.activeElement).outlineStyle==="solid"'));
   await send('Emulation.setEmulatedMedia',{features:[]});
   console.log('System contrast: both themes, forced-color selection, visible focus and progress rings verified');
+  for(const width of [390,1440,1920]){
+   await send('Emulation.setDeviceMetricsOverride',{width,height:900,deviceScaleFactor:1,mobile:false});
+   await send('Page.navigate',{url:origin+'/read/A-02.html?sidenote='+width});
+   await until('!!document.querySelector(".sidenote-marker")');
+   const note=await evaluate(`(()=>{
+    const marker=document.querySelector('.sidenote-marker'), row=marker.closest('.sidenote-row');
+    const card=document.getElementById(marker.getAttribute('aria-controls'));
+    const next=row.nextElementSibling;
+    const before=next.getBoundingClientRect().top+scrollY;
+    marker.click();
+    const box=card.getBoundingClientRect(), main=row.querySelector('p').getBoundingClientRect();
+    const after=next.getBoundingClientRect().top+scrollY;
+    return {visible:!card.hidden,expanded:marker.getAttribute('aria-expanded'),right:box.left>main.right&&box.right<=innerWidth,delta:Math.abs(before-after),column:main.width};
+   })()`);
+   assert(note.visible&&note.expanded==='true');
+   if(width>=1440){assert(note.right&&note.delta<1);assert(note.column>=640&&note.column<=700);}
+   else assert(!note.right);
+  }
+  console.log('Sidenotes: inline on mobile, in the margin without shifting prose at 1440 and 1920 px');
+
   if(process.env.INTERACTION_REPORT==='1'){
    await send('Page.enable');
    await send('Emulation.setDeviceMetricsOverride',{width:390,height:844,deviceScaleFactor:1,mobile:false});
