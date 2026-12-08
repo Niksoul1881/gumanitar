@@ -5423,5 +5423,41 @@
     "coverage": {
       "O-12": "Территориальное море, исходные линии, предел 12 миль и мирный проход."
     }
+  },
+  {
+    "id": "SNOW-CHOLERA-BROAD-STREET",
+    "title": "Джон Сноу. О способе передачи холеры, 1855",
+    "kind": "первоисточник",
+    "url": "https://epi-snow.ph.ucla.edu/Stream1_introduction_d9.html",
+    "coverage": {
+      "O-13": "Наблюдения вокруг насоса на Брод-стрит, показания об источниках воды и ограничения доказательств."
+    }
+  },
+  {
+    "id": "NOBEL-ECONOMICS-2021-CAUSAL",
+    "title": "Нобелевский комитет. Scientific Background, 2021",
+    "kind": "научный обзор",
+    "url": "https://www.nobelprize.org/uploads/2021/10/advanced-economicsciencesprize2021.pdf",
+    "coverage": {
+      "O-13": "Сравнение занятости в ресторанах Нью-Джерси и Пенсильвании и интерпретация естественного эксперимента."
+    }
+  },
+  {
+    "id": "OREGON-MEDICAID-LOTTERY-2013",
+    "title": "Baicker и соавторы. The Oregon Experiment",
+    "kind": "научная статья",
+    "url": "https://www.nejm.org/doi/pdf/10.1056/NEJMsa1212321?download=true",
+    "coverage": {
+      "O-13": "Случайный допуск через лотерею, отличие допуска от фактического страхового покрытия."
+    }
+  },
+  {
+    "id": "KOHAVI-WEB-EXPERIMENTS-2009",
+    "title": "Kohavi и соавторы. Controlled experiments on the web",
+    "kind": "научная статья",
+    "url": "https://doi.org/10.1007/s10618-008-0114-1",
+    "coverage": {
+      "O-13": "Случайное распределение вариантов и практические ограничения онлайн-экспериментов."
+    }
   }
 ]
