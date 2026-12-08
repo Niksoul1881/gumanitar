@@ -331,7 +331,9 @@ function chapter(){
  const code=location.hash.match(/^#area-([A-Z])$/)?.[1];
  if(code&&Object.hasOwn(d.areas,code)){renderArea(code);return;}
  if(!location.hash&&currentMode==='area-detail'){mode('catalogue');$('area-map').scrollIntoView();return;}
- if(location.hash==='#week-12'){mode('route');$('week-12').scrollIntoView();return;}
+ const week=location.hash.match(/^#week-([1-9]|1[0-2])$/)?.[1];
+ if(week){mode('route');lastWeek=Number(week);const target=weekRows.get(lastWeek).card;target.focus({preventScroll:true});target.scrollIntoView();return;}
+ if(location.hash==='#route'){mode('route');lastWeek=0;$('route-title').focus({preventScroll:true});$('route').scrollIntoView();return;}
  const r=d.records.find(r=>r.id===location.hash.slice(1));
  if(!r){if(currentMode==='chapter')mode(returnMode);return;}
  if(currentMode!=='chapter')returnMode=currentMode;
@@ -376,17 +378,55 @@ for(const [id,title] of Object.entries(d.areas)){
  tile.onclick=()=>{location.hash='#area-'+id;};
  $('area-map').append(tile);
 }
+const routeIds=text=>[...new Set(text.match(/[A-Z]-\d+/g)||[])].filter(id=>byId.has(id));
+const weekRows=new Map();
+let lastWeek=0;
 for(const w of d.weeks){
- const card=el('article',''); card.append(el('h3','Неделя '+w.week),linkedText(w.main),linkedText('Параллельно: '+w.parallel),el('p',w.practice));
- if(w.week===12){
-  card.id='week-12';
-  const link=el('a','Ссылка на контрольную');link.href='#week-12';card.append(link);
-  const assessment=el('div','');assessment.className='reading-content';
-  renderReading(d.assessment,assessment);
-  card.append(assessment);
+ const card=el('article',''), number=el('a',String(w.week)), badge=el('small','');
+ const main=routeIds(w.main), optional=routeIds(w.parallel);
+ card.id='week-'+w.week;card.tabIndex=-1;card.className='route-week';
+ number.href='#'+card.id;number.setAttribute('aria-label','Неделя '+w.week);
+ $('route-jumps').append(number);
+ const heading=el('h3',w.week===12?'Неделя 12 · Итоговая работа':'Неделя '+w.week);
+ const title=el('div','');title.className='route-week-head';title.append(heading,badge);card.append(title);
+ const links=[];
+ for(const [label,ids] of [['Основные главы',main],['Дополнительные главы',optional]]){
+  if(!ids.length)continue;
+  const list=el('ul','');list.className='route-lessons';
+  for(const id of ids){
+   const li=el('li',''), link=topicLink(id,id+' · '+byId.get(id).title), status=el('small','');
+   link.onclick=()=>{lastWeek=w.week;};
+   li.append(link,status);list.append(li);links.push({id,status});
+  }
+  card.append(el('h4',label),list);
  }
- $('weeks').append(card);
+ card.append(el('h4','Практика'),el('p',w.practice));
+ if(w.week===12){
+  card.append(linkedText(w.main));
+  const assessment=el('div','');assessment.className='reading-content';
+  renderReading(d.assessment,assessment);card.append(assessment);
+ }
+ $('weeks').append(card);weekRows.set(w.week,{card,number,badge,main,links});
 }
+function updateRoute(){
+ const core=[...new Set([...weekRows.values()].flatMap(w=>w.main))];
+ const done=core.filter(id=>read[id]).length;
+ const activeWeek=[...weekRows].find(([,w])=>w.main.some(id=>!read[id]))?.[0]||12;
+ const next=weekRows.get(activeWeek).main.find(id=>!read[id]&&d.chapters[id]);
+ $('route-label').textContent=done+' из '+core.length+' основных глав прочитано';
+ $('route-progress').max=core.length;$('route-progress').value=done;
+ $('route-next').href=next?'#'+next:'#week-'+activeWeek;
+ $('route-next').onclick=()=>{lastWeek=activeWeek;};
+ $('route-next').textContent=next?'Читать дальше · '+next:activeWeek===12?'К итоговой работе':'К текущей неделе';
+ for(const [n,w] of weekRows){
+  const count=w.main.filter(id=>read[id]).length;
+  w.badge.textContent=n===12?'Итоговая практика':count+' / '+w.main.length+' прочитано';
+  w.card.setAttribute('data-current',String(n===activeWeek));
+  w.number.setAttribute('aria-current',n===activeWeek?'step':'false');
+  for(const {id,status} of w.links)status.textContent=read[id]?'Прочитано':d.chapters[id]?'К чтению':'В плане';
+ }
+}
+updateRoute();
 for(const source of d.sources){
  const row=el('article','');row.id='source-'+source.id;row.tabIndex=-1;
  const link=el('a',source.title);
@@ -430,10 +470,11 @@ function renderPractice(){
  }
 }
 renderPractice();
-document.querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>{history.replaceState(null,'',location.pathname);mode(b.dataset.mode);if(b.dataset.mode==='practice')renderPractice();});
+document.querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>{history.replaceState(null,'',location.pathname);mode(b.dataset.mode);if(b.dataset.mode==='route'){lastWeek=0;updateRoute();$('route-title').focus();}if(b.dataset.mode==='practice')renderPractice();});
 $('back').onclick=()=>{
  if(returnMode==='area-detail'&&lastArea){location.hash='#area-'+lastArea;renderArea(lastArea);return;}
+ if(returnMode==='route'){location.hash=lastWeek?'#week-'+lastWeek:'#route';chapter();return;}
  history.replaceState(null,'',location.pathname);mode(returnMode);
 };
-$('read').onclick=()=>{read[active]=true;try{localStorage.setItem('eg-read',JSON.stringify(read));}catch{} render();$('read').textContent='Прочитано ✓';};
+$('read').onclick=()=>{read[active]=true;try{localStorage.setItem('eg-read',JSON.stringify(read));}catch{} render();updateRoute();$('read').textContent='Прочитано ✓';};
 $('search').addEventListener('input',render);window.addEventListener('hashchange',chapter);render();chapter();
