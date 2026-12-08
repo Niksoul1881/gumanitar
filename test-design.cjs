@@ -18,18 +18,32 @@ const screens=[
  ['route','/#week-12','document.querySelectorAll(".route-week").length===12'],
  ['search','/','!!document.querySelector("#topics article")']
 ];
+
+function withStressGraph(bytes){
+ const content=bytes.toString('utf8');
+ const data=JSON.parse(content.replace(/^window\.CATALOGUE = /,'').trim().replace(/;$/,''));
+ const original=[...data.records], codes=Object.keys(data.areas);
+ for(let i=0;data.records.length<480;i++){
+  const area=codes[i%codes.length], prior=data.records.slice(-3).map(r=>r.id);
+  const related=original.filter(r=>r.area===area).slice(0,4).map(r=>r.id);
+  data.records.push({id:area+'-'+(1000+i),area,title:'Synthetic graph case '+i,step:original[0].step,needs:[...new Set([...prior,...related])]});
+ }
+ return Buffer.from('window.CATALOGUE = '+JSON.stringify(data)+';\n');
+}
 const delay=ms=>new Promise(resolve=>setTimeout(resolve,ms));
 async function main(){
  const chromePath=process.env.CHROME_PATH;
  assert(chromePath,'Set CHROME_PATH to a local Chrome executable (Node.js 22+).');
  const profile=await fs.mkdtemp(path.join(os.tmpdir(),'gumanitar-design-'));
+ let stressGraph=false;
  const server=http.createServer(async(req,res)=>{
   try{
    const url=new URL(req.url,'http://127.0.0.1');
    const file=path.resolve(root,'.'+decodeURIComponent(url.pathname==='/'
     ?'/index.html':url.pathname));
    assert(file.startsWith(root+path.sep));
-   const bytes=await fs.readFile(file);
+   let bytes=await fs.readFile(file);
+   if(stressGraph&&file===path.join(root,"catalogue.js"))bytes=withStressGraph(bytes);
    res.writeHead(200,{'Content-Type':mime[path.extname(file)]||'application/octet-stream'}).end(bytes);
   }catch{res.writeHead(404).end();}
  });
@@ -91,6 +105,40 @@ async function main(){
     }
    }
    console.log(width+'px: '+screens.length+' screens without horizontal overflow'+(width===360&&axe?'; both themes passed axe':''));
+  }
+
+  if(process.env.GRAPH_STRESS==='1'){
+   stressGraph=true;
+   await send('Network.enable');
+   await send('Network.setCacheDisabled',{cacheDisabled:true});
+   await send('Network.setBypassServiceWorker',{bypass:true});
+   await send('Emulation.setDeviceMetricsOverride',{width:1440,height:900,deviceScaleFactor:1,mobile:false});
+   await send('Emulation.setCPUThrottlingRate',{rate:4});
+   await send('Page.navigate',{url:origin+'/?stress=1#graph-A-02'});
+   await until('document.querySelector("#graph-topic")?.options.length===480');
+   await evaluate('document.querySelector("#graph-overview").click()');
+   const result=await evaluate(`(()=>{
+    const svg=document.querySelector('.graph-overview');
+    const expected=window.CATALOGUE.records.reduce((n,r)=>n+r.needs.length,0);
+    const paths=[...svg.querySelectorAll('path[data-edges]')];
+    const actual=paths.reduce((sum,p)=>sum+Number(p.dataset.edges),0);
+    const times=[];
+    const opts=document.querySelector('#graph-topic'), old=opts.options[0];
+    const count=svg.querySelectorAll('a').length;
+    for(const id of ['A-02','A-01','O-01','E-01','H-01','D-01']){
+     const t=performance.now();renderGraph(id);times.push(performance.now()-t);
+    }
+    return {expected,actual,count,paths:paths.length,selectorReused:old===opts.options[0],times};
+   })()`);
+   assert.equal(result.count,480);
+   assert.equal(result.actual,result.expected);
+   assert(result.paths<=3&&result.selectorReused);
+   const times=result.times.sort((a,b)=>a-b);
+   console.log('Stress fixture: '+result.count+' nodes, '+result.actual+' edges; synchronous render at 4x slowdown p50 '+times[2].toFixed(1)+' ms, max '+times.at(-1).toFixed(1)+' ms');
+   await send('Emulation.setDeviceMetricsOverride',{width:360,height:800,deviceScaleFactor:1,mobile:false});
+   await until('!document.querySelector("#graph-panel svg") && !!document.querySelector(".graph-lists")');
+   assert.equal(await evaluate('document.querySelector("#graph-topic").options.length'),480);
+   await send('Emulation.setCPUThrottlingRate',{rate:1});
   }
   if(!axe)console.log('Accessibility scan skipped: set AXE_PATH to axe.min.js.');
  }finally{socket?.close();chrome.kill();server.close();}

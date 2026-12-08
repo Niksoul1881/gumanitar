@@ -1155,15 +1155,15 @@ function drawGraphOverview(rows, selected, route){
  }
  const routeEdges=new Set(route.slice(1).map((id,n)=>route[n]+'>'+id));
  const direct=new Set([...selected.needs,...opens.get(selected.id)]);
- const edges=[];
+ const edges=[[],[],[]];
  for(const r of rows)for(const dep of r.needs){
   if(!points.has(dep))continue;
   const a=points.get(dep), b=points.get(r.id);
   const level=routeEdges.has(dep+'>'+r.id)?2:dep===selected.id||r.id===selected.id?1:0;
-  edges.push({a,b,level});
+  edges[level].push('M'+a.x.toFixed(2)+','+a.y.toFixed(2)+'L'+b.x.toFixed(2)+','+b.y.toFixed(2));
  }
- for(const {a,b,level} of edges.sort((a,b)=>a.level-b.level)){
-  svg.append(svgNode('line',{x1:a.x,y1:a.y,x2:b.x,y2:b.y,class:'graph-overview-edge level-'+level}));
+ for(const [level,segments] of edges.entries()){
+  if(segments.length)svg.append(svgNode('path',{d:segments.join(' '),fill:'none',class:'graph-overview-edge level-'+level,'data-edges':segments.length}));
  }
  for(const [code,x,y] of cells){
   const caption=svgNode('text',{x:x+12,y:y+19,class:'graph-cell-name'},code);
@@ -1180,14 +1180,20 @@ function drawGraphOverview(rows, selected, route){
  }
  return svg;
 }
+const graphSmallScreen=window.matchMedia?.('(max-width: 600px)');
+let graphOptionsKey='';
 function renderGraph(preferred=graphId){
  const opts=$('graph-topic'), panel=$('graph-panel'), filter=$('graph-state').value, areaCode=$('graph-area').value, step=$('graph-step').value;
  const showRoute=$('graph-route-mode').checked;
  const rows=d.records.filter(r=>(!areaCode||r.area===areaCode)&&(!step||stepOf(r)===step)&&(!filter||
   filter==='ready'&&d.chapters[r.id]||filter==='read'&&read[r.id]||
   filter==='unread'&&d.chapters[r.id]&&!read[r.id]||filter==='planned'&&!d.chapters[r.id]));
- opts.replaceChildren();panel.replaceChildren();
- for(const r of rows){const o=el('option',r.id+' · '+r.title);o.value=r.id;opts.append(o);}
+ panel.replaceChildren();
+ const key=rows.map(r=>r.id).join(',');
+ if(key!==graphOptionsKey){
+  graphOptionsKey=key;opts.replaceChildren();
+  for(const r of rows){const o=el('option',r.id+' · '+r.title);o.value=r.id;opts.append(o);}
+ }
  const row=rows.find(r=>r.id===preferred)||rows[0];graphId=row?.id||'';
  opts.disabled=!row;
  if(!row){panel.append(el('p','Для этих фильтров тем пока нет.'));return;}
@@ -1196,8 +1202,10 @@ function renderGraph(preferred=graphId){
  const meta=el('p',d.areas[row.area]+' · '+editorialLabel(row.id)+(read[row.id]?' · Прочитано':''));
  panel.append(meta,title,topicLink(row.id,d.chapters[row.id]?'Открыть главу →':'Открыть карточку темы →'));
  const route=showRoute?shortestBranch(row.id):null;
- if(graphView==='all'||showRoute)panel.append(drawGraphOverview(rows,row,route?.nodes||[]));
- else panel.append(drawGraph(row,left,right));
+ if(!graphSmallScreen?.matches){
+  if(graphView==='all'||showRoute)panel.append(drawGraphOverview(rows,row,route?.nodes||[]));
+  else panel.append(drawGraph(row,left,right));
+ }
  if(route){
   const box=el('section',''), text=el('p',route.fromRead?'От ближайшей прочитанной главы.':'От ближайшей темы без пререквизитов.');
   box.className='graph-route-path';box.append(el('h4','Кратчайшая цепочка'),text);
@@ -1225,6 +1233,7 @@ function renderGraph(preferred=graphId){
   details.append(el('summary','Непрочитанные пререквизиты · '+chain.length),list);panel.append(details);
  }
 }
+graphSmallScreen?.addEventListener?.('change',()=>{if(currentMode==='graph')renderGraph();});
 for(const [id,label] of [['','Все области'],...Object.entries(d.areas)]){
  const o=el('option',label);o.value=id;$('graph-area').append(o);
 }

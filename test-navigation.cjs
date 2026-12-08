@@ -450,6 +450,10 @@ location.hash='#graph-A-02';handlers.hashchange();
 get('graph-overview').onclick();
 const graph=get('graph-panel').children.find(e=>e.tag==='svg');
 assert.equal(graph.children.filter(e=>e.tag==='a').length,324);
+const edgePaths=graph.children.filter(e=>e.tag==='path');
+assert(edgePaths.length>0&&edgePaths.length<=3);
+assert.equal(edgePaths.reduce((sum,e)=>sum+Number(e.attrs['data-edges']),0),env.window.CATALOGUE.records.reduce((sum,r)=>sum+r.needs.length,0));
+
 get('graph-route-mode').checked=true;get('graph-route-mode').onchange();
 assert(get('graph-panel').children.some(e=>e.className==='graph-route-path'));
 assert(links(get('graph-panel')).includes('#A-01'));
