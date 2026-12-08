@@ -416,3 +416,8 @@ button[aria-pressed=true],button:hover{color:var(--paper)}
 .quiz-feedback[data-correct=true]{font-weight:650}
 
 #area-map a.area-tile{text-decoration:none}
+
+@supports(content-visibility:auto){
+ .area-step:not(.area-flat){content-visibility:auto;contain-intrinsic-block-size:auto calc(135px + 58px * var(--step-rows, 5))}
+ @media(max-width:480px){.area-step:not(.area-flat){contain-intrinsic-block-size:auto calc(195px + 95px * var(--step-rows, 5))}}
+}
