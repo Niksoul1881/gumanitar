@@ -109,7 +109,7 @@ function linkedText(text){
  for(const part of text.split(/([A-Z]-\d+)/))p.append(byId.has(part)?topicLink(part):document.createTextNode(part));
  return p;
 }
-function mode(name){if(currentMode==='chapter'&&name!=='chapter')savePosition();currentMode=name;$('home-hero').hidden=name!=='catalogue';for(const id of ['catalogue','route','practice','sources','chapter','area-detail']) $(id).hidden=id!==name; document.querySelectorAll('[data-mode]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.mode===name)));}
+function mode(name){if(currentMode==='chapter'&&name!=='chapter')savePosition();currentMode=name;$('home-hero').hidden=name!=='catalogue';for(const id of ['catalogue','route','practice','sources','chapter','area-detail','graph']) $(id).hidden=id!==name; document.querySelectorAll('[data-mode]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.mode===name)));}
 const readerKey='eg-reader-v1';
 let reader={};
 try{reader=JSON.parse(localStorage.getItem(readerKey)||'{}')||{};}catch{}
@@ -356,7 +356,82 @@ $('lesson-focus').onclick=()=>{
  const next=$('reading').getBoundingClientRect().top+window.scrollY;
  window.scrollTo(0,next+offset);scheduleMeasure();
 };
+const opens=new Map(d.records.map(r=>[r.id,[]]));
+for(const r of d.records)for(const dep of r.needs)opens.get(dep).push(r.id);
+let graphId='';
+function svgNode(tag,attrs,value){
+ const e=document.createElementNS('http://www.w3.org/2000/svg',tag);
+ for(const [k,v] of Object.entries(attrs))e.setAttribute(k,String(v));
+ if(value)e.textContent=value;
+ return e;
+}
+const drawGraph=(row,left,right)=>{
+ const svg=svgNode('svg',{viewBox:'0 0 640 290',class:'graph-svg','aria-hidden':'true'});
+ const points=(ids,x)=>ids.slice(0,8).map((id,i,arr)=>({id,x,y:145+(i-(arr.length-1)/2)*33}));
+ const before=points(left,115),after=points(right,525);
+ for(const p of [...before,...after])svg.append(svgNode('line',{x1:p.x,y1:p.y,x2:320,y2:145,class:'graph-edge'}));
+ for(const p of [...before,{id:row.id,x:320,y:145},...after]){
+  const center=p.id===row.id,a=svgNode('a',{href:'#graph-'+p.id,tabindex:-1});
+  a.append(svgNode('circle',{cx:p.x,cy:p.y,r:center?29:12,fill:accent[byId.get(p.id).area]}));
+  a.append(svgNode('text',{x:p.x+(center?0:p.x<320?-19:19),y:p.y+4,'text-anchor':center?'middle':p.x<320?'end':'start',class:center?'graph-center':''},p.id));
+  svg.append(a);
+ }
+ return svg;
+};
+function graphChain(id){
+ const order=[], visiting=new Set(), seen=new Set();
+ function visit(key){
+  if(seen.has(key)||visiting.has(key))return;
+  visiting.add(key);
+  for(const dep of byId.get(key).needs)visit(dep);
+  visiting.delete(key);seen.add(key);order.push(key);
+ }
+ visit(id);return order.filter(key=>key!==id&&!read[key]);
+}
+function renderGraph(preferred=graphId){
+ const opts=$('graph-topic'), panel=$('graph-panel'), filter=$('graph-state').value, areaCode=$('graph-area').value;
+ const rows=d.records.filter(r=>(!areaCode||r.area===areaCode)&&(!filter||
+  filter==='ready'&&d.chapters[r.id]||filter==='read'&&read[r.id]||
+  filter==='unread'&&d.chapters[r.id]&&!read[r.id]||filter==='planned'&&!d.chapters[r.id]));
+ opts.replaceChildren();panel.replaceChildren();
+ for(const r of rows){const o=el('option',r.id+' · '+r.title);o.value=r.id;opts.append(o);}
+ const row=rows.find(r=>r.id===preferred)||rows[0];graphId=row?.id||'';
+ opts.disabled=!row;
+ if(!row){panel.append(el('p','Для этих фильтров тем пока нет.'));return;}
+ opts.value=row.id;
+ const title=el('h3',row.id+' · '+row.title), left=row.needs, right=opens.get(row.id);
+ const meta=el('p',d.areas[row.area]+' · '+(read[row.id]?'Прочитано':d.chapters[row.id]?'Черновик':'В плане'));
+ panel.append(meta,title,topicLink(row.id,d.chapters[row.id]?'Открыть главу →':'Открыть карточку темы →'),drawGraph(row,left,right));
+ if(left.length>8||right.length>8)panel.append(el('p','На схеме показано до восьми тем с каждой стороны. Полные списки ниже.'));
+ const lists=el('div','');lists.className='graph-lists';
+ for(const [label,keys] of [['Сначала прочитай',left],['Открывает темы',right]]){
+  const block=el('section','');block.append(el('h4',label));
+  if(!keys.length)block.append(el('p','Нет прямых связей.'));
+  else {const list=el('ul','');for(const key of keys){
+   const item=el('li',''), link=el('a',key+' · '+byId.get(key).title);link.href='#graph-'+key;item.append(link);list.append(item);
+  }block.append(list);}
+  lists.append(block);
+ }
+ panel.append(lists);
+ const chain=graphChain(row.id);
+ if(chain.length){
+  const details=el('details',''), list=el('ol','');
+  for(const id of chain){const li=el('li','');li.append(topicLink(id,id+' · '+byId.get(id).title));list.append(li);}
+  details.append(el('summary','Непрочитанные пререквизиты · '+chain.length),list);panel.append(details);
+ }
+}
+for(const [id,label] of [['','Все области'],...Object.entries(d.areas)]){
+ const o=el('option',label);o.value=id;$('graph-area').append(o);
+}
+for(const id of ['graph-area','graph-state'])$(id).onchange=()=>renderGraph();
+$('graph-topic').onchange=()=>{graphId=$('graph-topic').value;location.hash='#graph-'+graphId;};
 function chapter(){
+ const graphMatch=location.hash.match(/^#graph(?:-([A-Z]-\d+))?$/);
+ if(graphMatch){
+  const id=graphMatch[1];
+  if(id&&byId.has(id)&&id!==graphId){$('graph-area').value='';$('graph-state').value='';}
+  mode('graph');renderGraph(id);$('graph-title').focus({preventScroll:true});$('graph').scrollIntoView();return;
+ }
  if(location.hash.startsWith('#source-')){
   const row=$(location.hash.slice(1));
   if(d.sources.some(s=>'#source-'+s.id===location.hash)&&row){mode('sources');row.focus({preventScroll:true});row.scrollIntoView();}
@@ -378,6 +453,7 @@ function chapter(){
  $('status').textContent=[r.id,d.areas[r.area],r.step,'Черновик'].filter(Boolean).join(' · ');
  $('chapter').setAttribute('style','--subject:'+accent[r.area]);
  const context=$('chapter-context');
+ const graphLink=el('a','Связи на графе');graphLink.href='#graph-'+r.id;
  context.replaceChildren(el('strong','В маршруте'),linkedText(r.needs.length?'Нужно до: '+r.needs.join(', '):'Можно начать сразу'));
  const areaRows=d.records.filter(item=>item.area===r.area),i=areaRows.findIndex(item=>item.id===r.id);
  for(const [label,n,key] of [['Предыдущая тема',i-1,'lesson-prev'],['Следующая тема',i+1,'lesson-next']]){
@@ -385,6 +461,7 @@ function chapter(){
   link.hidden=!neighbor;
   if(neighbor){context.append(el('small',label),topicLink(neighbor.id));link.href='#'+neighbor.id;link.setAttribute('aria-label',label+' · '+neighbor.title);}
  }
+ context.append(graphLink);
  $('chapter-title').textContent=r.title;
  $('read').hidden=!ready;
  $('reader-tools').hidden=!ready;
@@ -518,9 +595,10 @@ function renderPractice(){
  }
 }
 renderPractice();
-document.querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>{history.replaceState(null,'',location.pathname);mode(b.dataset.mode);if(b.dataset.mode==='route'){lastWeek=0;updateRoute();$('route-title').focus();}if(b.dataset.mode==='practice')renderPractice();});
+document.querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>{history.replaceState(null,'',location.pathname);mode(b.dataset.mode);if(b.dataset.mode==='route'){lastWeek=0;updateRoute();$('route-title').focus();}if(b.dataset.mode==='practice')renderPractice();if(b.dataset.mode==='graph'){renderGraph();$('graph-title').focus();}});
 $('back').onclick=()=>{
  if(returnMode==='area-detail'&&lastArea){location.hash='#area-'+lastArea;renderArea(lastArea);return;}
+ if(returnMode==='graph'){location.hash=graphId?'#graph-'+graphId:'#graph';chapter();return;}
  if(returnMode==='route'){location.hash=lastWeek?'#week-'+lastWeek:'#route';chapter();return;}
  history.replaceState(null,'',location.pathname);mode(returnMode);
 };
