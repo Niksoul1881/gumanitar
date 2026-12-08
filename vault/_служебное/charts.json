@@ -73,5 +73,62 @@
     "sources": [
       "EIA-BRENT-ANNUAL"
     ]
+  },
+  "P-11": {
+    "file": "P-11-vdem.csv",
+    "unit": "индекс (0–1)",
+    "labels": [
+      "Испания",
+      "Португалия"
+    ],
+    "series": [
+      "Spain",
+      "Portugal"
+    ],
+    "sources": [
+      "OWID-VDEM-EDI"
+    ],
+    "bounds": [
+      0,
+      1
+    ]
+  },
+  "P-16": {
+    "file": "P-16-vdem.csv",
+    "unit": "индекс (0–1)",
+    "labels": [
+      "Польша",
+      "Венгрия"
+    ],
+    "series": [
+      "Poland",
+      "Hungary"
+    ],
+    "sources": [
+      "OWID-VDEM-EDI"
+    ],
+    "bounds": [
+      0,
+      1
+    ]
+  },
+  "P-19": {
+    "file": "P-19-vdem.csv",
+    "unit": "индекс (0–1)",
+    "labels": [
+      "Эстония",
+      "Грузия"
+    ],
+    "series": [
+      "Estonia",
+      "Georgia"
+    ],
+    "sources": [
+      "OWID-POLITICAL-CORRUPTION"
+    ],
+    "bounds": [
+      0,
+      1
+    ]
   }
 }

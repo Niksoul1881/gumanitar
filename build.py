@@ -188,9 +188,25 @@ for id, chart in charts.items():
     dataset, = (vault / "01_Области").rglob(chart["file"])
     raw = dataset.read_text(encoding="utf-8")
     fields, *values = list(csv.reader(raw.splitlines()))
-    assert fields[0] == "year" and len(fields) == len(chart["labels"]) + 1
-    assert len(values) >= 2 and all(len(row) == len(fields) for row in values)
-    chart["rows"] = [[int(year), *map(float, numbers)] for year, *numbers in values]
+    if series := chart.get("series"):
+        assert fields[:2] == ["country", "year"] and len(fields) == 3
+        assert len(series) == len(chart["labels"]) and len(set(series)) == len(series)
+        grid = {}
+        for country, year, value in values:
+            assert country in series
+            row = grid.setdefault(int(year), {})
+            assert country not in row
+            row[country] = float(value)
+        assert len(grid) >= 2 and all(set(row) == set(series) for row in grid.values())
+        chart["rows"] = [[year, *(row[country] for country in series)] for year, row in sorted(grid.items())]
+    else:
+        assert fields[0] == "year" and len(fields) == len(chart["labels"]) + 1
+        assert len(values) >= 2 and all(len(row) == len(fields) for row in values)
+        chart["rows"] = [[int(year), *map(float, numbers)] for year, *numbers in values]
+    if bounds := chart.get("bounds"):
+        low, high = bounds
+        assert isfinite(low) and isfinite(high) and low < high
+        assert all(low <= number <= high for row in chart["rows"] for number in row[1:])
     assert all(isfinite(number) for row in chart["rows"] for number in row)
     years = [row[0] for row in chart["rows"]]
     assert years == sorted(set(years))

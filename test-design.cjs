@@ -442,6 +442,26 @@ async function main(){
   }
   console.log('Reflow: seven screens fit at 320 px and at 200% root text size on 390 / 768 px');
 
+  for(const [id,year,source] of [['P-11','1965','OWID-VDEM-EDI'],['P-16','1985','OWID-VDEM-EDI'],['P-19','2000','OWID-POLITICAL-CORRUPTION']]){
+   await send('Page.navigate',{url:origin+'/read/'+id+'.html?chart=1'});
+   await until('!!document.querySelector(".chart-explorer > summary")');
+   await evaluate('document.querySelector(".chart-explorer > summary").click()');
+   await until('!!document.querySelector(".chart-explorer input[type=range]")');
+   const chartState=await evaluate(`(()=>{
+    const explorer=document.querySelector('.chart-explorer'), range=explorer.querySelector('input[type=range]');
+    range.value='0';range.dispatchEvent(new Event('input',{bubbles:true}));
+    return {year:range.getAttribute('aria-valuetext'),values:explorer.querySelectorAll('.data-values li').length,
+     source:explorer.querySelector('.data-links a').hash,table:explorer.querySelectorAll('table tr').length,
+     scale:[...explorer.querySelectorAll('.data-plot text')].slice(0,5).map(e=>e.textContent)};
+   })()`);
+   assert.equal(chartState.year,year);
+   assert.equal(chartState.source,'#source-'+source);
+   assert.equal(chartState.values,2);
+   assert(chartState.table>=6);
+   assert.equal(chartState.scale[0],'0');assert.equal(chartState.scale[4],'1');
+  }
+  console.log('V-Dem figures: three time sliders use original year rows, tables, sources and a fixed 0-1 scale');
+
   if(process.env.INTERACTION_REPORT==='1'){
    await send('Page.enable');
    await send('Emulation.setDeviceMetricsOverride',{width:390,height:844,deviceScaleFactor:1,mobile:false});
