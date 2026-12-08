@@ -4268,5 +4268,50 @@
     "coverage": {
       "H-22": "Библиографическое описание исторического издания."
     }
+  },
+  {
+    "id": "NARA-INDEPENDENCE",
+    "title": "National Archives. Declaration of Independence",
+    "kind": "первичный, библиотечный или исследовательский источник",
+    "url": "https://www.archives.gov/founding-docs/declaration-transcript",
+    "coverage": {
+      "H-23": "Текст декларации 1776 года."
+    }
+  },
+  {
+    "id": "NARA-CONSTITUTION",
+    "title": "National Archives. Constitution of the United States",
+    "kind": "первичный, библиотечный или исследовательский источник",
+    "url": "https://www.archives.gov/milestone-documents/constitution",
+    "coverage": {
+      "H-23": "Конституция 1787 года и её исходные положения о рабстве."
+    }
+  },
+  {
+    "id": "ELYSEE-DDHC",
+    "title": "Élysée. The Declaration of the Rights of Man and of the Citizen",
+    "kind": "первичный, библиотечный или исследовательский источник",
+    "url": "https://www.elysee.fr/en/french-presidency/the-declaration-of-the-rights-of-man-and-of-the-citizen.md",
+    "coverage": {
+      "H-23": "Текст декларации 1789 года."
+    }
+  },
+  {
+    "id": "AN-GOUGES",
+    "title": "Assemblée nationale. Déclaration des droits de la femme et de la citoyenne",
+    "kind": "первичный, библиотечный или исследовательский источник",
+    "url": "https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/revolution-francaise/declaration-des-droits-de-la-femme-et-de-la-citoyenne-olympe-de-gouges",
+    "coverage": {
+      "H-23": "Публикация Олимпии де Гуж в 1791 году."
+    }
+  },
+  {
+    "id": "AN-1792",
+    "title": "Assemblée nationale. La Convention nationale et la fin de la royauté",
+    "kind": "первичный, библиотечный или исследовательский источник",
+    "url": "https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/revolution-francaise/la-convention-nationale-et-la-fin-de-la-royaute",
+    "coverage": {
+      "H-23": "Отмена монархии в сентябре 1792 года."
+    }
   }
 ]
