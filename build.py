@@ -185,7 +185,7 @@ for (author, title), refs in coverage_refs.items():
     books[key] = {"id": slug, "author": author, "title": title, "blocks": blocks, "notes": [],
                   "sources": refs, "chapters": lessons}
 assert all(b["chapters"] for b in books.values())
-source_index = [{k: s[k] for k in ("id", "title", "kind", "url")} for s in sources]
+source_ids = [s["id"] for s in sources]
 debates = json.loads((vault / "_служебное/debates.json").read_text(encoding="utf-8"))
 assert len({d["id"] for d in debates}) == len(debates)
 for debate in debates:
@@ -224,7 +224,7 @@ for code, guide in area_guides.items():
     steps = dict.fromkeys(r["step"] for r in records.values() if r["area"] == code)
     assert len(guide["checks"]) == len(steps), (code, len(steps))
     guide["checks"] = dict(zip(steps, guide["checks"]))
-data = {"areaGuides": area_guides, "reviewCounts": Counter(c["chapter"] for c in cards), "reviewHashes": review_hashes, "dailyCards": daily_cards, "fullText": search_entry, "people": people, "debates": debates, "books": list(books.values()), "payloads": payloads, "reviewChapters": sorted({c["chapter"] for c in cards}), "assetSizes": asset_sizes, "charts": charts, "terms": term_index, "timeline": timeline, "assessment": assessment, "areas": areas, "chapters": lesson_index, "records": list(records.values()), "weeks": weeks, "sources": source_index}
+data = {"areaGuides": area_guides, "reviewCounts": Counter(c["chapter"] for c in cards), "reviewHashes": review_hashes, "dailyCards": daily_cards, "fullText": search_entry, "people": people, "debates": debates, "books": list(books.values()), "payloads": payloads, "reviewChapters": sorted({c["chapter"] for c in cards}), "assetSizes": asset_sizes, "charts": charts, "terms": term_index, "timeline": timeline, "assessment": assessment, "areas": areas, "chapters": lesson_index, "records": list(records.values()), "weeks": weeks, "sourceIds": source_ids}
 (root/"site/catalogue.js").write_text("window.CATALOGUE = " + json.dumps(data, ensure_ascii=False) + ";\n", encoding="utf-8")
 public_base = "https://niksoul1881.github.io/gumanitar/"
 site_dir = root / "site"
