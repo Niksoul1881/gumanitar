@@ -5870,5 +5870,50 @@
     "coverage": {
       "H-15": "Региональное землепользование и интерпретация пыльцевых данных."
     }
+  },
+  {
+    "id": "H16-SRC-02",
+    "title": "Janet Martin. Medieval Russia",
+    "kind": "исторический, музейный или географический источник",
+    "url": "https://assets.cambridge.org/97805218/59165/frontmatter/9780521859165_frontmatter.pdf#page=17",
+    "coverage": {
+      "H-16": "Хронология переписи в Новгороде в 1259 году."
+    }
+  },
+  {
+    "id": "H16-SRC-03",
+    "title": "Harvard. Visualizing Historical Networks",
+    "kind": "исторический, музейный или географический источник",
+    "url": "https://histecon.fas.harvard.edu/visualizing/birchbark/index.html",
+    "coverage": {
+      "H-16": "Визуализация сохранившихся связей в переписке."
+    }
+  },
+  {
+    "id": "H16-SRC-04",
+    "title": "НКРЯ. Корпус берестяных грамот",
+    "kind": "исторический, музейный или географический источник",
+    "url": "https://ruscorpora.ru/en/corpus/birchbark",
+    "coverage": {
+      "H-16": "Метаданные, контекст находки и датировки."
+    }
+  },
+  {
+    "id": "H16-SRC-09",
+    "title": "The Cambridge History of the Mongol Empire. Rus Principalities",
+    "kind": "исторический, музейный или географический источник",
+    "url": "https://www.cambridge.org/core/books/cambridge-history-of-the-mongol-empire/rus-principalities/911C3421D072F30E76F46B3AD73DCA9D",
+    "coverage": {
+      "H-16": "Ханское признание власти и учёт ресурсов."
+    }
+  },
+  {
+    "id": "H16-SRC-10",
+    "title": "The New Cambridge Medieval History. Rus",
+    "kind": "исторический, музейный или географический источник",
+    "url": "https://www.cambridge.org/core/books/new-cambridge-medieval-history/rus/6477A3ACA0983FFDE88E67B36EB9BA6D",
+    "coverage": {
+      "H-16": "Спор о разрыве и преемственности после завоевания."
+    }
   }
 ]
