@@ -284,7 +284,8 @@ for (author, title), refs in coverage_refs.items():
     books[key] = {"id": slug, "author": author, "title": title, "blocks": blocks, "notes": [],
                   "sources": refs, "chapters": lessons}
 assert all(b["chapters"] for b in books.values())
-source_ids = [s["id"] for s in sources]
+referenced_sources = {id for record in records.values() for id in record.get("sources", [])}
+standalone_source_ids = [source["id"] for source in sources if source["id"] not in referenced_sources]
 debates = json.loads((vault / "_служебное/debates.json").read_text(encoding="utf-8"))
 assert len({d["id"] for d in debates}) == len(debates)
 for debate in debates:
@@ -327,8 +328,8 @@ payloads["areaChecks"] = write_payload("areaChecks", [[code, guide["checks"]] fo
 
 palette = json.loads((root / "area-palette.json").read_text(encoding="utf-8"))
 assert set(palette) == set(areas) and all(re.fullmatch(r"#[0-9A-Fa-f]{6}", color) for color in palette.values())
-data = {"areaPalette": palette, "areaGuides": {code: {"why": guide["why"]} for code, guide in area_guides.items()}, "reviewCounts": Counter(c["chapter"] for c in cards), "reviewHashes": review_hashes, "dailyCards": daily_cards, "fullText": search_entry, "people": people, "debates": debates, "books": list(books.values()), "payloads": payloads, "reviewChapters": sorted({c["chapter"] for c in cards}), "assetSizes": asset_sizes, "mediaPreviews": media_previews, "figureCredits": figure_credits, "diagramFigures": sorted(generated_figures), "charts": charts, "terms": term_index, "timeline": timeline, "assessment": assessment, "areas": areas, "chapters": lesson_index, "records": list(records.values()), "weeks": weeks, "sourceIds": source_ids}
-(root/"site/catalogue.js").write_text("window.CATALOGUE = " + json.dumps(data, ensure_ascii=False) + ";\n", encoding="utf-8")
+data = {"areaPalette": palette, "areaGuides": {code: {"why": guide["why"]} for code, guide in area_guides.items()}, "reviewCounts": Counter(c["chapter"] for c in cards), "reviewHashes": review_hashes, "dailyCards": daily_cards, "fullText": search_entry, "people": people, "debates": debates, "books": list(books.values()), "payloads": payloads, "reviewChapters": sorted({c["chapter"] for c in cards}), "assetSizes": asset_sizes, "mediaPreviews": media_previews, "figureCredits": figure_credits, "diagramFigures": sorted(generated_figures), "charts": charts, "terms": term_index, "timeline": timeline, "assessment": assessment, "areas": areas, "chapters": lesson_index, "records": [{key: value for key, value in record.items() if key != "visual"} for record in records.values()], "weeks": weeks, "standaloneSourceIds": standalone_source_ids}
+(root/"site/catalogue.js").write_text("window.CATALOGUE = " + json.dumps(data, ensure_ascii=False, separators=(",", ":")) + ";\n", encoding="utf-8")
 public_base = "https://niksoul1881.github.io/gumanitar/"
 site_dir = root / "site"
 read_dir = site_dir / "read"
