@@ -4142,5 +4142,41 @@
     "coverage": {
       "H-18": "Положения мира 1555 года и ограниченный круг признанных конфессий."
     }
+  },
+  {
+    "id": "OUP-MIL-REV",
+    "title": "Oxford Bibliographies. Military Revolutions",
+    "kind": "библиотечный или исследовательский источник",
+    "url": "https://academic.oup.com/reference/62399/reference-article-abstract/555373058",
+    "coverage": {
+      "H-19": "Историография гипотезы, Робертс и Паркер."
+    }
+  },
+  {
+    "id": "BOE-1694-LOAN",
+    "title": "Bank of England. Details of the 1694 loan",
+    "kind": "библиотечный или исследовательский источник",
+    "url": "https://www.bankofengland.co.uk/freedom-of-information/2020/details-of-the-bank-of-england-loan-to-the-government-in-1694",
+    "coverage": {
+      "H-19": "Сумма и процент первоначального займа."
+    }
+  },
+  {
+    "id": "BOE-1694-TAX",
+    "title": "Bank of England. Securities backing the 1694 loan",
+    "kind": "библиотечный или исследовательский источник",
+    "url": "https://www.bankofengland.co.uk/freedom-of-information/2015/28-august-2015-2",
+    "coverage": {
+      "H-19": "Налоговое обеспечение займа."
+    }
+  },
+  {
+    "id": "BOE-OWNERS",
+    "title": "Bank of England. Who owns the Bank of England?",
+    "kind": "библиотечный или исследовательский источник",
+    "url": "https://www.bankofengland.co.uk/explainers/who-owns-the-bank-of-england",
+    "coverage": {
+      "H-19": "Война с Францией и частная подписка на акции."
+    }
   }
 ]
