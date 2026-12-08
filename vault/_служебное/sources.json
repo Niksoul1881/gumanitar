@@ -2297,5 +2297,23 @@
     "coverage": {
       "R-11": "Последующая проверка условий эффекта."
     }
+  },
+  {
+    "id": "MONASH-ORAL-PRESENTATION",
+    "title": "Monash University. Develop an oral presentation",
+    "url": "https://www.monash.edu/student-academic-success/present-confidently/develop-an-oral-presentation",
+    "kind": "учебный источник",
+    "coverage": {
+      "R-12": "Устные ориентиры, паузы и репетиция."
+    }
+  },
+  {
+    "id": "STANFORD-ORAL-DELIVERY",
+    "title": "Stanford Oral Communication Program. Delivery",
+    "url": "https://oralcommprogram.stanford.edu/presentation-and-delivery/delivery",
+    "kind": "учебный источник",
+    "coverage": {
+      "R-12": "Голос, темп, паузы и интонационные акценты."
+    }
   }
 ]
