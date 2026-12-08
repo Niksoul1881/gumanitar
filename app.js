@@ -733,8 +733,29 @@ function chapterQuiz(entry){
  group.append(check,feedback);form.append(group);
  return form;
 }
+
+function inlineDebateSection(debate){
+ const box=el('details',''), content=el('div','');
+ box.className='inline-debate';box.tabIndex=-1;
+ box.append(el('summary','Сравнить версии · '+debate.question),content);
+ let initialized=false;
+ box.ontoggle=()=>{
+  if(!box.open||initialized)return;
+  initialized=true;
+  const more=el('a','Открыть в разделе споров →');more.href='#debate-'+debate.id;
+  content.append(...debateComparison(debate),more);
+ };
+ return box;
+}
 function renderReading(markdown, out=$('reading'), outline=null){
  out.replaceChildren();
+ const debate=outline&&debateById.get(debateByChapter.get(active));
+ let debateInserted=false;
+ const insertDebate=()=>{
+  if(!debate||debateInserted)return;
+  const card=inlineDebateSection(debate);out.append(card);
+  addOutlineStop(outline,card,'Сравнить версии');debateInserted=true;
+ };
  const notes=new Map(), lines=[], numbering=new Map();
  let definition='';
  for(const raw of markdown.trim().split('\n')){
@@ -799,6 +820,7 @@ function renderReading(markdown, out=$('reading'), outline=null){
   }
   if(line.startsWith('## ')){
    practice=/^## (?:Практика|Тренажёр)(?::|\s|$)/.test(line);question='';prose='';
+   if(practice)insertDebate();
    const heading=el(outline?'h2':'h3',line.slice(3));
    heading.tabIndex=-1;
    out.append(heading);
@@ -863,6 +885,7 @@ function renderReading(markdown, out=$('reading'), outline=null){
    rail.append(...margin.map(([,note])=>note));row.append(para,rail);out.append(row);
   }else out.append(para);
  }
+ insertDebate();
 }
 function prepareOffline(){
  const status=$('offline-status'),lesson=active;
@@ -1598,6 +1621,10 @@ function renderDebate(id=currentDebate){
  for(const a of $('debate-list').children)a.setAttribute('aria-current',a.href.endsWith('#debate-'+currentDebate)?'true':'false');
  const host=$('debate-panel'), title=el('h2',debate.question);
  title.tabIndex=-1;
+ host.replaceChildren(title,topicLink(debate.chapter,'Читать главу '+debate.chapter+' →'),...debateComparison(debate));
+ return title;
+}
+function debateComparison(debate){
  const controls=el('div',''), compare=el('div','');
  controls.className='debate-controls';compare.className='debate-compare';
  const current=debateChoices.get(debate.id)||[0,1];
@@ -1627,8 +1654,8 @@ function renderDebate(id=currentDebate){
  };
  const practice=el('details','');practice.className='lesson-evidence debate-practice';
  practice.append(el('summary','Сверить своё рассуждение'),el('p',debate.hint));
- host.replaceChildren(title,topicLink(debate.chapter,'Читать главу '+debate.chapter+' →'),controls,compare,el('h3','Проверь на примере'),el('p',debate.test),practice);
- update();return title;
+ update();
+ return [controls,compare,el('h3','Проверь на примере'),el('p',debate.test),practice];
 }
 const historicalYears=[
  {year:1914,id:'H-29',note:'До начала Первой мировой войны. Сравни, где проходят границы Австро-Венгрии и Германии.'},
