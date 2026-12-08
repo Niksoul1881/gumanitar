@@ -167,7 +167,7 @@ const themeLabels={system:'Системная',light:'Светлая',dark:'Тё
 let theme='system',latest='';
 try{theme=localStorage.getItem('eg-theme')||theme;latest=localStorage.getItem('eg-latest')||'';}catch{}
 if(!themeOptions.includes(theme))theme='system';
-function applyTheme(){if(document.documentElement)document.documentElement.dataset.theme=theme;$('theme').textContent=themeLabels[theme];}
+function applyTheme(){if(document.documentElement)document.documentElement.dataset.theme=theme;const toggle=$('theme');toggle.textContent=themeLabels[theme];toggle.setAttribute('aria-label',themeLabels[theme]+' · сменить цветовую тему');}
 applyTheme();
 $('theme').onclick=()=>{theme=themeOptions[(themeOptions.indexOf(theme)+1)%themeOptions.length];try{writePersonal({'eg-theme':theme});}catch{}applyTheme();};
 function updateContinue(){
