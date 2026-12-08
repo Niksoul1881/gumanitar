@@ -5127,5 +5127,23 @@
     "coverage": {
       "S-14": "Формальные и неформальные группы."
     }
+  },
+  {
+    "id": "ASCH-1955-PRESSURE",
+    "title": "Solomon Asch. Opinions and Social Pressure",
+    "kind": "учебный или исследовательский источник",
+    "url": "https://web.mit.edu/curhan/www/docs/Articles/15341_Readings/Influence_Compliance/Asch_1955_Opinions_and_social_pressure.pdf",
+    "coverage": {
+      "S-15": "Сравнение длин линий и доля ответов при давлении большинства."
+    }
+  },
+  {
+    "id": "BURGER-2009-MILGRAM",
+    "title": "Jerry Burger. Replicating Milgram",
+    "kind": "учебный или исследовательский источник",
+    "url": "https://www.apa.org/pubs/journals/releases/amp-64-1-1.pdf",
+    "coverage": {
+      "S-15": "Описание исходного результата Милгрэма и ограничений частичного повторения."
+    }
   }
 ]
