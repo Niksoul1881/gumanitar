@@ -6,6 +6,7 @@ class Element {
  append(...nodes){this.children.push(...nodes)}
  replaceChildren(...nodes){this.children=nodes}
  setAttribute(k,v){this.attrs[k]=v}
+ getAttribute(k){return this.attrs[k]??null;}
  addEventListener(){}
  scrollIntoView(){}
  focus(){}
@@ -392,3 +393,13 @@ for(const name of ['index.html',...Object.keys(env.window.CATALOGUE.chapters).ma
  assert.equal(fs.readFileSync('site/'+images[0][1]).readUInt16BE(0),0xffd8,name);
 }
 console.log('Share covers: one valid JPEG for home and every published lesson');
+
+location.hash='#A-02';handlers.hashchange();
+assert.equal(get('reader-outline-toggle').hidden,false);
+assert.equal(get('chapter-outline').attrs['data-folded'],'true');
+get('reader-outline-toggle').onclick();
+assert.equal(get('reader-outline-toggle').attrs['aria-expanded'],'true');
+assert.equal(get('chapter-outline').attrs['data-folded'],'false');
+get('reader-outline-toggle').onclick();
+assert.equal(get('chapter-outline').attrs['data-folded'],'true');
+console.log('Reader outline: collapsed by default and accessible toggle');

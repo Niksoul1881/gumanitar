@@ -324,3 +324,18 @@ button[aria-pressed=true],button:hover{color:var(--paper)}
 
 #reading img{height:auto}
 #topics-more{display:block;margin:1rem auto}
+
+.reader-outline-toggle{display:none}
+#reading [data-reading-focus=true]{background:color-mix(in srgb,var(--subject) 7%,var(--paper));box-shadow:-3px 0 var(--subject);border-radius:0 6px 6px 0}
+#chapter[data-focus=true] .reader-outline-toggle{display:none}
+@media(max-width:700px){
+ .reader-outline-toggle{display:inline-flex;align-items:center;margin-bottom:.75rem}
+ .reader-layout #chapter-outline[data-folded=true]{display:none}
+}
+@media(prefers-reduced-motion:no-preference){
+ ::view-transition-group(area-opening){animation-duration:.32s;animation-timing-function:cubic-bezier(.2,.8,.2,1)}
+ ::view-transition-old(root),::view-transition-new(root){animation-duration:.18s}
+}
+@media(prefers-reduced-motion:reduce){
+ ::view-transition-group(*),::view-transition-old(*),::view-transition-new(*){animation-duration:0s!important}
+}
