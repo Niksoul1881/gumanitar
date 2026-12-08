@@ -4667,7 +4667,8 @@
     "kind": "первичный, библиотечный или исследовательский источник",
     "url": "https://history.state.gov/milestones/1989-1992/fall-of-communism",
     "coverage": {
-      "H-34": "Падение Берлинской стены и региональные преобразования 1989 года."
+      "H-34": "Падение Берлинской стены и региональные преобразования 1989 года.",
+      "S-17": "Создание «Солидарности», военное положение и переговоры."
     }
   },
   {
@@ -5154,6 +5155,24 @@
     "url": "https://books.google.com/books/about/The_logic_of_collective_action.html?id=jzTeOLtf7_wC",
     "coverage": {
       "S-16": "Стимулы к вкладу и различие общих и избирательных выгод."
+    }
+  },
+  {
+    "id": "OPENSTAX-SOCIAL-MOVEMENTS",
+    "title": "OpenStax. Social Movements",
+    "kind": "учебный или исследовательский источник",
+    "url": "https://openstax.org/books/introduction-sociology-3e/pages/21-2-social-movements",
+    "coverage": {
+      "S-17": "Типология движений, мобилизация ресурсов и рамка требований."
+    }
+  },
+  {
+    "id": "IPN-POLAND-ELECTIONS-1989",
+    "title": "Institute of National Remembrance. The elections of 4 June 1989",
+    "kind": "учебный или исследовательский источник",
+    "url": "https://eng.ipn.gov.pl/en/digital-resources/articles/7364%2CThe-elections-of-4-June-1989-The-defeat-of-the-communist-system-and-the-triumph-.html",
+    "coverage": {
+      "S-17": "Условия и результаты частично свободных выборов."
     }
   }
 ]
