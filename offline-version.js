@@ -1,0 +1,1 @@
+self.EG_OFFLINE_REV = "d1a08f248a96449f";
