@@ -456,3 +456,14 @@ assert.equal(get('graph-area').value,'A');
 assert.equal(get('graph').hidden,false);
 assert.equal(get('graph-topic').children.length,env.window.CATALOGUE.records.filter(r=>r.area==='A').length);
 console.log('Area pages: learning outcomes, list and ladder, prerequisite info, scoped graph');
+
+location.hash='#A-02';handlers.hashchange();
+assert.equal(get('lesson-reading-time').hidden,false);
+assert(Number.isInteger(env.window.CATALOGUE.records.find(r=>r.id==='A-02').minutes));
+const figure=get('reading').children.find(e=>e.className==='reader-figure');
+assert(figure.children.some(e=>e.tag==='figcaption'));
+figure.children.find(e=>e.tag==='button').onclick();
+assert.equal(get('figure-dialog').open,true);
+assert.equal(get('figure-dialog-image').src,'assets/A-02.svg');
+assert(get('chapter-outline').children.length>=3);
+console.log('Reader: reading estimate, contextual outline, caption and figure zoom');

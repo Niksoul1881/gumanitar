@@ -387,3 +387,21 @@ button[aria-pressed=true],button:hover{color:var(--paper)}
 .area-topic-meta{min-width:0;color:var(--muted);font-size:.84rem;padding:.15rem 0}
 .area-step .area-topic-meta a{display:inline-flex}
 .area-flat{padding-inline:1rem}
+
+.lesson-reading-time{display:inline-block;margin-inline-start:.6rem;font-size:.85rem;color:var(--muted)}
+.chapter-outline button[aria-current=location]{border-left:3px solid var(--subject);background:var(--wash);color:var(--ink);font-weight:750}
+.callout-summary{scroll-margin-top:7rem}
+@supports(backdrop-filter:blur(16px)){#reading .callout-summary{background:var(--glass);backdrop-filter:blur(16px)}}
+@media(prefers-reduced-transparency:reduce){#reading .callout-summary{background:var(--wash);backdrop-filter:none}}
+.reader-figure{margin:1rem 0 1.65rem;overflow-wrap:anywhere}
+.reader-figure figcaption{font:.86rem/1.5 Inter,system-ui,sans-serif;color:var(--muted);margin:.35rem 0}
+.reader-figure button{font:.85rem Inter,system-ui,sans-serif}
+#figure-dialog{width:min(1040px,calc(100% - 24px));max-height:calc(100dvh - 24px);padding:clamp(.65rem,2vw,1.3rem);border:1px solid var(--line);border-radius:20px;background:var(--surface);color:var(--ink)}
+#figure-dialog::backdrop{background:#1210159c}
+#figure-dialog-image{display:block;width:100%;height:auto;max-height:72dvh;object-fit:contain}
+#figure-dialog-caption{color:var(--muted)}
+.lesson-preview{position:relative}
+.lesson-preview-card{visibility:hidden;position:absolute;z-index:4;inset-block-start:100%;inset-inline-start:0;transform:translateX(var(--preview-shift,0));width:min(18rem,calc(100vw - 36px));padding:.65rem;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:11px;box-shadow:0 10px 24px #0002;font:.86rem/1.4 Inter,system-ui,sans-serif}
+.lesson-preview-card small{display:block;color:var(--muted);margin-top:.25rem}
+.lesson-preview:hover .lesson-preview-card,.lesson-preview:focus-within .lesson-preview-card{visibility:visible}
+@media(max-width:850px){.lesson-preview-card{position:fixed;inset:auto 12px calc(66px + env(safe-area-inset-bottom));width:auto;transform:none}}

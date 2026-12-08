@@ -1,6 +1,6 @@
 from collections import Counter
 from pathlib import Path
-from math import isfinite
+from math import ceil, isfinite
 from html import escape
 from struct import unpack
 import unicodedata
@@ -52,6 +52,12 @@ for path in (vault / "01_Области").rglob("*.md"):
         raise ValueError(f"{path.stem}: source comparison requires the verified flag")
     records[path.stem]["editorial"] = "compared" if compared else "checked" if checked else "draft"
     records[path.stem]["sources"] = []
+    reading_parts = re.split(r"(?m)^(?=## )", text)
+    prose = "\n".join(part for part in reading_parts
+                      if not re.match(r"^## (?:Практика|Тренажёр|Карточки|Вопросы для повторения|Отчёт)", part))
+    prose = re.sub(r"https?://[^\s)]+", "", prose)
+    word_count = len(re.findall(r"[А-Яа-яЁёA-Za-z]+(?:[-–][А-Яа-яЁёA-Za-z]+)*", prose))
+    records[path.stem]["minutes"] = max(1, ceil(word_count / 210))
     chapters[path.stem] = text
     match = re.search(r"^## (?:Вопросы для повторения|Карточки для повторения)\n(.*?)(?=^## |\Z)", text, re.M | re.S)
     if match:
