@@ -377,3 +377,13 @@ button[aria-pressed=true],button:hover{color:var(--paper)}
 .today-review{border-top:4px solid #977144!important}.today-question{border-top:4px solid #79584e!important}.today-route{border-top:4px solid #55725f!important}
 @media(max-width:850px){.today-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.today-question{grid-column:span 2;grid-row:2}}
 @media(max-width:480px){.today-grid{grid-template-columns:minmax(0,1fr)}.today-question{grid-column:auto;grid-row:auto}}
+
+#area-why{max-width:54ch}
+.area-start-info{border:1px solid var(--line);border-left:4px solid var(--subject);border-radius:14px;background:var(--surface);padding:.7rem 1rem;margin:0 0 1rem;overflow-wrap:anywhere}
+.area-start-info>strong{display:block;color:var(--muted)}
+.area-views{display:flex;flex-wrap:wrap;gap:.45rem;margin:1rem 0}
+.area-views a,.area-start-info a{display:inline-flex;align-items:center;min-height:44px}
+.area-step .area-check{color:var(--ink);background:var(--wash);padding:.65rem .75rem;border-radius:10px;overflow-wrap:anywhere}
+.area-topic-meta{min-width:0;color:var(--muted);font-size:.84rem;padding:.15rem 0}
+.area-step .area-topic-meta a{display:inline-flex}
+.area-flat{padding-inline:1rem}
