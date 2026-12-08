@@ -99,8 +99,16 @@ function render(){
 }
 function renderReading(markdown, out=$('reading'), outline=null){
  out.replaceChildren();
- let quote=null, list=null, table=null;
+ const notes=new Map(), lines=[], numbering=new Map();
+ let definition='';
  for(const raw of markdown.trim().split('\n')){
+  const match=raw.match(/^\[\^([\w-]+)\]:\s*(.+)$/);
+  if(match){definition=match[1];notes.set(definition,match[2]);continue;}
+  if(definition&&/^(?: {4}|\t)\S/.test(raw)){notes.set(definition,notes.get(definition)+' '+raw.trim());continue;}
+  definition='';lines.push(raw);
+ }
+ let quote=null, list=null, table=null;
+ for(const raw of lines){
   const line=raw.trim();
   if(line.startsWith('|') && line.endsWith('|')){
    const cells=line.slice(1,-1).split('|').map(s=>s.trim());
@@ -149,15 +157,37 @@ function renderReading(markdown, out=$('reading'), outline=null){
    continue;
   }
   if(!line)continue;
-  const para=el('p','');
-  for(const [i,part] of line.split(/(\[[^\]]+\]\(https:\/\/[^)]+\)|\[\[[A-Z]-\d+\]\])/).entries()){
+  const para=el('p',''), margin=[];
+  for(const [i,part] of line.split(/(\[[^\]]+\]\(https:\/\/[^)]+\)|\[\[[A-Z]-\d+\]\]|\[\^[\w-]+\])/).entries()){
    if(i%2===0){para.append(document.createTextNode(part));continue;}
+   if(part.startsWith('[^')){
+    const key=part.slice(2,-1);
+    if(!notes.has(key)){para.append(document.createTextNode(part));continue;}
+    if(!numbering.has(key))numbering.set(key,numbering.size+1);
+    const number=numbering.get(key), marker=el('button',String(number)), note=el('span',number+' · '+notes.get(key));
+    marker.type='button';marker.className='sidenote-marker';note.className='sidenote-card';
+    note.id='sidenote-'+out.children.length+'-'+margin.length;
+    marker.setAttribute('aria-label','Сноска '+number);
+    marker.setAttribute('aria-controls',note.id);
+    marker.setAttribute('aria-expanded','false');
+    note.hidden=true;
+    marker.onclick=()=>{
+     const open=note.hidden;
+     for(const [other,card] of margin){card.hidden=true;other.setAttribute('aria-expanded','false');}
+     note.hidden=!open;marker.setAttribute('aria-expanded',String(open));
+    };
+    margin.push([marker,note]);para.append(marker);continue;
+   }
    const a=el('a','');const wiki=part.startsWith('[[');
    if(wiki){para.append(topicLink(part.slice(2,-2)));continue;}
    else{const pieces=part.match(/^\[([^\]]+)\]\((https:\/\/[^)]+)\)$/);a.textContent=pieces[1];a.href=pieces[2];}
    para.append(a);
   }
-  out.append(para);
+  if(margin.length){
+   const row=el('div',''), rail=el('div','');
+   row.className='sidenote-row'; rail.className='sidenote-rail';
+   rail.append(...margin.map(([,note])=>note));row.append(para,rail);out.append(row);
+  }else out.append(para);
  }
 }
 function prepareOffline(){

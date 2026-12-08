@@ -48,6 +48,17 @@ assert(links(get('chapter-context')).includes('#A-02'));
 location.hash='#A-02';handlers.hashchange();
 assert.equal(get('chapter-outline').hidden,false);
 assert.equal(images(get('reading')).length,1);
+const sidenote=get('reading').children.find(e=>e.className==='sidenote-row');
+const marker=sidenote.children[0].children.find(e=>e.className==='sidenote-marker');
+const note=sidenote.children[1].children[0];
+assert.equal(note.hidden,true);
+assert.equal(marker.attrs['aria-controls'],note.id);
+marker.onclick();
+assert.equal(note.hidden,false);
+assert.equal(marker.attrs['aria-expanded'],'true');
+marker.onclick();
+assert.equal(note.hidden,true);
+
 get('bookmark').onclick();
 assert.equal(get('bookmark').attrs['aria-pressed'],'true');
 get('note-toggle').onclick();
