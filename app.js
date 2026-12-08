@@ -117,6 +117,7 @@ function setupEvidence(r){
  }
  if(refs.children.length)list.append(refs);else list.append(el('p','Источники пока не связаны с указателем.'));
 }
+function directArea(){return location.pathname.match(/\/area\/([A-Z])\.html$/)?.[1]||'';}
 function directChapter(){return location.pathname.match(/\/read\/([A-Z]-\d+)\.html$/)?.[1]||'';}
 window.LESSONS||={};
 const lessonRequests=new Map();
@@ -205,6 +206,7 @@ function showAreas(){
  closeSiteMenu();history.replaceState(null,'',homePath());mode('catalogue');
  $('area-map-title').focus({preventScroll:true});$('area-map-title').scrollIntoView({block:'start'});
 }
+$('area-back').onclick=e=>{e.preventDefault();showAreas();};
 $('open-map').onclick=showAreas;
 $('mobile-areas').onclick=showAreas;
 $('site-home').onclick=e=>{
@@ -710,7 +712,10 @@ function openAreaFromTile(code,tile){
 }
 let areaLayout='ladder';
 function renderArea(code,navigation=true){
+ const staticArea=$('area-detail').dataset.staticArea!==undefined&&directArea()===code;
+ delete $('area-detail').dataset.staticArea;
  lastArea=code;mode('area-detail');
+ $('area-permalink').href=sitePath('area/'+code+'.html');$('area-permalink').hidden=false;
  const rows=d.records.filter(r=>r.area===code);
  const ready=rows.filter(r=>d.chapters[r.id]);
  const finished=ready.filter(r=>read[r.id]).length;
@@ -767,7 +772,7 @@ function renderArea(code,navigation=true){
   const check=el('p','Этап освоен, если '+d.areaGuides[code].checks[name]+'.');check.className='area-check';
   step.append(index,h,el('p',items.filter(r=>d.chapters[r.id]&&read[r.id]).length+' / '+items.length+' прочитано'),check,list);out.append(step);
  }
- if(navigation){$('area-title').focus({preventScroll:true});$('area-detail').scrollIntoView();}
+ if(navigation&&!staticArea){$('area-title').focus({preventScroll:true});$('area-detail').scrollIntoView();}
 }
 for(const [id,layout] of [['area-view-ladder','ladder'],['area-view-list','list']]){
  $(id).onclick=()=>{areaLayout=layout;if(lastArea)renderArea(lastArea,false);};
@@ -1396,7 +1401,7 @@ function chapter(){
   if(d.sources.some(s=>s.id===id)){mode('sources');renderSources(id);}
   return;
  }
- const code=location.hash.match(/^#area-([A-Z])$/)?.[1];
+ const code=location.hash.match(/^#area-([A-Z])$/)?.[1]||(!location.hash&&directArea());
  if(code&&Object.hasOwn(d.areas,code)){renderArea(code);return;}
  if(!location.hash&&currentMode==='area-detail'){mode('catalogue');$('area-map').scrollIntoView();return;}
  const week=location.hash.match(/^#week-([1-9]|1[0-2])$/)?.[1];
@@ -1496,9 +1501,9 @@ for(const [id,title] of [['','Все области'],...Object.entries(d.areas)
 }
 for(const [id,title] of Object.entries(d.areas)){
  const rows=d.records.filter(r=>r.area===id);
- const tile=el('button','');tile.className='area-tile';tile.setAttribute('style','--subject:'+accent[id]);
+ const tile=el('a','');tile.href=sitePath('area/'+id+'.html');tile.className='area-tile';tile.setAttribute('style','--subject:'+accent[id]);
  tile.append(el('span',id),el('strong',title),el('small',rows.filter(r=>d.chapters[r.id]).length+' / '+rows.length+' глав'));
- tile.onclick=()=>openAreaFromTile(id,tile);
+ tile.onclick=e=>{if(e?.metaKey||e?.ctrlKey||e?.shiftKey||e?.altKey)return;e?.preventDefault();openAreaFromTile(id,tile);};
  $('area-map').append(tile);
 }
 const routeIds=text=>[...new Set(text.match(/[A-Z]-\d+/g)||[])].filter(id=>byId.has(id));
