@@ -4947,5 +4947,32 @@
     "coverage": {
       "S-06": "Сравнение людей около проходного балла и пределы проверки эффекта документа."
     }
+  },
+  {
+    "id": "ILO-ISCO-TASKS",
+    "title": "ILOSTAT. International Standard Classification of Occupations",
+    "kind": "учебный или исследовательский источник",
+    "url": "https://ilostat.ilo.org/methods/concepts-and-definitions/classification-occupation/",
+    "coverage": {
+      "S-07": "Различие между конкретной работой и группой работ со сходными задачами."
+    }
+  },
+  {
+    "id": "SMITH-DIVISION-LABOUR",
+    "title": "Adam Smith. Wealth of Nations, Book I, Chapter 1",
+    "kind": "учебный или исследовательский источник",
+    "url": "https://en.marxists.info/reference/archive/smith-adam/works/wealth-of-nations/book01/ch01.htm",
+    "coverage": {
+      "S-07": "Классический пример специализации операций."
+    }
+  },
+  {
+    "id": "OPENSTAX-WORK-ECONOMY",
+    "title": "OpenStax. Work and the Economy",
+    "kind": "учебный или исследовательский источник",
+    "url": "https://openstax.org/books/introduction-sociology-3e/pages/18-introduction-to-work-and-the-economy",
+    "coverage": {
+      "S-07": "Взаимозависимость и органическая солидарность у Дюркгейма."
+    }
   }
 ]
