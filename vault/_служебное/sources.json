@@ -3604,7 +3604,8 @@
       "H-08": "Современные берега на обзорной карте центров и памятника.",
       "H-10": "Современная береговая основа карты.",
       "H-11": "Современная береговая основа карты.",
-      "H-13": "Современная береговая основа карты."
+      "H-13": "Современная береговая основа карты.",
+      "H-14": "Современная береговая основа карты."
     }
   },
   {
@@ -3904,6 +3905,69 @@
     "url": "https://www.iranicaonline.org/articles/capar-or-capar-turk/",
     "coverage": {
       "H-13": "Станции смены лошадей, официальные поездки и содержание инфраструктуры."
+    }
+  },
+  {
+    "id": "UNESCO-SILK-ABOUT",
+    "title": "UNESCO. About the Silk Roads",
+    "kind": "исторический, археологический или географический источник",
+    "url": "https://www.unesco.org/en/silk-roads/about-silk-roads",
+    "coverage": {
+      "H-14": "Сухопутные и морские ветви, посредники и отсутствие единого маршрута."
+    }
+  },
+  {
+    "id": "UNESCO-CHANGAN-TIANSHAN",
+    "title": "UNESCO. Routes Network of Chang’an-Tianshan Corridor",
+    "kind": "исторический, археологический или географический источник",
+    "url": "https://whc.unesco.org/en/list/1442/",
+    "coverage": {
+      "H-14": "Инфраструктура сухопутного коридора: поселения, вода, станции и караван-сараи."
+    }
+  },
+  {
+    "id": "UNESCO-SILK-UZBEK",
+    "title": "UNESCO. Silk Roads Sites in Uzbekistan",
+    "kind": "исторический, археологический или географический источник",
+    "url": "https://whc.unesco.org/en/tentativelists/5500/",
+    "coverage": {
+      "H-14": "Самарканд и пересечение путей в Центральной Азии."
+    }
+  },
+  {
+    "id": "OER-INDIAN-OCEAN",
+    "title": "OER Project. Indian Ocean Trade & Commerce",
+    "kind": "исторический, археологический или географический источник",
+    "url": "https://www.oerproject.com/en/oer-materials/oer-media/html-articles/ap-world-history/unit2/indian-ocean-trade-routes",
+    "coverage": {
+      "H-14": "Муссонная сезонность и средневековые морские сети."
+    }
+  },
+  {
+    "id": "OER-CALICUT",
+    "title": "OER Project. Indian Ocean Trade Routes",
+    "kind": "исторический, археологический или географический источник",
+    "url": "https://www.oerproject.com/OER-Materials/OER-Media/HTML-Articles/Origins/Unit5/Indian-Ocean-Routes?share=embed",
+    "coverage": {
+      "H-14": "Каликут на Малабарском берегу и организация морских переходов."
+    }
+  },
+  {
+    "id": "SMITHSONIAN-BELITUNG-GUY",
+    "title": "John Guy. Rare and Strange Goods",
+    "kind": "исторический, археологический или географический источник",
+    "url": "https://asia.si.edu/wp-content/uploads/2023/06/shipwrecked-02-guy.pdf#page=2",
+    "coverage": {
+      "H-14": "Танский груз Белитунга, датирующая чаша и Гуанчжоу в истории морской торговли."
+    }
+  },
+  {
+    "id": "SMARTHISTORY-BELITUNG",
+    "title": "Smarthistory. The Indian Ocean World and the Belitung Wreck",
+    "kind": "исторический, археологический или географический источник",
+    "url": "https://smarthistory.org/indian-ocean-belitung-wreck",
+    "coverage": {
+      "H-14": "Керамика, датировка находки и ограничения при восстановлении рейса."
     }
   }
 ]
