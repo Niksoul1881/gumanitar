@@ -2534,5 +2534,23 @@
     "coverage": {
       "L-03": "Текстовые признаки повествовательной ненадёжности."
     }
+  },
+  {
+    "id": "PUSHKIN-STATIONMASTER-RVB",
+    "title": "А. С. Пушкин. Станционный смотритель",
+    "url": "https://rvb.ru/pushkin/01text/06prose/01prose/0861.htm",
+    "kind": "первичный источник",
+    "coverage": {
+      "L-04": "Первичный текст для проверки последовательности визитов и рассказов."
+    }
+  },
+  {
+    "id": "TUEBINGEN-NARRATIVE-TIME",
+    "title": "University of Tübingen. Time",
+    "url": "https://uni-tuebingen.de/en/233933",
+    "kind": "справочный источник",
+    "coverage": {
+      "L-04": "Порядок, длительность и частота в нарратологии."
+    }
   }
 ]
