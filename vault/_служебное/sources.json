@@ -4178,5 +4178,32 @@
     "coverage": {
       "H-19": "Война с Францией и частная подписка на акции."
     }
+  },
+  {
+    "id": "MET-COURT-SPLENDOR",
+    "title": "Metropolitan Museum. Courtly Splendor in the Islamic World",
+    "kind": "библиотечный или исследовательский источник",
+    "url": "https://www.metmuseum.org/learn/educators/curriculum-resources/art-of-the-islamic-world/unit-five",
+    "coverage": {
+      "H-20": "Придворное искусство и патронаж трёх исламских империй."
+    }
+  },
+  {
+    "id": "COLUMBIA-QING-GRANDEUR",
+    "title": "Columbia University. The Grandeur of the Qing",
+    "kind": "библиотечный или исследовательский источник",
+    "url": "https://afe.easia.columbia.edu/qing/index.html",
+    "coverage": {
+      "H-20": "Маньчжурская династия, 1644 год и устройство империи."
+    }
+  },
+  {
+    "id": "IM-GUNPOWDER-REALMS",
+    "title": "Islam Museum. The Gunpowder Empires",
+    "kind": "библиотечный или исследовательский источник",
+    "url": "https://www.islam.museum/en/period/gunpowder-empires/",
+    "coverage": {
+      "H-20": "Традиционный состав сравнительной категории."
+    }
   }
 ]
