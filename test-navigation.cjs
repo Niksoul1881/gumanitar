@@ -301,3 +301,13 @@ location.hash='#library';handlers.hashchange();
 get('library-block').value=book.blocks[0];get('library-block').onchange();
 assert.equal(get('library-list').children.length,books.filter(b=>b.blocks.includes(book.blocks[0])).length);
 console.log('Library: exact-source coverage, area filter and chapter return passed');
+
+location.hash='#A-02';handlers.hashchange();
+assert.equal(get('editorial-badge').attrs['data-status'],'draft');
+assert.equal(get('lesson-evidence').hidden,false);
+assert(links(get('lesson-evidence-list')).includes('#source-GEERTZ-THICK-DESCRIPTION'));
+assert.equal(new Set(env.window.CATALOGUE.sources.map(s=>s.id)).size,env.window.CATALOGUE.sources.length);
+location.hash='#A-14';handlers.hashchange();
+assert.equal(get('editorial-badge').attrs['data-status'],'planned');
+assert.equal(get('lesson-evidence').hidden,true);
+console.log('Editorial status: shown independently of progress, sources linked and IDs unique');

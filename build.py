@@ -37,8 +37,18 @@ for path in (vault / "01_Области").rglob("*.md"):
     if path.stem not in records:
         raise ValueError(f"Unknown chapter: {path.name}")
     text = path.read_text(encoding="utf-8")
+    frontmatter = ""
     if text.startswith("---\n"):
-        text = text.split("\n---\n", 1)[1]
+        frontmatter, text = text[4:].split("\n---\n", 1)
+    def flag(name):
+        match = re.search(rf"^{re.escape(name)}:\s*(true|false)\s*(?:#.*)?$", frontmatter, re.M)
+        return bool(match and match[1] == "true")
+    checked = flag("проверен")
+    compared = flag("сверен_с_текстом")
+    if compared and not checked:
+        raise ValueError(f"{path.stem}: source comparison requires the verified flag")
+    records[path.stem]["editorial"] = "compared" if compared else "checked" if checked else "draft"
+    records[path.stem]["sources"] = []
     chapters[path.stem] = text
     match = re.search(r"^## (?:Вопросы для повторения|Карточки для повторения)\n(.*?)(?=^## |\Z)", text, re.M | re.S)
     if match:
@@ -50,16 +60,21 @@ for path in (vault / "01_Области").rglob("*.md"):
         (assets / name).write_bytes((path.parent / name).read_bytes())
 sources = json.loads((vault / "_служебное/sources.json").read_text(encoding="utf-8"))
 registered = set()
+source_ids = set()
 covered = set()
 for source in sources:
     url = source["url"]
     if not url.startswith("https://") or url in registered:
         raise ValueError(f"Invalid or duplicate source URL: {url}")
     registered.add(url)
+    if source["id"] in source_ids:
+        raise ValueError(f"Duplicate source ID: {source['id']}")
+    source_ids.add(source["id"])
     for chapter, note in source["coverage"].items():
         if chapter not in chapters or f"]({url})" not in chapters[chapter] or not note.strip():
             raise ValueError(f"Unverified coverage link: {source['id']} -> {chapter}")
         covered.add((chapter, url))
+        records[chapter]["sources"].append(source["id"])
 for chapter, content in chapters.items():
     for url in re.findall(r"\]\((https://[^)]+)\)", content):
         if (chapter, url) not in covered:
