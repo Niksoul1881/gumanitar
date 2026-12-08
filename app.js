@@ -443,23 +443,29 @@ function saveReader(change){
 }
 function showBookmark(){
  const marked=!!reader[active]?.bookmark;
- $('bookmark').setAttribute('aria-pressed',String(marked));
+ for(const id of ['bookmark','dock-bookmark'])$(id).setAttribute('aria-pressed',String(marked));
  $('bookmark').textContent=marked?'Закладка ✓':'В закладки';
 }
-$('bookmark').onclick=()=>{
+$('bookmark').onclick=$('dock-bookmark').onclick=()=>{
  if(saveReader({bookmark:!reader[active]?.bookmark})){showBookmark();return;}
  $('bookmark').textContent='Не удалось сохранить';
 };
-function closeNote(){
- $('note-toggle').setAttribute('aria-expanded','false');
- $('note-panel').hidden=true;
+
+const noteDialog=$('note-dialog');
+function setNoteExpanded(open){
+ for(const id of ['note-toggle','dock-note'])$(id).setAttribute('aria-expanded',String(open));
+ $('note-panel').hidden=!open;
 }
-$('note-toggle').onclick=()=>{
- if(!$('note-panel').hidden){closeNote();return;}
- $('note-toggle').setAttribute('aria-expanded','true');
- $('note-panel').hidden=false;
- $('note-text').focus();
-};
+function closeNote(){
+ setNoteExpanded(false);
+ if(noteDialog.open)noteDialog.close();
+}
+function openNote(){
+ if(noteDialog.open){closeNote();return;}
+ setNoteExpanded(true);noteDialog.showModal();$('note-text').focus();
+}
+$('note-toggle').onclick=$('dock-note').onclick=openNote;
+noteDialog.addEventListener('close',()=>setNoteExpanded(false));
 $('note-save').onclick=()=>{
  const note=$('note-text').value.trim(), applied=$('note-applied').checked===true;
  if(applied&&!note){$('note-status').textContent='Добавь текст работы или опиши, где применил знания.';return;}
@@ -903,7 +909,7 @@ window.addEventListener('resize',scheduleMeasure);
 window.addEventListener('pagehide',()=>{measureReader();savePosition();});
 function applyFocus(){
  $('chapter').setAttribute('data-focus',String(focusMode));
- $('lesson-focus').textContent=focusMode?'Выйти из фокуса':'Режим фокуса';
+ $('lesson-focus').textContent='Фокус';
  $('lesson-focus').setAttribute('aria-pressed',String(focusMode));
 }
 $('lesson-focus').onclick=()=>{

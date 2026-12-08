@@ -468,3 +468,16 @@ button[aria-pressed=true],button:hover{color:var(--paper)}
 
 .figure-evidence{display:flex;flex-wrap:wrap;column-gap:.6rem;font:.8rem/1.5 Inter,system-ui,sans-serif;color:var(--muted)}
 .figure-evidence a{display:inline-flex;align-items:center;min-height:44px}
+
+#note-dialog{width:min(calc(100% - 24px),39rem);max-height:calc(100dvh - 24px);padding:1rem;border:1px solid var(--line);border-radius:20px;background:var(--surface);color:var(--ink);box-shadow:0 12px 35px #0003}
+#note-dialog::backdrop{background:#12101565}
+#note-dialog h2{margin:.25rem 0;font-size:clamp(1.3rem,4vw,1.8rem)}
+#note-dialog .note-panel{padding:.25rem 0 0;margin:0;border:0}
+#reader-dock a{min-width:44px}
+#reader-dock button{padding-inline:.55rem}
+@media(max-width:480px){
+ #reader-dock{width:100%;gap:.2rem}
+ #reader-dock button{padding-inline:.35rem;font-size:.81rem}
+ #reader-dock a{padding-inline:.25rem}
+ #reader-dock .dock-direction{display:none}
+}
