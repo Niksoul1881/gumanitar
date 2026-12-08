@@ -3174,5 +3174,41 @@
     "coverage": {
       "L-22": "Датировка и характер правовой перемены в положении крепостных."
     }
+  },
+  {
+    "id": "LOC-PRIMARY-START",
+    "title": "Library of Congress. Getting Started with Primary Sources",
+    "kind": "архивный или учебный источник",
+    "url": "https://www.loc.gov/programs/teachers/getting-started-with-primary-sources/",
+    "coverage": {
+      "M-02": "Работа с происхождением, перспективой, контекстом и сравнением источников."
+    }
+  },
+  {
+    "id": "LOC-DRAFTING-DECLARATION",
+    "title": "Library of Congress. Declaring Independence: Drafting the Documents",
+    "kind": "архивный или учебный источник",
+    "url": "https://www.loc.gov/exhibits/declara/declara4.html",
+    "coverage": {
+      "M-02": "Фрагмент ранней рукописи, черновик и этапы перехода к принятому тексту."
+    }
+  },
+  {
+    "id": "LOC-DECLARATION-COMPARE",
+    "title": "Library of Congress. Declaration of Independence: Making Comparisons",
+    "kind": "архивный или учебный источник",
+    "url": "https://www.loc.gov/static/classroom-materials/declaration-of-independence-from-rough-draft-to-proclamation/documents/comparisons.pdf",
+    "coverage": {
+      "M-02": "Учебное сопоставление текстов с указанием различий версий."
+    }
+  },
+  {
+    "id": "NARA-DECLARATION",
+    "title": "National Archives. Declaration of Independence",
+    "kind": "архивный или учебный источник",
+    "url": "https://www.archives.gov/milestone-documents/declaration-of-independence",
+    "coverage": {
+      "M-02": "Официальный текст, изображение экземпляра и сведения об этапах принятия и изготовления."
+    }
   }
 ]
