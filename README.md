@@ -62,3 +62,7 @@ git commit -m "Update public edition"
 $edition = git subtree split --prefix=site HEAD
 git push origin "${edition}:refs/heads/gh-pages"
 ```
+
+## Приёмка дизайна
+
+[Протокол приёмки](DESIGN-ACCEPTANCE.md) фиксирует замеры, границы проверок и оставшиеся пункты ТЗ.
