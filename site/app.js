@@ -514,7 +514,7 @@ function linkedText(text){
  for(const part of text.split(/([A-Z]-\d+)/))p.append(byId.has(part)?topicLink(part):document.createTextNode(part));
  return p;
 }
-function mode(name){closeSiteMenu();if(currentMode==='chapter'&&name!=='chapter')savePosition();currentMode=name;if(name==='route'){buildRoute();updateRoute();}if(name==='catalogue')prepareHome();$('home-hero').hidden=name!=='catalogue';for(const id of ['catalogue','route','practice','sources','chapter','area-detail','graph','progress','atlas','timeline','glossary','library','debates','people']) $(id).hidden=id!==name; document.querySelectorAll('[data-mode]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.mode===name)));$('mobile-areas').setAttribute('aria-pressed',String(name==='area-detail'));}
+function mode(name){closeSiteMenu();if(name!=='chapter')dismissTermHint();if(currentMode==='chapter'&&name!=='chapter')savePosition();currentMode=name;if(name==='route'){buildRoute();updateRoute();}if(name==='catalogue')prepareHome();$('home-hero').hidden=name!=='catalogue';for(const id of ['catalogue','route','practice','sources','chapter','area-detail','graph','progress','atlas','timeline','glossary','library','debates','people']) $(id).hidden=id!==name; document.querySelectorAll('[data-mode]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.mode===name)));$('mobile-areas').setAttribute('aria-pressed',String(name==='area-detail'));}
 const readerKey='eg-reader-v1';
 let reader={};
 try{reader=JSON.parse(localStorage.getItem(readerKey)||'{}')||{};}catch{}
@@ -761,6 +761,82 @@ function chapterQuiz(entry){
  return form;
 }
 
+
+let activeTermHint=null;
+function dismissTermHint(restore=false){activeTermHint?.close(restore);}
+function termHint(term,label,number){
+ const holder=el('span',''), toggle=el('button',label), box=el('span','');
+ holder.className='inline-term';toggle.type='button';
+ box.className='inline-term-card';box.hidden=true;box.id='term-hint-'+number;
+ box.setAttribute('popover','manual');
+ toggle.setAttribute('aria-controls',box.id);toggle.setAttribute('aria-expanded','false');
+ const text=el('span',''), link=el('a','В словарь →'), dismiss=el('button','Закрыть');
+ link.href='#term-'+term.id;dismiss.type='button';dismiss.className='term-hint-close';
+ box.append(el('strong',term.title),text,link,dismiss);
+ let pinned=false, pending=false, suppressFocus=false, hoverTimer=0;
+ function place(){
+  if(box.hidden||!toggle.getBoundingClientRect||typeof window.innerWidth!=='number'||window.innerWidth<=700)return;
+  const r=toggle.getBoundingClientRect(), panel=box.getBoundingClientRect();
+  if(!pinned&&(r.bottom<0||r.top>window.innerHeight)){close();return;}
+  const above=r.top-panel.height-5, below=r.bottom+5;
+  const top=below+panel.height>window.innerHeight-12&&above>=12?above:below;
+  const x=Math.max(12,Math.min(r.left,window.innerWidth-panel.width-12));
+  const y=Math.max(12,Math.min(top,window.innerHeight-panel.height-12));
+  box.style.setProperty('--term-x',x+'px');box.style.setProperty('--term-y',y+'px');
+ }
+ function close(restore=false){
+  if(hoverTimer)clearTimeout(hoverTimer);hoverTimer=0;pinned=false;
+  if(!box.hidden){box.hidePopover?.();box.hidden=true;}
+  toggle.setAttribute('aria-expanded','false');
+  if(activeTermHint===hint)activeTermHint=null;
+  if(restore){suppressFocus=true;toggle.focus({preventScroll:true});suppressFocus=false;}
+ }
+ function open(pin=false){
+  if(toggle.isConnected===false||toggle.closest?.('[hidden]'))return;
+  if(hoverTimer)clearTimeout(hoverTimer);hoverTimer=0;
+  if(activeTermHint&&activeTermHint!==hint)dismissTermHint();
+  const wasHidden=box.hidden;
+  activeTermHint=hint;pinned=pinned||pin;
+  box.hidden=false;toggle.setAttribute('aria-expanded','true');
+  if(wasHidden)box.showPopover?.();
+  const display=()=>{
+   pending=false;
+   text.textContent=glossaryDetails().get(term.id)?.definition||'Определение не найдено.';
+   place();
+  };
+  if(window.ENCYCLOPEDIA_DATA.glossary)display();
+  else if(!pending){
+   pending=true;text.textContent='Загружаю определение…';
+   loadPayload('glossary').then(display,()=>{
+    pending=false;text.textContent='Определение не загрузилось. Открой карточку снова при подключении к сети.';place();
+   });
+  }
+  place();
+ }
+ const hint={holder,close,place};
+ const cancelHover=()=>{if(hoverTimer)clearTimeout(hoverTimer);hoverTimer=0;};
+ const leave=e=>{
+  if(e.pointerType!=='mouse'||pinned||holder.contains(e.relatedTarget))return;
+  cancelHover();hoverTimer=setTimeout(()=>{if(!pinned&&!holder.contains(document.activeElement))close();},220);
+ };
+ toggle.addEventListener('pointerenter',e=>{
+  if(e.pointerType!=='mouse'||pinned)return;
+  cancelHover();hoverTimer=setTimeout(()=>open(),120);
+ });
+ toggle.addEventListener('pointerleave',leave);
+ box.addEventListener('pointerenter',cancelHover);
+ box.addEventListener('pointerleave',leave);
+ holder.addEventListener('focusout',e=>{if(!pinned&&!holder.contains(e.relatedTarget))close();});
+ toggle.addEventListener('focus',()=>{if(!suppressFocus)open();});
+ toggle.onclick=()=>pinned?close():open(true);
+ dismiss.onclick=()=>close(true);
+ holder.append(toggle,box);
+ return holder;
+}
+document.addEventListener?.('pointerdown',e=>{if(activeTermHint&&!activeTermHint.holder.contains(e.target))dismissTermHint();});
+window.addEventListener('scroll',()=>activeTermHint?.place(),{passive:true});
+window.addEventListener('resize',()=>activeTermHint?.place());
+window.addEventListener('keydown',e=>{if(e.key==='Escape'&&activeTermHint){e.preventDefault();dismissTermHint(true);}});
 function inlineDebateSection(debate){
  const box=el('details',''), content=el('div','');
  box.className='inline-debate';box.tabIndex=-1;
@@ -775,6 +851,8 @@ function inlineDebateSection(debate){
  return box;
 }
 function renderReading(markdown, out=$('reading'), outline=null){
+ if(outline)dismissTermHint();
+ let termCount=0;
  out.replaceChildren();
  const debate=outline&&debateById.get(debateByChapter.get(active));
  let debateInserted=false;
@@ -868,19 +946,7 @@ function renderReading(markdown, out=$('reading'), outline=null){
    if(termRef){
     const t=termsById.get(termRef[1]);
     if(!t){para.append(document.createTextNode(termRef[2]));continue;}
-    const holder=el('span',''), toggle=el('button',termRef[2]), box=el('span','');
-    holder.className='inline-term';toggle.type='button';toggle.setAttribute('aria-expanded','false');
-    box.className='inline-term-card';box.hidden=true;
-    const link=el('a','В словарь →');link.href='#term-'+t.id;
-    const text=el('span','');box.append(el('strong',t.title),text,link);
-    toggle.onclick=()=>{
-     box.hidden=!box.hidden;toggle.setAttribute('aria-expanded',String(!box.hidden));
-     if(box.hidden)return;
-     const show=()=>{text.textContent=glossaryDetails().get(t.id)?.definition||'Определение не найдено.';};
-     if(window.ENCYCLOPEDIA_DATA.glossary)show();
-     else{ text.textContent='Загружаю определение…';loadPayload('glossary').then(show,()=>{text.textContent='Определение не загрузилось. Попробуй открыть его ещё раз при подключении к сети.';}); }
-    };
-    holder.append(toggle,box);para.append(holder);continue;
+    para.append(termHint(t,termRef[2],++termCount));continue;
    }
    if(part.startsWith('[^')){
     const key=part.slice(2,-1);
