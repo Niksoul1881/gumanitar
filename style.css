@@ -486,3 +486,11 @@ button[aria-pressed=true],button:hover{color:var(--paper)}
 .lesson-review h2{margin:.25rem 0;font-size:clamp(1.3rem,4vw,1.8rem)}
 .lesson-review p{margin:.4rem 0 .75rem;color:var(--muted)}
 #review-back-to-chapter{display:inline-flex;align-items:center;min-height:44px}
+
+.review-choices{min-width:0;display:grid;gap:.45rem;margin:0 0 .75rem;padding:.65rem;border:1px solid var(--line);border-radius:14px}
+.review-choices button{text-align:start;overflow-wrap:anywhere;min-height:44px}
+.review-choice-result:empty{display:none}
+.review-choice-result{border-inline-start:3px solid var(--accent);padding-inline-start:.6rem}
+.review-flashcard{touch-action:pan-y pinch-zoom}
+.review-swipe-hint{display:none;color:var(--muted);font-size:.86rem}
+@media(any-pointer:coarse){.review-swipe-hint{display:block}}
