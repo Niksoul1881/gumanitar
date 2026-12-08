@@ -224,8 +224,8 @@ button,input,.primary{min-height:44px;border-radius:12px}kbd{font-size:.72rem;co
 .data-links{display:flex;align-items:center;gap:.45rem 1rem;flex-wrap:wrap}
 .data-links a{display:inline-flex;align-items:center;min-height:44px}
 
-@font-face{font-family:Inter;src:url('fonts/inter-ru-en.woff2') format('woff2');font-style:normal;font-weight:400 800;font-display:swap}
-@font-face{font-family:Literata;src:url('fonts/literata-ru-en.woff2') format('woff2');font-style:normal;font-weight:400 750;font-display:swap}
+@font-face{font-family:Inter;src:url('fonts/inter-ru-en.woff2') format('woff2');font-style:normal;font-weight:400 800;font-display:optional}
+@font-face{font-family:Literata;src:url('fonts/literata-ru-en.woff2') format('woff2');font-style:normal;font-weight:400 750;font-display:optional}
 body,.hero h1,.area-cover .screen-title,.route-cover .screen-title,.graph-cover .screen-title,.practice-cover .screen-title{font-family:Inter,system-ui,sans-serif}
 h2,h3,.hero h1 em,.reader-layout #reading{font-family:Literata,Georgia,serif}
 .hero h1 em{font-style:normal;font-weight:550;letter-spacing:-.07em}
