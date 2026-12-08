@@ -384,3 +384,11 @@ assert.equal(get('topics').children.length,24);
 get('topics-more').onclick();
 assert.equal(get('topics').children.length,48);
 console.log('First render: page-size cap, separate glossary definitions and reserved image geometry passed');
+
+for(const name of ['index.html',...Object.keys(env.window.CATALOGUE.chapters).map(id=>'read/'+id+'.html')]){
+ const html=fs.readFileSync('site/'+name,'utf8');
+ const images=[...html.matchAll(/property="og:image" content="https:\/\/niksoul1881\.github\.io\/gumanitar\/(og\/[^"]+)"/g)];
+ assert.equal(images.length,1,name);
+ assert.equal(fs.readFileSync('site/'+images[0][1]).readUInt16BE(0),0xffd8,name);
+}
+console.log('Share covers: one valid JPEG for home and every published lesson');

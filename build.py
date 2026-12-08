@@ -202,6 +202,31 @@ read_dir = site_dir / "read"
 read_dir.mkdir(exist_ok=True)
 page_template = (site_dir / "index.html").read_text(encoding="utf-8")
 page_template = re.sub(r'\b(src|href)="((?:fonts|icons|assets)/[^"]+|(?:manifest\.webmanifest|style\.css|catalogue\.js|app\.js|review\.tsv))"', r'\1="../\2"', page_template)
+def og_cover(id, title, area):
+    key = "\n".join(("paper-og-v1", id, title, area))
+    version = hashlib.sha256(key.encode("utf-8")).hexdigest()[:12]
+    name = f"og/{id}.{version}.jpg"
+    if not (site_dir / name).is_file():
+        return ""
+    return (f'<meta property="og:image" content="{public_base}{name}">'
+            '<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">'
+            f'<meta property="og:image:alt" content="{escape(title, quote=True)}">'
+            '<meta name="twitter:card" content="summary_large_image">')
+
+home_cover = og_cover("atlas", "Пойми, как устроен мир", "Энциклопедия гуманитарных наук")
+cover_marker = r"<!-- home-cover:start -->.*?<!-- home-cover:end -->"
+if home_cover:
+    home_tags = ('<meta property="og:type" content="website">'
+                 f'<meta property="og:url" content="{public_base}">'
+                 '<meta property="og:title" content="Элитный гуманитарий">'
+                 '<meta property="og:description" content="Энциклопедия, учебные маршруты и тренажёр.">'
+                 + home_cover)
+    home_path = site_dir / "index.html"
+    raw_home = home_path.read_text(encoding="utf-8")
+    new_home = re.sub(cover_marker, lambda _: "<!-- home-cover:start -->"+home_tags+"<!-- home-cover:end -->", raw_home, count=1)
+    if new_home != raw_home:
+        home_path.write_text(new_home, encoding="utf-8")
+page_template = re.sub(cover_marker, "", page_template, count=1)
 urls = [public_base]
 for id, text in sorted(chapters.items()):
     title = records[id]["title"]
@@ -221,7 +246,7 @@ for id, text in sorted(chapters.items()):
     html = page_template.replace("<title>Элитный гуманитарий</title>", f"<title>{escape(title)} — Элитный гуманитарий</title>", 1)
     html = re.sub(r'<meta name="description" content="[^"]*">', lambda _: f'<meta name="description" content="{escape(description, quote=True)}">', html, count=1)
     html = html.replace(f'<link rel="canonical" href="{public_base}">', f'<link rel="canonical" href="{link}">', 1)
-    html = html.replace("</head>", f'<meta property="og:type" content="article"><meta property="og:url" content="{link}"><meta property="og:title" content="{escape(title, quote=True)}"><meta property="og:description" content="{escape(description, quote=True)}"><script type="application/ld+json">{json_ld}</script></head>', 1)
+    html = html.replace("</head>", f'<meta property="og:type" content="article"><meta property="og:url" content="{link}"><meta property="og:title" content="{escape(title, quote=True)}"><meta property="og:description" content="{escape(description, quote=True)}">{og_cover(id, title, areas[records[id]["area"]])}<script type="application/ld+json">{json_ld}</script></head>', 1)
     html = html.replace('<section class="hero" id="home-hero">', '<section class="hero" id="home-hero" hidden>', 1)
     html = html.replace('<section id="catalogue">', '<section id="catalogue" hidden>', 1)
     html = html.replace('id="chapter-title" tabindex="-1"></h1>',f'id="chapter-title" tabindex="-1">{escape(title)}</h1>',1)
