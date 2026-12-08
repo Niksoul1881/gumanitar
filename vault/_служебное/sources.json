@@ -3111,5 +3111,41 @@
     "coverage": {
       "L-20": "Роль аудитории в движении, переработке и переосмыслении массовых сообщений."
     }
+  },
+  {
+    "id": "AASSMANN-CANON",
+    "title": "Алейда Ассман. Canon and Archive",
+    "kind": "исследование или библиотечный источник",
+    "url": "https://www.degruyterbrill.com/document/doi/10.1515/9783110207262.2.97/html",
+    "coverage": {
+      "L-21": "Различение активно обращающейся памяти и сохранения в архиве."
+    }
+  },
+  {
+    "id": "JASSMANN-MEMORY",
+    "title": "Ян Ассман. Memory and Culture",
+    "kind": "исследование или библиотечный источник",
+    "url": "https://academic.oup.com/book/32700/chapter-abstract/271491087",
+    "coverage": {
+      "L-21": "Культурная память, её опоры и различие между каноном и архивом."
+    }
+  },
+  {
+    "id": "FOLGER-FIRST-FOLIO",
+    "title": "Folger Shakespeare Library. Shakespeare First Folio",
+    "kind": "исследование или библиотечный источник",
+    "url": "https://www.folger.edu/explore/shakespeare-in-print/first-folio/",
+    "coverage": {
+      "L-21": "Фолио 1623 года, 36 пьес и 18 ранее не печатавшихся текстов."
+    }
+  },
+  {
+    "id": "LOC-FILM-REGISTRY-FAQ",
+    "title": "Library of Congress. National Film Registry FAQ",
+    "kind": "исследование или библиотечный источник",
+    "url": "https://www.loc.gov/programs/national-film-preservation-board/film-registry/frequently-asked-questions/",
+    "coverage": {
+      "L-21": "Публичные номинации, экспертное обсуждение и цели реестра."
+    }
   }
 ]
