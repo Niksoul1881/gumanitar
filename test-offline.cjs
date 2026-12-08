@@ -1,0 +1,55 @@
+const fs=require('node:fs/promises'),os=require('node:os'),path=require('node:path');
+const {spawn}=require('node:child_process');const assert=require('node:assert/strict');
+const root=path.resolve(__dirname,'site');
+(async()=>{
+ const dir=await fs.mkdtemp(path.join(os.tmpdir(),'gumanitar-offline-'));
+ assert(process.env.CHROME_PATH,'Set CHROME_PATH to local Chrome');
+ const chrome=spawn(process.env.CHROME_PATH,['--headless=new','--remote-debugging-port=0','--user-data-dir='+dir,'about:blank'],{windowsHide:true,stdio:'ignore'});
+ let cutNetwork=false;
+ const server=require('node:http').createServer(async(req,res)=>{
+  if(cutNetwork){req.socket.destroy();return;}
+  if(req.url.startsWith('/sw.js'))await new Promise(r=>setTimeout(r,1500));
+  try{const address=new URL(req.url,'http://127.0.0.1');const file=path.resolve(root,'.'+decodeURIComponent(address.pathname==='/'?'/index.html':address.pathname));assert(file.startsWith(root+path.sep));const ext=path.extname(file);res.setHeader('content-type',ext==='.js'?'text/javascript':ext==='.html'?'text/html; charset=utf-8':ext==='.css'?'text/css':'application/octet-stream');res.end(await fs.readFile(file));}catch{res.statusCode=404;res.end();}
+ });
+ await new Promise(ok=>server.listen(0,'127.0.0.1',ok));
+ let ws;
+ try{
+  let port;for(let i=0;i<80;i++){try{port=(await fs.readFile(path.join(dir,'DevToolsActivePort'),'utf8')).split('\n')[0];if(port)break;}catch{}await new Promise(r=>setTimeout(r,150));}
+  assert(port);
+  const [page]=await (await fetch('http://127.0.0.1:'+port+'/json/list')).json();
+  ws=new WebSocket(page.webSocketDebuggerUrl);
+  await new Promise((ok,no)=>{ws.onopen=ok;ws.onerror=no;});
+  let id=0;const calls=new Map();
+  ws.onmessage=e=>{const m=JSON.parse(e.data);if(calls.has(m.id)){const [ok,no]=calls.get(m.id);calls.delete(m.id);m.error?no(m.error):ok(m.result);}};
+  const c=(method,params={})=>new Promise((ok,no)=>{calls.set(++id,[ok,no]);ws.send(JSON.stringify({id,method,params}));});
+  const ev=async expression=>{const r=await c('Runtime.evaluate',{expression,returnByValue:true});if(r.exceptionDetails)throw Error(r.exceptionDetails.exception?.description);return r.result.value;};
+
+ const until=async expression=>{for(let i=0;i<80;i++){if(await ev(expression))return;await new Promise(r=>setTimeout(r,75));}throw Error(expression);};
+
+
+ const origin='http://127.0.0.1:'+server.address().port;
+ await c('Page.navigate',{url:origin+'/#practice-E-01'});
+ await until("!!document.querySelector('.review-flashcard')");
+ assert.equal(await ev("!!navigator.serviceWorker.controller"),false,'test must exercise first visit before control');
+ await until("!!navigator.serviceWorker.controller");
+ await until("!!window.CATALOGUE.payloads.review");
+ const cached=async fragment=>{
+  const r=await c('Runtime.evaluate',{expression:"caches.open('eg-lesson-chunks-v1').then(c=>c.keys()).then(keys=>keys.some(k=>k.url.includes("+JSON.stringify(fragment)+")))",awaitPromise:true,returnByValue:true});
+  return r.result.value;
+ };
+ for(let i=0;i<80&&!(await cached('/data/review.'));i++)await new Promise(r=>setTimeout(r,75));
+ assert(await cached('/data/review.'),'first-visit review data not cached');
+ await c('Page.navigate',{url:origin+'/read/E-01.html'});
+ await until("!!document.querySelector('.chapter-quiz')");
+ for(let i=0;i<80&&!(await cached('/lessons/E-01.'));i++)await new Promise(r=>setTimeout(r,75));
+ assert(await cached('/lessons/E-01.'),'lesson not cached');
+ cutNetwork=true;
+ await c('Page.navigate',{url:origin+'/read/E-01.html?cold=offline'});
+ await until("location.hash==='#E-01' && !!document.querySelector('.chapter-quiz')");
+ await ev("document.querySelector('#lesson-review-link').click()");
+ await until("location.hash==='#practice-E-01' && !!document.querySelector('.review-flashcard')");
+ await ev("document.querySelector('button[aria-controls=review-answer]').click();document.querySelector('.review-actions button:nth-child(3)').click()");
+ assert(await ev("Object.values(JSON.parse(localStorage.getItem('eg-review-v1'))).some(v=>v.days===1)"));
+ console.log('Offline: first-visit review cached before worker control, direct chapter reopens, review persists offline');
+ }finally{ws?.close();chrome.kill();server.close();}
+})().catch(e=>{console.error(e);process.exitCode=1;});

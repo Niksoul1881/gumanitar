@@ -45,6 +45,7 @@ node test-navigation.cjs
 $env:CHROME_PATH = 'C:/Program Files/Google/Chrome/Application/chrome.exe'
 $env:AXE_PATH = 'C:/path/to/axe.min.js'
 node test-design.cjs
+node test-offline.cjs
 ```
 
 Для `test-design.cjs` нужен Node.js 22+. Без `AXE_PATH` проверяются только вёрстка и навигация. Сценарий запускает свой локальный сервер, внешний URL не нужен.
