@@ -5479,5 +5479,41 @@
     "coverage": {
       "O-14": "Предварительный, уточнённый и окончательный выборочный выпуск и ежегодная корректировка."
     }
+  },
+  {
+    "id": "UNESCO-HISTORIC-URBAN-LANDSCAPE",
+    "title": "ЮНЕСКО. Historic Urban Landscape",
+    "kind": "рекомендация",
+    "url": "https://whc.unesco.org/en/hul",
+    "coverage": {
+      "O-15": "Городское наследие в контексте развития, планирования и жизни района."
+    }
+  },
+  {
+    "id": "WORLD-BANK-MAPUTO-ACCESSIBILITY",
+    "title": "Всемирный банк. Доклад по метрополии Мапуту",
+    "kind": "аналитический доклад",
+    "url": "https://documents1.worldbank.org/curated/en/099420106232227348/pdf/P1710480a459ca07e080f40fd30100417a8.pdf",
+    "coverage": {
+      "O-15": "Карта доступности рабочих мест на общественном транспорте за 60 минут и различия между районами."
+    }
+  },
+  {
+    "id": "NYCEDC-HIGH-LINE",
+    "title": "NYCEDC. The High Line",
+    "kind": "официальный обзор проекта",
+    "url": "https://edc.nyc/project/high-line",
+    "coverage": {
+      "O-15": "Грузовое прошлое линии, преобразование в общественный парк и открытие первого участка в 2009 году."
+    }
+  },
+  {
+    "id": "TFL-ELIZABETH-LINE-EVALUATION",
+    "title": "TfL и Department for Transport. Elizabeth line post-opening evaluation",
+    "kind": "оценочный отчёт",
+    "url": "https://content.tfl.gov.uk/elizabeth-line-post-opening-evaluation-full-report.pdf",
+    "coverage": {
+      "O-15": "Оценка связности, транспортной работы, спроса на поездки и изменений на параллельных линиях."
+    }
   }
 ]
