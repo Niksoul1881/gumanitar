@@ -16,6 +16,10 @@ const isData=address=>{
  const u=new URL(address,scope);
  return u.origin===scope.origin && u.pathname.startsWith(scope.pathname+'data/') && /^(review|sources|glossary)\.[0-9a-f]{12}\.js$/.test(u.pathname.split('/').pop());
 };
+const isSearchAsset=address=>{
+ const u=new URL(address,scope);
+ return u.origin===scope.origin&&u.pathname.startsWith(scope.pathname)&&/^pagefind\/[0-9a-f]{12}\/[A-Za-z0-9_./-]+$/.test(u.pathname.slice(scope.pathname.length));
+};
 const isImage=address=>{
  const u=new URL(address,scope);
  return u.origin===scope.origin && u.pathname.startsWith(scope.pathname+'assets/') && /\.(svg|png|webp|avif)$/i.test(u.pathname);
@@ -35,7 +39,7 @@ self.addEventListener('activate',event=>{
  })());
 });
 async function saveFile(address){
- const cache=await caches.open(isLesson(address)||isData(address)?lessonCache:CACHE);
+ const cache=await caches.open(isLesson(address)||isData(address)||isSearchAsset(address)?lessonCache:CACHE);
  const existing=await cache.match(address);
  if(existing)return existing;
  const response=await fetch(address);
@@ -60,7 +64,7 @@ self.addEventListener('fetch',event=>{
   event.respondWith(fetch(request).catch(()=>Response.redirect(url('#'+id),302)));
  }else if(shellUrls.has(u.origin+u.pathname)){
   event.respondWith(caches.open(CACHE).then(async cache=>(await cache.match(u.origin+u.pathname))||fetch(request)));
- }else if(isImage(request.url)||isLesson(request.url)||isData(request.url)){
+ }else if(isImage(request.url)||isLesson(request.url)||isData(request.url)||isSearchAsset(request.url)){
   event.respondWith(saveFile(request.url));
  }
 });

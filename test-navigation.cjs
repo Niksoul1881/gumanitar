@@ -403,3 +403,7 @@ assert.equal(get('chapter-outline').attrs['data-folded'],'false');
 get('reader-outline-toggle').onclick();
 assert.equal(get('chapter-outline').attrs['data-folded'],'true');
 console.log('Reader outline: collapsed by default and accessible toggle');
+
+assert(/^pagefind\/[a-f0-9]{12}\/pagefind\.js$/.test(env.window.CATALOGUE.fullText));
+assert(fs.statSync('site/'+env.window.CATALOGUE.fullText).size>1000);
+console.log('Full-text search: versioned Pagefind bundle is present');

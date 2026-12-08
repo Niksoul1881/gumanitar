@@ -194,7 +194,12 @@ for person in people:
     assert set(person["chapters"]) <= evidence, (person["id"], set(person["chapters"]) - evidence)
     if person["debate"]:
         assert any(d["id"] == person["debate"] and d["chapter"] in person["chapters"] for d in debates)
-data = {"people": people, "debates": debates, "books": list(books.values()), "payloads": payloads, "reviewChapters": sorted({c["chapter"] for c in cards}), "assetSizes": asset_sizes, "charts": charts, "terms": term_index, "timeline": timeline, "assessment": assessment, "areas": areas, "chapters": lesson_index, "records": list(records.values()), "weeks": weeks, "sources": source_index}
+search_pointer = root / "site/pagefind-current.txt"
+search_version = search_pointer.read_text(encoding="ascii").strip() if search_pointer.is_file() else ""
+search_entry = f"pagefind/{search_version}/pagefind.js"
+if not re.fullmatch(r"[0-9a-f]{12}", search_version) or not (root / "site" / search_entry).is_file():
+    search_entry = ""
+data = {"fullText": search_entry, "people": people, "debates": debates, "books": list(books.values()), "payloads": payloads, "reviewChapters": sorted({c["chapter"] for c in cards}), "assetSizes": asset_sizes, "charts": charts, "terms": term_index, "timeline": timeline, "assessment": assessment, "areas": areas, "chapters": lesson_index, "records": list(records.values()), "weeks": weeks, "sources": source_index}
 (root/"site/catalogue.js").write_text("window.CATALOGUE = " + json.dumps(data, ensure_ascii=False) + ";\n", encoding="utf-8")
 public_base = "https://niksoul1881.github.io/gumanitar/"
 site_dir = root / "site"

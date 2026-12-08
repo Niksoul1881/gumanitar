@@ -228,7 +228,50 @@ function nearWord(a,b){
  }
  return errors+a.length-i+b.length-j<=1;
 }
-let searchItems=[], searchAt=-1, searchOrigin=null;
+let searchItems=[], searchAt=-1, searchOrigin=null, fullSearchTimer=0, fullSearchToken=0, pagefindPromise=null;
+function commandResult(item){
+ const a=el('a','');a.href=item.url;
+ a.append(el('strong',item.name),el('small',item.tag));
+ if(item.excerpt){
+  const preview=el('span','');let marked=false;
+  for(const part of item.excerpt.split(/(<mark>|<\/mark>)/g)){
+   if(part==='<mark>'){marked=true;continue;}
+   if(part==='</mark>'){marked=false;continue;}
+   if(part)preview.append(marked?el('mark',part):document.createTextNode(part));
+  }
+  a.append(preview);
+ }
+ a.onclick=()=>{searchOrigin=null;searchDialog.close();};
+ a.onfocus=()=>selectSearch(searchItems.indexOf(a));
+ searchItems.push(a);return a;
+}
+function fullTextResults(query, eligible, headline, token){
+ const status=$('command-text-status'), out=$('command-text-results');
+ const current=()=>token===fullSearchToken&&searchDialog.open;
+ if(!current())return;
+ status.textContent='Ищу по тексту глав…';
+ pagefindPromise||=import(sitePath(d.fullText)).catch(error=>{pagefindPromise=null;throw error;});
+ pagefindPromise.then(index=>index.search(query)).then(async matches=>{
+  if(!current())return;
+  const rows=[];
+  const idFrom=r=>r.url?.match(/\/read\/([A-Z]-\d+)(?:\.html|\/)?(?:$|#)/)?.[1];
+  for(let i=0;i<Math.min(matches.results.length,36)&&rows.length<6;i+=6){
+   const batch=await Promise.all(matches.results.slice(i,i+6).map(r=>r.data().catch(()=>null)));
+   if(!current())return;
+   for(const hit of batch){
+    const id=hit&&idFrom(hit), r=id&&byId.get(id);
+    if(!r||!eligible.has(id)||headline.has(id)||rows.some(row=>row.url==='#'+id))continue;
+    rows.push({name:r.title,tag:r.id+' · '+d.areas[r.area],url:'#'+r.id,excerpt:hit.excerpt||''});
+    if(rows.length===6)break;
+   }
+  }
+  if(!current())return;
+  status.textContent=rows.length?'По тексту глав: '+rows.length:'Дополнительных совпадений по тексту нет.';
+  if(rows.length){const section=el('section','');section.append(el('h3','Совпадения в тексте'),...rows.map(commandResult));out.append(section);}
+ }).catch(()=>{
+  if(current())status.textContent='Поиск по тексту недоступен. Поиск по названиям продолжает работать.';
+ });
+}
 function paintSearch(){
  const input=norm(searchInput.value.trim()),filters={};
  const words=input.replace(/(область|статус):(?:"([^"]+)"|(\S+))/g,(_,key,q,w)=>{filters[key]=q||w;return '';}).trim().split(/\s+/).filter(Boolean);
@@ -243,21 +286,25 @@ function paintSearch(){
   groups.push(['Источники',d.sources.map(s=>({name:s.title,tag:s.kind,url:'#source-'+s.id,score:searchRank(s.title,words)}))]);
  }
  const out=$('command-results');out.replaceChildren();searchItems=[];searchAt=-1;
+ $('command-text-results').replaceChildren();$('command-text-status').textContent='';
+ if(fullSearchTimer)clearTimeout(fullSearchTimer);const fullToken=++fullSearchToken,headline=new Set();
  let total=0;
  for(const [label,items] of groups){
   const ranked=items.filter(x=>x.score>=0).sort((a,b)=>b.score-a.score);total+=ranked.length;
   if(!ranked.length)continue;
   const section=el('section','');section.append(el('h3',label));
   for(const item of ranked.slice(0,8)){
-   const a=el('a','');a.href=item.url;
-   a.append(el('strong',item.name),el('small',item.tag));
-   a.onclick=()=>{searchOrigin=null;searchDialog.close();};
-   a.onfocus=()=>selectSearch(searchItems.indexOf(a));
-   searchItems.push(a);section.append(a);
+   if(label==='Главы и темы')headline.add(item.url.slice(1));
+   section.append(commandResult(item));
   }
   out.append(section);
  }
- $('command-count').textContent=total?('Показано '+searchItems.length+' из '+total):'Совпадений нет. Попробуй убрать фильтр или сократить запрос.';
+ $('command-count').textContent=total?('Показано '+searchItems.length+' из '+total):'По названиям совпадений нет.';
+ const query=words.join(' ');
+ if(d.fullText&&siteRoot&&query.length>=3&&!/^[a-z]-\d+$/i.test(query)&&filters.статус!=='в-плане'){
+  const eligible=new Set(rows.filter(r=>d.chapters[r.url.slice(1)]).map(r=>r.url.slice(1)));
+  fullSearchTimer=setTimeout(()=>fullTextResults(query,eligible,headline,fullToken),180);
+ }
 }
 function selectSearch(i){
  searchAt=i;
