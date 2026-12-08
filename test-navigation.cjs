@@ -594,3 +594,11 @@ for(const item of env.window.CATALOGUE.debates){
  assert(links(inline).includes('#debate-'+item.id));
 }
 console.log('Reader debates: all editorial comparisons load inline on demand');
+
+location.hash='#E-01';handlers.hashchange();
+const mermaidFigure=get('reading').children.find(e=>e.className==='reader-figure');
+assert.equal(mermaidFigure.children[0].src,'assets/E-01-mmd1.svg');
+assert(env.window.CATALOGUE.diagramFigures.includes('E-01-mmd1.svg'));
+assert(!env.window.LESSONS['E-01'].includes('flowchart TD'));
+assert(fs.readFileSync('site/assets/E-01-mmd1.svg','utf8').startsWith('<!-- mermaid-sha256: '));
+console.log('Mermaid: Markdown diagram emits a versioned SVG figure with normal reader controls');

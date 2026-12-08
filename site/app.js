@@ -645,6 +645,7 @@ function figureFor(filename, alt, number){
   }
  }
 
+ if(d.diagramFigures.includes(filename)){img.className='reader-diagram';evidence.append(el('span','Схема из Mermaid-блока Markdown этой главы.'));}
  const credit=d.figureCredits[filename];
  if(credit?.kind==='capture'){
   const origin=el('a',credit.credit);origin.href=credit.url;
@@ -807,7 +808,7 @@ function renderReading(markdown, out=$('reading'), outline=null){
    list.append(el('li',line.slice(2)));continue;
   }
   list=null;
-  const im=line.match(/^!\[([^\]]+)\]\(([A-Z]-\d+(?:\.svg|-[a-z0-9]+\.png))\)$/);
+  const im=line.match(/^!\[([^\]]+)\]\(([A-Z]-\d+(?:(?:-mmd\d+)?\.svg|-[a-z0-9]+\.png))\)$/);
   if(im){
    pendingFigure=figureFor(im[2],im[1],++figureCount);out.append(pendingFigure.figure);
    const id=im[2].replace(/\.svg$/,'');

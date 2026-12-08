@@ -8,6 +8,7 @@ import csv
 import hashlib
 import json
 import re
+from diagram_pipeline import diagram_markdown
 
 root = Path(__file__).resolve().parent
 vault = root / "vault"
@@ -73,6 +74,7 @@ chapter_quizzes = {}
 cards = []
 asset_sizes = {}
 figure_chapters = {}
+generated_figures = set()
 assets = root / "site/assets"
 assets.mkdir(exist_ok=True)
 for path in (vault / "01_Области").rglob("*.md"):
@@ -83,6 +85,8 @@ for path in (vault / "01_Области").rglob("*.md"):
     if text.startswith("---\n"):
         frontmatter, text = text[4:].split("\n---\n", 1)
     text, quiz = extract_quiz(text, path.stem)
+    text, rendered_diagrams = diagram_markdown(path, text)
+    generated_figures.update(rendered_diagrams)
     if quiz:
         chapter_quizzes[path.stem] = quiz
     def flag(name):
@@ -107,7 +111,7 @@ for path in (vault / "01_Области").rglob("*.md"):
             if line.startswith("- ") and " :: " in line:
                 question, answer = line[2:].split(" :: ", 1)
                 cards.append({"chapter": path.stem, "question": question, "answer": answer})
-    for name in re.findall(r"!\[[^\]]+\]\(([A-Z]-\d+(?:\.svg|-[a-z0-9]+\.png))\)", text):
+    for name in re.findall(r"!\[[^\]]+\]\(([A-Z]-\d+(?:(?:-mmd\d+)?\.svg|-[a-z0-9]+\.png))\)", text):
         figure_chapters.setdefault(name, set()).add(path.stem)
         raw_image = (path.parent / name).read_bytes()
         (assets / name).write_bytes(raw_image)
@@ -189,7 +193,7 @@ with (root / "figure-inventory.csv").open("w", encoding="utf-8", newline="") as 
     for name in sorted(figure_chapters):
         credit = figure_credits.get(name, {})
         chart = charts.get(name.removesuffix(".svg"), {}) if name.endswith(".svg") else {}
-        kind = credit.get("kind") or ("data-chart" if chart else "needs-review")
+        kind = credit.get("kind") or ("data-chart" if chart else "mermaid" if name in generated_figures else "needs-review")
         source = credit.get("url") or " ".join(chart.get("sources", []))
         writer.writerow([name, " ".join(sorted(figure_chapters[name])), kind, credit.get("credit", ""), source, credit.get("license", "")])
 lesson_dir = root / "site/lessons"
@@ -289,7 +293,7 @@ for code, guide in area_guides.items():
 
 palette = json.loads((root / "area-palette.json").read_text(encoding="utf-8"))
 assert set(palette) == set(areas) and all(re.fullmatch(r"#[0-9A-Fa-f]{6}", color) for color in palette.values())
-data = {"areaPalette": palette, "areaGuides": area_guides, "reviewCounts": Counter(c["chapter"] for c in cards), "reviewHashes": review_hashes, "dailyCards": daily_cards, "fullText": search_entry, "people": people, "debates": debates, "books": list(books.values()), "payloads": payloads, "reviewChapters": sorted({c["chapter"] for c in cards}), "assetSizes": asset_sizes, "figureCredits": figure_credits, "charts": charts, "terms": term_index, "timeline": timeline, "assessment": assessment, "areas": areas, "chapters": lesson_index, "records": list(records.values()), "weeks": weeks, "sourceIds": source_ids}
+data = {"areaPalette": palette, "areaGuides": area_guides, "reviewCounts": Counter(c["chapter"] for c in cards), "reviewHashes": review_hashes, "dailyCards": daily_cards, "fullText": search_entry, "people": people, "debates": debates, "books": list(books.values()), "payloads": payloads, "reviewChapters": sorted({c["chapter"] for c in cards}), "assetSizes": asset_sizes, "figureCredits": figure_credits, "diagramFigures": sorted(generated_figures), "charts": charts, "terms": term_index, "timeline": timeline, "assessment": assessment, "areas": areas, "chapters": lesson_index, "records": list(records.values()), "weeks": weeks, "sourceIds": source_ids}
 (root/"site/catalogue.js").write_text("window.CATALOGUE = " + json.dumps(data, ensure_ascii=False) + ";\n", encoding="utf-8")
 public_base = "https://niksoul1881.github.io/gumanitar/"
 site_dir = root / "site"
