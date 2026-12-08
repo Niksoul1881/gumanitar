@@ -303,3 +303,8 @@ button[aria-pressed=true],button:hover{color:var(--paper)}
 .exercise-editor textarea{display:block;width:100%;margin-bottom:.55rem;border:1px solid var(--muted);border-radius:10px;padding:.65rem;background:var(--paper);font:inherit;resize:vertical}
 .exercise-editor p{color:var(--muted);margin:.45rem 0}
 .journal-exercises p{white-space:pre-wrap;overflow-wrap:anywhere}
+
+.progress-backup{padding:.45rem .8rem;margin:1rem 0;border:1px solid var(--line);border-radius:16px;background:var(--surface)}
+.progress-backup summary{min-height:44px;align-content:center;font-weight:650}
+.progress-backup p{max-width:65ch;color:var(--muted)}
+.backup-actions{display:flex;flex-wrap:wrap;gap:.45rem}
