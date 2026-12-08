@@ -3601,7 +3601,8 @@
     "url": "https://www.naturalearthdata.com/downloads/50m-physical-vectors/50m-land/",
     "coverage": {
       "H-06": "Береговая линия современной обзорной карты.",
-      "H-08": "Современные берега на обзорной карте центров и памятника."
+      "H-08": "Современные берега на обзорной карте центров и памятника.",
+      "H-10": "Современная береговая основа карты."
     }
   },
   {
@@ -3700,7 +3701,8 @@
     "kind": "историческое исследование или хронология",
     "url": "https://www.ocla.ox.ac.uk/the-late-roman-empire",
     "coverage": {
-      "H-09": "Разные траектории Запада и Востока, 476 год как условная веха."
+      "H-09": "Разные траектории Запада и Востока, 476 год как условная веха.",
+      "H-10": "Сравнение позднеримского Запада и Востока, продолжение Восточной империи."
     }
   },
   {
@@ -3737,6 +3739,42 @@
     "url": "https://ebooks.inflibnet.ac.in/icp01/chapter/the-mauryan-empire/",
     "coverage": {
       "H-09": "Смена Маурьев Шунгами и конкурирующие объяснения ослабления."
+    }
+  },
+  {
+    "id": "UNESCO-RAVENNA",
+    "title": "UNESCO. Early Christian Monuments of Ravenna",
+    "kind": "историческое исследование или справочный источник",
+    "url": "https://whc.unesco.org/en/list/788",
+    "coverage": {
+      "H-10": "Равенна как центр сменявшихся режимов и памятники V–VI веков."
+    }
+  },
+  {
+    "id": "EH-ROMAN-BRITAIN-END",
+    "title": "English Heritage. Why did the Romans leave Britain?",
+    "kind": "историческое исследование или справочный источник",
+    "url": "https://production.english-heritage.org.uk/visit/inspire-me/why-did-the-romans-leave-britain/",
+    "coverage": {
+      "H-10": "Конец имперского управления Британией и продолжение отдельных связей, в том числе в Тинтагеле."
+    }
+  },
+  {
+    "id": "BROWN-LATE-ANTIQUITY",
+    "title": "Peter Brown. The World of Late Antiquity",
+    "kind": "историческое исследование или справочный источник",
+    "url": "https://books.google.com/books/about/The_World_of_Late_Antiquity.html?id=InY5AQAAIAAJ",
+    "coverage": {
+      "H-10": "Поздняя античность как период социальных и культурных перемен и новых форм."
+    }
+  },
+  {
+    "id": "WARD-PERKINS-FALL",
+    "title": "Bryan Ward-Perkins. The Fall of Rome and the End of Civilization",
+    "kind": "историческое исследование или справочный источник",
+    "url": "https://books.google.com/books?id=906egHJy0MEC",
+    "coverage": {
+      "H-10": "Интерпретация материальных потерь и разрывов на римском Западе."
     }
   }
 ]
