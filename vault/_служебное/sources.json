@@ -3602,5 +3602,41 @@
     "coverage": {
       "H-06": "Береговая линия современной обзорной карты."
     }
+  },
+  {
+    "id": "UCHICAGO-POLYBIUS-6",
+    "title": "Полибий. Всеобщая история, книга VI",
+    "kind": "первичный текст или музейный источник",
+    "url": "https://penelope.uchicago.edu/thayer/e/roman/texts/polybius/6%2A.html",
+    "coverage": {
+      "H-07": "Полномочия консулов, сената и народа в модели Полибия."
+    }
+  },
+  {
+    "id": "UCHICAGO-AUGUSTUS-RG-34",
+    "title": "Август. Деяния божественного Августа, § 34",
+    "kind": "первичный текст или музейный источник",
+    "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Augustus/Res_Gestae/6%2A.html",
+    "coverage": {
+      "H-07": "Самоописание восстановления республики и пожалование имени Август."
+    }
+  },
+  {
+    "id": "MET-ROMAN-CHRONOLOGY",
+    "title": "Metropolitan Museum. The World between Empires, хронология",
+    "kind": "первичный текст или музейный источник",
+    "url": "https://resources.metmuseum.org/resources/metpublications/pdf/The_World_between_Empires_Art_and_Identity_in_the_Ancient_Middle_East.pdf#page=18",
+    "coverage": {
+      "H-07": "События поздней республики, Акций, присоединение Египта и условная дата начала принципата."
+    }
+  },
+  {
+    "id": "MET-ROMAN-EMPIRE-AUG",
+    "title": "Metropolitan Museum. The Roman Empire",
+    "kind": "первичный текст или музейный источник",
+    "url": "https://www.metmuseum.org/de/essays/the-roman-empire-27-b-c-393-a-d",
+    "coverage": {
+      "H-07": "Пожалование титула в 27 году до н. э. и участие республиканских институтов при новом строе."
+    }
   }
 ]
