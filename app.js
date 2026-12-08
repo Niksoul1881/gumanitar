@@ -1166,6 +1166,84 @@ window.addEventListener('keydown',e=>{
  if(/^[1-4]$/.test(e.key)&&marks.length&&!activeAnswer.hidden){e.preventDefault();marks[Number(e.key)-1].click();}
 });
 
+const backupKeys={read:'eg-read',notes:readerKey,positions:positionKey,exercises:exerciseKey,reviews:reviewKey};
+function makeStudyBackup(){
+ return {format:'gumanitar-study',version:1,exportedAt:Date.now(),
+  data:{read,notes:reader,positions,exercises:exerciseAnswers,reviews}};
+}
+function restoreStudyBackup(backup){
+ const object=o=>!!o&&typeof o==='object'&&!Array.isArray(o);
+ const id=s=>typeof s==='string'&&byId.has(s);
+ const text=(s,max=12000)=>typeof s==='string'&&s.length<=max;
+ const exact=(value,keys)=>object(value)&&Object.keys(value).every(key=>keys.includes(key));
+ const pair=(key,kind)=>{
+  try{
+   const p=JSON.parse(key);
+   if(Array.isArray(p)&&p.length===2&&id(p[0])&&text(p[1])&&p[1].length&&JSON.stringify(p)===key)return p;
+  }catch{}
+  throw new Error('Некорректный ключ '+kind+'.');
+ };
+ if(!object(backup)||backup.format!=='gumanitar-study'||backup.version!==1||!object(backup.data)){
+  throw new Error('Это не совместимая копия «Элитного гуманитария».');
+ }
+ const {data}=backup;
+ const next={};
+ const current=makeStudyBackup().data;
+ let added=0, kept=0;
+ for(const k of Object.keys(backupKeys)){
+  if(!object(data[k]))throw new Error('Не хватает раздела данных: '+k+'.');
+  next[k]={...current[k]};
+  for(const [key,value] of Object.entries(data[k])){
+   let valid=false;
+   if(k==='read')valid=id(key)&&value===true;
+   if(k==='notes')valid=id(key)&&exact(value,['note','bookmark','applied'])&&
+    (value.note===undefined||text(value.note))&&(value.bookmark===undefined||typeof value.bookmark==='boolean')&&
+    (value.applied===undefined||typeof value.applied==='boolean')&&(!value.applied||!!value.note?.trim());
+   if(k==='positions')valid=id(key)&&Number.isSafeInteger(value)&&value>=0;
+   if(k==='exercises'){
+    const [chapter,question]=pair(key,'упражнения');
+    valid=exact(value,['id','question','text'])&&value.id===chapter&&value.question===question&&text(value.text)&&!!value.text.trim();
+   }
+   if(k==='reviews'){
+    pair(key,'карточки');
+    valid=exact(value,['days','due'])&&Number.isInteger(value.days)&&value.days>=0&&value.days<=60&&Number.isSafeInteger(value.due)&&value.due>=0;
+   }
+   if(!valid)throw new Error('Файл содержит недопустимую запись в разделе '+k+'.');
+   if(Object.hasOwn(next[k],key)){kept++;continue;}
+   next[k][key]=value;added++;
+  }
+ }
+ const snapshots={};
+ try{
+  for(const key of Object.values(backupKeys))snapshots[key]=localStorage.getItem(key);
+  for(const [kind,key] of Object.entries(backupKeys))localStorage.setItem(key,JSON.stringify(next[kind]));
+ }catch{
+  try{for(const [key,value] of Object.entries(snapshots))value===null?localStorage.removeItem(key):localStorage.setItem(key,value);}catch{}
+  throw new Error('Браузер не смог сохранить импорт. Проверь доступное место и настройки хранения.');
+ }
+ read=next.read;reader=next.notes;positions=next.positions;exerciseAnswers=next.exercises;reviews=next.reviews;
+ render();renderSaved();updateRoute();
+ if(currentMode==='progress')renderProgress();
+ return {added,kept};
+}
+$('backup-export').onclick=()=>{
+ const json=JSON.stringify(makeStudyBackup(),null,2);
+ const url=URL.createObjectURL(new Blob([json],{type:'application/json'}));
+ const a=el('a','');a.href=url;a.download='gumanitar-progress.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);
+ $('backup-status').textContent='Копия подготовлена к скачиванию.';
+};
+$('backup-import').onclick=()=>$('backup-file').click();
+$('backup-file').onchange=async()=>{
+ const input=$('backup-file'), file=input.files?.[0], status=$('backup-status');
+ if(!file)return;
+ try{
+  if(file.size>5*1024*1024)throw new Error('Файл больше 5 МБ и не может быть импортирован.');
+  let backup;
+  try{backup=JSON.parse(await file.text());}catch{throw new Error('Не удалось прочитать JSON. Выбери файл копии.');}
+  const outcome=restoreStudyBackup(backup);
+  status.textContent='Добавлено записей: '+outcome.added+'. Уже существовали и сохранены без замены: '+outcome.kept+'.';
+ }catch(e){status.textContent=e.message;}finally{input.value='';}
+};
 function renderProgress(){
  const cards=window.ENCYCLOPEDIA_DATA.review;
  if(!cards){
