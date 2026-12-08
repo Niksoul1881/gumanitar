@@ -96,6 +96,7 @@ async function main(){
     if(width!==360)continue;
     assert(await evaluate('[...document.querySelectorAll("#mobile-nav button")].every(b=>b.offsetWidth>=44&&b.offsetHeight>=44)'));
     if(name==='home'){
+     assert.equal(await evaluate('document.querySelector("#today-review-count").textContent'),'Начни с нескольких карточек');
      assert(await evaluate(`(()=>{
       const word=document.querySelector('#site-home span').firstChild;
       const range=document.createRange(), start=word.textContent.indexOf(' ')+1;

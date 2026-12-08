@@ -152,8 +152,9 @@ console.log('Route: 12 weeks; planned topic, live chapter, internal link and ret
 
 buttons[2].onclick();
 const face=()=>get('cards').children[0];
-const count=()=>Number.parseInt(get('review-count').textContent);
+const count=()=>Number(get('review-count').dataset.due);
 const initial=count(), first=face().children[1].textContent;
+assert(get('review-count').textContent.startsWith('Пора повторить: 0'));
 assert.equal(face().children[3].hidden,true);
 face().children[3].children[2].children[2].onclick();
 assert.equal(count(),initial);
