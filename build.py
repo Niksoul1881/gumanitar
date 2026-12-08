@@ -36,7 +36,7 @@ for path in (vault / "01_Области").rglob("*.md"):
     if text.startswith("---\n"):
         text = text.split("\n---\n", 1)[1]
     chapters[path.stem] = text
-    match = re.search(r"^## Вопросы для повторения\n(.*?)(?=^## |\Z)", text, re.M | re.S)
+    match = re.search(r"^## (?:Вопросы для повторения|Карточки для повторения)\n(.*?)(?=^## |\Z)", text, re.M | re.S)
     if match:
         for line in match[1].strip().splitlines():
             if line.startswith("- ") and " :: " in line:

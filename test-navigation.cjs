@@ -35,7 +35,11 @@ const images=e=>typeof e==='string'?[]:[...(e.tag==='img'?[e.src]:[]),...e.child
 assert.deepEqual(images(get('reading')),['assets/M-10-wb.png','assets/M-10-owid.png','assets/M-10-fred.png','assets/M-10-rosstat.png']);
 for(const asset of images(get('reading'))) assert(fs.existsSync('site/'+asset));
 get('back').onclick();
+location.hash='#A-01';handlers.hashchange();
+assert(get('chapter-outline').children.length>=3);
+assert.equal(get('chapter-outline').hidden,false);
 location.hash='#A-02';handlers.hashchange();
+assert.equal(get('chapter-outline').hidden,true);
 assert.equal(get('chapter').hidden,false);
 assert.equal(get('read').hidden,true);
 get('back').onclick();

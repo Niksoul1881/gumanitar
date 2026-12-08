@@ -32,7 +32,7 @@ function render(){
   $('topics').append(card);
  }
 }
-function renderReading(markdown, out=$('reading')){
+function renderReading(markdown, out=$('reading'), outline=null){
  out.replaceChildren();
  let quote=null, list=null, table=null;
  for(const raw of markdown.trim().split('\n')){
@@ -71,7 +71,18 @@ function renderReading(markdown, out=$('reading')){
   const im=line.match(/^!\[([^\]]+)\]\(([A-Z]-\d+(?:\.svg|-[a-z0-9]+\.png))\)$/);
   if(im){const img=el('img','');img.alt=im[1];img.src='assets/'+im[2];out.append(img);continue;}
   if(line.startsWith('### ')){out.append(el('h4',line.slice(4)));continue;}
-  if(line.startsWith('## ')){out.append(el('h3',line.slice(3)));continue;}
+  if(line.startsWith('## ')){
+   const heading=el('h3',line.slice(3));
+   heading.tabIndex=-1;
+   out.append(heading);
+   if(outline){
+    const jump=el('button',line.slice(3));
+    jump.type='button';
+    jump.onclick=()=>{heading.focus({preventScroll:true});heading.scrollIntoView({block:'start'});};
+    outline.append(jump);
+   }
+   continue;
+  }
   if(!line)continue;
   const para=el('p','');
   for(const [i,part] of line.split(/(\[[^\]]+\]\(https:\/\/[^)]+\)|\[\[[A-Z]-\d+\]\])/).entries()){
@@ -94,12 +105,15 @@ function chapter(){
  $('status').textContent=r.id+' · ПИЛОТНЫЙ ЧЕРНОВИК';
  $('chapter-title').textContent=r.title;
  $('read').hidden=!ready;
- if(ready){renderReading(d.chapters[r.id]);}
+ const outline=$('chapter-outline');
+ outline.replaceChildren();
+ if(ready){renderReading(d.chapters[r.id], $('reading'), outline);}
  else{
   $('status').textContent=r.id+' ? В ПЛАНЕ';
   $('reading').replaceChildren(el('p','Эта глава ещё не написана.'));
   if(r.needs.length)$('reading').append(linkedText('Нужно до: '+r.needs.join(', ')));
  }
+ outline.hidden=outline.children.length<2;
  $('back').textContent='← Назад';
  $('read').textContent=read[active]?'Прочитано ✓':'Отметить прочитанным';
  $('chapter').scrollIntoView();
