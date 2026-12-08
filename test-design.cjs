@@ -132,6 +132,52 @@ async function main(){
   assert(await evaluate('document.activeElement.id==="chapter-title"'));
   console.log('Reader recovery: preview retained on failed lesson request, retry renders chapter and restores focus');
 
+  await send('Emulation.setDeviceMetricsOverride',{width:1440,height:900,deviceScaleFactor:1,mobile:false});
+  await send('Page.navigate',{url:origin+'/read/E-01.html?quiz-input=1'});
+  await until('document.querySelectorAll(".chapter-quiz .quiz-drag-bank").length===2');
+  const quizCheck=`(()=>{
+   const forms=[...document.querySelectorAll('.chapter-quiz')];
+   return forms.map((form,i)=>{
+    const bank=form.querySelector('.quiz-drag-bank');
+    if(!bank)return null;
+    const entry=window.LESSON_QUIZZES['E-01'][i];
+    const fields=[...form.querySelectorAll('label')];
+    const submit=()=>form.requestSubmit();
+    const drag=(text,field)=>{
+     const chip=[...bank.querySelectorAll('.quiz-drag-chip')].find(x=>x.textContent===text);
+     const dataTransfer=new DataTransfer();
+     const send=(el,type)=>el.dispatchEvent(new DragEvent(type,{bubbles:true,cancelable:true,dataTransfer}));
+     send(chip,'dragstart');send(field,'dragover');
+     const highlighted=field.dataset.dropReady==='true';
+     send(field,'drop');send(chip,'dragend');
+     return highlighted&&field.dataset.dropReady===undefined;
+    };
+    const visible=getComputedStyle(bank).display!=='none';
+    const filled=fields.every((field,j)=>drag(entry.items[j][1][entry.keys[j]],field)&&field.querySelector('select').value===String(entry.keys[j]));
+    submit();
+    const scored=form.querySelector('.quiz-feedback').dataset.correct==='true';
+    const select=fields[0].querySelector('select');
+    select.value=String((entry.keys[0]+1)%entry.items[0][1].length);
+    select.dispatchEvent(new Event('change',{bubbles:true}));
+    const cleared=!form.querySelector('.quiz-feedback').textContent;
+    submit();
+    return {visible,filled,scored,cleared,incorrect:form.querySelector('.quiz-feedback').dataset.correct==='false'};
+   }).filter(Boolean);
+  })()`;
+  assert.deepEqual(await evaluate(quizCheck),Array.from({length:2},()=>({visible:true,filled:true,scored:true,cleared:true,incorrect:true})));
+  await send('Emulation.setTouchEmulationEnabled',{enabled:true,maxTouchPoints:1});
+  await send('Emulation.setDeviceMetricsOverride',{width:390,height:844,deviceScaleFactor:1,mobile:true});
+  assert(await evaluate('[...document.querySelectorAll(".quiz-drag-bank")].every(e=>getComputedStyle(e).display==="none")'));
+  const mobileChoices=await evaluate('[...document.querySelectorAll(".chapter-quiz select")].every(e=>!e.disabled&&e.getBoundingClientRect().height>=44)');
+  assert(mobileChoices);
+  await evaluate('document.querySelector(".chapter-quiz select").focus()');
+  const down={key:'ArrowDown',code:'ArrowDown',windowsVirtualKeyCode:40};
+  await send('Input.dispatchKeyEvent',{type:'keyDown',...down});
+  await send('Input.dispatchKeyEvent',{type:'keyUp',...down});
+  assert.equal(await evaluate('document.querySelector(".chapter-quiz select").selectedIndex'),1);
+
+  await send('Emulation.setTouchEmulationEnabled',{enabled:false});
+  console.log('Reader quizzes: both drag exercises score correctly, native selects remain available on touch');
   await send('Emulation.setDeviceMetricsOverride',{width:390,height:844,deviceScaleFactor:1,mobile:false});
   await send('Page.navigate',{url:origin+'/?contrast=1#progress'});
   await until('document.querySelector(".area-progress-ring")');
