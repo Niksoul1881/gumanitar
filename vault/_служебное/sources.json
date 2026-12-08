@@ -4585,5 +4585,50 @@
     "coverage": {
       "H-32": "Текст и даты подписания и вступления Устава в силу."
     }
+  },
+  {
+    "id": "UK-INDIA-1947",
+    "title": "UK Legislation. Indian Independence Act 1947",
+    "kind": "первичный, библиотечный или исследовательский источник",
+    "url": "https://www.legislation.gov.uk/ukpga/Geo6/10-11/30/section/1/enacted",
+    "coverage": {
+      "H-33": "Юридическая дата создания двух независимых доминионов."
+    }
+  },
+  {
+    "id": "TNA-PARTITION-1947",
+    "title": "The National Archives. Partition of British India",
+    "kind": "первичный, библиотечный или исследовательский источник",
+    "url": "https://www.nationalarchives.gov.uk/education/teaching-resources/partition-of-british-india/",
+    "coverage": {
+      "H-33": "Архивные материалы о разделе, насилии и вынужденном перемещении."
+    }
+  },
+  {
+    "id": "GH-INDEPENDENCE",
+    "title": "Judicial Service of Ghana. After Independence",
+    "kind": "первичный, библиотечный или исследовательский источник",
+    "url": "https://www.judicial.gov.gh/index.php/after-independence",
+    "coverage": {
+      "H-33": "Дата вступления основных положений конституции независимой Ганы."
+    }
+  },
+  {
+    "id": "UNTS-ALGERIA-1962",
+    "title": "UN Treaty Series. Évian declarations and recognition",
+    "kind": "первичный, библиотечный или исследовательский источник",
+    "url": "https://treaties.un.org/doc/Publication/UNTS/Volume%20507/volume-507-I-7395-English.pdf#page=3",
+    "coverage": {
+      "H-33": "Эвианские договорённости, признание и передача суверенных полномочий."
+    }
+  },
+  {
+    "id": "UNGA-1514",
+    "title": "UN General Assembly. Resolution 1514 (XV)",
+    "kind": "первичный, библиотечный или исследовательский источник",
+    "url": "https://mandates.un.org/mandate/A/RES/1514%28XV%29",
+    "coverage": {
+      "H-33": "Декларация 1960 года о независимости и самоопределении."
+    }
   }
 ]
