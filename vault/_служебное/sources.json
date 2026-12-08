@@ -3814,5 +3814,41 @@
     "coverage": {
       "H-11": "Динар с фигурой правителя и византийские денежные образцы."
     }
+  },
+  {
+    "id": "FORDHAM-FULBERT-FEALTY",
+    "title": "Фульберт Шартрский. О вассальных обязанностях, около 1020 года",
+    "kind": "первичный, архивный или исследовательский источник",
+    "url": "https://sourcebooks.fordham.edu/source/fulbert1.asp",
+    "coverage": {
+      "H-12": "Верность, совет, помощь и взаимность отношений в нормативном письме."
+    }
+  },
+  {
+    "id": "OUP-REYNOLDS-FIEFS",
+    "title": "Susan Reynolds. Fiefs and Vassals",
+    "kind": "первичный, архивный или исследовательский источник",
+    "url": "https://academic.oup.com/book/47420",
+    "coverage": {
+      "H-12": "Критика переноса поздних юридических категорий на всё средневековое общество."
+    }
+  },
+  {
+    "id": "TNA-MANORS-GUIDE",
+    "title": "Национальный архив Великобритании. Manors",
+    "kind": "первичный, архивный или исследовательский источник",
+    "url": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/manors",
+    "coverage": {
+      "H-12": "Характер манориальных документов и протоколов судов."
+    }
+  },
+  {
+    "id": "TNA-MANOR-REGISTER",
+    "title": "Национальный архив Великобритании. Manorial Documents Register",
+    "kind": "первичный, архивный или исследовательский источник",
+    "url": "https://discovery.nationalarchives.gov.uk/manor-search",
+    "coverage": {
+      "H-12": "Архивный указатель документов о границах, обычаях и судах маноров."
+    }
   }
 ]

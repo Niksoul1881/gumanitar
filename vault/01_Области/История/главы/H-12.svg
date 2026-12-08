@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 329" role="img" aria-labelledby="t d">
+<title id="t">Три слоя средневековой зависимости</title><desc id="d">Верность, права держания и местные повинности пересекаются, но не выводятся автоматически друг из друга.</desc>
+<rect width="760" height="329" rx="22" fill="#f3eddf"/>
+<g font-family="Georgia,serif" fill="#222922"><text x="34" y="46" font-size="26">Три слоя средневековой зависимости</text>
+<rect x="34" y="91" width="220" height="73" rx="9" fill="#d2ded3"/><text x="49" y="122" font-size="19">Верность</text><text x="49" y="146" font-size="15">Совет, помощь, служба</text><rect x="270" y="91" width="220" height="73" rx="9" fill="#eed8bf"/><text x="285" y="122" font-size="19">Держание</text><text x="285" y="146" font-size="15">Право и условия</text><rect x="506" y="91" width="220" height="73" rx="9" fill="#d2ded3"/><text x="521" y="122" font-size="19">Манор</text><text x="521" y="146" font-size="15">Повинности и суд</text>
+<path d="M144 164V195H616V164 M380 164V225" fill="none" stroke="#66786a" stroke-width="2"/>
+<rect x="178" y="228" width="404" height="55" rx="9" fill="#783524"/>
+<text x="380" y="262" text-anchor="middle" fill="#fff" font-size="17">Сверить права и обязанности по источникам</text>
+<text x="34" y="309" font-size="14">Пересечение отношений не превращает их в одну лестницу.</text></g></svg>
