@@ -244,3 +244,13 @@ assert(links(inline).includes('#term-T-001'));
 location.hash='#glossary';handlers.hashchange();
 assert.equal(get('glossary-list').children.length,24);
 console.log('Glossary: 361 terms, chapter preview, direct links and pagination passed');
+
+get('site-menu').open=true;
+get('mobile-areas').onclick();
+assert.equal(get('site-menu').open,false);
+assert.equal(get('catalogue').hidden,false);
+assert.equal(location.hash,'');
+get('mobile-search').onclick();
+assert.equal(get('command-search').open,true);
+get('command-close').onclick();
+console.log('Navigation: mobile catalogue and search shortcuts passed');
