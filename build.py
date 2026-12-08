@@ -313,6 +313,13 @@ for id, text in sorted(chapters.items()):
     html = html.replace('id="status"></p>', f'id="status">{escape(status)}</p>', 1)
     html = html.replace('id="editorial-badge" class="editorial-badge"></span>', f'id="editorial-badge" class="editorial-badge" data-status="{state}">{badge}</span>', 1)
     html = html.replace('id="lesson-reading-time" class="lesson-reading-time" hidden></span>', f'id="lesson-reading-time" class="lesson-reading-time">около {record["minutes"]} мин без практики</span>', 1)
+    html = html.replace('id="reader-tools" class="reader-tools" hidden>', 'id="reader-tools" class="reader-tools">', 1)
+    html = html.replace('id="lesson-permalink" href="#"', f'id="lesson-permalink" href="{link}"', 1)
+    html = html.replace('id="lesson-evidence" class="lesson-evidence" hidden>', 'id="lesson-evidence" class="lesson-evidence">', 1)
+    html = html.replace('id="lesson-evidence-summary">Проверка и источники</summary>', f'id="lesson-evidence-summary">Проверка и источники · {len(record["sources"])}</summary>', 1)
+    html = html.replace('id="back">← К каталогу</button>', 'id="back">← Назад</button>', 1)
+    if len(re.findall(r"^## ", text, re.M)) >= 2:
+        html = html.replace('aria-controls="reader-outline-sheet" aria-expanded="false" hidden>', 'aria-controls="reader-outline-sheet" aria-expanded="false" disabled>', 1)
     html = html.replace('<div id="reading">', f'<div id="reading"><p>{escape(excerpt)}</p><noscript><p>Для чтения полной главы включи JavaScript.</p></noscript>', 1)
     (read_dir / f"{id}.html").write_text(html, encoding="utf-8")
 sitemap = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
