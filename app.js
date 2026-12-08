@@ -269,6 +269,37 @@ function render(){
  }
 }
 function configureTableRegion(wrapper,label){wrapper.className='reading-table';wrapper.tabIndex=0;wrapper.setAttribute('role','region');wrapper.setAttribute('aria-label',label);}
+const exerciseKey='eg-exercises-v1';
+let exerciseAnswers={};
+try{
+ const saved=JSON.parse(localStorage.getItem(exerciseKey)||'{}');
+ if(saved&&typeof saved==='object'&&!Array.isArray(saved))exerciseAnswers=saved;
+}catch{}
+function exerciseEditor(id,slot,question){
+ const key=JSON.stringify([id,question]), editor=el('details',''), label=el('label','Свой ответ');
+ const field=el('textarea',''), save=el('button','Сохранить ответ'), status=el('p','');
+ const summary=el('summary','Записать свой ответ');
+ editor.className='exercise-editor';
+ field.rows=3;field.maxLength=12000;field.id='exercise-'+id+'-'+slot;
+ label.htmlFor=field.id;
+ field.value=exerciseAnswers[key]?.text||'';
+ summary.textContent=field.value?'Ответ сохранён · изменить':'Записать свой ответ';
+ status.setAttribute('role','status');
+ status.textContent='Ответ хранится только в этом браузере.';
+ save.type='button';
+ save.onclick=()=>{
+  const text=field.value.trim(), next={...exerciseAnswers};
+  if(text)next[key]={id,question,text};else delete next[key];
+  try{localStorage.setItem(exerciseKey,JSON.stringify(next));}
+  catch{status.textContent='Сохранить не удалось. Текст остался в поле.';return;}
+  exerciseAnswers=next;
+  summary.textContent=text?'Ответ сохранён · изменить':'Записать свой ответ';
+  status.textContent=text?'Ответ сохранён.':'Сохранённый ответ удалён.';
+ };
+ field.addEventListener('input',()=>{status.textContent='Есть несохранённые изменения.';});
+ editor.append(summary,label,field,save,status);
+ return editor;
+}
 function renderReading(markdown, out=$('reading'), outline=null){
  out.replaceChildren();
  const notes=new Map(), lines=[], numbering=new Map();
@@ -280,6 +311,7 @@ function renderReading(markdown, out=$('reading'), outline=null){
   definition='';lines.push(raw);
  }
  let quote=null, list=null, table=null, tableCount=0;
+ let practice=false, question='', prose='', exerciseCount=0;
  for(const raw of lines){
   const line=raw.trim();
   if(line.startsWith('|') && line.endsWith('|')){
@@ -301,6 +333,9 @@ function renderReading(markdown, out=$('reading'), outline=null){
   if(line.startsWith('# ') || line.startsWith('- ') && line.includes(' :: ')) continue;
   const call=line.match(/^> \[!([a-z]+)\](-?) (.+)$/i);
   if(call){
+   if(practice&&outline&&call[2]&&((question&&call[1].toLowerCase()==='success')||(!question&&prose&&call[1].toLowerCase()==='tip'))){
+    out.append(exerciseEditor(active,++exerciseCount,question||prose));question='';prose='';
+   }
    quote=el(call[2]?'details':'div','');
    quote.className='callout';
    quote.append(el(call[2]?'summary':'strong',call[3]));
@@ -320,8 +355,12 @@ function renderReading(markdown, out=$('reading'), outline=null){
    if(d.charts[id])out.append(chartExplorer(id,im[1],d.charts[id]));
    continue;
   }
-  if(line.startsWith('### ')){out.append(el(outline?'h3':'h4',line.slice(4)));continue;}
+  if(line.startsWith('### ')){
+   if(practice&&/^\d+[.)]\s/.test(line.slice(4)))question=line.slice(4);
+   out.append(el(outline?'h3':'h4',line.slice(4)));continue;
+  }
   if(line.startsWith('## ')){
+   practice=/^## (?:Практика|Тренажёр)(?::|\s|$)/.test(line);question='';prose='';
    const heading=el(outline?'h2':'h3',line.slice(3));
    heading.tabIndex=-1;
    out.append(heading);
@@ -334,8 +373,11 @@ function renderReading(markdown, out=$('reading'), outline=null){
    continue;
   }
   if(!line)continue;
+  const task=practice&&line.match(/^\*\*Задание \d+\.\*\*\s+(.+)$/);
+  if(task)question=line.replaceAll('**','');
+  else if(practice&&!question&&!prose)prose=line;
   const para=el('p',''), margin=[];
-  for(const [i,part] of line.split(/(\[[^\]]+\]\(https:\/\/[^)]+\)|\[\[[A-Z]-\d+\]\]|\[\[Словарь#T-\d+ · [^|\]]+\|[^\]]+\]\]|\[\^[\w-]+\]|\[ПРОВЕРИТЬ\])/).entries()){
+  for(const [i,part] of (task?question:line).split(/(\[[^\]]+\]\(https:\/\/[^)]+\)|\[\[[A-Z]-\d+\]\]|\[\[Словарь#T-\d+ · [^|\]]+\|[^\]]+\]\]|\[\^[\w-]+\]|\[ПРОВЕРИТЬ\])/).entries()){
    if(i%2===0){para.append(document.createTextNode(part));continue;}
    if(part==='[ПРОВЕРИТЬ]'){const mark=el('mark','Требует проверки');mark.className='verify-mark';para.append(mark);continue;}
    const termRef=part.match(/^\[\[Словарь#(T-\d+) · [^|\]]+\|([^\]]+)\]\]$/);
@@ -1156,11 +1198,22 @@ function renderProgress(){
   item.append(link,bar,el('small',r+' / '+rows.length+' прочитано · '+c+' повторено · '+a+' применено'));areas.append(item);
  }
  const journal=$('progress-journal');journal.replaceChildren();
- if(!applied.size){journal.append(el('p','Работ пока нет. Открой заметку к главе, запиши свой ответ и отметь его как практическую работу.'));return;}
+ const answerRows=Object.values(exerciseAnswers).filter(a=>a&&d.chapters[a.id]&&typeof a.text==='string'&&typeof a.question==='string');
+ if(applied.size)journal.append(el('h3','Работы по главам'));
  for(const r of d.records.filter(r=>applied.has(r.id))){
   const item=el('article',''), excerpt=reader[r.id].note;
   item.append(topicLink(r.id,r.id+' · '+r.title),el('p',excerpt.length>260?excerpt.slice(0,260)+'…':excerpt));journal.append(item);
  }
+ if(answerRows.length){
+  const answers=el('details','');answers.className='journal-exercises';
+  answers.append(el('summary','Ответы к упражнениям · '+answerRows.length));
+  for(const row of answerRows){
+   const item=el('article',''), r=byId.get(row.id);
+   item.append(topicLink(r.id,r.id+' · '+r.title),el('p',row.question),el('p',row.text));answers.append(item);
+  }
+  journal.append(answers);
+ }
+ if(!applied.size&&!answerRows.length)journal.append(el('p','Здесь появятся ответы к упражнениям и заметки, отмеченные как практические работы.'));
 }
 document.querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>{history.replaceState(null,'',homePath());mode(b.dataset.mode);if(b.dataset.mode==='catalogue'){$('hero-heading').focus({preventScroll:true});$('home-hero').scrollIntoView();}if(b.dataset.mode==='route'){lastWeek=0;updateRoute();$('route-title').focus();}if(b.dataset.mode==='practice'){renderPractice();$('practice-title').focus();}if(b.dataset.mode==='sources'){renderSources();$('sources-title').focus();}if(b.dataset.mode==='graph'){renderGraph();$('graph-title').focus();}if(b.dataset.mode==='progress'){renderProgress();$('progress-title').focus();}if(b.dataset.mode==='atlas'){renderAtlas();$('atlas-title').focus();}if(b.dataset.mode==='timeline'){renderTimeline();$('timeline-title').focus();}if(b.dataset.mode==='glossary'){renderGlossary();$('glossary-title').focus();}if(b.dataset.mode==='library'){renderLibrary();$('library-title').focus();}if(b.dataset.mode==='debates'){renderDebate();$('debates-title').focus();}});
 $('back').onclick=()=>{
