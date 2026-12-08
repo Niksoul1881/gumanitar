@@ -5960,5 +5960,32 @@
     "coverage": {
       "H-17": "Единица учёта рейса и различие архивных полей."
     }
+  },
+  {
+    "id": "H18-SRC-01",
+    "title": "Pitts Theology Library. Resolutio disputationum",
+    "kind": "исторический, музейный или географический источник",
+    "url": "https://digital.pitts.emory.edu/s/digital-collections/item/4788",
+    "coverage": {
+      "H-18": "Издание 1519 года, комментарии и рукописные пометы."
+    }
+  },
+  {
+    "id": "H18-SRC-02",
+    "title": "German History Intersections. Ius emigrandi",
+    "kind": "исторический, музейный или географический источник",
+    "url": "https://germanhistory-intersections.org/en/migration/ghis%3Adocument-58.pdf#page=1",
+    "coverage": {
+      "H-18": "Право на отъезд и пределы права подданных."
+    }
+  },
+  {
+    "id": "H18-SRC-04",
+    "title": "German History in Documents and Images. Religious Peace of Augsburg",
+    "kind": "исторический, музейный или географический источник",
+    "url": "https://germanhistorydocs.org/en/from-the-reformations-to-the-thirty-years-war-1500-1648/the-religious-peace-of-augsburg-september-25-1555",
+    "coverage": {
+      "H-18": "Адресаты защиты и ограниченный конфессиональный порядок."
+    }
   }
 ]
