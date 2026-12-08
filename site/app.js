@@ -843,9 +843,67 @@ function graphChain(id){
  }
  visit(id);return order.filter(key=>key!==id&&!read[key]);
 }
+const stepOf=r=>r.step.match(/^ступень\s+(\d+)/i)?.[1]||'none';
+let graphView='neighbors';
+function shortestBranch(id){
+ const queue=[[id]],seen=new Set([id]);
+ let rootPath=null;
+ for(let i=0;i<queue.length;i++){
+  const path=queue[i], current=path.at(-1), deps=byId.get(current).needs;
+  if(current!==id&&read[current])return {nodes:path.slice().reverse(),fromRead:true};
+  if(!deps.length&&!rootPath)rootPath=path;
+  for(const key of deps)if(!seen.has(key)){seen.add(key);queue.push([...path,key]);}
+ }
+ return {nodes:(rootPath||[id]).slice().reverse(),fromRead:false};
+}
+function drawGraphOverview(rows, selected, route){
+ const svg=svgNode('svg',{viewBox:'0 0 1000 480',class:'graph-svg graph-overview','aria-hidden':'true'});
+ const points=new Map(), codes=[...new Set(rows.map(r=>r.area))], cells=[];
+ const cols=Math.min(5,codes.length), cellWidth=1000/cols, cellHeight=480/Math.ceil(codes.length/cols);
+ for(const [i,code] of codes.entries()){
+  const x=i%cols*cellWidth,y=Math.floor(i/cols)*cellHeight;
+  const items=rows.filter(r=>r.area===code);
+  const perRow=Math.max(2,Math.ceil(Math.sqrt(items.length*cellWidth/cellHeight)));
+  const lineCount=Math.ceil(items.length/perRow);
+  for(const [n,r] of items.entries()){
+   const col=n%perRow,line=Math.floor(n/perRow);
+   const cx=x+(col+1)/(perRow+1)*cellWidth,cy=y+24+(line+1)/(lineCount+1)*(cellHeight-30);
+   points.set(r.id,{x:cx,y:cy});
+  }
+  cells.push([code,x,y]);
+  svg.append(svgNode('rect',{x:x+2,y:y+2,width:cellWidth-4,height:cellHeight-4,rx:11,class:'graph-cell'}));
+ }
+ const routeEdges=new Set(route.slice(1).map((id,n)=>route[n]+'>'+id));
+ const direct=new Set([...selected.needs,...opens.get(selected.id)]);
+ const edges=[];
+ for(const r of rows)for(const dep of r.needs){
+  if(!points.has(dep))continue;
+  const a=points.get(dep), b=points.get(r.id);
+  const level=routeEdges.has(dep+'>'+r.id)?2:dep===selected.id||r.id===selected.id?1:0;
+  edges.push({a,b,level});
+ }
+ for(const {a,b,level} of edges.sort((a,b)=>a.level-b.level)){
+  svg.append(svgNode('line',{x1:a.x,y1:a.y,x2:b.x,y2:b.y,class:'graph-overview-edge level-'+level}));
+ }
+ for(const [code,x,y] of cells){
+  const caption=svgNode('text',{x:x+12,y:y+19,class:'graph-cell-name'},code);
+  caption.append(svgNode('title',{},d.areas[code]));svg.append(caption);
+ }
+ const routeSet=new Set(route);
+ for(const r of rows){
+  const {x,y}=points.get(r.id), active=r.id===selected.id;
+  const link=svgNode('a',{href:'#graph-'+r.id,tabindex:-1});
+  const links=r.needs.length+opens.get(r.id).length;
+  const c=svgNode('circle',{cx:x,cy:y,r:active?9:Math.min(7,3.8+Math.sqrt(links)*.85),
+   class:'graph-overview-node'+(active?' selected':routeSet.has(r.id)?' route-node':direct.has(r.id)?' related':''),fill:accent[r.area]});
+  c.append(svgNode('title',{},r.id+' · '+r.title));link.append(c);svg.append(link);
+ }
+ return svg;
+}
 function renderGraph(preferred=graphId){
- const opts=$('graph-topic'), panel=$('graph-panel'), filter=$('graph-state').value, areaCode=$('graph-area').value;
- const rows=d.records.filter(r=>(!areaCode||r.area===areaCode)&&(!filter||
+ const opts=$('graph-topic'), panel=$('graph-panel'), filter=$('graph-state').value, areaCode=$('graph-area').value, step=$('graph-step').value;
+ const showRoute=$('graph-route-mode').checked;
+ const rows=d.records.filter(r=>(!areaCode||r.area===areaCode)&&(!step||stepOf(r)===step)&&(!filter||
   filter==='ready'&&d.chapters[r.id]||filter==='read'&&read[r.id]||
   filter==='unread'&&d.chapters[r.id]&&!read[r.id]||filter==='planned'&&!d.chapters[r.id]));
  opts.replaceChildren();panel.replaceChildren();
@@ -856,8 +914,20 @@ function renderGraph(preferred=graphId){
  opts.value=row.id;
  const title=el('h2',row.id+' · '+row.title), left=row.needs, right=opens.get(row.id);
  const meta=el('p',d.areas[row.area]+' · '+editorialLabel(row.id)+(read[row.id]?' · Прочитано':''));
- panel.append(meta,title,topicLink(row.id,d.chapters[row.id]?'Открыть главу →':'Открыть карточку темы →'),drawGraph(row,left,right));
- if(left.length>8||right.length>8)panel.append(el('p','На схеме показано до восьми тем с каждой стороны. Полные списки ниже.'));
+ panel.append(meta,title,topicLink(row.id,d.chapters[row.id]?'Открыть главу →':'Открыть карточку темы →'));
+ const route=showRoute?shortestBranch(row.id):null;
+ if(graphView==='all'||showRoute)panel.append(drawGraphOverview(rows,row,route?.nodes||[]));
+ else panel.append(drawGraph(row,left,right));
+ if(route){
+  const box=el('section',''), text=el('p',route.fromRead?'От ближайшей прочитанной главы.':'От ближайшей темы без пререквизитов.');
+  box.className='graph-route-path';box.append(el('h4','Кратчайшая цепочка'),text);
+  const list=el('ol','');
+  for(const id of route.nodes){const item=el('li','');item.append(topicLink(id,id+' · '+byId.get(id).title));list.append(item);}
+  box.append(list,el('p','Это одна ветвь графа. Другие обязательные темы перечислены ниже.'));
+  if(route.nodes.some(id=>!rows.some(r=>r.id===id)))box.append(el('p','Фильтры скрывают часть узлов на схеме. В списке цепочка приведена целиком.'));
+  panel.append(box);
+ }
+ if(graphView!=='all'&&!showRoute&&(left.length>8||right.length>8))panel.append(el('p','На схеме показано до восьми тем с каждой стороны. Полные списки ниже.'));
  const lists=el('div','');lists.className='graph-lists';
  for(const [label,keys] of [['Сначала прочитай',left],['Открывает темы',right]]){
   const block=el('section','');block.append(el('h3',label));
@@ -878,7 +948,16 @@ function renderGraph(preferred=graphId){
 for(const [id,label] of [['','Все области'],...Object.entries(d.areas)]){
  const o=el('option',label);o.value=id;$('graph-area').append(o);
 }
-for(const id of ['graph-area','graph-state'])$(id).onchange=()=>renderGraph();
+for(const step of ['',...[...new Set(d.records.map(stepOf).filter(x=>x!=='none'))].sort((a,b)=>Number(a)-Number(b)),'none']){
+ const option=el('option',step==='none'?'Без номера':step?'Ступень '+step:'Любая ступень');option.value=step;$('graph-step').append(option);
+}
+for(const id of ['graph-area','graph-state','graph-step','graph-route-mode'])$(id).onchange=()=>renderGraph();
+for(const [id,value] of [['graph-neighborhood','neighbors'],['graph-overview','all']]){
+ $(id).onclick=()=>{
+  graphView=value;$('graph-neighborhood').setAttribute('aria-pressed',String(value==='neighbors'));
+  $('graph-overview').setAttribute('aria-pressed',String(value==='all'));renderGraph();
+ };
+}
 $('graph-topic').onchange=()=>{graphId=$('graph-topic').value;location.hash='#graph-'+graphId;};
 const regionSpecs=[
  ['russia','Россия',88,62,1,6],['china','Китай',105,35,7,11],['europe','Европа',16,51,12,15],
@@ -1173,7 +1252,7 @@ function chapter(){
  const graphMatch=location.hash.match(/^#graph(?:-([A-Z]-\d+))?$/);
  if(graphMatch){
   const id=graphMatch[1];
-  if(id&&byId.has(id)&&id!==graphId){$('graph-area').value='';$('graph-state').value='';}
+  if(id&&byId.has(id)&&id!==graphId){$('graph-area').value='';$('graph-state').value='';$('graph-step').value='';}
   mode('graph');renderGraph(id);$('graph-title').focus({preventScroll:true});$('graph').scrollIntoView();return;
  }
  if(location.hash.startsWith('#source-')){

@@ -351,3 +351,17 @@ button[aria-pressed=true],button:hover{color:var(--paper)}
 #command-text-results mark{color:var(--ink);background:var(--wash);font-weight:750}
 
 .review-actions button small{display:block;color:inherit;font-size:.78rem}
+
+.graph-filters{grid-template-columns:1fr 1fr 1fr 2fr}
+.graph-options{display:flex;flex-wrap:wrap;align-items:center;gap:.45rem;margin:0 0 1rem}
+.graph-options label{display:flex;align-items:center;min-height:44px;gap:.35rem}
+.graph-cell{fill:var(--surface);stroke:var(--line)}
+.graph-svg .graph-cell-name{font-weight:750}
+.graph-overview-edge{stroke:var(--muted);stroke-width:.7;opacity:.13}
+.graph-overview-edge.level-1{stroke:var(--ink);stroke-width:1.2;opacity:.66}
+.graph-overview-edge.level-2{stroke:var(--accent);stroke-width:2.6;opacity:1}
+.graph-overview-node{stroke:var(--surface);stroke-width:1}
+.graph-overview-node.selected,.graph-overview-node.route-node{stroke:var(--ink);stroke-width:2.1}
+.graph-route-path{padding:.75rem;margin:.75rem 0;border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:12px}
+.graph-route-path a{display:inline-flex;align-items:center;min-height:44px}
+@media(max-width:600px){.graph-filters{grid-template-columns:minmax(0,1fr)}#graph-neighborhood,#graph-overview{display:none}}

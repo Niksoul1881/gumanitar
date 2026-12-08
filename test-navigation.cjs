@@ -423,3 +423,14 @@ assert.equal(lapse.ease,fifteen.ease);
 assert.equal(sm2(lapse,4).days,1);
 assert.equal(sm2({days:8,due:42},4).days,20);
 console.log('SM-2: 1/6/15-day sequence, same-session retry and old state compatibility passed');
+
+location.hash='#graph-A-02';handlers.hashchange();
+get('graph-overview').onclick();
+const graph=get('graph-panel').children.find(e=>e.tag==='svg');
+assert.equal(graph.children.filter(e=>e.tag==='a').length,324);
+get('graph-route-mode').checked=true;get('graph-route-mode').onchange();
+assert(get('graph-panel').children.some(e=>e.className==='graph-route-path'));
+assert(links(get('graph-panel')).includes('#A-01'));
+get('graph-step').value='1';get('graph-step').onchange();
+assert.equal(get('graph-topic').children.length,env.window.CATALOGUE.records.filter(r=>r.step.startsWith('Ступень 1.')).length);
+console.log('Knowledge graph: 324-node overview, shortest branch and level filter passed');
