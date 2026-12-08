@@ -1,5 +1,17 @@
 'use strict';
 const d=window.CATALOGUE, $=id=>document.getElementById(id);
+window.LESSONS||={};
+const lessonRequests=new Map();
+function loadLesson(id){
+ if(lessonRequests.has(id))return lessonRequests.get(id);
+ const promise=new Promise((resolve,reject)=>{
+  const script=el('script','');script.src=d.chapters[id];
+  script.onload=()=>{script.remove();if(typeof window.LESSONS[id]==='string')resolve(window.LESSONS[id]);else reject(new Error('Missing lesson'));};
+  script.onerror=()=>{script.remove();reject(new Error('Lesson unavailable'));};
+  document.head.append(script);
+ }).finally(()=>lessonRequests.delete(id));
+ lessonRequests.set(id,promise);return promise;
+}
 let area='', active='';
 let read={};
 try {read=JSON.parse(localStorage.getItem('eg-read')||'{}')||{};} catch {}
@@ -298,7 +310,8 @@ function renderReading(markdown, out=$('reading'), outline=null){
  }
 }
 function prepareOffline(){
- const status=$('offline-status');
+ const status=$('offline-status'),lesson=active;
+ const urls=[d.chapters[lesson],...$('reading').querySelectorAll('img')].map(img=>typeof img==='string'?new URL(img,location.href).href:img.src);
  if(typeof navigator==='undefined'||!navigator.serviceWorker){
   status.textContent='Офлайн-чтение недоступно в этом режиме.';
   return;
@@ -307,14 +320,12 @@ function prepareOffline(){
  navigator.serviceWorker.ready.then(reg=>{
   const channel=new MessageChannel();
   const timer=setTimeout(()=>{channel.port1.close();if(!$('chapter').hidden&&active===lesson)status.textContent='Офлайн-копия ещё не подтверждена.';},12000);
-  const lesson=active;
   channel.port1.onmessage=event=>{
    clearTimeout(timer);
    channel.port1.close();
-   if(!$('chapter').hidden&&active===lesson)status.textContent=event.data.ok?'Глава сохранена для офлайн-чтения':'Не все иллюстрации сохранены офлайн';
+   if(!$('chapter').hidden&&active===lesson)status.textContent=event.data.ok?'Глава сохранена для офлайн-чтения':'Не все файлы главы сохранены офлайн';
   };
-  const urls=[...$('reading').querySelectorAll('img')].map(img=>img.src);
-  reg.active.postMessage({type:'CACHE_LESSON_IMAGES',urls},[channel.port2]);
+  if(reg.active)reg.active.postMessage({type:'CACHE_LESSON_FILES',urls},[channel.port2]);
  });
 }
 if(typeof navigator!=='undefined'&&navigator.serviceWorker){
@@ -356,7 +367,7 @@ function renderArea(code){
  $('area-title').focus({preventScroll:true});$('area-detail').scrollIntoView();
 }
 const positionKey='eg-position-v1';
-let positions={}, currentPosition=null, motionFrame=0, focusMode=false;
+let positions={}, currentPosition=null, motionFrame=0, focusMode=false, lessonView=0, renderedLesson='';
 try{positions=JSON.parse(localStorage.getItem(positionKey)||'{}')||{};}catch{}
 function savePosition(){
  if(!currentPosition||currentPosition.id!==active||!d.chapters[active])return;
@@ -365,7 +376,7 @@ function savePosition(){
 }
 function measureReader(){
  motionFrame=0;
- if(currentMode!=='chapter'||!d.chapters[active]||typeof window.scrollY!=='number')return;
+ if(currentMode!=='chapter'||renderedLesson!==active||!d.chapters[active]||typeof window.scrollY!=='number')return;
  const box=$('reading').getBoundingClientRect();
  const offset=Math.max(0,Math.min(box.height,-box.top+100));
  currentPosition={id:active,offset:Math.round(offset)};
@@ -645,8 +656,8 @@ function chapter(){
  const r=d.records.find(r=>r.id===location.hash.slice(1));
  if(!r){if(currentMode==='chapter')mode(returnMode);return;}
  if(currentMode!=='chapter')returnMode=currentMode;
- const ready=!!d.chapters[r.id];
- savePosition();currentPosition=null;
+ const ready=!!d.chapters[r.id], view=++lessonView;
+ savePosition();currentPosition=null;renderedLesson='';
  active=r.id; mode('chapter');applyFocus();
  if(ready){latest=r.id;try{localStorage.setItem('eg-latest',latest);}catch{}updateContinue();}
  $('status').textContent=[r.id,d.areas[r.area],r.step,'Черновик'].filter(Boolean).join(' · ');
@@ -675,22 +686,41 @@ function chapter(){
  const outline=$('chapter-outline');
  outline.replaceChildren();
  $('offline-status').textContent='';
- if(ready){renderReading(d.chapters[r.id], $('reading'), outline);if(typeof navigator!=='undefined')prepareOffline();}
- else{
-  $('status').textContent=r.id+' ? В ПЛАНЕ';
-  $('reading').replaceChildren(el('p','Эта глава ещё не написана.'));
-  if(r.needs.length)$('reading').append(linkedText('Нужно до: '+r.needs.join(', ')));
- }
- outline.hidden=outline.children.length<2;
+ outline.hidden=true;
  $('back').textContent='← Назад';
  $('read').textContent=read[active]?'Прочитано ✓':'Отметить прочитанным';
  $('chapter').scrollIntoView();
- const offset=positions[active];
- if(ready&&Number.isFinite(offset)&&offset>0&&window.scrollTo){
-  const box=$('reading').getBoundingClientRect();
-  window.scrollTo(0,window.scrollY+box.top+Math.min(offset,box.height)-100);
+ const reading=$('reading');
+ if(!ready){
+  $('status').textContent=r.id+' · В ПЛАНЕ';
+  reading.replaceChildren(el('p','Эта глава ещё не написана.'));
+  if(r.needs.length)reading.append(linkedText('Нужно до: '+r.needs.join(', ')));
+  return;
  }
- scheduleMeasure();
+ const current=()=>view===lessonView&&currentMode==='chapter'&&active===r.id;
+ const show=text=>{
+  if(!current())return;
+  renderReading(text,reading,outline);renderedLesson=r.id;
+  outline.hidden=outline.children.length<2;
+  $('read').hidden=false;
+  const offset=positions[r.id];
+  if(Number.isFinite(offset)&&offset>0&&window.scrollTo){
+   const box=reading.getBoundingClientRect();
+   window.scrollTo(0,window.scrollY+box.top+Math.min(offset,box.height)-100);
+  }
+  scheduleMeasure();
+  if(typeof navigator!=='undefined')prepareOffline();
+ };
+ const start=()=>{
+  reading.replaceChildren(el('p','Загружаю главу…'));
+  loadLesson(r.id).then(show,()=>{
+   if(!current())return;
+   const retry=el('button','Попробовать ещё раз');retry.onclick=start;
+   reading.replaceChildren(el('p','Глава не загрузилась. Без сети доступны ранее сохранённые главы.'),retry);
+  });
+ };
+ if(typeof window.LESSONS[r.id]==='string')show(window.LESSONS[r.id]);
+ else{$('read').hidden=true;start();}
 }
 for(const [id,title] of [['','Все области'],...Object.entries(d.areas)]){
  const b=el('button',title); b.setAttribute('aria-pressed',String(!id));

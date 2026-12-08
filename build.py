@@ -94,7 +94,18 @@ for id, chart in charts.items():
     for src in chart["sources"]:
         assert id in source_by_id[src]["coverage"]
     chart["raw"] = raw
-data = {"charts": charts, "terms": terms, "timeline": timeline, "assessment": assessment, "areas": areas, "chapters": chapters, "records": list(records.values()), "weeks": weeks, "cards": cards, "sources": sources}
+lesson_dir = root / "site/lessons"
+lesson_dir.mkdir(exist_ok=True)
+lesson_index = {}
+for id, text in chapters.items():
+    revision = hashlib.sha256(text.encode("utf-8")).hexdigest()[:12]
+    name = f"{id}.{revision}.js"
+    lesson_index[id] = f"lessons/{name}"
+    (lesson_dir / name).write_text(
+        "window.LESSONS ||= {};\nwindow.LESSONS[" + json.dumps(id) + "] = " + json.dumps(text, ensure_ascii=False) + ";\n",
+        encoding="utf-8",
+    )
+data = {"charts": charts, "terms": terms, "timeline": timeline, "assessment": assessment, "areas": areas, "chapters": lesson_index, "records": list(records.values()), "weeks": weeks, "cards": cards, "sources": sources}
 (root/"site/catalogue.js").write_text("window.CATALOGUE = " + json.dumps(data, ensure_ascii=False) + ";\n", encoding="utf-8")
 print(f"{len(records)} topics, {len(areas)} areas, {len(weeks)} weeks, {len(chapters)} drafts")
 for issue in issues:
