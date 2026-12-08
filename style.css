@@ -245,10 +245,15 @@ h2,h3,.hero h1 em,.reader-layout #reading{font-family:Literata,Georgia,serif}
 .constellation-orbit{fill:none;stroke:var(--line);stroke-width:1}
 .constellation-line{stroke:var(--muted);opacity:.37}
 .constellation-node{stroke:var(--paper);stroke-width:1.75}
+.constellation-link{cursor:pointer;outline:none}
+.constellation-target{fill:transparent;stroke:transparent;stroke-width:2}
+.constellation-link:is(:hover,:focus-visible) .constellation-target{fill:var(--surface);stroke:var(--ink)}
+.constellation-link text{pointer-events:none}
+@media(forced-colors:active){.constellation-link:focus-visible .constellation-target{stroke:Highlight}}
 .hero-constellation text{fill:white;stroke:#201a15;paint-order:stroke;stroke-width:2;font:750 11px Inter,system-ui,sans-serif}
 .hero-atlas small{bottom:4%;padding:0 .4rem;background:var(--paper)}
 .reader-layout #reading>p:first-child:first-letter{font-size:2.55em;font-weight:650;float:left;line-height:.98;margin:.04em .11em 0 0;color:var(--accent)}
-@media(prefers-reduced-motion:no-preference){.hero-constellation{transition:transform .35s cubic-bezier(.2,.8,.2,1)}.hero-atlas:hover .hero-constellation{transform:scale(1.02)}}
+
 #area-map .area-tile{min-width:0;overflow-wrap:anywhere;hyphens:auto}
 
 button,input,textarea,select{color:var(--ink)}
