@@ -4893,5 +4893,32 @@
     "coverage": {
       "S-04": "Интерпретация результатов и различия между отраслями."
     }
+  },
+  {
+    "id": "OPENSTAX-FAMILY",
+    "title": "OpenStax. What Is Marriage? What Is a Family?",
+    "kind": "учебный или статистический источник",
+    "url": "https://openstax.org/books/introduction-sociology-3e/pages/14-1-what-is-marriage-what-is-a-family",
+    "coverage": {
+      "S-05": "Социологические определения семьи и жизненные траектории."
+    }
+  },
+  {
+    "id": "CENSUS-LIVING-2020",
+    "title": "US Census Bureau. America’s Families and Living Arrangements, 2020",
+    "kind": "учебный или статистический источник",
+    "url": "https://www.census.gov/newsroom/press-releases/2020/estimates-families-living-arrangements.html",
+    "coverage": {
+      "S-05": "Сравнение долей домохозяйств из одного человека в 1960 и 2020 годах."
+    }
+  },
+  {
+    "id": "CENSUS-HH4",
+    "title": "US Census Bureau. The rise of living alone, figure HH-4",
+    "kind": "учебный или статистический источник",
+    "url": "https://www.census.gov/content/dam/Census/library/visualizations/time-series/demo/families-and-households/hh-4.pdf#page=1",
+    "coverage": {
+      "S-05": "Длинный ряд CPS, различие абсолютного числа и доли домохозяйств."
+    }
   }
 ]
