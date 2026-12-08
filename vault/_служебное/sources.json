@@ -3693,5 +3693,50 @@
     "coverage": {
       "H-08": "Местоположение столба Ашоки и его памятная надпись."
     }
+  },
+  {
+    "id": "OCLA-LATE-ROME",
+    "title": "Oxford Centre for Late Antiquity. The Late Roman Empire",
+    "kind": "историческое исследование или хронология",
+    "url": "https://www.ocla.ox.ac.uk/the-late-roman-empire",
+    "coverage": {
+      "H-09": "Разные траектории Запада и Востока, 476 год как условная веха."
+    }
+  },
+  {
+    "id": "HEATHER-WEST-FALL",
+    "title": "Peter Heather. Empire and development: the fall of the Roman west",
+    "kind": "историческое исследование или хронология",
+    "url": "https://historyandpolicy.org/policy-papers/papers/empire-and-development-the-fall-of-the-roman-west/",
+    "coverage": {
+      "H-09": "Интерпретация связи утраты областей, налоговых ресурсов и армии."
+    }
+  },
+  {
+    "id": "MET-CHINA-1-500",
+    "title": "Metropolitan Museum. China, 1–500 A.D.",
+    "kind": "историческое исследование или хронология",
+    "url": "https://artistproject.metmuseum.org/toah/ht/05/eac.html",
+    "coverage": {
+      "H-09": "Конец Хань и последующий период разделённой власти."
+    }
+  },
+  {
+    "id": "ROUTLEDGE-QIN-HAN-CHRONO",
+    "title": "Routledge Handbook of Imperial Chinese History, хронология Цинь и Хань",
+    "kind": "историческое исследование или хронология",
+    "url": "https://api.pageplace.de/preview/DT0400.9781317538233_A35095488/preview-9781317538233_A35095488.pdf#page=24",
+    "coverage": {
+      "H-09": "Восстание 184 года и отречение императора Хань в 220-м."
+    }
+  },
+  {
+    "id": "INFLIBNET-MAURYAN",
+    "title": "INFLIBNET. The Mauryan empire",
+    "kind": "историческое исследование или хронология",
+    "url": "https://ebooks.inflibnet.ac.in/icp01/chapter/the-mauryan-empire/",
+    "coverage": {
+      "H-09": "Смена Маурьев Шунгами и конкурирующие объяснения ослабления."
+    }
   }
 ]
