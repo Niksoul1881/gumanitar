@@ -4866,5 +4866,32 @@
     "coverage": {
       "S-03": "Метаанализ адаптации новичков, ясность роли, самоэффективность, принятие группой."
     }
+  },
+  {
+    "id": "GRANOVETTER-WEAK-TIES",
+    "title": "Mark Granovetter. The Strength of Weak Ties",
+    "kind": "учебный или исследовательский источник",
+    "url": "https://cpi.stanford.edu/_media/pdf/Reference%20Media/Granovetter_1973_Social%20Networks.pdf",
+    "coverage": {
+      "S-04": "Классическая аргументация о пересечении кругов общения и связях между группами."
+    }
+  },
+  {
+    "id": "RAJKUMAR-WEAK-TIES",
+    "title": "Rajkumar et al. A causal test of the strength of weak ties",
+    "kind": "учебный или исследовательский источник",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36107999/",
+    "coverage": {
+      "S-04": "Описание рандомизированных экспериментов на LinkedIn."
+    }
+  },
+  {
+    "id": "MIT-WEAK-TIES",
+    "title": "MIT News. The power of weak ties in gaining new employment",
+    "kind": "учебный или исследовательский источник",
+    "url": "https://news.mit.edu/2022/weak-ties-linkedin-employment-0915",
+    "coverage": {
+      "S-04": "Интерпретация результатов и различия между отраслями."
+    }
   }
 ]
