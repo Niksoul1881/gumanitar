@@ -341,3 +341,11 @@ button[aria-pressed=true],button:hover{color:var(--paper)}
 }
 
 #personal-storage-status{padding:.75rem;border:1px solid var(--accent);border-radius:12px;background:var(--surface);color:var(--ink)}
+
+#command-text-status{color:var(--muted);font-size:.85rem}
+#command-text-results h3{margin:.5rem 0;font:750 .85rem Inter,system-ui,sans-serif}
+#command-text-results a{display:grid;align-content:center;min-height:44px;padding:.45rem .65rem;border-radius:10px;text-decoration:none}
+#command-text-results a:hover,#command-text-results a[data-selected=true]{background:var(--wash);text-decoration:underline}
+#command-text-results small,#command-text-results span{color:var(--muted);font-size:.85rem}
+
+#command-text-results mark{color:var(--ink);background:var(--wash);font-weight:750}
