@@ -107,6 +107,17 @@ async function main(){
    console.log(width+'px: '+screens.length+' screens without horizontal overflow'+(width===360&&axe?'; both themes passed axe':''));
   }
 
+
+  await send('Network.enable');
+  await send('Network.setBlockedURLs',{urls:['*app.js','*catalogue.js']});
+  await send('Page.navigate',{url:origin+'/?first-visit=1'});
+  await until('document.querySelector("#hero-constellation svg")?.querySelectorAll(".constellation-node").length===14');
+  assert(await evaluate('window.CATALOGUE===undefined'), 'First-visit check must not use the script');
+  assert(await evaluate('document.querySelector("#hero-stats").textContent.includes("324")'));
+  await evaluate('document.querySelector("#continue-reading").click()');
+  await until('location.pathname.endsWith("/read/O-01.html") && !!document.querySelector("[data-static-reader] #reading p")');
+  await send('Network.setBlockedURLs',{urls:[]});
+  console.log('First visit: one click to a first lesson with catalogue and application scripts blocked');
   if(process.env.GRAPH_STRESS==='1'){
    stressGraph=true;
    await send('Network.enable');

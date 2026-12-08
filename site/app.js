@@ -230,7 +230,7 @@ function awaitPayload(kind, host, resume, stillHere){
  });
 }
 let currentMode='catalogue', returnMode='catalogue', lastArea='';
-const accent={H:'#C7822B',F:'#4B4FD1',E:'#16A06B',P:'#A8324A',G:'#1F5FBF',S:'#E4572E',A:'#8A5A3C',D:'#6C8E2E',R:'#8E44C9',L:'#D14A8B',M:'#5F6B7A',K:'#00A5B5',X:'#B8923A',O:'#665943'};
+const accent=d.areaPalette;
 const themeOptions=['system','light','dark'];
 const themeLabels={system:'Системная',light:'Светлая',dark:'Тёмная'};
 let theme='system',latest='';
@@ -241,11 +241,11 @@ applyTheme();
 $('theme').onclick=()=>{theme=themeOptions[(themeOptions.indexOf(theme)+1)%themeOptions.length];try{writePersonal({'eg-theme':theme});}catch{}applyTheme();};
 function updateContinue(){
  const id=d.chapters[latest]?latest:'O-01', c=$('continue-reading');
- c.href='#'+id;c.textContent=latest&&d.chapters[latest]?'Продолжить · '+id:'Начать читать';
+ c.href=sitePath('read/'+id+'.html');c.textContent=latest&&d.chapters[latest]?'Продолжить · '+id:'Начать читать';
  $('continue-context').textContent=byId.get(id)?.title||'';
 }
 updateContinue();
-$('hero-stats').textContent=d.records.length+' тем  ·  '+Object.keys(d.areas).length+' областей  ·  '+Object.keys(d.chapters).length+' доступных глав';
+$('hero-stats').textContent=d.records.length+' тем · '+Object.keys(d.areas).length+' областей · глав доступно: '+Object.keys(d.chapters).length;
 const siteMenu=$('site-menu');
 const shortcuts=$('shortcut-dialog');
 let homePrefixAt=-Infinity;
@@ -1090,6 +1090,7 @@ function mountChart(group,id,title,chart){
  wrap.append(table);details.append(wrap);group.append(details);
 }
 function renderConstellation(){
+ if($('hero-constellation').querySelector?.('svg'))return;
  const names=Object.keys(d.areas), index=new Map(names.map((id,i)=>[id,i]));
  const center=205;
  const nodes=names.map((id,i)=>{

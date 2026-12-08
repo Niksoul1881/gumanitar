@@ -1,6 +1,6 @@
 from collections import Counter
 from pathlib import Path
-from math import ceil, isfinite
+from math import ceil, isfinite, pi, sin, cos
 from html import escape
 from struct import unpack
 import unicodedata
@@ -286,7 +286,10 @@ for code, guide in area_guides.items():
     steps = dict.fromkeys(r["step"] for r in records.values() if r["area"] == code)
     assert len(guide["checks"]) == len(steps), (code, len(steps))
     guide["checks"] = dict(zip(steps, guide["checks"]))
-data = {"areaGuides": area_guides, "reviewCounts": Counter(c["chapter"] for c in cards), "reviewHashes": review_hashes, "dailyCards": daily_cards, "fullText": search_entry, "people": people, "debates": debates, "books": list(books.values()), "payloads": payloads, "reviewChapters": sorted({c["chapter"] for c in cards}), "assetSizes": asset_sizes, "figureCredits": figure_credits, "charts": charts, "terms": term_index, "timeline": timeline, "assessment": assessment, "areas": areas, "chapters": lesson_index, "records": list(records.values()), "weeks": weeks, "sourceIds": source_ids}
+
+palette = json.loads((root / "area-palette.json").read_text(encoding="utf-8"))
+assert set(palette) == set(areas) and all(re.fullmatch(r"#[0-9A-Fa-f]{6}", color) for color in palette.values())
+data = {"areaPalette": palette, "areaGuides": area_guides, "reviewCounts": Counter(c["chapter"] for c in cards), "reviewHashes": review_hashes, "dailyCards": daily_cards, "fullText": search_entry, "people": people, "debates": debates, "books": list(books.values()), "payloads": payloads, "reviewChapters": sorted({c["chapter"] for c in cards}), "assetSizes": asset_sizes, "figureCredits": figure_credits, "charts": charts, "terms": term_index, "timeline": timeline, "assessment": assessment, "areas": areas, "chapters": lesson_index, "records": list(records.values()), "weeks": weeks, "sourceIds": source_ids}
 (root/"site/catalogue.js").write_text("window.CATALOGUE = " + json.dumps(data, ensure_ascii=False) + ";\n", encoding="utf-8")
 public_base = "https://niksoul1881.github.io/gumanitar/"
 site_dir = root / "site"
@@ -294,6 +297,28 @@ read_dir = site_dir / "read"
 read_dir.mkdir(exist_ok=True)
 page_template = (site_dir / "index.html").read_text(encoding="utf-8")
 page_template = re.sub(r'\b(src|href)="((?:fonts|icons|assets)/[^"]+|(?:manifest\.webmanifest|style\.css|catalogue\.js|app\.js|review\.tsv))"', r'\1="../\2"', page_template)
+
+def home_constellation():
+    points = {}
+    for i, code in enumerate(areas):
+        angle = 2 * pi * i / len(areas) - pi / 2
+        points[code] = (205 + 146 * cos(angle), 205 + 146 * sin(angle))
+    weights = Counter(
+        tuple(sorted((r["area"], records[dep]["area"])))
+        for r in records.values() for dep in r["needs"]
+        if dep in records and r["area"] != records[dep]["area"])
+    chunks = ['<svg viewBox="0 0 410 410" class="hero-constellation" aria-hidden="true">']
+    for radius in (62, 108, 146, 178):
+        chunks.append(f'<circle cx="205" cy="205" r="{radius}" class="constellation-orbit"/>')
+    for (a, b), weight in sorted(weights.items(), key=lambda item: (item[1], item[0])):
+        x1, y1 = points[a]
+        x2, y2 = points[b]
+        chunks.append(f'<line x1="{x1:.2f}" y1="{y1:.2f}" x2="{x2:.2f}" y2="{y2:.2f}" class="constellation-line" stroke-width="{min(3, .45 + weight * .24):.2f}"/>')
+    for code, (x, y) in points.items():
+        chunks.append(f'<circle cx="{x:.2f}" cy="{y:.2f}" r="12" fill="{palette[code]}" class="constellation-node"/>')
+        chunks.append(f'<text x="{x:.2f}" y="{y + 3.5:.2f}" text-anchor="middle">{code}</text>')
+    return "".join(chunks) + '</svg>'
+
 def og_cover(id, title, area):
     key = "\n".join(("paper-og-v1", id, title, area))
     version = hashlib.sha256(key.encode("utf-8")).hexdigest()[:12]
@@ -319,6 +344,18 @@ if home_cover:
     if new_home != raw_home:
         home_path.write_text(new_home, encoding="utf-8")
 page_template = re.sub(cover_marker, "", page_template, count=1)
+
+hero_marker = r"<!-- constellation:start -->.*?<!-- constellation:end -->"
+page_template = re.sub(hero_marker, "", page_template, count=1)
+home_path = site_dir / "index.html"
+raw_home = home_path.read_text(encoding="utf-8")
+new_home = re.sub(hero_marker, lambda _: "<!-- constellation:start -->" + home_constellation() + "<!-- constellation:end -->", raw_home, count=1)
+new_home = re.sub(r'(<p id="hero-stats" class="hero-stats">).*?(</p>)',
+                  lambda m: m[1]+f"{len(records)} тем · {len(areas)} областей · глав доступно: {len(chapters)}"+m[2], new_home, count=1)
+new_home = re.sub(r'(<p id="continue-context" class="continue-context">).*?(</p>)',
+                  lambda m: m[1]+escape(records["O-01"]["title"])+m[2], new_home, count=1)
+if new_home != raw_home:
+    home_path.write_text(new_home, encoding="utf-8")
 urls = [public_base]
 area_dir = site_dir / "area"
 area_dir.mkdir(exist_ok=True)
