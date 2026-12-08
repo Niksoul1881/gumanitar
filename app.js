@@ -1089,6 +1089,18 @@ function openAreaFromTile(code,tile){
  transition.finished.then(tidy,tidy);
 }
 let areaLayout='ladder';
+function firstAvailablePrerequisite(record,seen=new Set()){
+ if(seen.has(record.id))return null;
+ seen.add(record.id);
+ for(const id of record.needs){
+  const required=byId.get(id);
+  if(!required||read[id]||seen.has(id))continue;
+  const earlier=firstAvailablePrerequisite(required,seen);
+  if(earlier)return earlier;
+  if(d.chapters[id])return required;
+ }
+ return null;
+}
 function renderArea(code,navigation=true){
  const staticArea=$('area-detail').dataset.staticArea!==undefined&&directArea()===code;
  delete $('area-detail').dataset.staticArea;
@@ -1106,7 +1118,7 @@ function renderArea(code,navigation=true){
  $('area-view-list').setAttribute('aria-pressed',String(areaLayout==='list'));
  $('area-progress-label').textContent='Прочитано '+finished+' из '+rows.length+' тем · доступно '+ready.length+' глав';
  $('area-progress').max=rows.length;$('area-progress').value=finished;
- const next=ready.find(r=>!read[r.id]&&r.needs.every(id=>read[id]))||ready.find(r=>!read[r.id])||ready[0]||rows[0];
+ const next=ready.find(r=>!read[r.id])||ready[0]||rows[0];
  const start=$('area-start-info'), needs=next.needs.filter(id=>!read[id]);
  start.replaceChildren(el('strong','С чего начать'),topicLink(next.id,next.id+' · '+next.title));
  start.append(needs.length?linkedText('У этой темы есть ещё не прочитанные пререквизиты: '+needs.join(', ')):el('p',ready.length?'По текущим отметкам дополнительные темы перед ней не нужны.':'В этой области пока нет опубликованных глав.'));
@@ -1130,8 +1142,10 @@ function renderArea(code,navigation=true){
    list.append(item);
   }
  };
- $('area-start').href='#'+next.id;
- $('area-start').textContent=(!ready.length?'Открыть первую тему':finished&&finished<ready.length?'Продолжить чтение':'Открыть первую главу')+' · '+next.id;
+ const required=ready.length&&!read[next.id]?firstAvailablePrerequisite(next):null;
+ $('area-start').href='#'+(required?.id||next.id);
+ $('area-start').textContent=required?'Сначала база · '+required.id:(!ready.length?'Открыть первую тему':finished&&finished<ready.length?'Продолжить чтение':'Открыть первую главу')+' ? '+next.id;
+ const skip=$('area-start-skip');skip.hidden=!required;skip.href='#'+next.id;skip.textContent='Сразу к главе · '+next.id;
  const steps=new Map();
  for(const r of rows){
   if(!steps.has(r.step))steps.set(r.step,[]);
