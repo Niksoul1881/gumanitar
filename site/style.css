@@ -91,3 +91,4 @@ button,input,.primary{min-height:44px;border-radius:12px}kbd{font-size:.72rem;co
 .route-lessons li{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0 1rem;border-top:1px solid var(--line)}
 .route-lessons a{display:inline-flex;align-items:center;min-height:44px;overflow-wrap:anywhere}
 .route-week small{color:var(--muted)}
+#weeks{grid-template-columns:minmax(0,1fr)}.route-week,.route-lessons a{min-width:0}.route-week .reading-table{max-width:100%;overflow:auto}
