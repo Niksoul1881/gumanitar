@@ -3600,7 +3600,8 @@
     "kind": "исторический, учебный или географический источник",
     "url": "https://www.naturalearthdata.com/downloads/50m-physical-vectors/50m-land/",
     "coverage": {
-      "H-06": "Береговая линия современной обзорной карты."
+      "H-06": "Береговая линия современной обзорной карты.",
+      "H-08": "Современные берега на обзорной карте центров и памятника."
     }
   },
   {
@@ -3637,6 +3638,60 @@
     "url": "https://www.metmuseum.org/de/essays/the-roman-empire-27-b-c-393-a-d",
     "coverage": {
       "H-07": "Пожалование титула в 27 году до н. э. и участие республиканских институтов при новом строе."
+    }
+  },
+  {
+    "id": "SMITHSONIAN-CHINA-TIMELINE",
+    "title": "Smithsonian. Timeline of Chinese History, Art, and Culture",
+    "kind": "музейный, справочный или географический источник",
+    "url": "https://asia.si.edu/education/educator-resources/teaching-china-with-the-smithsonian/interactives/timelines/timeline-of-chinese-history-art-and-culture/",
+    "coverage": {
+      "H-08": "Даты Цинь и Хань, имперское объединение и стандартизация."
+    }
+  },
+  {
+    "id": "MET-HAN",
+    "title": "Metropolitan Museum. Han Dynasty",
+    "kind": "музейный, справочный или географический источник",
+    "url": "https://www.metmuseum.org/essays/han-dynasty-206-b-c-220-a-d",
+    "coverage": {
+      "H-08": "Западная и Восточная Хань, перерыв и смена столиц."
+    }
+  },
+  {
+    "id": "SEP-CHINESE-FA",
+    "title": "Stanford Encyclopedia of Philosophy. Legalism in Chinese Philosophy",
+    "kind": "музейный, справочный или географический источник",
+    "url": "https://plato.stanford.edu/entries/chinese-legalism/",
+    "coverage": {
+      "H-08": "Традиция фа, нормы и административная практика, условность названия школы."
+    }
+  },
+  {
+    "id": "SEP-CONFUCIUS",
+    "title": "Stanford Encyclopedia of Philosophy. Confucius",
+    "kind": "музейный, справочный или географический источник",
+    "url": "https://plato.stanford.edu/entries/confucius/",
+    "coverage": {
+      "H-08": "Этическая, ритуальная и политическая традиции, связанные с Конфуцием."
+    }
+  },
+  {
+    "id": "MET-MAURYAN",
+    "title": "Metropolitan Museum. Mauryan Empire",
+    "kind": "музейный, справочный или географический источник",
+    "url": "https://www.metmuseum.org/essays/mauryan-empire-ca-323-185-b-c",
+    "coverage": {
+      "H-08": "Династия Маурьев, Паталипутра и обращения Ашоки."
+    }
+  },
+  {
+    "id": "UNESCO-LUMBINI",
+    "title": "UNESCO. Lumbini",
+    "kind": "музейный, справочный или географический источник",
+    "url": "https://whc.unesco.org/en/list/666/",
+    "coverage": {
+      "H-08": "Местоположение столба Ашоки и его памятная надпись."
     }
   }
 ]
