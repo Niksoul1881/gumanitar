@@ -1937,5 +1937,23 @@
     "coverage": {
       "D-09": "Порог мегагорода в методике выпуска 2025 года."
     }
+  },
+  {
+    "id": "FAO-AQUASTAT-WATER-USE",
+    "title": "FAO AQUASTAT. Water use methodology",
+    "url": "https://www.fao.org/aquastat/ru/overview/methodology/water-use/",
+    "kind": "методический источник",
+    "coverage": {
+      "D-10": "Различие между забором и потреблением воды, сектора водозабора."
+    }
+  },
+  {
+    "id": "FAO-FOOD-SECURITY-DIMENSIONS",
+    "title": "FAO. An Introduction to the Basic Concepts of Food Security",
+    "url": "https://www.fao.org/4/al936e/al936e00.pdf",
+    "kind": "методический источник",
+    "coverage": {
+      "D-10": "Четыре измерения продовольственной безопасности."
+    }
   }
 ]

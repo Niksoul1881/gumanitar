@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 484" role="img" aria-labelledby="title desc">
+<title id="title">Условный водосбор</title><desc id="desc">Река течёт с северных холмов к городу. Поля забирают воду и частично возвращают её. Дорога пересекает реку по мосту.</desc>
+<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#12677b"/></marker><pattern id="crops" width="12" height="12" patternUnits="userSpaceOnUse"><path d="M1 0v12 M6 0v12" stroke="#799056" stroke-width="2"/></pattern></defs>
+<rect width="760" height="484" rx="22" fill="#f3eedc"/>
+<text x="35" y="46" font-family="system-ui" font-size="24" font-weight="700" fill="#253b37">Один бассейн, две сети</text>
+<path d="M317 65Q517 28 622 132T679 354Q621 436 468 417T159 427Q58 392 105 273T168 130Q216 73 317 65Z" fill="#e1e8ca" stroke="#647344" stroke-width="3" stroke-dasharray="8 7"/>
+<path d="M240 132l38-43 26 23 32-35 45 49" fill="#d0d5ac" stroke="#677747" stroke-width="3"/>
+<path d="M339 112Q421 174 378 231T402 319Q467 355 425 426" fill="none" stroke="#86c8d1" stroke-width="27" stroke-linecap="round"/>
+<path d="M339 112Q421 174 378 231T402 319Q467 355 425 426" fill="none" stroke="#12677b" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M212 198l105-14 3 55-111 14Z" fill="url(#crops)" stroke="#526438" stroke-width="2"/>
+<path d="M392 184Q357 171 321 195 M317 235Q339 259 363 253" fill="none" stroke="#12677b" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M249 250Q231 305 313 316L536 340" fill="none" stroke="#aa573c" stroke-width="6"/>
+<path d="M399 318l49 5" stroke="#fff4e0" stroke-width="11"/><path d="M399 318l49 5" stroke="#aa573c" stroke-width="3" stroke-dasharray="6 3"/>
+<g fill="#986e55"><rect x="534" y="329" width="22" height="21"/><rect x="563" y="311" width="23" height="33"/><rect x="595" y="327" width="17" height="23"/></g>
+<g fill="#253b37" font-family="system-ui" font-size="16"><text x="399" y="105">Верховье</text><text x="146" y="181">Орошаемые поля</text><text x="304" y="160">Забор</text><text x="271" y="284">Возврат</text><text x="440" y="303">Мост</text><text x="532" y="376">Нижний город</text><text x="35" y="460">Пунктир — граница водосбора · синяя линия — река · рыжая — дорога</text></g></svg>
