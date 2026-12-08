@@ -3030,5 +3030,50 @@
     "coverage": {
       "L-18": "Термины кинокритики: план, рамка изображения, звук и монтаж."
     }
+  },
+  {
+    "id": "NG-PIERO-BAPTISM",
+    "title": "National Gallery. The Baptism of Christ",
+    "kind": "музейная карточка или комментарий",
+    "url": "https://www.nationalgallery.org.uk/paintings/piero-della-francesca-the-baptism-of-christ",
+    "coverage": {
+      "L-19": "Композиция, музейная датировка и назначение произведения."
+    }
+  },
+  {
+    "id": "NG-PIERO-AXIS",
+    "title": "National Gallery. Picture of the month, January 2020",
+    "kind": "музейная карточка или комментарий",
+    "url": "https://www.nationalgallery.org.uk/paintings/picture-of-the-month/picture-of-the-month-january-2020",
+    "coverage": {
+      "L-19": "Вертикальная ось через Христа, чашу и голубя."
+    }
+  },
+  {
+    "id": "NG-CARAVAGGIO-EMMAUS",
+    "title": "National Gallery. The Supper at Emmaus",
+    "kind": "музейная карточка или комментарий",
+    "url": "https://www.nationalgallery.org.uk/paintings/michelangelo-merisi-da-caravaggio-the-supper-at-emmaus",
+    "coverage": {
+      "L-19": "Дата, заказ Маттеи, жесты и предметы на краю стола."
+    }
+  },
+  {
+    "id": "MARMOTTAN-IMPRESSION",
+    "title": "Musée Marmottan Monet. Impression, soleil levant",
+    "kind": "музейная карточка или комментарий",
+    "url": "https://www.marmottan.fr/notice/4014/",
+    "coverage": {
+      "L-19": "Гавр, дата картины и показ на выставке 1874 года."
+    }
+  },
+  {
+    "id": "MOMA-DEMOISELLES",
+    "title": "MoMA. Picasso’s Les Demoiselles d’Avignon",
+    "kind": "музейная карточка или комментарий",
+    "url": "https://www.moma.org/calendar/galleries/5696",
+    "coverage": {
+      "L-19": "Дата и нарушенная пространственная организация, сложность культурных заимствований."
+    }
   }
 ]
