@@ -42,7 +42,7 @@ for path in (vault / "01_Области").rglob("*.md"):
             if line.startswith("- ") and " :: " in line:
                 question, answer = line[2:].split(" :: ", 1)
                 cards.append({"chapter": path.stem, "question": question, "answer": answer})
-    for name in re.findall(r"!\[[^\]]+\]\(([A-Z]-\d+\.svg)\)", text):
+    for name in re.findall(r"!\[[^\]]+\]\(([A-Z]-\d+(?:\.svg|-[a-z0-9]+\.png))\)", text):
         (assets / name).write_bytes((path.parent / name).read_bytes())
 sources = json.loads((vault / "_служебное/sources.json").read_text(encoding="utf-8"))
 registered = set()

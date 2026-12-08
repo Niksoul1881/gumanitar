@@ -1431,7 +1431,8 @@
     "url": "https://data.worldbank.org/indicator/SP.POP.TOTL",
     "kind": "статистический источник",
     "coverage": {
-      "G-05": "Численность населения трёх стран за 2021 год."
+      "G-05": "Численность населения трёх стран за 2021 год.",
+      "M-10": "Страница показателя SP.POP.TOTL, источники и выгрузка."
     }
   },
   {
@@ -3281,6 +3282,42 @@
     "url": "https://www.pewresearch.org/2017/05/15/what-low-response-rates-mean-for-telephone-surveys/",
     "coverage": {
       "M-04": "Почему доля ответивших сама по себе не измеряет смещение ответов."
+    }
+  },
+  {
+    "id": "WB-POP-META",
+    "title": "World Bank DataBank. SP.POP.TOTL Metadata Glossary",
+    "kind": "публичный каталог данных",
+    "url": "https://databank.worldbank.org/metadataglossary/world-development-indicators/series/SP.POP.TOTL",
+    "coverage": {
+      "M-10": "Определение оценки на середину года и паспорт ряда."
+    }
+  },
+  {
+    "id": "OWID-LONG-POP",
+    "title": "Our World in Data. Population",
+    "kind": "публичный каталог данных",
+    "url": "https://ourworldindata.org/grapher/population",
+    "coverage": {
+      "M-10": "Длинный ряд с объединением HYDE, Gapminder и данных ООН."
+    }
+  },
+  {
+    "id": "FRED-UNRATE",
+    "title": "FRED. Unemployment Rate (UNRATE)",
+    "kind": "публичный каталог данных",
+    "url": "https://fred.stlouisfed.org/series/UNRATE",
+    "coverage": {
+      "M-10": "Ежемесячный ряд BLS в процентах с сезонной корректировкой."
+    }
+  },
+  {
+    "id": "ROSSTAT-LABOUR-FORCE",
+    "title": "Росстат. Трудовые ресурсы, занятость и безработица",
+    "kind": "публичный каталог данных",
+    "url": "https://rosstat.gov.ru/labour_force",
+    "coverage": {
+      "M-10": "Раздел статистики занятости, безработицы и методологии."
     }
   }
 ]
