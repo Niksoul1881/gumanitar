@@ -3237,5 +3237,32 @@
     "coverage": {
       "M-09": "Открытая копия для упражнения с аннотацией, методами и результатами."
     }
+  },
+  {
+    "id": "NICKERSON-CONFIRMATION",
+    "title": "Raymond Nickerson. Confirmation Bias",
+    "kind": "научная статья",
+    "url": "https://psy.ucsd.edu/~mckenzie/nickersonConfirmationBias.pdf",
+    "coverage": {
+      "M-13": "Обзор избирательного поиска и интерпретации подтверждающих сведений."
+    }
+  },
+  {
+    "id": "FISCHHOFF-HINDSIGHT",
+    "title": "Baruch Fischhoff. Hindsight ≠ Foresight",
+    "kind": "научная статья",
+    "url": "https://www.cmu.edu/epp/people/faculty/faculty-images-and-files/jep-hpp-hindsight-foresight-1975.pdf",
+    "coverage": {
+      "M-13": "Эксперименты о влиянии знания исхода на оценку его прежней предсказуемости."
+    }
+  },
+  {
+    "id": "SIMMONS-FLEXIBILITY",
+    "title": "Simmons, Nelson, Simonsohn. False-Positive Psychology",
+    "kind": "научная статья",
+    "url": "https://doi.org/10.1177/0956797611417632",
+    "coverage": {
+      "M-13": "Как нераскрытая гибкость решений об анализе и остановке сбора повышает риск ложных находок."
+    }
   }
 ]
