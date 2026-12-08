@@ -323,10 +323,11 @@ for code, guide in area_guides.items():
     steps = dict.fromkeys(r["step"] for r in records.values() if r["area"] == code)
     assert len(guide["checks"]) == len(steps), (code, len(steps))
     guide["checks"] = dict(zip(steps, guide["checks"]))
+payloads["areaChecks"] = write_payload("areaChecks", [[code, guide["checks"]] for code, guide in area_guides.items()])
 
 palette = json.loads((root / "area-palette.json").read_text(encoding="utf-8"))
 assert set(palette) == set(areas) and all(re.fullmatch(r"#[0-9A-Fa-f]{6}", color) for color in palette.values())
-data = {"areaPalette": palette, "areaGuides": area_guides, "reviewCounts": Counter(c["chapter"] for c in cards), "reviewHashes": review_hashes, "dailyCards": daily_cards, "fullText": search_entry, "people": people, "debates": debates, "books": list(books.values()), "payloads": payloads, "reviewChapters": sorted({c["chapter"] for c in cards}), "assetSizes": asset_sizes, "mediaPreviews": media_previews, "figureCredits": figure_credits, "diagramFigures": sorted(generated_figures), "charts": charts, "terms": term_index, "timeline": timeline, "assessment": assessment, "areas": areas, "chapters": lesson_index, "records": list(records.values()), "weeks": weeks, "sourceIds": source_ids}
+data = {"areaPalette": palette, "areaGuides": {code: {"why": guide["why"]} for code, guide in area_guides.items()}, "reviewCounts": Counter(c["chapter"] for c in cards), "reviewHashes": review_hashes, "dailyCards": daily_cards, "fullText": search_entry, "people": people, "debates": debates, "books": list(books.values()), "payloads": payloads, "reviewChapters": sorted({c["chapter"] for c in cards}), "assetSizes": asset_sizes, "mediaPreviews": media_previews, "figureCredits": figure_credits, "diagramFigures": sorted(generated_figures), "charts": charts, "terms": term_index, "timeline": timeline, "assessment": assessment, "areas": areas, "chapters": lesson_index, "records": list(records.values()), "weeks": weeks, "sourceIds": source_ids}
 (root/"site/catalogue.js").write_text("window.CATALOGUE = " + json.dumps(data, ensure_ascii=False) + ";\n", encoding="utf-8")
 public_base = "https://niksoul1881.github.io/gumanitar/"
 site_dir = root / "site"

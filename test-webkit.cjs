@@ -69,9 +69,12 @@ const mime={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=u
    return (await cache.keys()).some(r=>r.url.includes(key));
   },fragment);
   await cached('/data/review.');
+  await cached('/data/areaChecks.');
   await visit('/read/E-01.html','.chapter-quiz');
   await cached('/lessons/E-01.');
   cutNetwork=true;
+  await visit('/area/E.html?webkit-offline-area=1','.area-check:not([hidden])');
+  assert.equal(new URL(page.url()).hash,'#area-E');
   await visit('/read/E-01.html?webkit-offline=1','.chapter-quiz');
   assert.equal(new URL(page.url()).hash,'#E-01');
   await page.locator('#lesson-review-link').tap();

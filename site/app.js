@@ -1153,6 +1153,7 @@ function renderArea(code,navigation=true){
  }
  const out=$('area-steps');out.replaceChildren();
  let n=0;
+ const checkNodes=new Map();
  if(areaLayout==='list'){
   const sheet=el('section',''), list=el('ol','');sheet.className='area-step area-flat';
   sheet.append(el('h2','Все темы'));addRows(list,rows);sheet.append(list);out.append(sheet);
@@ -1161,8 +1162,21 @@ function renderArea(code,navigation=true){
   step.className='area-step';
   const index=el('span',String(++n).padStart(2,'0'));index.className='step-index';index.setAttribute('aria-hidden','true');
   addRows(list,items);
-  const check=el('p','Этап освоен, если '+d.areaGuides[code].checks[name]+'.');check.className='area-check';
+  const check=el('p','');check.className='area-check';check.hidden=true;checkNodes.set(name,check);
   step.append(index,h,el('p',items.filter(r=>d.chapters[r.id]&&read[r.id]).length+' / '+items.length+' прочитано'),check,list);out.append(step);
+ }
+ if(checkNodes.size){
+  const mountChecks=()=>{
+   if(currentMode!=='area-detail'||lastArea!==code)return;
+   const checks=window.ENCYCLOPEDIA_DATA.areaChecks?.find(([key])=>key===code)?.[1];
+   if(!checks)return;
+   for(const [name,node] of checkNodes){
+    if(!checks[name])continue;
+    node.textContent='Этап освоен, если '+checks[name]+'.';node.hidden=false;
+   }
+  };
+  if(window.ENCYCLOPEDIA_DATA.areaChecks)mountChecks();
+  else loadPayload('areaChecks').then(mountChecks,()=>{});
  }
  if(navigation&&!staticArea){$('area-title').focus({preventScroll:true});$('area-detail').scrollIntoView();}
 }

@@ -187,6 +187,7 @@ async function main(){
   await send('Page.navigate',{url:origin+'/read/E-01.html?quiz-input=1'});
   await until('document.querySelectorAll(".chapter-quiz .quiz-drag-bank").length===2');
   assert.equal(await evaluate('document.querySelector("#review-chapter").options.length'),0);
+  assert(!await evaluate('performance.getEntriesByType("resource").some(r=>r.name.includes("/data/areaChecks."))'));
   const chapterRequests=await evaluate('performance.getEntriesByType("resource").filter(e=>e.name.includes("/lessons/E-01.")).map(e=>e.initiatorType)');
   assert.deepEqual(chapterRequests,['link'],'The lesson must reuse its preload without a second request');
   const quizCheck=`(()=>{
@@ -395,6 +396,8 @@ async function main(){
    assert.equal(await evaluate('document.querySelector("#area-start").hash'),'#'+next);
    assert.equal(await evaluate('document.querySelector("#area-start-skip").hidden'),next==='E-01');
   }
+  await until('!!document.querySelector(".area-check:not([hidden])")');
+  assert(await evaluate('performance.getEntriesByType("resource").some(r=>r.name.includes("/data/areaChecks."))'));
   console.log('Area entry: static and interactive economics start offer the next unread prerequisite or the first chapter');
 
   await send('Emulation.setDeviceMetricsOverride',{width:390,height:844,deviceScaleFactor:1,mobile:false});
