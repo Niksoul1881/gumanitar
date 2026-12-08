@@ -345,13 +345,16 @@ function commandResult(item){
  a.onfocus=()=>selectSearch(searchItems.indexOf(a));
  searchItems.push(a);return a;
 }
+function loadTextSearch(){
+ pagefindPromise||=import(sitePath(d.fullText)).catch(error=>{pagefindPromise=null;throw error;});
+ return pagefindPromise;
+}
 function fullTextResults(query, eligible, headline, token){
  const status=$('command-text-status'), out=$('command-text-results');
  const current=()=>token===fullSearchToken&&searchDialog.open;
  if(!current())return;
  status.textContent='Ищу по тексту глав…';
- pagefindPromise||=import(sitePath(d.fullText)).catch(error=>{pagefindPromise=null;throw error;});
- pagefindPromise.then(index=>index.search(query)).then(async matches=>{
+ loadTextSearch().then(index=>index.search(query)).then(async matches=>{
   if(!current())return;
   const rows=[];
   const idFrom=r=>r.url?.match(/\/read\/([A-Z]-\d+)(?:\.html|\/)?(?:$|#)/)?.[1];
@@ -444,6 +447,7 @@ function jumpSearch(){
  if(!searchDialog.open){
   searchOrigin=document.activeElement;
   searchDialog.showModal();
+  if(siteRoot&&d.fullText)loadTextSearch().then(index=>index.init()).catch(()=>{});
   if(siteRoot){
    if(searchPaintTimer)clearTimeout(searchPaintTimer);
    searchPaintTimer=setTimeout(flushSearchInput,60);
