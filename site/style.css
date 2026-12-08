@@ -526,3 +526,7 @@ button[aria-pressed=true],button:hover{color:var(--paper)}
 .inline-debate a{overflow-wrap:anywhere}
 
 #reading .reader-diagram{max-height:min(65svh,450px);object-fit:contain}
+
+.reader-entry-nav{display:flex;align-items:center;gap:.45rem 1rem;flex-wrap:wrap}
+.chapter-crumbs{align-items:center;gap:.25rem .4rem;color:var(--muted);font-size:.875rem;min-width:0}
+.chapter-crumbs a{display:inline-flex;align-items:center;min-height:44px;overflow-wrap:anywhere}

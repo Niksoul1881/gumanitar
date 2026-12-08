@@ -375,6 +375,22 @@ if new_home != raw_home:
 page_template = re.sub(cover_marker, "", new_home, count=1)
 page_template = re.sub(hero_marker, "", page_template, count=1)
 page_template = re.sub(r'\b(src|href)="((?:fonts|icons|assets)/[^"]+|(?:manifest\.webmanifest|style\.css|catalogue\.js|app\.js|review\.tsv))"', r'\1="../\2"', page_template)
+
+def json_ld(value):
+    safe = json.dumps(value, ensure_ascii=False).replace("<", "\\u003c")
+    return f'<script type="application/ld+json">{safe}</script>'
+
+def breadcrumb(entries):
+    return {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            {"@type": "ListItem", "position": i, "name": label, "item": url}
+            for i, (label, url) in enumerate(entries, 1)
+        ],
+    }
+
+home_crumb = ("Элитный гуманитарий", public_base)
 urls = [public_base]
 area_dir = site_dir / "area"
 area_dir.mkdir(exist_ok=True)
@@ -399,6 +415,9 @@ for code, title in areas.items():
     html = html.replace('id="area-progress-label"></p>', f'id="area-progress-label">Тем в области: {len(rows)} · доступно глав: {len(ready)}</p>', 1)
     html = html.replace('id="area-progress" aria-labelledby=', f'id="area-progress" max="{len(rows)}" value="0" aria-labelledby=', 1)
     html = html.replace('id="area-start" class="primary" href="#"', f'id="area-start" class="primary" href="{start}"', 1)
+    collection = {"@context": "https://schema.org", "@type": "CollectionPage", "@id": link,
+                  "name": title, "description": guide, "inLanguage": "ru", "isPartOf": public_base}
+    html = html.replace("</head>", json_ld(collection) + json_ld(breadcrumb([home_crumb, (title, link)])) + "</head>", 1)
     (area_dir / f"{code}.html").write_text(html, encoding="utf-8")
 for id, text in sorted(chapters.items()):
     title = records[id]["title"]
@@ -412,15 +431,21 @@ for id, text in sorted(chapters.items()):
     description = description or f'{records[id]["title"]}. Глава энциклопедии.'
     link = f"{public_base}read/{id}.html"
     urls.append(link)
-    meta = {"@context": "https://schema.org", "@type": "LearningResource", "url": link,
-            "name": title, "description": description, "inLanguage": "ru", "isPartOf": public_base}
-    json_ld = json.dumps(meta, ensure_ascii=False).replace("<", "\\u003c")
+    code = records[id]["area"]
+    area_link = f"{public_base}area/{code}.html"
+    meta = {"@context": "https://schema.org", "@type": ["Article", "LearningResource"], "url": link,
+            "name": title, "headline": title, "description": description, "inLanguage": "ru",
+            "isPartOf": {"@id": area_link}}
+    metadata = json_ld(meta) + json_ld(breadcrumb([home_crumb, (areas[code], area_link), (title, link)]))
     html = page_template.replace("<title>Элитный гуманитарий</title>", f"<title>{escape(title)} — Элитный гуманитарий</title>", 1)
     html = re.sub(r'<meta name="description" content="[^"]*">', lambda _: f'<meta name="description" content="{escape(description, quote=True)}">', html, count=1)
     html = html.replace(f'<link rel="canonical" href="{public_base}">', f'<link rel="canonical" href="{link}">', 1)
-    html = html.replace("</head>", f'<meta property="og:type" content="article"><meta property="og:url" content="{link}"><meta property="og:title" content="{escape(title, quote=True)}"><meta property="og:description" content="{escape(description, quote=True)}">{og_cover(id, title, areas[records[id]["area"]])}<script type="application/ld+json">{json_ld}</script></head>', 1)
+    html = html.replace("</head>", f'<meta property="og:type" content="article"><meta property="og:url" content="{link}"><meta property="og:title" content="{escape(title, quote=True)}"><meta property="og:description" content="{escape(description, quote=True)}">{og_cover(id, title, areas[records[id]["area"]])}{metadata}</head>', 1)
     html = html.replace('<section class="hero" id="home-hero">', '<section class="hero" id="home-hero" hidden>', 1)
     html = html.replace('<section id="catalogue">', '<section id="catalogue" hidden>', 1)
+    html = html.replace('id="reader-home-breadcrumb" href="./"', 'id="reader-home-breadcrumb" href="../"', 1)
+    html = html.replace('id="reader-area-breadcrumb" href="#" hidden></a>',
+                        f'id="reader-area-breadcrumb" href="../area/{code}.html">{escape(areas[code])}</a>', 1)
     html = html.replace('id="chapter-title" tabindex="-1"></h1>',f'id="chapter-title" tabindex="-1">{escape(title)}</h1>',1)
     record = records[id]
     state = record["editorial"]

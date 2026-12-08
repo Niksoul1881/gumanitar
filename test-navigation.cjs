@@ -299,7 +299,7 @@ console.log('Charts: lazy explorer, year selection and registered source passed'
 const direct=fs.readFileSync('site/read/A-02.html','utf8');
 assert(direct.includes('/read/A-02.html'));
 assert(direct.includes('src="../app.js"'));
-assert(direct.includes('"@type": "LearningResource"'));
+assert(direct.includes('"LearningResource"'));
 assert.equal((fs.readFileSync('site/sitemap.xml','utf8').match(/<loc>/g)||[]).length,242+Object.keys(env.window.CATALOGUE.areas).length);
 location.pathname='/gumanitar/read/A-02.html';location.hash='';handlers.hashchange();
 assert.equal(get('chapter').hidden,false);
@@ -610,3 +610,28 @@ for(const [filename,variants] of Object.entries(env.window.CATALOGUE.mediaPrevie
 location.hash='#M-10';handlers.hashchange();
 assert(get('reading').children.find(e=>e.className==='reader-figure').children[0].tag==='picture');
 console.log('Responsive images: every screenshot has a full-resolution WebP and a PNG fallback');
+
+const origin='https://niksoul1881.github.io/gumanitar/';
+function trail(path){
+ const html=fs.readFileSync('site/'+path,'utf8');
+ const schema=[...html.matchAll(/<script type="application\/ld\+json">(.*?)<\/script>/g)].map(m=>JSON.parse(m[1]));
+ const crumbs=schema.find(s=>s['@type']==='BreadcrumbList');
+ assert(crumbs,path);
+ assert(crumbs.itemListElement.every((item,i)=>item.position===i+1&&item.name));
+ const links=crumbs.itemListElement.map(item=>item.item);
+ assert.equal(links.at(-1),origin+path);
+ assert(html.includes('rel="canonical" href="'+origin+path+'"'));
+ return {schema,links,html};
+}
+for(const code of Object.keys(env.window.CATALOGUE.areas)){
+ const page=trail('area/'+code+'.html');
+ assert.deepEqual(page.links,[origin,origin+'area/'+code+'.html']);
+ assert(page.schema.some(s=>s['@type']==='CollectionPage'));
+}
+for(const row of env.window.CATALOGUE.records.filter(r=>env.window.CATALOGUE.chapters[r.id])){
+ const page=trail('read/'+row.id+'.html');
+ assert.deepEqual(page.links,[origin,origin+'area/'+row.area+'.html',origin+'read/'+row.id+'.html']);
+ assert(page.schema.some(s=>s['@type']?.includes('LearningResource')));
+ assert(page.html.includes('href="../area/'+row.area+'.html">'));
+}
+console.log('Metadata: breadcrumbs and canonicals checked on all direct areas and lessons');
