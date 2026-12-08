@@ -3210,5 +3210,32 @@
     "coverage": {
       "M-02": "Официальный текст, изображение экземпляра и сведения об этапах принятия и изготовления."
     }
+  },
+  {
+    "id": "KESHAV-READ-PAPER",
+    "title": "S. Keshav. How to Read a Paper",
+    "kind": "научная статья или методическое руководство",
+    "url": "https://cs.uwaterloo.ca/~brecht/courses/Perf-Eval-Shared/readings/keshav-paper-reading.pdf",
+    "coverage": {
+      "M-09": "Принцип нескольких проходов с разной глубиной чтения."
+    }
+  },
+  {
+    "id": "OSC-2015-REPLICATION",
+    "title": "Open Science Collaboration. Estimating the reproducibility of psychological science",
+    "kind": "научная статья или методическое руководство",
+    "url": "https://doi.org/10.1126/science.aac4716",
+    "coverage": {
+      "M-09": "Основной пример: охват исследования и несколько критериев репликации."
+    }
+  },
+  {
+    "id": "OSC-2015-STANFORD",
+    "title": "Open Science Collaboration. Полный текст, копия Stanford",
+    "kind": "научная статья или методическое руководство",
+    "url": "https://langcog.stanford.edu/papers_new/osc-2015-science.pdf",
+    "coverage": {
+      "M-09": "Открытая копия для упражнения с аннотацией, методами и результатами."
+    }
   }
 ]

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 315" role="img" aria-labelledby="t d">
+<title id="t">Двадцать минут на первичный разбор статьи</title><desc id="d">Первые три минуты на вопрос, следующие пять на методы, семь на результат, последние пять на ограничения и следующий шаг.</desc>
+<rect width="760" height="315" rx="22" fill="#f3eddf"/>
+<g font-family="Georgia,serif" fill="#222922"><text x="34" y="46" font-size="26">Двадцать минут на первичный разбор статьи</text>
+<text x="34" y="77" font-size="15">Порядок чтения важнее порядка страниц.</text>
+<rect x="34" y="114" width="101" height="95" rx="8" fill="#d2ded3"/><text x="46" y="148" font-size="17" fill="#783524">0–3 мин</text><text x="46" y="182" font-size="17">Вопрос</text><rect x="138" y="114" width="170" height="95" rx="8" fill="#eed8bf"/><text x="150" y="148" font-size="17" fill="#783524">3–8 мин</text><text x="150" y="182" font-size="17">Методы</text><rect x="311" y="114" width="239" height="95" rx="8" fill="#d2ded3"/><text x="323" y="148" font-size="17" fill="#783524">8–15 мин</text><text x="323" y="182" font-size="17">Результат</text><rect x="553" y="114" width="170" height="95" rx="8" fill="#eed8bf"/><text x="565" y="148" font-size="17" fill="#783524">15–20 мин</text><text x="565" y="182" font-size="17">Предел вывода</text>
+<text x="34" y="253" font-size="17">На выходе: карточка с результатом, ограничением и следующим шагом.</text></g></svg>
