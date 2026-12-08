@@ -4920,5 +4920,32 @@
     "coverage": {
       "S-05": "Длинный ряд CPS, различие абсолютного числа и доли домохозяйств."
     }
+  },
+  {
+    "id": "OPENSTAX-EDUCATION-THEORY",
+    "title": "OpenStax. Theoretical Perspectives on Education",
+    "kind": "учебный или исследовательский источник",
+    "url": "https://openstax.org/books/introduction-sociology-3e/pages/16-2-theoretical-perspectives-on-education",
+    "coverage": {
+      "S-06": "Передача знаний, скрытая учебная программа и культурный капитал."
+    }
+  },
+  {
+    "id": "SPENCE-1973-SIGNAL",
+    "title": "Michael Spence. Job Market Signaling",
+    "kind": "учебный или исследовательский источник",
+    "url": "https://doi.org/10.2307/1882010",
+    "coverage": {
+      "S-06": "Теоретическая модель найма при неопределённости."
+    }
+  },
+  {
+    "id": "CLARK-MARTORELL-DIPLOMA",
+    "title": "Clark and Martorell. The Signaling Value of a High School Diploma",
+    "kind": "учебный или исследовательский источник",
+    "url": "https://www.journals.uchicago.edu/doi/full/10.1086/675238",
+    "coverage": {
+      "S-06": "Сравнение людей около проходного балла и пределы проверки эффекта документа."
+    }
   }
 ]
