@@ -62,7 +62,13 @@ for chapter, content in chapters.items():
         if (chapter, url) not in covered:
             raise ValueError(f"Missing coverage note: {chapter} -> {url}")
 assessment = (vault / "06_Практика/Неделя-12.md").read_text(encoding="utf-8")
-data = {"assessment": assessment, "areas": areas, "chapters": chapters, "records": list(records.values()), "weeks": weeks, "cards": cards, "sources": sources}
+timeline = json.loads((vault / "_служебное/timeline.json").read_text(encoding="utf-8"))
+source_by_id = {source["id"]: source for source in sources}
+assert timeline == sorted(timeline, key=lambda event: event["year"])
+for event in timeline:
+    assert event["chapter"] in chapters
+    assert event["chapter"] in source_by_id[event["source"]]["coverage"]
+data = {"timeline": timeline, "assessment": assessment, "areas": areas, "chapters": chapters, "records": list(records.values()), "weeks": weeks, "cards": cards, "sources": sources}
 (root/"site/catalogue.js").write_text("window.CATALOGUE = " + json.dumps(data, ensure_ascii=False) + ";\n", encoding="utf-8")
 print(f"{len(records)} topics, {len(areas)} areas, {len(weeks)} weeks, {len(chapters)} drafts")
 for issue in issues:

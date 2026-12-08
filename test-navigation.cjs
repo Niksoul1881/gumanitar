@@ -218,3 +218,16 @@ get('back').onclick();
 assert.equal(location.hash,'#atlas-russia');
 assert.equal(get('atlas').hidden,false);
 console.log('Atlas: region links, existing prerequisites and return passed');
+
+location.hash='#timeline';handlers.hashchange();
+assert.equal(get('timeline').hidden,false);
+assert.equal(get('timeline-events').children.length,21);
+assert(links(get('timeline-events')).includes('#source-MET-URUK-TABLET-327385'));
+get('timeline-era').value='medieval';
+get('timeline-era').onchange();
+assert.equal(get('timeline-events').children.length,3);
+location.hash='#H-13';handlers.hashchange();
+get('back').onclick();
+assert.equal(location.hash,'#timeline');
+assert.equal(get('timeline-events').children.length,3);
+console.log('Timeline: sourced events, era filtering and return passed');

@@ -109,7 +109,7 @@ function linkedText(text){
  for(const part of text.split(/([A-Z]-\d+)/))p.append(byId.has(part)?topicLink(part):document.createTextNode(part));
  return p;
 }
-function mode(name){if(currentMode==='chapter'&&name!=='chapter')savePosition();currentMode=name;$('home-hero').hidden=name!=='catalogue';for(const id of ['catalogue','route','practice','sources','chapter','area-detail','graph','progress','atlas']) $(id).hidden=id!==name; document.querySelectorAll('[data-mode]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.mode===name)));}
+function mode(name){if(currentMode==='chapter'&&name!=='chapter')savePosition();currentMode=name;$('home-hero').hidden=name!=='catalogue';for(const id of ['catalogue','route','practice','sources','chapter','area-detail','graph','progress','atlas','timeline']) $(id).hidden=id!==name; document.querySelectorAll('[data-mode]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.mode===name)));}
 const readerKey='eg-reader-v1';
 let reader={};
 try{reader=JSON.parse(localStorage.getItem(readerKey)||'{}')||{};}catch{}
@@ -460,7 +460,27 @@ function renderAtlas(slug=activeRegion){
  panel.replaceChildren(heading,el('h4','Темы региона'),topics,el('h4','Что можно читать уже сейчас'),needed.size?prereqs:el('p','Связанные главы пока готовятся.'));
  return heading;
 }
+const eraNames={ancient:'Древние общества',medieval:'Средневековье',early:'Раннее Новое время',industrial:'Революции и индустриализация',wars:'Мировые войны и межвоенный период',modern:'Мир после 1945 года'};
+const timelineSelect=$('timeline-era');
+for(const [id,title] of [['','Все эпохи'],...Object.entries(eraNames)]){
+ const o=el('option',title);o.value=id;timelineSelect.append(o);
+}
+timelineSelect.onchange=()=>renderTimeline();
+function renderTimeline(){
+ const events=d.timeline.filter(e=>!timelineSelect.value||e.era===timelineSelect.value);
+ const list=$('timeline-events');list.replaceChildren();
+ $('timeline-count').textContent='Событий: '+events.length;
+ for(const e of events){
+  const item=el('li',''), meta=el('span',e.date), body=el('div',''), nav=el('div','');
+  meta.className='timeline-date';nav.className='timeline-links';
+  const ref=el('a','Источник');ref.href='#source-'+e.source;
+  nav.append(topicLink(e.chapter,'Читать '+e.chapter),ref);
+  body.append(el('small',eraNames[e.era]),el('h3',e.event),nav);
+  item.append(meta,body);list.append(item);
+ }
+}
 function chapter(){
+ if(location.hash==='#timeline'){mode('timeline');renderTimeline();$('timeline-title').focus();return;}
  const atlasMatch=location.hash.match(/^#atlas(?:-([a-z-]+))?$/);
  if(atlasMatch){mode('atlas');const heading=renderAtlas(atlasMatch[1]);const target=atlasMatch[1]?heading:$('atlas-title');target.focus({preventScroll:true});target.scrollIntoView();return;}
  if(location.hash==='#progress'){mode('progress');renderProgress();$('progress-title').focus();return;}
@@ -697,9 +717,10 @@ function renderProgress(){
  }
 }
 renderPractice();
-document.querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>{history.replaceState(null,'',location.pathname);mode(b.dataset.mode);if(b.dataset.mode==='route'){lastWeek=0;updateRoute();$('route-title').focus();}if(b.dataset.mode==='practice'){renderPractice();$('practice-title').focus();}if(b.dataset.mode==='graph'){renderGraph();$('graph-title').focus();}if(b.dataset.mode==='progress'){renderProgress();$('progress-title').focus();}if(b.dataset.mode==='atlas'){renderAtlas();$('atlas-title').focus();}});
+document.querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>{history.replaceState(null,'',location.pathname);mode(b.dataset.mode);if(b.dataset.mode==='route'){lastWeek=0;updateRoute();$('route-title').focus();}if(b.dataset.mode==='practice'){renderPractice();$('practice-title').focus();}if(b.dataset.mode==='graph'){renderGraph();$('graph-title').focus();}if(b.dataset.mode==='progress'){renderProgress();$('progress-title').focus();}if(b.dataset.mode==='atlas'){renderAtlas();$('atlas-title').focus();}if(b.dataset.mode==='timeline'){renderTimeline();$('timeline-title').focus();}});
 $('back').onclick=()=>{
  if(returnMode==='area-detail'&&lastArea){location.hash='#area-'+lastArea;renderArea(lastArea);return;}
+ if(returnMode==='timeline'){location.hash='#timeline';chapter();return;}
  if(returnMode==='atlas'){location.hash='#atlas-'+activeRegion;chapter();return;}
  if(returnMode==='progress'){location.hash='#progress';chapter();return;}
  if(returnMode==='graph'){location.hash=graphId?'#graph-'+graphId:'#graph';chapter();return;}
