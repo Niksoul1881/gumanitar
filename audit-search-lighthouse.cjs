@@ -6,6 +6,8 @@ const {pathToFileURL}=require('node:url');
 (async()=>{
  const deps=process.env.LIGHTHOUSE_DEPS;
  const chrome=process.env.CHROME_PATH;
+ const openOnly=process.env.SEARCH_AUDIT_OPEN_ONLY==='1';
+ const touch=process.env.SEARCH_AUDIT_TOUCH==='1';
  if(!deps||!chrome)throw Error('Set LIGHTHOUSE_DEPS to the Lighthouse node_modules directory and CHROME_PATH to Chrome.');
  const {startFlow}=await import(pathToFileURL(path.join(deps,'lighthouse','core','index.js')).href);
  const puppeteer=require(path.join(deps,'puppeteer-core'));
@@ -19,18 +21,21 @@ const {pathToFileURL}=require('node:url');
    await page.goto('https://niksoul1881.github.io/gumanitar/',{waitUntil:'domcontentloaded'});
    await page.waitForSelector('#topics article');
    const flow=await startFlow(page,{name:'Encyclopedia search',flags:{logLevel:'error',throttlingMethod:'devtools',disableScreenEmulation:true}});
-   await flow.startTimespan({name:'Open search and find E-01'});
-   await page.click('#mobile-search');
+   await flow.startTimespan({name:openOnly?'Open search only':'Open search and find E-01'});
+   if(touch)await page.tap('#mobile-search');else await page.click('#mobile-search');
    await page.waitForSelector('#command-search[open]');
-   await page.keyboard.type('E-01',{delay:50});
-   await page.waitForSelector('#command-results a[href="#E-01"]');
+   if(openOnly)await new Promise(resolve=>setTimeout(resolve,750));
+   else{
+    await page.keyboard.type('E-01',{delay:50});
+    await page.waitForSelector('#command-results a[href="#E-01"]');
+   }
    await flow.endTimespan();
-   await flow.snapshot({name:'Open search with a result'});
+   await flow.snapshot({name:openOnly?'Open search without typing':'Open search with a result'});
    const result=await flow.createFlowResult();
    await fs.writeFile(path.join(output,'search-'+i+'.json'),JSON.stringify(result));
    const [span,snapshot]=result.steps.map(s=>s.lhr);
    const failing=Object.values(snapshot.audits).filter(a=>a.score===0).map(a=>a.id);
-   console.log(JSON.stringify({i,span:Object.keys(span.categories),tbt:span.audits['total-blocking-time']?.numericValue,inp:span.audits['interaction-to-next-paint']?.numericValue,target:span.audits['inp-breakdown-insight']?.details?.items?.find(x=>x.type==='node')?.selector,a11y:snapshot.categories.accessibility?.score,failing}));
+   console.log(JSON.stringify({i,openOnly,touch,span:Object.keys(span.categories),tbt:span.audits['total-blocking-time']?.numericValue,inp:span.audits['interaction-to-next-paint']?.numericValue,target:span.audits['inp-breakdown-insight']?.details?.items?.find(x=>x.type==='node')?.selector,a11y:snapshot.categories.accessibility?.score,failing}));
   }finally{await browser.close();}
  }
 })().catch(e=>{console.error(e);process.exitCode=1;});
