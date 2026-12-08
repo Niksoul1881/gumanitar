@@ -867,7 +867,7 @@ function inlineDebateSection(debate){
 }
 function renderReading(markdown, out=$('reading'), outline=null){
  if(outline)dismissTermHint();
- let termCount=0;
+ let termCount=0, openSidenote=null;
  out.replaceChildren();
  const debate=outline&&debateById.get(debateByChapter.get(active));
  let debateInserted=false;
@@ -976,8 +976,12 @@ function renderReading(markdown, out=$('reading'), outline=null){
     note.hidden=true;
     marker.onclick=()=>{
      const open=note.hidden;
-     for(const [other,card] of margin){card.hidden=true;other.setAttribute('aria-expanded','false');}
+     if(openSidenote){
+      const [other,card]=openSidenote;
+      card.hidden=true;other.setAttribute('aria-expanded','false');
+     }
      note.hidden=!open;marker.setAttribute('aria-expanded',String(open));
+     openSidenote=open?[marker,note]:null;
     };
     margin.push([marker,note]);para.append(marker);continue;
    }
