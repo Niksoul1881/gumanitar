@@ -4476,5 +4476,32 @@
     "coverage": {
       "H-28": "Местная власть Йеке и отличие переговоров в Африке от признания в Европе."
     }
+  },
+  {
+    "id": "OU-JULY-CRISIS",
+    "title": "Open University. The July Crisis: A chronology",
+    "kind": "библиотечный или исследовательский источник",
+    "url": "https://www.open.edu/openlearn/course/view.php?id=11312",
+    "coverage": {
+      "H-29": "Даты и дипломатические решения июля и начала августа 1914 года."
+    }
+  },
+  {
+    "id": "IWM-AUGUST-1914",
+    "title": "Imperial War Museums. 4 August 1914",
+    "kind": "библиотечный или исследовательский источник",
+    "url": "https://www.iwm.org.uk/sites/default/files/press-release/4_August_1914_Factsheet.pdf#page=1",
+    "coverage": {
+      "H-29": "Бельгийский нейтралитет, британский спор и вступление в войну."
+    }
+  },
+  {
+    "id": "OUP-ITALY-NEUTRAL",
+    "title": "Oxford Academic. From Neutrality to Intervention, 1914–15",
+    "kind": "библиотечный или исследовательский источник",
+    "url": "https://academic.oup.com/book/39988/chapter-abstract/340307591",
+    "coverage": {
+      "H-29": "Первоначальный нейтралитет Италии и отдельное решение о вступлении."
+    }
   }
 ]
