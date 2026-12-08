@@ -190,6 +190,12 @@ async function main(){
    await until(`!!document.querySelector('.figure-evidence a[href*="/commit/"]')`);
    assert(await evaluate('!!document.querySelector(".figure-evidence small") && !document.querySelector(".figure-credit-pending")'));
   }
+  for(const [id,host] of [['D-05','www.un.org'],['D-07','data.worldbank.org'],['D-11','ember-energy.org'],['D-18','www.stat.go.jp']]){
+   await send('Page.navigate',{url:origin+'/read/'+id+'.html?data-credit=1'});
+   const selector='.figure-evidence a[href^="https://'+host+'/"]';
+   await until('!!document.querySelector('+JSON.stringify(selector)+')');
+   assert(await evaluate('!document.querySelector(".figure-credit-pending")'));
+  }
   console.log('Figure credits: unverified status appears in reader and zoom, licensed scheme retains attribution');
 
   await send('Emulation.setDeviceMetricsOverride',{width:390,height:844,deviceScaleFactor:1,mobile:false});

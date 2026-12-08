@@ -44,5 +44,25 @@
     "kind": "illustrative",
     "credit": "Учебная карта вымышленных поселений и связей между ними.",
     "url": "https://github.com/Niksoul1881/gumanitar/commit/25cdfa88c090026e5695f45c3cf0cdbd0b78fa43"
+  },
+  "D-05.svg": {
+    "kind": "data-figure",
+    "credit": "UN DESA · International Migrant Stock 2024, рисунок 1",
+    "url": "https://www.un.org/development/desa/pd/sites/www.un.org.development.desa.pd/files/undesa_pd_2025_intlmigstock_2024_key_facts_and_figures_advance-unedited.pdf#page=6"
+  },
+  "D-07.svg": {
+    "kind": "data-figure",
+    "credit": "Всемирный банк · WDI, пример ряда по возрасту и полу",
+    "url": "https://data.worldbank.org/indicator/SP.POP.1564.MA.IN"
+  },
+  "D-11.svg": {
+    "kind": "data-figure",
+    "credit": "Ember · Global Electricity Review 2024, глава 1",
+    "url": "https://ember-energy.org/latest-insights/global-electricity-review-2024/electricity-transition-in-2023/"
+  },
+  "D-18.svg": {
+    "kind": "data-figure",
+    "credit": "Статистическое бюро Японии · население по возрасту на 1 октября 2024 года",
+    "url": "https://www.stat.go.jp/english/data/jinsui/2024np/index.html"
   }
 }
