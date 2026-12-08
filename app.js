@@ -1306,7 +1306,7 @@ function chartExplorer(id,title,chart){
 }
 function mountChart(group,id,title,chart){
  const {rows, labels}=chart, first=rows[0][0], last=rows.at(-1)[0], all=rows.flatMap(row=>row.slice(1));
- const min=Math.min(0,...all), max=Math.max(0,...all), span=max-min||1;
+ const [min,max]=chart.bounds||[Math.min(0,...all),Math.max(0,...all)], span=max-min||1;
  const x=year=>70+(year-first)/(last-first)*510, y=v=>207-(v-min)/span*166;
  const fmt=new Intl.NumberFormat('ru-RU',{maximumFractionDigits:3});
  const chartSvg=svgNode('svg',{viewBox:'0 0 640 244',class:'data-plot','aria-hidden':'true'});
