@@ -207,3 +207,14 @@ assert.equal(location.hash,'#progress');
 assert.equal(get('progress-summary').children[2].children[1].textContent,'1');
 assert(links(get('progress-journal')).includes('#A-02'));
 console.log('Progress: read, practice journal and return passed');
+
+location.hash='#atlas-russia';handlers.hashchange();
+assert.equal(get('atlas').hidden,false);
+assert.equal(get('atlas-regions').children.length,8);
+assert(links(get('atlas-panel')).includes('#X-01'));
+assert(links(get('atlas-panel')).includes('#D-16'));
+location.hash='#D-16';handlers.hashchange();
+get('back').onclick();
+assert.equal(location.hash,'#atlas-russia');
+assert.equal(get('atlas').hidden,false);
+console.log('Atlas: region links, existing prerequisites and return passed');

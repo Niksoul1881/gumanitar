@@ -109,7 +109,7 @@ function linkedText(text){
  for(const part of text.split(/([A-Z]-\d+)/))p.append(byId.has(part)?topicLink(part):document.createTextNode(part));
  return p;
 }
-function mode(name){if(currentMode==='chapter'&&name!=='chapter')savePosition();currentMode=name;$('home-hero').hidden=name!=='catalogue';for(const id of ['catalogue','route','practice','sources','chapter','area-detail','graph','progress']) $(id).hidden=id!==name; document.querySelectorAll('[data-mode]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.mode===name)));}
+function mode(name){if(currentMode==='chapter'&&name!=='chapter')savePosition();currentMode=name;$('home-hero').hidden=name!=='catalogue';for(const id of ['catalogue','route','practice','sources','chapter','area-detail','graph','progress','atlas']) $(id).hidden=id!==name; document.querySelectorAll('[data-mode]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.mode===name)));}
 const readerKey='eg-reader-v1';
 let reader={};
 try{reader=JSON.parse(localStorage.getItem(readerKey)||'{}')||{};}catch{}
@@ -426,7 +426,43 @@ for(const [id,label] of [['','Все области'],...Object.entries(d.areas)
 }
 for(const id of ['graph-area','graph-state'])$(id).onchange=()=>renderGraph();
 $('graph-topic').onchange=()=>{graphId=$('graph-topic').value;location.hash='#graph-'+graphId;};
+const regionSpecs=[
+ ['russia','Россия',88,62,1,6],['china','Китай',105,35,7,11],['europe','Европа',16,51,12,15],
+ ['middle-east','Ближний Восток',44,30,16,19],['usa','США',-99,39,20,22],
+ ['south-asia','Индия и Южная Азия',78,19,23,24],['africa','Африка',21,3,25,25],
+ ['latin-america','Латинская Америка',-61,-13,26,26],
+];
+let activeRegion=regionSpecs[0][0];
+for(const [i,[slug,title,lon,lat]] of regionSpecs.entries()){
+ const pin=el('a',String(i+1)), tab=el('a',title);
+ pin.href=tab.href='#atlas-'+slug;pin.setAttribute('aria-label',title);
+ pin.setAttribute('style','--x:'+((lon+180)/360*100)+'%;--y:'+((90-lat)/180*100)+'%');
+ $('atlas-markers').append(pin);$('atlas-regions').append(tab);
+}
+function renderAtlas(slug=activeRegion){
+ const [id,title,,,start,end]=regionSpecs.find(r=>r[0]===slug)||regionSpecs[0];
+ activeRegion=id;
+ for(const node of [...$('atlas-markers').children,...$('atlas-regions').children]){
+  node.setAttribute('aria-current',node.href.endsWith('#atlas-'+id)?'true':'false');
+ }
+ const panel=$('atlas-panel'), heading=el('h3',title), topics=el('ul',''), prereqs=el('ul','');
+ heading.tabIndex=-1;
+ const needed=new Set();
+ for(let n=start;n<=end;n++){
+  const r=byId.get('X-'+String(n).padStart(2,'0')),item=el('li','');
+  item.append(topicLink(r.id,r.id+' · '+r.title),el('small',d.chapters[r.id]?'Черновик':'В плане'));
+  topics.append(item);
+  for(const key of r.needs)if(d.chapters[key]&&byId.get(key).area!=='X')needed.add(key);
+ }
+ for(const key of needed){
+  const r=byId.get(key),item=el('li','');item.append(topicLink(key,key+' · '+r.title),el('small',d.areas[r.area]));prereqs.append(item);
+ }
+ panel.replaceChildren(heading,el('h4','Темы региона'),topics,el('h4','Что можно читать уже сейчас'),needed.size?prereqs:el('p','Связанные главы пока готовятся.'));
+ return heading;
+}
 function chapter(){
+ const atlasMatch=location.hash.match(/^#atlas(?:-([a-z-]+))?$/);
+ if(atlasMatch){mode('atlas');const heading=renderAtlas(atlasMatch[1]);const target=atlasMatch[1]?heading:$('atlas-title');target.focus({preventScroll:true});target.scrollIntoView();return;}
  if(location.hash==='#progress'){mode('progress');renderProgress();$('progress-title').focus();return;}
  if(location.hash==='#practice'){mode('practice');renderPractice();$('practice-title').focus();return;}
  const graphMatch=location.hash.match(/^#graph(?:-([A-Z]-\d+))?$/);
@@ -661,9 +697,10 @@ function renderProgress(){
  }
 }
 renderPractice();
-document.querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>{history.replaceState(null,'',location.pathname);mode(b.dataset.mode);if(b.dataset.mode==='route'){lastWeek=0;updateRoute();$('route-title').focus();}if(b.dataset.mode==='practice'){renderPractice();$('practice-title').focus();}if(b.dataset.mode==='graph'){renderGraph();$('graph-title').focus();}if(b.dataset.mode==='progress'){renderProgress();$('progress-title').focus();}});
+document.querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>{history.replaceState(null,'',location.pathname);mode(b.dataset.mode);if(b.dataset.mode==='route'){lastWeek=0;updateRoute();$('route-title').focus();}if(b.dataset.mode==='practice'){renderPractice();$('practice-title').focus();}if(b.dataset.mode==='graph'){renderGraph();$('graph-title').focus();}if(b.dataset.mode==='progress'){renderProgress();$('progress-title').focus();}if(b.dataset.mode==='atlas'){renderAtlas();$('atlas-title').focus();}});
 $('back').onclick=()=>{
  if(returnMode==='area-detail'&&lastArea){location.hash='#area-'+lastArea;renderArea(lastArea);return;}
+ if(returnMode==='atlas'){location.hash='#atlas-'+activeRegion;chapter();return;}
  if(returnMode==='progress'){location.hash='#progress';chapter();return;}
  if(returnMode==='graph'){location.hash=graphId?'#graph-'+graphId:'#graph';chapter();return;}
  if(returnMode==='route'){location.hash=lastWeek?'#week-'+lastWeek:'#route';chapter();return;}
