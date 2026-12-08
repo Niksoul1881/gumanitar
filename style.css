@@ -510,3 +510,10 @@ button[aria-pressed=true],button:hover{color:var(--paper)}
 .quiz-drag-chip{display:inline-flex;align-items:center;padding:.35rem .65rem;min-height:44px;border:1px solid var(--line);border-radius:8px;background:var(--wash);color:var(--ink);cursor:grab}
 .chapter-quiz label[data-drop-ready=true]{outline:2px solid var(--accent);outline-offset:3px;border-radius:8px}
 @media(any-hover:hover) and (any-pointer:fine){.quiz-drag-bank{display:block}}
+
+#timeline-ribbon{display:flex;flex-wrap:nowrap;gap:.45rem;overflow:auto;max-width:100%;padding:.4rem .3rem .6rem;border-bottom:1px solid var(--line);scrollbar-width:thin}
+#timeline-ribbon button{flex:0 0 auto;min-height:44px;font-size:.88rem}
+.timeline-date{align-self:start}
+#timeline-events h2{scroll-margin-top:7rem}
+.timeline-map-link{font-size:.88rem}
+@media(min-width:700px){.timeline-date{position:sticky;top:6rem}}
