@@ -1951,7 +1951,9 @@ function chapter(initial=false){
  const current=()=>view===lessonView&&currentMode==='chapter'&&active===r.id;
  const show=text=>{
   if(!current())return;
+  const retryFocused=retry&&document.activeElement===retry;
   renderReading(text,reading,outline);renderedLesson=r.id;
+  if(retryFocused)$('chapter-title').focus({preventScroll:true});
   focusBlocks=reading.querySelectorAll?[...reading.querySelectorAll(':scope > p,:scope > .sidenote-row > p')]:[];
   outline.hidden=outline.children.length<2;
   $('reader-outline-toggle').hidden=outline.hidden;$('reader-outline-toggle').disabled=outline.hidden;
@@ -1964,12 +1966,26 @@ function chapter(initial=false){
   scheduleMeasure();
   if(typeof navigator!=='undefined')prepareOffline();
  };
+ let notice=null, message=null, retry=null, retrying=false;
  const start=()=>{
-  if(!staticReader)reading.replaceChildren(el('p','Загружаю главу…'));
+  if(retrying)return;
+  retrying=true;
+  if(notice){
+   message.textContent='Загружаю полную главу…';
+   retry.setAttribute('aria-disabled','true');
+  }else if(!staticReader)reading.replaceChildren(el('p','Загружаю главу…'));
   loadLesson(r.id).then(show,()=>{
+   retrying=false;
    if(!current())return;
-   const retry=el('button','Попробовать ещё раз');retry.onclick=start;
-   reading.replaceChildren(el('p','Глава не загрузилась. Без сети доступны ранее сохранённые главы.'),retry);
+   if(!notice){
+    notice=el('div','');notice.className='reader-load-notice';
+    message=el('p','');message.setAttribute('role','status');
+    retry=el('button','Попробовать ещё раз');retry.type='button';retry.onclick=start;
+    notice.append(message,retry);
+    if(staticReader)reading.append(notice);else reading.replaceChildren(notice);
+   }
+   message.textContent='Полная глава не загрузилась. Попробуй снова, когда появится соединение.';
+   retry.removeAttribute('aria-disabled');
   });
  };
  if(typeof window.LESSONS[r.id]==='string')show(window.LESSONS[r.id]);
