@@ -2370,5 +2370,32 @@
     "coverage": {
       "R-16": "Относительный и абсолютный масштаб изменения, прозрачность ограничений."
     }
+  },
+  {
+    "id": "LOC-WWI-FOOD-00653190",
+    "title": "Library of Congress. Why is it necessary to eat less meat and less wheat bread?",
+    "url": "https://www.loc.gov/pictures/item/00653190/",
+    "kind": "первичный источник",
+    "coverage": {
+      "R-17": "Архивная карточка и оригинальный плакат с развёрнутым объяснением."
+    }
+  },
+  {
+    "id": "LOC-WWI-FOOD-2002722585",
+    "title": "Library of Congress. Food will win the war",
+    "url": "https://www.loc.gov/pictures/item/2002722585/",
+    "kind": "первичный источник",
+    "coverage": {
+      "R-17": "Плакат о днях без отдельных продуктов."
+    }
+  },
+  {
+    "id": "NARA-ANALYZE-POSTER",
+    "title": "U.S. National Archives. Analyze a Poster",
+    "url": "https://www.archives.gov/education/lessons/worksheets/analyze-a-poster-intermediate",
+    "kind": "методический источник",
+    "coverage": {
+      "R-17": "Описание, контекст и сопоставление исторических плакатов."
+    }
   }
 ]
