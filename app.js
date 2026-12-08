@@ -592,8 +592,18 @@ function figureFor(filename, alt, number){
   evidence.append(el('span','График энциклопедии по данным из источника.'));
   for(const [i,src] of chart.sources.entries()){
    const link=el('a',chart.sources.length===1?'Источник данных':'Источник данных '+(i+1));
-   link.href='#source-'+src;evidence.append(link);
+   link.href='#source-'+src;link.onclick=()=>{if($('figure-dialog').open)$('figure-dialog').close();};evidence.append(link);
   }
+ }
+
+ const credit=d.figureCredits[filename];
+ if(credit?.kind==='capture'){
+  const origin=el('a',credit.credit);origin.href=credit.url;
+  evidence.append(el('span','Снимок интерфейса.'),origin,el('small','Лицензия не указана в материалах главы.'));
+ }
+ if(credit?.kind==='scheme'){
+  const license=el('a',credit.license);license.href=credit.url;
+  evidence.append(el('span',credit.credit),license);
  }
  const zoom=el('button','Увеличить рисунок');zoom.type='button';
  zoom.setAttribute('aria-label','Увеличить рисунок '+number);
@@ -601,9 +611,16 @@ function figureFor(filename, alt, number){
   const modal=$('figure-dialog'), preview=$('figure-dialog-image');
   preview.src=img.src;preview.alt=img.alt;
   $('figure-dialog-caption').textContent=caption.textContent;
+  $('figure-dialog-source').replaceChildren();
+  if(evidence.children.length){
+   const copy=evidence.cloneNode?.(true)||el('p',evidence.textContent);
+   for(const link of copy.querySelectorAll?.('a[href^="#source-"]')||[])link.onclick=()=>modal.close();
+   $('figure-dialog-source').append(copy);
+  }
+  else $('figure-dialog-source').textContent='Сведения о происхождении и лицензии ещё не сверены.';
   modal.showModal();
  };
- figure.append(img,zoom,caption);if(chart)figure.append(evidence);return {figure,caption};
+ figure.append(img,zoom,caption);if(evidence.children.length)figure.append(evidence);return {figure,caption};
 }
 $('figure-dialog').addEventListener('close',()=>{$('figure-dialog-image').removeAttribute('src');});
 
