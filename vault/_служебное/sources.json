@@ -1910,5 +1910,32 @@
     "coverage": {
       "D-08": "Возрастной коэффициент 65+ к численности 20–64."
     }
+  },
+  {
+    "id": "WB-URBAN-BRA-IND",
+    "title": "World Bank WDI. Urban population (% of total population)",
+    "url": "https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=BR-IN",
+    "kind": "статистический источник",
+    "coverage": {
+      "D-09": "Исторические значения доли городских жителей Бразилии и Индии."
+    }
+  },
+  {
+    "id": "UNDESA-WUP-2025-METHOD",
+    "title": "UN DESA. World Urbanization Prospects 2025 Methodology",
+    "url": "https://population.un.org/wup/assets/Publications/undesa_pd_2025_wup2025_methodological_report.pdf",
+    "kind": "статистический источник",
+    "coverage": {
+      "D-09": "Гармонизированная классификация и различия национальных определений."
+    }
+  },
+  {
+    "id": "UNDESA-WORLD-CITIES-2025",
+    "title": "UN DESA. The World’s Cities in 2025",
+    "url": "https://www.un.org/development/desa/pd/sites/www.un.org.development.desa.pd/files/undesa_pd_2025_data-booklet_world_cities_in_2025.pdf",
+    "kind": "статистический источник",
+    "coverage": {
+      "D-09": "Порог мегагорода в методике выпуска 2025 года."
+    }
   }
 ]
