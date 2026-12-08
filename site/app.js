@@ -974,14 +974,26 @@ function renderReading(markdown, out=$('reading'), outline=null){
     marker.setAttribute('aria-controls',note.id);
     marker.setAttribute('aria-expanded','false');
     note.hidden=true;
+    const close=el('button','Закрыть сноску');close.type='button';close.className='sidenote-close';
+    const content=el('span',note.textContent);content.id=note.id+'-text';
+    close.setAttribute('aria-describedby',content.id);note.replaceChildren(content,close);
+    const dismiss=(restore=false)=>{
+     if(!openSidenote)return;
+     const [other,card]=openSidenote;
+     card.hidden=true;other.setAttribute('aria-expanded','false');
+     openSidenote=null;
+     if(restore)other.focus({preventScroll:true});
+    };
+    close.onclick=()=>dismiss(true);
+    const escape=e=>{if(e.key==='Escape'&&!note.hidden){e.preventDefault();e.stopPropagation();dismiss(true);}};
+    marker.addEventListener('keydown',escape);note.addEventListener('keydown',escape);
     marker.onclick=()=>{
      const open=note.hidden;
-     if(openSidenote){
-      const [other,card]=openSidenote;
-      card.hidden=true;other.setAttribute('aria-expanded','false');
-     }
-     note.hidden=!open;marker.setAttribute('aria-expanded',String(open));
-     openSidenote=open?[marker,note]:null;
+     dismiss();
+     if(!open)return;
+     note.hidden=false;marker.setAttribute('aria-expanded','true');
+     openSidenote=[marker,note];
+     if(window.matchMedia?.('(max-width: 700px)').matches)close.focus({preventScroll:true});
     };
     margin.push([marker,note]);para.append(marker);continue;
    }

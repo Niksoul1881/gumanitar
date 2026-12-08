@@ -235,13 +235,19 @@ async function main(){
     marker.click();
     const box=card.getBoundingClientRect(), main=row.querySelector('p').getBoundingClientRect();
     const after=next.getBoundingClientRect().top+scrollY;
-    return {visible:!card.hidden,expanded:marker.getAttribute('aria-expanded'),right:box.left>main.right&&box.right<=innerWidth,delta:Math.abs(before-after),column:main.width};
+    return {fixed:getComputedStyle(card).position==='fixed',onScreen:box.top>=0&&box.bottom<=innerHeight,closeFocused:document.activeElement===card.querySelector('.sidenote-close'),visible:!card.hidden,expanded:marker.getAttribute('aria-expanded'),right:box.left>main.right&&box.right<=innerWidth,delta:Math.abs(before-after),column:main.width};
    })()`);
    assert(note.visible&&note.expanded==='true');
    if(width>=1440){assert(note.right&&note.delta<1);assert(note.column>=640&&note.column<=700);}
-   else assert(!note.right);
+   else{
+    assert(note.fixed&&note.onScreen&&note.closeFocused&&note.delta<1);
+    const esc={key:'Escape',code:'Escape',windowsVirtualKeyCode:27};
+    await send('Input.dispatchKeyEvent',{type:'keyDown',...esc});
+    await send('Input.dispatchKeyEvent',{type:'keyUp',...esc});
+    assert(await evaluate('document.activeElement.classList.contains("sidenote-marker") && document.activeElement.getAttribute("aria-expanded")==="false" && document.querySelector(".sidenote-card").hidden'));
+   }
   }
-  console.log('Sidenotes: inline on mobile, in the margin without shifting prose at 1440 and 1920 px');
+  console.log('Sidenotes: mobile overlay closes with Escape; text stays in place at 390, 1440 and 1920 px');
 
   if(process.env.INTERACTION_REPORT==='1'){
    await send('Page.enable');
