@@ -109,7 +109,7 @@ function linkedText(text){
  for(const part of text.split(/([A-Z]-\d+)/))p.append(byId.has(part)?topicLink(part):document.createTextNode(part));
  return p;
 }
-function mode(name){if(currentMode==='chapter'&&name!=='chapter')savePosition();currentMode=name;$('home-hero').hidden=name!=='catalogue';for(const id of ['catalogue','route','practice','sources','chapter','area-detail','graph']) $(id).hidden=id!==name; document.querySelectorAll('[data-mode]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.mode===name)));}
+function mode(name){if(currentMode==='chapter'&&name!=='chapter')savePosition();currentMode=name;$('home-hero').hidden=name!=='catalogue';for(const id of ['catalogue','route','practice','sources','chapter','area-detail','graph','progress']) $(id).hidden=id!==name; document.querySelectorAll('[data-mode]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.mode===name)));}
 const readerKey='eg-reader-v1';
 let reader={};
 try{reader=JSON.parse(localStorage.getItem(readerKey)||'{}')||{};}catch{}
@@ -154,8 +154,9 @@ $('note-toggle').onclick=()=>{
  $('note-text').focus();
 };
 $('note-save').onclick=()=>{
- const note=$('note-text').value.trim();
- $('note-status').textContent=saveReader({note})?(note?'Заметка сохранена в этом браузере.':'Заметка удалена.'):'Не удалось сохранить. Текст остался в поле.';
+ const note=$('note-text').value.trim(), applied=$('note-applied').checked===true;
+ if(applied&&!note){$('note-status').textContent='Добавь текст работы или опиши, где применил знания.';return;}
+ $('note-status').textContent=saveReader({note,applied})?(note?'Заметка сохранена в этом браузере.':'Заметка удалена.'):'Не удалось сохранить. Текст остался в поле.';
 };
 $('note-text').addEventListener('input',()=>{$('note-status').textContent='Есть несохранённые изменения.';});
 renderSaved();
@@ -426,6 +427,7 @@ for(const [id,label] of [['','Все области'],...Object.entries(d.areas)
 for(const id of ['graph-area','graph-state'])$(id).onchange=()=>renderGraph();
 $('graph-topic').onchange=()=>{graphId=$('graph-topic').value;location.hash='#graph-'+graphId;};
 function chapter(){
+ if(location.hash==='#progress'){mode('progress');renderProgress();$('progress-title').focus();return;}
  if(location.hash==='#practice'){mode('practice');renderPractice();$('practice-title').focus();return;}
  const graphMatch=location.hash.match(/^#graph(?:-([A-Z]-\d+))?$/);
  if(graphMatch){
@@ -472,6 +474,7 @@ function chapter(){
  closeNote();
  showBookmark();
  $('note-text').value=reader[active]?.note||'';
+ $('note-applied').checked=!!reader[active]?.applied;
  $('note-status').textContent='Хранится только в этом браузере.';
  const outline=$('chapter-outline');
  outline.replaceChildren();
@@ -624,10 +627,44 @@ window.addEventListener('keydown',e=>{
  if(/^[1-4]$/.test(e.key)&&marks.length&&!activeAnswer.hidden){e.preventDefault();marks[Number(e.key)-1].click();}
 });
 
+function renderProgress(){
+ const rated=new Set(), applied=new Set(), successes=new Map(), needed=new Map();
+ for(const c of d.cards){
+  const key=keyFor(c), review=reviews[key];
+  needed.set(c.chapter,(needed.get(c.chapter)||0)+1);
+  if(review)rated.add(c.chapter);
+  if(review?.days>0)successes.set(c.chapter,(successes.get(c.chapter)||0)+1);
+ }
+ for(const r of d.records)if(reader[r.id]?.applied&&reader[r.id]?.note)applied.add(r.id);
+ const repeated=new Set([...needed].filter(([id,n])=>successes.get(id)===n).map(([id])=>id));
+ const facts=rows=>[rows.filter(r=>read[r.id]).length,rows.filter(r=>repeated.has(r.id)).length,rows.filter(r=>applied.has(r.id)).length];
+ const labels=['Прочитано','Повторено','Применено'];
+ const summary=$('progress-summary');summary.replaceChildren();
+ const totals=facts(d.records);
+ const hints=['Отмеченные в уроках главы.','Все карточки главы получили положительную оценку. Начато повторение в '+rated.size+' главах.','Сохранённые в заметках работы.'];
+ for(const [i,label] of labels.entries()){
+  const item=el('section','');item.append(el('h3',label),el('strong',String(totals[i])),el('p',hints[i]));summary.append(item);
+ }
+ const areas=$('progress-areas');areas.replaceChildren();
+ for(const [code,label] of Object.entries(d.areas)){
+  const rows=d.records.filter(r=>r.area===code), [r,c,a]=facts(rows), item=el('section',''), link=el('a',label), bar=el('progress','');
+  link.href='#area-'+code;bar.max=rows.length;bar.value=r;
+  bar.setAttribute('aria-label',label+': прочитано '+r+' из '+rows.length);
+  item.setAttribute('style','--subject:'+accent[code]);
+  item.append(link,bar,el('small',r+' / '+rows.length+' прочитано · '+c+' повторено · '+a+' применено'));areas.append(item);
+ }
+ const journal=$('progress-journal');journal.replaceChildren();
+ if(!applied.size){journal.append(el('p','Работ пока нет. Открой заметку к главе, запиши свой ответ и отметь его как практическую работу.'));return;}
+ for(const r of d.records.filter(r=>applied.has(r.id))){
+  const item=el('article',''), excerpt=reader[r.id].note;
+  item.append(topicLink(r.id,r.id+' · '+r.title),el('p',excerpt.length>260?excerpt.slice(0,260)+'…':excerpt));journal.append(item);
+ }
+}
 renderPractice();
-document.querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>{history.replaceState(null,'',location.pathname);mode(b.dataset.mode);if(b.dataset.mode==='route'){lastWeek=0;updateRoute();$('route-title').focus();}if(b.dataset.mode==='practice'){renderPractice();$('practice-title').focus();}if(b.dataset.mode==='graph'){renderGraph();$('graph-title').focus();}});
+document.querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>{history.replaceState(null,'',location.pathname);mode(b.dataset.mode);if(b.dataset.mode==='route'){lastWeek=0;updateRoute();$('route-title').focus();}if(b.dataset.mode==='practice'){renderPractice();$('practice-title').focus();}if(b.dataset.mode==='graph'){renderGraph();$('graph-title').focus();}if(b.dataset.mode==='progress'){renderProgress();$('progress-title').focus();}});
 $('back').onclick=()=>{
  if(returnMode==='area-detail'&&lastArea){location.hash='#area-'+lastArea;renderArea(lastArea);return;}
+ if(returnMode==='progress'){location.hash='#progress';chapter();return;}
  if(returnMode==='graph'){location.hash=graphId?'#graph-'+graphId:'#graph';chapter();return;}
  if(returnMode==='route'){location.hash=lastWeek?'#week-'+lastWeek:'#route';chapter();return;}
  history.replaceState(null,'',location.pathname);mode(returnMode);
