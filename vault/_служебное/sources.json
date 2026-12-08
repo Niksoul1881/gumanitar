@@ -5915,5 +5915,50 @@
     "coverage": {
       "H-16": "Спор о разрыве и преемственности после завоевания."
     }
+  },
+  {
+    "id": "H17-SRC-02",
+    "title": "SlaveVoyages. Methodology",
+    "kind": "исторический, музейный или географический источник",
+    "url": "https://legacy-aws.slavevoyages.org/blog/methodology-trans-atlantic",
+    "coverage": {
+      "H-17": "Различие полей прибытия и отправления и учёт пропусков."
+    }
+  },
+  {
+    "id": "H17-SRC-03",
+    "title": "SlaveVoyages. Downloads",
+    "kind": "исторический, музейный или географический источник",
+    "url": "https://legacy.slavevoyages.org/blog/downloads-trans-atlantic",
+    "coverage": {
+      "H-17": "Описания версий базы и оценка полного масштаба."
+    }
+  },
+  {
+    "id": "H17-SRC-06",
+    "title": "Library of Congress. Exhibition Overview",
+    "kind": "исторический, музейный или географический источник",
+    "url": "https://www.loc.gov/exhibits/1492/about.html",
+    "coverage": {
+      "H-17": "История до и после контакта и сопоставление перспектив."
+    }
+  },
+  {
+    "id": "H17-SRC-08",
+    "title": "Nunn and Qian. The Potato’s Contribution to Population and Urbanization",
+    "kind": "исторический, музейный или географический источник",
+    "url": "https://www.nber.org/system/files/working_papers/w15157/w15157.pdf#page=2",
+    "coverage": {
+      "H-17": "Пригодность земли и исследование последствий распространения картофеля."
+    }
+  },
+  {
+    "id": "H17-SRC-09",
+    "title": "SlaveVoyages. Database Guide",
+    "kind": "исторический, музейный или географический источник",
+    "url": "https://www.slavevoyages.org/documents/download/VoyagesGuide.pdf#page=8",
+    "coverage": {
+      "H-17": "Единица учёта рейса и различие архивных полей."
+    }
   }
 ]
