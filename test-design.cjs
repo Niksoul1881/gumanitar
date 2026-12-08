@@ -80,6 +80,37 @@ async function main(){
    for(let i=0;i<100;i++){if(await evaluate(expr))return;await delay(60);}
    throw Error(expr);
   };
+  if(process.env.DESIGN_CAPTURE_DIR){
+   const output=path.resolve(process.env.DESIGN_CAPTURE_DIR);
+   await fs.mkdir(output,{recursive:true});
+   const captures=[];
+   const names={home:"\u0413\u043b\u0430\u0432\u043d\u0430\u044f",area:"\u041e\u0431\u043b\u0430\u0441\u0442\u044c",reader:"\u0423\u0440\u043e\u043a"};
+   for(const [width,height] of [[390,844],[1440,900]]){
+    const mobile=width===390;
+    await send('Emulation.setDeviceMetricsOverride',{width,height,deviceScaleFactor:1,mobile});
+    await send('Emulation.setTouchEmulationEnabled',{enabled:mobile,maxTouchPoints:1});
+    for(const theme of ['light','dark']){
+     await send('Emulation.setEmulatedMedia',{features:[{name:'prefers-color-scheme',value:theme},{name:'prefers-reduced-motion',value:'reduce'}]});
+     const title=(theme==='light'?"\u0421\u0432\u0435\u0442\u043b\u0430\u044f":"\u0422\u0451\u043c\u043d\u0430\u044f")+' \u00b7 '+width+' \u00d7 '+height;
+     const cards=[];
+     for(const [name,route,ready] of screens.filter(([n])=>Object.hasOwn(names,n))){
+      await send('Page.navigate',{url:origin+route+(route.includes('?')?'&':'?')+'capture='+theme+'-'+width});
+      await until(ready);
+      await evaluate('document.fonts.ready.then(()=>{window.scrollTo(0,0);return true})',true);
+      await delay(250);
+      assert.equal(await evaluate('innerWidth'),width);
+      assert(await evaluate('matchMedia("(prefers-color-scheme: '+theme+')").matches'));
+      const {data}=await send('Page.captureScreenshot',{format:'png'});
+      cards.push('<figure><figcaption>'+names[name]+'</figcaption><a href="'+({home:'./',area:'area/E.html',reader:'read/E-01.html'})[name]+'"><img alt="'+names[name]+'" src="data:image/png;base64,'+data+'"></a></figure>');
+     }
+     captures.push('<section class="'+(mobile?'mobile':'wide')+'"><h2>'+title+'</h2><div>'+cards.join('')+'</div></section>');
+    }
+   }
+   const head='<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><base href="https://niksoul1881.github.io/gumanitar/"><title>'+"\u042d\u043b\u0438\u0442\u043d\u044b\u0439 \u0433\u0443\u043c\u0430\u043d\u0438\u0442\u0430\u0440\u0438\u0439 \u00b7 \u043e\u0431\u0437\u043e\u0440 \u0434\u0438\u0437\u0430\u0439\u043d\u0430"+'</title><style>body{margin:2rem auto;max-width:1450px;padding:0 1rem;background:#eeebe4;color:#211b16;font:16px/1.5 system-ui}h1{font-family:Georgia,serif}section{margin:2rem 0}section div{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:1rem}figure{padding:.75rem;margin:0;background:#fff;border-radius:12px}figcaption{font-weight:700;margin-bottom:.65rem}img{width:100%;height:auto;display:block;border:1px solid #d5ccc0;border-radius:8px}.mobile img{max-width:390px;margin:auto}</style>';
+   await fs.writeFile(path.join(output,'gumanitar-design.html'),head+'<h1>'+"\u042d\u043b\u0438\u0442\u043d\u044b\u0439 \u0433\u0443\u043c\u0430\u043d\u0438\u0442\u0430\u0440\u0438\u0439 \u00b7 \u043e\u0431\u0437\u043e\u0440 \u0434\u0438\u0437\u0430\u0439\u043d\u0430"+'</h1><p>'+"\u0421\u043d\u0438\u043c\u043a\u0438 \u043f\u0435\u0440\u0432\u043e\u0433\u043e \u044d\u043a\u0440\u0430\u043d\u0430 \u0432 \u0447\u0438\u0441\u0442\u043e\u043c \u043f\u0440\u043e\u0444\u0438\u043b\u0435 Chrome. \u041d\u0430\u0436\u043c\u0438 \u043d\u0430 \u0441\u043d\u0438\u043c\u043e\u043a, \u0447\u0442\u043e\u0431\u044b \u043e\u0442\u043a\u0440\u044b\u0442\u044c \u0441\u043e\u043e\u0442\u0432\u0435\u0442\u0441\u0442\u0432\u0443\u044e\u0449\u0438\u0439 \u044d\u043a\u0440\u0430\u043d \u043d\u0430 \u0441\u0430\u0439\u0442\u0435."+'</p>'+captures.join('')+'</html>');
+   console.log('Design capture: 12 screenshots in '+path.join(output,'gumanitar-design.html'));
+   return;
+  }
   const axe=process.env.AXE_PATH?await fs.readFile(process.env.AXE_PATH,'utf8'):null;
   for(const width of [360,768,1024,1440,1920]){
    await send('Emulation.setDeviceMetricsOverride',{width,height:900,deviceScaleFactor:1,mobile:false});
