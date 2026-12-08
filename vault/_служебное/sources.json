@@ -2315,5 +2315,23 @@
     "coverage": {
       "R-12": "Голос, темп, паузы и интонационные акценты."
     }
+  },
+  {
+    "id": "GLASGOW-DEBATES",
+    "title": "University of Glasgow. Debates",
+    "url": "https://www.gla.ac.uk/myglasgow/learningandteaching/activelearning/guides/debates/",
+    "kind": "учебный источник",
+    "coverage": {
+      "R-13": "Регламент и основные части учебных дебатов."
+    }
+  },
+  {
+    "id": "HARVARD-PON-MUTUAL-GAINS",
+    "title": "Harvard PON. How to Create Value at the Negotiation Table",
+    "url": "https://www.pon.harvard.edu/daily/negotiation-skills-daily/crafting-joint-gains-in-negotiation/",
+    "kind": "учебный источник",
+    "coverage": {
+      "R-13": "Выявление интересов и согласование критериев."
+    }
   }
 ]
