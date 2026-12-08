@@ -3606,7 +3606,8 @@
       "H-11": "Современная береговая основа карты.",
       "H-13": "Современная береговая основа карты.",
       "H-14": "Современная береговая основа карты.",
-      "H-16": "Береговая основа карты без реконструкции границ."
+      "H-16": "Береговая основа карты без реконструкции границ.",
+      "H-17": "Современная береговая основа карты."
     }
   },
   {
@@ -4059,6 +4060,42 @@
     "url": "https://whc.unesco.org/en/list/604/",
     "coverage": {
       "H-16": "Торговые связи, памятники и особая политическая траектория Новгорода."
+    }
+  },
+  {
+    "id": "LOC-1492-ONGOING",
+    "title": "Library of Congress. 1492: An Ongoing Voyage",
+    "kind": "историческое исследование, архив или каталог данных",
+    "url": "https://www.loc.gov/exhibits/1492/",
+    "coverage": {
+      "H-17": "Контекст первого плавания Колумба и существовавшие общества Америк."
+    }
+  },
+  {
+    "id": "NUNN-QIAN-EXCHANGE",
+    "title": "Nunn и Qian. The Columbian Exchange",
+    "kind": "историческое исследование, архив или каталог данных",
+    "url": "https://www.aeaweb.org/articles?id=10.1257%2Fjep.24.2.163",
+    "coverage": {
+      "H-17": "Направления движения культур и исторические демографические последствия."
+    }
+  },
+  {
+    "id": "UC-DAVIS-CALICUT",
+    "title": "California History–Social Science Project. Calicut",
+    "kind": "историческое исследование, архив или каталог данных",
+    "url": "https://chssp.ucdavis.edu/sites/g/files/dgvnsk8426/files/inline-files/Calicut.pdf#page=53",
+    "coverage": {
+      "H-17": "Датировка прибытия да Гамы и чтение свидетельства участника плавания."
+    }
+  },
+  {
+    "id": "SLAVEVOYAGES-ABOUT-TRANSATLANTIC",
+    "title": "SlaveVoyages. The Trans-Atlantic Slave Trade Database",
+    "kind": "историческое исследование, архив или каталог данных",
+    "url": "https://www.slavevoyages.org/voyage/about",
+    "coverage": {
+      "H-17": "Различие задокументированных рейсов, реконструкции и оценки принудительного перемещения."
     }
   }
 ]
