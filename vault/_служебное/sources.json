@@ -2588,5 +2588,23 @@
     "coverage": {
       "L-06": "Анализ сказа, отступлений и регистров повести."
     }
+  },
+  {
+    "id": "CHEKHOV-STUDENT",
+    "title": "А. П. Чехов. Студент",
+    "url": "https://ilibrary.ru/text/979/p.1/index.html",
+    "kind": "первичный источник",
+    "coverage": {
+      "L-07": "Первичный текст для анализа повтора, огня, холода и смены восприятия."
+    }
+  },
+  {
+    "id": "HARVARD-CLOSE-READING-ENGLISH",
+    "title": "Harvard College Writing Center. A Brief Guide to Writing the English Paper",
+    "url": "https://www.writingcenter.fas.harvard.edu/files/hwp/files/bg_writing_english.pdf",
+    "kind": "учебный источник",
+    "coverage": {
+      "L-07": "Медленное чтение и опора на детали текста."
+    }
   }
 ]
