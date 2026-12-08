@@ -5680,5 +5680,14 @@
     "coverage": {
       "O-06": "Сезонные ветры, направления рейсов и порты побережья суахили."
     }
+  },
+  {
+    "id": "NIST-MEASURES-SCALE",
+    "title": "NIST. Measures of Scale",
+    "kind": "статистический справочник",
+    "url": "https://itl.nist.gov/div898/handbook/eda/section3/eda356.htm",
+    "coverage": {
+      "M-03": "Размах, межквартильный размах и чувствительность мер разброса к хвостам."
+    }
   }
 ]
