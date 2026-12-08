@@ -5,7 +5,7 @@ const PREFIX='eg-offline-';
 const CACHE=PREFIX+self.EG_OFFLINE_REV;
 const scope=new URL(self.registration.scope);
 const url=path=>new URL(path,scope).href;
-const shell=['index.html','app.js','style.css','catalogue.js','review.tsv','manifest.webmanifest','icons/atlas.svg'];
+const shell=['index.html','app.js','style.css','catalogue.js','review.tsv','manifest.webmanifest','icons/atlas.svg','assets/atlas-land.svg'];
 const shellUrls=new Set(shell.map(url));
 const isImage=address=>{
  const u=new URL(address,scope);
