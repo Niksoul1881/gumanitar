@@ -441,3 +441,9 @@ button[aria-pressed=true],button:hover{color:var(--paper)}
 .review-strength{color:var(--muted);font-size:.92rem}
 .review-own-answer{display:grid;gap:.35rem;margin:0 0 .85rem}
 .review-own-answer textarea{width:100%;min-height:6rem;resize:vertical;font:inherit;color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:.65rem}
+
+.atlas-reading-start{padding:1rem;margin:1rem 0;border:1px solid var(--line);border-radius:16px;background:var(--paper)}
+.atlas-reading-start h3,.atlas-reading-start h4{margin:.35rem 0;overflow-wrap:anywhere}
+.atlas-layer-options{display:flex;flex-wrap:wrap;gap:.45rem;margin:.75rem 0}
+.atlas-layer-options button{min-height:44px}
+.atlas-reading-start li a{max-width:100%}
