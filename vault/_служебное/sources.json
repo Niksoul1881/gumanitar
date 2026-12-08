@@ -2343,5 +2343,14 @@
     "coverage": {
       "R-14": "Проверка доступности альтернативы соглашению."
     }
+  },
+  {
+    "id": "SEP-FALLACIES",
+    "title": "Stanford Encyclopedia of Philosophy. Fallacies",
+    "url": "https://plato.stanford.edu/entries/fallacies/",
+    "kind": "справочный источник",
+    "coverage": {
+      "R-15": "Нерелевантный вывод, соломенное чучело и варианты ad hominem."
+    }
   }
 ]
