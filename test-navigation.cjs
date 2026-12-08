@@ -545,3 +545,12 @@ assert.equal(location.hash,'#practice-E-01');
 location.hash='#practice';handlers.hashchange();
 assert.equal(get('review-chapter').value,'');
 console.log('Chapter repetition: direct queue filter and return work without resetting scheduled cards');
+
+const samples=env.window.ENCYCLOPEDIA_DATA.review;
+const example=samples.find(c=>c.chapter==='E-01');
+const choices=vm.runInContext('answerChoices',env)(example,samples);
+assert.equal(choices.length,3);
+assert(choices.includes(example.answer));
+assert(choices.every(text=>samples.some(c=>c.chapter==='E-01'&&c.answer===text)));
+assert.equal(new Set(choices).size,choices.length);
+console.log('Review choices: unique actual answers, correct reference present, no invented alternatives');

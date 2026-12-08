@@ -1809,11 +1809,42 @@ for(const [id,title] of [['','Все главы'],...d.records.filter(r=>cardCha
 reviewSelect.onchange=()=>{history.replaceState(null,'',homePath()+(reviewSelect.value?'#practice-'+reviewSelect.value:'#practice'));renderPractice();};
 let lastReviewChapter='', showAnswer=null, marks=[], activeAnswer=null;
 let reviewMode='recall', reviewDraft='', draftKey='';
-for(const choice of ['recall','explain'])$('review-'+choice).onchange=()=>{
+for(const choice of ['recall','explain','choose'])$('review-'+choice).onchange=()=>{
  if(!$('review-'+choice).checked)return;
  reviewMode=choice;renderPractice();
 };
 
+
+function answerChoices(card,cards){
+ const root=card.answer.trim(), seen=new Set([norm(root)]), alternatives=[];
+ for(const candidate of cards){
+  if(candidate.chapter!==card.chapter)continue;
+  const text=candidate.answer.trim(), key=norm(text);
+  if(!text||seen.has(key))continue;
+  seen.add(key);alternatives.push(text);
+ }
+ if(!alternatives.length)return [];
+ const hash=[...card.question].reduce((n,c)=>(Math.imul(n,31)+c.codePointAt(0))>>>0,0);
+ const choices=[root];
+ for(let i=0;i<Math.min(2,alternatives.length);i++)choices.push(alternatives[(hash+i)%alternatives.length]);
+ if(hash%choices.length){const cut=hash%choices.length;return [...choices.slice(cut),...choices.slice(0,cut)];}
+ return choices;
+}
+function reviewSwipe(face,answer,controls){
+ let start=null;
+ face.addEventListener('pointerdown',e=>{
+  if(e.pointerType!=='touch'||!e.isPrimary||answer.hidden||e.target.closest?.('button,a,input,textarea,select,label,summary'))return;
+  start={id:e.pointerId,x:e.clientX,y:e.clientY};
+ });
+ face.addEventListener('pointercancel',()=>{start=null;});
+ face.addEventListener('pointerup',e=>{
+  const origin=start;start=null;
+  if(!origin||origin.id!==e.pointerId||answer.hidden)return;
+  const dx=e.clientX-origin.x,dy=e.clientY-origin.y;
+  if(Math.abs(dx)<64||Math.abs(dx)<Math.abs(dy)*1.6)return;
+  controls.children[dx>0?2:0]?.click();
+ });
+}
 function renderPractice(advance=false){
  lastReviewChapter=reviewSelect.value;
  $('review-scope-note').hidden=!lastReviewChapter;
@@ -1848,7 +1879,8 @@ function renderPractice(advance=false){
  flip.setAttribute('aria-controls','review-answer');flip.setAttribute('aria-expanded','false');
  const answer=el('div','');answer.id='review-answer';answer.hidden=true;activeAnswer=answer;
  const controls=el('div','');controls.className='review-actions';
- showAnswer=()=>{answer.hidden=false;flip.setAttribute('aria-expanded','true');flip.hidden=true;controls.children[0].focus();};
+ let choiceGroup=null;
+ showAnswer=()=>{if(choiceGroup)choiceGroup.hidden=true;answer.hidden=false;flip.setAttribute('aria-expanded','true');flip.hidden=true;controls.children[0].focus();};
  flip.onclick=showAnswer;
  for(const [index,label] of ['Не помню','С трудом','Помню','Легко'].entries()){
   const b=el('button',(index+1)+' · '+label);b.type='button';
@@ -1878,6 +1910,28 @@ function renderPractice(advance=false){
   label.append(own,el('small','Черновик не оценивается автоматически и исчезнет после оценки карточки.'));
   face.append(label);
  }
+
+ if(reviewMode==='choose'){
+  const choices=answerChoices(card,cards);
+  if(choices.length){
+   const group=el('fieldset',''), check=el('p','');
+   group.className='review-choices';choiceGroup=group;
+   group.append(el('legend','Какой ответ относится к этой карточке?'));
+   check.className='review-choice-result';
+   for(const text of choices){
+    const button=el('button',text);button.type='button';
+    button.onclick=()=>{
+     check.textContent='Ты выбрал: '+text;
+     group.hidden=true;showAnswer();
+    };
+    group.append(button);
+   }
+   answer.replaceChildren(check,...answer.children);face.append(group);
+  }
+ }
+ const swipeHint=el('p','Свайп по карточке влево — «Не помню», вправо — «Помню».');
+ swipeHint.className='review-swipe-hint';answer.append(swipeHint);
+ reviewSwipe(face,answer,controls);
  face.append(flip,answer);
 
  out.append(face);if(advance)question.focus();
