@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 395" role="img" aria-labelledby="t"><title id="t">Мировая угольная генерация выросла, доля снизилась</title><rect width="760" height="395" rx="20" fill="#faf1df"/><g font-family="system-ui" fill="#25342f">
+<text x="60" y="45" font-size="21" font-weight="700">Выработка, ТВт·ч</text>
+<path d="M60 310.0h250" stroke="#adad9f"/><text x="52" y="314.0" text-anchor="end" font-size="12">0</text>
+<path d="M60 200.0h250" stroke="#adad9f"/><text x="52" y="204.0" text-anchor="end" font-size="12">6000</text>
+<path d="M60 90.0h250" stroke="#adad9f"/><text x="52" y="94.0" text-anchor="end" font-size="12">12000</text>
+<rect x="85" y="121.38666666666666" width="80" height="188.61333333333334" rx="5" fill="#236557"/><text x="125" y="113.38666666666666" text-anchor="middle" font-size="17" font-weight="700">10 288</text><text x="125" y="337" text-anchor="middle" font-size="16">2022</text>
+<rect x="200" y="118.71000000000001" width="80" height="191.29" rx="5" fill="#a95034"/><text x="240" y="110.71000000000001" text-anchor="middle" font-size="17" font-weight="700">10 434</text><text x="240" y="337" text-anchor="middle" font-size="16">2023</text>
+<text x="440" y="45" font-size="21" font-weight="700">Доля в выработке, %</text>
+<path d="M440 310.0h250" stroke="#adad9f"/><text x="432" y="314.0" text-anchor="end" font-size="12">0</text>
+<path d="M440 200.0h250" stroke="#adad9f"/><text x="432" y="204.0" text-anchor="end" font-size="12">20</text>
+<path d="M440 90.0h250" stroke="#adad9f"/><text x="432" y="94.0" text-anchor="end" font-size="12">40</text>
+<rect x="465" y="113.64999999999998" width="80" height="196.35000000000002" rx="5" fill="#236557"/><text x="505" y="105.64999999999998" text-anchor="middle" font-size="17" font-weight="700">35,7</text><text x="505" y="337" text-anchor="middle" font-size="16">2022</text>
+<rect x="580" y="115.30000000000001" width="80" height="194.7" rx="5" fill="#a95034"/><text x="620" y="107.30000000000001" text-anchor="middle" font-size="17" font-weight="700">35,4</text><text x="620" y="337" text-anchor="middle" font-size="16">2023</text>
+<text x="60" y="371" font-size="14">Источник: Ember, Global Electricity Review 2024 · обе шкалы от нуля</text></g></svg>

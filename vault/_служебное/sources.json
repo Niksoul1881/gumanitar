@@ -1955,5 +1955,23 @@
     "coverage": {
       "D-10": "Четыре измерения продовольственной безопасности."
     }
+  },
+  {
+    "id": "EMBER-GER-2024-2023",
+    "title": "Ember. Global Electricity Review 2024",
+    "url": "https://ember-energy.org/latest-insights/global-electricity-review-2024/electricity-transition-in-2023/",
+    "kind": "статистический источник",
+    "coverage": {
+      "D-11": "Угольная электрогенерация и её доля за 2022–2023 годы."
+    }
+  },
+  {
+    "id": "IEA-GER-2026-POWER",
+    "title": "IEA. Global Energy Review 2026: Electricity supply",
+    "url": "https://www.iea.org/reports/global-energy-review-2026/electricity-supply",
+    "kind": "статистический источник",
+    "coverage": {
+      "D-11": "Группировка возобновляемых источников и атомной генерации как низкоэмиссионных."
+    }
   }
 ]
