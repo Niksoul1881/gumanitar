@@ -5046,5 +5046,23 @@
     "coverage": {
       "S-10": "Этнографическое исследование семейных практик и классовых различий."
     }
+  },
+  {
+    "id": "BLS-WOMENS-EARNINGS-2023",
+    "title": "BLS. Highlights of women’s earnings in 2023",
+    "kind": "статистический или исследовательский источник",
+    "url": "https://www.bls.gov/opub/reports/womens-earnings/2023/home.htm",
+    "coverage": {
+      "S-11": "Групповые медианы недельного заработка работников полной занятости в США."
+    }
+  },
+  {
+    "id": "KLEVEN-DENMARK-2019",
+    "title": "Kleven, Landais and Søgaard. Children and Gender Inequality",
+    "kind": "статистический или исследовательский источник",
+    "url": "https://www.aeaweb.org/articles?id=10.1257/app.20180010",
+    "coverage": {
+      "S-11": "Динамика заработков после рождения ребёнка по административным данным Дании."
+    }
   }
 ]
