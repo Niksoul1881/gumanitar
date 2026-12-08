@@ -4205,5 +4205,41 @@
     "coverage": {
       "H-20": "Традиционный состав сравнительной категории."
     }
+  },
+  {
+    "id": "SV-ESTIMATES",
+    "title": "SlaveVoyages. Trans-Atlantic Estimates",
+    "kind": "библиотечный или исследовательский источник",
+    "url": "https://www.slavevoyages.org/assessment/estimates",
+    "coverage": {
+      "H-21": "Оценки по регионам, годам и этапам принудительной перевозки."
+    }
+  },
+  {
+    "id": "NEH-SLAVE-VOYAGES",
+    "title": "National Endowment for the Humanities. Transatlantic Slave Trade Database",
+    "kind": "библиотечный или исследовательский источник",
+    "url": "https://www.neh.gov/project/transatlantic-slave-trade-database",
+    "coverage": {
+      "H-21": "Округлённые оценки 12,5 и 10,7 млн и описание записей о рейсах."
+    }
+  },
+  {
+    "id": "SV-INTRO-MAPS",
+    "title": "SlaveVoyages. Introductory Maps",
+    "kind": "библиотечный или исследовательский источник",
+    "url": "https://legacy.slavevoyages.org/common/getflatpage/maps/introductory-maps/0/en/",
+    "coverage": {
+      "H-21": "Северные и южные контуры перевозок и роль Бразилии."
+    }
+  },
+  {
+    "id": "LOC-EQUIANO",
+    "title": "Library of Congress. The Interesting Narrative of the Life of Olaudah Equiano",
+    "kind": "библиотечный или исследовательский источник",
+    "url": "https://www.loc.gov/item/99199422/",
+    "coverage": {
+      "H-21": "Оцифрованное издание автобиографического свидетельства."
+    }
   }
 ]
