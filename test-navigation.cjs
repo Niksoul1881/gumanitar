@@ -274,3 +274,13 @@ assert.equal(explorer.children.find(e=>e.tag==='output').textContent,'2023');
 assert(links(explorer).includes('#source-WB-AGE-65-JPN-ITA'));
 assert(explorer.children.find(e=>e.tag==='svg'));
 console.log('Charts: lazy explorer, year selection and registered source passed');
+
+const direct=fs.readFileSync('site/read/A-02.html','utf8');
+assert(direct.includes('/read/A-02.html'));
+assert(direct.includes('src="../app.js"'));
+assert(direct.includes('"@type": "LearningResource"'));
+assert.equal((fs.readFileSync('site/sitemap.xml','utf8').match(/<loc>/g)||[]).length,242);
+location.pathname='/gumanitar/read/A-02.html';location.hash='';handlers.hashchange();
+assert.equal(get('chapter').hidden,false);
+assert.equal(get('lesson-permalink').href,'read/A-02.html');
+console.log('Permalinks: direct path, metadata, sitemap and old hashes passed');

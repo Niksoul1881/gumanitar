@@ -1,5 +1,6 @@
 from pathlib import Path
 from math import isfinite
+from html import escape
 import csv
 import hashlib
 import json
@@ -121,6 +122,40 @@ payloads = {"review": write_payload("review", cards), "sources": write_payload("
 source_index = [{k: s[k] for k in ("id", "title", "kind", "url")} for s in sources]
 data = {"payloads": payloads, "reviewChapters": sorted({c["chapter"] for c in cards}), "charts": charts, "terms": terms, "timeline": timeline, "assessment": assessment, "areas": areas, "chapters": lesson_index, "records": list(records.values()), "weeks": weeks, "sources": source_index}
 (root/"site/catalogue.js").write_text("window.CATALOGUE = " + json.dumps(data, ensure_ascii=False) + ";\n", encoding="utf-8")
+public_base = "https://niksoul1881.github.io/gumanitar/"
+site_dir = root / "site"
+read_dir = site_dir / "read"
+read_dir.mkdir(exist_ok=True)
+page_template = (site_dir / "index.html").read_text(encoding="utf-8")
+page_template = re.sub(r'\b(src|href)="((?:fonts|icons|assets)/[^"]+|(?:manifest\.webmanifest|style\.css|catalogue\.js|app\.js|review\.tsv))"', r'\1="../\2"', page_template)
+urls = [public_base]
+for id, text in sorted(chapters.items()):
+    title = records[id]["title"]
+    opening = next((line for line in text.splitlines() if line.strip() and not line.startswith(("#",">","!","|","-","["))), "")
+    opening = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", opening)
+    opening = re.sub(r"\[\[([^\]]+)\]\]", lambda m: m[1].split("|")[-1], opening)
+    excerpt = opening[:420].strip()
+    if len(opening) > 420:
+        excerpt = excerpt.rsplit(" ", 1)[0] + "…"
+    description = excerpt[:155].rsplit(" ", 1)[0] + "…" if len(excerpt) > 155 else excerpt
+    description = description or f'{records[id]["title"]}. Глава энциклопедии.'
+    link = f"{public_base}read/{id}.html"
+    urls.append(link)
+    meta = {"@context": "https://schema.org", "@type": "LearningResource", "url": link,
+            "name": title, "description": description, "inLanguage": "ru", "isPartOf": public_base}
+    json_ld = json.dumps(meta, ensure_ascii=False).replace("<", "\\u003c")
+    html = page_template.replace("<title>Элитный гуманитарий</title>", f"<title>{escape(title)} — Элитный гуманитарий</title>", 1)
+    html = re.sub(r'<meta name="description" content="[^"]*">', lambda _: f'<meta name="description" content="{escape(description, quote=True)}">', html, count=1)
+    html = html.replace(f'<link rel="canonical" href="{public_base}">', f'<link rel="canonical" href="{link}">', 1)
+    html = html.replace("</head>", f'<meta property="og:type" content="article"><meta property="og:url" content="{link}"><meta property="og:title" content="{escape(title, quote=True)}"><meta property="og:description" content="{escape(description, quote=True)}"><script type="application/ld+json">{json_ld}</script></head>', 1)
+    html = html.replace('<section class="hero" id="home-hero">', '<section class="hero" id="home-hero" hidden>', 1)
+    html = html.replace('<section id="catalogue">', '<section id="catalogue" hidden>', 1)
+    html = html.replace('id="chapter-title" tabindex="-1"></h1>',f'id="chapter-title" tabindex="-1">{escape(title)}</h1>',1)
+    html = html.replace('<main id="main" tabindex="-1">', f'<main id="main" tabindex="-1"><noscript><article><h1>{escape(title)}</h1><p>{escape(excerpt)}</p><p>Для чтения полной главы включи JavaScript.</p></article></noscript>', 1)
+    (read_dir / f"{id}.html").write_text(html, encoding="utf-8")
+sitemap = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+sitemap += ''.join(f'  <url><loc>{escape(link)}</loc></url>\n' for link in urls) + '</urlset>\n'
+(site_dir / "sitemap.xml").write_text(sitemap, encoding="utf-8")
 print(f"{len(records)} topics, {len(areas)} areas, {len(weeks)} weeks, {len(chapters)} drafts")
 for issue in issues:
     print("Unresolved prerequisite:", issue)
