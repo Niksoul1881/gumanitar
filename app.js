@@ -145,15 +145,26 @@ function setupEvidence(r){
   compared:'Глава имеет редакционную отметку о сверке с текстом источника. Ниже указано, какие материалы использованы.',
  };
  $('editorial-explanation').textContent=explanation[key]||'';
- const refs=el('ul','');refs.className='lesson-source-entries';
- for(const id of ids){
-  const source=sourceById.get(id), item=el('li','');
-  if(!source)continue;
-  const link=el('a',source.title), coverage=el('a','Что именно использовано →');
-  link.href=source.url;coverage.href='#source-'+id;
-  item.append(link,el('small',source.kind),coverage);refs.append(item);
- }
- if(refs.children.length)list.append(refs);else list.append(el('p','Источники пока не связаны с указателем.'));
+ const populate=()=>{
+  list.replaceChildren();
+  const refs=el('ul','');refs.className='lesson-source-entries';
+  for(const id of ids){
+   const source=sourcesById().get(id), item=el('li','');
+   if(!source)continue;
+   const link=el('a',source.title), coverage=el('a','Что именно использовано →');
+   link.href=source.url;coverage.href='#source-'+id;
+   item.append(link,el('small',source.kind),coverage);refs.append(item);
+  }
+  if(refs.children.length)list.append(refs);else list.append(el('p','Источники пока не связаны с указателем.'));
+ };
+ if(!ids.length||window.ENCYCLOPEDIA_DATA.sources){populate();return;}
+ const requestSources=()=>{
+  if(!details.open||active!==r.id)return;
+  if(window.ENCYCLOPEDIA_DATA.sources){populate();return;}
+  awaitPayload('sources',list,requestSources,()=>active===r.id&&currentMode==='chapter'&&details.open);
+ };
+ details.ontoggle=requestSources;
+
 }
 function directArea(){return location.pathname.match(/\/area\/([A-Z])\.html$/)?.[1]||'';}
 function directChapter(){return location.pathname.match(/\/read\/([A-Z]-\d+)\.html$/)?.[1]||'';}
@@ -174,7 +185,9 @@ let read={};
 try {read=JSON.parse(localStorage.getItem('eg-read')||'{}')||{};} catch {}
 const el=(tag,text)=>Object.assign(document.createElement(tag),{textContent:text});
 const byId=new Map(d.records.map(r=>[r.id,r]));
-const sourceById=new Map(d.sources.map(s=>[s.id,s]));
+const sourceIds=new Set(d.sourceIds);
+let sourceMap;
+function sourcesById(){return sourceMap||=new Map(window.ENCYCLOPEDIA_DATA.sources.map(s=>[s.id,s]));}
 const editorialLabels={draft:'Черновик',checked:'Проверен',compared:'Сверен с текстом',planned:'В плане'};
 const editorialKey=id=>byId.get(id)?.editorial||'planned';
 const editorialLabel=id=>editorialLabels[editorialKey(id)];
@@ -189,6 +202,12 @@ function loadPayload(kind){
   document.head.append(script);
  }).finally(()=>payloadRequests.delete(kind));
  payloadRequests.set(kind,promise);return promise;
+}
+function sourceRef(id){
+ const ref=el('a',id);ref.href='#source-'+id;
+ const setTitle=()=>{ref.textContent=sourcesById().get(id)?.title||id;};
+ if(window.ENCYCLOPEDIA_DATA.sources)setTitle();else loadPayload('sources').then(setTitle,()=>{});
+ return ref;
 }
 function awaitPayload(kind, host, resume, stillHere){
  host.replaceChildren(el('p','Загружаю данные…'));
@@ -332,7 +351,13 @@ function paintSearch(){
   groups.push(['Термины',d.terms.map(t=>({name:t.title,tag:t.en+' · '+t.area,url:'#term-'+t.id,score:searchRank(t.id+' '+t.title+' '+t.en,words)}))]);
   groups.push(['Мыслители',d.people.map(p=>({name:p.name,tag:p.area,url:'#person-'+p.id,score:searchRank(p.name+' '+p.area,words)}))]);
   groups.push(['Библиотека',d.books.map(b=>({name:b.title,tag:b.author||b.blocks[0],url:'#book-'+b.id,score:searchRank(b.title+' '+b.author,words)}))]);
-  groups.push(['Источники',d.sources.map(s=>({name:s.title,tag:s.kind,url:'#source-'+s.id,score:searchRank(s.title,words)}))]);
+  const refs=window.ENCYCLOPEDIA_DATA.sources;
+  if(refs){groups.push(['Источники',refs.map(s=>({name:s.title,tag:s.kind,url:'#source-'+s.id,score:searchRank(s.title,words)}))]);}
+  else if(input.length>=3&&!/^[a-z]-\d+$/i.test(input)){
+   loadPayload('sources').then(()=>{
+    if(searchDialog.open&&searchAt<0&&norm(searchInput.value.trim())===input)paintSearch();
+   },()=>{});
+  }
  }
  const out=$('command-results');out.replaceChildren();searchItems=[];searchAt=-1;
  $('command-text-results').replaceChildren();$('command-text-status').textContent='';
@@ -1370,8 +1395,7 @@ function bookCard(b, full){
    const chapters=el('ul',''), sources=el('ul','');
    for(const id of b.chapters){const li=el('li','');li.append(topicLink(id,id+' · '+byId.get(id).title));chapters.append(li);}
    for(const id of b.sources){
-    const ref=d.sources.find(s=>s.id===id), a=el('a',ref.title), li=el('li','');
-    a.href='#source-'+id;li.append(a);sources.append(li);
+    const li=el('li','');li.append(sourceRef(id));sources.append(li);
    }
    card.append(el('h3','Где разобраны фрагменты'),chapters,el('h3','Какие издания и фрагменты использованы'),sources);
   }else card.append(el('p','Запись перенесена из программы чтения. Прямых связей с главами пока нет.'));
@@ -1436,7 +1460,7 @@ function renderDebate(id=currentDebate){
    card.className='debate-version';
    card.append(el('h3',v.name),el('p',v.claim),el('h4','Что объясняет'),el('p',v.helps),el('h4','Границы объяснения'),el('p',v.limit));
    for(const id of v.sources){
-    const ref=el('a',sourceById.get(id).title);ref.href='#source-'+id;card.append(ref);
+    card.append(sourceRef(id));
    }
    compare.append(card);
   }
@@ -1500,8 +1524,7 @@ function renderPeople(id){
  const chapters=el('ul',''), refs=el('ul','');
  for(const id of p.chapters){const item=el('li','');item.append(topicLink(id,id+' · '+byId.get(id).title));chapters.append(item);}
  for(const key of p.sources){
-  const li=el('li',''), ref=sourceById.get(key), a=el('a',ref.title);
-  a.href='#source-'+ref.id;li.append(a);refs.append(li);
+  const li=el('li','');li.append(sourceRef(key));refs.append(li);
  }
  card.append(el('h3','В каких главах читать'),chapters,el('h3','Источники'),refs);
  const books=d.books.filter(b=>b.author===p.name);
@@ -1554,7 +1577,7 @@ function chapter(initial=false){
  }
  if(location.hash.startsWith('#source-')){
   const id=location.hash.slice('#source-'.length);
-  if(d.sources.some(s=>s.id===id)){mode('sources');renderSources(id);}
+  if(sourceIds.has(id)){mode('sources');renderSources(id);}
   return;
  }
  const code=location.hash.match(/^#area-([A-Z])$/)?.[1]||(!location.hash&&directArea());
