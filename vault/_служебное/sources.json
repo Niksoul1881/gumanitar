@@ -2994,5 +2994,41 @@
     "coverage": {
       "L-17": "Рабочие определения переноса, метрической организации и звуковых повторов."
     }
+  },
+  {
+    "id": "LOC-TRAIN-1903",
+    "title": "Library of Congress. The Great Train Robbery",
+    "kind": "архив или учебный источник",
+    "url": "https://www.loc.gov/item/00694220/",
+    "coverage": {
+      "L-18": "Архивная копия, выход в 1903 году, титры и сведения об экземплярах."
+    }
+  },
+  {
+    "id": "LOC-TRAIN-REGISTRY",
+    "title": "Library of Congress. National Film Registry",
+    "kind": "архив или учебный источник",
+    "url": "https://www.loc.gov/programs/national-film-preservation-board/film-registry/descriptions-and-essays/",
+    "coverage": {
+      "L-18": "Отдельный план с Барнсом мог демонстрироваться в конце или в начале."
+    }
+  },
+  {
+    "id": "YALE-FRAMING",
+    "title": "Yale National Initiative. Framing and Mise-en-scène",
+    "kind": "архив или учебный источник",
+    "url": "https://teachers.yale.edu/curriculum/units/2022/1/2",
+    "coverage": {
+      "L-18": "Рабочее различение постановки, границ изображения и монтажа."
+    }
+  },
+  {
+    "id": "DEPAUW-FILM",
+    "title": "DePauw University. Analyzing Film: The Basics",
+    "kind": "архив или учебный источник",
+    "url": "https://libguides.depauw.edu/c.php?g=1302554&p=9691261",
+    "coverage": {
+      "L-18": "Термины кинокритики: план, рамка изображения, звук и монтаж."
+    }
   }
 ]
