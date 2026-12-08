@@ -5515,5 +5515,32 @@
     "coverage": {
       "O-15": "Оценка связности, транспортной работы, спроса на поездки и изменений на параллельных линиях."
     }
+  },
+  {
+    "id": "ROEDIGER-KARPICKE-TEST-2006",
+    "title": "Roediger и Karpicke. Test-Enhanced Learning, 2006",
+    "kind": "экспериментальная статья",
+    "url": "https://doi.org/10.1111/j.1467-9280.2006.01693.x",
+    "coverage": {
+      "O-01": "Сравнение самопроверки и перечитывания при короткой и длинной задержке."
+    }
+  },
+  {
+    "id": "CEPEDA-SPACING-2008",
+    "title": "Cepeda и коллеги. Spacing Effects in Learning, 2008",
+    "kind": "экспериментальная статья",
+    "url": "https://laplab.ucsd.edu/articles/Cepeda%20et%20al%202008_psychsci.pdf",
+    "coverage": {
+      "O-01": "Связь паузы между занятиями с горизонтом удержания материала."
+    }
+  },
+  {
+    "id": "KARPICKE-BLUNT-RETRIEVAL-2011",
+    "title": "Karpicke и Blunt. Retrieval Practice, 2011",
+    "kind": "экспериментальная статья",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21252317/",
+    "coverage": {
+      "O-01": "Сравнение воспроизведения и составления карты понятий на учебных текстах."
+    }
   }
 ]
