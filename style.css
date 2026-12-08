@@ -40,3 +40,9 @@ button,input,.primary{min-height:44px;border-radius:12px}kbd{font-size:.72rem;co
 #note-status,#saved-lessons small{color:var(--muted)}
 #saved-lessons small{display:block}
 #saved-lessons a{display:inline-flex;align-items:center;min-height:44px}
+
+.chapter-context{position:static;display:flex;align-items:center;flex-wrap:wrap;gap:.45rem 1rem;margin:0 auto 1rem;max-width:680px;padding:.65rem .85rem;border:1px solid var(--line);border-radius:14px;background:var(--surface)}
+.sidenote-marker{display:inline-grid;place-items:center;min-width:44px;min-height:44px;padding:0 .4rem;font:700 .85rem system-ui;vertical-align:baseline}
+.sidenote-card{display:block;color:var(--ink);background:var(--surface);border-left:3px solid var(--subject,var(--line));padding:.7rem;font: .92rem/1.5 system-ui;border-radius:4px 10px 10px 4px;margin:.3rem 0 1rem}
+.sidenote-card[hidden]{display:none}
+@supports(width:1cqw){@media(min-width:1250px){.reader-layout{container-type:inline-size}.sidenote-row{display:grid;grid-template-columns:minmax(0,680px) minmax(0,1fr);column-gap:clamp(1rem,3vw,2.4rem);width:calc((100% + 100cqw)/2)}.sidenote-row>p{margin-top:0}.sidenote-rail{min-width:0}}}
