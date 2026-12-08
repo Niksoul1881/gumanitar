@@ -615,19 +615,53 @@ const chapterQuizzes={
   {type:'Последовательность',question:'Расположи шаги, чтобы оценить альтернативную издержку уже выбранного действия.',items:[['Шаг 1',['Найти лучший отклонённый план','Оценить пользу отклонённого плана','Уточнить ограничение и выписать доступные планы']],['Шаг 2',['Найти лучший отклонённый план','Оценить пользу отклонённого плана','Уточнить ограничение и выписать доступные планы']],['Шаг 3',['Найти лучший отклонённый план','Оценить пользу отклонённого плана','Уточнить ограничение и выписать доступные планы']]],keys:[2,0,1],why:'Сначала отдели реальные варианты от недоступных. Затем найди лучшую альтернативу выбранному действию и оцени, что ты теряешь, отказываясь от неё.'}
  ]
 };
+
+function quizDragBank(group,entry,targets){
+ const choices=[...new Set(entry.items.flatMap(([,items])=>items))];
+ const bank=el('div',''), pool=el('div','');
+ bank.className='quiz-drag-bank';bank.setAttribute('aria-hidden','true');
+ pool.className='quiz-drag-options';
+ bank.append(el('p','Перетащи вариант к нужной строке или выбери его в списке.'),pool);
+ group.append(bank);
+ let activeChoice=null;
+ const clear=()=>{activeChoice=null;for(const {field} of targets)delete field.dataset.dropReady;};
+ for(const text of choices){
+  const chip=el('span',text);chip.draggable=true;chip.className='quiz-drag-chip';
+  chip.addEventListener('dragstart',e=>{
+   activeChoice=text;e.dataTransfer.setData('text/plain',text);e.dataTransfer.effectAllowed='copy';
+  });
+  chip.addEventListener('dragend',clear);pool.append(chip);
+ }
+ for(const {field,select,choices:valid} of targets){
+  field.addEventListener('dragover',e=>{
+   if(activeChoice===null||!valid.includes(activeChoice))return;
+   e.preventDefault();e.dataTransfer.dropEffect='copy';field.dataset.dropReady='true';
+  });
+  field.addEventListener('dragleave',e=>{if(!e.relatedTarget||!field.contains(e.relatedTarget))delete field.dataset.dropReady;});
+  field.addEventListener('drop',e=>{
+   if(activeChoice===null||!valid.includes(activeChoice))return;
+   e.preventDefault();
+   select.value=String(valid.indexOf(activeChoice));
+   select.dispatchEvent(new Event('change',{bubbles:true}));clear();
+  });
+ }
+}
 function chapterQuiz(entry){
  const form=el('form',''), group=el('fieldset',''), feedback=el('p','');
  form.className='chapter-quiz';
  group.append(el('legend',entry.type),el('p',entry.question));
  feedback.className='quiz-feedback';
  feedback.setAttribute('role','status');
- const selects=entry.items.map(([label,choices])=>{
+ const targets=entry.items.map(([label,choices])=>{
   const field=el('label',label), select=el('select','');
   select.required=true;
   const prompt=el('option','Выбери вариант');prompt.value='';select.append(prompt);
   for(const [i,choice] of choices.entries()){const option=el('option',choice);option.value=String(i);select.append(option);}
-  field.append(select);group.append(field);return select;
+  field.append(select);return {field,select,choices};
  });
+ if(targets.length>1)quizDragBank(group,entry,targets);
+ group.append(...targets.map(t=>t.field));
+ const selects=targets.map(t=>t.select);
  const check=el('button','Проверить');
  check.type='submit';
  form.addEventListener('submit',event=>{
