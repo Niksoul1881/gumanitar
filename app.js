@@ -19,8 +19,82 @@ function updateContinue(){const id=d.chapters[latest]?latest:'O-01';const c=$('c
 updateContinue();
 $('hero-stats').textContent=d.records.length+' тем  ·  '+Object.keys(d.areas).length+' областей  ·  '+Object.keys(d.chapters).length+' доступных глав';
 $('open-map').onclick=()=>{mode('catalogue');$('area-map').scrollIntoView();};
-function jumpSearch(){history.replaceState(null,'',location.pathname);mode('catalogue');$('search').focus();$('search').scrollIntoView({block:'center'});}
+const searchDialog=$('command-search'), searchInput=$('command-query');
+const norm=s=>s.toLowerCase().replaceAll('ё','е').replace(/[‐‑–—]/g,'-');
+function searchRank(text,words){
+ const value=norm(text),tokens=value.split(/[^\p{L}\d]+/u);
+ let total=0;
+ for(const word of words){
+  if(value.includes(word)){total+=4;continue;}
+  // Prefix heuristic for common Russian inflections, not a morphology engine.
+  if(/^[а-я]{5,}$/.test(word)&&tokens.some(t=>t.startsWith(word.slice(0,-2)))){total+=2;continue;}
+  if(word.length>=5&&tokens.some(t=>Math.abs(t.length-word.length)<=1&&nearWord(t,word))){total++;continue;}
+  return -1;
+ }
+ return total;
+}
+function nearWord(a,b){
+ let i=0,j=0,errors=0;
+ while(i<a.length&&j<b.length){
+  if(a[i]===b[j]){i++;j++;continue;}
+  if(++errors>1)return false;
+  if(a.length>=b.length)i++;
+  if(b.length>=a.length)j++;
+ }
+ return errors+a.length-i+b.length-j<=1;
+}
+let searchItems=[], searchAt=-1, searchOrigin=null;
+function paintSearch(){
+ const input=norm(searchInput.value.trim()),filters={};
+ const words=input.replace(/(область|статус):(?:"([^"]+)"|(\S+))/g,(_,key,q,w)=>{filters[key]=q||w;return '';}).trim().split(/\s+/).filter(Boolean);
+ const rows=d.records.filter(r=>(!filters.область||norm(r.area+' '+d.areas[r.area]).includes(filters.область))&&(!filters.статус||(d.chapters[r.id]?'черновик':'в-плане')===filters.статус))
+  .map(r=>({name:r.title,tag:r.id+' · '+d.areas[r.area]+(d.chapters[r.id]?' · Черновик':' · В плане'),url:'#'+r.id,score:searchRank(r.id+' '+r.title,words)+(words.join(' ')===norm(r.id)?100:0)}));
+ const groups=[['Главы и темы',rows]];
+ if(!filters.область&&!filters.статус&&words.length){
+  groups.push(['Области',Object.entries(d.areas).map(([code,name])=>({name,tag:code,url:'#area-'+code,score:searchRank(code+' '+name,words)}))]);
+  groups.push(['Источники',d.sources.map(s=>({name:s.title,tag:s.kind,url:'#source-'+s.id,score:searchRank(s.title,words)}))]);
+ }
+ const out=$('command-results');out.replaceChildren();searchItems=[];searchAt=-1;
+ let total=0;
+ for(const [label,items] of groups){
+  const ranked=items.filter(x=>x.score>=0).sort((a,b)=>b.score-a.score);total+=ranked.length;
+  if(!ranked.length)continue;
+  const section=el('section','');section.append(el('h3',label));
+  for(const item of ranked.slice(0,8)){
+   const a=el('a','');a.href=item.url;
+   a.append(el('strong',item.name),el('small',item.tag));
+   a.onclick=()=>{searchOrigin=null;searchDialog.close();};
+   a.onfocus=()=>selectSearch(searchItems.indexOf(a));
+   searchItems.push(a);section.append(a);
+  }
+  out.append(section);
+ }
+ $('command-count').textContent=total?('Показано '+searchItems.length+' из '+total):'Совпадений нет. Попробуй убрать фильтр или сократить запрос.';
+}
+function selectSearch(i){
+ searchAt=i;
+ searchItems.forEach((a,n)=>a.setAttribute('data-selected',String(n===i)));
+}
+function jumpSearch(){
+ if(!searchDialog.open){
+  searchOrigin=document.activeElement;
+  paintSearch();searchDialog.showModal();
+ }
+ searchInput.focus();
+}
 $('jump-search').onclick=jumpSearch;
+$('command-close').onclick=()=>searchDialog.close();
+searchDialog.addEventListener('close',()=>{searchOrigin?.focus();searchOrigin=null;});
+searchInput.addEventListener('input',paintSearch);
+searchDialog.addEventListener('keydown',e=>{
+ if(e.key==='ArrowDown'||e.key==='ArrowUp'){
+  if(!searchItems.length)return;
+  e.preventDefault();
+  const i=searchAt<0?(e.key==='ArrowDown'?0:searchItems.length-1):(searchAt+(e.key==='ArrowDown'?1:-1)+searchItems.length)%searchItems.length;
+  selectSearch(i);searchItems[i].focus();
+ }
+ if(e.key==='Enter'&&e.target===searchInput&&searchItems.length){e.preventDefault();searchItems[Math.max(0,searchAt)].click();}
+});
 window.addEventListener('keydown',e=>{if((e.metaKey||e.ctrlKey)&&e.key.toLowerCase()==='k'){e.preventDefault();jumpSearch();}});
 function topicLink(id, label){
  const r=byId.get(id);
@@ -249,6 +323,11 @@ function renderArea(code){
  $('area-title').focus({preventScroll:true});$('area-detail').scrollIntoView();
 }
 function chapter(){
+ if(location.hash.startsWith('#source-')){
+  const row=$(location.hash.slice(1));
+  if(d.sources.some(s=>'#source-'+s.id===location.hash)&&row){mode('sources');row.focus({preventScroll:true});row.scrollIntoView();}
+  return;
+ }
  const code=location.hash.match(/^#area-([A-Z])$/)?.[1];
  if(code&&Object.hasOwn(d.areas,code)){renderArea(code);return;}
  if(!location.hash&&currentMode==='area-detail'){mode('catalogue');$('area-map').scrollIntoView();return;}
@@ -309,7 +388,7 @@ for(const w of d.weeks){
  $('weeks').append(card);
 }
 for(const source of d.sources){
- const row=el('article','');
+ const row=el('article','');row.id='source-'+source.id;row.tabIndex=-1;
  const link=el('a',source.title);
  link.href=source.url;
  const heading=el('h3','');heading.append(link);
