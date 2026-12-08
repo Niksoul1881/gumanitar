@@ -2707,7 +2707,10 @@ $('search').addEventListener('input',()=>{topicLimit=24;render();});window.addEv
 let homePrepared=false;
 function prepareHome(){
  if(homePrepared)return;
- homePrepared=true;renderConstellation();render();updateToday();
+ homePrepared=true;renderConstellation();updateToday();
+ // Let the already available hero paint before laying out the topic cards.
+ if(typeof requestAnimationFrame==='function')requestAnimationFrame(()=>requestAnimationFrame(render));
+ else render();
 }
 const boot=()=>{chapter(true);if(currentMode==='catalogue')prepareHome();};
 if(window.indexedDB)initializePersonalState().then(boot,boot);else boot();
