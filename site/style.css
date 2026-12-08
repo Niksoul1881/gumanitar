@@ -434,3 +434,10 @@ button[aria-pressed=true],button:hover{color:var(--paper)}
 
 #progress-areas .area-progress-tile{grid-template-columns:52px minmax(0,1fr);align-content:center;align-items:center}
 .area-progress-ring{grid-row:span 2;width:52px;aspect-ratio:1;display:grid;place-items:center;font-size:.73rem;font-weight:750;border-radius:50%;background:radial-gradient(circle,var(--surface) 56%,transparent 58%),conic-gradient(var(--subject) var(--completion),var(--wash) 0)}
+
+.review-modes{display:flex;flex-wrap:wrap;gap:.3rem 1rem;margin:1rem 0;padding:.3rem .85rem;border:1px solid var(--line);border-radius:14px}
+.review-modes legend{padding-inline:.25rem;font-weight:650}
+.review-modes label{display:flex;align-items:center;gap:.45rem;min-height:44px}
+.review-strength{color:var(--muted);font-size:.92rem}
+.review-own-answer{display:grid;gap:.35rem;margin:0 0 .85rem}
+.review-own-answer textarea{width:100%;min-height:6rem;resize:vertical;font:inherit;color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:.65rem}
