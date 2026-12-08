@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 325" role="img" aria-labelledby="t d">
+<title id="t">Шаблон, переделки и распространение</title><desc id="d">Шаблон с тремя ролями переделывают для работы и учёбы. Каждую версию можно переслать или снова изменить.</desc>
+<rect width="760" height="325" rx="22" fill="#f3eddf"/>
+<g font-family="Georgia,serif" fill="#222922"><text x="34" y="46" font-size="26">Как изображение становится семейством вариантов</text>
+<rect x="34" y="117" width="207" height="89" rx="11" fill="#d2ded3"/>
+<text x="52" y="151" font-size="19">Узнаваемая форма</text><text x="52" y="180" font-size="15">Три роли и взгляд</text>
+<rect x="300" y="88" width="174" height="57" rx="10" fill="#eed8bf"/><rect x="300" y="179" width="174" height="57" rx="10" fill="#eed8bf"/>
+<text x="318" y="123" font-size="17">Шутка про отчёт</text><text x="318" y="214" font-size="17">Шутка про учёбу</text>
+<rect x="536" y="117" width="190" height="89" rx="11" fill="#d2ded3"/>
+<text x="554" y="151" font-size="18">Переслать</text><text x="554" y="180" font-size="18">или переделать</text>
+<path d="M241 155H268V116H300m-6-4 6 4-6 4 M268 155V207H300m-6-4 6 4-6 4 M474 116H505V149H536m-6-4 6 4-6 4 M474 207H505V176H536m-6-4 6 4-6 4" fill="none" stroke="#66786a" stroke-width="2"/>
+<text x="34" y="284" font-size="16">Счётчик просмотров не заменяет сравнение тем, формы и позиции.</text></g></svg>

@@ -3075,5 +3075,41 @@
     "coverage": {
       "L-19": "Дата и нарушенная пространственная организация, сложность культурных заимствований."
     }
+  },
+  {
+    "id": "SHIFMAN-MEMETIC",
+    "title": "Limor Shifman. Memes in a Digital World",
+    "kind": "исследование, интервью или архив",
+    "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/jcc4.12013",
+    "coverage": {
+      "L-20": "Содержание, форма и позиция, различие пересылки и переделки."
+    }
+  },
+  {
+    "id": "WIRED-GUILLEM",
+    "title": "WIRED. Интервью с Антонио Гильемом",
+    "kind": "исследование, интервью или архив",
+    "url": "https://www.wired.com/story/distracted-boyfriend-meme-photographer-interview/",
+    "coverage": {
+      "L-20": "Происхождение фотографии из фотостока и авторство снимка."
+    }
+  },
+  {
+    "id": "KYM-BOYFRIEND",
+    "title": "Know Your Meme. Distracted Boyfriend",
+    "kind": "исследование, интервью или архив",
+    "url": "https://knowyourmeme.com/memes/distracted-boyfriend",
+    "coverage": {
+      "L-20": "Примеры вариантов и отдельно оговорённая неполнота ранней хронологии."
+    }
+  },
+  {
+    "id": "NYU-SPREADABLE",
+    "title": "Jenkins, Ford, Green. Spreadable Media",
+    "kind": "исследование, интервью или архив",
+    "url": "https://nyupress.org/9781479856053/spreadable-media/",
+    "coverage": {
+      "L-20": "Роль аудитории в движении, переработке и переосмыслении массовых сообщений."
+    }
   }
 ]
