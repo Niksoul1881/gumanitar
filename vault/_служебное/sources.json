@@ -237,6 +237,15 @@
     }
   },
   {
+    "id": "OPENSTAX-POST-ROMAN-WEST",
+    "title": "OpenStax. The Post-Roman West in the Early Middle Ages",
+    "kind": "учебник",
+    "url": "https://openstax.org/books/world-history-volume-1/pages/13-1-the-post-roman-west-in-the-early-middle-ages",
+    "coverage": {
+      "H-02": "Смещение Ромула Августула в 476 году и длительное сохранение латыни."
+    }
+  },
+  {
     "id": "MET-CHINA-TIMELINE",
     "title": "China, 1000–1400 A.D.",
     "kind": "музейная хронология",
