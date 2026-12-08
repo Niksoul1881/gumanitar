@@ -1887,14 +1887,20 @@ function renderHistorical(){
  $('historical-date').textContent='1 января '+frame.year;
  historicalInput.setAttribute('aria-valuetext','1 января '+frame.year);
  maps.replaceChildren();
- if($('historical-compare').checked&&frame.year!==1914)maps.append(makeHistoricalMap(1914));
+ const enabled=$('historical-compare').checked, choice=$('historical-compare-year');
+ const alternatives=historicalYears.filter(f=>f.year!==frame.year);
+ const baseline=alternatives.find(f=>f.year===Number(choice.value))||alternatives[0];
+ choice.replaceChildren(...alternatives.map(f=>{const option=el('option',String(f.year));option.value=String(f.year);return option;}));
+ choice.value=String(baseline.year);$('historical-compare-label').hidden=!enabled;
+ if(enabled)maps.append(makeHistoricalMap(baseline.year));
  maps.append(makeHistoricalMap(frame.year));
- $('historical-note').textContent=frame.note;
- const a=el('a','Ссылка на этот срез');a.href='#historical-'+frame.year;
+ $('historical-note').textContent=frame.year+' ? '+frame.note;
+ const prior=$('historical-compare-note');prior.hidden=!enabled;prior.textContent=baseline.year+' ? '+baseline.note;
+ const a=el('a',enabled?'Ссылка на это сравнение':'Ссылка на этот срез');a.href='#historical-'+frame.year+(enabled?'-vs-'+baseline.year:'');
  const lesson=topicLink(frame.id,'Связанная глава '+frame.id+' →');lesson.onclick=()=>{atlasReturnHash=a.hash||'#historical-'+frame.year;};
  $('historical-links').replaceChildren(lesson,a);
- const matching=d.timeline.find(event=>mapFramesFor(event).includes(frame.year));
- if(matching){
+ const matches=d.timeline.filter(event=>mapFramesFor(event).includes(frame.year));
+ for(const matching of matches){
   const onTimeline=el('a','Событие для контекста · '+matching.date);onTimeline.href='#timeline-event-'+timelineKey(matching);
   $('historical-links').append(onTimeline);
  }
@@ -1903,6 +1909,7 @@ function renderHistorical(){
 historicalDetails.ontoggle=()=>{if(historicalDetails.open)renderHistorical();};
 historicalInput.addEventListener('input',renderHistorical);
 $('historical-compare').onchange=renderHistorical;
+$('historical-compare-year').onchange=renderHistorical;
 const peopleById=new Map(d.people.map(p=>[p.id,p]));
 const peopleLink=p=>{const a=el('a',p.name);a.href='#person-'+p.id;return a;};
 let selectedPerson='';
@@ -1940,10 +1947,12 @@ function chapter(initial=false){
  const personMatch=location.hash.match(/^#person-([a-z-]+)$/);
  if(personMatch&&peopleById.has(personMatch[1])){mode('people');renderPeople(personMatch[1]);return;}
  if(location.hash==='#people'){mode('people');renderPeople();$('people-title').focus();return;}
- const historyMap=location.hash.match(/^#historical-(1914|1924|1950|1993)$/);
+ const historyMap=location.hash.match(/^#historical-(1914|1924|1950|1993)(?:-vs-(1914|1924|1950|1993))?$/);
  if(historyMap){
   mode('atlas');renderAtlas();
   historicalInput.value=String(historicalYears.findIndex(f=>f.year===Number(historyMap[1])));
+  $('historical-compare').checked=!!historyMap[2]&&historyMap[2]!==historyMap[1];
+  if(historyMap[2]){const select=$('historical-compare-year');const option=el('option',historyMap[2]);option.value=historyMap[2];select.replaceChildren(option);select.value=historyMap[2];}
   historicalDetails.open=true;renderHistorical();historicalDetails.scrollIntoView();
   historicalDetails.children[0]?.focus({preventScroll:true});return;
  }
