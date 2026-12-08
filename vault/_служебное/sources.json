@@ -4702,5 +4702,41 @@
     "coverage": {
       "H-35": "Методы оценки промышленного роста и скрытая инфляция."
     }
+  },
+  {
+    "id": "WB-OIL-1987",
+    "title": "World Bank. IBRD Financial Statements, June 1987",
+    "kind": "первичный, статистический или исследовательский источник",
+    "url": "https://thedocs.worldbank.org/en/doc/667171586872181728-0040012020/original/IBRDFinancialStatementsJune1987.pdf#page=48",
+    "coverage": {
+      "H-36": "Средние мировые спотовые цены нефти 1985 и 1986 годов."
+    }
+  },
+  {
+    "id": "CARNEGIE-SOVIET-OIL",
+    "title": "Carnegie Endowment. The Formation and Evolution of the Soviet Union’s Oil and Gas Dependence",
+    "kind": "первичный, статистический или исследовательский источник",
+    "url": "https://carnegieendowment.org/posts/2017/03/the-formation-and-evolution-of-the-soviet-unions-oil-and-gas-dependence",
+    "coverage": {
+      "H-36": "Роль топлива в получении валюты и зависимость от внешних цен."
+    }
+  },
+  {
+    "id": "CSCE-UKRAINE-1991",
+    "title": "Commission on Security and Cooperation in Europe. Referendums, 1991–1992",
+    "kind": "первичный, статистический или исследовательский источник",
+    "url": "https://www.csce.gov/wp-content/uploads/2017/01/Presidential-Elections-and-Independence-Referendums-in-the-Baltic-states-the-Soviet-Union-and-Successor-States-1991-2_0.pdf#page=107",
+    "coverage": {
+      "H-36": "Референдум о независимости Украины и политический контекст декабря."
+    }
+  },
+  {
+    "id": "US-USSR-COLLAPSE",
+    "title": "Office of the Historian. The Collapse of the Soviet Union",
+    "kind": "первичный, статистический или исследовательский источник",
+    "url": "https://history.state.gov/milestones/1989-1992/collapse-soviet-union",
+    "coverage": {
+      "H-36": "Августовский путч и декабрьские решения о новом порядке."
+    }
   }
 ]
