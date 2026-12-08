@@ -4440,5 +4440,41 @@
     "coverage": {
       "H-27": "Контекст 1825 года и Крымской войны."
     }
+  },
+  {
+    "id": "UKP-EIC-1858",
+    "title": "UK Parliament. East India Company and Raj 1785–1858",
+    "kind": "первичный, библиотечный или исследовательский источник",
+    "url": "https://www.parliament.uk/about/living-heritage/evolutionofparliament/legislativescrutiny/parliament-and-empire/parliament-and-the-american-colonies-before-1765/east-india-company-and-raj-1785-1858/",
+    "coverage": {
+      "H-28": "Роль компании и передача её административной власти Короне."
+    }
+  },
+  {
+    "id": "DE-BERLIN-GENERAL-ACT",
+    "title": "Federal Foreign Office Archive. General Act of the Berlin West Africa Conference",
+    "kind": "первичный, библиотечный или исследовательский источник",
+    "url": "https://archiv.diplo.de/arc-en/the-political-archive/general-act-2684414",
+    "coverage": {
+      "H-28": "Акт 1885 года, торговля и условия признания новых прибрежных владений."
+    }
+  },
+  {
+    "id": "OUP-BELGIAN-COLONIAL",
+    "title": "Oxford Bibliographies. Belgian Colonial Rule",
+    "kind": "первичный, библиотечный или исследовательский источник",
+    "url": "https://academic.oup.com/reference/62328/reference-article-abstract/553804365",
+    "coverage": {
+      "H-28": "Признание власти Леопольда II и юридический перелом 1908 года."
+    }
+  },
+  {
+    "id": "RMCA-YEKE",
+    "title": "AfricaMuseum. The Yeke and the Congo Free State",
+    "kind": "первичный, библиотечный или исследовательский источник",
+    "url": "https://www.africamuseum.be/en/discover/history_articles/the_yeke_and_the_congo_free_state",
+    "coverage": {
+      "H-28": "Местная власть Йеке и отличие переговоров в Африке от признания в Европе."
+    }
   }
 ]
