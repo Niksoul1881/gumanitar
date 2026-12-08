@@ -73,6 +73,8 @@ chapters = {}
 chapter_quizzes = {}
 cards = []
 asset_sizes = {}
+media_previews = {}
+image_manifest = json.loads((vault / "_служебное/media-previews.json").read_text(encoding="utf-8"))
 figure_chapters = {}
 generated_figures = set()
 assets = root / "site/assets"
@@ -118,6 +120,21 @@ for path in (vault / "01_Области").rglob("*.md"):
         if name.endswith(".png"):
             assert raw_image[:8] == b"\x89PNG\r\n\x1a\n"
             asset_sizes[name] = unpack(">II", raw_image[16:24])
+            preview = image_manifest.get(name)
+            if not preview or preview["original"] != hashlib.sha256(raw_image).hexdigest():
+                raise ValueError(f"{name}: WebP previews are missing or stale; run python -B build-media.py")
+            variants = preview["variants"]
+            widths = [v["width"] for v in variants]
+            if not widths or widths != sorted(set(widths)) or widths[-1] != asset_sizes[name][0]:
+                raise ValueError(f"{name}: invalid WebP preview widths")
+            for variant in variants:
+                pattern = re.escape(Path(name).stem) + r"-[0-9a-f]{12}-" + str(variant["width"]) + r"\.webp"
+                if not re.fullmatch(pattern, variant["file"]):
+                    raise ValueError(f"{name}: invalid WebP preview filename")
+                encoded = (assets / variant["file"]).read_bytes()
+                if encoded[:4] != b"RIFF" or encoded[8:12] != b"WEBP" or hashlib.sha256(encoded).hexdigest() != variant["sha256"]:
+                    raise ValueError(f"{name}: damaged WebP preview")
+            media_previews[name] = [{"file": v["file"], "width": v["width"]} for v in variants]
         else:
             tag = re.search(rb"<svg\b[^>]+>", raw_image)[0]
             box = re.search(rb"""\bviewBox\s*=\s*['"]([^'"]+)['"]""", tag, re.I)
@@ -293,7 +310,7 @@ for code, guide in area_guides.items():
 
 palette = json.loads((root / "area-palette.json").read_text(encoding="utf-8"))
 assert set(palette) == set(areas) and all(re.fullmatch(r"#[0-9A-Fa-f]{6}", color) for color in palette.values())
-data = {"areaPalette": palette, "areaGuides": area_guides, "reviewCounts": Counter(c["chapter"] for c in cards), "reviewHashes": review_hashes, "dailyCards": daily_cards, "fullText": search_entry, "people": people, "debates": debates, "books": list(books.values()), "payloads": payloads, "reviewChapters": sorted({c["chapter"] for c in cards}), "assetSizes": asset_sizes, "figureCredits": figure_credits, "diagramFigures": sorted(generated_figures), "charts": charts, "terms": term_index, "timeline": timeline, "assessment": assessment, "areas": areas, "chapters": lesson_index, "records": list(records.values()), "weeks": weeks, "sourceIds": source_ids}
+data = {"areaPalette": palette, "areaGuides": area_guides, "reviewCounts": Counter(c["chapter"] for c in cards), "reviewHashes": review_hashes, "dailyCards": daily_cards, "fullText": search_entry, "people": people, "debates": debates, "books": list(books.values()), "payloads": payloads, "reviewChapters": sorted({c["chapter"] for c in cards}), "assetSizes": asset_sizes, "mediaPreviews": media_previews, "figureCredits": figure_credits, "diagramFigures": sorted(generated_figures), "charts": charts, "terms": term_index, "timeline": timeline, "assessment": assessment, "areas": areas, "chapters": lesson_index, "records": list(records.values()), "weeks": weeks, "sourceIds": source_ids}
 (root/"site/catalogue.js").write_text("window.CATALOGUE = " + json.dumps(data, ensure_ascii=False) + ";\n", encoding="utf-8")
 public_base = "https://niksoul1881.github.io/gumanitar/"
 site_dir = root / "site"

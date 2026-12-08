@@ -602,3 +602,11 @@ assert(env.window.CATALOGUE.diagramFigures.includes('E-01-mmd1.svg'));
 assert(!env.window.LESSONS['E-01'].includes('flowchart TD'));
 assert(fs.readFileSync('site/assets/E-01-mmd1.svg','utf8').startsWith('<!-- mermaid-sha256: '));
 console.log('Mermaid: Markdown diagram emits a versioned SVG figure with normal reader controls');
+
+for(const [filename,variants] of Object.entries(env.window.CATALOGUE.mediaPreviews)){
+ assert.equal(variants.at(-1).width,env.window.CATALOGUE.assetSizes[filename][0]);
+ for(const variant of variants)assert(fs.existsSync('site/assets/'+variant.file));
+}
+location.hash='#M-10';handlers.hashchange();
+assert(get('reading').children.find(e=>e.className==='reader-figure').children[0].tag==='picture');
+console.log('Responsive images: every screenshot has a full-resolution WebP and a PNG fallback');

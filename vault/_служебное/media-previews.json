@@ -1,0 +1,52 @@
+{
+  "M-10-fred.png": {
+    "original": "68ec78aea1af7ebec7468edf94d9138ae5d7c4b1757d98e10c5b8fedbf7c495b",
+    "variants": [
+      {
+        "file": "M-10-fred-279c1c7fe86e-1280.webp",
+        "width": 1280,
+        "sha256": "279c1c7fe86e17dae6052f917c4f29d32463ef3f517f730ab51a3b4e0c3135a3"
+      }
+    ]
+  },
+  "M-10-owid.png": {
+    "original": "a42756b01c38c4f5cc05995b457a605c54230b7424071a4fe00b971713fb78a6",
+    "variants": [
+      {
+        "file": "M-10-owid-07a4bfb51ce3-480.webp",
+        "width": 480,
+        "sha256": "cad3e924aa7a7bdf4b721d2b07f9d7f46463288b366787bf2502768ace87fee2"
+      },
+      {
+        "file": "M-10-owid-07a4bfb51ce3-1280.webp",
+        "width": 1280,
+        "sha256": "70101451c4c0d48667a8da2fb8b68129473db5b26ee1a4efa5139485e31bca1a"
+      }
+    ]
+  },
+  "M-10-rosstat.png": {
+    "original": "f95c6f3ba599d2b67d94e6240d67ffca3e592ad4b9199e87ba2027acd1b6de01",
+    "variants": [
+      {
+        "file": "M-10-rosstat-b92bc1d73afd-480.webp",
+        "width": 480,
+        "sha256": "667a5d75134a2908a6fbdf49b9858f131463ffe79c748fa3b328ee8a10a091ac"
+      },
+      {
+        "file": "M-10-rosstat-b92bc1d73afd-1280.webp",
+        "width": 1280,
+        "sha256": "54b391c909e6aec404aa0126d969ff3acdcc0cad113e14fb1d26e77b6419578b"
+      }
+    ]
+  },
+  "M-10-wb.png": {
+    "original": "46847c4d1dae31fbe3160c2161cf31269e67958404f3c9f68ab6c0d8c142b497",
+    "variants": [
+      {
+        "file": "M-10-wb-839673610f6f-1280.webp",
+        "width": 1280,
+        "sha256": "839673610f6f9f1570b5110a399688302a9de189def345e817a8c733f52f146e"
+      }
+    ]
+  }
+}

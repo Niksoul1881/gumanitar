@@ -9,7 +9,7 @@ const root=path.resolve(__dirname,'site');
  const server=require('node:http').createServer(async(req,res)=>{
   if(cutNetwork){req.socket.destroy();return;}
   if(req.url.startsWith('/sw.js'))await new Promise(r=>setTimeout(r,1500));
-  try{const address=new URL(req.url,'http://127.0.0.1');const file=path.resolve(root,'.'+decodeURIComponent(address.pathname==='/'?'/index.html':address.pathname));assert(file.startsWith(root+path.sep));const ext=path.extname(file);res.setHeader('content-type',ext==='.js'?'text/javascript':ext==='.html'?'text/html; charset=utf-8':ext==='.css'?'text/css':'application/octet-stream');res.end(await fs.readFile(file));}catch{res.statusCode=404;res.end();}
+  try{const address=new URL(req.url,'http://127.0.0.1');const file=path.resolve(root,'.'+decodeURIComponent(address.pathname==='/'?'/index.html':address.pathname));assert(file.startsWith(root+path.sep));const ext=path.extname(file);res.setHeader('content-type',ext==='.js'?'text/javascript':ext==='.html'?'text/html; charset=utf-8':ext==='.css'?'text/css':ext==='.webp'?'image/webp':ext==='.svg'?'image/svg+xml':ext==='.png'?'image/png':'application/octet-stream');res.end(await fs.readFile(file));}catch{res.statusCode=404;res.end();}
  });
  await new Promise(ok=>server.listen(0,'127.0.0.1',ok));
  let ws;
@@ -43,6 +43,14 @@ const root=path.resolve(__dirname,'site');
  await until("!!document.querySelector('.chapter-quiz')");
  for(let i=0;i<80&&!(await cached('/lessons/E-01.'));i++)await new Promise(r=>setTimeout(r,75));
  assert(await cached('/lessons/E-01.'),'lesson not cached');
+
+ await c('Emulation.setDeviceMetricsOverride',{width:1440,height:900,deviceScaleFactor:1,mobile:false});
+ await c('Page.navigate',{url:origin+'/read/M-10.html'});
+ await until("document.querySelectorAll('picture source').length===4");
+ const owid=await ev("window.CATALOGUE.mediaPreviews['M-10-owid.png']");
+ for(let i=0;i<80&&!(await cached(owid.at(-1).file));i++)await new Promise(r=>setTimeout(r,75));
+ assert(await cached(owid.at(-1).file),'full WebP not retained for offline');
+ assert(!(await cached(owid[0].file)),'small variant must not already be cached in this scenario');
  cutNetwork=true;
  await c('Page.navigate',{url:origin+'/read/E-01.html?cold=offline'});
  await until("location.hash==='#E-01' && !!document.querySelector('.chapter-quiz')");
@@ -50,6 +58,17 @@ const root=path.resolve(__dirname,'site');
  await until("location.hash==='#practice-E-01' && !!document.querySelector('.review-flashcard')");
  await ev("document.querySelector('button[aria-controls=review-answer]').click();document.querySelector('.review-actions button:nth-child(3)').click()");
  assert(await ev("Object.values(JSON.parse(localStorage.getItem('eg-review-v1'))).some(v=>v.days===1)"));
+
+ await c('Emulation.setDeviceMetricsOverride',{width:390,height:844,deviceScaleFactor:1,mobile:false});
+ await c('Page.navigate',{url:origin+'/read/M-10.html?cold=offline'});
+ await until("location.hash==='#M-10' && document.querySelectorAll('picture').length===4");
+ const request=async file=>{
+  const r=await c('Runtime.evaluate',{expression:"fetch(" +JSON.stringify(origin+'/assets/'+file)+").then(r=>r.arrayBuffer()).then(b=>b.byteLength)",awaitPromise:true,returnByValue:true});
+  if(r.exceptionDetails)throw Error(r.exceptionDetails.exception?.description);
+  return r.result.value;
+ };
+ assert.equal(await request(owid[0].file),await request(owid.at(-1).file));
+ console.log('Offline images: an unopened mobile WebP size falls back to the full cached version');
  console.log('Offline: first-visit review cached before worker control, direct chapter reopens, review persists offline');
  }finally{ws?.close();chrome.kill();server.close();}
 })().catch(e=>{console.error(e);process.exitCode=1;});
