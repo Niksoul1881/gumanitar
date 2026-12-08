@@ -2126,5 +2126,23 @@
     "coverage": {
       "D-17": "Когортно-компонентный метод и граница оценок и проекций."
     }
+  },
+  {
+    "id": "JP-SBJ-POP-2024",
+    "title": "Statistics Bureau of Japan. Population Estimates, October 2024",
+    "url": "https://www.stat.go.jp/english/data/jinsui/2024np/index.html",
+    "kind": "статистический источник",
+    "coverage": {
+      "D-18": "Оценка населения Японии и три возрастные группы."
+    }
+  },
+  {
+    "id": "JP-SBJ-POP-2024-BALANCE",
+    "title": "Statistics Bureau of Japan. Population Estimates 2024, overview",
+    "url": "https://www.stat.go.jp/data/jinsui/2024np/pdf/2024gaiyou.pdf#page=2",
+    "kind": "статистический источник",
+    "coverage": {
+      "D-18": "Естественное и миграционное сальдо за год."
+    }
   }
 ]
