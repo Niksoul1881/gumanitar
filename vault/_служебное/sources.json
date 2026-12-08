@@ -2552,5 +2552,23 @@
     "coverage": {
       "L-04": "Порядок, длительность и частота в нарратологии."
     }
+  },
+  {
+    "id": "ARISTOTLE-POETICS-I",
+    "title": "Aristotle. Poetics, Parts I–VI",
+    "url": "https://classics.mit.edu/Aristotle/poetics.1.1.html",
+    "kind": "первичный источник",
+    "coverage": {
+      "L-05": "Сопоставление эпической поэзии и трагедии, роль рассказа и действия."
+    }
+  },
+  {
+    "id": "POETRY-FOUNDATION-LYRIC",
+    "title": "Poetry Foundation. Lyric",
+    "url": "https://www.poetryfoundation.org/education/glossary/lyric",
+    "kind": "справочный источник",
+    "coverage": {
+      "L-05": "Лирика и различие автора и лирического голоса."
+    }
   }
 ]
