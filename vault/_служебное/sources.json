@@ -4974,5 +4974,32 @@
     "coverage": {
       "S-07": "Взаимозависимость и органическая солидарность у Дюркгейма."
     }
+  },
+  {
+    "id": "MARX-CAPITAL-III-52",
+    "title": "Karl Marx. Capital III, Chapter 52: Classes",
+    "kind": "первичный или учебный источник",
+    "url": "https://www.marxists.org/archive/marx/works/1894-c3/ch52.htm",
+    "coverage": {
+      "S-08": "Отношение к труду, капиталу и земле, незавершённый анализ классов."
+    }
+  },
+  {
+    "id": "WEBER-CLASS-STATUS-PARTY",
+    "title": "Max Weber. Class, Status, and Party",
+    "kind": "первичный или учебный источник",
+    "url": "https://djjr-courses.wdfiles.com/local--files/soc116%3Anotes-weber-class-status-party/Weber-Class-Status-Party.pdf",
+    "coverage": {
+      "S-08": "Различие рыночного положения, социального почёта и организованного влияния."
+    }
+  },
+  {
+    "id": "OPENSTAX-MARX-WEBER",
+    "title": "OpenStax. Theoretical Perspectives in Sociology",
+    "kind": "первичный или учебный источник",
+    "url": "https://openstax.org/books/introduction-sociology-3e/pages/1-3-theoretical-perspectives-in-sociology",
+    "coverage": {
+      "S-08": "Контекст сравнения Маркса и Вебера."
+    }
   }
 ]
