@@ -1844,6 +1844,11 @@ function chapter(initial=false){
   const debateLink=el('a','Сравнить объяснения →');debateLink.href='#debate-'+debateByChapter.get(r.id);context.append(debateLink);
  }
  $('chapter-title').textContent=r.title;
+ $('reader-home-breadcrumb').href=sitePath('./');
+ const areaCrumb=$('reader-area-breadcrumb');
+ areaCrumb.href=sitePath('area/'+r.area+'.html');
+ areaCrumb.hidden=false;areaCrumb.textContent=d.areas[r.area];
+
  const readingTime=$('lesson-reading-time');
  readingTime.hidden=!r.minutes;
  readingTime.textContent=r.minutes?'около '+r.minutes+' мин без практики':'';
