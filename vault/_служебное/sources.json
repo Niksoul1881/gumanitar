@@ -5825,5 +5825,23 @@
     "coverage": {
       "H-13": "Завоевание Багдада и двор ильханов."
     }
+  },
+  {
+    "id": "H14-SRC-03",
+    "title": "Smithsonian. Ancient Letters",
+    "kind": "исторический, музейный или географический источник",
+    "url": "https://sogdians.si.edu/ancient-letters/",
+    "coverage": {
+      "H-14": "Письма Мивнай и пределы вывода о доставке."
+    }
+  },
+  {
+    "id": "H14-SRC-04",
+    "title": "UNCTAD. Review of Maritime Transport 2024",
+    "kind": "исторический, музейный или географический источник",
+    "url": "https://unctad.org/system/files/official-document/rmt2024overview_en.pdf#page=12",
+    "coverage": {
+      "H-14": "Обходной маршрут и удлинение сроков при перебоях в Красном море."
+    }
   }
 ]
