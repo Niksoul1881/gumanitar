@@ -5082,5 +5082,23 @@
     "coverage": {
       "S-12": "Дизайн полевого эксперимента и доли ответов в таблице 1."
     }
+  },
+  {
+    "id": "OPENSTAX-FORMAL-ORGS",
+    "title": "OpenStax. Formal Organizations",
+    "kind": "учебный или исследовательский источник",
+    "url": "https://openstax.org/books/introduction-sociology-2e/pages/6-3-formal-organizations",
+    "coverage": {
+      "S-13": "Веберовский идеальный тип бюрократии и его признаки."
+    }
+  },
+  {
+    "id": "MERTON-BUREAUCRACY-1940",
+    "title": "Robert K. Merton. Bureaucratic Structure and Personality",
+    "kind": "учебный или исследовательский источник",
+    "url": "https://www.csun.edu/~snk1966/Robert%20K%20Merton%20-%20Bureaucratic%20Structure%20and%20Personality.pdf",
+    "coverage": {
+      "S-13": "Смещение целей и превращение дисциплины в источник негибкости."
+    }
   }
 ]
