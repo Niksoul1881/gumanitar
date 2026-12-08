@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 305" role="img" aria-labelledby="t d">
+<title id="t">Четыре события из истории публикаций</title><desc id="d">1957, итальянское издание Пастернака. 1962, Солженицын в «Новом мире». 1968, датировка первого номера «Хроники». 1988, Пастернак в «Новом мире».</desc>
+<rect width="760" height="305" rx="22" fill="#f3eddf"/>
+<g font-family="Georgia,serif" fill="#222922">
+<text x="34" y="46" font-size="26">Как текст доходит до читателя</text>
+<text x="34" y="75" font-size="15">Четыре события. Положение точек соответствует годам.</text>
+<path d="M56 133H704" stroke="#66786a" stroke-width="2"/>
+<path d="M56 133V150H38V189" fill="none" stroke="#66786a"/><circle cx="56" cy="133" r="6" fill="#8a3c2b"/><text x="34" y="214" font-size="18" fill="#783524">1957</text><text x="34" y="242" font-size="18">Доктор Живаго</text><text x="34" y="266" font-size="15">Издание в Италии</text><path d="M161 133V159H211V189" fill="none" stroke="#66786a"/><circle cx="161" cy="133" r="6" fill="#8a3c2b"/><text x="207" y="214" font-size="18" fill="#783524">1962</text><text x="207" y="242" font-size="18">Один день</text><text x="207" y="266" font-size="15">Новый мир</text><path d="M286 133V168H384V189" fill="none" stroke="#66786a"/><circle cx="286" cy="133" r="6" fill="#8a3c2b"/><text x="380" y="214" font-size="18" fill="#783524">1968</text><text x="380" y="242" font-size="18">Хроника, № 1</text><text x="380" y="266" font-size="15">Дата номера</text><path d="M704 133V177H556V189" fill="none" stroke="#66786a"/><circle cx="704" cy="133" r="6" fill="#8a3c2b"/><text x="552" y="214" font-size="18" fill="#783524">1988</text><text x="552" y="242" font-size="18">Доктор Живаго</text><text x="552" y="266" font-size="15">Новый мир</text>
+</g></svg>
