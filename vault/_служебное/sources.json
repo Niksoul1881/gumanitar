@@ -842,7 +842,8 @@
     "kind": "историческое или аналитическое разъяснение",
     "url": "https://www.federalreservehistory.org/essays/great-depression",
     "coverage": {
-      "E-28": "Крах 1929 года, банковские паники и углубление Великой депрессии."
+      "E-28": "Крах 1929 года, банковские паники и углубление Великой депрессии.",
+      "H-31": "Банковские паники, денежное сжатие, международная передача и восстановление."
     }
   },
   {
@@ -4538,6 +4539,24 @@
     "url": "https://encyclopedia.1914-1918-online.net/article/post-war-societies-russian-empire/",
     "coverage": {
       "H-30": "Война, распад империи, декреты и периодизация 1917–1922."
+    }
+  },
+  {
+    "id": "BEA-FRED-REAL-GDP-ANNUAL",
+    "title": "BEA / FRED. Real Gross Domestic Product: annual percent change",
+    "kind": "исследовательский или статистический источник",
+    "url": "https://fred.stlouisfed.org/data/A191RL1A225NBEA",
+    "coverage": {
+      "H-31": "Годовые темпы реального ВВП США для расчёта индекса."
+    }
+  },
+  {
+    "id": "BEA-REAL-GDP-1930S",
+    "title": "Bureau of Economic Analysis. Real GDP, Table 1.1.1",
+    "kind": "исследовательский или статистический источник",
+    "url": "https://apps.bea.gov/iTable/?categories=survey&first_year=1930&isuri=1&last_year=1940&nipa_table_list=1&reqid=19&scale=-99&select_all_years=0&series=a&step=3&thetable=",
+    "coverage": {
+      "H-31": "Сверка годовых исторических темпов."
     }
   }
 ]
