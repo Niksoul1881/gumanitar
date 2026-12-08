@@ -1874,5 +1874,23 @@
     "coverage": {
       "D-06": "Несинхронное снижение смертности и рождаемости и динамика роста населения."
     }
+  },
+  {
+    "id": "WB-AGE-STRUCTURE-2023",
+    "title": "World Bank WDI. Population ages 15–64, male",
+    "url": "https://data.worldbank.org/indicator/SP.POP.1564.MA.IN?locations=JP-NE",
+    "kind": "статистический источник",
+    "coverage": {
+      "D-07": "Пример ряда WDI, возрастно-половое сравнение Японии и Нигера. Все коды перечислены в главе."
+    }
+  },
+  {
+    "id": "UNFPA-DEMOGRAPHIC-DIVIDEND",
+    "title": "UNFPA. Demographic Dividend Atlas",
+    "url": "https://www.unfpa.org/data/demographic-dividend",
+    "kind": "статистический источник",
+    "coverage": {
+      "D-07": "Возрастная структура как возможность, роль образования и занятости."
+    }
   }
 ]
