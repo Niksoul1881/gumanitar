@@ -95,6 +95,18 @@ async function main(){
     assert(await evaluate('document.documentElement.scrollWidth<=innerWidth'),name+' overflows at '+width+'px');
     if(width!==360)continue;
     assert(await evaluate('[...document.querySelectorAll("#mobile-nav button")].every(b=>b.offsetWidth>=44&&b.offsetHeight>=44)'));
+    if(name==='home'){
+     assert(await evaluate(`(()=>{
+      const word=document.querySelector('#site-home span').firstChild;
+      const range=document.createRange(), start=word.textContent.indexOf(' ')+1;
+      range.setStart(word,start);range.setEnd(word,word.length);
+      const theme=document.querySelector('#theme');
+      return range.getClientRects().length===1 && theme.getBoundingClientRect().width>=44 && theme.getAttribute('aria-label');
+     })()`));
+    }
+    if(name==='reader'){
+     assert(await evaluate('!!document.querySelector("#reading .callout-summary p strong") && getComputedStyle(document.querySelector("#reader-tools #note-toggle")).display==="none" && document.querySelector("#dock-note").offsetHeight>=44'));
+    }
     if(!axe)continue;
     if(name==='reader')await evaluate('document.querySelector("#reader-outline-toggle").click()');
     if(name==='review')await evaluate('document.querySelector("#review-choose").click()');

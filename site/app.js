@@ -870,6 +870,14 @@ function inlineDebateSection(debate){
  };
  return box;
 }
+function appendReadingText(parent,text){
+ for(const [i,part] of text.split(/(\*\*[^*]+\*\*|`[^`]+`)/).entries()){
+  if(!part)continue;
+  if(i%2===0)parent.append(document.createTextNode(part));
+  else if(part.startsWith('**'))parent.append(el('strong',part.slice(2,-2)));
+  else parent.append(el('code',part.slice(1,-1)));
+ }
+}
 function renderReading(markdown, out=$('reading'), outline=null){
  if(outline)dismissTermHint();
  let termCount=0, openSidenote=null;
@@ -925,7 +933,7 @@ function renderReading(markdown, out=$('reading'), outline=null){
    if(outline&&call[1].toLowerCase()==='summary'){quote.tabIndex=-1;quote.className+=' callout-summary';addOutlineStop(outline,quote,'Коротко');}
    list=null; continue;
   }
-  if(line.startsWith('> ') && quote){quote.append(el('p',line.slice(2)));continue;}
+  if(line.startsWith('> ') && quote){const p=el('p','');appendReadingText(p,line.slice(2));quote.append(p);continue;}
   quote=null;
   if(line.startsWith('- ')){
    if(!list){list=el('ul','');out.append(list);}
@@ -960,7 +968,7 @@ function renderReading(markdown, out=$('reading'), outline=null){
   const para=isCaption?pendingFigure.caption:el('p',''), margin=[];
   if(isCaption)para.replaceChildren();
   for(const [i,part] of (task?question:line).split(/(\[[^\]]+\]\(https:\/\/[^)]+\)|\[\[[A-Z]-\d+\]\]|\[\[Словарь#T-\d+ · [^|\]]+\|[^\]]+\]\]|\[\^[\w-]+\]|\[ПРОВЕРИТЬ\])/).entries()){
-   if(i%2===0){para.append(document.createTextNode(part));continue;}
+   if(i%2===0){appendReadingText(para,part);continue;}
    if(part==='[ПРОВЕРИТЬ]'){const mark=el('mark','Требует проверки');mark.className='verify-mark';para.append(mark);continue;}
    const termRef=part.match(/^\[\[Словарь#(T-\d+) · [^|\]]+\|([^\]]+)\]\]$/);
    if(termRef){
