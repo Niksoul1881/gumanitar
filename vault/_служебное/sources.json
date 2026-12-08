@@ -1892,5 +1892,23 @@
     "coverage": {
       "D-07": "Возрастная структура как возможность, роль образования и занятости."
     }
+  },
+  {
+    "id": "WB-AGE-65-JPN-ITA",
+    "title": "World Bank WDI. Population ages 65 and above",
+    "url": "https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS?locations=JP-IT",
+    "kind": "статистический источник",
+    "coverage": {
+      "D-08": "Исторические значения доли 65+ для Японии и Италии."
+    }
+  },
+  {
+    "id": "OECD-OLD-AGE-RATIO",
+    "title": "OECD. Old-age dependency ratio",
+    "url": "https://www.oecd.org/en/data/indicators/old-age-dependency-ratio.html",
+    "kind": "статистический источник",
+    "coverage": {
+      "D-08": "Возрастной коэффициент 65+ к численности 20–64."
+    }
   }
 ]
