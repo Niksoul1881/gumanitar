@@ -1147,6 +1147,50 @@ for(const [i,[slug,title,lon,lat]] of regionSpecs.entries()){
  $('atlas-markers').append(pin);$('atlas-regions').append(tab);
 }
 
+
+const atlasIndicators=[
+ {id:'D-09',label:'Доля городского населения',points:[['Бразилия',-53,-10],['Индия',78,22]]},
+ {id:'D-08',label:'Доля населения в возрасте 65+',points:[['Япония',138,37],['Италия',12.6,42.5]]},
+ {id:'E-29',label:'Годовой прирост реального ВВП',points:[['Россия',89,60]]}
+];
+const atlasIndicator=$('atlas-indicator'), atlasObservationYear=$('atlas-observation-year');
+let mountedAtlasData=false;
+function mountAtlasData(){
+ if(mountedAtlasData)return;
+ mountedAtlasData=true;
+ const none=el('option','Без показателя · только регионы');none.value='';atlasIndicator.append(none);
+ for(const entry of atlasIndicators){
+  const option=el('option',entry.label);option.value=entry.id;atlasIndicator.append(option);
+ }
+ atlasIndicator.value='';
+ atlasIndicator.onchange=()=>{
+  const chart=d.charts[atlasIndicator.value];
+  if(chart){atlasObservationYear.max=String(chart.rows.length-1);atlasObservationYear.value=atlasObservationYear.max;}
+  paintAtlasData();
+ };
+ atlasObservationYear.addEventListener('input',paintAtlasData);
+ paintAtlasData();
+}
+function paintAtlasData(){
+ const spec=atlasIndicators.find(i=>i.id===atlasIndicator.value);
+ const map=$('atlas-data-points'), list=$('atlas-observation-values'), links=$('atlas-observation-source');
+ map.replaceChildren();list.replaceChildren();links.replaceChildren();
+ $('atlas-observation-control').hidden=!spec;
+ if(!spec){$('atlas-observation').textContent='Выбери показатель, чтобы показать наблюдения.';return;}
+ const chart=d.charts[spec.id], row=chart.rows[Number(atlasObservationYear.value)];
+ if(!row)return;
+ const year=String(row[0]), fmt=new Intl.NumberFormat('ru-RU',{maximumFractionDigits:2});
+ $('atlas-observation').textContent=year+' · '+chart.unit;
+ atlasObservationYear.setAttribute('aria-valuetext',year);
+ for(const [i,[name,lon,lat]] of spec.points.entries()){
+  const value=fmt.format(row[i+1]), pin=el('span',value);
+  pin.title=name+' · '+value+' '+chart.unit;
+  pin.setAttribute('style','--x:'+((lon+180)/360*100)+'%;--y:'+((90-lat)/180*100)+'%');
+  map.append(pin);list.append(el('li',name+' · '+value+' '+chart.unit));
+ }
+ for(const src of chart.sources){const link=el('a','Источник данных');link.href='#source-'+src;links.append(link);}
+ links.append(topicLink(spec.id,'Как читать показатель · '+spec.id));
+}
 const atlasLayers=[
  ['history','История'],['economy','Экономика'],['population','Демография'],['state','Государство']
 ];
@@ -1190,6 +1234,7 @@ function atlasReadingStart(id){
 }
 function renderAtlas(slug=activeRegion){
  const [id,title,,,start,end]=regionSpecs.find(r=>r[0]===slug)||regionSpecs[0];
+ mountAtlasData();
  activeRegion=id;atlasReturnHash='#atlas-'+id;
  for(const node of [...$('atlas-markers').children,...$('atlas-regions').children]){
   node.setAttribute('aria-current',node.href.endsWith('#atlas-'+id)?'true':'false');

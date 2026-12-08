@@ -506,3 +506,13 @@ const merged=vm.runInContext("const b=makeStudyBackup(); b.data.activity={'2026-
 assert.equal(merged['2026-03-30'],5);
 assert(Object.keys(activity).every(day=>merged[day]===activity[day]));
 console.log('Study calendar: local days, study modes and backup export verified');
+
+location.hash='#atlas-south-asia';handlers.hashchange();
+get('atlas-indicator').value='D-09';get('atlas-indicator').onchange();
+assert.equal(get('atlas-data-points').children.length,2);
+assert.equal(get('atlas-observation-values').children.length,2);
+assert(links(get('atlas-observation-source')).includes('#source-WB-URBAN-BRA-IND'));
+get('atlas-observation-year').value='0';vm.runInContext('paintAtlasData()',env);
+assert(get('atlas-observation').textContent.startsWith(String(env.window.CATALOGUE.charts['D-09'].rows[0][0])));
+assert.equal(get('atlas-observation-year').getAttribute('aria-valuetext'),String(env.window.CATALOGUE.charts['D-09'].rows[0][0]));
+console.log('Atlas data overlays: original country observations, selected year and registered source');
