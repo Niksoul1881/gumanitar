@@ -204,7 +204,8 @@
     "coverage": {
       "O-12": "Суверенное равенство членов и рамка коллективной самообороны, статьи 2 и 51.",
       "G-02": "Задачи ООН и полномочия Совета Безопасности.",
-      "G-10": "Компетенция органов ООН, решения Совбеза и исполнение судебных решений."
+      "G-10": "Компетенция органов ООН, решения Совбеза и исполнение судебных решений.",
+      "O-11": "Различие процедурных и непроцедурных голосований в Совете Безопасности."
     }
   },
   {
@@ -5349,6 +5350,42 @@
     "url": "https://www.ftc.gov/news-events/news/press-releases/2025/01/ftc-surveillance-pricing-study-indicates-wide-range-personal-data-used-set-individualized-consumer",
     "coverage": {
       "O-10": "Промежуточные выводы о данных для персонализированных цен."
+    }
+  },
+  {
+    "id": "UN-SECURITY-COUNCIL-RESOLUTION-PROCESS",
+    "title": "ООН. The journey of a Security Council resolution",
+    "kind": "официальное разъяснение",
+    "url": "https://www.un.org/en/delegate/explainer-journey-un-security-council-resolution",
+    "coverage": {
+      "O-11": "Порог голосов и действие вето постоянного члена."
+    }
+  },
+  {
+    "id": "ZACC-NKANDLA-2016",
+    "title": "Конституционный суд ЮАР. EFF v Speaker [2016] ZACC 11",
+    "kind": "судебное решение",
+    "url": "https://www.saflii.org/za/cases/ZACC/2016/11.pdf",
+    "coverage": {
+      "O-11": "Обязательность мер Public Protector и необходимость их надлежащего судебного оспаривания."
+    }
+  },
+  {
+    "id": "IRISH-CITIZENS-ASSEMBLY-2016-2018",
+    "title": "Ирландская гражданская ассамблея 2016–2018",
+    "kind": "официальный источник",
+    "url": "https://citizensassembly.ie/previous-assemblies/2016-2018-citizens-assembly/",
+    "coverage": {
+      "O-11": "Темы, консультативный мандат и передача рекомендаций парламенту."
+    }
+  },
+  {
+    "id": "SCOTUS-NFIB-OSHA-2022",
+    "title": "Верховный суд США. NFIB v. OSHA",
+    "kind": "судебное решение",
+    "url": "https://www.supremecourt.gov/opinions/21pdf/21a244_hgci.pdf",
+    "coverage": {
+      "O-11": "Приостановление федерального стандарта и спор об объёме делегированных OSHA полномочий."
     }
   }
 ]
