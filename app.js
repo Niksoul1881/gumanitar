@@ -185,7 +185,7 @@ let read={};
 try {read=JSON.parse(localStorage.getItem('eg-read')||'{}')||{};} catch {}
 const el=(tag,text)=>Object.assign(document.createElement(tag),{textContent:text});
 const byId=new Map(d.records.map(r=>[r.id,r]));
-const sourceIds=new Set(d.sourceIds);
+const sourceIds=new Set([...d.records.flatMap(record=>record.sources||[]),...d.standaloneSourceIds]);
 let sourceMap;
 function sourcesById(){return sourceMap||=new Map(window.ENCYCLOPEDIA_DATA.sources.map(s=>[s.id,s]));}
 const editorialLabels={draft:'Черновик',checked:'Проверен',compared:'Сверен с текстом',planned:'В плане'};
