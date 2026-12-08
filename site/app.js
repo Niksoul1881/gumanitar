@@ -2712,5 +2712,10 @@ function prepareHome(){
  if(typeof requestAnimationFrame==='function')requestAnimationFrame(()=>requestAnimationFrame(render));
  else render();
 }
-const boot=()=>{chapter(true);if(currentMode==='catalogue')prepareHome();};
+const boot=()=>{
+ const run=()=>{chapter(true);if(currentMode==='catalogue')prepareHome();};
+ if(directChapter()&&!location.hash&&$('chapter').dataset.staticReader!==undefined&&typeof requestAnimationFrame==='function'){
+  requestAnimationFrame(()=>requestAnimationFrame(run));
+ }else run();
+};
 if(window.indexedDB)initializePersonalState().then(boot,boot);else boot();

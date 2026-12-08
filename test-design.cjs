@@ -309,6 +309,18 @@ async function main(){
    await send('Input.dispatchKeyEvent',{type:'keyDown',...data});
    await send('Input.dispatchKeyEvent',{type:'keyUp',...data});
   };
+  await evaluate("document.querySelectorAll('#reading > p')[4].scrollIntoView({block:'center',behavior:'instant'})");
+  const point=await evaluate("Array.from(document.querySelector('#reading').children).findIndex(e=>{const r=e.getBoundingClientRect();return r.height>0&&r.bottom>=innerHeight*.42&&r.top<innerHeight})");
+  assert(point>0);
+  const position="document.querySelector('#reading').children["+point+"].getBoundingClientRect().top";
+  const before=await evaluate(position);
+  await evaluate("document.querySelector('#lesson-focus').click()");
+  assert(await evaluate("document.querySelector('#lesson-focus').getAttribute('aria-pressed')==='true'"));
+  assert(Math.abs((await evaluate(position))-before)<4);
+  assert(await evaluate("(()=>{const a=document.querySelector('#reading').getBoundingClientRect(),b=document.querySelector('.reader-layout').getBoundingClientRect();return Math.abs(a.left+a.width/2-b.left-b.width/2)<2})()"));
+  await evaluate("document.querySelector('#lesson-focus').click()");
+  assert(Math.abs((await evaluate(position))-before)<4);
+  console.log('Focus: centered column and anchor preserved in both directions');
   await evaluate('window.scrollTo(0,0);document.querySelector("#chapter-title").focus({preventScroll:true})');
   const headingIndex='[...document.querySelectorAll("#reading h2")].indexOf(document.activeElement)';
   await press('j','KeyJ',74);
