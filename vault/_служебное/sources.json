@@ -5248,5 +5248,23 @@
     "coverage": {
       "S-22": "Различие фактической власти и нормативно оправданного авторитета."
     }
+  },
+  {
+    "id": "OPENSTAX-ANTHRO-CULTURE",
+    "title": "OpenStax. The Winkiness of Culture",
+    "kind": "учебный или исследовательский источник",
+    "url": "https://openstax.org/books/introduction-anthropology/pages/3-2-the-winkiness-of-culture",
+    "coverage": {
+      "A-01": "Культура как усвоенные и разделяемые значения, пример жеста."
+    }
+  },
+  {
+    "id": "AAA-ANTHRO-ETHICS",
+    "title": "American Anthropological Association. Anthropological Ethics",
+    "kind": "учебный или исследовательский источник",
+    "url": "https://americananthro.org/about/anthropological-ethics/",
+    "coverage": {
+      "A-01": "Согласие, открытое объяснение работы и предотвращение вреда."
+    }
   }
 ]
