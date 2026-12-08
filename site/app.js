@@ -1442,16 +1442,42 @@ for(const [id,title] of [['','Все эпохи'],...Object.entries(eraNames)]){
  const o=el('option',title);o.value=id;timelineSelect.append(o);
 }
 timelineSelect.onchange=()=>renderTimeline();
+
+let timelineReturnHash='#timeline';
+const timelineHeadings=new Map();
+function timelineKey(event){return event.chapter+'-'+String(event.year).replace(/^-/,'m');}
+function mapFramesFor(event){
+ if(event.chapter==='H-29')return [1914,1924];
+ if(event.chapter==='H-32')return [1950];
+ if(event.chapter==='H-34'&&event.year===1955)return [1950];
+ if(event.chapter==='H-36')return [1993];
+ return [];
+}
+function focusTimelineEvent(event){
+ const heading=timelineHeadings.get(timelineKey(event));
+ heading?.focus({preventScroll:true});heading?.scrollIntoView({block:'start'});
+}
 function renderTimeline(){
  const events=d.timeline.filter(e=>!timelineSelect.value||e.era===timelineSelect.value);
- const list=$('timeline-events');list.replaceChildren();
+ const list=$('timeline-events'), ribbon=$('timeline-ribbon');
+ list.replaceChildren();ribbon.replaceChildren();timelineHeadings.clear();
  $('timeline-count').textContent='Событий: '+events.length;
  for(const e of events){
   const item=el('li',''), meta=el('span',e.date), body=el('div',''), nav=el('div','');
+  const id='timeline-event-'+timelineKey(e), heading=el('h2',e.event);
+  heading.tabIndex=-1;item.id=id;timelineHeadings.set(timelineKey(e),heading);
+  const jump=el('button',e.date);jump.type='button';jump.setAttribute('aria-label',e.date+' · '+e.event);
+  jump.onclick=()=>focusTimelineEvent(e);ribbon.append(jump);
   meta.className='timeline-date';nav.className='timeline-links';
   const ref=el('a','Источник');ref.href='#source-'+e.source;
-  nav.append(topicLink(e.chapter,'Читать '+e.chapter),ref);
-  body.append(el('small',eraNames[e.era]),el('h2',e.event),nav);
+  const chapter=topicLink(e.chapter,'Читать '+e.chapter);
+  chapter.onclick=()=>{timelineReturnHash='#'+id;};
+  nav.append(chapter,ref);
+  for(const year of mapFramesFor(e)){
+   const map=el('a','Карта для контекста · 1 января '+year);
+   map.className='timeline-map-link';map.href='#historical-'+year;nav.append(map);
+  }
+  body.append(el('small',eraNames[e.era]),heading,nav);
   item.append(meta,body);list.append(item);
  }
 }
@@ -1628,6 +1654,12 @@ function renderHistorical(){
  const a=el('a','Ссылка на этот срез');a.href='#historical-'+frame.year;
  const lesson=topicLink(frame.id,'Связанная глава '+frame.id+' →');lesson.onclick=()=>{atlasReturnHash=a.hash||'#historical-'+frame.year;};
  $('historical-links').replaceChildren(lesson,a);
+ const matching=d.timeline.find(event=>mapFramesFor(event).includes(frame.year));
+ if(matching){
+  const onTimeline=el('a','Событие для контекста · '+matching.date);onTimeline.href='#timeline-event-'+timelineKey(matching);
+  $('historical-links').append(onTimeline);
+ }
+
 }
 historicalDetails.ontoggle=()=>{if(historicalDetails.open)renderHistorical();};
 historicalInput.addEventListener('input',renderHistorical);
@@ -1685,7 +1717,13 @@ function chapter(initial=false){
  const termMatch=location.hash.match(/^#term-(T-\d+)$/);
  if(termMatch&&termsById.has(termMatch[1])){mode('glossary');renderGlossary(termMatch[1]);return;}
  if(location.hash==='#glossary'){mode('glossary');renderGlossary();$('glossary-title').focus();return;}
- if(location.hash==='#timeline'){mode('timeline');renderTimeline();$('timeline-title').focus();return;}
+ const timelineEvent=location.hash.startsWith('#timeline-event-')&&d.timeline.find(event=>'#timeline-event-'+timelineKey(event)===location.hash);
+ if(location.hash==='#timeline'||timelineEvent){
+  if(timelineEvent&&timelineSelect.value&&timelineSelect.value!==timelineEvent.era)timelineSelect.value='';
+  timelineReturnHash=location.hash;mode('timeline');renderTimeline();
+  if(timelineEvent)focusTimelineEvent(timelineEvent);else $('timeline-title').focus();
+  return;
+ }
  const atlasMatch=location.hash.match(/^#atlas(?:-([a-z-]+))?$/);
  if(atlasMatch){mode('atlas');const heading=renderAtlas(atlasMatch[1]);const target=atlasMatch[1]?heading:$('atlas-title');target.focus({preventScroll:true});target.scrollIntoView();return;}
  if(location.hash==='#progress'){mode('progress');renderProgress();$('progress-title').focus();return;}
@@ -2243,7 +2281,7 @@ $('back').onclick=()=>{
  if(returnMode==='debates'){location.hash='#debate-'+currentDebate;chapter();return;}
  if(returnMode==='library'){location.hash=currentBook?'#book-'+currentBook:'#library';chapter();return;}
  if(returnMode==='glossary'){location.hash='#glossary';chapter();return;}
- if(returnMode==='timeline'){location.hash='#timeline';chapter();return;}
+ if(returnMode==='timeline'){location.hash=timelineReturnHash;chapter();return;}
  if(returnMode==='atlas'){
   location.hash=atlasReturnHash;
   chapter();return;

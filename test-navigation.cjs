@@ -574,3 +574,12 @@ get('jump-search').onclick();
 assert.equal(links(get('command-results'))[0],'#H-01');
 get('command-close').onclick();
 console.log('Catalogue search: Russian inflections, transposed letters, area filter and exact ranking');
+
+get('timeline-era').value='';
+location.hash='#timeline-event-H-36-1991';handlers.hashchange();
+assert.equal(get('timeline').hidden,false);
+assert.equal(get('timeline-ribbon').children.length,21);
+assert(links(get('timeline-events')).includes('#historical-1993'));
+location.hash='#historical-1993';handlers.hashchange();
+assert(links(get('historical-links')).includes('#timeline-event-H-36-1991'));
+console.log('Timeline: date ribbon, exact event links and two-way historical map navigation');
