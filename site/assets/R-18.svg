@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 297" role="img" aria-labelledby="t"><title id="t">От события до публикации</title><rect width="760" height="297" rx="18" fill="#faf2e1"/>
+<g fill="#283b35" font-family="system-ui"><text x="34" y="46" font-size="24" font-weight="700">Где новость меняет форму</text>
+<path d="M75 162H680" stroke="#698a76" stroke-width="4"/>
+<circle cx="76" cy="162" r="10" fill="#28665b"/><text x="76" y="128" text-anchor="middle" font-size="16" font-weight="700">Событие</text><circle cx="227" cy="162" r="10" fill="#28665b"/><text x="227" y="128" text-anchor="middle" font-size="16" font-weight="700">Отбор темы</text><circle cx="378" cy="162" r="10" fill="#28665b"/><text x="378" y="128" text-anchor="middle" font-size="16" font-weight="700">Проверка</text><circle cx="529" cy="162" r="10" fill="#28665b"/><text x="529" y="128" text-anchor="middle" font-size="16" font-weight="700">Рамка</text><circle cx="680" cy="162" r="10" fill="#28665b"/><text x="680" y="128" text-anchor="middle" font-size="16" font-weight="700">Публикация</text>
+<text x="34" y="218" font-size="15">Проверка может изменить рамку. Распространение меняет заметность.</text><text x="34" y="250" font-size="13">Этапы условны и могут повторяться.</text>
+</g></svg>
