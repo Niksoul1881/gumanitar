@@ -2261,5 +2261,14 @@
     "coverage": {
       "R-09": "Разбор этоса, логоса и патоса в структуре трактата."
     }
+  },
+  {
+    "id": "DIGITAL-GOV-WRITE-FOR-READER",
+    "title": "Digital.gov. Write for the reader",
+    "url": "https://digital.gov/guides/plain-language/principles/write-for-reader",
+    "kind": "учебный источник",
+    "coverage": {
+      "R-10": "Выявление потребностей читателей и адаптация текста к разным аудиториям."
+    }
   }
 ]
