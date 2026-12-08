@@ -4313,5 +4313,32 @@
     "coverage": {
       "H-23": "Отмена монархии в сентябре 1792 года."
     }
+  },
+  {
+    "id": "ALLEN-WAGES-ENERGY",
+    "title": "Robert Allen. Why the industrial revolution was British",
+    "kind": "исследовательский источник",
+    "url": "https://onlinelibrary.wiley.com/doi/10.1111/j.1468-0289.2010.00532.x",
+    "coverage": {
+      "H-24": "Гипотеза об относительных ценах труда и энергии, торговле и изобретениях."
+    }
+  },
+  {
+    "id": "MOKYR-USEFUL-KNOWLEDGE",
+    "title": "Joel Mokyr. The Intellectual Origins of Modern Economic Growth",
+    "kind": "исследовательский источник",
+    "url": "https://www.cambridge.org/core/journals/journal-of-economic-history/article/abs/intellectual-origins-of-modern-economic-growth/138F07525A5105E29E7113705D393C51",
+    "coverage": {
+      "H-24": "Полезное знание и объяснение устойчивого роста."
+    }
+  },
+  {
+    "id": "ORA-POLLARD-COAL",
+    "title": "Oxford Research Archive. Coal output in Great Britain, table 1",
+    "kind": "исследовательский источник",
+    "url": "https://ora.ox.ac.uk/objects/uuid%3Af542b099-398f-45df-b564-57f627615b2c/files/rt148fh48b#page=4",
+    "coverage": {
+      "H-24": "Выбранные региональные данные о добыче из таблицы на основе оценок Полларда."
+    }
   }
 ]
