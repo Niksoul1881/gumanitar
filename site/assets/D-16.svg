@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 370" role="img" aria-labelledby="t d"><title id="t">Схема опорных транспортных узлов России</title><desc id="d">На западе Москва, затем Екатеринбург и Новосибирск, на востоке Иркутск и Владивосток. Северные ответвления показаны условно.</desc>
+<rect width="760" height="370" rx="18" fill="#e1edf0"/>
+<path d="M66 157L116 121 175 135 214 102 284 106 329 82 386 108 448 87 508 121 565 103 642 111 712 149 701 190 673 202 648 250 626 238 610 217 570 222 528 242 466 219 414 232 348 213 300 227 252 211 205 224 155 206 103 230 75 211Z" fill="#eadfc4" stroke="#847861" stroke-width="2"/>
+<path d="M109 187L224 183 336 190 463 206 548 211 651 232" fill="none" stroke="#ab5537" stroke-width="6" stroke-linejoin="round"/>
+<path d="M224 183L248 132M336 190L381 132M548 211L558 143" stroke="#2f7187" stroke-width="4" stroke-dasharray="7 6"/>
+<g fill="#203932" font-family="system-ui"><text x="34" y="46" font-size="24" font-weight="700">Связность России: запад — восток</text><text x="293" y="89" font-size="14">Северные ответвления условны</text>
+<text x="75" y="170" font-size="16">Москва</text><text x="172" y="211" font-size="15">Екатеринбург</text><text x="286" y="174" font-size="15">Новосибирск</text><text x="435" y="189" font-size="15">Иркутск</text><text x="595" y="267" font-size="15">Владивосток</text>
+<text x="34" y="322" font-size="15">Рыжая — магистральный пояс · синий пунктир — связи с северными районами</text><text x="34" y="346" font-size="13">Условная геометрия, не карта границ или расписаний</text>
+<circle cx="109" cy="187" r="6"/><circle cx="224" cy="183" r="6"/><circle cx="336" cy="190" r="6"/><circle cx="463" cy="206" r="6"/><circle cx="651" cy="232" r="6"/></g></svg>

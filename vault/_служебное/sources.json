@@ -2072,5 +2072,32 @@
     "coverage": {
       "D-15": "Число уникальных судов в 2013 и 2023 годах."
     }
+  },
+  {
+    "id": "RU-SETTLEMENT-TRANSFORMATION",
+    "title": "Transformation of Russia’s Sociogeographical Space",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10108806/",
+    "kind": "исследование",
+    "coverage": {
+      "D-16": "Полоса расселения, сибирские и северные узлы."
+    }
+  },
+  {
+    "id": "WB-RU-CONNECTIVITY",
+    "title": "World Bank. Russia Connectivity Study",
+    "url": "https://documents1.worldbank.org/curated/en/339481528903196232/pdf/RU-Connectivity-Study-June-12-2017.pdf",
+    "kind": "исследование",
+    "coverage": {
+      "D-16": "Транспортная связность и экономическое расстояние."
+    }
+  },
+  {
+    "id": "RU-SPATIALLY-UNEVEN-DEVELOPMENT",
+    "title": "Spatially Uneven Development in Russia",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9244343/",
+    "kind": "исследование",
+    "coverage": {
+      "D-16": "Роль транспортной доступности, положения и природной зональности."
+    }
   }
 ]
