@@ -60,6 +60,7 @@ function main(){
   return;
  }
  if(tip('main')!==head)throw Error('origin/main advanced during publication. Run again.');
+ require('./test-reader-budget.cjs').checkReaderBudget();
  const message='Publish encyclopedia site\n\nSource-Main: '+head+'\n';
  const release=git(['commit-tree',to,'-p',pagesTip,'-F','-'],{input:message});
  if(objectTree(release)!==to)throw Error('Generated publication tree does not match main:site.');
