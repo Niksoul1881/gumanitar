@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 395" role="img" aria-labelledby="t d">
+<title id="t">Результаты учебной модели ожидания</title><desc id="d">При равномерном поступлении ожидание всех шести заказов нулевое. При пачке первые четыре ждут 0, 8, 16 и 24 минуты, а пятый и шестой не ждут.</desc>
+<rect width="760" height="395" rx="22" fill="#f3eddf"/>
+<g font-family="Georgia,serif" fill="#222922"><text x="34" y="46" font-size="25">Одинаковое число заказов, разная очередь</text><text x="34" y="76" font-size="15">Ожидание до начала обслуживания, минуты</text>
+<path d="M75 283H705" stroke="#a9b5a7"/><text x="63" y="288" font-size="14" text-anchor="end">0</text>
+<path d="M75 227H705" stroke="#a9b5a7"/><text x="63" y="232" font-size="14" text-anchor="end">8</text>
+<path d="M75 171H705" stroke="#a9b5a7"/><text x="63" y="176" font-size="14" text-anchor="end">16</text>
+<path d="M75 115H705" stroke="#a9b5a7"/><text x="63" y="120" font-size="14" text-anchor="end">24</text>
+<circle cx="113" cy="283" r="5" fill="#3c6853"/><text x="113" y="309" font-size="14" text-anchor="middle">1</text>
+<rect x="211" y="227" width="28" height="56" fill="#9d593c"/><text x="225" y="219" font-size="14" text-anchor="middle">8</text>
+<circle cx="225" cy="283" r="5" fill="#3c6853"/><text x="225" y="309" font-size="14" text-anchor="middle">2</text>
+<rect x="323" y="171" width="28" height="112" fill="#9d593c"/><text x="337" y="163" font-size="14" text-anchor="middle">16</text>
+<circle cx="337" cy="283" r="5" fill="#3c6853"/><text x="337" y="309" font-size="14" text-anchor="middle">3</text>
+<rect x="435" y="115" width="28" height="168" fill="#9d593c"/><text x="449" y="107" font-size="14" text-anchor="middle">24</text>
+<circle cx="449" cy="283" r="5" fill="#3c6853"/><text x="449" y="309" font-size="14" text-anchor="middle">4</text>
+<circle cx="561" cy="283" r="5" fill="#3c6853"/><text x="561" y="309" font-size="14" text-anchor="middle">5</text>
+<circle cx="673" cy="283" r="5" fill="#3c6853"/><text x="673" y="309" font-size="14" text-anchor="middle">6</text>
+<text x="705" y="337" text-anchor="end" font-size="15">Номер заказа</text><circle cx="41" cy="362" r="5" fill="#3c6853"/><text x="54" y="368" font-size="15">Ровный поток: 0 у всех</text><rect x="287" y="357" width="12" height="12" fill="#9d593c"/><text x="310" y="368" font-size="15">Пачка заказов: столбцы выше нуля</text></g></svg>
