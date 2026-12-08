@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 297" role="img" aria-labelledby="t"><title id="t">Пять шагов проверки сообщения</title><rect width="760" height="297" rx="18" fill="#faf2e1"/>
+<g fill="#283b35" font-family="system-ui"><text x="34" y="46" font-size="24" font-weight="700">Как проверить сообщение</text>
+<path d="M75 162H680" stroke="#698a76" stroke-width="4"/>
+<circle cx="76" cy="162" r="10" fill="#28665b"/><text x="76" y="128" text-anchor="middle" font-size="15" font-weight="700">Тезис</text><circle cx="227" cy="162" r="10" fill="#28665b"/><text x="227" y="128" text-anchor="middle" font-size="15" font-weight="700">Источник</text><circle cx="378" cy="162" r="10" fill="#28665b"/><text x="378" y="128" text-anchor="middle" font-size="15" font-weight="700">Другое освещение</text><circle cx="529" cy="162" r="10" fill="#28665b"/><text x="529" y="128" text-anchor="middle" font-size="15" font-weight="700">Оригинал</text><circle cx="680" cy="162" r="10" fill="#28665b"/><text x="680" y="128" text-anchor="middle" font-size="15" font-weight="700">Вердикт</text>
+<text x="34" y="218" font-size="15">Проверь не только само число, но и подпись, дату и знаменатель.</text><text x="34" y="250" font-size="13">Если данных недостаточно, зафиксируй, чего именно не хватает.</text>
+</g></svg>
