@@ -3447,5 +3447,32 @@
     "coverage": {
       "M-07": "Отбор наиболее сходных и наиболее различных случаев и его связь с исследовательской задачей."
     }
+  },
+  {
+    "id": "OHA-BEST-PRACTICES",
+    "title": "Oral History Association. Oral History Best Practices",
+    "kind": "методическое руководство или исследование",
+    "url": "https://oralhistory.org/best-practices/",
+    "coverage": {
+      "M-08": "Прозрачные условия, согласие, доступ и интервьюирование рассказчика."
+    }
+  },
+  {
+    "id": "NARA-DOCUMENT-ANALYSIS",
+    "title": "National Archives. Document Analysis",
+    "kind": "методическое руководство или исследование",
+    "url": "https://www.archives.gov/education/lessons/worksheets",
+    "coverage": {
+      "M-08": "Вопросы к происхождению, содержанию и назначению документа."
+    }
+  },
+  {
+    "id": "CROWE-CASE-APPROACH",
+    "title": "Crowe et al. The case study approach",
+    "kind": "методическое руководство или исследование",
+    "url": "https://doi.org/10.1186/1471-2288-11-100",
+    "coverage": {
+      "M-08": "Границы кейса, сочетание источников и интерпретация в контексте."
+    }
   }
 ]

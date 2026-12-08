@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 329" role="img" aria-labelledby="t d">
+<title id="t">Свидетельства внутри границ кейса</title><desc id="d">Интервью показывает опыт, архив показывает закреплённое правило, журнал действий показывает исполнение. Их сопоставляют по событию и времени.</desc>
+<rect width="760" height="329" rx="22" fill="#f3eddf"/>
+<g font-family="Georgia,serif" fill="#222922"><text x="34" y="46" font-size="26">Свидетельства внутри границ кейса</text>
+<rect x="34" y="91" width="220" height="73" rx="9" fill="#d2ded3"/><text x="49" y="122" font-size="19">Интервью</text><text x="49" y="146" font-size="15">Опыт участника</text><rect x="270" y="91" width="220" height="73" rx="9" fill="#eed8bf"/><text x="285" y="122" font-size="19">Архив</text><text x="285" y="146" font-size="15">Правило и контекст</text><rect x="506" y="91" width="220" height="73" rx="9" fill="#d2ded3"/><text x="521" y="122" font-size="19">Журнал действий</text><text x="521" y="146" font-size="15">След исполнения</text>
+<path d="M144 164V195H616V164 M380 164V225m-5-7 5 7 5-7" fill="none" stroke="#66786a" stroke-width="2"/>
+<rect x="203" y="228" width="354" height="55" rx="9" fill="#783524"/>
+<text x="380" y="262" text-anchor="middle" fill="#fff" font-size="17">Сверить событие, время и объяснение</text>
+<text x="34" y="309" font-size="14">Расхождение — повод уточнить вопрос, а не выбросить источник.</text></g></svg>
