@@ -17,6 +17,26 @@ let read={};
 try {read=JSON.parse(localStorage.getItem('eg-read')||'{}')||{};} catch {}
 const el=(tag,text)=>Object.assign(document.createElement(tag),{textContent:text});
 const byId=new Map(d.records.map(r=>[r.id,r]));
+window.ENCYCLOPEDIA_DATA||={};
+const payloadRequests=new Map();
+function loadPayload(kind){
+ if(payloadRequests.has(kind))return payloadRequests.get(kind);
+ const promise=new Promise((resolve,reject)=>{
+  const script=el('script','');script.src=d.payloads[kind];
+  script.onload=()=>{script.remove();if(Array.isArray(window.ENCYCLOPEDIA_DATA[kind]))resolve();else reject();};
+  script.onerror=()=>{script.remove();reject();};
+  document.head.append(script);
+ }).finally(()=>payloadRequests.delete(kind));
+ payloadRequests.set(kind,promise);return promise;
+}
+function awaitPayload(kind, host, resume, stillHere){
+ host.replaceChildren(el('p','Загружаю данные…'));
+ loadPayload(kind).then(()=>{if(stillHere())resume();},()=>{
+  if(!stillHere())return;
+  const retry=el('button','Попробовать ещё раз');retry.onclick=resume;
+  host.replaceChildren(el('p','Данные не загрузились. Если ты офлайн, сначала открой раздел при подключении к сети.'),retry);
+ });
+}
 let currentMode='catalogue', returnMode='catalogue', lastArea='';
 const accent={H:'#C7822B',F:'#4B4FD1',E:'#16A06B',P:'#A8324A',G:'#1F5FBF',S:'#E4572E',A:'#8A5A3C',D:'#6C8E2E',R:'#8E44C9',L:'#D14A8B',M:'#5F6B7A',K:'#00A5B5',X:'#B8923A',O:'#665943'};
 const themeOptions=['system','light','dark'];
@@ -643,8 +663,8 @@ function chapter(){
   mode('graph');renderGraph(id);$('graph-title').focus({preventScroll:true});$('graph').scrollIntoView();return;
  }
  if(location.hash.startsWith('#source-')){
-  const row=$(location.hash.slice(1));
-  if(d.sources.some(s=>'#source-'+s.id===location.hash)&&row){mode('sources');row.focus({preventScroll:true});row.scrollIntoView();}
+  const id=location.hash.slice('#source-'.length);
+  if(d.sources.some(s=>s.id===id)){mode('sources');renderSources(id);}
   return;
  }
  const code=location.hash.match(/^#area-([A-Z])$/)?.[1];
@@ -782,16 +802,27 @@ function updateRoute(){
  }
 }
 updateRoute();
-for(const source of d.sources){
- const row=el('article','');row.id='source-'+source.id;row.tabIndex=-1;
- const link=el('a',source.title);
- link.href=source.url;
- const heading=el('h3','');heading.append(link);
- row.append(el('small',source.kind),heading);
- for(const [chapter,note] of Object.entries(source.coverage)){
-  const use=el('p','');use.append(topicLink(chapter),document.createTextNode(' — '+note));row.append(use);
+const sourceNodes=new Map();
+function renderSources(selected){
+ const host=$('source-list'), sources=window.ENCYCLOPEDIA_DATA.sources;
+ if(!sources){
+  awaitPayload('sources',host,()=>renderSources(selected),()=>currentMode==='sources'&&(!selected||location.hash==='#source-'+selected));
+  return;
  }
- $('source-list').append(row);
+ if(!sourceNodes.size){
+  host.replaceChildren();
+  for(const source of sources){
+   const row=el('article','');row.id='source-'+source.id;row.tabIndex=-1;
+   const link=el('a',source.title);link.href=source.url;
+   const heading=el('h3','');heading.append(link);
+   row.append(el('small',source.kind),heading);
+   for(const [chapter,note] of Object.entries(source.coverage)){
+    const use=el('p','');use.append(topicLink(chapter),document.createTextNode(' — '+note));row.append(use);
+   }
+   host.append(row);sourceNodes.set(source.id,row);
+  }
+ }
+ if(selected){const row=sourceNodes.get(selected);row?.focus({preventScroll:true});row?.scrollIntoView();}
 }
 const DAY=86400000;
 const reviewKey='eg-review-v1';
@@ -799,15 +830,31 @@ let reviews={};
 try {const saved=JSON.parse(localStorage.getItem(reviewKey)||'{}'); if(saved && typeof saved==='object' && !Array.isArray(saved))reviews=saved;} catch {}
 const keyFor=card=>JSON.stringify([card.chapter,card.question]);
 const reviewSelect=$('review-chapter');
-const cardChapters=new Set(d.cards.map(card=>card.chapter));
+const cardChapters=new Set(d.reviewChapters);
+$('review-export').onclick=e=>{
+ const cards=window.ENCYCLOPEDIA_DATA.review;
+ if(!cards)return;
+ e.preventDefault();
+ const cell=text=>/[\t\n\r"]/.test(text)?'"'+text.replaceAll('"','""')+'"':text;
+ const output=[...cards].sort((a,b)=>a.chapter.localeCompare(b.chapter)||a.question.localeCompare(b.question))
+  .map(c=>[c.question,c.answer,c.chapter].map(cell).join('\t')).join('\n')+'\n';
+ const url=URL.createObjectURL(new Blob([output],{type:'text/tab-separated-values;charset=utf-8'}));
+ const link=el('a','');link.href=url;link.download='review.tsv';link.click();setTimeout(()=>URL.revokeObjectURL(url),1000);
+};
 for(const [id,title] of [['','Все главы'],...d.records.filter(r=>cardChapters.has(r.id)).map(r=>[r.id,r.id+' · '+r.title])]){
  const o=el('option',title);o.value=id;reviewSelect.append(o);
 }
 reviewSelect.onchange=()=>renderPractice();
 let showAnswer=null, marks=[], activeAnswer=null;
 function renderPractice(advance=false){
+ const cards=window.ENCYCLOPEDIA_DATA.review;
+ if(!cards){
+  $('review-count').textContent='';showAnswer=null;marks=[];activeAnswer=null;
+  awaitPayload('review',$('cards'),()=>renderPractice(advance),()=>currentMode==='practice');
+  return;
+ }
  const now=Date.now(), chapter=reviewSelect.value;
- const scope=d.cards.filter(c=>!chapter||c.chapter===chapter);
+ const scope=cards.filter(c=>!chapter||c.chapter===chapter);
  const due=scope.filter(c=>!(reviews[keyFor(c)]?.due>now));
  // Overdue reviews take priority over new material.
  due.sort((a,b)=>(reviews[keyFor(a)]?.due??Infinity)-(reviews[keyFor(b)]?.due??Infinity));
@@ -854,8 +901,13 @@ window.addEventListener('keydown',e=>{
 });
 
 function renderProgress(){
+ const cards=window.ENCYCLOPEDIA_DATA.review;
+ if(!cards){
+  awaitPayload('review',$('progress-summary'),renderProgress,()=>currentMode==='progress');
+  return;
+ }
  const rated=new Set(), applied=new Set(), successes=new Map(), needed=new Map();
- for(const c of d.cards){
+ for(const c of cards){
   const key=keyFor(c), review=reviews[key];
   needed.set(c.chapter,(needed.get(c.chapter)||0)+1);
   if(review)rated.add(c.chapter);
@@ -886,8 +938,7 @@ function renderProgress(){
   item.append(topicLink(r.id,r.id+' · '+r.title),el('p',excerpt.length>260?excerpt.slice(0,260)+'…':excerpt));journal.append(item);
  }
 }
-renderPractice();
-document.querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>{history.replaceState(null,'',location.pathname);mode(b.dataset.mode);if(b.dataset.mode==='catalogue'){$('hero-heading').focus({preventScroll:true});$('home-hero').scrollIntoView();}if(b.dataset.mode==='route'){lastWeek=0;updateRoute();$('route-title').focus();}if(b.dataset.mode==='practice'){renderPractice();$('practice-title').focus();}if(b.dataset.mode==='graph'){renderGraph();$('graph-title').focus();}if(b.dataset.mode==='progress'){renderProgress();$('progress-title').focus();}if(b.dataset.mode==='atlas'){renderAtlas();$('atlas-title').focus();}if(b.dataset.mode==='timeline'){renderTimeline();$('timeline-title').focus();}if(b.dataset.mode==='glossary'){renderGlossary();$('glossary-title').focus();}});
+document.querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>{history.replaceState(null,'',location.pathname);mode(b.dataset.mode);if(b.dataset.mode==='catalogue'){$('hero-heading').focus({preventScroll:true});$('home-hero').scrollIntoView();}if(b.dataset.mode==='route'){lastWeek=0;updateRoute();$('route-title').focus();}if(b.dataset.mode==='practice'){renderPractice();$('practice-title').focus();}if(b.dataset.mode==='sources')renderSources();if(b.dataset.mode==='graph'){renderGraph();$('graph-title').focus();}if(b.dataset.mode==='progress'){renderProgress();$('progress-title').focus();}if(b.dataset.mode==='atlas'){renderAtlas();$('atlas-title').focus();}if(b.dataset.mode==='timeline'){renderTimeline();$('timeline-title').focus();}if(b.dataset.mode==='glossary'){renderGlossary();$('glossary-title').focus();}});
 $('back').onclick=()=>{
  if(returnMode==='area-detail'&&lastArea){location.hash='#area-'+lastArea;renderArea(lastArea);return;}
  if(returnMode==='glossary'){location.hash='#glossary';chapter();return;}

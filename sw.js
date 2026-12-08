@@ -5,12 +5,16 @@ const PREFIX='eg-offline-';
 const CACHE=PREFIX+self.EG_OFFLINE_REV;
 const scope=new URL(self.registration.scope);
 const url=path=>new URL(path,scope).href;
-const shell=['index.html','app.js','style.css','catalogue.js','review.tsv','manifest.webmanifest','icons/atlas.svg','assets/atlas-land.svg'];
+const shell=['index.html','app.js','style.css','catalogue.js','manifest.webmanifest','icons/atlas.svg','assets/atlas-land.svg'];
 const shellUrls=new Set(shell.map(url));
 const lessonCache='eg-lesson-chunks-v1';
 const isLesson=address=>{
  const u=new URL(address,scope);
  return u.origin===scope.origin && u.pathname.startsWith(scope.pathname+'lessons/') && /^[A-Z]-\d+\.[0-9a-f]{12}\.js$/.test(u.pathname.split('/').pop());
+};
+const isData=address=>{
+ const u=new URL(address,scope);
+ return u.origin===scope.origin && u.pathname.startsWith(scope.pathname+'data/') && /^(review|sources)\.[0-9a-f]{12}\.js$/.test(u.pathname.split('/').pop());
 };
 const isImage=address=>{
  const u=new URL(address,scope);
@@ -31,7 +35,7 @@ self.addEventListener('activate',event=>{
  })());
 });
 async function saveFile(address){
- const cache=await caches.open(isLesson(address)?lessonCache:CACHE);
+ const cache=await caches.open(isLesson(address)||isData(address)?lessonCache:CACHE);
  const existing=await cache.match(address);
  if(existing)return existing;
  const response=await fetch(address);
@@ -53,7 +57,7 @@ self.addEventListener('fetch',event=>{
   event.respondWith(caches.open(CACHE).then(async cache=>(await cache.match(url('index.html')))||fetch(request)));
  }else if(shellUrls.has(u.origin+u.pathname)){
   event.respondWith(caches.open(CACHE).then(async cache=>(await cache.match(u.origin+u.pathname))||fetch(request)));
- }else if(isImage(request.url)||isLesson(request.url)){
+ }else if(isImage(request.url)||isLesson(request.url)||isData(request.url)){
   event.respondWith(saveFile(request.url));
  }
 });
