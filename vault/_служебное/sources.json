@@ -5001,5 +5001,32 @@
     "coverage": {
       "S-08": "Контекст сравнения Маркса и Вебера."
     }
+  },
+  {
+    "id": "OI-ABSOLUTE-MOBILITY",
+    "title": "Chetty et al. The Fading American Dream",
+    "kind": "исследовательский источник",
+    "url": "https://opportunityinsights.org/paper/the-fading-american-dream/",
+    "coverage": {
+      "S-09": "Доля детей с реальным доходом выше родительского по поколениям."
+    }
+  },
+  {
+    "id": "OI-GEOGRAPHY-MOBILITY",
+    "title": "Chetty et al. Where is the Land of Opportunity?",
+    "kind": "исследовательский источник",
+    "url": "https://opportunityinsights.org/paper/land-of-opportunity/",
+    "coverage": {
+      "S-09": "Межпоколенческие переходы между национальными квинтилями в разных зонах США."
+    }
+  },
+  {
+    "id": "MIT-SCIENCE-MOBILITY",
+    "title": "Chetty et al. Science, full article",
+    "kind": "исследовательский источник",
+    "url": "https://economics.mit.edu/sites/default/files/inline-files/science.aal4617.pdf#page=1",
+    "coverage": {
+      "S-09": "Сопоставление доходов и ограничения реконструкции ранних поколений."
+    }
   }
 ]
