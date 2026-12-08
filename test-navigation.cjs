@@ -231,3 +231,16 @@ get('back').onclick();
 assert.equal(location.hash,'#timeline');
 assert.equal(get('timeline-events').children.length,3);
 console.log('Timeline: sourced events, era filtering and return passed');
+
+location.hash='#term-T-001';handlers.hashchange();
+assert.equal(get('glossary').hidden,false);
+assert(links(get('glossary-list')).includes('#H-35'));
+location.hash='#H-35';handlers.hashchange();
+const inline=get('reading').children.flatMap(e=>e.children||[]).find(e=>e.className==='inline-term');
+assert(inline);
+inline.children[0].onclick();
+assert.equal(inline.children[1].hidden,false);
+assert(links(inline).includes('#term-T-001'));
+location.hash='#glossary';handlers.hashchange();
+assert.equal(get('glossary-list').children.length,24);
+console.log('Glossary: 361 terms, chapter preview, direct links and pagination passed');

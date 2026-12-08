@@ -168,3 +168,16 @@ button,input,.primary{min-height:44px;border-radius:12px}kbd{font-size:.72rem;co
 .timeline-links{display:flex;flex-wrap:wrap;gap:.5rem 1rem}
 .timeline-links a{display:inline-flex;align-items:center;min-height:44px}
 @media(max-width:570px){#timeline-events li{grid-template-columns:minmax(0,1fr);gap:.45rem}}
+
+#glossary{max-width:920px;margin-inline:auto}
+.glossary-filters{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem;margin:1.2rem 0}
+.glossary-filters label{display:grid;min-width:0;font-weight:650}
+.glossary-filters input,.glossary-filters select{color:var(--ink);background:var(--surface);font:inherit;border:1px solid var(--line);border-radius:10px;min-height:44px;width:100%;margin-top:.25rem;padding:.45rem}
+#glossary-count,.glossary-card small{color:var(--muted)}
+.glossary-card{padding:1rem;margin:.75rem 0;border:1px solid var(--line);border-radius:16px;background:var(--surface);overflow-wrap:anywhere}
+.glossary-card a{display:inline-flex;align-items:center;min-height:44px;margin-right:1rem}
+.inline-term button{color:inherit;font:inherit;min-height:44px;border:0;text-decoration:underline dotted;text-underline-offset:.2em;padding:0 .12em}
+.inline-term button:hover{background:var(--wash);color:var(--ink)}
+.inline-term-card{display:block;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:.7rem;font: .95rem/1.5 system-ui;white-space:normal}
+.inline-term-card>*{display:block}.inline-term-card a{min-height:44px;padding:.5rem 0}
+@media(max-width:600px){.glossary-filters{grid-template-columns:minmax(0,1fr)}}

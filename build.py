@@ -68,7 +68,17 @@ assert timeline == sorted(timeline, key=lambda event: event["year"])
 for event in timeline:
     assert event["chapter"] in chapters
     assert event["chapter"] in source_by_id[event["source"]]["coverage"]
-data = {"timeline": timeline, "assessment": assessment, "areas": areas, "chapters": chapters, "records": list(records.values()), "weeks": weeks, "cards": cards, "sources": sources}
+glossary_text = (vault / "08_Словарь/Словарь.md").read_text(encoding="utf-8")
+terms = [{"id": id, "title": title, "en": en, "area": area, "definition": definition, "example": example, "chapters": []}
+         for id, title, en, area, definition, example in re.findall(
+             r"^## (T-\d+) · (.+)\n\n- EN: (.+)\n- Область: (.+)\n- Определение: (.+)\n- Пример: (.+)$", glossary_text, re.M)]
+term_ids = {t["id"]: t for t in terms}
+assert len(terms) == len(term_ids) == 361
+for id, content in chapters.items():
+    for key, title in set(re.findall(r"\[\[Словарь#(T-\d+) · ([^|\]]+)\|[^\]]+\]\]", content)):
+        assert term_ids[key]["title"] == title, (id, key, title)
+        term_ids[key]["chapters"].append(id)
+data = {"terms": terms, "timeline": timeline, "assessment": assessment, "areas": areas, "chapters": chapters, "records": list(records.values()), "weeks": weeks, "cards": cards, "sources": sources}
 (root/"site/catalogue.js").write_text("window.CATALOGUE = " + json.dumps(data, ensure_ascii=False) + ";\n", encoding="utf-8")
 print(f"{len(records)} topics, {len(areas)} areas, {len(weeks)} weeks, {len(chapters)} drafts")
 for issue in issues:
