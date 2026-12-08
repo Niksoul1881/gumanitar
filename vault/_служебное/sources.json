@@ -3400,5 +3400,23 @@
     "coverage": {
       "M-14": "Третья оценка того же квартального показателя: 2,4% в годовом выражении."
     }
+  },
+  {
+    "id": "HERNAN-ROBINS-WHATIF",
+    "title": "Hernán и Robins. Causal Inference: What If",
+    "kind": "учебник",
+    "url": "https://www.hsph.harvard.edu/miguel-hernan/wp-content/uploads/sites/1268/2024/04/hernanrobins_WhatIf_26apr24.pdf",
+    "coverage": {
+      "M-05": "Различие ассоциации и причинного эффекта, смешение и смещение отбора, главы 1, 7 и 8."
+    }
+  },
+  {
+    "id": "OPENSTAX-CORR-PSYCH",
+    "title": "OpenStax. Analyzing Findings",
+    "kind": "учебник",
+    "url": "https://openstax.org/books/psychology/pages/2-3-analyzing-findings",
+    "coverage": {
+      "M-05": "Корреляционное наблюдение и границы каузального вывода."
+    }
   }
 ]
