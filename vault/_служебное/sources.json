@@ -3927,6 +3927,7 @@
     "kind": "исторический, археологический или географический источник",
     "url": "https://www.unesco.org/en/silk-roads/about-silk-roads",
     "coverage": {
+      "O-06": "Несколько морских маршрутов вместо одной прямой линии.",
       "H-14": "Сухопутные и морские ветви, посредники и отсутствие единого маршрута."
     }
   },
@@ -5669,6 +5670,15 @@
     "url": "https://www.usgs.gov/programs/earthquake-hazards/earthquake-magnitude-energy-release-and-shaking-intensity",
     "coverage": {
       "O-05": "Различие магнитуды события и интенсивности сотрясений в конкретном месте."
+    }
+  },
+  {
+    "id": "LOC-INDIAN-OCEAN",
+    "title": "Library of Congress. Africa in the Indian Ocean World",
+    "kind": "справочник исследовательской библиотеки",
+    "url": "https://guides.loc.gov/africa-in-the-indian-ocean-world",
+    "coverage": {
+      "O-06": "Сезонные ветры, направления рейсов и порты побережья суахили."
     }
   }
 ]
