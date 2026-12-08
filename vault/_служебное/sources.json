@@ -3932,24 +3932,6 @@
     }
   },
   {
-    "id": "MET-CHINGGIS-LEGACY",
-    "title": "Metropolitan Museum. The Legacy of Genghis Khan",
-    "kind": "исторический, музейный или географический источник",
-    "url": "https://www.metmuseum.org/ja/essays/the-legacy-of-genghis-khan",
-    "coverage": {
-      "H-13": "Багдад, ильханы, улус Джучи, Чагатайские владения и Юань."
-    }
-  },
-  {
-    "id": "SMITHSONIAN-YUAN",
-    "title": "Smithsonian. Yuan Dynasty",
-    "kind": "исторический, музейный или географический источник",
-    "url": "https://asia-archive.si.edu/learn/for-educators/teaching-china-with-the-smithsonian/explore-by-dynasty/yuan-dynasty/",
-    "coverage": {
-      "H-13": "Различие между провозглашением Юань в 1271 году и падением Южной Сун в 1279-м."
-    }
-  },
-  {
     "id": "IRANICA-RELAY",
     "title": "Encyclopaedia Iranica. Čāpār",
     "kind": "исторический, музейный или географический источник",
@@ -5725,6 +5707,123 @@
     "url": "https://itl.nist.gov/div898/handbook/eda/section3/eda356.htm",
     "coverage": {
       "M-03": "Размах, межквартильный размах и чувствительность мер разброса к хвостам."
+    }
+  },
+  {
+    "id": "H13-SRC-01",
+    "title": "Датировка провозглашения Юань и падения Южной Сун",
+    "kind": "исторический, музейный или географический источник",
+    "url": "https://asia.si.edu/education/educator-resources/teaching-china-with-the-smithsonian/explore-by-dynasty/yuan-dynasty/",
+    "coverage": {
+      "H-13": "Датировка провозглашения Юань и падения Южной Сун."
+    }
+  },
+  {
+    "id": "H13-SRC-02",
+    "title": "Датировка провозглашения Юань и падения Южной Сун",
+    "kind": "исторический, музейный или географический источник",
+    "url": "https://asia.si.edu/glossary/yuan-dynasty/",
+    "coverage": {
+      "H-13": "Датировка провозглашения Юань и падения Южной Сун."
+    }
+  },
+  {
+    "id": "H13-SRC-03",
+    "title": "Династические центры и признание титулов",
+    "kind": "исторический, музейный или географический источник",
+    "url": "https://assets.cambridge.org/97805215/83015/sample/9780521583015ws.pdf",
+    "coverage": {
+      "H-13": "Династические центры и признание титулов."
+    }
+  },
+  {
+    "id": "H13-SRC-04",
+    "title": "Наблюдения путешественника и история Гийома Буше",
+    "kind": "исторический, музейный или географический источник",
+    "url": "https://depts.washington.edu/silkroad/texts/rubruck.html",
+    "coverage": {
+      "H-13": "Наблюдения путешественника и история Гийома Буше."
+    }
+  },
+  {
+    "id": "H13-SRC-06",
+    "title": "Соперничество наследников Мункэ",
+    "kind": "исторический, музейный или географический источник",
+    "url": "https://en.unesco.org/silkroad/sites/default/files/knowledge-bank-article/vol_IVa%20silk%20road_the%20mongols%20and%20their%20state%20in%20the%20twelfth%20to%20the%20thirteenth%20century.pdf",
+    "coverage": {
+      "H-13": "Соперничество наследников Мункэ."
+    }
+  },
+  {
+    "id": "H13-SRC-09",
+    "title": "Планировка Каракорума и перемещения двора",
+    "kind": "исторический, музейный или географический источник",
+    "url": "https://www.cambridge.org/core/journals/antiquity/article/mapping-karakorum-the-capital-of-the-mongol-empire/6E86EC9807E3354074D101D1AA15056F",
+    "coverage": {
+      "H-13": "Планировка Каракорума и перемещения двора."
+    }
+  },
+  {
+    "id": "H13-SRC-10",
+    "title": "Перепись и действия Аргун-ака",
+    "kind": "исторический, музейный или географический источник",
+    "url": "https://www.iranicaonline.org/articles/argun-aqa-a-mongol-administrator-in-iran-d-1275/",
+    "coverage": {
+      "H-13": "Перепись и действия Аргун-ака."
+    }
+  },
+  {
+    "id": "H13-SRC-12",
+    "title": "Иранские сборы и повторное взыскание",
+    "kind": "исторический, музейный или географический источник",
+    "url": "https://www.iranicaonline.org/articles/economy-5-part2-islamic/",
+    "coverage": {
+      "H-13": "Иранские сборы и повторное взыскание."
+    }
+  },
+  {
+    "id": "H13-SRC-13",
+    "title": "Налоги и станции связи в Иране",
+    "kind": "исторический, музейный или географический источник",
+    "url": "https://www.iranicaonline.org/articles/mongols-index/mongols-i-the-people/",
+    "coverage": {
+      "H-13": "Налоги и станции связи в Иране."
+    }
+  },
+  {
+    "id": "H13-SRC-14",
+    "title": "Ставки и единица обложения",
+    "kind": "исторический, музейный или географический источник",
+    "url": "https://www.iranicaonline.org/articles/qopcur-tax/",
+    "coverage": {
+      "H-13": "Ставки и единица обложения."
+    }
+  },
+  {
+    "id": "H13-SRC-15",
+    "title": "Заимствования художественных форм",
+    "kind": "исторический, музейный или географический источник",
+    "url": "https://www.metmuseum.org/essays/folios-from-the-great-mongol-shahnama-book-of-kings",
+    "coverage": {
+      "H-13": "Заимствования художественных форм."
+    }
+  },
+  {
+    "id": "H13-SRC-16",
+    "title": "Завоевание Багдада и двор ильханов",
+    "kind": "исторический, музейный или географический источник",
+    "url": "https://www.metmuseum.org/exhibitions/listings/2002/genghis-khan",
+    "coverage": {
+      "H-13": "Завоевание Багдада и двор ильханов."
+    }
+  },
+  {
+    "id": "H13-SRC-17",
+    "title": "Завоевание Багдада и двор ильханов",
+    "kind": "исторический, музейный или географический источник",
+    "url": "https://www.metmuseum.org/fr/essays/the-legacy-of-genghis-khan",
+    "coverage": {
+      "H-13": "Завоевание Багдада и двор ильханов."
     }
   }
 ]
