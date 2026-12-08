@@ -555,3 +555,16 @@ assert(choices.includes(example.answer));
 assert(choices.every(text=>samples.some(c=>c.chapter==='E-01'&&c.answer===text)));
 assert.equal(new Set(choices).size,choices.length);
 console.log('Review choices: unique actual answers, correct reference present, no invented alternatives');
+
+const rank=vm.runInContext('searchRank',env);
+assert(rank('Что такое исторический источник',['историческими','источниками'])>=6);
+assert(rank('Выбор и альтернативные издержки',['алтьернативные','издержками'])>=5);
+assert(rank('Федерализм и региональные элиты',['федреализмом'])>0);
+assert(rank('История',['историей'])>0);
+assert(rank('Налоги',['футбол'])<0);
+assert(rank('Инфляция',['инфляция'])>rank('Инфляция',['инфляцией']));
+get('command-query').value='область:истории историческими источниками';
+get('jump-search').onclick();
+assert.equal(links(get('command-results'))[0],'#H-01');
+get('command-close').onclick();
+console.log('Catalogue search: Russian inflections, transposed letters, area filter and exact ranking');

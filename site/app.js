@@ -286,23 +286,35 @@ window.addEventListener('keydown',e=>{if(e.key==='Escape'&&siteMenu.open){closeS
 window.addEventListener('pointerdown',e=>{if(siteMenu.open&&!siteMenu.contains(e.target))closeSiteMenu();});
 const searchDialog=$('command-search'), searchInput=$('command-query');
 const norm=s=>s.toLowerCase().replaceAll('ё','е').replace(/[‐‑–—]/g,'-');
+// Conservative normalization for Russian catalogue labels, not a lemmatizer.
+const ruEndings=/(?:ями|ами|ыми|ими|ого|его|ому|ему|ую|юю|ая|яя|ое|ее|ий|ый|ой|ые|ие|ых|их|ым|им|ей|ом|ем|ах|ях|ов|ев|ам|ям|[аяоыеиеую])$/u;
+function ruStem(token){
+ if(!/^[а-я]{5,}$/u.test(token))return token;
+ const base=token.replace(ruEndings,'');
+ return base.length>=4?base:token;
+}
 function searchRank(text,words){
  const value=norm(text),tokens=value.split(/[^\p{L}\d]+/u);
+ const stems=tokens.map(ruStem);
  let total=0;
  for(const word of words){
+  if(tokens.includes(word)){total+=6;continue;}
   if(value.includes(word)){total+=4;continue;}
-  // Prefix heuristic for common Russian inflections, not a morphology engine.
-  if(/^[а-я]{5,}$/.test(word)&&tokens.some(t=>t.startsWith(word.slice(0,-2)))){total+=2;continue;}
-  if(word.length>=5&&tokens.some(t=>Math.abs(t.length-word.length)<=1&&nearWord(t,word))){total++;continue;}
+  const stem=ruStem(word);
+  if(stem.length>=4&&stems.includes(stem)){total+=3;continue;}
+  if(word.length>=5&&tokens.some(t=>nearWord(t,word))){total+=2;continue;}
+  if(stem.length>=6&&stems.some(t=>t.length>=6&&nearWord(t,stem))){total++;continue;}
   return -1;
  }
  return total;
 }
 function nearWord(a,b){
+ if(Math.abs(a.length-b.length)>1)return false;
  let i=0,j=0,errors=0;
  while(i<a.length&&j<b.length){
   if(a[i]===b[j]){i++;j++;continue;}
   if(++errors>1)return false;
+  if(a.length===b.length&&a[i]===b[j+1]&&a[i+1]===b[j]){i+=2;j+=2;continue;}
   if(a.length>=b.length)i++;
   if(b.length>=a.length)j++;
  }
@@ -355,7 +367,7 @@ function fullTextResults(query, eligible, headline, token){
 function paintSearch(){
  const input=norm(searchInput.value.trim()),filters={};
  const words=input.replace(/(область|статус):(?:"([^"]+)"|(\S+))/g,(_,key,q,w)=>{filters[key]=q||w;return '';}).trim().split(/\s+/).filter(Boolean);
- const rows=d.records.filter(r=>(!filters.область||norm(r.area+' '+d.areas[r.area]).includes(filters.область))&&(!filters.статус||norm(editorialLabel(r.id)).replaceAll(' ','-')===filters.статус.replaceAll(' ','-')))
+ const rows=d.records.filter(r=>(!filters.область||searchRank(r.area+' '+d.areas[r.area],filters.область.split(/\s+/))>=0)&&(!filters.статус||norm(editorialLabel(r.id)).replaceAll(' ','-')===filters.статус.replaceAll(' ','-')))
   .map(r=>({name:r.title,tag:r.id+' · '+d.areas[r.area]+(' · '+editorialLabel(r.id)),url:'#'+r.id,score:searchRank(r.id+' '+r.title,words)+(words.join(' ')===norm(r.id)?100:0)}));
  const groups=[['Главы и темы',rows]];
  if(!filters.область&&!filters.статус&&words.length){
@@ -512,9 +524,11 @@ $('note-text').addEventListener('input',()=>{$('note-status').textContent='Ес�
 renderSaved();
 let topicLimit=24;
 function render(){
- const q=$('search').value.toLowerCase().trim();
+ const words=norm($('search').value.trim()).split(/\s+/).filter(Boolean);
  $('topics').replaceChildren();
- const rows=d.records.filter(r=>(!area||r.area===area)&&[r.title,r.id,d.areas[r.area]].join(' ').toLowerCase().includes(q));
+ const scope=d.records.filter(r=>!area||r.area===area);
+ const rows=words.length?scope.map(r=>({r,score:searchRank([r.title,r.id,d.areas[r.area]].join(' '),words)}))
+  .filter(x=>x.score>=0).sort((a,b)=>b.score-a.score).map(x=>x.r):scope;
  $('count').textContent='Показано '+Math.min(rows.length,topicLimit)+' из '+rows.length+' тем';
  $('topics-more').hidden=topicLimit>=rows.length;
  for(const r of rows.slice(0,topicLimit)){
