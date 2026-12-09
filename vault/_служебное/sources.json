@@ -8030,5 +8030,23 @@
     "coverage": {
       "F-12": "Долг, всеобщий закон и формула человечества у Канта."
     }
+  },
+  {
+    "id": "F13-REF-01",
+    "title": "classics.mit.edu nicomachaen.html",
+    "kind": "Источник",
+    "url": "https://classics.mit.edu/Aristotle/nicomachaen.html",
+    "coverage": {
+      "F-13": "Эвдемония, добродетель и практическая мудрость у Аристотеля."
+    }
+  },
+  {
+    "id": "F13-REF-02",
+    "title": "plato.stanford.edu aristotle-ethics",
+    "kind": "Источник",
+    "url": "https://plato.stanford.edu/entries/aristotle-ethics/",
+    "coverage": {
+      "F-13": "Эвдемония, добродетель и практическая мудрость у Аристотеля."
+    }
   }
 ]
