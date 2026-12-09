@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="810" height="438" viewBox="0 0 810 438" role="img" aria-labelledby="title description">
+<title id="title">Три линии по одному календарю</title>
+<desc id="description">Документ 643 года, политические даты 661, 750 и 762, два выпуска монет 697–698 и 780. Пустое место между точками не означает отсутствие практики.</desc>
+<rect width="810" height="438" rx="18" fill="#faf7ef"/>
+<g font-family="system-ui,Arial,sans-serif">
+<text x="32" y="44" text-anchor="start" font-size="30" font-weight="720" fill="#202720">Три линии по одному календарю</text>
+<text x="32" y="70" text-anchor="start" font-size="18" font-weight="400" fill="#55584d">Документ, политические события и отдельные выпуски монет</text>
+<line x1="57" y1="110" x2="57" y2="365" stroke="#ded5c0"/>
+<text x="57" y="104" text-anchor="middle" font-size="15" font-weight="400" fill="#202720">640</text>
+<line x1="154" y1="110" x2="154" y2="365" stroke="#ded5c0"/>
+<text x="154" y="104" text-anchor="middle" font-size="15" font-weight="400" fill="#202720">660</text>
+<line x1="251" y1="110" x2="251" y2="365" stroke="#ded5c0"/>
+<text x="251" y="104" text-anchor="middle" font-size="15" font-weight="400" fill="#202720">680</text>
+<line x1="348" y1="110" x2="348" y2="365" stroke="#ded5c0"/>
+<text x="348" y="104" text-anchor="middle" font-size="15" font-weight="400" fill="#202720">700</text>
+<line x1="445" y1="110" x2="445" y2="365" stroke="#ded5c0"/>
+<text x="445" y="104" text-anchor="middle" font-size="15" font-weight="400" fill="#202720">720</text>
+<line x1="542" y1="110" x2="542" y2="365" stroke="#ded5c0"/>
+<text x="542" y="104" text-anchor="middle" font-size="15" font-weight="400" fill="#202720">740</text>
+<line x1="639" y1="110" x2="639" y2="365" stroke="#ded5c0"/>
+<text x="639" y="104" text-anchor="middle" font-size="15" font-weight="400" fill="#202720">760</text>
+<line x1="736" y1="110" x2="736" y2="365" stroke="#ded5c0"/>
+<text x="736" y="104" text-anchor="middle" font-size="15" font-weight="400" fill="#202720">780</text>
+<text x="32" y="129" text-anchor="start" font-size="20" font-weight="700" fill="#726036">Документ</text>
+<path d="M57 163H760" stroke="#bdbaa9" stroke-width="1"/>
+<circle cx="71" cy="163" r="5.5" fill="#726036"/>
+<text x="80" y="151" text-anchor="start" font-size="17" font-weight="600" fill="#726036">643 · квитанция</text>
+<text x="32" y="221" text-anchor="start" font-size="20" font-weight="700" fill="#356a63">Политическая история</text>
+<path d="M57 255H760" stroke="#bdbaa9" stroke-width="1"/>
+<circle cx="158" cy="255" r="5.5" fill="#356a63"/>
+<text x="167" y="243" text-anchor="start" font-size="17" font-weight="600" fill="#356a63">661 · Омейяды</text>
+<circle cx="590" cy="255" r="5.5" fill="#356a63"/>
+<text x="590" y="243" text-anchor="end" font-size="17" font-weight="600" fill="#356a63">750 · смена династии</text>
+<circle cx="648" cy="255" r="5.5" fill="#356a63"/>
+<text x="648" y="283" text-anchor="end" font-size="17" font-weight="600" fill="#356a63">762 · основание Багдада</text>
+<text x="32" y="313" text-anchor="start" font-size="20" font-weight="700" fill="#985942">Чеканка</text>
+<path d="M57 347H760" stroke="#bdbaa9" stroke-width="1"/>
+<path d="M333 347H338" stroke="#985942" stroke-width="10" stroke-linecap="round"/>
+<text x="342" y="335" text-anchor="start" font-size="17" font-weight="600" fill="#985942">697–698 · омейядский динар</text>
+<circle cx="736" cy="347" r="5.5" fill="#985942"/>
+<text x="736" y="375" text-anchor="end" font-size="17" font-weight="600" fill="#985942">780 · динар аль-Махди</text>
+<text x="32" y="410" text-anchor="start" font-size="17" font-weight="400" fill="#55584d">Промежуток между точками не означает отсутствия практики.</text>
+</g></svg>

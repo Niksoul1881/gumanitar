@@ -461,5 +461,29 @@
     "credit": "Карта автора проекта по современной береговой основе Natural Earth. Исторические границы не показаны.",
     "url": "https://www.naturalearthdata.com/downloads/50m-physical-vectors/50m-land/",
     "license": "Основа Natural Earth — public domain; оформление — как у главы"
+  },
+  "H-11.svg": {
+    "kind": "scheme",
+    "credit": "Карта автора проекта по современной береговой основе Natural Earth. Без исторических границ.",
+    "url": "https://www.naturalearthdata.com/downloads/50m-physical-vectors/50m-land/",
+    "license": "Основа Natural Earth — public domain; оформление — как у главы"
+  },
+  "H-11-fig3-clocks.svg": {
+    "kind": "data-figure",
+    "credit": "График автора проекта по PERF 558, музейным обзорам The Met и двум каталогам монет. Ссылки есть в главе.",
+    "url": "https://www.islamic-awareness.org/history/islam/papyri/perf558",
+    "license": "Как у главы"
+  },
+  "H-11-umayyad.png": {
+    "kind": "illustrative",
+    "credit": "Лутц-Юрген Любке · Берлинский Мюнцкабинет, предмет 18205131, обе стороны. Снимки сведены в пару.",
+    "url": "https://ikmk.smb.museum/object?id=18205131&lang=en",
+    "license": "Public Domain Mark 1.0"
+  },
+  "H-11-abbasid.png": {
+    "kind": "illustrative",
+    "credit": "The Metropolitan Museum of Art · объект 457626. Преобразование в PNG без кадрирования.",
+    "url": "https://www.metmuseum.org/art/collection/search/457626",
+    "license": "Public Domain"
   }
 }

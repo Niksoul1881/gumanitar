@@ -12609,5 +12609,77 @@
     "coverage": {
       "H-10": "Веха смены власти в Равенне в 540 году между замыслом Сан-Витале и освящением."
     }
+  },
+  {
+    "id": "PERF-558-RECEIPT",
+    "title": "PERF 558. Описание и перевод арабской и греческой частей",
+    "kind": "историческое исследование, каталог или документ",
+    "url": "https://www.islamic-awareness.org/history/islam/papyri/perf558",
+    "coverage": {
+      "H-11": "Текст двуязычной расписки 643 года, датировка, 65 овец и разбивка 50 + 15."
+    }
+  },
+  {
+    "id": "EARLY-ARAB-ERA-CALENDAR",
+    "title": "The ‘Year According to the Arabs’. Исследование ранней датировки",
+    "kind": "историческое исследование, каталог или документ",
+    "url": "https://www.tandfonline.com/doi/full/10.1080/09596410.2023.2282844",
+    "coverage": {
+      "H-11": "Календари в контексте работы раннеисламских учреждений."
+    }
+  },
+  {
+    "id": "CAMBRIDGE-MARWANID-COPTIC",
+    "title": "Scribal Networks, Taxation, and the Role of Coptic in Marwanid Egypt",
+    "kind": "историческое исследование, каталог или документ",
+    "url": "https://www.cambridge.org/core/books/abs/egypt-and-the-eastern-mediterranean-world/scribal-networks-taxation-and-the-role-of-coptic-in-marwanid-egypt/41C4CB2F760E9769173608CE5A5804EC",
+    "coverage": {
+      "H-11": "Коптский язык в писцовых и налоговых сетях, не утверждение о его присутствии в PERF 558."
+    }
+  },
+  {
+    "id": "EDINBURGH-EGYPT-FISCAL-GREEK",
+    "title": "Caliphal Finances. Greek in Egyptian Eighth-Century Fiscal Documents",
+    "kind": "историческое исследование, каталог или документ",
+    "url": "https://blogs.ed.ac.uk/caliphalfinances/2024/08/01/the-greek-of-egyptian-abbasid-fiscal-documents/",
+    "coverage": {
+      "H-11": "Греческие записи в части более поздней египетской фискальной документации."
+    }
+  },
+  {
+    "id": "BERLIN-UMAYYAD-DINAR-78",
+    "title": "Берлинский Мюнцкабинет. Динар Абд аль-Малика 78 года хиджры, 18205131",
+    "kind": "историческое исследование, каталог или документ",
+    "url": "https://ikmk.smb.museum/object?id=18205131&lang=en",
+    "coverage": {
+      "H-11": "Стороны, датировка, надписи и этапы денежной реформы."
+    }
+  },
+  {
+    "id": "MET-ABBASID-DINAR-164",
+    "title": "Metropolitan Museum. Coin, динар аль-Махди 164 года хиджры",
+    "kind": "историческое исследование, каталог или документ",
+    "url": "https://www.metmuseum.org/art/collection/search/457626",
+    "coverage": {
+      "H-11": "Датировка, надписная композиция и золотой номинал после смены династии."
+    }
+  },
+  {
+    "id": "FR-CULTURE-DAMASCUS-MOSAICS",
+    "title": "Ministère de la Culture. Trees and architecture in the Umayyad Mosque",
+    "kind": "историческое исследование, каталог или документ",
+    "url": "https://archeologie.culture.gouv.fr/mosquee-omeyyades/en/trees-and-architecture",
+    "coverage": {
+      "H-11": "Описание растительных и архитектурных элементов мозаик Дамаска."
+    }
+  },
+  {
+    "id": "ASHMOLEAN-STANDING-CALIPH",
+    "title": "Ashmolean Museum. Standing Caliph Dinar",
+    "kind": "музейный каталог",
+    "url": "https://www.ashmolean.org/standing-caliph-dinar",
+    "coverage": {
+      "H-11": "Атрибуция золотого выпуска с фигурой и спор о связи с конкретным выпуском Юстиниана II."
+    }
   }
 ]

@@ -258,5 +258,35 @@
         "sha256": "fef402973d908e59f60065e4040ca1f8f940f5aa6daee2e8b8e8153798f14fb5"
       }
     ]
+  },
+  "H-11-abbasid.png": {
+    "original": "1984cd118c150535835b0dfcdb614f2aea30c93ecc2b3e8699e8fb62777dec73",
+    "variants": [
+      {
+        "file": "H-11-abbasid-a6558a2fa381-480.webp",
+        "width": 480,
+        "sha256": "80943111dd485092f910f754abe22adae63280aba7b2768923a81eb4c4103ecf"
+      },
+      {
+        "file": "H-11-abbasid-a6558a2fa381-600.webp",
+        "width": 600,
+        "sha256": "126beee7fc0e8837ebd50c10ce4bd71c806ebc1f5fc9c22851c2b168545275e1"
+      }
+    ]
+  },
+  "H-11-umayyad.png": {
+    "original": "8ee5f6e97a08a0d1387b29fb38d4cf4bba8b34853837bef709aa7ecbd9131c10",
+    "variants": [
+      {
+        "file": "H-11-umayyad-02c193d82a67-480.webp",
+        "width": 480,
+        "sha256": "03ff30433188db3c8c63d63bf9cd6c5310bceeac1d65c0e23452630d6a0e44e1"
+      },
+      {
+        "file": "H-11-umayyad-02c193d82a67-1394.webp",
+        "width": 1394,
+        "sha256": "7e638a9ffedb291334fa8c4856fc19d611ed260ede4d68edb5c0a983edb71cb8"
+      }
+    ]
   }
 }
