@@ -5439,7 +5439,8 @@
     "kind": "международный договор",
     "url": "https://www.un.org/depts/los/convention_agreements/texts/unclos/part2.htm",
     "coverage": {
-      "O-12": "Территориальное море, исходные линии, предел 12 миль и мирный проход."
+      "O-12": "Территориальное море, исходные линии, предел 12 миль и мирный проход.",
+      "X-11": "Территориальное море и осыхающие при отливе возвышения."
     }
   },
   {
@@ -9638,7 +9639,8 @@
     "url": "https://www.naturalearthdata.com/about/terms-of-use/",
     "coverage": {
       "X-01": "Правовой статус исходных физических векторов.",
-      "X-02": "Правовой статус современной подложки и координат."
+      "X-02": "Правовой статус современной подложки и координат.",
+      "X-11": "Общественное достояние физической геометрии карты."
     }
   },
   {
@@ -10424,6 +10426,114 @@
     "url": "https://www.oecd.org/en/topics/sub-issues/trade-in-value-added.html",
     "coverage": {
       "X-10": "Различие между валовым экспортом и происхождением добавленной стоимости."
+    }
+  },
+  {
+    "id": "UNGA-2758-XXVI",
+    "title": "Генеральная Ассамблея ООН, резолюция 2758 (XXVI)",
+    "kind": "резолюция",
+    "url": "https://digitallibrary.un.org/record/654350?ln=en",
+    "coverage": {
+      "X-11": "Текст и дата акта о представительстве Китая."
+    }
+  },
+  {
+    "id": "UN-LIBRARY-2758",
+    "title": "Библиотека ООН, справка о представительстве Китая",
+    "kind": "официальная справка",
+    "url": "https://ask.un.org/faq/320138",
+    "coverage": {
+      "X-11": "Документы и справка об органе принятия."
+    }
+  },
+  {
+    "id": "PRC-TAIWAN-WHITE-PAPER-2022",
+    "title": "Постпредство КНР при ООН, белая книга о Тайване, 2022",
+    "kind": "официальная позиция стороны",
+    "url": "https://un.china-mission.gov.cn/eng/zgyw/202208/t20220811_10741017.htm",
+    "coverage": {
+      "X-11": "Позиция КНР и интерпретация резолюции."
+    }
+  },
+  {
+    "id": "TAIWAN-MOFA-2758-20260926",
+    "title": "МИД Тайваня, заявление о резолюции 2758 от 26 сентября 2026 года",
+    "kind": "официальная позиция стороны",
+    "url": "https://en.mofa.gov.tw/News_Content.aspx?n=1328&s=123150&sms=273",
+    "coverage": {
+      "X-11": "Интерпретация объёма резолюции тайваньской стороной."
+    }
+  },
+  {
+    "id": "UNCLOS-PART-V",
+    "title": "ООН, Конвенция по морскому праву, часть V",
+    "kind": "договор",
+    "url": "https://www.un.org/depts/los/convention_agreements/texts/unclos/part5.htm",
+    "coverage": {
+      "X-11": "Права и юрисдикция в исключительной экономической зоне."
+    }
+  },
+  {
+    "id": "UNCLOS-PART-VIII",
+    "title": "ООН, Конвенция по морскому праву, часть VIII",
+    "kind": "договор",
+    "url": "https://www.un.org/depts/los/convention_agreements/texts/unclos/part8.htm",
+    "coverage": {
+      "X-11": "Статус островов и скал."
+    }
+  },
+  {
+    "id": "PCA-SCS-PRESS-2016",
+    "title": "PCA, South China Sea Arbitration, публикация от 12 июля 2016 года",
+    "kind": "материалы дела",
+    "url": "https://pca-cpa.org/en/news/pca-press-release-the-south-china-sea-arbitration-the-republic-of-the-philippines-v-the-peoples-republic-of-china/",
+    "coverage": {
+      "X-11": "Состав процедуры и пределы предмета арбитража."
+    }
+  },
+  {
+    "id": "PCA-SCS-AWARD-2016",
+    "title": "Арбитражный трибунал, South China Sea Arbitration, решение 2016 года",
+    "kind": "арбитражное решение",
+    "url": "https://docs.pca-cpa.org/2016/07/PH-CN-20160712-Award.pdf",
+    "coverage": {
+      "X-11": "Правомочия, статус морских объектов и выводы по действиям."
+    }
+  },
+  {
+    "id": "PRC-MFA-SCS-2016",
+    "title": "МИД КНР, заявление по решению от 12 июля 2016 года",
+    "kind": "официальная позиция стороны",
+    "url": "https://vu.china-embassy.gov.cn/eng/sgdt/202210/t20221021_10789553.htm",
+    "coverage": {
+      "X-11": "Возражения КНР о юрисдикции и непризнание решения."
+    }
+  },
+  {
+    "id": "PRC-BRI-WHITE-PAPER-2023",
+    "title": "Госсовет КНР, сообщение о белой книге «Пояс и путь»",
+    "kind": "официальное сообщение",
+    "url": "https://english.www.gov.cn/news/202310/10/content_WS65250ea8c6d0868f4e8e019b.html",
+    "coverage": {
+      "X-11": "Заявленная стратегия и цели."
+    }
+  },
+  {
+    "id": "WB-BELT-AND-ROAD-ECONOMICS",
+    "title": "World Bank, Belt and Road Economics",
+    "kind": "аналитический доклад",
+    "url": "https://documents.worldbank.org/curated/en/715511560787699851/pdf/Belt-and-Road-Economics-Opportunities-and-Risks-of-Transport-Corridors.pdf",
+    "coverage": {
+      "X-11": "Условные выгоды, инфраструктурные риски и дополняющие меры."
+    }
+  },
+  {
+    "id": "WB-LAO-RAIL-CONNECTIVITY",
+    "title": "World Bank, From Landlocked to Land-Linked",
+    "kind": "аналитический доклад",
+    "url": "https://documents1.worldbank.org/curated/en/648271591174002567/pdf/From-Landlocked-to-Land-Linked-Unlocking-the-Potential-of-Lao-China-Rail-Connectivity.pdf",
+    "coverage": {
+      "X-11": "Сценарии, не фактические перевозки, и пограничные задержки."
     }
   }
 ]

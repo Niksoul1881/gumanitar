@@ -299,5 +299,11 @@
     "credit": "Фёдор Алексеев · Environment & Society Portal",
     "url": "https://www.environmentandsociety.org/mml/painting-st-petersburg-flood-1824",
     "license": "Общественное достояние (Public Domain Mark 1.0)"
+  },
+  "X-11.svg": {
+    "kind": "illustrative",
+    "credit": "Карта автора проекта по геометрии Natural Earth, 1:50m",
+    "url": "https://www.naturalearthdata.com/about/terms-of-use/",
+    "license": "Геометрия Natural Earth — общественное достояние"
   }
 }
