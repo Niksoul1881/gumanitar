@@ -7958,5 +7958,32 @@
     "coverage": {
       "F-09": "Память, психологическая непрерывность и личное тождество."
     }
+  },
+  {
+    "id": "F10-REF-01",
+    "title": "plato.stanford.edu consequentialism",
+    "kind": "Источник",
+    "url": "https://plato.stanford.edu/entries/consequentialism/",
+    "coverage": {
+      "F-10": "Консеквенциализм, деонтология и этика добродетели."
+    }
+  },
+  {
+    "id": "F10-REF-02",
+    "title": "plato.stanford.edu ethics-deontological",
+    "kind": "Источник",
+    "url": "https://plato.stanford.edu/entries/ethics-deontological/",
+    "coverage": {
+      "F-10": "Консеквенциализм, деонтология и этика добродетели."
+    }
+  },
+  {
+    "id": "F10-REF-03",
+    "title": "plato.stanford.edu ethics-virtue",
+    "kind": "Источник",
+    "url": "https://plato.stanford.edu/entries/ethics-virtue/",
+    "coverage": {
+      "F-10": "Консеквенциализм, деонтология и этика добродетели."
+    }
   }
 ]
