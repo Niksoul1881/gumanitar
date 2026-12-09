@@ -276,5 +276,11 @@
     "credit": "Natural Earth, физические векторы 1:50 млн · карта проекта",
     "url": "https://www.naturalearthdata.com/downloads/50m-physical-vectors/",
     "license": "Данные Natural Earth — общественное достояние."
+  },
+  "X-02-map.png": {
+    "kind": "data-figure",
+    "credit": "Natural Earth, физическая подложка и координаты городов · карта проекта",
+    "url": "https://www.naturalearthdata.com/about/terms-of-use/",
+    "license": "Данные Natural Earth — общественное достояние."
   }
 }

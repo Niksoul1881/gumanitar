@@ -14,6 +14,21 @@
       }
     ]
   },
+  "X-02-map.png": {
+    "original": "ef5b2c0e3a7eae07c9580b7faba63c1eac19a9040961bedd9cbb3e6304db136f",
+    "variants": [
+      {
+        "file": "X-02-map-aa91341c0159-480.webp",
+        "width": 480,
+        "sha256": "1702ce8614cdbd65131169ac48d070ff0e7cac9fa4532115fb748e75a3b19f59"
+      },
+      {
+        "file": "X-02-map-aa91341c0159-1736.webp",
+        "width": 1736,
+        "sha256": "efc51d7deacf6aee61f8a6198fb04e1f032138a12d57cc5a18f3011e1fcd6a04"
+      }
+    ]
+  },
   "M-10-fred.png": {
     "original": "68ec78aea1af7ebec7468edf94d9138ae5d7c4b1757d98e10c5b8fedbf7c495b",
     "variants": [

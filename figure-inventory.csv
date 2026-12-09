@@ -554,3 +554,6 @@ S-22.svg,S-22,needs-review,,,
 X-01-map.png,X-01,data-figure,"Natural Earth, физические векторы 1:50 млн · карта проекта",https://www.naturalearthdata.com/downloads/50m-physical-vectors/,Данные Natural Earth — общественное достояние.
 X-01-mmd1.svg,X-01,mermaid,,,
 X-01-mmd2.svg,X-01,mermaid,,,
+X-02-map.png,X-02,data-figure,"Natural Earth, физическая подложка и координаты городов · карта проекта",https://www.naturalearthdata.com/about/terms-of-use/,Данные Natural Earth — общественное достояние.
+X-02-mmd1.svg,X-02,mermaid,,,
+X-02-mmd2.svg,X-02,mermaid,,,

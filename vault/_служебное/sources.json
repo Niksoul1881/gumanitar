@@ -4075,7 +4075,8 @@
     "kind": "историческое исследование, хронология или справочный источник",
     "url": "https://www.cambridge.org/core/books/abs/cambridge-history-of-russia/emergence-of-moscow-13591462/E3AEC1551CB231E0FCC15FD2D2C88EFE",
     "coverage": {
-      "H-16": "Отношения Москвы с ханами, другими князьями и церковью."
+      "H-16": "Отношения Москвы с ханами, другими князьями и церковью.",
+      "X-02": "Рост московской линии и сохранявшиеся отношения с Ордой."
     }
   },
   {
@@ -5894,7 +5895,8 @@
     "kind": "исторический, музейный или географический источник",
     "url": "https://www.cambridge.org/core/books/cambridge-history-of-the-mongol-empire/rus-principalities/911C3421D072F30E76F46B3AD73DCA9D",
     "coverage": {
-      "H-16": "Ханское признание власти и учёт ресурсов."
+      "H-16": "Ханское признание власти и учёт ресурсов.",
+      "X-02": "Посредническая роль в сборе выплат."
     }
   },
   {
@@ -9631,7 +9633,98 @@
     "kind": "лицензия геоданных",
     "url": "https://www.naturalearthdata.com/about/terms-of-use/",
     "coverage": {
-      "X-01": "Правовой статус исходных физических векторов."
+      "X-01": "Правовой статус исходных физических векторов.",
+      "X-02": "Правовой статус современной подложки и координат."
+    }
+  },
+  {
+    "id": "MARTIN-GROWTH-MUSCOVY",
+    "title": "Janet Martin, The Growth of Muscovy (1462–1533)",
+    "kind": "академическая глава",
+    "url": "https://www.cambridge.org/core/books/abs/cambridge-history-of-russia/growth-of-muscovy-14621533/BCBC6FD430448E9337252DFBCE9069EE",
+    "coverage": {
+      "X-02": "Расширение государства и подчинение Новгорода в 1478 году."
+    }
+  },
+  {
+    "id": "HSE-SUDEBNIK-1497",
+    "title": "НИУ ВШЭ, Судебник 1497 года",
+    "kind": "публикация первичного текста",
+    "url": "https://nnov.hse.ru/ba/law/igpr/sudebnik1497",
+    "coverage": {
+      "X-02": "Первая статья о составе суда и запрете посулов."
+    }
+  },
+  {
+    "id": "EBID-SUDEBNIK-1497",
+    "title": "ЭБИД, Судебник великого князя Ивана Васильевича",
+    "kind": "карточка исторического документа",
+    "url": "https://docs.historyrussia.org/ru/nodes/344542-1497-sentyabrya-sudebnik-velikogo-knyazya-ioanna-vasilievicha",
+    "coverage": {
+      "X-02": "История публикации свода и его датировка."
+    }
+  },
+  {
+    "id": "PRLIB-ULOZHENIE-1649",
+    "title": "Президентская библиотека, Соборное уложение 1649 года",
+    "kind": "архивная коллекция",
+    "url": "https://www.prlib.ru/collections/1176241",
+    "coverage": {
+      "X-02": "Издания свода и исследования."
+    }
+  },
+  {
+    "id": "EBID-PETER-IMPERATOR-1721",
+    "title": "ЭБИД, Акт поднесения Петру I императорского титула, 1721",
+    "kind": "исторический акт",
+    "url": "https://docs.historyrussia.org/ru/nodes/335375",
+    "coverage": {
+      "X-02": "Фиксирует дату и факт поднесения титула."
+    }
+  },
+  {
+    "id": "EBID-PETER-LEGISLATION",
+    "title": "ЭБИД, Законодательство Петра I. 1696–1725 годы",
+    "kind": "собрание документов",
+    "url": "https://docs.historyrussia.org/ru/nodes/333770-zakonodatelstvo-petra-i-1696-1725-gody",
+    "coverage": {
+      "X-02": "Материал о Табели о рангах и службе."
+    }
+  },
+  {
+    "id": "PRLIB-CATHERINE-GUBERNIA-1775",
+    "title": "Президентская библиотека, Учреждения для управления губерний, 1775",
+    "kind": "первичный печатный источник",
+    "url": "https://www.prlib.ru/item/1928985",
+    "coverage": {
+      "X-02": "Губернская реформа и предписанная организация."
+    }
+  },
+  {
+    "id": "LOC-SIBERIAN-CITIES",
+    "title": "Библиотека Конгресса, Siberian Cities",
+    "kind": "исторический очерк",
+    "url": "https://www.loc.gov/collections/meeting-of-frontiers/articles-and-essays/development/siberian-cities/",
+    "coverage": {
+      "X-02": "Тобольск как управленческий узел и роль почтового тракта."
+    }
+  },
+  {
+    "id": "BIGENC-KAZAN-KHANATE",
+    "title": "Большая российская энциклопедия, Казанское ханство",
+    "kind": "академический справочник",
+    "url": "https://old.bigenc.ru/domestic_history/text/2032779",
+    "coverage": {
+      "X-02": "Казанское ханство и взятие Казани в 1552 году."
+    }
+  },
+  {
+    "id": "TATARICA-ASTRAKHAN-KHANATE",
+    "title": "Татарская энциклопедия, Астраханское ханство",
+    "kind": "академический справочник",
+    "url": "https://tatarica.org/ru/razdely/istoriya/srednie-veka/gosudarstva/astrahanskoe-hanstvo",
+    "coverage": {
+      "X-02": "Подчинение ханства в 1556 году, Хаджитархан."
     }
   }
 ]
