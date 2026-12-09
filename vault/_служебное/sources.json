@@ -9297,5 +9297,50 @@
     "coverage": {
       "K-10": "Сопоставление аргументации и социального сравнения."
     }
+  },
+  {
+    "id": "OPENSTAX-PREJUDICE",
+    "title": "OpenStax, Psychology 2e, § 12.5 Prejudice and Discrimination",
+    "kind": "открытый учебник",
+    "url": "https://openstax.org/books/psychology-2e/pages/12-5-prejudice-and-discrimination",
+    "coverage": {
+      "K-11": "Различие убеждений, отношений и действий."
+    }
+  },
+  {
+    "id": "KLINE-ROSE-WALTERS-2022",
+    "title": "Kline, Rose и Walters, Systemic Discrimination Among Large U.S. Employers, 2022",
+    "kind": "полевой эксперимент",
+    "url": "https://academic.oup.com/qje/article-abstract/137/4/1963/6605934",
+    "coverage": {
+      "K-11": "Рандомизированные сигналы в анкетах и различие вероятности контакта."
+    }
+  },
+  {
+    "id": "KURDI-IAT-BEHAVIOR",
+    "title": "Kurdi и соавторы, Relationship Between the Implicit Association Test and Intergroup Behavior, 2019",
+    "kind": "метаанализ",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30550298/",
+    "coverage": {
+      "K-11": "Связь экспериментальных мер ассоциаций с поведением."
+    }
+  },
+  {
+    "id": "PETTIGREW-TROPP-CONTACT",
+    "title": "Pettigrew и Tropp, A Meta-Analytic Test of Intergroup Contact Theory, 2006",
+    "kind": "метаанализ",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16737372/",
+    "coverage": {
+      "K-11": "Результаты исследований межгруппового контакта."
+    }
+  },
+  {
+    "id": "PALUCK-GREEN-GREEN-CONTACT",
+    "title": "Paluck, Green и Green, The Contact Hypothesis Re-evaluated, 2019",
+    "kind": "исследовательский обзор",
+    "url": "https://www.cambridge.org/core/journals/behavioural-public-policy/article/contact-hypothesis-reevaluated/142C913E7FA9E121277B29E994124EC5",
+    "coverage": {
+      "K-11": "Данные со случайным распределением и отсроченной оценкой."
+    }
   }
 ]
