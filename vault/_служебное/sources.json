@@ -3731,7 +3731,8 @@
     "kind": "музейный, справочный или географический источник",
     "url": "https://plato.stanford.edu/entries/confucius/",
     "coverage": {
-      "H-08": "Этическая, ритуальная и политическая традиции, связанные с Конфуцием."
+      "H-08": "Этическая, ритуальная и политическая традиции, связанные с Конфуцием.",
+      "X-07": "Ранние тексты, политический идеал и толкования."
     }
   },
   {
@@ -10061,6 +10062,96 @@
     "url": "https://www.environmentandsociety.org/mml/painting-st-petersburg-flood-1824",
     "coverage": {
       "X-06": "Живописное изображение Карусельной площади и сведения об авторстве и общественном достоянии."
+    }
+  },
+  {
+    "id": "SEP-CHINESE-SOCIAL-POLITICAL",
+    "title": "Stanford Encyclopedia of Philosophy, Social and Political Thought in Chinese Philosophy",
+    "kind": "академический обзор",
+    "url": "https://plato.stanford.edu/archives/spr2018/entries/chinese-social-political/",
+    "coverage": {
+      "X-07": "Мандат Неба и нравственное оправдание власти."
+    }
+  },
+  {
+    "id": "CTEXT-MENGZI-LIANG-II",
+    "title": "Chinese Text Project, Mengzi, Liang Hui Wang II",
+    "kind": "классический текст",
+    "url": "https://ctext.org/mengzi/liang-hui-wang-ii",
+    "coverage": {
+      "X-07": "Мэн-цзы 1B8 о потерянном нравственном статусе правителя."
+    }
+  },
+  {
+    "id": "SEP-MENCIUS-2014",
+    "title": "Stanford Encyclopedia of Philosophy, Mencius",
+    "kind": "академический обзор",
+    "url": "https://plato.stanford.edu/archives/sum2014/entries/mencius/",
+    "coverage": {
+      "X-07": "Политическая этика Мэн-цзы."
+    }
+  },
+  {
+    "id": "CTEXT-ANALECTS-WEI-ZHENG",
+    "title": "Chinese Text Project, Analects, Wei Zheng",
+    "kind": "классический текст",
+    "url": "https://ctext.org/analects/wei-zheng",
+    "coverage": {
+      "X-07": "Лунь юй 2.3 о ритуале, примере и санкциях."
+    }
+  },
+  {
+    "id": "SEP-CHINESE-ETHICS",
+    "title": "Stanford Encyclopedia of Philosophy, Chinese Ethics",
+    "kind": "академический обзор",
+    "url": "https://plato.stanford.edu/entries/ethics-chinese/",
+    "coverage": {
+      "X-07": "Отличие цели ритуала от неизменности его формы, Лунь юй 9.3."
+    }
+  },
+  {
+    "id": "ELMAN-CIVIL-EXAMINATIONS",
+    "title": "Benjamin Elman, Civil Service Examinations",
+    "kind": "академическая статья",
+    "url": "https://www.princeton.edu/~elman/documents/Civil_Service_Examinations.pdf",
+    "coverage": {
+      "X-07": "Хронология экзаменов, правила и ограниченность образовательных возможностей."
+    }
+  },
+  {
+    "id": "JSTOR-SONG-EXAM-CONTENT",
+    "title": "Competition over Content: Negotiating Standards for the Civil Service Examinations in Imperial China",
+    "kind": "монография",
+    "url": "https://www.jstor.org/stable/j.ctt1tg5qdr",
+    "coverage": {
+      "X-07": "Как менялись требования к экзаменам в Южной Сун."
+    }
+  },
+  {
+    "id": "COLUMBIA-CHINA-TIMELINE",
+    "title": "Columbia University, Timelines: China",
+    "kind": "учебная хронология",
+    "url": "https://afe.easia.columbia.edu/timelines/china_timeline.htm",
+    "coverage": {
+      "X-07": "Периоды китайской истории и пример условной датировки начала Юань."
+    }
+  },
+  {
+    "id": "SPRINGER-SONG-MULTI-POLITY",
+    "title": "The Unity of Chinese Civilization under Song-era Multi-polity Conditions",
+    "kind": "академическая статья",
+    "url": "https://link.springer.com/article/10.1186/s41257-025-00130-0",
+    "coverage": {
+      "X-07": "Сун в условиях сосуществования нескольких политических образований."
+    }
+  },
+  {
+    "id": "OWEN-CHINESE-ANTHOLOGY",
+    "title": "Stephen Owen, An Anthology of Chinese Literature",
+    "kind": "академическая антология",
+    "url": "https://sowen.scholars.harvard.edu/sites/g/files/omnuum3386/files/sowen/files/owen_stephen_-_an_anthology_of_chinese_literature_-_beginnings_to_1911.pdf#page=602",
+    "coverage": {
+      "X-07": "Различие провозглашения Юань, падения Ханчжоу и конца сопротивления Сун."
     }
   }
 ]
