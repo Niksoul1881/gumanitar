@@ -10115,7 +10115,8 @@
     "kind": "академическая статья",
     "url": "https://www.princeton.edu/~elman/documents/Civil_Service_Examinations.pdf",
     "coverage": {
-      "X-07": "Хронология экзаменов, правила и ограниченность образовательных возможностей."
+      "X-07": "Хронология экзаменов, правила и ограниченность образовательных возможностей.",
+      "X-08": "Закрытие имперского экзаменационного института в 1905 году."
     }
   },
   {
@@ -10133,7 +10134,8 @@
     "kind": "учебная хронология",
     "url": "https://afe.easia.columbia.edu/timelines/china_timeline.htm",
     "coverage": {
-      "X-07": "Периоды китайской истории и пример условной датировки начала Юань."
+      "X-07": "Периоды китайской истории и пример условной датировки начала Юань.",
+      "X-08": "Периоды Цин, республики и КНР."
     }
   },
   {
@@ -10152,6 +10154,69 @@
     "url": "https://sowen.scholars.harvard.edu/sites/g/files/omnuum3386/files/sowen/files/owen_stephen_-_an_anthology_of_chinese_literature_-_beginnings_to_1911.pdf#page=602",
     "coverage": {
       "X-07": "Различие провозглашения Юань, падения Ханчжоу и конца сопротивления Сун."
+    }
+  },
+  {
+    "id": "USC-NANJING-TREATY",
+    "title": "USC China, Treaty of Nanjing, 1842",
+    "kind": "первичный договор",
+    "url": "https://china.usc.edu/node/20462",
+    "coverage": {
+      "X-08": "Статьи о портах, передаче острова и обязательствах."
+    }
+  },
+  {
+    "id": "COLUMBIA-QING-REFORM",
+    "title": "Columbia University, From Reform to Revolution",
+    "kind": "учебный академический обзор",
+    "url": "https://afe.easia.columbia.edu/special/china_1750_reform.htm",
+    "coverage": {
+      "X-08": "Содержание реформ, 1898 год и поздние преобразования Цин."
+    }
+  },
+  {
+    "id": "WANG-NATIONAL-HUMILIATION",
+    "title": "Zheng Wang, National Humiliation, History Education, and the Politics of Historical Memory",
+    "kind": "академическая статья",
+    "url": "https://academic.oup.com/isq/article-abstract/52/4/783/1797043",
+    "coverage": {
+      "X-08": "Школьное образование, историческая память и рамка унижения."
+    }
+  },
+  {
+    "id": "IMF-CHINA-GROWTH-REFORMS",
+    "title": "IMF, China — Growth and Economic Reforms",
+    "kind": "исследование",
+    "url": "https://www.elibrary.imf.org/abstract/book/9781557756817/C06.xml",
+    "coverage": {
+      "X-08": "Этапы, семейная ответственность, цены и сроки."
+    }
+  },
+  {
+    "id": "WB-ZENG-CHINA-SEZ",
+    "title": "Douglas Zhihua Zeng, How Do Special Economic Zones and Industrial Clusters Drive China’s Rapid Development?",
+    "kind": "исследование",
+    "url": "https://documents1.worldbank.org/curated/en/310891468018256346/pdf/wps5583.pdf#page=11",
+    "coverage": {
+      "X-08": "Первые четыре зоны и неоднородность результатов."
+    }
+  },
+  {
+    "id": "WTO-CHINA-MEMBER",
+    "title": "WTO, China — Member information",
+    "kind": "официальный профиль",
+    "url": "https://www.wto.org/english/thewto_E/countries_E/china_E.htm",
+    "coverage": {
+      "X-08": "Вступление 11 декабря 2001 года."
+    }
+  },
+  {
+    "id": "WDI-CHN-GDP-PC-KD",
+    "title": "World Bank, WDI, China GDP per capita (constant 2015 US$)",
+    "kind": "набор данных",
+    "url": "https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=CN",
+    "coverage": {
+      "X-08": "Годовой ряд 1978–2005 для графика; дата версии ряда 2026-11-11."
     }
   }
 ]

@@ -160,5 +160,19 @@
       "WDI-RUS-POP-AGE-15-64",
       "WDI-RUS-POP-AGE-65-UP"
     ]
+  },
+  "X-08": {
+    "file": "X-08-gdp-wdi.csv",
+    "unit": "доллары 2015 года на человека",
+    "labels": [
+      "Китай"
+    ],
+    "bounds": [
+      0,
+      3650
+    ],
+    "sources": [
+      "WDI-CHN-GDP-PC-KD"
+    ]
   }
 }
