@@ -2367,7 +2367,13 @@ const reviewKey='eg-review-v1';
 let reviews={};
 try {const saved=JSON.parse(localStorage.getItem(reviewKey)||'{}'); if(saved && typeof saved==='object' && !Array.isArray(saved))reviews=saved;} catch {}
 const keyFor=card=>JSON.stringify([card.chapter,card.question]);
-const currentCardHashes=new Set(d.reviewHashes);
+function unpackReviewHashes(encoded){
+ if(Array.isArray(encoded))return encoded; // Older offline catalogues.
+ if(!encoded)return [];
+ let value=0;
+ return encoded.split('.').map(delta=>value+=parseInt(delta,36));
+}
+const currentCardHashes=new Set(unpackReviewHashes(d.reviewHashes));
 function hashReviewKey(key){
  let n=2166136261;
  for(let i=0;i<key.length;i++)n=Math.imul(n^key.charCodeAt(i),16777619);
