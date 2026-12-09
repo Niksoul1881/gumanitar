@@ -203,7 +203,8 @@
       "O-12": "Суверенное равенство членов и рамка коллективной самообороны, статьи 2 и 51.",
       "G-02": "Задачи ООН и полномочия Совета Безопасности.",
       "G-10": "Компетенция органов ООН, решения Совбеза и исполнение судебных решений.",
-      "O-11": "Различие процедурных и непроцедурных голосований в Совете Безопасности."
+      "O-11": "Различие процедурных и непроцедурных голосований в Совете Безопасности.",
+      "X-04": "Полномочия и отличия голосования Ассамблеи и Совета."
     }
   },
   {
@@ -4681,7 +4682,8 @@
     "kind": "первичный, библиотечный или исследовательский источник",
     "url": "https://resources.osce.org/helsinki-final-act",
     "coverage": {
-      "H-34": "Заключительный акт 1975 года о безопасности, сотрудничестве и правах."
+      "H-34": "Заключительный акт 1975 года о безопасности, сотрудничестве и правах.",
+      "X-04": "Принципы сотрудничества и содержание Заключительного акта."
     }
   },
   {
@@ -9771,6 +9773,114 @@
     "url": "https://www.elibrary.imf.org/view/journals/002/2021/036/article-A001-en.xml",
     "coverage": {
       "X-03": "Пандемический спад, краткий и длительный нефтяной шок и финансовые буферы."
+    }
+  },
+  {
+    "id": "SPBI-NYSTAD-1721",
+    "title": "Санкт-Петербургский институт истории РАН, The Peace of Nystad",
+    "kind": "выставка источника",
+    "url": "https://spbiiran.ru/en/300th-anniversary-of-the-peace-of-nystad-virtual-exhibition-of-one-document/",
+    "coverage": {
+      "X-04": "Стороны договора, обстоятельства подписания и два календарных стиля."
+    }
+  },
+  {
+    "id": "DARMSTADT-NYSTAD-1721",
+    "title": "Darmstadt University and State Library, Friedensvertrag von Nystad",
+    "kind": "цифровое издание договора",
+    "url": "https://exist.ulb.tu-darmstadt.de/2/v/pa000299-0072",
+    "coverage": {
+      "X-04": "Материал архивного экземпляра и происхождение цифровой публикации."
+    }
+  },
+  {
+    "id": "UNESCO-AUSTRIA-VIENNA-1815",
+    "title": "Австрийская комиссия UNESCO, Final Document of the Congress of Vienna 1815",
+    "kind": "описание исторического документа",
+    "url": "https://www.unesco.at/en/communication/documentary-heritage/memory-of-the-world-in-austria/final-document-of-the-congress-of-vienna-1815",
+    "coverage": {
+      "X-04": "Форма, дата и состав Заключительного акта Венского конгресса."
+    }
+  },
+  {
+    "id": "FRUS-YALTA-PROTOCOL",
+    "title": "Office of the Historian, Protocol of Proceedings of the Crimea Conference",
+    "kind": "публикация протокола",
+    "url": "https://history.state.gov/historicaldocuments/frus1945Malta/ch10subch2",
+    "coverage": {
+      "X-04": "Подготовка будущей организации и договорённости трёх участников."
+    }
+  },
+  {
+    "id": "UN-PREPARATORY-YEARS",
+    "title": "United Nations, Preparatory Years: UN Charter History",
+    "kind": "история организации",
+    "url": "https://www.un.org/en/about-us/history-of-the-un/preparatory-years",
+    "coverage": {
+      "X-04": "Этапы подготовки Устава и созыва конференции в Сан-Франциско."
+    }
+  },
+  {
+    "id": "UN-DAG-USSR-MEMBERSHIP-1991",
+    "title": "United Nations Dag Hammarskjöld Library, letters of 24 December 1991",
+    "kind": "библиографическая справка ООН",
+    "url": "https://ask.un.org/faq/378083",
+    "coverage": {
+      "X-04": "Продолжение членства в ООН и письмо от 24 декабря."
+    }
+  },
+  {
+    "id": "UN-ES11-1-RESOLUTION",
+    "title": "United Nations General Assembly, A/RES/ES-11/1",
+    "kind": "резолюция",
+    "url": "https://digitallibrary.un.org/record/3965290?ln=en&v=pdf",
+    "coverage": {
+      "X-04": "Полный текст резолюции от 2 марта 2022 года."
+    }
+  },
+  {
+    "id": "UN-ES11-1-VOTING",
+    "title": "United Nations Digital Library, A/RES/ES-11/1 voting record",
+    "kind": "запись голосования",
+    "url": "https://digitallibrary.un.org/record/3959039?ln=en",
+    "coverage": {
+      "X-04": "Число голосов за, против, воздержавшихся и не голосовавших."
+    }
+  },
+  {
+    "id": "ETH-CSHAPES-2",
+    "title": "ETH Zürich, CShapes 2.0",
+    "kind": "исторические геоданные",
+    "url": "https://icr.ethz.ch/data/cshapes/",
+    "coverage": {
+      "X-04": "Границы в двух датированных срезах Европы."
+    }
+  },
+  {
+    "id": "CC-BY-NC-SA-4",
+    "title": "Creative Commons, Attribution-NonCommercial-ShareAlike 4.0",
+    "kind": "лицензия",
+    "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "coverage": {
+      "X-04": "Условия использования исторической карты и компоновки."
+    }
+  },
+  {
+    "id": "PARIS-PEACE-1856",
+    "title": "Treaty of Paris, 1856, Article XI",
+    "kind": "мирный договор",
+    "url": "https://content.ecf.org.il/files/M00934_TreatyOfParis1856English.pdf",
+    "coverage": {
+      "X-04": "Различие торгового доступа и ограничений на военные флаги."
+    }
+  },
+  {
+    "id": "FRUS-BREST-LITOVSK-1918",
+    "title": "FRUS, The Peace Treaty of Brest-Litovsk, 1918",
+    "kind": "мирный договор",
+    "url": "https://avalon.law.yale.edu/20th_century/brest.asp",
+    "coverage": {
+      "X-04": "Подписание и стороны договора в марте 1918 года."
     }
   }
 ]

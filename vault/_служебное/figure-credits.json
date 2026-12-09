@@ -282,5 +282,11 @@
     "credit": "Natural Earth, физическая подложка и координаты городов · карта проекта",
     "url": "https://www.naturalearthdata.com/about/terms-of-use/",
     "license": "Данные Natural Earth — общественное достояние."
+  },
+  "X-04.svg": {
+    "kind": "scheme",
+    "credit": "CShapes 2.0 (Schvitz и соавторы) · адаптация и компоновка проекта",
+    "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "license": "CC BY-NC-SA 4.0"
   }
 }
