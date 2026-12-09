@@ -919,7 +919,8 @@
     "kind": "набор данных",
     "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=RU",
     "coverage": {
-      "E-29": "Годовые темпы реального ВВП России за 1990–2009."
+      "E-29": "Годовые темпы реального ВВП России за 1990–2009.",
+      "X-03": "Реальный ВВП: годовой темп роста, 2000–2021, исторический срез WDI."
     }
   },
   {
@@ -9725,6 +9726,51 @@
     "url": "https://tatarica.org/ru/razdely/istoriya/srednie-veka/gosudarstva/astrahanskoe-hanstvo",
     "coverage": {
       "X-02": "Подчинение ханства в 1556 году, Хаджитархан."
+    }
+  },
+  {
+    "id": "WB-OIL-RENTS-WDI",
+    "title": "World Development Indicators, Oil rents (% of GDP)",
+    "kind": "набор данных",
+    "url": "https://data.worldbank.org/indicator/NY.GDP.PETR.RT.ZS",
+    "coverage": {
+      "X-03": "Доля нефтяной ренты России в ВВП, 2000–2021."
+    }
+  },
+  {
+    "id": "WB-OIL-RENTS-DEFINITION",
+    "title": "World Development Indicators, NY.GDP.PETR.RT.ZS, definition",
+    "kind": "методика показателя",
+    "url": "https://databank.worldbank.org/metadataglossary/world-development-indicators/series/NY.GDP.PETR.RT.ZS",
+    "coverage": {
+      "X-03": "Издержки добычи и определение числителя для доли ренты."
+    }
+  },
+  {
+    "id": "CBR-ANNUAL-2014",
+    "title": "Bank of Russia Annual Report for 2014",
+    "kind": "годовой отчёт",
+    "url": "https://www.cbr.ru/Collection/Collection/File/8316/ar_2014_e.pdf",
+    "coverage": {
+      "X-03": "Динамика курса и макроэкономические условия 2014 года."
+    }
+  },
+  {
+    "id": "IMF-RUSSIA-FISCAL-RULE-2017",
+    "title": "IMF, Russian Federation: Selected Issues, 2017",
+    "kind": "макроэкономическое исследование",
+    "url": "https://www.elibrary.imf.org/view/journals/002/2017/198/article-A002-en.xml",
+    "coverage": {
+      "X-03": "Сравнение моделей бюджетных правил и нефтяных шоков."
+    }
+  },
+  {
+    "id": "IMF-RUSSIA-2020-ARTICLE-IV",
+    "title": "IMF, Russian Federation: 2020 Article IV Consultation",
+    "kind": "страновой доклад",
+    "url": "https://www.elibrary.imf.org/view/journals/002/2021/036/article-A001-en.xml",
+    "coverage": {
+      "X-03": "Пандемический спад, краткий и длительный нефтяной шок и финансовые буферы."
     }
   }
 ]
