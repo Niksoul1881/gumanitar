@@ -8547,5 +8547,23 @@
     "coverage": {
       "O-02": "Местный масштаб и множитель площади сферической проекции Меркатора."
     }
+  },
+  {
+    "id": "O03-ANSCOMBE-PAPER",
+    "url": "https://doi.org/10.1080/00031305.1973.10478966",
+    "title": "Anscombe, Graphs in Statistical Analysis",
+    "kind": "Источник",
+    "coverage": {
+      "O-03": "Пример четырёх наборов с близкими линейными сводками и разной геометрией."
+    }
+  },
+  {
+    "id": "O03-ANSCOMBE-DATA",
+    "url": "https://search.r-project.org/R/refmans/datasets/html/anscombe.html",
+    "title": "R datasets, Anscombe’s Quartet",
+    "kind": "Источник",
+    "coverage": {
+      "O-03": "Значения и описание учебных наборов для рисунка 6."
+    }
   }
 ]

@@ -220,5 +220,10 @@
     "kind": "data-figure",
     "credit": "Снайдер, USGS, 1987 · формула сферического Меркатора, расчёт проекта",
     "url": "https://pubs.usgs.gov/pp/1395/report.pdf#page=56"
+  },
+  "O-03-fig6-anscombe.svg": {
+    "kind": "data-figure",
+    "credit": "Anscombe (1973), набор datasets в R · график проекта",
+    "url": "https://search.r-project.org/R/refmans/datasets/html/anscombe.html"
   }
 }

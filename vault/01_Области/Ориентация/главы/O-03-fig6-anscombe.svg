@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="580" viewBox="0 0 640 580" role="img" aria-labelledby="title desc">
+<title id="title">Квартет Энскомба</title><desc id="desc">Четыре разных распределения точек на одинаковых осях от нуля до двадцати и от нуля до четырнадцати. Одна справочная прямая.</desc>
+<rect width="640" height="580" fill="#f7f4ee"/>
+<g font-family="system-ui,sans-serif" fill="#202830">
+<text x="35" y="46" font-size="29" font-weight="700">Корреляция почти одна. Форма — разная.</text>
+<text x="35" y="77" font-size="19">Учебные наборы Энскомба · оси одинаковы</text>
+<text x="50" y="122" font-size="22" font-weight="700">I</text>
+<path d="M50 140 V280 H295" fill="none" stroke="#66717a"/>
+<path d="M50 250 L295 150" fill="none" stroke="#9b5b16" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="27" y="152" font-size="16">14</text>
+<text x="50" y="302" font-size="16">0</text><text x="295" y="302" text-anchor="end" font-size="16">20</text>
+<circle cx="172.50" cy="199.60" r="5" fill="#245b85"/>
+<circle cx="148.00" cy="210.50" r="5" fill="#245b85"/>
+<circle cx="209.25" cy="204.20" r="5" fill="#245b85"/>
+<circle cx="160.25" cy="191.90" r="5" fill="#245b85"/>
+<circle cx="184.75" cy="196.70" r="5" fill="#245b85"/>
+<circle cx="221.50" cy="180.40" r="5" fill="#245b85"/>
+<circle cx="123.50" cy="207.60" r="5" fill="#245b85"/>
+<circle cx="99.00" cy="237.40" r="5" fill="#245b85"/>
+<circle cx="197.00" cy="171.60" r="5" fill="#245b85"/>
+<circle cx="135.75" cy="231.80" r="5" fill="#245b85"/>
+<circle cx="111.25" cy="223.20" r="5" fill="#245b85"/>
+<text x="350" y="122" font-size="22" font-weight="700">II</text>
+<path d="M350 140 V280 H595" fill="none" stroke="#66717a"/>
+<path d="M350 250 L595 150" fill="none" stroke="#9b5b16" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="327" y="152" font-size="16">14</text>
+<text x="350" y="302" font-size="16">0</text><text x="595" y="302" text-anchor="end" font-size="16">20</text>
+<circle cx="472.50" cy="188.60" r="5" fill="#245b85"/>
+<circle cx="448.00" cy="198.60" r="5" fill="#245b85"/>
+<circle cx="509.25" cy="192.60" r="5" fill="#245b85"/>
+<circle cx="460.25" cy="192.30" r="5" fill="#245b85"/>
+<circle cx="484.75" cy="187.40" r="5" fill="#245b85"/>
+<circle cx="521.50" cy="199.00" r="5" fill="#245b85"/>
+<circle cx="423.50" cy="218.70" r="5" fill="#245b85"/>
+<circle cx="399.00" cy="249.00" r="5" fill="#245b85"/>
+<circle cx="497.00" cy="188.70" r="5" fill="#245b85"/>
+<circle cx="435.75" cy="207.40" r="5" fill="#245b85"/>
+<circle cx="411.25" cy="232.60" r="5" fill="#245b85"/>
+<text x="50" y="350" font-size="22" font-weight="700">III</text>
+<path d="M50 368 V508 H295" fill="none" stroke="#66717a"/>
+<path d="M50 478 L295 378" fill="none" stroke="#9b5b16" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="27" y="380" font-size="16">14</text>
+<text x="50" y="530" font-size="16">0</text><text x="295" y="530" text-anchor="end" font-size="16">20</text>
+<circle cx="172.50" cy="433.40" r="5" fill="#245b85"/>
+<circle cx="148.00" cy="440.30" r="5" fill="#245b85"/>
+<circle cx="209.25" cy="380.60" r="5" fill="#245b85"/>
+<circle cx="160.25" cy="436.90" r="5" fill="#245b85"/>
+<circle cx="184.75" cy="429.90" r="5" fill="#245b85"/>
+<circle cx="221.50" cy="419.60" r="5" fill="#245b85"/>
+<circle cx="123.50" cy="447.20" r="5" fill="#245b85"/>
+<circle cx="99.00" cy="454.10" r="5" fill="#245b85"/>
+<circle cx="197.00" cy="426.50" r="5" fill="#245b85"/>
+<circle cx="135.75" cy="443.80" r="5" fill="#245b85"/>
+<circle cx="111.25" cy="450.70" r="5" fill="#245b85"/>
+<text x="350" y="350" font-size="22" font-weight="700">IV</text>
+<path d="M350 368 V508 H595" fill="none" stroke="#66717a"/>
+<path d="M350 478 L595 378" fill="none" stroke="#9b5b16" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="327" y="380" font-size="16">14</text>
+<text x="350" y="530" font-size="16">0</text><text x="595" y="530" text-anchor="end" font-size="16">20</text>
+<circle cx="448.00" cy="442.20" r="5" fill="#245b85"/>
+<circle cx="448.00" cy="450.40" r="5" fill="#245b85"/>
+<circle cx="448.00" cy="430.90" r="5" fill="#245b85"/>
+<circle cx="448.00" cy="419.60" r="5" fill="#245b85"/>
+<circle cx="448.00" cy="423.30" r="5" fill="#245b85"/>
+<circle cx="448.00" cy="437.60" r="5" fill="#245b85"/>
+<circle cx="448.00" cy="455.50" r="5" fill="#245b85"/>
+<circle cx="582.75" cy="383.00" r="5" fill="#245b85"/>
+<circle cx="448.00" cy="452.40" r="5" fill="#245b85"/>
+<circle cx="448.00" cy="428.90" r="5" fill="#245b85"/>
+<circle cx="448.00" cy="439.10" r="5" fill="#245b85"/>
+<text x="35" y="555" font-size="17">Пунктир: y = 3 + 0,5x · источник: Anscombe, 1973</text></g></svg>
