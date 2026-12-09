@@ -4695,7 +4695,7 @@
     "url": "https://history.state.gov/milestones/1989-1992/fall-of-communism",
     "coverage": {
       "H-34": "Падение Берлинской стены и региональные преобразования 1989 года.",
-      "S-17": "Создание «Солидарности», военное положение и переговоры."
+      "S-17": "Общественные движения и институциональный переход в Польше."
     }
   },
   {
@@ -5186,7 +5186,7 @@
     "kind": "учебный или исследовательский источник",
     "url": "https://openstax.org/books/introduction-sociology-3e/pages/21-2-social-movements",
     "coverage": {
-      "S-17": "Типология движений, мобилизация ресурсов и рамка требований."
+      "S-17": "Общественные движения и институциональный переход в Польше."
     }
   },
   {
@@ -5195,7 +5195,7 @@
     "kind": "учебный или исследовательский источник",
     "url": "https://eng.ipn.gov.pl/en/digital-resources/articles/7364%2CThe-elections-of-4-June-1989-The-defeat-of-the-communist-system-and-the-triumph-.html",
     "coverage": {
-      "S-17": "Условия и результаты частично свободных выборов."
+      "S-17": "Общественные движения и институциональный переход в Польше."
     }
   },
   {
@@ -7125,6 +7125,24 @@
     "url": "https://www.nobelprize.org/uploads/2018/06/ostrom_lecture.pdf#page=5",
     "coverage": {
       "S-16": "Коллективное действие, стимулы и управление общими ресурсами."
+    }
+  },
+  {
+    "id": "S17-REF-01",
+    "title": "assets.cambridge.org 9781107569843_excerpt.pdf#page=4",
+    "kind": "Источник",
+    "url": "https://assets.cambridge.org/97811075/69843/excerpt/9781107569843_excerpt.pdf#page=4",
+    "coverage": {
+      "S-17": "Общественные движения и институциональный переход в Польше."
+    }
+  },
+  {
+    "id": "S17-REF-05",
+    "title": "www.cambridge.org A4A4926D8BCB40269FB55582E870D7F1",
+    "kind": "Источник",
+    "url": "https://www.cambridge.org/core/books/states-and-social-revolutions/A4A4926D8BCB40269FB55582E870D7F1",
+    "coverage": {
+      "S-17": "Общественные движения и институциональный переход в Польше."
     }
   }
 ]
