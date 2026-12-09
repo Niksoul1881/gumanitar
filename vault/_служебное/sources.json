@@ -10688,5 +10688,95 @@
     "coverage": {
       "X-12": "Коронация 800 года и использование позднеантичных образцов."
     }
+  },
+  {
+    "id": "ECB-EMU-GOVERNANCE",
+    "title": "ECB, EMU Economic Governance",
+    "kind": "официальное описание",
+    "url": "https://www.ecb.europa.eu/ecb/orga/tasks/europe/emu/html/index.en.html",
+    "coverage": {
+      "X-13": "Денежная политика и национальная ответственность за бюджетную политику."
+    }
+  },
+  {
+    "id": "ECB-SINGLE-POLICY-2012",
+    "title": "ECB, Challenges to the Single Monetary Policy, 2012",
+    "kind": "выступление и методология",
+    "url": "https://www.ecb.europa.eu/press/key/date/2012/html/sp120920.en.html",
+    "coverage": {
+      "X-13": "Фрагментация, инструменты ЕЦБ и передача денежной политики."
+    }
+  },
+  {
+    "id": "ECB-IRS-CONVERGENCE",
+    "title": "ECB Data Portal, Long-Term Interest Rates",
+    "kind": "набор данных",
+    "url": "https://data.ecb.europa.eu/data/data-categories/financial-markets-and-interest-rates/interest-rate-statistics-convergence-purposes/long-term-interest-rates?layerType=AL",
+    "coverage": {
+      "X-13": "Серии IRS.M.{GR,ES,DE}.L.L40.CI.0000.EUR.N.Z, 2007–2016, годовое среднее доступных месяцев."
+    }
+  },
+  {
+    "id": "ECB-OMT-20120906",
+    "title": "ECB, Technical Features of Outright Monetary Transactions",
+    "kind": "официальное решение",
+    "url": "https://www.ecb.europa.eu/press/pr/date/2012/html/pr120906_1.en.html",
+    "coverage": {
+      "X-13": "Вторичный рынок, условия программ EFSF/ESM и цель."
+    }
+  },
+  {
+    "id": "BIS-ECB-RETROSPECTIVE-2019",
+    "title": "BIS, A Retrospective on Euro Area Monetary Policy",
+    "kind": "ретроспектива",
+    "url": "https://www.bis.org/speeches/20190612-retrospective-euro-area-monetary-policy-during-and-after-recent-financial-crisis",
+    "coverage": {
+      "X-13": "Исторический контекст, фрагментация и отсутствие операций по OMT."
+    }
+  },
+  {
+    "id": "ESM-GREECE-ASSISTANCE",
+    "title": "European Stability Mechanism, Financial Assistance for Greece",
+    "kind": "официальная справка",
+    "url": "https://www.esm.europa.eu/assistance/greece/explainer-esm-and-efsf-financial-assistance-greece",
+    "coverage": {
+      "X-13": "Первая и последующие программы поддержки."
+    }
+  },
+  {
+    "id": "ESM-BANK-DOOM-LOOP",
+    "title": "European Stability Mechanism, Breaking the Doom Loop",
+    "kind": "ретроспектива",
+    "url": "https://www.esm.europa.eu/publications/safeguarding-euro/breaking-doom-loop-towards-banking-union",
+    "coverage": {
+      "X-13": "Разные направления давления между банками и государствами."
+    }
+  },
+  {
+    "id": "ECB-SSM-20141104",
+    "title": "ECB, ECB Assumes Responsibility for Euro Area Banking Supervision",
+    "kind": "официальное сообщение",
+    "url": "https://www.ecb.europa.eu/press/pr/date/2014/html/pr141104.en.html",
+    "coverage": {
+      "X-13": "Начало выполнения надзорных задач в ноябре 2014 года."
+    }
+  },
+  {
+    "id": "IMF-GREECE-2010-EXPOST",
+    "title": "IMF, Ex Post Evaluation of the 2010 Stand-By Arrangement",
+    "kind": "оценка программы",
+    "url": "https://www.imf.org/en/publications/cr/issues/2016/12/31/greece-ex-post-evaluation-of-exceptional-access-under-the-2010-stand-by-arrangement-40639",
+    "coverage": {
+      "X-13": "Различие между бюджетной коррекцией, доверием и ростом."
+    }
+  },
+  {
+    "id": "EU-PARL-OPTIMUM-CURRENCY-AREAS",
+    "title": "European Parliament, Optimum Currency Areas",
+    "kind": "академическая справка",
+    "url": "https://www.europarl.europa.eu/workingpapers/econ/104/chap1_en.htm?textMode=on",
+    "coverage": {
+      "X-13": "Манделл и приспособление к неравномерным потрясениям через мобильность факторов."
+    }
   }
 ]

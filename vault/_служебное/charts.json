@@ -192,5 +192,21 @@
       "WDI-CHN-CAPITAL-FORMATION",
       "WDI-CHN-EXPORTS"
     ]
+  },
+  "X-13": {
+    "file": "X-13-ecb.csv",
+    "unit": "% годовых",
+    "labels": [
+      "Греция",
+      "Испания",
+      "Германия"
+    ],
+    "bounds": [
+      0,
+      25
+    ],
+    "sources": [
+      "ECB-IRS-CONVERGENCE"
+    ]
   }
 }
