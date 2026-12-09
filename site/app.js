@@ -887,10 +887,19 @@ function inlineDebateSection(debate){
  return box;
 }
 function appendReadingText(parent,text){
- for(const [i,part] of text.split(/(\*\*[^*]+\*\*|`[^`]+`)/).entries()){
+ for(const [i,part] of text.split(/(\*\*[^*]+\*\*|`[^`]+`|\$[\\A-Za-z0-9_{}.,%+*=\s()/−-]+\$)/).entries()){
   if(!part)continue;
   if(i%2===0)parent.append(document.createTextNode(part));
   else if(part.startsWith('**'))parent.append(el('strong',part.slice(2,-2)));
+  else if(part.startsWith('$')){
+   const formula=el('span','');formula.className='inline-math';
+   const source=part.slice(1,-1).replace(/\\tfrac\{(\d+)\}\{(\d+)\}/g,'($1/$2)')
+    .replace(/\\times/g,'×').replace(/\\approx/g,'≈').replace(/\\%/g,'%').replace(/\{,\}/g,',');
+   for(const [j,token] of source.split(/(_[A-Za-z0-9]+)/).entries()){
+    formula.append(j%2?el('sub',token.slice(1)):document.createTextNode(token));
+   }
+   parent.append(formula);
+  }
   else parent.append(el('code',part.slice(1,-1)));
  }
 }
@@ -956,7 +965,7 @@ function renderReading(markdown, out=$('reading'), outline=null){
    list.append(el('li',line.slice(2)));continue;
   }
   list=null;
-  const im=line.match(/^!\[([^\]]+)\]\(([A-Z]-\d+(?:(?:-mmd\d+)?\.svg|-[a-z0-9]+\.png))\)$/);
+  const im=line.match(/^!\[([^\]]+)\]\(([A-Z]-\d+(?:(?:-mmd\d+|-fig\d+-[a-z0-9]+(?:-[a-z0-9]+)*(?:-[a-z0-9]+)*(?:-[a-z0-9]+)*(?:-[a-z0-9]+)*)?\.svg|-[a-z0-9]+\.png))\)$/);
   if(im){
    pendingFigure=figureFor(im[2],im[1],++figureCount);out.append(pendingFigure.figure);
    const id=im[2].replace(/\.svg$/,'');

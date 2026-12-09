@@ -113,7 +113,7 @@ for path in (vault / "01_Области").rglob("*.md"):
             if line.startswith("- ") and " :: " in line:
                 question, answer = line[2:].split(" :: ", 1)
                 cards.append({"chapter": path.stem, "question": question, "answer": answer})
-    for name in re.findall(r"!\[[^\]]+\]\(([A-Z]-\d+(?:(?:-mmd\d+)?\.svg|-[a-z0-9]+\.png))\)", text):
+    for name in re.findall(r"!\[[^\]]+\]\(([A-Z]-\d+(?:(?:-mmd\d+|-fig\d+-[a-z0-9]+(?:-[a-z0-9]+)*(?:-[a-z0-9]+)*(?:-[a-z0-9]+)*(?:-[a-z0-9]+)*)?\.svg|-[a-z0-9]+\.png))\)", text):
         figure_chapters.setdefault(name, set()).add(path.stem)
         raw_image = (path.parent / name).read_bytes()
         (assets / name).write_bytes(raw_image)
