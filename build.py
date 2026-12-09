@@ -264,7 +264,8 @@ def write_payload(kind, value):
     return f"data/{name}"
 
 payloads = {"review": write_payload("review", cards), "sources": write_payload("sources", sources),
-            "glossary": write_payload("glossary", terms)}
+            "glossary": write_payload("glossary", terms),
+            "chartData": write_payload("chartData", [[id, chart.pop("raw")] for id, chart in charts.items()])}
 term_index = [{k: t[k] for k in ("id", "title", "en", "area")} for t in terms]
 # Index works already cited in public lessons. Do not ingest a personal reading plan.
 coverage_refs = {

@@ -35,10 +35,12 @@ assert(env.window.CATALOGUE.records.every(record=>!Object.hasOwn(record,'visual'
 assert.equal(env.window.CATALOGUE.sourceIds,undefined);
 for(const name of [...Object.values(env.window.CATALOGUE.chapters),...Object.values(env.window.CATALOGUE.payloads)])vm.runInContext(fs.readFileSync('site/'+name,'utf8'),env);
 vm.runInContext(fs.readFileSync('site/app.js','utf8'),env);
-for(const chart of Object.values(env.window.CATALOGUE.charts)){
+assert.match(env.window.CATALOGUE.payloads.chartData,/^data\/chartData\.[0-9a-f]{12}\.js$/);
+for(const [id,chart] of Object.entries(env.window.CATALOGUE.charts)){
  assert.equal(chart.rows,undefined,'Catalogue must not carry a second copy of chart observations');
- const rows=JSON.parse(vm.runInContext('JSON.stringify(chartRows('+JSON.stringify(chart)+'))',env));
- const csv=chart.raw.trim().split(/\r?\n/).slice(1).map(row=>row.split(','));
+ assert.equal(chart.raw,undefined,'Catalogue must defer the CSV');
+ const rows=JSON.parse(vm.runInContext('JSON.stringify(chartRows(fullChart('+JSON.stringify(id)+')))',env));
+ const csv=new Map(env.window.ENCYCLOPEDIA_DATA.chartData).get(id).trim().split(/\r?\n/).slice(1).map(row=>row.split(','));
  if(chart.series){
   const years=Array.from(new Set(csv.map(row=>Number(row[1])))).sort((a,b)=>a-b);
   assert.deepEqual(rows,years.map(year=>[year,...chart.series.map(country=>Number(csv.find(row=>row[0]===country&&Number(row[1])===year)[2]))]),chart.file);
@@ -564,8 +566,9 @@ assert.equal(get('atlas-data-points').children.length,2);
 assert.equal(get('atlas-observation-values').children.length,2);
 assert(links(get('atlas-observation-source')).includes('#source-WB-URBAN-BRA-IND'));
 get('atlas-observation-year').value='0';vm.runInContext('paintAtlasData()',env);
-assert(get('atlas-observation').textContent.startsWith(String(env.window.CATALOGUE.charts['D-09'].raw.trim().split(/\r?\n/)[1].split(',')[0])));
-assert.equal(get('atlas-observation-year').getAttribute('aria-valuetext'),String(env.window.CATALOGUE.charts['D-09'].raw.trim().split(/\r?\n/)[1].split(',')[0]));
+const atlasFirstYear=new Map(env.window.ENCYCLOPEDIA_DATA.chartData).get('D-09').trim().split(/\r?\n/)[1].split(',')[0];
+assert(get('atlas-observation').textContent.startsWith(atlasFirstYear));
+assert.equal(get('atlas-observation-year').getAttribute('aria-valuetext'),atlasFirstYear);
 console.log('Atlas data overlays: original country observations, selected year and registered source');
 
 const quizzes=env.window.LESSON_QUIZZES['E-01'];

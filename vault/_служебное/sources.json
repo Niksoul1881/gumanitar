@@ -4642,7 +4642,8 @@
     "kind": "первичный, библиотечный или исследовательский источник",
     "url": "https://www.nationalarchives.gov.uk/education/teaching-resources/partition-of-british-india/",
     "coverage": {
-      "H-33": "Архивные материалы о разделе, насилии и вынужденном перемещении."
+      "H-33": "Архивные материалы о разделе, насилии и вынужденном перемещении.",
+      "X-23": "Материалы раздела, свидетельства и карта от 17 августа 1947 года."
     }
   },
   {
@@ -6816,7 +6817,8 @@
     "kind": "правовой, архивный или исторический источник",
     "url": "https://www.legislation.gov.uk/ukpga/Geo6/10-11/30/enacted",
     "coverage": {
-      "H-33": "Правовой рубеж создания Индии и Пакистана."
+      "H-33": "Правовой рубеж создания Индии и Пакистана.",
+      "X-23": "Два доминиона, переход власти и режим княжеств."
     }
   },
   {
@@ -9646,7 +9648,8 @@
       "X-01": "Правовой статус исходных физических векторов.",
       "X-02": "Правовой статус современной подложки и координат.",
       "X-11": "Общественное достояние физической геометрии карты.",
-      "X-19": "Статус общественного достояния для физической геометрии карты."
+      "X-19": "Статус общественного достояния для физической геометрии карты.",
+      "X-23": "Условия использования физической геометрии обзорной карты."
     }
   },
   {
@@ -11622,6 +11625,123 @@
     "url": "https://dsl.richmond.edu/panorama/redlining/introduction",
     "coverage": {
       "X-22": "Исторические карты кредитной оценки и ограничения их причинной интерпретации."
+    }
+  },
+  {
+    "id": "UK-PARLIAMENT-INDIA-RAJ",
+    "title": "Парламент Великобритании, The Raj and Independence 1914–47",
+    "kind": "официальный исторический обзор",
+    "url": "https://www.parliament.uk/about/living-heritage/evolutionofparliament/legislativescrutiny/parliament-and-empire/parliament-and-the-american-colonies-before-1765/the-raj-and-independence-1914-47/",
+    "coverage": {
+      "X-23": "Парламентский контекст акта 1935 года и независимости."
+    }
+  },
+  {
+    "id": "INDIA-PRESIDENT-PARLIAMENT-ARCHIVE",
+    "title": "Архив президента Индии, о развитии парламентских учреждений",
+    "kind": "официальный документ",
+    "url": "https://www.presidentofindia.gov.in/sites/default/files/sp150517_1.pdf#page=10",
+    "coverage": {
+      "X-23": "Федеральная часть акта 1935 года и временные парламентские учреждения."
+    }
+  },
+  {
+    "id": "INDIA-CONSTITUTION-394-395",
+    "title": "Законодательный департамент Индии, Конституция, статьи 394–395",
+    "kind": "конституционный текст",
+    "url": "https://www.legislative.gov.in/static/uploads/2025/08/7af1daa22d65f9d04c00ae9b9aa5a799.pdf#page=510",
+    "coverage": {
+      "X-23": "Вступление в силу и отмена колониальных актов."
+    }
+  },
+  {
+    "id": "INDIA-CONSTITUTION-324-326",
+    "title": "India Code, Конституция, статьи 324–326 и примечания",
+    "kind": "конституционный текст",
+    "url": "https://upload.indiacode.nic.in/showfile?actid=AC_AN_91_150_00002_00002_1665722041433&filename=constitution_of_india.pdf&type=actfile#page=198",
+    "coverage": {
+      "X-23": "Полномочия избирательной комиссии, избирательное право, изменение порога возраста."
+    }
+  },
+  {
+    "id": "SHANI-INDIA-DEMOCRATIC-BOOK",
+    "title": "Орнит Шани, How India Became Democratic",
+    "kind": "научная книга",
+    "url": "https://doi.org/10.1017/9781107705722",
+    "coverage": {
+      "X-23": "Подготовка всеобщего взрослого избирательного права и регистрация."
+    }
+  },
+  {
+    "id": "SHANI-INDIA-DEMOCRATIC-INTRO",
+    "title": "Орнит Шани, введение и источники исследования",
+    "kind": "научная глава",
+    "url": "https://www.cambridge.org/core/books/how-india-became-democratic/introduction/A77781B9A1EA6D8222E070317A4E0AEB",
+    "coverage": {
+      "X-23": "Архивы и подход к анализу избирательных списков."
+    }
+  },
+  {
+    "id": "INDIA-LOK-SABHA-FAQ",
+    "title": "Палата народа, официальные вопросы и ответы",
+    "kind": "официальная справка",
+    "url": "https://sansad.in/ls/faq",
+    "coverage": {
+      "X-23": "Первые всеобщие выборы и формирование первой палаты."
+    }
+  },
+  {
+    "id": "INDIA-ECI-LOK-SABHA-FAQ",
+    "title": "Избирательная комиссия Индии, справка о первых выборах",
+    "kind": "официальная справка",
+    "url": "https://www.eci.gov.in/faq/1/5",
+    "coverage": {
+      "X-23": "Первые выборы 1951–1952 и конституционное основание."
+    }
+  },
+  {
+    "id": "INDIA-CONSTITUTION-TEXT",
+    "title": "Законодательный департамент Индии, Конституция",
+    "kind": "конституционный текст",
+    "url": "https://www.legislative.gov.in/static/uploads/2025/08/7af1daa22d65f9d04c00ae9b9aa5a799.pdf",
+    "coverage": {
+      "X-23": "Текст Конституции, в частности полномочия по изменению устройства штатов."
+    }
+  },
+  {
+    "id": "INDIA-1977-PIB",
+    "title": "Правительство Индии, историческая справка о чрезвычайном положении и выборах 1977 года",
+    "kind": "официальная историческая справка",
+    "url": "https://www.pib.gov.in/FactsheetDetails.aspx?Id=149224&lang=2&reg=48",
+    "coverage": {
+      "X-23": "Чрезвычайное положение и смена власти в 1977 году."
+    }
+  },
+  {
+    "id": "INDIA-AMBEDKAR-1948-DRAFT",
+    "title": "Верховный суд Индии, стенограмма Учредительного собрания за 4 ноября 1948 года",
+    "kind": "стенограмма",
+    "url": "https://api.sci.gov.in/AMB/pdf/Introductry%204%20nov%201948.pdf#page=9",
+    "coverage": {
+      "X-23": "Ответ Амбедкара на вопрос об административном заимствовании."
+    }
+  },
+  {
+    "id": "INDIA-STATES-REORGANISATION-1956",
+    "title": "India Code, States Reorganisation Act 1956",
+    "kind": "исторический законодательный акт",
+    "url": "https://www.indiacode.nic.in/bitstream/123456789/1680/1/a1956-37.pdf#page=1",
+    "coverage": {
+      "X-23": "Юридический порядок изменения территорий и названий."
+    }
+  },
+  {
+    "id": "INDIA-ECI-FIRST-REPORT-ARCHIVE",
+    "title": "Избирательная комиссия Индии, архив отчётов о первых всеобщих выборах",
+    "kind": "официальный архив",
+    "url": "https://www.eci.gov.in/miscellaneous-reports",
+    "coverage": {
+      "X-23": "Первый отчёт о выборах, число зарегистрированных и исключённая территория."
     }
   }
 ]

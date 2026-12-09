@@ -1086,6 +1086,7 @@ async function prepareOffline(){
  if(active!==lesson||$('chapter').hidden)return;
  const files=[sitePath(d.chapters[lesson]),...images.map(img=>useWebp&&img.getAttribute('data-webp-full')||img.src)];
  if(debateByChapter.has(lesson)&&d.payloads.debates)files.push(sitePath(d.payloads.debates));
+ if(d.charts[lesson]&&d.payloads.chartData)files.push(sitePath(d.payloads.chartData));
  const urls=[...new Set(files)];
  const current=()=>attempt===offlineAttempt&&!$('chapter').hidden&&active===lesson;
  let channel,finished=false;
@@ -1353,7 +1354,14 @@ function svgNode(tag,attrs,value){
  if(value)e.textContent=value;
  return e;
 }
-const parsedChartRows=new WeakMap();
+const parsedChartRows=new WeakMap(), chartsWithData=new WeakMap();
+function fullChart(id,chart=d.charts[id]){
+ if(!chart||chart.raw||chart.rows)return chart;
+ if(chartsWithData.has(chart))return chartsWithData.get(chart);
+ const row=window.ENCYCLOPEDIA_DATA.chartData?.find(([key])=>key===id);
+ if(!row)return;
+ const complete={...chart,raw:row[1]};chartsWithData.set(chart,complete);return complete;
+}
 function chartRows(chart){
  if(chart.rows)return chart.rows; // reader cached with older catalogue
  const cached=parsedChartRows.get(chart);if(cached)return cached;
@@ -1377,10 +1385,17 @@ function chartExplorer(id,title,chart){
  const group=el('details','');group.className='chart-explorer';
  group.append(el('summary','Исследовать данные графика'));
  let mounted=false;
- group.ontoggle=()=>{
-  if(!group.open||mounted)return;
-  mounted=true;mountChart(group,id,title,chart);
+ const status=el('div','');
+ const mount=()=>{
+  if(mounted)return;
+  const complete=fullChart(id,chart);
+  if(!complete){
+   if(!status.isConnected)group.append(status);
+   awaitPayload('chartData',status,mount,()=>group.isConnected);return;
+  }
+  status.remove?.();mounted=true;mountChart(group,id,title,complete);
  };
+ group.ontoggle=()=>{if(group.open)mount();};
  return group;
 }
 function mountChart(group,id,title,chart){
@@ -1686,9 +1701,18 @@ function mountAtlasData(){
  }
  atlasIndicator.value='';
  atlasIndicator.onchange=()=>{
-  const chart=d.charts[atlasIndicator.value];
-  if(chart){atlasObservationYear.max=String(chartRows(chart).length-1);atlasObservationYear.value=atlasObservationYear.max;}
-  paintAtlasData();
+  const id=atlasIndicator.value;
+  const show=()=>{
+   const chart=fullChart(id);
+   if(id&&d.charts[id]&&!chart){
+    paintAtlasData();
+    awaitPayload('chartData',$('atlas-observation-source'),show,()=>currentMode==='atlas'&&atlasIndicator.value===id);
+    return;
+   }
+   if(chart){atlasObservationYear.max=String(chartRows(chart).length-1);atlasObservationYear.value=atlasObservationYear.max;}
+   paintAtlasData();
+  };
+  show();
  };
  atlasObservationYear.addEventListener('input',paintAtlasData);
  paintAtlasData();
@@ -1699,7 +1723,9 @@ function paintAtlasData(){
  map.replaceChildren();list.replaceChildren();links.replaceChildren();
  $('atlas-observation-control').hidden=!spec;
  if(!spec){$('atlas-observation').textContent='Выбери показатель, чтобы показать наблюдения.';return;}
- const chart=d.charts[spec.id], row=chartRows(chart)[Number(atlasObservationYear.value)];
+ const chart=fullChart(spec.id);
+ if(!chart){$('atlas-observation-control').hidden=true;$('atlas-observation').textContent='Загружаю наблюдения…';return;}
+ const row=chartRows(chart)[Number(atlasObservationYear.value)];
  if(!row)return;
  const year=String(row[0]), fmt=new Intl.NumberFormat('ru-RU',{maximumFractionDigits:2});
  $('atlas-observation').textContent=year+' · '+chart.unit;
