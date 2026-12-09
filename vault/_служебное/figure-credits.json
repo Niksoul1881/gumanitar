@@ -240,5 +240,10 @@
     "kind": "data-figure",
     "credit": "Tversky и Kahneman, 1974, раздел Adjustment and Anchoring · рисунок проекта",
     "url": "https://pages.ucsd.edu/~mckenzie/TverskyKahneman1974Science.pdf"
+  },
+  "K-06.svg": {
+    "kind": "data-figure",
+    "credit": "Lally и соавторы, 2010, таблица 2 · визуализация сводных чисел проекта",
+    "url": "https://onlinelibrary.wiley.com/doi/pdf/10.1002/ejsp.674"
   }
 }

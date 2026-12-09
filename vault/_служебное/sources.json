@@ -8908,5 +8908,50 @@
     "coverage": {
       "K-05": "Предсказание качества и количества результатов внутренней мотивацией и стимулами."
     }
+  },
+  {
+    "id": "WOOD-RUNGER-HABIT",
+    "title": "Wood и Rünger, Psychology of Habit, 2016",
+    "kind": "исследовательский обзор",
+    "url": "https://doi.org/10.1146/annurev-psych-122414-033417",
+    "coverage": {
+      "K-06": "Повторения в контексте и отношение привычек к целям."
+    }
+  },
+  {
+    "id": "GARDNER-SRBAI",
+    "title": "Gardner и соавторы, Towards parsimony in habit measurement, 2012",
+    "kind": "исследование измерений",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3552971/",
+    "coverage": {
+      "K-06": "Самоотчётная шкала автоматичности и отличие от частоты."
+    }
+  },
+  {
+    "id": "GOLLWITZER-SHEERAN-2006",
+    "title": "Gollwitzer и Sheeran, Implementation intentions and goal achievement, 2006",
+    "kind": "метаанализ",
+    "url": "https://www.socmot.uni-konstanz.de/publications/implementation-intentions-and-goal-achievement-meta-analysis-effects-and-processes",
+    "coverage": {
+      "K-06": "Планирование связи условия и действия."
+    }
+  },
+  {
+    "id": "LALLY-HABIT-2010",
+    "title": "Lally и соавторы, How are habits formed, 2010",
+    "kind": "продольное исследование",
+    "url": "https://onlinelibrary.wiley.com/doi/pdf/10.1002/ejsp.674",
+    "coverage": {
+      "K-06": "Разброс модельных сроков в таблице 2 и наблюдения вокруг пропусков."
+    }
+  },
+  {
+    "id": "WOOD-TAM-WITT-CONTEXT",
+    "title": "Wood, Tam и Guerrero Witt, Changing Circumstances, Disrupting Habits, 2005",
+    "kind": "эмпирическая статья",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/15982113/",
+    "coverage": {
+      "K-06": "Изменения контекста и повторяемых действий после перевода студентов."
+    }
   }
 ]
