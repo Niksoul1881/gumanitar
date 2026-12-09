@@ -6420,5 +6420,50 @@
     "coverage": {
       "H-27": "Подготовка реформы и работа комитетов."
     }
+  },
+  {
+    "id": "h29-july-crisis-2018",
+    "title": "1914-1918 Online. July Crisis 1914, версия 1.1",
+    "kind": "музейный или исследовательский источник",
+    "url": "https://encyclopedia.1914-1918-online.net/wp-content/uploads/2023/01/ams/1059461/pdf/1914-1918-Online-july_crisis_1914-2018-09-20-V1.1.pdf#page=9",
+    "coverage": {
+      "H-29": "Ультиматум и дипломатический контекст."
+    }
+  },
+  {
+    "id": "h29-july-crisis-2017-p4",
+    "title": "1914-1918 Online. July Crisis 1914, с. 4",
+    "kind": "музейный или исследовательский источник",
+    "url": "https://encyclopedia.1914-1918-online.net/wp-content/uploads/2023/01/ams/959198/pdf/1914-1918-Online-july_crisis_1914-2017-01-06.pdf#page=4",
+    "coverage": {
+      "H-29": "Австро-германское обсуждение до предъявления ультиматума."
+    }
+  },
+  {
+    "id": "h29-july-crisis-2017-p7",
+    "title": "1914-1918 Online. July Crisis 1914, с. 7",
+    "kind": "музейный или исследовательский источник",
+    "url": "https://encyclopedia.1914-1918-online.net/wp-content/uploads/2023/01/ams/959198/pdf/1914-1918-Online-july_crisis_1914-2017-01-06.pdf#page=7",
+    "coverage": {
+      "H-29": "Посредничество Грея и ожидания относительно британской позиции."
+    }
+  },
+  {
+    "id": "h29-iwm-aug4",
+    "title": "Imperial War Museums. 4 August 1914",
+    "kind": "музейный или исследовательский источник",
+    "url": "https://www.iwm.org.uk/sites/default/files/press-release/4_August_1914_Factsheet.pdf#page=3",
+    "coverage": {
+      "H-29": "Последовательность событий с Бельгией и британское объявление войны."
+    }
+  },
+  {
+    "id": "h29-nam-timeline",
+    "title": "National Army Museum. First World War Timeline",
+    "kind": "музейный или исследовательский источник",
+    "url": "https://ww1.nam.ac.uk/timeline/",
+    "coverage": {
+      "H-29": "Хронология отдельных решений лета 1914 года."
+    }
   }
 ]
