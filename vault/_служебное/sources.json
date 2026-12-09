@@ -9981,5 +9981,86 @@
     "coverage": {
       "X-05": "Происхождение переписей и исходных оценок для России."
     }
+  },
+  {
+    "id": "RVB-PUSHKIN-BRONZE-HORSEMAN",
+    "title": "А. С. Пушкин, Медный всадник, РВБ",
+    "kind": "первичный литературный текст",
+    "url": "https://rvb.ru/pushkin/01text/02poems/01poems/0795.htm",
+    "coverage": {
+      "X-06": "Смена масштаба между вступлением, Евгением и памятником."
+    }
+  },
+  {
+    "id": "RVB-BONDI-BRONZE-HORSEMAN",
+    "title": "С. М. Бонди, комментарий к «Медному всаднику»",
+    "kind": "академический комментарий",
+    "url": "https://rvb.ru/pushkin/02comm/0795.htm",
+    "coverage": {
+      "X-06": "Стилистические повороты и повторы мотивов."
+    }
+  },
+  {
+    "id": "RVB-GOGOL-DEAD-SOULS-XI",
+    "title": "Н. В. Гоголь, Мёртвые души, том I, глава XI, РВБ",
+    "kind": "первичный литературный текст",
+    "url": "https://rvb.ru/gogol/01text/vol_06/01_mertvye_dushi/0132-11.htm",
+    "coverage": {
+      "X-06": "Обращение к читателю и масштаб финального образа."
+    }
+  },
+  {
+    "id": "RVB-GOGOL-DEAD-SOULS-VOL-6",
+    "title": "Н. В. Гоголь, Мёртвые души, оглавление академического тома",
+    "kind": "оглавление издания",
+    "url": "https://rvb.ru/gogol/toc_vol_06.htm",
+    "coverage": {
+      "X-06": "Различие основного текста, редакций и комментариев."
+    }
+  },
+  {
+    "id": "FEB-CHEKHOV-SAKHALIN-III",
+    "title": "А. П. Чехов, Остров Сахалин, глава III, ФЭБ",
+    "kind": "академический текст",
+    "url": "https://feb-web.ru/feb/chekhov/texts/sp0/spe/spe-039-.htm",
+    "coverage": {
+      "X-06": "Описание способа сбора сведений и оговорки к точности."
+    }
+  },
+  {
+    "id": "PRLIB-CHEKHOV-SAKHALIN",
+    "title": "Президентская библиотека, Чехов в цифровых фондах",
+    "kind": "обзор коллекции",
+    "url": "https://www.prlib.ru/news/658872",
+    "coverage": {
+      "X-06": "Контекст сахалинской поездки и публикации записок."
+    }
+  },
+  {
+    "id": "HARRINGTON-AKHMATOVA-CANON",
+    "title": "Alexandra Harrington, Canon, Canonisation, and Cult",
+    "kind": "академическая глава",
+    "url": "https://durham-repository.worktribe.com/output/1642929/golden-mouthed-anna-of-all-the-russias-canon-canonisation-and-cult",
+    "coverage": {
+      "X-06": "Передача «Реквиема» и история формирования канона."
+    }
+  },
+  {
+    "id": "FOUNTAIN-HOUSE-AKHMATOVA-EXHIBITION",
+    "title": "Музей Анны Ахматовой, Подлинность судьбы",
+    "kind": "описание выставки",
+    "url": "https://www.akhmatova.spb.ru/page49861517",
+    "coverage": {
+      "X-06": "Музейный отбор рукописей и предметов."
+    }
+  },
+  {
+    "id": "ESP-ALEKSEEV-FLOOD-1824",
+    "title": "Environment & Society Portal, Painting: The St. Petersburg Flood of 1824",
+    "kind": "историческая репродукция",
+    "url": "https://www.environmentandsociety.org/mml/painting-st-petersburg-flood-1824",
+    "coverage": {
+      "X-06": "Живописное изображение Карусельной площади и сведения об авторстве и общественном достоянии."
+    }
   }
 ]

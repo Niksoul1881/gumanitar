@@ -293,5 +293,11 @@
     "kind": "data-figure",
     "credit": "Всемирный банк, World Development Indicators · общие коэффициенты рождения и смерти",
     "url": "https://data.worldbank.org/indicator/SP.DYN.CBRT.IN?locations=RU"
+  },
+  "X-06-flood.png": {
+    "kind": "illustrative",
+    "credit": "Фёдор Алексеев · Environment & Society Portal",
+    "url": "https://www.environmentandsociety.org/mml/painting-st-petersburg-flood-1824",
+    "license": "Общественное достояние (Public Domain Mark 1.0)"
   }
 }

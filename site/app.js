@@ -711,8 +711,8 @@ function figureFor(filename, alt, number){
   if(credit.license)evidence.append(el('small',credit.license));
  }
  if(credit?.kind==='illustrative'){
-  const history=el('a','История рисунка в репозитории');history.href=credit.url;
-  evidence.append(el('span',credit.credit),history,el('small','Лицензия не указана в материалах главы.'));
+  const origin=el('a',credit.license?'Источник иллюстрации':'История рисунка в репозитории');origin.href=credit.url;
+  evidence.append(el('span',credit.credit),origin,el('small',credit.license||'Лицензия не указана в материалах главы.'));
  }
  if(!credit&&!chart&&!d.diagramFigures.includes(filename)){
   const pending=el('small','Происхождение и лицензия рисунка пока не проверены.');pending.className='figure-credit-pending';evidence.append(pending);
