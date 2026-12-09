@@ -9649,7 +9649,8 @@
       "X-02": "Правовой статус современной подложки и координат.",
       "X-11": "Общественное достояние физической геометрии карты.",
       "X-19": "Статус общественного достояния для физической геометрии карты.",
-      "X-23": "Условия использования физической геометрии обзорной карты."
+      "X-23": "Условия использования физической геометрии обзорной карты.",
+      "X-24": "Общественное достояние для физической геометрии карты."
     }
   },
   {
@@ -11742,6 +11743,105 @@
     "url": "https://www.eci.gov.in/miscellaneous-reports",
     "coverage": {
       "X-23": "Первый отчёт о выборах, число зарегистрированных и исключённая территория."
+    }
+  },
+  {
+    "id": "X24-UNSC-47-1948",
+    "title": "Библиотека ООН, резолюция Совета Безопасности 47 (1948)",
+    "kind": "международный документ",
+    "url": "https://digitallibrary.un.org/record/111955",
+    "coverage": {
+      "X-24": "Рекомендованная последовательность мер и условия плебисцита."
+    }
+  },
+  {
+    "id": "X24-KARACHI-1949",
+    "title": "Реестр договоров ООН, Карачи, 27 июля 1949 года",
+    "kind": "международное соглашение",
+    "url": "https://treaties.un.org/Pages/showDetails.aspx?objid=08000002801573a6",
+    "coverage": {
+      "X-24": "Место, дата и предмет соглашения о линии прекращения огня."
+    }
+  },
+  {
+    "id": "X24-UNMOGIP",
+    "title": "ООН, миссия UNMOGIP",
+    "kind": "официальная справка",
+    "url": "https://peacekeeping.un.org/en/factsheet/unmogip",
+    "coverage": {
+      "X-24": "Задачи исторического международного наблюдения."
+    }
+  },
+  {
+    "id": "X24-SIMLA-INDIA-1972",
+    "title": "МИД Индии, текст Симлского соглашения",
+    "kind": "международное соглашение",
+    "url": "https://www.mea.gov.in/Portal/LegalTreatiesDoc/PA72B1578.pdf#page=2",
+    "coverage": {
+      "X-24": "Симлское соглашение, линия контроля и оговорка о позициях сторон."
+    }
+  },
+  {
+    "id": "X24-SIMLA-UN-1972",
+    "title": "ООН, архив Peacemaker",
+    "kind": "международное соглашение",
+    "url": "https://peacemaker.un.org/sites/default/files/document/files/2024/05/in20pk720702simla20agreement.pdf",
+    "coverage": {
+      "X-24": "Текст Симлского соглашения в архиве ООН."
+    }
+  },
+  {
+    "id": "X24-BANGLADESH-LOC",
+    "title": "Библиотека Конгресса США, Bangladesh: a country study, хронология",
+    "kind": "историческое исследование",
+    "url": "https://tile.loc.gov/storage-services/master/frd/frdcstdy/ba/bangladeshcountr00heit/bangladeshcountr00heit.pdf#page=21",
+    "coverage": {
+      "X-24": "Хронология выборов, политических событий и появления Бангладеш."
+    }
+  },
+  {
+    "id": "X24-BANGLADESH-CONSTITUTION",
+    "title": "Бангладеш, Конституция и исторические акты",
+    "kind": "конституционный текст",
+    "url": "https://bdlaws.minlaw.gov.bd/act-details-367.html",
+    "coverage": {
+      "X-24": "Различение провозглашения 26 марта и акта 10 апреля 1971 года."
+    }
+  },
+  {
+    "id": "X24-INDUS-UNTC-1960",
+    "title": "ООН, карточка договора о водах Инда",
+    "kind": "международное соглашение",
+    "url": "https://treaties.un.org/Pages/showDetails.aspx?clang=_en&objid=0800000280135336",
+    "coverage": {
+      "X-24": "Карачи, предмет и исходные стороны договора."
+    }
+  },
+  {
+    "id": "X24-INDUS-WB-ANNOUNCEMENT",
+    "title": "Всемирный банк, историческое сообщение о подписании",
+    "kind": "исторический документ",
+    "url": "https://documents1.worldbank.org/curated/en/127721589378651773/pdf/Announcement-of-Indus-Water-Treaty-Signed-on-September-19-1960.pdf",
+    "coverage": {
+      "X-24": "Дата и сведения о подписании договора о водах Инда."
+    }
+  },
+  {
+    "id": "X24-INDUS-WB-FACTS",
+    "title": "Всемирный банк, справка о договоре и роли банка",
+    "kind": "официальная справка",
+    "url": "https://www.worldbank.org/en/brief/2018/07/11/fact-sheet-the-indus-waters-treaty-1960-and-the-world-bank",
+    "coverage": {
+      "X-24": "Ограниченная роль банка и предусмотренные процедуры."
+    }
+  },
+  {
+    "id": "X24-LAHORE-1999",
+    "title": "ООН, Лахорская декларация, архив Peacemaker",
+    "kind": "международная декларация",
+    "url": "https://peacemaker.un.org/en/node/9233",
+    "coverage": {
+      "X-24": "Лахорская декларация о диалоге и снижении риска."
     }
   }
 ]
