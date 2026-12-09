@@ -51,11 +51,13 @@ const mime={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=u
   assert.equal(await sourceItem.locator('a').getAttribute('href'),'https://www.nber.org/papers/w9931');
   const blocks=await page.evaluate(()=>{
    const fragment=document.createElement('div');
-   renderReading(['| **Польза** | [Документ](https://example.com/doc) |','|---|---|','| $P_1$ | [[O-10]] |','','> [!question]- Проверка','> Первый абзац','>','> [Документ](https://example.com/doc) и **вывод**.','', '- <b>текст</b> [тест](javascript:alert(1))'].join('\n'),fragment);
+   renderReading(['| **Польза** | [Документ](https://example.com/doc) |','|---|---|','| $P_1$ | [[O-10]] |','','$(p-y)^2>0$ и $x<2$.','','> [!question]- Проверка','> Первый абзац','>','> [Документ](https://example.com/doc) и **вывод**.','', '- <b>текст</b> [тест](javascript:alert(1))'].join('\n'),fragment);
    return {
     bold:fragment.querySelector('th strong')?.textContent,
     tableLink:fragment.querySelector('th a')?.getAttribute('href'),
     formula:fragment.querySelector('td sub')?.textContent,
+    exponent:fragment.querySelector('p .inline-math sup')?.textContent,
+    inequality:[...fragment.querySelectorAll('p .inline-math')].map(n=>n.textContent),
     wiki:fragment.querySelector('td a')?.getAttribute('href'),
     callout:fragment.querySelector('details a')?.getAttribute('href'),
     paragraphs:fragment.querySelectorAll('details p').length,
@@ -66,6 +68,8 @@ const mime={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=u
   assert.equal(blocks.bold,'Польза');
   assert.equal(blocks.tableLink,'https://example.com/doc');
   assert.equal(blocks.formula,'1');
+  assert.equal(blocks.exponent,'2');
+  assert.deepEqual(blocks.inequality,['(p-y)2>0','x<2']);
   assert.match(blocks.wiki,/O-10/);
   assert.equal(blocks.callout,'https://example.com/doc');
   assert.equal(blocks.paragraphs,2);
