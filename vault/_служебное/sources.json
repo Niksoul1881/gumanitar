@@ -7778,5 +7778,32 @@
     "coverage": {
       "F-02": "Дедуктивное следование, индуктивная поддержка и абдукция."
     }
+  },
+  {
+    "id": "F04-REF-01",
+    "title": "plato.stanford.edu descartes-epistemology",
+    "kind": "Источник",
+    "url": "https://plato.stanford.edu/entries/descartes-epistemology/",
+    "coverage": {
+      "F-04": "Картезианское сомнение, когито и скептицизм."
+    }
+  },
+  {
+    "id": "F04-REF-02",
+    "title": "plato.stanford.edu skepticism",
+    "kind": "Источник",
+    "url": "https://plato.stanford.edu/entries/skepticism/",
+    "coverage": {
+      "F-04": "Картезианское сомнение, когито и скептицизм."
+    }
+  },
+  {
+    "id": "F04-REF-03",
+    "title": "www.earlymoderntexts.com descartes1641.pdf",
+    "kind": "Источник",
+    "url": "https://www.earlymoderntexts.com/assets/pdfs/descartes1641.pdf",
+    "coverage": {
+      "F-04": "Картезианское сомнение, когито и скептицизм."
+    }
   }
 ]
