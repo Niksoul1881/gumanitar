@@ -7230,5 +7230,32 @@
     "coverage": {
       "A-14": "Культурное сравнение, релятивизм и универсальные критерии."
     }
+  },
+  {
+    "id": "A03-REF-01",
+    "title": "openstax.org 11-2-defining-family-and-household",
+    "kind": "Источник",
+    "url": "https://openstax.org/books/introduction-anthropology/pages/11-2-defining-family-and-household",
+    "coverage": {
+      "A-03": "Родство, проживание, брак и распределение ухода."
+    }
+  },
+  {
+    "id": "A03-REF-02",
+    "title": "openstax.org 11-3-reckoning-kinship-across-cultures",
+    "kind": "Источник",
+    "url": "https://openstax.org/books/introduction-anthropology/pages/11-3-reckoning-kinship-across-cultures",
+    "coverage": {
+      "A-03": "Родство, проживание, брак и распределение ухода."
+    }
+  },
+  {
+    "id": "A03-REF-03",
+    "title": "openstax.org 11-4-marriage-and-families-across-cultures",
+    "kind": "Источник",
+    "url": "https://openstax.org/books/introduction-anthropology/pages/11-4-marriage-and-families-across-cultures",
+    "coverage": {
+      "A-03": "Родство, проживание, брак и распределение ухода."
+    }
   }
 ]
