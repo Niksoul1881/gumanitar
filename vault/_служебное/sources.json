@@ -8493,5 +8493,32 @@
     "coverage": {
       "O-10": "Спрос, предложение, ценовые ограничения и рыночные данные."
     }
+  },
+  {
+    "id": "F29-REF-01",
+    "title": "plato.stanford.edu beauvoir",
+    "kind": "Источник",
+    "url": "https://plato.stanford.edu/entries/beauvoir/",
+    "coverage": {
+      "F-29": "Структуры опыта, свобода и фактичность."
+    }
+  },
+  {
+    "id": "F29-REF-02",
+    "title": "plato.stanford.edu existentialism",
+    "kind": "Источник",
+    "url": "https://plato.stanford.edu/entries/existentialism/",
+    "coverage": {
+      "F-29": "Структуры опыта, свобода и фактичность."
+    }
+  },
+  {
+    "id": "F29-REF-03",
+    "title": "plato.stanford.edu phenomenology",
+    "kind": "Источник",
+    "url": "https://plato.stanford.edu/entries/phenomenology/",
+    "coverage": {
+      "F-29": "Структуры опыта, свобода и фактичность."
+    }
   }
 ]
