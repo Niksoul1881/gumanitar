@@ -7257,5 +7257,32 @@
     "coverage": {
       "A-03": "Родство, проживание, брак и распределение ухода."
     }
+  },
+  {
+    "id": "A04-REF-01",
+    "title": "classiques.uqam.ca essai_sur_le_don.html",
+    "kind": "Источник",
+    "url": "https://classiques.uqam.ca/classiques/mauss_marcel/socio_et_anthropo/2_essai_sur_le_don/essai_sur_le_don.html",
+    "coverage": {
+      "A-04": "Дар, взаимность и условия обмена."
+    }
+  },
+  {
+    "id": "A04-REF-02",
+    "title": "classiques.uqam.ca essai_sur_le_don_tdm.html",
+    "kind": "Источник",
+    "url": "https://classiques.uqam.ca/classiques/mauss_marcel/socio_et_anthropo/2_essai_sur_le_don/essai_sur_le_don_tdm.html",
+    "coverage": {
+      "A-04": "Дар, взаимность и условия обмена."
+    }
+  },
+  {
+    "id": "A04-REF-03",
+    "title": "openstax.org 7-6-exchange-value-and-consumption",
+    "kind": "Источник",
+    "url": "https://openstax.org/books/introduction-anthropology/pages/7-6-exchange-value-and-consumption",
+    "coverage": {
+      "A-04": "Дар, взаимность и условия обмена."
+    }
   }
 ]
