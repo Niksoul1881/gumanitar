@@ -222,5 +222,24 @@
     "sources": [
       "EUROSTAT-MIGR-ASYAPPCTZA"
     ]
+  },
+  "X-17": {
+    "file": "X-17-oil-wdi.csv",
+    "unit": "% ВВП",
+    "labels": [
+      "Саудовская Аравия",
+      "Кувейт",
+      "ОАЭ",
+      "Оман",
+      "Бахрейн",
+      "Катар"
+    ],
+    "bounds": [
+      0,
+      70
+    ],
+    "sources": [
+      "WB-OIL-RENTS-WDI"
+    ]
   }
 }

@@ -202,12 +202,15 @@ for id, chart in charts.items():
     else:
         assert fields[0] == "year" and len(fields) == len(chart["labels"]) + 1
         assert len(values) >= 2 and all(len(row) == len(fields) for row in values)
-        chart["rows"] = [[int(year), *map(float, numbers)] for year, *numbers in values]
+        chart["rows"] = [[int(year), *(float(n) if n.strip() else None for n in numbers)] for year, *numbers in values]
+        assert all(any(value is not None for value in row[1:]) for row in chart["rows"])
+        assert all(any(row[i] is not None for row in chart["rows"]) for i in range(1, len(fields)))
+    points = [n for row in chart["rows"] for n in row[1:] if n is not None]
     if bounds := chart.get("bounds"):
         low, high = bounds
         assert isfinite(low) and isfinite(high) and low < high
-        assert all(low <= number <= high for row in chart["rows"] for number in row[1:])
-    assert all(isfinite(number) for row in chart["rows"] for number in row)
+        assert all(low <= number <= high for number in points)
+    assert all(map(isfinite, points))
     years = [row[0] for row in chart["rows"]]
     assert years == sorted(set(years))
     for src in chart["sources"]:
@@ -299,6 +302,8 @@ for debate in debates:
     for version in debate["versions"]:
         assert version["sources"]
         assert all(chapter in source_by_id[id]["coverage"] for id in version["sources"])
+debate_index = [{k: d[k] for k in ("id", "chapter", "question")} for d in debates]
+payloads["debates"] = write_payload("debates", debates)
 people = json.loads((vault / "_служебное/people.json").read_text(encoding="utf-8"))
 assert len({person["id"] for person in people}) == len(people)
 for person in people:
@@ -346,7 +351,7 @@ payloads["areaChecks"] = write_payload("areaChecks", [[code, guide["checks"]] fo
 
 palette = json.loads((root / "area-palette.json").read_text(encoding="utf-8"))
 assert set(palette) == set(areas) and all(re.fullmatch(r"#[0-9A-Fa-f]{6}", color) for color in palette.values())
-data = {"areaPalette": palette, "areaGuides": {code: {"why": guide["why"]} for code, guide in area_guides.items()}, "reviewCounts": Counter(c["chapter"] for c in cards), "reviewHashes": review_hash_deltas, "dailyCards": daily_cards, "fullText": search_entry, "people": people, "debates": debates, "books": list(books.values()), "payloads": payloads, "assetSizes": asset_sizes, "mediaPreviews": media_previews, "figureCredits": figure_credits, "diagramFigures": sorted(generated_figures), "charts": charts, "terms": term_index, "timeline": timeline, "assessment": assessment, "areas": areas, "chapters": lesson_index, "records": [{key: value for key, value in record.items() if key != "visual"} for record in records.values()], "weeks": weeks, "standaloneSourceIds": standalone_source_ids}
+data = {"areaPalette": palette, "areaGuides": {code: {"why": guide["why"]} for code, guide in area_guides.items()}, "reviewCounts": Counter(c["chapter"] for c in cards), "reviewHashes": review_hash_deltas, "dailyCards": daily_cards, "fullText": search_entry, "people": people, "debates": debate_index, "books": list(books.values()), "payloads": payloads, "assetSizes": asset_sizes, "mediaPreviews": media_previews, "figureCredits": figure_credits, "diagramFigures": sorted(generated_figures), "charts": charts, "terms": term_index, "timeline": timeline, "assessment": assessment, "areas": areas, "chapters": lesson_index, "records": [{key: value for key, value in record.items() if key != "visual"} for record in records.values()], "weeks": weeks, "standaloneSourceIds": standalone_source_ids}
 (root/"site/catalogue.js").write_text("window.CATALOGUE = " + json.dumps(data, ensure_ascii=False, separators=(",", ":")) + ";\n", encoding="utf-8")
 public_base = "https://niksoul1881.github.io/gumanitar/"
 site_dir = root / "site"

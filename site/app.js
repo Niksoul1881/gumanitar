@@ -881,9 +881,15 @@ function inlineDebateSection(debate){
  let initialized=false;
  box.ontoggle=()=>{
   if(!box.open||initialized)return;
-  initialized=true;
-  const more=el('a','Открыть в разделе споров →');more.href='#debate-'+debate.id;
-  content.append(...debateComparison(debate),more);
+  const mount=()=>{
+   const details=fullDebate(debate);
+   if(!details){awaitPayload('debates',content,mount,()=>box.isConnected);return;}
+   if(initialized)return;
+   initialized=true;
+   const more=el('a','Открыть в разделе споров →');more.href='#debate-'+debate.id;
+   content.replaceChildren(...debateComparison(details),more);
+  };
+  mount();
  };
  return box;
 }
@@ -1078,7 +1084,9 @@ async function prepareOffline(){
  status.textContent='Подготовка офлайн-копии…';
  const useWebp=images.some(img=>img.hasAttribute('data-webp-full'))&&await supportsWebp();
  if(active!==lesson||$('chapter').hidden)return;
- const urls=[...new Set([sitePath(d.chapters[lesson]),...images.map(img=>useWebp&&img.getAttribute('data-webp-full')||img.src)])];
+ const files=[sitePath(d.chapters[lesson]),...images.map(img=>useWebp&&img.getAttribute('data-webp-full')||img.src)];
+ if(debateByChapter.has(lesson)&&d.payloads.debates)files.push(sitePath(d.payloads.debates));
+ const urls=[...new Set(files)];
  const current=()=>attempt===offlineAttempt&&!$('chapter').hidden&&active===lesson;
  let channel,finished=false;
  const finish=message=>{
@@ -1361,7 +1369,7 @@ function chartRows(chart){
    grid.get(y).set(country,Number(value));
   }
   rows=[...grid].sort(([a],[b])=>a-b).map(([y,points])=>[y,...chart.series.map(country=>points.get(country))]);
- }else rows=values.map(row=>row.map(Number));
+ }else rows=values.map(row=>row.map(cell=>cell.trim()===''?null:Number(cell)));
  parsedChartRows.set(chart,rows);
  return rows;
 }
@@ -1376,7 +1384,7 @@ function chartExplorer(id,title,chart){
  return group;
 }
 function mountChart(group,id,title,chart){
- const {labels}=chart, rows=chartRows(chart), first=rows[0][0], last=rows.at(-1)[0], all=rows.flatMap(row=>row.slice(1));
+ const {labels}=chart, rows=chartRows(chart), first=rows[0][0], last=rows.at(-1)[0], all=rows.flatMap(row=>row.slice(1)).filter(Number.isFinite);
  const [min,max]=chart.bounds||[Math.min(0,...all),Math.max(0,...all)], span=max-min||1;
  const x=year=>70+(year-first)/(last-first)*510, y=v=>207-(v-min)/span*166;
  const fmt=new Intl.NumberFormat('ru-RU',{maximumFractionDigits:3});
@@ -1394,7 +1402,12 @@ function mountChart(group,id,title,chart){
  const legends=el('fieldset','');legends.className='data-legend';
  legends.append(el('legend','Ряды на графике'));
  for(const [i,name] of labels.entries()){
-  const line=svgNode('polyline',{points:rows.map(r=>x(r[0])+','+y(r[i+1])).join(' '),class:'data-series series-'+i});
+  let connected=false;
+  const path=rows.map(r=>{
+   if(!Number.isFinite(r[i+1])){connected=false;return '';}
+   const point=(connected?'L':'M')+x(r[0])+','+y(r[i+1]);connected=true;return point;
+  }).join(' ');
+  const line=svgNode('path',{d:path,class:'data-series series-'+i});
   lines.push(line);chartSvg.append(line);
   dots.push(svgNode('circle',{r:5,class:'data-dot series-'+i}));
   const legend=el('label',''), check=el('input',''), swatch=el('span','');
@@ -1415,10 +1428,12 @@ function mountChart(group,id,title,chart){
   for(const [i,name] of labels.entries()){
    const shown=filters[i].checked;
    filters[i].disabled=shown&&selected===1&&filters.length>1;
-   for(const node of [lines[i],dots[i]]){if(shown)node.removeAttribute?.('hidden');else node.setAttribute('hidden','');}
-   if(!shown)continue;
-   dots[i].setAttribute('cx',px);dots[i].setAttribute('cy',y(row[i+1]));
-   values.append(el('li',name+' · '+fmt.format(row[i+1])+' '+chart.unit));
+   const observed=Number.isFinite(row[i+1]);
+   if(shown)lines[i].removeAttribute?.('hidden');else lines[i].setAttribute('hidden','');
+   if(shown&&observed){
+    dots[i].removeAttribute?.('hidden');dots[i].setAttribute('cx',px);dots[i].setAttribute('cy',y(row[i+1]));
+   }else dots[i].setAttribute('hidden','');
+   if(shown)values.append(el('li',name+' · '+(observed?fmt.format(row[i+1])+' '+chart.unit:'нет данных')));
   }
  };
  for(const filter of filters)filter.addEventListener('change',update);
@@ -1440,7 +1455,7 @@ function mountChart(group,id,title,chart){
  table.append(header);
  for(const values of rows){
   const row=el('tr','');
-  values.forEach((value,i)=>row.append(el('td',i?fmt.format(value):String(value))));table.append(row);
+  values.forEach((value,i)=>row.append(el('td',i?(Number.isFinite(value)?fmt.format(value):'нет данных'):String(value))));table.append(row);
  }
  wrap.append(table);details.append(wrap);group.append(details);
 }
@@ -1968,13 +1983,23 @@ const debateChoices=new Map();
 for(const d of debateById.values()){
  const a=el('a',d.question);a.href='#debate-'+d.id;$('debate-list').append(a);
 }
+function fullDebate(index){
+ return index.versions?index:window.ENCYCLOPEDIA_DATA.debates?.find(debate=>debate.id===index.id);
+}
 function renderDebate(id=currentDebate){
  const debate=debateById.get(id)||d.debates[0];
  currentDebate=debate.id;
  for(const a of $('debate-list').children)a.setAttribute('aria-current',a.href.endsWith('#debate-'+currentDebate)?'true':'false');
  const host=$('debate-panel'), title=el('h2',debate.question);
  title.tabIndex=-1;
- host.replaceChildren(title,topicLink(debate.chapter,'Читать главу '+debate.chapter+' →'),...debateComparison(debate));
+ const body=el('div',''), lesson=topicLink(debate.chapter,'Читать главу '+debate.chapter+' →');
+ host.replaceChildren(title,lesson,body);
+ const mount=()=>{
+  const details=fullDebate(debate);
+  if(!details){awaitPayload('debates',body,mount,()=>currentMode==='debates'&&currentDebate===debate.id&&body.isConnected);return;}
+  host.replaceChildren(title,lesson,...debateComparison(details));
+ };
+ mount();
  return title;
 }
 function debateComparison(debate){

@@ -9739,7 +9739,8 @@
     "kind": "набор данных",
     "url": "https://data.worldbank.org/indicator/NY.GDP.PETR.RT.ZS",
     "coverage": {
-      "X-03": "Доля нефтяной ренты России в ВВП, 2000–2021."
+      "X-03": "Доля нефтяной ренты России в ВВП, 2000–2021.",
+      "X-17": "Данные рисунка за 2010–2021. Наблюдения Кувейта за 2021 год нет."
     }
   },
   {
@@ -9748,7 +9749,8 @@
     "kind": "методика показателя",
     "url": "https://databank.worldbank.org/metadataglossary/world-development-indicators/series/NY.GDP.PETR.RT.ZS",
     "coverage": {
-      "X-03": "Издержки добычи и определение числителя для доли ренты."
+      "X-03": "Издержки добычи и определение числителя для доли ренты.",
+      "X-17": "Определение оценки, расчётная цена и затраты."
     }
   },
   {
@@ -11083,6 +11085,60 @@
     "url": "https://assets.cambridge.org/97805215/54046/sample/9780521554046ws.pdf",
     "coverage": {
       "X-16": "Источник к разделу об османском управлении или мандатах."
+    }
+  },
+  {
+    "id": "X17-WDI-GAS-RENTS",
+    "title": "Всемирный банк, Natural gas rents (% of GDP)",
+    "kind": "набор данных",
+    "url": "https://data.worldbank.org/indicator/NY.GDP.NGAS.RT.ZS",
+    "coverage": {
+      "X-17": "Раздельный ряд для Таблицы 3 и локального CSV."
+    }
+  },
+  {
+    "id": "X17-WDI-GAS-RENTS-META",
+    "title": "Всемирный банк, метаданные NY.GDP.NGAS.RT.ZS",
+    "kind": "методология",
+    "url": "https://databank.worldbank.org/metadataglossary/adjusted-net-savings/series/NY.GDP.NGAS.RT.ZS",
+    "coverage": {
+      "X-17": "Определение газовой ренты."
+    }
+  },
+  {
+    "id": "X17-IMF-GCC-2025",
+    "title": "МВФ, Enhancing Resilience to Global Shocks",
+    "kind": "официальный обзор",
+    "url": "https://www.elibrary.imf.org/view/journals/007/2025/043/article-A001-en.xml",
+    "coverage": {
+      "X-17": "Ненефтегазовое первичное сальдо и различие целей бюджета."
+    }
+  },
+  {
+    "id": "X17-WB-GCC-2025",
+    "title": "Всемирный банк, Gulf Economic Update, осень 2025",
+    "kind": "официальная публикация",
+    "url": "https://www.worldbank.org/en/news/press-release/2025/12/04/gcc-economies-demonstrate-resilience-advance-diversification-and-accelerate-digital-transformation",
+    "coverage": {
+      "X-17": "Датированный контекст несырьевого роста и прогнозов."
+    }
+  },
+  {
+    "id": "X17-ROSS-OIL-DEMOCRACY",
+    "title": "Майкл Росс, Does Oil Hinder Democracy?",
+    "kind": "научная статья",
+    "url": "https://doi.org/10.1353/wp.2001.0011",
+    "coverage": {
+      "X-17": "Исходная эмпирическая постановка нескольких политических механизмов."
+    }
+  },
+  {
+    "id": "X17-HABER-MENALDO-2011",
+    "title": "Стивен Хейбер и Виктор Менальдо, Do Natural Resources Fuel Authoritarianism?",
+    "kind": "научная статья",
+    "url": "https://www.cambridge.org/core/journals/american-political-science-review/article/abs/do-natural-resources-fuel-authoritarianism-a-reappraisal-of-the-resource-curse/0DC2DEF9747F89CA6894A6245E80B6F7",
+    "coverage": {
+      "X-17": "Альтернативный исторический тест и границы общего вывода."
     }
   }
 ]

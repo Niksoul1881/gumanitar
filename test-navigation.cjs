@@ -29,6 +29,8 @@ vm.runInContext(catalogue,env);
 assert(Object.values(env.window.CATALOGUE.chapters).every(path=>/^lessons\/[A-Z]-\d+\.[0-9a-f]{12}\.js$/.test(path)));
 assert.equal(env.window.CATALOGUE.cards,undefined);
 assert.equal(env.window.CATALOGUE.sources,undefined);
+assert(env.window.CATALOGUE.debates.every(d=>!Object.hasOwn(d,'versions')));
+assert.match(env.window.CATALOGUE.payloads.debates,/^data\/debates\.[0-9a-f]{12}\.js$/);
 assert(env.window.CATALOGUE.records.every(record=>!Object.hasOwn(record,'visual')));
 assert.equal(env.window.CATALOGUE.sourceIds,undefined);
 for(const name of [...Object.values(env.window.CATALOGUE.chapters),...Object.values(env.window.CATALOGUE.payloads)])vm.runInContext(fs.readFileSync('site/'+name,'utf8'),env);
@@ -40,7 +42,7 @@ for(const chart of Object.values(env.window.CATALOGUE.charts)){
  if(chart.series){
   const years=Array.from(new Set(csv.map(row=>Number(row[1])))).sort((a,b)=>a-b);
   assert.deepEqual(rows,years.map(year=>[year,...chart.series.map(country=>Number(csv.find(row=>row[0]===country&&Number(row[1])===year)[2]))]),chart.file);
- }else assert.deepEqual(rows,csv.map(row=>row.map(Number)),chart.file);
+ }else assert.deepEqual(rows,csv.map(row=>row.map(cell=>cell.trim()===''?null:Number(cell))),chart.file);
 }
 assert.equal(vm.runInContext("chartRows({rows:[[2000,1],[2001,2]]})[1][1]",env),2);
 const quotedChart={series:['A, B'],raw:'country,year,value\n"A, B",2000,1\n"A, B",2001,2\n'};

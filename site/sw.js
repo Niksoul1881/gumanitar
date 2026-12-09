@@ -14,7 +14,7 @@ const isLesson=address=>{
 };
 const isData=address=>{
  const u=new URL(address,scope);
- return u.origin===scope.origin && u.pathname.startsWith(scope.pathname+'data/') && /^(review|sources|glossary|areaChecks)\.[0-9a-f]{12}\.js$/.test(u.pathname.split('/').pop());
+ return u.origin===scope.origin && u.pathname.startsWith(scope.pathname+'data/') && /^(review|sources|glossary|areaChecks|debates)\.[0-9a-f]{12}\.js$/.test(u.pathname.split('/').pop());
 };
 const isSearchAsset=address=>{
  const u=new URL(address,scope);
@@ -71,7 +71,7 @@ self.addEventListener('message',event=>{
  if(event.data?.type!=='CACHE_LESSON_FILES'||!Array.isArray(event.data.urls))return;
  const files=[...new Set(event.data.urls)];
  const job=(async()=>{
-  if(!files.length||files.length>256||!files.every(value=>typeof value==='string'&&(isImage(value)||isLesson(value)))){
+  if(!files.length||files.length>256||!files.every(value=>typeof value==='string'&&(isImage(value)||isLesson(value)||isData(value)))){
    event.ports[0]?.postMessage({ok:false});
    return;
   }
