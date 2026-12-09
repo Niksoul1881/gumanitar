@@ -431,5 +431,17 @@
     "credit": "NIST Museum · фотография современной реплики бронзовой гири на восемь цзиней",
     "url": "https://www.nist.gov/nist-museum/beautiful-measures-exhibit/replica-bronze-weight-8-jin",
     "license": "Разрешено распространять с указанием источника по условиям NIST"
+  },
+  "H-09-tremissis.png": {
+    "kind": "illustrative",
+    "credit": "Лутц-Юрген Любке · Берлинский Мюнцкабинет, предмет 18201424, обе стороны. Свёрстано автором проекта.",
+    "url": "https://ikmk.smb.museum/object?id=18201424&lang=en",
+    "license": "Public Domain Mark 1.0"
+  },
+  "H-09-fig1-endpoints.svg": {
+    "kind": "data-figure",
+    "credit": "График автора проекта по датам из ANU, The Met и источников о римском Западе. Ссылки приведены в главе.",
+    "license": "Как у главы",
+    "url": "https://www.metmuseum.org/essays/mauryan-empire-ca-323-185-b-c"
   }
 }

@@ -3772,7 +3772,8 @@
     "kind": "музейный, справочный или географический источник",
     "url": "https://www.metmuseum.org/essays/mauryan-empire-ca-323-185-b-c",
     "coverage": {
-      "H-08": "Династия Маурьев, Паталипутра и обращения Ашоки."
+      "H-08": "Династия Маурьев, Паталипутра и обращения Ашоки.",
+      "H-09": "Хронология последнего окна Маурьев, в том числе приблизительная дата смерти Ашоки."
     }
   },
   {
@@ -12443,6 +12444,96 @@
     "url": "https://commission.europa.eu/about/service-standards-and-principles/commissions-use-languages_en",
     "coverage": {
       "H-08": "Разная доступность и назначение официальных языковых версий."
+    }
+  },
+  {
+    "id": "BERLIN-ZENO-ODOACER",
+    "title": "Берлинский Мюнцкабинет. Зенон (Одоакр), предмет 18201424",
+    "kind": "историческое исследование или музейный каталог",
+    "url": "https://ikmk.smb.museum/object?id=18201424&lang=en",
+    "coverage": {
+      "H-09": "Атрибуция золотого тремиссиса из Равенны и изображения обеих сторон."
+    }
+  },
+  {
+    "id": "ASHMOLEAN-OXFORD-POTTERIES",
+    "title": "Ashmolean Museum. The Oxford Potteries",
+    "kind": "историческое исследование или музейный каталог",
+    "url": "https://britisharchaeology.ashmus.ox.ac.uk/roman-oxon/oxon-pottery.html",
+    "coverage": {
+      "H-09": "Закрытие гончарен и повторное использование сосудов; локальная, не общеимперская история."
+    }
+  },
+  {
+    "id": "WARD-PERKINS-COMPLEXITY",
+    "title": "Bryan Ward-Perkins. The End of Complexity, фрагмент книги",
+    "kind": "историческое исследование или музейный каталог",
+    "url": "https://blog.oup.com/2005/09/the_end_of_comp/",
+    "coverage": {
+      "H-09": "Региональное различие в материальных последствиях, производство и распространение керамики."
+    }
+  },
+  {
+    "id": "ANU-THREE-KINGDOMS",
+    "title": "Rafe de Crespigny. The Three Kingdoms and Western Jin: A History of China in the Third Century AD",
+    "kind": "историческое исследование или музейный каталог",
+    "url": "https://openresearch-repository.anu.edu.au/server/api/core/bitstreams/4d765733-dc96-43ee-8243-248abea243bd/content#page=5",
+    "coverage": {
+      "H-09": "Начало главы о формировании Троецарствия и события в столице в 189 году."
+    }
+  },
+  {
+    "id": "CAMBRIDGE-WEI-196",
+    "title": "Rafe de Crespigny. Wei, The Cambridge History of China, с. 32",
+    "kind": "историческое исследование или музейный каталог",
+    "url": "https://api.pageplace.de/preview/DT0400.9781108660464_A45555048/preview-9781108660464_A45555048.pdf#page=56",
+    "coverage": {
+      "H-09": "Цао Цао и император Сянь-ди в 196 году."
+    }
+  },
+  {
+    "id": "THAPAR-LATER-MAURYAS",
+    "title": "Romila Thapar. The Later Mauryas, открытая аннотация главы",
+    "kind": "историческое исследование или музейный каталог",
+    "url": "https://academic.oup.com/book/33066/chapter-abstract/281716877",
+    "coverage": {
+      "H-09": "Реконструкция разделения после Ашоки, степень уверенности не распространяется на все области."
+    }
+  },
+  {
+    "id": "CONANT-ROMAN-AFRICA",
+    "title": "Jonathan Conant. Staying Roman, фрагмент введения",
+    "kind": "историческое исследование или музейный каталог",
+    "url": "https://api.pageplace.de/preview/DT0400.9781139334617_A23867235/preview-9781139334617_A23867235.pdf#page=42",
+    "coverage": {
+      "H-09": "Соглашение 442 года о разделении африканских районов."
+    }
+  },
+  {
+    "id": "OXFORD-AFRICA-CARTHAGE",
+    "title": "Coin Hoards of the Roman Empire. Обзор Северной Африки",
+    "kind": "историческое исследование или музейный каталог",
+    "url": "https://chre.ashmus.ox.ac.uk/reference/1614/file#page=21",
+    "coverage": {
+      "H-09": "Датировка захвата Карфагена: 439."
+    }
+  },
+  {
+    "id": "SCHWARCZ-VANDAL-AFRICA",
+    "title": "Andreas Schwarcz. Settlement and Taxes: the Vandals in North Africa",
+    "kind": "историческое исследование или музейный каталог",
+    "url": "https://www.medievalists.net/2013/04/settlement-and-taxes-the-vandals-in-north-africa/",
+    "coverage": {
+      "H-09": "Африканские сборы, поставки и различие между ресурсом региона и его имперским назначением."
+    }
+  },
+  {
+    "id": "THAPAR-MAURYAS-MONOGRAPH",
+    "title": "Romila Thapar. Aśoka and the Decline of the Mauryas",
+    "kind": "монография",
+    "url": "https://academic.oup.com/book/33066",
+    "coverage": {
+      "H-09": "Оглавление книги: поздние Маурьи и объяснения упадка разбираются отдельно."
     }
   }
 ]

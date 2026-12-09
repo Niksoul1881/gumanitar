@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="493" viewBox="0 0 800 493" role="img" aria-labelledby="title description">
+<title id="title">Три окна вокруг политических вех</title>
+<desc id="description">Отдельное начало каждой полосы, одинаковый масштаб: 12 пикселей на год. Линии показывают ход времени, не силу государства.</desc>
+<rect width="800" height="493" rx="18" fill="#faf7ef"/>
+<g font-family="system-ui,Arial,sans-serif" fill="#222520">
+<text x="35" y="44" text-anchor="start" font-size="29" font-weight="700" fill="#222520">Три окна вокруг политических вех</text>
+<text x="35" y="71" text-anchor="start" font-size="18" font-weight="400" fill="#54574c">Отдельный исходный год для каждой полосы, единый масштаб</text>
+<text x="35" y="117" text-anchor="start" font-size="23" font-weight="700" fill="#222520">Западный Рим</text>
+<line x1="58" y1="151" x2="58" y2="173" stroke="#c3b9a2"/>
+<line x1="178" y1="151" x2="178" y2="173" stroke="#c3b9a2"/>
+<line x1="298" y1="151" x2="298" y2="173" stroke="#c3b9a2"/>
+<line x1="418" y1="151" x2="418" y2="173" stroke="#c3b9a2"/>
+<line x1="538" y1="151" x2="538" y2="173" stroke="#c3b9a2"/>
+<line x1="658" y1="151" x2="658" y2="173" stroke="#c3b9a2"/>
+<path d="M58 161h444" fill="none" stroke="#995236" stroke-width="5"/>
+<circle cx="58" cy="161" r="6" fill="#995236" stroke="#faf7ef" stroke-width="2"/>
+<text x="60" y="146" text-anchor="start" font-size="17" font-weight="550" fill="#222520">439 · Карфаген</text>
+<circle cx="94" cy="161" r="6" fill="#995236" stroke="#faf7ef" stroke-width="2"/>
+<path d="M94 166v13" stroke="#995236"/>
+<text x="94" y="198" text-anchor="middle" font-size="17" font-weight="550" fill="#222520">442 · соглашение</text>
+<circle cx="502" cy="161" r="6" fill="#995236" stroke="#faf7ef" stroke-width="2"/>
+<text x="526" y="146" text-anchor="end" font-size="17" font-weight="550" fill="#222520">476 · смещение</text>
+<text x="35" y="229" text-anchor="start" font-size="23" font-weight="700" fill="#222520">Восточная Хань</text>
+<line x1="58" y1="263" x2="58" y2="285" stroke="#c3b9a2"/>
+<line x1="178" y1="263" x2="178" y2="285" stroke="#c3b9a2"/>
+<line x1="298" y1="263" x2="298" y2="285" stroke="#c3b9a2"/>
+<line x1="418" y1="263" x2="418" y2="285" stroke="#c3b9a2"/>
+<line x1="538" y1="263" x2="538" y2="285" stroke="#c3b9a2"/>
+<line x1="658" y1="263" x2="658" y2="285" stroke="#c3b9a2"/>
+<path d="M58 273h432" fill="none" stroke="#217b71" stroke-width="5"/>
+<circle cx="58" cy="273" r="6" fill="#217b71" stroke="#faf7ef" stroke-width="2"/>
+<text x="60" y="258" text-anchor="start" font-size="17" font-weight="550" fill="#222520">184 · восстание</text>
+<circle cx="118" cy="273" r="6" fill="#217b71" stroke="#faf7ef" stroke-width="2"/>
+<path d="M118 278v13" stroke="#217b71"/>
+<text x="118" y="310" text-anchor="middle" font-size="17" font-weight="550" fill="#222520">189 · кризис двора</text>
+<circle cx="202" cy="273" r="6" fill="#217b71" stroke="#faf7ef" stroke-width="2"/>
+<path d="M202 278v13" stroke="#217b71"/>
+<text x="214" y="310" text-anchor="start" font-size="17" font-weight="550" fill="#222520">196 · новый покровитель</text>
+<circle cx="490" cy="273" r="6" fill="#217b71" stroke="#faf7ef" stroke-width="2"/>
+<text x="514" y="258" text-anchor="end" font-size="17" font-weight="550" fill="#222520">220 · отречение</text>
+<text x="35" y="341" text-anchor="start" font-size="23" font-weight="700" fill="#222520">Маурьи</text>
+<line x1="58" y1="375" x2="58" y2="397" stroke="#c3b9a2"/>
+<line x1="178" y1="375" x2="178" y2="397" stroke="#c3b9a2"/>
+<line x1="298" y1="375" x2="298" y2="397" stroke="#c3b9a2"/>
+<line x1="418" y1="375" x2="418" y2="397" stroke="#c3b9a2"/>
+<line x1="538" y1="375" x2="538" y2="397" stroke="#c3b9a2"/>
+<line x1="658" y1="375" x2="658" y2="397" stroke="#c3b9a2"/>
+<path d="M58 385h564" fill="none" stroke="#98652a" stroke-width="5"/>
+<circle cx="58" cy="385" r="6" fill="#98652a" stroke="#faf7ef" stroke-width="2"/>
+<text x="60" y="370" text-anchor="start" font-size="17" font-weight="550" fill="#222520">Ок. 232 до н. э. · смерть Ашоки</text>
+<circle cx="622" cy="385" r="6" fill="#98652a" stroke="#faf7ef" stroke-width="2"/>
+<text x="646" y="370" text-anchor="end" font-size="17" font-weight="550" fill="#222520">Ок. 185 до н. э. · переворот</text>
+<text x="35" y="465" text-anchor="start" font-size="18" font-weight="400" fill="#54574c">Шаг вертикальных отметок — 10 лет. Даты Маурьев приблизительны.</text>
+</g></svg>

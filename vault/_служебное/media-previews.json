@@ -228,5 +228,20 @@
         "sha256": "7bb9857898361efdcfd3ea285dd62b9a3f17f2a5d81cb5384e7c4a445615d8b1"
       }
     ]
+  },
+  "H-09-tremissis.png": {
+    "original": "c52af47192d5d5880fe388b5311e533095e1b3d3c9f2c49a44475286191ab752",
+    "variants": [
+      {
+        "file": "H-09-tremissis-7e113a14410c-480.webp",
+        "width": 480,
+        "sha256": "60cf2c75942e4a49a917455f170cff568e2a711e8bd13aa29c2f78d5212957be"
+      },
+      {
+        "file": "H-09-tremissis-7e113a14410c-1020.webp",
+        "width": 1020,
+        "sha256": "a007d57be48a602b6c00ddcc1b07d36d07585e4234abfc09ce81761570561ede"
+      }
+    ]
   }
 }
