@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="308" viewBox="0 0 640 308" role="img" aria-labelledby="title description">
+<title id="title">Две медианы после разных исходных чисел</title>
+<desc id="description">Медиана оценки доли африканских стран в составе ООН равна 25 процентам после числа 10 и 45 процентам после числа 65. Исторический эксперимент, не данные ООН.</desc>
+<rect width="640" height="308" rx="18" fill="#f7f4ee"/>
+<g font-family="system-ui,sans-serif" fill="#222b34">
+<text x="34" y="46" font-size="24" font-weight="700">Как участники оценивали долю стран</text>
+<text x="34" y="76" font-size="16">Медиана оценки · два экспериментальных условия</text>
+<line x1="183.0" x2="183.0" y1="102" y2="224" stroke="#d7ccbd"/>
+<text x="183.0" y="253" text-anchor="middle" font-size="15">0%</text>
+<line x1="261.6" x2="261.6" y1="102" y2="224" stroke="#d7ccbd"/>
+<text x="261.6" y="253" text-anchor="middle" font-size="15">10%</text>
+<line x1="340.2" x2="340.2" y1="102" y2="224" stroke="#d7ccbd"/>
+<text x="340.2" y="253" text-anchor="middle" font-size="15">20%</text>
+<line x1="418.8" x2="418.8" y1="102" y2="224" stroke="#d7ccbd"/>
+<text x="418.8" y="253" text-anchor="middle" font-size="15">30%</text>
+<line x1="497.4" x2="497.4" y1="102" y2="224" stroke="#d7ccbd"/>
+<text x="497.4" y="253" text-anchor="middle" font-size="15">40%</text>
+<line x1="576.0" x2="576.0" y1="102" y2="224" stroke="#d7ccbd"/>
+<text x="576.0" y="253" text-anchor="middle" font-size="15">50%</text>
+<text x="34" y="143" font-size="17">После числа 10</text>
+<rect x="183" y="124" width="196.5" height="26" rx="4" fill="#4e7a95"/>
+<text x="388.5" y="143" font-weight="700" font-size="17">25%</text>
+<text x="34" y="198" font-size="17">После числа 65</text>
+<rect x="183" y="179" width="353.7" height="26" rx="4" fill="#304f74"/>
+<text x="545.7" y="198" font-weight="700" font-size="17">45%</text>
+<text x="34" y="286" font-size="15">Тверски и Канеман, 1974 · раздел о якорении</text>
+</g>
+</svg>

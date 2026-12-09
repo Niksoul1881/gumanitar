@@ -235,5 +235,10 @@
     "kind": "data-figure",
     "credit": "Loftus и Palmer, 1974, эксперимент II, таблица 2 · расчёт долей и рисунок проекта",
     "url": "https://web.stanford.edu/class/psych205/papers/Loftus-Palmer-1974.pdf"
+  },
+  "K-04.svg": {
+    "kind": "data-figure",
+    "credit": "Tversky и Kahneman, 1974, раздел Adjustment and Anchoring · рисунок проекта",
+    "url": "https://pages.ucsd.edu/~mckenzie/TverskyKahneman1974Science.pdf"
   }
 }

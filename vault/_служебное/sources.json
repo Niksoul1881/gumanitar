@@ -8818,5 +8818,41 @@
     "coverage": {
       "K-03": "Второй эксперимент и числители таблицы 2."
     }
+  },
+  {
+    "id": "TVERSKY-KAHNEMAN-1974",
+    "title": "Tversky и Kahneman, Judgment under Uncertainty, 1974",
+    "kind": "экспериментальная статья",
+    "url": "https://pages.ucsd.edu/~mckenzie/TverskyKahneman1974Science.pdf",
+    "coverage": {
+      "K-04": "Представительность, доступность и численные результаты опыта с якорем."
+    }
+  },
+  {
+    "id": "EVANS-STANOVICH-DUAL",
+    "title": "Evans и Stanovich, Dual-Process Theories of Higher Cognition, 2013",
+    "kind": "теоретическая статья",
+    "url": "https://journals.sagepub.com/doi/10.1177/1745691612460685",
+    "coverage": {
+      "K-04": "Различение типов процессов и предел объяснения одной только скоростью."
+    }
+  },
+  {
+    "id": "KAHNEMAN-KLEIN-EXPERT",
+    "title": "Kahneman и Klein, Conditions for Intuitive Expertise, 2009",
+    "kind": "теоретическая статья",
+    "url": "https://bear.warrington.ufl.edu/brenner/mar7588/Papers/kahneman-klein-2009.pdf",
+    "coverage": {
+      "K-04": "Устойчивость признаков и возможность учиться на обратной связи."
+    }
+  },
+  {
+    "id": "GIGERENZER-GAISSMAIER-HEURISTICS",
+    "title": "Gigerenzer и Gaissmaier, Heuristic Decision Making, 2011",
+    "kind": "исследовательский обзор",
+    "url": "https://doi.org/10.1146/annurev-psych-120709-145346",
+    "coverage": {
+      "K-04": "Условия, в которых простые правила выдерживают сравнение с более сложными."
+    }
   }
 ]
