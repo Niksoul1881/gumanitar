@@ -67,6 +67,8 @@ def inspect(id, title, stage, path, topics, published):
     if re.search(r"^ *~~~mermaid\b",body,re.M):
         issues.append("mermaid-fence")
     row["figures"]=len(re.findall(r"^!\[|^ *\x60{3}mermaid\b|^ *~~~mermaid\b",body,re.M))
+    # Count captioned comparison tables, which the master prompt also treats as visuals.
+    row["figures"] += len(re.findall(r"(?m)^\|[^\n]*\|\n\n?\*?(?:Рис\.|Таблица)\s*\d+",body))
     row["tasks"]=len(re.findall(r"^\*\*Задание \d+\.\*\*",body,re.M))
     row["solutions"]=len(re.findall(r"^> \[!success\]- ",body,re.M))
     row["cards"]=len(re.findall(r"^- .+ :: .+",body,re.M))
