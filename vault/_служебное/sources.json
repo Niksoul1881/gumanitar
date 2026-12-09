@@ -7335,7 +7335,8 @@
     "kind": "Источник",
     "url": "https://www.metmuseum.org/essays/uruk-the-first-city",
     "coverage": {
-      "A-11": "Оседлость, хранение и ранние государства."
+      "A-11": "Оседлость, хранение и ранние государства.",
+      "H-04": "Признаки крупного городского центра и ранних способов учёта."
     }
   },
   {
@@ -12088,6 +12089,51 @@
     "url": "https://blog.cloudflare.com/details-of-the-cloudflare-outage-on-july-2-2019/",
     "coverage": {
       "H-03": "Раздельное описание момента запуска, масштаба и восстановления после сбоя."
+    }
+  },
+  {
+    "id": "PNAS-DHRA-GRANARIES",
+    "title": "Kuijt и Finlayson. Evidence for food storage and predomestication granaries",
+    "kind": "археологическое исследование",
+    "url": "https://www.pnas.org/doi/full/10.1073/pnas.0812764106",
+    "coverage": {
+      "H-04": "Устройство и датировка ранних хранилищ Дра до одомашнивания растений."
+    }
+  },
+  {
+    "id": "USDA-NASS-GRAIN-STOCKS-2025-03",
+    "title": "USDA NASS. Grain Stocks, 31 марта 2025, с. 5",
+    "kind": "статистическая публикация",
+    "url": "https://esmis.nal.usda.gov/sites/default/release-files/xg94hp534/4742c594h/f76258698/grst0325.pdf#page=5",
+    "coverage": {
+      "H-04": "Пять дат национальной оценки запасов кукурузы в тоннах на фермах и вне ферм."
+    }
+  },
+  {
+    "id": "USDA-NASS-GRAIN-STOCKS-SURVEY",
+    "title": "USDA NASS. Grain Stocks Survey",
+    "kind": "статистическая методика",
+    "url": "https://www.nass.usda.gov/Surveys/Guide_to_NASS_Surveys/Off-Farm_Grain_Stocks/index.php",
+    "coverage": {
+      "H-04": "Оценка запасов по месту хранения и отдельный показатель вместимости."
+    }
+  },
+  {
+    "id": "FAO-FOOD-LOSS-INDEX",
+    "title": "FAO. Food Loss Index 12.3.1a",
+    "kind": "методика статистики",
+    "url": "https://www.fao.org/sustainable-development-goals-data-portal/data/indicators/1231-global-food-losses/en",
+    "coverage": {
+      "H-04": "Этапы измерения потерь продовольствия, в том числе хранение и транспортировка."
+    }
+  },
+  {
+    "id": "OECD-FUNCTIONAL-URBAN-AREAS",
+    "title": "OECD. Definition of Cities and Functional Urban Areas",
+    "kind": "территориальная методика",
+    "url": "https://www.oecd.org/en/data/datasets/oecd-definition-of-cities-and-functional-urban-areas.html",
+    "coverage": {
+      "H-04": "Разделение плотного ядра и функциональной округи."
     }
   }
 ]

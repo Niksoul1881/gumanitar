@@ -108,5 +108,20 @@
         "sha256": "839673610f6f9f1570b5110a399688302a9de189def345e817a8c733f52f146e"
       }
     ]
+  },
+  "H-04-fertilemap.png": {
+    "original": "67564ac775109e9ff391a5dd4ff15d9ccb624545121ffc27cd30960e64ed7bff",
+    "variants": [
+      {
+        "file": "H-04-fertilemap-5fcf80c47aa9-480.webp",
+        "width": 480,
+        "sha256": "79c497f20e8572d807188bf248b6a064d71e95dc57bf024a2819c6481ffe493c"
+      },
+      {
+        "file": "H-04-fertilemap-5fcf80c47aa9-901.webp",
+        "width": 901,
+        "sha256": "94a1beb13112d1318ee87f12d319d93e20cc7c9f65bc409a9a5afa21bf924d11"
+      }
+    ]
   }
 }

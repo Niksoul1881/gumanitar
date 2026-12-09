@@ -351,5 +351,21 @@
     "kind": "data-figure",
     "credit": "Национальный архив Великобритании · архивная основа авторской схемы",
     "url": "https://cdn.nationalarchives.gov.uk/documents/education/great-fire-of-london-examine-the-evidence.pdf"
+  },
+  "H-04.svg": {
+    "kind": "data-figure",
+    "credit": "Авторская учебная схема по механизмам из раздела OpenStax об истоках цивилизаций",
+    "url": "https://openstax.org/books/world-history-volume-1/pages/3-1-early-civilizations"
+  },
+  "H-04-fertilemap.png": {
+    "kind": "illustrative",
+    "credit": "Rice University / OpenStax · The Fertile Crescent, рис. 3.4",
+    "url": "https://openstax.org/books/world-history-volume-1/pages/3-1-early-civilizations",
+    "license": "CC BY-NC-SA 4.0"
+  },
+  "H-04-fig6-corn-stocks.svg": {
+    "kind": "data-figure",
+    "credit": "USDA NASS · Grain Stocks, 31 марта 2025 года, с. 5",
+    "url": "https://esmis.nal.usda.gov/sites/default/release-files/xg94hp534/4742c594h/f76258698/grst0325.pdf#page=5"
   }
 }
