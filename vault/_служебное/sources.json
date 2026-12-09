@@ -8093,5 +8093,41 @@
     "coverage": {
       "F-15": "Политическая легитимность, договор и пределы власти."
     }
+  },
+  {
+    "id": "F16-REF-01",
+    "title": "plato.stanford.edu capability-approach",
+    "kind": "Источник",
+    "url": "https://plato.stanford.edu/entries/capability-approach/",
+    "coverage": {
+      "F-16": "Исходное положение, основные свободы и принцип различия у Ролза."
+    }
+  },
+  {
+    "id": "F16-REF-02",
+    "title": "plato.stanford.edu nozick-political",
+    "kind": "Источник",
+    "url": "https://plato.stanford.edu/entries/nozick-political/",
+    "coverage": {
+      "F-16": "Исходное положение, основные свободы и принцип различия у Ролза."
+    }
+  },
+  {
+    "id": "F16-REF-03",
+    "title": "plato.stanford.edu rawls",
+    "kind": "Источник",
+    "url": "https://plato.stanford.edu/entries/rawls/",
+    "coverage": {
+      "F-16": "Исходное положение, основные свободы и принцип различия у Ролза."
+    }
+  },
+  {
+    "id": "F16-REF-04",
+    "title": "www.hup.harvard.edu 9780674000780",
+    "kind": "Источник",
+    "url": "https://www.hup.harvard.edu/books/9780674000780",
+    "coverage": {
+      "F-16": "Исходное положение, основные свободы и принцип различия у Ролза."
+    }
   }
 ]
