@@ -9462,5 +9462,95 @@
     "coverage": {
       "K-16": "Историческое сравнение поддержки исходного убеждения и подготовки через разбор возражений."
     }
+  },
+  {
+    "id": "RUSSELL-ON-DENOTING-1905",
+    "title": "Russell, On Denoting, 1905",
+    "kind": "первичная статья",
+    "url": "https://doi.org/10.1093/mind/XIV.4.479",
+    "coverage": {
+      "F-30": "Определённые описания, существование и единственность."
+    }
+  },
+  {
+    "id": "QUINE-TWO-DOGMAS-1951",
+    "title": "Quine, Two Dogmas of Empiricism, 1951",
+    "kind": "первичная статья",
+    "url": "https://inters.org/files/quine1951_0.pdf",
+    "coverage": {
+      "F-30": "Критика редукционизма и проверка утверждений в связи с предпосылками."
+    }
+  },
+  {
+    "id": "RAWLS-THEORY-JUSTICE-1971",
+    "title": "Rawls, A Theory of Justice, первоначальное издание, 1971",
+    "kind": "монография",
+    "url": "https://www.jstor.org/stable/j.ctvjf9z6v",
+    "coverage": {
+      "F-30": "Исходное положение, приоритет свобод и принципы для базовой структуры."
+    }
+  },
+  {
+    "id": "SEN-EQUALITY-OF-WHAT-1979",
+    "title": "Sen, Equality of What?, 1979",
+    "kind": "лекция",
+    "url": "https://tannerlectures.org/lectures/equality-of-what/",
+    "coverage": {
+      "F-30": "Базовые возможности и различие между ресурсом и возможностью его использовать."
+    }
+  },
+  {
+    "id": "SEP-DISTRIBUTIVE-JUSTICE",
+    "title": "Stanford Encyclopedia of Philosophy, Distributive Justice",
+    "kind": "академический справочник",
+    "url": "https://plato.stanford.edu/entries/justice-distributive/",
+    "coverage": {
+      "F-30": "Историческая теория правомочий: приобретение, передача и исправление."
+    }
+  },
+  {
+    "id": "ANDERSON-POINT-EQUALITY-1999",
+    "title": "Anderson, What Is the Point of Equality?, 1999",
+    "kind": "первичная статья",
+    "url": "https://www.journals.uchicago.edu/doi/10.1086/233897",
+    "coverage": {
+      "F-30": "Равенство как отношение между людьми, а не только распределение благ."
+    }
+  },
+  {
+    "id": "NYCC-LIBRARY-BUDGET-2022",
+    "title": "New York City Council, Libraries Fiscal 2023 Preliminary Plan, 2022",
+    "kind": "муниципальный отчёт",
+    "url": "https://council.nyc.gov/budget/wp-content/uploads/sites/54/2022/03/Libraries.pdf",
+    "coverage": {
+      "F-30": "Документирует отмену штрафов за просрочку осенью 2021 года."
+    }
+  },
+  {
+    "id": "SEATTLE-PUBLIC-LIBRARY-MOBILE",
+    "title": "Seattle Public Library, Mobile Library Services",
+    "kind": "описание программы",
+    "url": "https://www.spl.org/programs-and-services/outreach/mobile-library-services",
+    "coverage": {
+      "F-30": "Условия доставки книг и выездных услуг как отдельного канала доступа."
+    }
+  },
+  {
+    "id": "LOC-NLS-MARRAKESH",
+    "title": "Library of Congress, NLS Marrakesh Treaty",
+    "kind": "описание реализации договора",
+    "url": "https://www.loc.gov/nls/who-we-are/laws-regulations/marrakesh-treaty/",
+    "coverage": {
+      "F-30": "Международный обмен книгами в доступных форматах."
+    }
+  },
+  {
+    "id": "IFLA-UNESCO-LIBRARY-2022",
+    "title": "IFLA–UNESCO Public Library Manifesto, 2022",
+    "kind": "нормативный документ",
+    "url": "https://www.ifla.org/public-library-manifesto/",
+    "coverage": {
+      "F-30": "Принцип равного доступа и адаптации услуг."
+    }
   }
 ]
