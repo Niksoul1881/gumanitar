@@ -8129,5 +8129,32 @@
     "coverage": {
       "F-16": "Исходное положение, основные свободы и принцип различия у Ролза."
     }
+  },
+  {
+    "id": "F17-REF-01",
+    "title": "berlin.wolf.ox.ac.uk tcl-b.pdf",
+    "kind": "Источник",
+    "url": "https://berlin.wolf.ox.ac.uk/published_works/tcl/tcl-b.pdf",
+    "coverage": {
+      "F-17": "Негативная и позитивная свобода, самоуправление и недоминирование."
+    }
+  },
+  {
+    "id": "F17-REF-02",
+    "title": "plato.stanford.edu berlin",
+    "kind": "Источник",
+    "url": "https://plato.stanford.edu/entries/berlin/",
+    "coverage": {
+      "F-17": "Негативная и позитивная свобода, самоуправление и недоминирование."
+    }
+  },
+  {
+    "id": "F17-REF-03",
+    "title": "plato.stanford.edu liberty-positive-negative",
+    "kind": "Источник",
+    "url": "https://plato.stanford.edu/entries/liberty-positive-negative/",
+    "coverage": {
+      "F-17": "Негативная и позитивная свобода, самоуправление и недоминирование."
+    }
   }
 ]
