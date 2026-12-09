@@ -1,0 +1,124 @@
+from pathlib import Path
+import argparse
+import collections
+import csv
+import re
+import sys
+
+ROOT = Path(__file__).resolve().parent
+VAULT = ROOT / "vault"
+WORD = re.compile(r"[^\W\d_]+(?:[-–][^\W\d_]+)*")
+TOPIC = re.compile(r"^\| ([A-Z]+-\d+) \| ([^|]+)")
+STAGE = re.compile(r"^### Ступень (\d+)\b")
+
+def catalogue():
+    topics, stage = {}, None
+    toc = next(VAULT.rglob("01-OGLAVLENIE-v1.md"))
+    for line in toc.read_text(encoding="utf-8-sig").splitlines():
+        if line.startswith("## "):
+            stage = None
+        if match := STAGE.match(line):
+            stage = int(match[1])
+        if match := TOPIC.match(line):
+            topics[match[1]] = (match[2].strip(), stage)
+    return topics
+
+def inspect(id, title, stage, path, topics, published):
+    row = dict(id=id, title=title, words=0, theory_words=0, tasks=0, solutions=0,
+               cards=0, figures=0, issues=[])
+    issues = row["issues"]
+    if path is None:
+        issues.append("missing-lesson")
+        return row
+    raw = path.read_text(encoding="utf-8-sig")
+    match = re.match(r"\A---\n(.*?)\n---\n", raw, re.S)
+    meta = {}
+    if not match:
+        issues.append("missing-frontmatter")
+    else:
+        for key, value in re.findall(r"^([^:\n #]+):[ \t]*(.*)$", match[1], re.M):
+            if key in meta:
+                issues.append("duplicate-key:" + key)
+            meta[key] = value.strip()
+    body = raw[match.end():] if match else raw
+    for key in ("id", "длительность", "ступень", "проверен", "следующий_урок"):
+        if key not in meta:
+            issues.append("missing-field:" + key)
+    if "id" in meta and meta["id"].strip("'\"") != id:
+        issues.append("wrong-id")
+    if "след_урок" in meta:
+        issues.append("legacy-next-key")
+    if "длительность" in meta and not re.fullmatch(r"[1-9]\d*(?:\s+#.*)?",meta["длительность"]):
+        issues.append("invalid-duration")
+    if stage is not None and "ступень" in meta and meta["ступень"].split("#")[0].strip() != str(stage):
+        issues.append("wrong-stage")
+    if "проверен" in meta and not re.fullmatch(r"(?:true|false)(?:\s+#.*)?",meta["проверен"]):
+        issues.append("invalid-review-flag")
+    if meta.get("проверен") == "true" and "[ПРОВЕРИТЬ" in body:
+        issues.append("verified-with-open-flags")
+    for ref in sorted(set(re.findall(r"\[\[([A-Z]+-\d+)(?:\|[^\]]+)?\]\]", body))):
+        if ref not in topics:
+            issues.append("unknown-wikilink:" + ref)
+        elif ref not in published:
+            issues.append("unwritten-wikilink:" + ref)
+    for name in re.findall(r"^!\[[^\]]+\]\(([^)]+)\)",body,re.M):
+        if "://" not in name and not (path.parent / name).is_file():
+            issues.append("missing-asset:" + name)
+    if re.search(r"^ *~~~mermaid\b",body,re.M):
+        issues.append("mermaid-fence")
+    row["figures"]=len(re.findall(r"^!\[|^ *\x60{3}mermaid\b|^ *~~~mermaid\b",body,re.M))
+    row["tasks"]=len(re.findall(r"^\*\*Задание \d+\.\*\*",body,re.M))
+    row["solutions"]=len(re.findall(r"^> \[!success\]- ",body,re.M))
+    row["cards"]=len(re.findall(r"^- .+ :: .+",body,re.M))
+    if row["tasks"] != 20 or row["solutions"] != 20:
+        issues.append("check-practice")
+    if not 8 <= row["cards"] <= 12:
+        issues.append("check-cards")
+    if not 4 <= row["figures"] <= 7:
+        issues.append("check-visuals")
+    cleaned = re.sub(r"(?ms)^ *(\x60{3}|~{3})[^\n]*\n.*?^ *\1[ \t]*$", "", body)
+    cleaned = re.sub(r"(?m)^\s*!?\[[^\n]*\]\([^)\n]+\)\s*$|^\s*\|.*$", "", cleaned)
+    cleaned = re.sub(r"https?://[^\s)]+", "", cleaned)
+    row["words"]=len(WORD.findall(cleaned))
+    # Theory excludes the hook/front matter and comparisons, exercises, and review.
+    chunks = re.split(r"(?m)(?=^## )", cleaned)
+    theory = []
+    for chunk in chunks[1:]:
+        if re.match(r"^## (?:Спор|Где (?:это|в мире)|Практика|Тренаж[её]р|Карточки)",chunk):
+            break
+        theory.append(chunk)
+    row["theory_words"]=len(WORD.findall("".join(theory)))
+    floor=2500 if id.startswith("O-") or re.search(r"практикум",title,re.I) else 4500
+    if row["words"]<floor:
+        issues.append("below-prompt-length")
+    if row["theory_words"]<1000:
+        issues.append("thin-theory-review")
+    return row
+
+def main():
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("ids",nargs="*")
+    parser.add_argument("--csv",type=Path)
+    parser.add_argument("--strict",action="store_true",help="fail on flagged chapters; use for candidate releases")
+    args=parser.parse_args()
+    topics=catalogue()
+    files={p.stem:p for p in (VAULT/"01_Области").rglob("*.md") if p.stem in topics}
+    unknown=set(args.ids)-topics.keys()
+    if unknown:
+        parser.error("unknown ID: "+", ".join(sorted(unknown)))
+    rows=[inspect(id,*topics[id],files.get(id),topics,files) for id in (args.ids or topics)]
+    counts=collections.Counter(issue.split(":")[0] for r in rows for issue in r["issues"])
+    if args.csv:
+        with args.csv.open("w",encoding="utf-8-sig",newline="") as out:
+            writer=csv.DictWriter(out,fieldnames=rows[0].keys())
+            writer.writeheader()
+            writer.writerows(dict(r,issues="; ".join(r["issues"])) for r in rows)
+    print(f"{len(rows)} topics, {sum(r['id'] in files for r in rows)} Markdown lessons")
+    print(", ".join(f"{key}={value}" for key,value in counts.most_common()) or "No numeric or format flags")
+    if args.ids:
+        for row in rows:
+            print(row)
+    return int(args.strict and bool(counts))
+
+if __name__=="__main__":
+    sys.exit(main())
