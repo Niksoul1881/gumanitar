@@ -4985,7 +4985,7 @@
     "kind": "учебный или исследовательский источник",
     "url": "https://ilostat.ilo.org/methods/concepts-and-definitions/classification-occupation/",
     "coverage": {
-      "S-07": "Различие между конкретной работой и группой работ со сходными задачами."
+      "S-07": "МОТ: работа и род занятий."
     }
   },
   {
@@ -4994,7 +4994,7 @@
     "kind": "учебный или исследовательский источник",
     "url": "https://en.marxists.info/reference/archive/smith-adam/works/wealth-of-nations/book01/ch01.htm",
     "coverage": {
-      "S-07": "Классический пример специализации операций."
+      "S-07": "Смит: специализация и производительность операций."
     }
   },
   {
@@ -5003,7 +5003,7 @@
     "kind": "учебный или исследовательский источник",
     "url": "https://openstax.org/books/introduction-sociology-3e/pages/18-introduction-to-work-and-the-economy",
     "coverage": {
-      "S-07": "Взаимозависимость и органическая солидарность у Дюркгейма."
+      "S-07": "OpenStax: социологические подходы к труду и взаимозависимости."
     }
   },
   {
@@ -7006,6 +7006,15 @@
     "url": "https://www.govinfo.gov/content/pkg/CHRG-112hhrg64556/pdf/CHRG-112hhrg64556.pdf#page=15",
     "coverage": {
       "H-39": "Свидетельство Томаса о разногласиях в FCIC."
+    }
+  },
+  {
+    "id": "S07-SRC-04",
+    "title": "OpenStax: социологические подходы к труду и взаимозависимости",
+    "kind": "учебник",
+    "url": "https://openstax.org/books/introduction-sociology-3e/pages/4-2-theoretical-perspectives-on-society",
+    "coverage": {
+      "S-07": "OpenStax: социологические подходы к труду и взаимозависимости."
     }
   }
 ]
