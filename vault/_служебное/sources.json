@@ -8273,5 +8273,41 @@
     "coverage": {
       "F-22": "Смысл и референт у Фреге, логическая картина и языковые игры у Витгенштейна."
     }
+  },
+  {
+    "id": "F23-REF-01",
+    "title": "doi.org S0140525X00005756",
+    "kind": "Источник",
+    "url": "https://doi.org/10.1017/S0140525X00005756",
+    "coverage": {
+      "F-23": "Игра в имитацию Тьюринга и аргумент китайской комнаты Сёрла."
+    }
+  },
+  {
+    "id": "F23-REF-02",
+    "title": "doi.org LIX.236.433",
+    "kind": "Источник",
+    "url": "https://doi.org/10.1093/mind/LIX.236.433",
+    "coverage": {
+      "F-23": "Игра в имитацию Тьюринга и аргумент китайской комнаты Сёрла."
+    }
+  },
+  {
+    "id": "F23-REF-03",
+    "title": "plato.stanford.edu chinese-room",
+    "kind": "Источник",
+    "url": "https://plato.stanford.edu/entries/chinese-room/",
+    "coverage": {
+      "F-23": "Игра в имитацию Тьюринга и аргумент китайской комнаты Сёрла."
+    }
+  },
+  {
+    "id": "F23-REF-04",
+    "title": "plato.stanford.edu turing-test",
+    "kind": "Источник",
+    "url": "https://plato.stanford.edu/entries/turing-test/",
+    "coverage": {
+      "F-23": "Игра в имитацию Тьюринга и аргумент китайской комнаты Сёрла."
+    }
   }
 ]
