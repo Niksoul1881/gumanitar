@@ -9234,5 +9234,68 @@
     "coverage": {
       "K-09": "Условия, при которых социальные сведения помогают групповой оценке."
     }
+  },
+  {
+    "id": "JANIS-GROUPTHINK-1971",
+    "title": "Irving Janis, Groupthink, 1971",
+    "kind": "теоретическая статья",
+    "url": "https://web.mit.edu/curhan/www/docs/Articles/15341_Readings/Group_Dynamics/Janis_Groupthink.pdf",
+    "coverage": {
+      "K-10": "Первоначальная гипотеза о групповом мышлении и признаках дефекта процедуры."
+    }
+  },
+  {
+    "id": "KRAMER-GROUPTHINK-1998",
+    "title": "Roderick Kramer, Revisiting the Bay of Pigs and Vietnam Decisions, 1998",
+    "kind": "исторический повторный анализ",
+    "url": "https://www.gsb.stanford.edu/faculty-research/publications/revisiting-bay-pigs-vietnam-decisions-25-years-later-how-well-has",
+    "coverage": {
+      "K-10": "Сравнение альтернативных исторических объяснений с новыми материалами."
+    }
+  },
+  {
+    "id": "ESSER-GROUPTHINK-REVIEW",
+    "title": "James Esser, Alive and Well after 25 Years, 1998",
+    "kind": "исследовательский обзор",
+    "url": "https://doi.org/10.1006/obhd.1998.2758",
+    "coverage": {
+      "K-10": "Эмпирические проверки теории группового мышления."
+    }
+  },
+  {
+    "id": "MOSCOVICI-ZAVALLONI-POLARIZER",
+    "title": "Moscovici и Zavalloni, The Group as a Polarizer of Attitudes, 1969",
+    "kind": "эмпирическая статья",
+    "url": "https://eric.ed.gov/?id=EJ013883&q=polarizer",
+    "coverage": {
+      "K-10": "Связь обсуждения и последующей выраженности установок."
+    }
+  },
+  {
+    "id": "MOUSSAID-PEDESTRIAN",
+    "title": "Moussaïd, Helbing и Theraulaz, How Simple Rules Determine Pedestrian Behavior, 2011",
+    "kind": "эмпирико-модельная статья",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3084058/",
+    "coverage": {
+      "K-10": "Связь индивидуального движения и рисунка потока."
+    }
+  },
+  {
+    "id": "DRURY-COCKING-REICHER",
+    "title": "Drury, Cocking и Reicher, Everyone for Themselves?, 2009",
+    "kind": "качественное исследование",
+    "url": "https://onlinelibrary.wiley.com/doi/10.1348/014466608X357893/full",
+    "coverage": {
+      "K-10": "Интервью о групповой идентичности и взаимной помощи."
+    }
+  },
+  {
+    "id": "ISENBERG-POLARIZATION-1986",
+    "title": "Daniel Isenberg, Group Polarization: A Critical Review and Meta-Analysis, 1986",
+    "kind": "метаанализ",
+    "url": "https://doi.org/10.1037/0022-3514.50.6.1141",
+    "coverage": {
+      "K-10": "Сопоставление аргументации и социального сравнения."
+    }
   }
 ]
