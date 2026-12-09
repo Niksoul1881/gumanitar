@@ -7805,5 +7805,41 @@
     "coverage": {
       "F-04": "Картезианское сомнение, когито и скептицизм."
     }
+  },
+  {
+    "id": "F05-REF-01",
+    "title": "plato.stanford.edu kant-hume-causality",
+    "kind": "Источник",
+    "url": "https://plato.stanford.edu/entries/kant-hume-causality/",
+    "coverage": {
+      "F-05": "Опыт, причинное ожидание и условия объективного познания."
+    }
+  },
+  {
+    "id": "F05-REF-02",
+    "title": "plato.stanford.edu rationalism-empiricism",
+    "kind": "Источник",
+    "url": "https://plato.stanford.edu/entries/rationalism-empiricism/",
+    "coverage": {
+      "F-05": "Опыт, причинное ожидание и условия объективного познания."
+    }
+  },
+  {
+    "id": "F05-REF-03",
+    "title": "www.earlymoderntexts.com hume1748.pdf",
+    "kind": "Источник",
+    "url": "https://www.earlymoderntexts.com/assets/pdfs/hume1748.pdf",
+    "coverage": {
+      "F-05": "Опыт, причинное ожидание и условия объективного познания."
+    }
+  },
+  {
+    "id": "F05-REF-04",
+    "title": "www.earlymoderntexts.com locke1690book2.pdf",
+    "kind": "Источник",
+    "url": "https://www.earlymoderntexts.com/assets/pdfs/locke1690book2.pdf",
+    "coverage": {
+      "F-05": "Опыт, причинное ожидание и условия объективного познания."
+    }
   }
 ]
