@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="340" viewBox="0 0 640 340" role="img" aria-labelledby="title desc">
+<title id="title">Ответ о разбитом стекле через неделю</title>
+<desc id="desc">Группы по 50 участников. Доля ответов да составила 32, 14 и 12 процентов. Разбитого стекла в кинофрагменте не было.</desc>
+<rect width="640" height="340" rx="18" fill="#f7f4ee"/>
+<g font-family="system-ui,sans-serif" fill="#222b34">
+<text x="40" y="46" font-size="24" font-weight="700">Сообщили о разбитом стекле</text>
+<text x="40" y="76" font-size="16">Доля ответов «да» через неделю · по 50 человек в группе</text>
+<line x1="290.0" x2="290.0" y1="102" y2="268" stroke="#d7ccbd"/>
+<text x="290.0" y="298" text-anchor="middle" font-size="15">0%</text>
+<line x1="358.2" x2="358.2" y1="102" y2="268" stroke="#d7ccbd"/>
+<text x="358.2" y="298" text-anchor="middle" font-size="15">10%</text>
+<line x1="426.5" x2="426.5" y1="102" y2="268" stroke="#d7ccbd"/>
+<text x="426.5" y="298" text-anchor="middle" font-size="15">20%</text>
+<line x1="494.8" x2="494.8" y1="102" y2="268" stroke="#d7ccbd"/>
+<text x="494.8" y="298" text-anchor="middle" font-size="15">30%</text>
+<line x1="563.0" x2="563.0" y1="102" y2="268" stroke="#d7ccbd"/>
+<text x="563.0" y="298" text-anchor="middle" font-size="15">40%</text>
+<text x="40" y="137" font-size="16">Сильный глагол</text>
+<rect x="290" y="117" width="218.4" height="27" rx="4" fill="#375f83"/>
+<text x="517.4" y="137" font-size="17" font-weight="700">32%</text>
+<text x="40" y="190" font-size="16">Более нейтральный глагол</text>
+<rect x="290" y="170" width="95.5" height="27" rx="4" fill="#6e879a"/>
+<text x="394.6" y="190" font-size="17" font-weight="700">14%</text>
+<text x="40" y="243" font-size="16">Без вопроса о скорости</text>
+<rect x="290" y="223" width="81.9" height="27" rx="4" fill="#a7b3bd"/>
+<text x="380.9" y="243" font-size="17" font-weight="700">12%</text>
+<text x="40" y="324" font-size="14">Лофтус и Палмер, 1974 · опыт II, таблица 2</text>
+</g>
+</svg>
