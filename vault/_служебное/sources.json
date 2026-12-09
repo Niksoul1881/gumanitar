@@ -9426,5 +9426,41 @@
     "coverage": {
       "K-15": "Понятие аффективной поляризации и границы контекста."
     }
+  },
+  {
+    "id": "PETTY-CACIOPPO-ELM-1986",
+    "title": "Petty и Cacioppo, The Elaboration Likelihood Model of Persuasion, 1986",
+    "kind": "теоретическая глава",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0065260108602142",
+    "coverage": {
+      "K-16": "Условия и способы обдумывания сообщения, роли признаков источника."
+    }
+  },
+  {
+    "id": "CACIOPPO-PETTY-KAO-RODRIGUEZ-1986",
+    "title": "Cacioppo, Petty, Kao и Rodriguez, Central and Peripheral Routes to Persuasion, 1986",
+    "kind": "эмпирическое исследование",
+    "url": "https://richardepetty.com/wp-content/uploads/2019/01/1986-jpsp-cacioppopettykaorodriguez.pdf",
+    "coverage": {
+      "K-16": "Эксперимент 1: качество доводов, склонность к обдумыванию и вербальная способность."
+    }
+  },
+  {
+    "id": "DILLARD-SHEN-2005",
+    "title": "Dillard и Shen, On the Nature of Reactance and its Role in Persuasive Health Communication, 2005",
+    "kind": "эмпирическое исследование",
+    "url": "https://doi.org/10.1080/03637750500111815",
+    "coverage": {
+      "K-16": "Измерение реактивности и различие между эмоциями, мыслями и отношением."
+    }
+  },
+  {
+    "id": "MCGUIRE-REFUTATIONAL-1961",
+    "title": "McGuire, The Effectiveness of Supportive and Refutational Defenses in Immunizing and Restoring Beliefs Against Persuasion, 1961",
+    "kind": "эмпирическое исследование",
+    "url": "https://www.jstor.org/stable/2786067",
+    "coverage": {
+      "K-16": "Историческое сравнение поддержки исходного убеждения и подготовки через разбор возражений."
+    }
   }
 ]
