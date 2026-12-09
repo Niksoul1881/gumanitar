@@ -245,5 +245,10 @@
     "kind": "data-figure",
     "credit": "Lally и соавторы, 2010, таблица 2 · визуализация сводных чисел проекта",
     "url": "https://onlinelibrary.wiley.com/doi/pdf/10.1002/ejsp.674"
+  },
+  "K-07.svg": {
+    "kind": "data-figure",
+    "credit": "Soto и John, 2017, исследование 3, таблица 4 · визуализация проекта",
+    "url": "https://www.colby.edu/wp-content/uploads/2013/08/Soto_John_2017.pdf"
   }
 }

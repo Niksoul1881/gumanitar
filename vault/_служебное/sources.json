@@ -8953,5 +8953,41 @@
     "coverage": {
       "K-06": "Изменения контекста и повторяемых действий после перевода студентов."
     }
+  },
+  {
+    "id": "OPENSTAX-TRAIT-THEORISTS",
+    "title": "OpenStax, Psychology 2e, § 11.7 Trait Theorists",
+    "kind": "открытый учебник",
+    "url": "https://openstax.org/books/psychology-2e/pages/11-7-trait-theorists",
+    "coverage": {
+      "K-07": "История теорий черт и пятифакторное описание."
+    }
+  },
+  {
+    "id": "SOTO-JOHN-BFI2",
+    "title": "Soto и John, The Next Big Five Inventory (BFI-2), 2017",
+    "kind": "валидационное исследование",
+    "url": "https://www.colby.edu/wp-content/uploads/2013/08/Soto_John_2017.pdf",
+    "coverage": {
+      "K-07": "Иерархия доменов и фасетов, согласие оценок таблицы 4 и другие проверки."
+    }
+  },
+  {
+    "id": "SPECHT-BIG-FIVE-LIFE",
+    "title": "Specht, Egloff и Schmukle, Stability and Change of Personality Across the Life Course, 2011",
+    "kind": "продольное исследование",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21859226/",
+    "coverage": {
+      "K-07": "Уровень и относительный порядок людей во времени."
+    }
+  },
+  {
+    "id": "MCCRAE-COSTA-MBTI",
+    "title": "McCrae и Costa, Reinterpreting the Myers-Briggs Type Indicator, 1989",
+    "kind": "эмпирическая статья",
+    "url": "https://onlinelibrary.wiley.com/doi/pdf/10.1111/j.1467-6494.1989.tb00759.x",
+    "coverage": {
+      "K-07": "Сравнение шкал MBTI и черт без подтверждения дихотомии в исследуемых данных."
+    }
   }
 ]
