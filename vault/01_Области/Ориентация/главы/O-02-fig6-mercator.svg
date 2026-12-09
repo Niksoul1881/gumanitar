@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="335" viewBox="0 0 640 335" role="img" aria-labelledby="title desc">
+<title id="title">Искажение площади в сферической проекции Меркатора</title><desc id="desc">В пять столбцов показан местный коэффициент площади для широт от нуля до 75 градусов.</desc>
+<rect width="640" height="335" fill="#f7f4ee"/>
+<g font-family="system-ui,sans-serif" fill="#202830">
+<text x="30" y="46" font-size="26" font-weight="700">Как Меркатор растягивает площадь</text>
+<text x="30" y="73" font-size="17">Местный множитель относительно экватора</text>
+<text x="35" y="116" font-size="20">0°</text><rect x="104" y="94" width="27.00" height="28" rx="3" fill="#245b85"/><text x="143.00" y="116" font-size="20" font-weight="700">×1</text>
+<text x="35" y="156" font-size="20">30°</text><rect x="104" y="134" width="36.00" height="28" rx="3" fill="#245b85"/><text x="152.00" y="156" font-size="20" font-weight="700">×1,33</text>
+<text x="35" y="196" font-size="20">45°</text><rect x="104" y="174" width="54.00" height="28" rx="3" fill="#245b85"/><text x="170.00" y="196" font-size="20" font-weight="700">×2</text>
+<text x="35" y="236" font-size="20">60°</text><rect x="104" y="214" width="108.00" height="28" rx="3" fill="#245b85"/><text x="224.00" y="236" font-size="20" font-weight="700">×4</text>
+<text x="35" y="276" font-size="20">75°</text><rect x="104" y="254" width="403.06" height="28" rx="3" fill="#245b85"/><text x="519.06" y="276" font-size="20" font-weight="700">×14,93</text>
+<text x="30" y="319" font-size="15">Модель сферы · расчёт по J. P. Snyder, USGS, 1987</text></g></svg>

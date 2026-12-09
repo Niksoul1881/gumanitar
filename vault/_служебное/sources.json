@@ -8538,5 +8538,14 @@
     "coverage": {
       "O-01": "Интервал повторения зависит от горизонта проверки."
     }
+  },
+  {
+    "id": "O02-MERCATOR-SCALE",
+    "url": "https://pubs.usgs.gov/pp/1395/report.pdf#page=56",
+    "title": "Снайдер, Map Projections: A Working Manual, с. 44",
+    "kind": "Руководство USGS",
+    "coverage": {
+      "O-02": "Местный масштаб и множитель площади сферической проекции Меркатора."
+    }
   }
 ]
