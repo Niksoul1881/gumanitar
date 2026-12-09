@@ -8854,5 +8854,59 @@
     "coverage": {
       "K-04": "Условия, в которых простые правила выдерживают сравнение с более сложными."
     }
+  },
+  {
+    "id": "OPENSTAX-MOTIVATION",
+    "title": "OpenStax, Psychology 2e, § 10.1 Motivation",
+    "kind": "открытый учебник",
+    "url": "https://openstax.org/books/psychology-2e/pages/10-1-motivation",
+    "coverage": {
+      "K-05": "Вводное различие мотивов."
+    }
+  },
+  {
+    "id": "OPENSTAX-EMOTION",
+    "title": "OpenStax, Psychology 2e, § 10.4 Emotion",
+    "kind": "открытый учебник",
+    "url": "https://openstax.org/books/psychology-2e/pages/10-4-emotion",
+    "coverage": {
+      "K-05": "Компоненты эмоциональной реакции и семьи теорий."
+    }
+  },
+  {
+    "id": "GROSS-1998-REAPPRAISAL",
+    "title": "Gross, Antecedent- and Response-Focused Emotion Regulation, 1998",
+    "kind": "экспериментальная статья",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/9457784/?dopt=Abstract",
+    "coverage": {
+      "K-05": "Эксперимент с подавлением выражения, переоценкой и контролем."
+    }
+  },
+  {
+    "id": "RYAN-DECI-MOTIVATIONS",
+    "title": "Ryan и Deci, Intrinsic and Extrinsic Motivations, 2000",
+    "kind": "теоретический обзор",
+    "url": "https://selfdeterminationtheory.org/wp-content/uploads/2014/04/2000_RyanDeci_IntExtDefs.pdf",
+    "coverage": {
+      "K-05": "Различие видов мотивации и степени автономии."
+    }
+  },
+  {
+    "id": "DECI-KOESTNER-RYAN-REWARDS",
+    "title": "Deci, Koestner и Ryan, Effects of Extrinsic Rewards, 1999",
+    "kind": "метаанализ",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/10589297/",
+    "coverage": {
+      "K-05": "Средние эффекты разных вознаграждений на интерес и добровольный выбор."
+    }
+  },
+  {
+    "id": "CERASOLI-NICKLIN-FORD",
+    "title": "Cerasoli, Nicklin и Ford, Intrinsic Motivation and Extrinsic Incentives, 2014",
+    "kind": "метаанализ",
+    "url": "https://selfdeterminationtheory.org/wp-content/uploads/2017/06/2014_Cerasoli_Intrinsic.pdf",
+    "coverage": {
+      "K-05": "Предсказание качества и количества результатов внутренней мотивацией и стимулами."
+    }
   }
 ]
