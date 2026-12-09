@@ -7194,5 +7194,41 @@
     "coverage": {
       "S-20": "Выборка, формулировки и неопределённость опросов."
     }
+  },
+  {
+    "id": "A14-REF-01",
+    "title": "americananthro.org human-rights-hub",
+    "kind": "Источник",
+    "url": "https://americananthro.org/advocacy/anthropology-advocacy-council/human-rights-hub/",
+    "coverage": {
+      "A-14": "Культурное сравнение, релятивизм и универсальные критерии."
+    }
+  },
+  {
+    "id": "A14-REF-02",
+    "title": "humanrights.americananthro.org 1999-statement-on-human-rights",
+    "kind": "Источник",
+    "url": "https://humanrights.americananthro.org/1999-statement-on-human-rights/",
+    "coverage": {
+      "A-14": "Культурное сравнение, релятивизм и универсальные критерии."
+    }
+  },
+  {
+    "id": "A14-REF-03",
+    "title": "openstax.org 1-6-cross-cultural-comparison-and-cultural-relativism",
+    "kind": "Источник",
+    "url": "https://openstax.org/books/introduction-anthropology/pages/1-6-cross-cultural-comparison-and-cultural-relativism",
+    "coverage": {
+      "A-14": "Культурное сравнение, релятивизм и универсальные критерии."
+    }
+  },
+  {
+    "id": "A14-REF-04",
+    "title": "openstax.org 20-2-why-anthropology-matters",
+    "kind": "Источник",
+    "url": "https://openstax.org/books/introduction-anthropology/pages/20-2-why-anthropology-matters",
+    "coverage": {
+      "A-14": "Культурное сравнение, релятивизм и универсальные критерии."
+    }
   }
 ]
