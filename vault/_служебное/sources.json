@@ -7605,5 +7605,68 @@
     "coverage": {
       "A-10": "Ориентализм, колониальное знание и критика Саида."
     }
+  },
+  {
+    "id": "A12-REF-01",
+    "title": "journals.sagepub.com 0956797610386621",
+    "kind": "Источник",
+    "url": "https://journals.sagepub.com/doi/10.1177/0956797610386621",
+    "coverage": {
+      "A-12": "Лингвистическая относительность и экспериментальные проверки."
+    }
+  },
+  {
+    "id": "A12-REF-02",
+    "title": "langcog.stanford.edu FEFG-cognition.pdf",
+    "kind": "Источник",
+    "url": "https://langcog.stanford.edu/papers/FEFG-cognition.pdf",
+    "coverage": {
+      "A-12": "Лингвистическая относительность и экспериментальные проверки."
+    }
+  },
+  {
+    "id": "A12-REF-03",
+    "title": "pmc.ncbi.nlm.nih.gov PMC1876524",
+    "kind": "Источник",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1876524/",
+    "coverage": {
+      "A-12": "Лингвистическая относительность и экспериментальные проверки."
+    }
+  },
+  {
+    "id": "A12-REF-04",
+    "title": "pubmed.ncbi.nlm.nih.gov 15319490",
+    "kind": "Источник",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/15319490/",
+    "coverage": {
+      "A-12": "Лингвистическая относительность и экспериментальные проверки."
+    }
+  },
+  {
+    "id": "A12-REF-05",
+    "title": "pubmed.ncbi.nlm.nih.gov 32276236",
+    "kind": "Источник",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32276236/",
+    "coverage": {
+      "A-12": "Лингвистическая относительность и экспериментальные проверки."
+    }
+  },
+  {
+    "id": "A12-REF-06",
+    "title": "www.annualreviews.org annurev.anthro.26.1.291",
+    "kind": "Источник",
+    "url": "https://www.annualreviews.org/content/journals/10.1146/annurev.anthro.26.1.291",
+    "coverage": {
+      "A-12": "Лингвистическая относительность и экспериментальные проверки."
+    }
+  },
+  {
+    "id": "A12-REF-07",
+    "title": "www.mpi.nl whorfian-hypothesis",
+    "kind": "Источник",
+    "url": "https://www.mpi.nl/publications/item898617/whorfian-hypothesis",
+    "coverage": {
+      "A-12": "Лингвистическая относительность и экспериментальные проверки."
+    }
   }
 ]
