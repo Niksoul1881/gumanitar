@@ -7985,5 +7985,32 @@
     "coverage": {
       "F-10": "Консеквенциализм, деонтология и этика добродетели."
     }
+  },
+  {
+    "id": "F11-REF-01",
+    "title": "oll-resources.s3.amazonaws.com bentham_0175_EBk_v6.0.pdf#page=25",
+    "kind": "Источник",
+    "url": "https://oll-resources.s3.amazonaws.com/titles/278/bentham_0175_EBk_v6.0.pdf#page=25",
+    "coverage": {
+      "F-11": "Классический утилитаризм Бентама и Милля."
+    }
+  },
+  {
+    "id": "F11-REF-02",
+    "title": "plato.stanford.edu utilitarianism-history",
+    "kind": "Источник",
+    "url": "https://plato.stanford.edu/entries/utilitarianism-history/",
+    "coverage": {
+      "F-11": "Классический утилитаризм Бентама и Милля."
+    }
+  },
+  {
+    "id": "F11-REF-03",
+    "title": "www.gutenberg.org 11224-h.htm",
+    "kind": "Источник",
+    "url": "https://www.gutenberg.org/files/11224/11224-h/11224-h.htm",
+    "coverage": {
+      "F-11": "Классический утилитаризм Бентама и Милля."
+    }
   }
 ]
