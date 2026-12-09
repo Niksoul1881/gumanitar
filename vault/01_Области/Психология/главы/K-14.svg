@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="321" viewBox="0 0 640 321" role="img" aria-labelledby="title description">
+<title id="title">Средний размер эффекта в исходных и новых работах проекта OSC</title>
+<desc id="description">Средние размеры эффекта на шкале r: 0,403 в первых работах и 0,197 в репликациях. Сопоставимые оценки для 97 пар, не доля воспроизведённых работ.</desc>
+<rect width="640" height="321" rx="18" fill="#f7f4ee"/>
+<g font-family="system-ui,sans-serif" fill="#222b34">
+<text x="34" y="46" font-size="24" font-weight="700">Как изменились оценки эффектов</text>
+<text x="34" y="76" font-size="16">Среднее на шкале r · 97 пар с сопоставимыми оценками</text>
+<line x1="240.0" x2="240.0" y1="110" y2="231" stroke="#d7ccbd"/>
+<text x="240.0" y="264" text-anchor="middle" font-size="15">0,0</text>
+<line x1="302.8" x2="302.8" y1="110" y2="231" stroke="#d7ccbd"/>
+<text x="302.8" y="264" text-anchor="middle" font-size="15">0,1</text>
+<line x1="365.6" x2="365.6" y1="110" y2="231" stroke="#d7ccbd"/>
+<text x="365.6" y="264" text-anchor="middle" font-size="15">0,2</text>
+<line x1="428.4" x2="428.4" y1="110" y2="231" stroke="#d7ccbd"/>
+<text x="428.4" y="264" text-anchor="middle" font-size="15">0,3</text>
+<line x1="491.2" x2="491.2" y1="110" y2="231" stroke="#d7ccbd"/>
+<text x="491.2" y="264" text-anchor="middle" font-size="15">0,4</text>
+<line x1="554.0" x2="554.0" y1="110" y2="231" stroke="#d7ccbd"/>
+<text x="554.0" y="264" text-anchor="middle" font-size="15">0,5</text>
+<text x="34" y="149" font-size="16">Исходные исследования</text>
+<rect x="240" y="130" width="253.08" height="26" rx="4" fill="#778b96"/>
+<text x="503.08" y="149" font-size="16" font-weight="700">0,403</text>
+<text x="34" y="204" font-size="16">Репликации</text>
+<rect x="240" y="185" width="123.72" height="26" rx="4" fill="#326781"/>
+<text x="373.72" y="204" font-size="16" font-weight="700">0,197</text>
+<text x="34" y="301" font-size="15">Open Science Collaboration, 2015 · таблица 1</text>
+</g>
+</svg>

@@ -265,5 +265,10 @@
     "kind": "data-figure",
     "credit": "Solomon Asch, 1955, серия с изменением размера большинства · визуализация проекта",
     "url": "https://web.mit.edu/curhan/www/docs/Articles/15341_Readings/Influence_Compliance/Asch_1955_Opinions_and_social_pressure.pdf"
+  },
+  "K-14.svg": {
+    "kind": "data-figure",
+    "credit": "Open Science Collaboration, 2015, таблица 1 · визуализация проекта",
+    "url": "https://langcog.stanford.edu/papers_new/osc-2015-science.pdf"
   }
 }
