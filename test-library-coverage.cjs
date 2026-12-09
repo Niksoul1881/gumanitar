@@ -1,0 +1,37 @@
+const fs=require('node:fs/promises'),http=require('node:http'),path=require('node:path'),assert=require('node:assert/strict');
+const root=path.resolve('site');
+const mime={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.css':'text/css','.xml':'application/xml','.svg':'image/svg+xml','.woff2':'font/woff2'};
+(async()=>{
+  const server=http.createServer(async(req,res)=>{try{
+    const u=new URL(req.url,'http://127.0.0.1'),p=path.resolve(root,'.'+(u.pathname==='/'?'/index.html':u.pathname));assert(p.startsWith(root+path.sep));
+    const b=await fs.readFile(p);res.writeHead(200,{'content-type':mime[path.extname(p)]||'application/octet-stream'}).end(b);
+  }catch{res.writeHead(404).end()}});
+  await new Promise(ok=>server.listen(0,'127.0.0.1',ok));
+  let b;
+  try {
+    b=await require(process.env.PLAYWRIGHT_MODULE||'playwright').webkit.launch();
+    const p=await b.newPage({viewport:{width:390,height:844},isMobile:true,hasTouch:true});
+    const errors=[];p.on('pageerror',err=>errors.push(err.message));
+    const base=process.env.GUMANITAR_PUBLIC||('http://127.0.0.1:'+server.address().port+'/');
+    await p.goto(base+'?library-check='+Date.now()+'#library');
+    await p.locator('#library-query').fill('Psychology 2e');
+    const card=p.locator('#library-list').getByRole('link',{name:'Psychology 2e',exact:true});
+    await card.click();
+    await p.locator('#library-list a[href="#K-03"]').waitFor();
+    await p.locator('#library-list a[href="#source-OPENSTAX-MEM-FUNCTION"]').waitFor();
+    const {books,areas,chapters}=await p.evaluate(()=>window.CATALOGUE);
+    assert.deepEqual(books.find(x=>x.title==='Psychology 2e').chapters.filter(x=>x.startsWith('K-')),['K-01','K-02','K-03']);
+    assert.equal(new Set(books.map(b=>b.id)).size,books.length);
+    await p.goto(base+'?library-check='+Date.now()+'#library');
+    await p.locator('#library-query').fill('Causal Inference');
+    await p.locator('#library-list').getByRole('link',{name:'Causal Inference: What If',exact:true}).click();
+    for(const id of ['O-13','M-05','M-06']) await p.locator('#library-list a[href="#'+id+'"]').waitFor();
+    const response=await p.request.get(base+'sitemap.xml?library-check='+Date.now());
+    assert(response.ok());
+    const publicRoot='https://niksoul1881.github.io/gumanitar/';
+    const sitemap=Array.from((await response.text()).matchAll(/<loc>(.*?)<\/loc>/g), m=>m[1]).sort();
+    assert.deepEqual(sitemap,[publicRoot,...Object.keys(areas).map(code=>publicRoot+'area/'+code+'.html'),...Object.keys(chapters).map(id=>publicRoot+'read/'+id+'.html')].sort());
+    assert.deepEqual(errors,[]);
+    console.log('Library WebKit: OpenStax and causal-inference books, exact source and links, full sitemap coverage');
+  } finally {if(b) await b.close();server.close();}
+})().catch(err=>{console.error(err);process.exitCode=1;});
