@@ -5219,18 +5219,14 @@
     "title": "OpenStax. Urbanization",
     "kind": "учебный или исследовательский источник",
     "url": "https://openstax.org/books/introduction-sociology-2e/pages/20-2-urbanization",
-    "coverage": {
-      "S-19": "Подходы городской социологии к пространству и распределению ресурсов."
-    }
+    "coverage": {}
   },
   {
     "id": "ITF-URBAN-ACCESSIBILITY",
     "title": "International Transport Forum. Benchmarking Accessibility in Cities",
     "kind": "учебный или исследовательский источник",
     "url": "https://www.oecd.org/en/publications/benchmarking-accessibility-in-cities_4b1f722b-en.html",
-    "coverage": {
-      "S-19": "Различие между близостью, доступностью и работой транспорта."
-    }
+    "coverage": {}
   },
   {
     "id": "PEW-SURVEY-WORDING",
@@ -7159,6 +7155,33 @@
     "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2017/11/oecd-guidelines-on-measuring-trust_g1g7ca1c/9789264278219-en.pdf#page=96",
     "coverage": {
       "S-18": "Социальный капитал, виды доверия и ограничения измерения."
+    }
+  },
+  {
+    "id": "S19-REF-01",
+    "title": "openstax.org 20-2-urbanization",
+    "kind": "Источник",
+    "url": "https://openstax.org/books/introduction-sociology-3e/pages/20-2-urbanization",
+    "coverage": {
+      "S-19": "Городская среда, транспортная доступность и сравнение районов."
+    }
+  },
+  {
+    "id": "S19-REF-02",
+    "title": "www.aeaweb.org articles?id=10.1257%2Faer.20150572",
+    "kind": "Источник",
+    "url": "https://www.aeaweb.org/articles?id=10.1257%2Faer.20150572",
+    "coverage": {
+      "S-19": "Городская среда, транспортная доступность и сравнение районов."
+    }
+  },
+  {
+    "id": "S19-REF-03",
+    "title": "www.itf-oecd.org what-urban-access-framework",
+    "kind": "Источник",
+    "url": "https://www.itf-oecd.org/what-urban-access-framework",
+    "coverage": {
+      "S-19": "Городская среда, транспортная доступность и сравнение районов."
     }
   }
 ]
