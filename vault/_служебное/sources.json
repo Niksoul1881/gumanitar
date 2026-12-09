@@ -6177,5 +6177,59 @@
     "coverage": {
       "H-21": "Парламентский запрет британской работорговли в 1807 году."
     }
+  },
+  {
+    "id": "H22-SRC-01",
+    "title": "Columbia University. Kant",
+    "kind": "исторический, музейный или географический источник",
+    "url": "https://columbia.edu/acis/ets/CCREAD/etscc/kant.html",
+    "coverage": {
+      "H-22": "Кантовский пример различия служебной и авторской речи."
+    }
+  },
+  {
+    "id": "H22-SRC-02",
+    "title": "UC San Diego. Galileo: Phases of Venus",
+    "kind": "исторический, музейный или географический источник",
+    "url": "https://courses.physics.ucsd.edu/2007/Fall/physics5/documents/Lecture42007.pdf#page=10",
+    "coverage": {
+      "H-22": "Совместимость наблюдения с разными моделями."
+    }
+  },
+  {
+    "id": "H22-SRC-04",
+    "title": "ARTFL. Discours préliminaire",
+    "kind": "исторический, музейный или географический источник",
+    "url": "https://encyclopedie.uchicago.edu/front-matter/Discours%20Pr%C3%A9liminaire",
+    "coverage": {
+      "H-22": "Аналогия энциклопедического дерева и карты."
+    }
+  },
+  {
+    "id": "H22-SRC-05",
+    "title": "Kant. What is Enlightenment?",
+    "kind": "исторический, музейный или географический источник",
+    "url": "https://germanhistorydocs.org/en/the-holy-roman-empire-1648-1815/immanuel-kant-quot-what-is-enlightenment-quot-1784",
+    "coverage": {
+      "H-22": "Публичное и частное употребление разума."
+    }
+  },
+  {
+    "id": "H22-SRC-06",
+    "title": "MIT Libraries. Introduction to the Encyclopédie",
+    "kind": "исторический, музейный или географический источник",
+    "url": "https://libraries.mit.edu/exhibits/diderots-encyclopedia-exhibit-preview/introduction/",
+    "coverage": {
+      "H-22": "Редакционная классификация знаний."
+    }
+  },
+  {
+    "id": "H22-SRC-08",
+    "title": "University of Glasgow. Principia",
+    "kind": "исторический, музейный или географический источник",
+    "url": "https://www.gla.ac.uk/myglasgow/archivespecialcollections/digitisedcollections/revolutionsinastronomy/sirisaacnewtonprincipia/",
+    "coverage": {
+      "H-22": "Первое и переработанное второе издания."
+    }
   }
 ]
