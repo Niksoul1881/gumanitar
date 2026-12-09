@@ -7366,7 +7366,44 @@
     "kind": "Источник",
     "url": "https://www.pewresearch.org/religion/2025/06/09/global-religious-change-methodology/",
     "coverage": {
-      "A-07": "Определения религии и измерение принадлежности."
+      "A-07": "Определения религии и измерение принадлежности.",
+      "A-08": "Институты мировых религий и карта религиозной принадлежности."
+    }
+  },
+  {
+    "id": "A08-REF-01",
+    "title": "openstax.org 15-2-world-religions",
+    "kind": "Источник",
+    "url": "https://openstax.org/books/introduction-to-sociology-2e/pages/15-2-world-religions",
+    "coverage": {
+      "A-08": "Институты мировых религий и карта религиозной принадлежности."
+    }
+  },
+  {
+    "id": "A08-REF-02",
+    "title": "ourworldindata.org religious-composition?tab=map&time=2020",
+    "kind": "Источник",
+    "url": "https://ourworldindata.org/grapher/religious-composition?tab=map&time=2020",
+    "coverage": {
+      "A-08": "Институты мировых религий и карта религиозной принадлежности."
+    }
+  },
+  {
+    "id": "A08-REF-03",
+    "title": "rpl.hds.harvard.edu core-principles",
+    "kind": "Источник",
+    "url": "https://rpl.hds.harvard.edu/what-we-do/our-approach/core-principles",
+    "coverage": {
+      "A-08": "Институты мировых религий и карта религиозной принадлежности."
+    }
+  },
+  {
+    "id": "A08-REF-05",
+    "title": "www.pewresearch.org how-the-global-religious-landscape-changed-from-2010-to-2020",
+    "kind": "Источник",
+    "url": "https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/",
+    "coverage": {
+      "A-08": "Институты мировых религий и карта религиозной принадлежности."
     }
   }
 ]
