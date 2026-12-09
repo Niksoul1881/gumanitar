@@ -6654,5 +6654,113 @@
     "coverage": {
       "H-31": "Повторный спад и конкурирующие денежные и бюджетные объяснения."
     }
+  },
+  {
+    "id": "H32-SRC-01",
+    "title": "USHMM — Различие между назначением, чрезвычайными полномочиями и запретом партий",
+    "kind": "музейный и исследовательский источник",
+    "url": "https://encyclopedia.ushmm.org/content/en/article/1933-key-dates",
+    "coverage": {
+      "H-32": "Различие между назначением, чрезвычайными полномочиями и запретом партий."
+    }
+  },
+  {
+    "id": "H32-SRC-02",
+    "title": "USHMM — Капитуляция Германии и послевоенное положение выживших",
+    "kind": "музейный и исследовательский источник",
+    "url": "https://encyclopedia.ushmm.org/content/en/article/1945-key-dates",
+    "coverage": {
+      "H-32": "Капитуляция Германии и послевоенное положение выживших."
+    }
+  },
+  {
+    "id": "H32-SRC-03",
+    "title": "USHMM — Дневник как свидетельство пережитого опыта",
+    "kind": "музейный и исследовательский источник",
+    "url": "https://encyclopedia.ushmm.org/content/en/article/childrens-diaries-during-the-holocaust",
+    "coverage": {
+      "H-32": "Дневник как свидетельство пережитого опыта."
+    }
+  },
+  {
+    "id": "H32-SRC-04",
+    "title": "USHMM — Сопоставление демографических и архивных источников о жертвах",
+    "kind": "музейный и исследовательский источник",
+    "url": "https://encyclopedia.ushmm.org/content/en/article/documenting-numbers-of-victims-of-the-holocaust-and-nazi-persecution",
+    "coverage": {
+      "H-32": "Сопоставление демографических и архивных источников о жертвах."
+    }
+  },
+  {
+    "id": "H32-SRC-05",
+    "title": "USHMM — Определение Холокоста, его жертвы и связь с войной и оккупацией",
+    "kind": "музейный и исследовательский источник",
+    "url": "https://encyclopedia.ushmm.org/content/en/article/introduction-to-the-holocaust",
+    "coverage": {
+      "H-32": "Определение Холокоста, его жертвы и связь с войной и оккупацией."
+    }
+  },
+  {
+    "id": "H32-SRC-06",
+    "title": "USHMM — Правовое оформление преследования и Нюрнбергские законы",
+    "kind": "музейный и исследовательский источник",
+    "url": "https://encyclopedia.ushmm.org/content/en/article/law-justice-and-the-holocaust?series=40",
+    "coverage": {
+      "H-32": "Правовое оформление преследования и Нюрнбергские законы."
+    }
+  },
+  {
+    "id": "H32-SRC-07",
+    "title": "USHMM — Содержание закона и условия его принятия",
+    "kind": "музейный и исследовательский источник",
+    "url": "https://encyclopedia.ushmm.org/content/en/article/the-enabling-act",
+    "coverage": {
+      "H-32": "Содержание закона и условия его принятия."
+    }
+  },
+  {
+    "id": "H32-SRC-08",
+    "title": "USHMM — Политические условия роста нацистской партии и назначения Гитлера",
+    "kind": "музейный и исследовательский источник",
+    "url": "https://encyclopedia.ushmm.org/content/en/article/the-nazi-rise-to-power?parent=en%2F11463",
+    "coverage": {
+      "H-32": "Политические условия роста нацистской партии и назначения Гитлера."
+    }
+  },
+  {
+    "id": "H32-SRC-09",
+    "title": "USHMM — Нападение Германии на СССР и Восточный фронт",
+    "kind": "музейный и исследовательский источник",
+    "url": "https://encyclopedia.ushmm.org/content/en/article/the-soviet-union-and-the-eastern-front",
+    "coverage": {
+      "H-32": "Нападение Германии на СССР и Восточный фронт."
+    }
+  },
+  {
+    "id": "H32-SRC-10",
+    "title": "USHMM — Связь региональных конфликтов и вступление США",
+    "kind": "музейный и исследовательский источник",
+    "url": "https://encyclopedia.ushmm.org/content/en/article/world-war-ii-in-depth?series=7",
+    "coverage": {
+      "H-32": "Связь региональных конфликтов и вступление США."
+    }
+  },
+  {
+    "id": "H32-SRC-11",
+    "title": "USHMM — Хронология войны на Тихом океане",
+    "kind": "музейный и исследовательский источник",
+    "url": "https://encyclopedia.ushmm.org/content/en/article/world-war-ii-in-the-pacific?parent=en%2F11839",
+    "coverage": {
+      "H-32": "Хронология войны на Тихом океане."
+    }
+  },
+  {
+    "id": "H32-SRC-13",
+    "title": "USHMM — Капитуляции Германии и Японии, даты и часовые пояса",
+    "kind": "музейный и исследовательский источник",
+    "url": "https://encyclopedia.ushmm.org/content/en/article/world-war-ii-key-dates?series=7",
+    "coverage": {
+      "H-32": "Капитуляции Германии и Японии, даты и часовые пояса."
+    }
   }
 ]
