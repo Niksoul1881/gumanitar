@@ -9552,5 +9552,86 @@
     "coverage": {
       "F-30": "Принцип равного доступа и адаптации услуг."
     }
+  },
+  {
+    "id": "NATURAL-EARTH-PHYSICAL-50M",
+    "title": "Natural Earth, Physical Vectors 1:50m",
+    "kind": "набор геоданных",
+    "url": "https://www.naturalearthdata.com/downloads/50m-physical-vectors/",
+    "coverage": {
+      "X-01": "Обзорная карта рек, озёр и суши."
+    }
+  },
+  {
+    "id": "LOC-RUSSIA-PROFILE-2006",
+    "title": "Federal Research Division, Library of Congress, Country Profile: Russia, 2006",
+    "kind": "физико-географический очерк",
+    "url": "https://tile.loc.gov/storage-services/master/frd/copr/Russia.pdf",
+    "coverage": {
+      "X-01": "Географический очерк рельефа и крупных рек, не современный показатель."
+    }
+  },
+  {
+    "id": "FAO-RUSSIAN-RIVER-BASINS-1997",
+    "title": "FAO, Irrigation in the Countries of the Former Soviet Union in Figures, 1997",
+    "kind": "таблица гидрологии",
+    "url": "https://www.fao.org/4/W6240E/w6240e16.htm",
+    "coverage": {
+      "X-01": "Бассейны Оби, Енисея, Лены и Волги, направления стока."
+    }
+  },
+  {
+    "id": "LOC-TRANS-SIBERIAN-RAILROAD",
+    "title": "Library of Congress, Trans-Siberian Railroad",
+    "kind": "исторический очерк",
+    "url": "https://www.loc.gov/collections/meeting-of-frontiers/articles-and-essays/development/trans-siberian-railroad",
+    "coverage": {
+      "X-01": "Начало строительства и завершение Амурской линии."
+    }
+  },
+  {
+    "id": "NLR-VOLGA-DON-CANAL",
+    "title": "Российская национальная библиотека, Волго-Донской судоходный канал",
+    "kind": "историческая справка",
+    "url": "https://nlr.ru/res/epubl/rue/texts/volgograd/RUS/enciklopediya/1/W.html",
+    "coverage": {
+      "X-01": "Дата соединения вод, этапы начала работы и официального открытия."
+    }
+  },
+  {
+    "id": "YAKUTIA-SAFETY-2020-24",
+    "title": "Республика Саха (Якутия), государственная программа 2020–2024",
+    "kind": "документ программы",
+    "url": "https://www.yakutia-gov.ru/doc/41904",
+    "coverage": {
+      "X-01": "Перевалка между железной дорогой и речной сетью в Нижнем Бестяхе."
+    }
+  },
+  {
+    "id": "FAO-GIEWS-RUSSIAN-FEDERATION",
+    "title": "FAO GIEWS, Russian Federation",
+    "kind": "отраслевой обзор",
+    "url": "https://www.fao.org/giews/countrybrief/country.jsp?code=RUS&lang=en",
+    "coverage": {
+      "X-01": "Разные сроки уборки озимых и яровых по сводке за сезон 2025 года."
+    }
+  },
+  {
+    "id": "AP-ORSK-APRIL-2024",
+    "title": "Associated Press, Flooding in Orsk, 2024",
+    "kind": "репортаж",
+    "url": "https://apnews.com/article/b1bfc60bc552e3a665d2a1bf8b6b053e",
+    "coverage": {
+      "X-01": "Исторический пример затопления после разрушения дамбы."
+    }
+  },
+  {
+    "id": "NATURAL-EARTH-PUBLIC-DOMAIN",
+    "title": "Natural Earth, Terms of Use",
+    "kind": "лицензия геоданных",
+    "url": "https://www.naturalearthdata.com/about/terms-of-use/",
+    "coverage": {
+      "X-01": "Правовой статус исходных физических векторов."
+    }
   }
 ]

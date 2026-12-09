@@ -270,5 +270,11 @@
     "kind": "data-figure",
     "credit": "Open Science Collaboration, 2015, таблица 1 · визуализация проекта",
     "url": "https://langcog.stanford.edu/papers_new/osc-2015-science.pdf"
+  },
+  "X-01-map.png": {
+    "kind": "data-figure",
+    "credit": "Natural Earth, физические векторы 1:50 млн · карта проекта",
+    "url": "https://www.naturalearthdata.com/downloads/50m-physical-vectors/",
+    "license": "Данные Natural Earth — общественное достояние."
   }
 }
