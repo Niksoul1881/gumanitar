@@ -10778,5 +10778,95 @@
     "coverage": {
       "X-13": "Манделл и приспособление к неравномерным потрясениям через мобильность факторов."
     }
+  },
+  {
+    "id": "ESPING-ANDERSEN-1990-WORLDS",
+    "title": "Gøsta Esping-Andersen, The Three Worlds of Welfare Capitalism",
+    "kind": "монография",
+    "url": "https://eduskunnankirjasto.finna.fi/Record/ekk.991183194006250",
+    "coverage": {
+      "X-14": "Автор, дата и исходная типология благосостояния."
+    }
+  },
+  {
+    "id": "BAMBRA-THREE-WORLDS",
+    "title": "Clare Bambra, Going Beyond The Three Worlds",
+    "kind": "академическая статья",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2465657/",
+    "coverage": {
+      "X-14": "Типы режима и ограничения применения в отдельных сферах."
+    }
+  },
+  {
+    "id": "FERRERA-SOUTHERN-WELFARE",
+    "title": "Maurizio Ferrera, The Southern Model of Welfare in Social Europe",
+    "kind": "академическая статья",
+    "url": "https://journals.sagepub.com/doi/10.1177/095892879600600102",
+    "coverage": {
+      "X-14": "Альтернативная группировка южноевропейских моделей и неодинаковый охват."
+    }
+  },
+  {
+    "id": "ORLOFF-GENDER-SOCIAL-RIGHTS",
+    "title": "Ann Shola Orloff, Gender and the Social Rights of Citizenship",
+    "kind": "академическая статья",
+    "url": "https://www.jstor.org/stable/2095903",
+    "coverage": {
+      "X-14": "Оплачиваемая работа, неоплачиваемый уход и самостоятельность домохозяйства."
+    }
+  },
+  {
+    "id": "OECD-SOCIAL-SPENDING-INDICATOR",
+    "title": "OECD, Social Spending",
+    "kind": "статистическая методология",
+    "url": "https://www.oecd.org/en/data/indicators/social-spending.html",
+    "coverage": {
+      "X-14": "Публичные, частные и чистые суммарные расходы."
+    }
+  },
+  {
+    "id": "OECD-SOCX-DATASET",
+    "title": "OECD, Social Expenditure Database",
+    "kind": "набор данных",
+    "url": "https://www.oecd.org/en/data/datasets/social-expenditure-database-socx.html",
+    "coverage": {
+      "X-14": "Определения и охват SOCX."
+    }
+  },
+  {
+    "id": "EUROSTAT-SOCIAL-PROTECTION-OVERVIEW",
+    "title": "Eurostat, Social Protection Statistics — Overview",
+    "kind": "официальный статистический обзор",
+    "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Social_protection_statistics_-_overview",
+    "coverage": {
+      "X-14": "Срез 2023 года, валовые и чистые предоставления, различие между пособиями и общим расходом."
+    }
+  },
+  {
+    "id": "KORPI-PALME-REDISTRIBUTION",
+    "title": "Korpi and Palme, The Paradox of Redistribution",
+    "kind": "академическая работа",
+    "url": "https://ideas.repec.org/p/lis/liswps/174.html",
+    "coverage": {
+      "X-14": "Адресность, масштаб поддержки и гипотеза о перераспределении."
+    }
+  },
+  {
+    "id": "MARX-SALANAUSKAITE-VERBIST-REDISTRIBUTION",
+    "title": "Marx, Salanauskaite and Verbist, The Paradox of Redistribution Revisited",
+    "kind": "академическая работа",
+    "url": "https://www.iza.org/en/publications/dp/7414/the-paradox-of-redistribution-revisited-and-that-it-may-rest-in-peace",
+    "coverage": {
+      "X-14": "Перепроверка измерений адресности и итогов перераспределения."
+    }
+  },
+  {
+    "id": "EC-MISSOC-METHODOLOGY",
+    "title": "Европейская комиссия, How MISSOC Works",
+    "kind": "сравнительная база",
+    "url": "https://employment-social-affairs.ec.europa.eu/policies-and-activities/moving-working-europe/eu-social-security-coordination/eu-mutual-information-system-social-protection-missoc/how-missoc-works_en",
+    "coverage": {
+      "X-14": "Сравнение условий и отдельных видов социальной защиты."
+    }
   }
 ]
