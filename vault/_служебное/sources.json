@@ -7668,5 +7668,59 @@
     "coverage": {
       "A-12": "Лингвистическая относительность и экспериментальные проверки."
     }
+  },
+  {
+    "id": "A13-REF-01",
+    "title": "meissinger.com anderson_-_imagined_communities.pdf#page=1",
+    "kind": "Источник",
+    "url": "https://meissinger.com/uploads/3/4/9/1/34919185/anderson_-_imagined_communities.pdf#page=1",
+    "coverage": {
+      "A-13": "Этничность, национальная идентичность и карта переписи."
+    }
+  },
+  {
+    "id": "A13-REF-02",
+    "title": "www.ons.gov.uk nationalidentity",
+    "kind": "Источник",
+    "url": "https://www.ons.gov.uk/census/census2021dictionary/variablesbytopic/ethnicgroupnationalidentitylanguageandreligionvariablescensus2021/nationalidentity",
+    "coverage": {
+      "A-13": "Этничность, национальная идентичность и карта переписи."
+    }
+  },
+  {
+    "id": "A13-REF-03",
+    "title": "www.ons.gov.uk english-only-identity",
+    "kind": "Источник",
+    "url": "https://www.ons.gov.uk/census/maps/choropleth/identity/national-identity/national-identity-all/english-only-identity",
+    "coverage": {
+      "A-13": "Этничность, национальная идентичность и карта переписи."
+    }
+  },
+  {
+    "id": "A13-REF-04",
+    "title": "www.ons.gov.uk census2021",
+    "kind": "Источник",
+    "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/culturalidentity/ethnicity/bulletins/ethnicgroupenglandandwales/census2021",
+    "coverage": {
+      "A-13": "Этничность, национальная идентичность и карта переписи."
+    }
+  },
+  {
+    "id": "A13-REF-05",
+    "title": "www.ons.gov.uk census2021",
+    "kind": "Источник",
+    "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/culturalidentity/ethnicity/bulletins/nationalidentityenglandandwales/census2021",
+    "coverage": {
+      "A-13": "Этничность, национальная идентичность и карта переписи."
+    }
+  },
+  {
+    "id": "A13-REF-06",
+    "title": "www.twren.sites.luc.edu barth.htm",
+    "kind": "Источник",
+    "url": "https://www.twren.sites.luc.edu/phil389%26elps423/barth.htm",
+    "coverage": {
+      "A-13": "Этничность, национальная идентичность и карта переписи."
+    }
   }
 ]
