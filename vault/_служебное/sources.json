@@ -8012,5 +8012,23 @@
     "coverage": {
       "F-11": "Классический утилитаризм Бентама и Милля."
     }
+  },
+  {
+    "id": "F12-REF-01",
+    "title": "en.wikisource.org Groundwork_of_the_Metaphysics_of_Morals",
+    "kind": "Источник",
+    "url": "https://en.wikisource.org/wiki/Groundwork_of_the_Metaphysics_of_Morals",
+    "coverage": {
+      "F-12": "Долг, всеобщий закон и формула человечества у Канта."
+    }
+  },
+  {
+    "id": "F12-REF-02",
+    "title": "plato.stanford.edu kant-moral",
+    "kind": "Источник",
+    "url": "https://plato.stanford.edu/entries/kant-moral/",
+    "coverage": {
+      "F-12": "Долг, всеобщий закон и формула человечества у Канта."
+    }
   }
 ]
