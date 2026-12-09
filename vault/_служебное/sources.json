@@ -6591,5 +6591,68 @@
     "coverage": {
       "H-30": "Подписание, ратификация и аннулирование Брестского договора."
     }
+  },
+  {
+    "id": "H31-SRC-03",
+    "title": "Federal Reserve History — Банковские каникулы и возобновление работы учреждений",
+    "kind": "исторический справочный источник",
+    "url": "https://www.federalreservehistory.org/essays/bank-holiday-of-1933",
+    "coverage": {
+      "H-31": "Банковские каникулы и возобновление работы учреждений."
+    }
+  },
+  {
+    "id": "H31-SRC-04",
+    "title": "Federal Reserve History — Паники 1930–1931 годов и нарушение финансового посредничества",
+    "kind": "исторический справочный источник",
+    "url": "https://www.federalreservehistory.org/essays/banking-panics-1930-31",
+    "coverage": {
+      "H-31": "Паники 1930–1931 годов и нарушение финансового посредничества."
+    }
+  },
+  {
+    "id": "H31-SRC-05",
+    "title": "Federal Reserve History — Международное распространение кризиса и выход Великобритании из золотого режима",
+    "kind": "исторический справочный источник",
+    "url": "https://www.federalreservehistory.org/essays/banking-panics-1931-33",
+    "coverage": {
+      "H-31": "Международное распространение кризиса и выход Великобритании из золотого режима."
+    }
+  },
+  {
+    "id": "H31-SRC-06",
+    "title": "Federal Reserve History — Закон от 9 марта 1933 года",
+    "kind": "исторический справочный источник",
+    "url": "https://www.federalreservehistory.org/essays/emergency-banking-act-of-1933",
+    "coverage": {
+      "H-31": "Закон от 9 марта 1933 года."
+    }
+  },
+  {
+    "id": "H31-SRC-07",
+    "title": "Federal Reserve History — Отдельный банковский акт и учреждение FDIC",
+    "kind": "исторический справочный источник",
+    "url": "https://www.federalreservehistory.org/essays/glass-steagall-act",
+    "coverage": {
+      "H-31": "Отдельный банковский акт и учреждение FDIC."
+    }
+  },
+  {
+    "id": "H31-SRC-09",
+    "title": "Federal Reserve History — Хронология, восстановление и международное денежное сжатие",
+    "kind": "исторический справочный источник",
+    "url": "https://www.federalreservehistory.org/essays/great-depression/",
+    "coverage": {
+      "H-31": "Хронология, восстановление и международное денежное сжатие."
+    }
+  },
+  {
+    "id": "H31-SRC-10",
+    "title": "Federal Reserve History — Повторный спад и конкурирующие денежные и бюджетные объяснения",
+    "kind": "исторический справочный источник",
+    "url": "https://www.federalreservehistory.org/essays/recession-of-1937-38",
+    "coverage": {
+      "H-31": "Повторный спад и конкурирующие денежные и бюджетные объяснения."
+    }
   }
 ]
