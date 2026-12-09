@@ -12135,5 +12135,68 @@
     "coverage": {
       "H-04": "Разделение плотного ядра и функциональной округи."
     }
+  },
+  {
+    "id": "PERSEE-MANNING-IRRIGATION",
+    "title": "Joseph G. Manning. Irrigation et État en Égypte antique",
+    "kind": "научная статья, открытый текст",
+    "url": "https://www.persee.fr/doc/ahess_0395-2649_2002_num_57_3_280067",
+    "coverage": {
+      "H-05": "Гидравлическая гипотеза, масштаб центра и распределённое управление водой."
+    }
+  },
+  {
+    "id": "IFAO-TALLET-WADI-EL-JARF",
+    "title": "Pierre Tallet. Wadi el-Jarf Papyri, annexes",
+    "kind": "публикация первичных документов",
+    "url": "https://www.ifao.egnet.net/uploads/publications/annexes/MIFAO145-annexes.pdf",
+    "coverage": {
+      "H-05": "Папирус B и повторяемые перевозки известняка командой Мерера; разные жанры учёта."
+    }
+  },
+  {
+    "id": "UTEXAS-ACCOUNTING-TO-WRITING",
+    "title": "Denise Schmandt-Besserat. From Accounting to Writing",
+    "kind": "авторский научный обзор",
+    "url": "https://sites.utexas.edu/dsb/tokens/from-accounting-to-writing/",
+    "coverage": {
+      "H-05": "Гипотеза о связи раннего письма с системой хозяйственного учёта."
+    }
+  },
+  {
+    "id": "WB-PERU-IRRIGATION-2023",
+    "title": "World Bank. Irrigation for Climate-Resilient Agriculture, Peru",
+    "kind": "проектная публикация",
+    "url": "https://www.worldbank.org/en/news/press-release/2023/11/29/world-bank-supports-irrigation-projects-in-peru-to-help-small-farmers-cope-with-the-effects-of-climate-change",
+    "coverage": {
+      "H-05": "Разные уровни финансирования, эксплуатации и участия пользователей."
+    }
+  },
+  {
+    "id": "VICTORIA-MURRAY-WATER-ACCOUNTS",
+    "title": "Victorian Water Accounts 2024–25. Murray",
+    "kind": "статистическая публикация",
+    "url": "https://accounts.water.vic.gov.au/2025/local-water-reports/surface-water-by-river-basin/murray/",
+    "coverage": {
+      "H-05": "Различие между правами, распределёнными объёмами и использованием воды."
+    }
+  },
+  {
+    "id": "OCDS-HOW",
+    "title": "Open Contracting Data Standard. How does the OCDS work?",
+    "kind": "описание стандарта",
+    "url": "https://standard.open-contracting.org/latest/en/primer/how/",
+    "coverage": {
+      "H-05": "Планирование, закупка, контракт, исполнение и связывающий идентификатор."
+    }
+  },
+  {
+    "id": "USGS-MEASURING-STREAMFLOW",
+    "title": "USGS. How Streamflow is Measured",
+    "kind": "методика измерения",
+    "url": "https://www.usgs.gov/water-science-school/science/how-streamflow-measured",
+    "coverage": {
+      "H-05": "Различие уровня и расхода воды, связь измерений для конкретного пункта."
+    }
   }
 ]

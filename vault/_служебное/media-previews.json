@@ -123,5 +123,50 @@
         "sha256": "94a1beb13112d1318ee87f12d319d93e20cc7c9f65bc409a9a5afa21bf924d11"
       }
     ]
+  },
+  "H-05-mesopotamia.png": {
+    "original": "9503c3ef8202facb30fd328cef25f217f37d01e3a6106a9d8503d564392652cd",
+    "variants": [
+      {
+        "file": "H-05-mesopotamia-ef234172f2ca-480.webp",
+        "width": 480,
+        "sha256": "cd52951ba63376ab907e9b355f0be1fc746dccd536e57a92a9ce70ce8edf61ab"
+      },
+      {
+        "file": "H-05-mesopotamia-ef234172f2ca-901.webp",
+        "width": 901,
+        "sha256": "451ae0c3076af399352bbbe5bb776b0d2f0bb109eca9ce9cd21cfe605b8ea477"
+      }
+    ]
+  },
+  "H-05-nile.png": {
+    "original": "e5aacd7f7f5b1327dbcbd389e026eaa839f5ce4a4a1dcedd739b432599e321ec",
+    "variants": [
+      {
+        "file": "H-05-nile-4bef5e382435-480.webp",
+        "width": 480,
+        "sha256": "3e34b8f05e33641ce8fa5ffa84028e5edb8201ced1aa9b02b9b9aab549211be9"
+      },
+      {
+        "file": "H-05-nile-4bef5e382435-859.webp",
+        "width": 859,
+        "sha256": "35efc714f41bbf33b59709d587cedd822c6774c9c3f52b2cdd524cbf96a2839c"
+      }
+    ]
+  },
+  "H-05-tablet.png": {
+    "original": "c4fca6e98ec36f9f0b3f89f59cdf8c53f809640e47f2860916292786c6dde329",
+    "variants": [
+      {
+        "file": "H-05-tablet-f1a57813862a-480.webp",
+        "width": 480,
+        "sha256": "86d96421615580857348907105ce89055f36028de936bab13b37c756be953dd8"
+      },
+      {
+        "file": "H-05-tablet-f1a57813862a-900.webp",
+        "width": 900,
+        "sha256": "a17811244c251eb9268f5a5ee82737a9d8035e209c7b1fe65800094a9de180bc"
+      }
+    ]
   }
 }

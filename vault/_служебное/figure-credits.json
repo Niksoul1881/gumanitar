@@ -367,5 +367,23 @@
     "kind": "data-figure",
     "credit": "USDA NASS · Grain Stocks, 31 марта 2025 года, с. 5",
     "url": "https://esmis.nal.usda.gov/sites/default/release-files/xg94hp534/4742c594h/f76258698/grst0325.pdf#page=5"
+  },
+  "H-05-mesopotamia.png": {
+    "kind": "illustrative",
+    "credit": "Rice University / OpenStax · Early Sumer, рис. 3.8",
+    "url": "https://openstax.org/books/world-history-volume-1/pages/3-2-ancient-mesopotamia",
+    "license": "CC BY-NC-SA 4.0"
+  },
+  "H-05-nile.png": {
+    "kind": "illustrative",
+    "credit": "Rice University / OpenStax · The Upper and Lower Kingdoms of Egypt, рис. 3.17",
+    "url": "https://openstax.org/books/world-history-volume-1/pages/3-3-ancient-egypt",
+    "license": "CC BY-NC-SA 4.0"
+  },
+  "H-05-tablet.png": {
+    "kind": "illustrative",
+    "credit": "The Metropolitan Museum of Art · 1988.433.3, глиняная табличка",
+    "url": "https://www.metmuseum.org/art/collection/search/327385",
+    "license": "Общественное достояние"
   }
 }
