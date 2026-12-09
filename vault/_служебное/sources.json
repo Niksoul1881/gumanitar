@@ -5203,9 +5203,7 @@
     "title": "OECD Guidelines on Measuring Trust",
     "kind": "учебный или исследовательский источник",
     "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2017/11/oecd-guidelines-on-measuring-trust_g1g7ca1c/9789264278219-en.pdf",
-    "coverage": {
-      "S-18": "Различие межличностного и институционального доверия, рекомендации по измерению."
-    }
+    "coverage": {}
   },
   {
     "id": "WB-SOCIAL-CAPITAL-NETWORKS",
@@ -5213,7 +5211,7 @@
     "kind": "учебный или исследовательский источник",
     "url": "https://documents1.worldbank.org/curated/en/209111468778786421/pdf/30088.pdf#page=48",
     "coverage": {
-      "S-18": "Связи внутри групп и мосты между группами."
+      "S-18": "Социальный капитал, виды доверия и ограничения измерения."
     }
   },
   {
@@ -7143,6 +7141,24 @@
     "url": "https://www.cambridge.org/core/books/states-and-social-revolutions/A4A4926D8BCB40269FB55582E870D7F1",
     "coverage": {
       "S-17": "Общественные движения и институциональный переход в Польше."
+    }
+  },
+  {
+    "id": "S18-REF-02",
+    "title": "www.oecd.org 9789264278219-en.pdf#page=37",
+    "kind": "Источник",
+    "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2017/11/oecd-guidelines-on-measuring-trust_g1g7ca1c/9789264278219-en.pdf#page=37",
+    "coverage": {
+      "S-18": "Социальный капитал, виды доверия и ограничения измерения."
+    }
+  },
+  {
+    "id": "S18-REF-03",
+    "title": "www.oecd.org 9789264278219-en.pdf#page=96",
+    "kind": "Источник",
+    "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2017/11/oecd-guidelines-on-measuring-trust_g1g7ca1c/9789264278219-en.pdf#page=96",
+    "coverage": {
+      "S-18": "Социальный капитал, виды доверия и ограничения измерения."
     }
   }
 ]
