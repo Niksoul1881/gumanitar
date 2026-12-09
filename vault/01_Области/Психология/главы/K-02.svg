@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="380" viewBox="0 0 600 380" role="img" aria-labelledby="title description">
+<title id="title">Два поля зрительного поиска</title>
+<desc id="description">Слева цель заметна по тёмной заливке и по треугольной форме. Справа тёмный треугольник может быть отличён лишь при сопоставлении двух признаков.</desc>
+<rect width="600" height="380" fill="#f7f4ee"/>
+<rect x="20" y="45" width="264" height="297" rx="14" fill="#fffdf8" stroke="#958d7f"/>
+<text x="152" y="78" text-anchor="middle" fill="#262b31" font-family="system-ui,sans-serif" font-size="21" font-weight="700">Одно отличие достаточно</text>
+<circle cx="66" cy="114" r="12" fill="#ede7db" stroke="#514d46" stroke-width="1.5"/>
+<circle cx="123" cy="114" r="12" fill="#ede7db" stroke="#514d46" stroke-width="1.5"/>
+<circle cx="180" cy="114" r="12" fill="#ede7db" stroke="#514d46" stroke-width="1.5"/>
+<circle cx="237" cy="114" r="12" fill="#ede7db" stroke="#514d46" stroke-width="1.5"/>
+<circle cx="66" cy="165" r="12" fill="#ede7db" stroke="#514d46" stroke-width="1.5"/>
+<circle cx="123" cy="165" r="12" fill="#ede7db" stroke="#514d46" stroke-width="1.5"/>
+<polygon points="180,152 166,177 194,177" fill="#263b55" stroke="#514d46" stroke-width="1.5"/>
+<circle cx="237" cy="165" r="12" fill="#ede7db" stroke="#514d46" stroke-width="1.5"/>
+<circle cx="66" cy="216" r="12" fill="#ede7db" stroke="#514d46" stroke-width="1.5"/>
+<circle cx="123" cy="216" r="12" fill="#ede7db" stroke="#514d46" stroke-width="1.5"/>
+<circle cx="180" cy="216" r="12" fill="#ede7db" stroke="#514d46" stroke-width="1.5"/>
+<circle cx="237" cy="216" r="12" fill="#ede7db" stroke="#514d46" stroke-width="1.5"/>
+<circle cx="66" cy="267" r="12" fill="#ede7db" stroke="#514d46" stroke-width="1.5"/>
+<circle cx="123" cy="267" r="12" fill="#ede7db" stroke="#514d46" stroke-width="1.5"/>
+<circle cx="180" cy="267" r="12" fill="#ede7db" stroke="#514d46" stroke-width="1.5"/>
+<circle cx="237" cy="267" r="12" fill="#ede7db" stroke="#514d46" stroke-width="1.5"/>
+<rect x="316" y="45" width="264" height="297" rx="14" fill="#fffdf8" stroke="#958d7f"/>
+<text x="448" y="78" text-anchor="middle" fill="#262b31" font-family="system-ui,sans-serif" font-size="21" font-weight="700">Нужны два признака</text>
+<polygon points="362,101 348,126 376,126" fill="#ede7db" stroke="#514d46" stroke-width="1.5"/>
+<circle cx="419" cy="114" r="12" fill="#263b55" stroke="#514d46" stroke-width="1.5"/>
+<polygon points="476,101 462,126 490,126" fill="#ede7db" stroke="#514d46" stroke-width="1.5"/>
+<circle cx="533" cy="114" r="12" fill="#263b55" stroke="#514d46" stroke-width="1.5"/>
+<circle cx="362" cy="165" r="12" fill="#263b55" stroke="#514d46" stroke-width="1.5"/>
+<polygon points="419,152 405,177 433,177" fill="#ede7db" stroke="#514d46" stroke-width="1.5"/>
+<circle cx="476" cy="165" r="12" fill="#263b55" stroke="#514d46" stroke-width="1.5"/>
+<polygon points="533,152 519,177 547,177" fill="#ede7db" stroke="#514d46" stroke-width="1.5"/>
+<polygon points="362,203 348,228 376,228" fill="#ede7db" stroke="#514d46" stroke-width="1.5"/>
+<circle cx="419" cy="216" r="12" fill="#263b55" stroke="#514d46" stroke-width="1.5"/>
+<polygon points="476,203 462,228 490,228" fill="#263b55" stroke="#514d46" stroke-width="1.5"/>
+<polygon points="533,203 519,228 547,228" fill="#ede7db" stroke="#514d46" stroke-width="1.5"/>
+<circle cx="362" cy="267" r="12" fill="#263b55" stroke="#514d46" stroke-width="1.5"/>
+<polygon points="419,254 405,279 433,279" fill="#ede7db" stroke="#514d46" stroke-width="1.5"/>
+<circle cx="476" cy="267" r="12" fill="#263b55" stroke="#514d46" stroke-width="1.5"/>
+<polygon points="533,254 519,279 547,279" fill="#ede7db" stroke="#514d46" stroke-width="1.5"/>
+<text x="300" y="370" text-anchor="middle" fill="#262b31" font-family="system-ui,sans-serif" font-size="18">Цель на обоих полях — тёмный треугольник</text>
+</svg>

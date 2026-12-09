@@ -8710,5 +8710,68 @@
     "coverage": {
       "K-01": "План исследования до анализа данных и открытое описание изменений."
     }
+  },
+  {
+    "id": "OPENSTAX-PERCEPTION",
+    "title": "OpenStax Psychology 2e, § 5.1 Sensation versus Perception",
+    "kind": "открытый учебник",
+    "url": "https://openstax.org/books/psychology-2e/pages/5-1-sensation-versus-perception",
+    "coverage": {
+      "K-02": "Связь ощущений, восприятия и внимания, учебное описание слепоты невнимания."
+    }
+  },
+  {
+    "id": "SIMONS-CHABRIS-1999",
+    "title": "Daniel Simons и Christopher Chabris, Gorillas in Our Midst",
+    "kind": "первичное исследование",
+    "url": "https://journals.sagepub.com/doi/10.1068/p281059",
+    "coverage": {
+      "K-02": "Пример неожиданной фигуры во время динамической задачи и различия между условиями наблюдения."
+    }
+  },
+  {
+    "id": "RENSINK-1997",
+    "title": "Rensink, O’Regan и Clark, To See or Not to See",
+    "kind": "первичное исследование",
+    "url": "https://journals.sagepub.com/doi/10.1111/j.1467-9280.1997.tb00427.x",
+    "coverage": {
+      "K-02": "Чередование исходной и изменённой сцены с пустой вставкой и обнаружение изменений."
+    }
+  },
+  {
+    "id": "WOLFE-GS6",
+    "title": "Jeremy Wolfe, Guided Search 6.0",
+    "kind": "исследовательская статья",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8965574/",
+    "coverage": {
+      "K-02": "Модель зрительного поиска и несколько способов направления внимания."
+    }
+  },
+  {
+    "id": "STANISLAW-TODOROV",
+    "title": "Stanislaw и Todorov, Calculation of Signal Detection Theory Measures",
+    "kind": "методическая статья",
+    "url": "https://people.brandeis.edu/~sekuler/stanislawTodorov1999.pdf",
+    "coverage": {
+      "K-02": "Различение чувствительности и критерия ответа по попаданиям и ложным тревогам."
+    }
+  },
+  {
+    "id": "DREW-VO-WOLFE-2013",
+    "title": "Drew, Võ и Wolfe, The Invisible Gorilla Strikes Again",
+    "kind": "первичное исследование",
+    "url": "https://search.bwh.harvard.edu/new/pubs/DrewVoWolfe13.pdf",
+    "coverage": {
+      "K-02": "Постановка задачи с неожиданной фигурой, 20 пропусков из 24 участников и предел вывода."
+    }
+  },
+  {
+    "id": "WCAG22-USE-COLOR",
+    "title": "W3C WCAG 2.2, критерий 1.4.1 Use of Color",
+    "kind": "техническая рекомендация",
+    "url": "https://www.w3.org/TR/2023/REC-WCAG22-20231005/#use-of-color",
+    "coverage": {
+      "K-02": "Почему цвет не должен быть единственным визуальным способом выражать важную информацию."
+    }
   }
 ]

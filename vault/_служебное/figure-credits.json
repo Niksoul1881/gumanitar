@@ -225,5 +225,10 @@
     "kind": "data-figure",
     "credit": "Anscombe (1973), набор datasets в R · график проекта",
     "url": "https://search.r-project.org/R/refmans/datasets/html/anscombe.html"
+  },
+  "K-02.svg": {
+    "kind": "illustrative",
+    "credit": "Авторская учебная иллюстрация двух полей поиска",
+    "url": "https://github.com/Niksoul1881/gumanitar"
   }
 }
