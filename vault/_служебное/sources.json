@@ -5030,7 +5030,7 @@
     "url": "https://openstax.org/books/introduction-sociology-3e/pages/1-3-theoretical-perspectives-in-sociology",
     "coverage": {
       "S-08": "OpenStax: теоретические перспективы социологии.",
-      "S-21": "Сопоставление функционализма, конфликтной перспективы и символического интеракционизма."
+      "S-21": "Социологические перспективы, функции, власть и значение."
     }
   },
   {
@@ -5242,9 +5242,7 @@
     "title": "Robert K. Merton. Manifest and Latent Functions",
     "kind": "учебный или исследовательский источник",
     "url": "https://www.d.umn.edu/cla/faculty/jhamlin/4111/Merton/Social%20Theory%20and%20Social%20Structure.htm",
-    "coverage": {
-      "S-21": "Различие между явными и скрытыми функциями."
-    }
+    "coverage": {}
   },
   {
     "id": "OPENSTAX-OBEDIENCE",
@@ -7010,7 +7008,8 @@
     "kind": "Учебник",
     "url": "https://openstax.org/books/introduction-sociology-3e/pages/6-3-formal-organizations",
     "coverage": {
-      "S-13": "Идеальный тип и формальные признаки бюрократии."
+      "S-13": "Идеальный тип и формальные признаки бюрократии.",
+      "S-21": "Социологические перспективы, функции, власть и значение."
     }
   },
   {
@@ -7019,7 +7018,8 @@
     "kind": "Статья",
     "url": "https://www.d.umn.edu/cla/faculty/jhamlin/4111/Merton/Social%20Theory%20and%20Social%20Structure%20Bureaucratic%20Structure%20a.htm",
     "coverage": {
-      "S-13": "Дисциплина, выученная неспособность и смещение целей."
+      "S-13": "Дисциплина, выученная неспособность и смещение целей.",
+      "S-21": "Социологические перспективы, функции, власть и значение."
     }
   },
   {
