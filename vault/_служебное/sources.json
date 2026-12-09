@@ -8363,5 +8363,32 @@
     "coverage": {
       "F-25": "Стоическая работа с суждением, эпикурейская этика и античный скептицизм."
     }
+  },
+  {
+    "id": "F26-REF-01",
+    "title": "plato.stanford.edu aquinas",
+    "kind": "Источник",
+    "url": "https://plato.stanford.edu/entries/aquinas/",
+    "coverage": {
+      "F-26": "Вера, понимание и естественный разум у Августина и Аквината."
+    }
+  },
+  {
+    "id": "F26-REF-02",
+    "title": "plato.stanford.edu augustine",
+    "kind": "Источник",
+    "url": "https://plato.stanford.edu/entries/augustine/",
+    "coverage": {
+      "F-26": "Вера, понимание и естественный разум у Августина и Аквината."
+    }
+  },
+  {
+    "id": "F26-REF-03",
+    "title": "www.newadvent.org 1002.htm",
+    "kind": "Источник",
+    "url": "https://www.newadvent.org/summa/1002.htm",
+    "coverage": {
+      "F-26": "Вера, понимание и естественный разум у Августина и Аквината."
+    }
   }
 ]
