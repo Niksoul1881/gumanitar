@@ -6357,5 +6357,32 @@
     "coverage": {
       "H-25": "Преемственность и изменение состава Сената."
     }
+  },
+  {
+    "id": "nber-return-migration-22659",
+    "title": "Abramitzky, Boustan, Eriksson. To the New World and Back Again",
+    "kind": "исследовательский источник",
+    "url": "https://www.nber.org/papers/w22659",
+    "coverage": {
+      "H-26": "Возвратная миграция между Норвегией и США. Возможности сопоставления исторических переписей."
+    }
+  },
+  {
+    "id": "nber-after-columbus-8186",
+    "title": "O’Rourke and Williamson. After Columbus",
+    "kind": "исследовательский источник",
+    "url": "https://www.nber.org/papers/w8186",
+    "coverage": {
+      "H-26": "Различие между ростом торговых потоков и сближением цен в 1500–1800 годах."
+    }
+  },
+  {
+    "id": "nber-globalization-7632-pdf",
+    "title": "O’Rourke and Williamson. When Did Globalization Begin?",
+    "kind": "исследовательский источник",
+    "url": "https://www.nber.org/system/files/working_papers/w7632/w7632.pdf#page=2",
+    "coverage": {
+      "H-26": "Постановка вопроса о разделении роста торговли и интеграции рынков."
+    }
   }
 ]
