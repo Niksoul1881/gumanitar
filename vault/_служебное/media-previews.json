@@ -318,5 +318,25 @@
         "sha256": "bd3c60b20c208ff3be61ff44ac0170e1cc8da7a41993e96928575ead4a97b02b"
       }
     ]
+  },
+  "H-13-paiza.png": {
+    "original": "850a270c7b277aacb94ac451a04851521f4112e528996388a10550e5e6ee0ba9",
+    "variants": [
+      {
+        "file": "H-13-paiza-c75344ac2cfb-500.webp",
+        "width": 500,
+        "sha256": "c75344ac2cfb248faf88912058c4cc59dc7bd0e28f6347788f43d05195275307"
+      }
+    ]
+  },
+  "H-13-shahnama.png": {
+    "original": "c2fafeaf8dd7870f6616aa5ffd6e7da51f3fd3ec95a1666055a7c3428df5e8ea",
+    "variants": [
+      {
+        "file": "H-13-shahnama-84c0381c2518-454.webp",
+        "width": 454,
+        "sha256": "84c0381c251853d05ad2aabf91725c1eaf3d57886ccf5d1e83632cac76d083ea"
+      }
+    ]
   }
 }

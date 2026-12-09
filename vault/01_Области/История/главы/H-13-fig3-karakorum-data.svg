@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="420" viewBox="0 0 800 420" role="img" aria-labelledby="title description">
+<title id="title">Две меры Каракорума</title>
+<desc id="description">Из 1,33 квадратного километра внутри стен около 60 процентов определены как застроенные. Из 259 документированных объектов разных периодов 222 классифицированы как скопления артефактов. Эти доли имеют разные основания.</desc>
+<rect width="800" height="420" rx="18" fill="#faf7ef"/><g font-family="system-ui,Arial,sans-serif">
+<text x="35" y="47" font-weight="720" font-size="33" fill="#28352e">Две меры Каракорума</text>
+<text x="35" y="77" font-weight="400" font-size="18" fill="#57594d">Археологическое картирование. Площадь и находки — разные показатели.</text>
+<text x="35" y="128" font-weight="700" font-size="25" fill="#28352e">1,33 км² внутри стен</text>
+<rect x="35" y="145" width="730" height="36" rx="5" fill="#e1d8c3"/>
+<rect x="35" y="145" width="438.00" height="36" rx="5" fill="#366e62"/>
+<text x="35" y="210" font-weight="600" font-size="19" fill="#28352e">≈ 60% определены как застроенные · примерно 0,80 км²</text>
+<text x="35" y="273" font-weight="700" font-size="25" fill="#28352e">259 задокументированных объектов разных периодов</text>
+<rect x="35" y="290" width="730" height="36" rx="5" fill="#e1d8c3"/>
+<rect x="35" y="290" width="625.71" height="36" rx="5" fill="#976444"/>
+<text x="35" y="356" font-weight="600" font-size="19" fill="#28352e">222 из 259 — скопления находок, не число построек</text>
+<text x="35" y="393" font-weight="400" font-size="17" fill="#57594d">Не население города, не границы одного года.</text>
+</g></svg>

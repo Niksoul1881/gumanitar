@@ -503,5 +503,29 @@
     "credit": "Ф. У. Мейтленд (ред.), 1889, с. 10. Скан печатной страницы из Internet Archive, записи Литл-Огборна.",
     "url": "https://archive.org/download/selectpleasinman00maitrich/selectpleasinman00maitrich.pdf#page=99",
     "license": "Общественное достояние"
+  },
+  "H-13.svg": {
+    "kind": "scheme",
+    "credit": "Карта автора проекта по Natural Earth. Показывает ориентиры, не маршруты или границы.",
+    "url": "https://www.naturalearthdata.com/downloads/50m-physical-vectors/50m-land/",
+    "license": "Основа Natural Earth — public domain; оформление — как у главы"
+  },
+  "H-13-fig3-karakorum-data.svg": {
+    "kind": "data-figure",
+    "credit": "График автора по данным Mapping Karakorum. Схема не копирует карты или изобразительные материалы исследователей.",
+    "url": "https://www.cambridge.org/core/journals/antiquity/article/mapping-karakorum-the-capital-of-the-mongol-empire/6E86EC9807E3354074D101D1AA15056F",
+    "license": "Как у главы"
+  },
+  "H-13-paiza.png": {
+    "kind": "illustrative",
+    "credit": "The Metropolitan Museum of Art · 1993.256, пайцза Юань. Перевод в PNG без кадрирования.",
+    "url": "https://www.metmuseum.org/art/collection/search/39624",
+    "license": "Public Domain"
+  },
+  "H-13-shahnama.png": {
+    "kind": "illustrative",
+    "credit": "The Metropolitan Museum of Art · 33.70, лист «Похороны Исфандияра». Перевод в PNG без кадрирования.",
+    "url": "https://www.metmuseum.org/art/collection/search/448938",
+    "license": "Public Domain"
   }
 }

@@ -5791,7 +5791,7 @@
     "kind": "исторический, музейный или географический источник",
     "url": "https://www.cambridge.org/core/journals/antiquity/article/mapping-karakorum-the-capital-of-the-mongol-empire/6E86EC9807E3354074D101D1AA15056F",
     "coverage": {
-      "H-13": "Планировка Каракорума и перемещения двора."
+      "H-13": "Планировка, подвижный двор, измерения застроенной площади и категории археологических объектов."
     }
   },
   {
@@ -12743,6 +12743,33 @@
     "url": "https://www.nottingham.ac.uk/manuscriptsandspecialcollections/researchguidance/weightsandmeasures/money.aspx",
     "coverage": {
       "H-12": "Соотношение шиллинга и пенса в исторических денежных единицах."
+    }
+  },
+  {
+    "id": "MET-YUAN-PAIZA-PHAKPA",
+    "title": "Metropolitan Museum. Safe Conduct Pass (Paiza), 1993.256",
+    "kind": "музейный каталог или историческое исследование",
+    "url": "https://www.metmuseum.org/art/collection/search/39624",
+    "coverage": {
+      "H-13": "Пайцза Юань конца XIII века, железо, серебряные знаки, музейный снимок Public Domain."
+    }
+  },
+  {
+    "id": "ROSSABI-YUAN-COMMUNICATIONS",
+    "title": "Morris Rossabi. Communications and ‘Communicators’ in the Yuan and Early Ming",
+    "kind": "музейный каталог или историческое исследование",
+    "url": "https://www.cambridge.org/core/journals/journal-of-chinese-history/article/communications-and-communicators-in-the-yuan-and-early-ming/DCC3269CD58F4FE7FF9EC0F2505214EC",
+    "coverage": {
+      "H-13": "Официальные коммуникации, станции, доступ и признаки злоупотреблений."
+    }
+  },
+  {
+    "id": "MET-SHAHNAMA-33-70",
+    "title": "Metropolitan Museum. The Funeral of Isfandiyar, 33.70",
+    "kind": "музейный каталог или историческое исследование",
+    "url": "https://www.metmuseum.org/art/collection/search/448938",
+    "coverage": {
+      "H-13": "Датировка 1330-ми, персидский сюжет и техника, сопоставляемая с китайской живописью."
     }
   }
 ]
