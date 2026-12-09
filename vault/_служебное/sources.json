@@ -6312,5 +6312,50 @@
     "coverage": {
       "H-24": "Сравнение окупаемости прядильной машины в Британии, Франции и Индии."
     }
+  },
+  {
+    "id": "H25-SRC-04",
+    "title": "Camera dei deputati. VII Legislatura",
+    "kind": "исторический, музейный или географический источник",
+    "url": "https://storia.camera.it/cronologia/leg-sabaudo-VII/elenco",
+    "coverage": {
+      "H-25": "Теано, плебисциты и акты присоединения."
+    }
+  },
+  {
+    "id": "H25-SRC-05",
+    "title": "Camera dei deputati. Statuto Albertino",
+    "kind": "исторический, музейный или географический источник",
+    "url": "https://storia.camera.it/norme-fondamentali-e-leggi/nf-statuto-albertino",
+    "coverage": {
+      "H-25": "Происхождение хартии и её действие после объединения."
+    }
+  },
+  {
+    "id": "H25-SRC-06",
+    "title": "Bundestag. Paulskirche adopts constitution",
+    "kind": "исторический, музейный или географический источник",
+    "url": "https://www.bundestag.de/dokumente/textarchiv/1849-03-27-nationalversammlung-630668",
+    "coverage": {
+      "H-25": "Принятие конституции и отказ Фридриха Вильгельма IV."
+    }
+  },
+  {
+    "id": "H25-SRC-07",
+    "title": "Bundestag. Frankfurt National Assembly",
+    "kind": "исторический, музейный или географический источник",
+    "url": "https://www.bundestag.de/en/parliament/history/parliamentarism/1848",
+    "coverage": {
+      "H-25": "Франкфуртское собрание и проект федерации."
+    }
+  },
+  {
+    "id": "H25-SRC-08",
+    "title": "Senato della Repubblica. La storia del Senato",
+    "kind": "исторический, музейный или географический источник",
+    "url": "https://www.senato.it/istituzione/il-senato-nel-sistema-bicamerale/la-storia-del-senato",
+    "coverage": {
+      "H-25": "Преемственность и изменение состава Сената."
+    }
   }
 ]
