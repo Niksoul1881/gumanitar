@@ -9652,7 +9652,8 @@
       "X-19": "Статус общественного достояния для физической геометрии карты.",
       "X-23": "Условия использования физической геометрии обзорной карты.",
       "X-24": "Общественное достояние для физической геометрии карты.",
-      "X-25": "Общественное достояние для физической геометрии карты."
+      "X-25": "Общественное достояние для физической геометрии карты.",
+      "X-26": "Общественное достояние для физической геометрии карты."
     }
   },
   {
@@ -11925,6 +11926,87 @@
     "url": "https://icj-web.leman.un-icc.cloud/sites/default/files/case-related/69/069-19861222-JUD-01-00-EN.pdf#page=17",
     "coverage": {
       "X-25": "Даты независимости, Каирской резолюции и применимость принципа."
+    }
+  },
+  {
+    "id": "X26-FED-DEBT-1980S",
+    "title": "Federal Reserve History, Latin American Debt Crisis of the 1980s",
+    "kind": "официальная историческая справка",
+    "url": "https://www.federalreservehistory.org/essays/latin-american-debt-crisis",
+    "coverage": {
+      "X-26": "Мексиканский эпизод 1982 года, ставки и финансирование."
+    }
+  },
+  {
+    "id": "X26-ECLAC-LOST-DECADE",
+    "title": "ЭКЛАК, историческая справка о долговом кризисе",
+    "kind": "официальная историческая справка",
+    "url": "https://biblioguias.cepal.org/cepal-75-en/decade-80",
+    "coverage": {
+      "X-26": "Региональный долговой кризис и потерянное десятилетие."
+    }
+  },
+  {
+    "id": "X26-MUDDE-2004",
+    "title": "Кас Мудде, The Populist Zeitgeist",
+    "kind": "научная статья",
+    "url": "https://doi.org/10.1111/j.1477-7053.2004.00135.x",
+    "coverage": {
+      "X-26": "Политологическое понятие популизма."
+    }
+  },
+  {
+    "id": "X26-NBER-ECON-POPULISM",
+    "title": "Дорнбуш и Эдвардс, Macroeconomic Populism in Latin America",
+    "kind": "научная работа",
+    "url": "https://www.nber.org/papers/w2986",
+    "coverage": {
+      "X-26": "Макроэкономическое определение и ограничения программы."
+    }
+  },
+  {
+    "id": "X26-IMF-PERU-FISCAL",
+    "title": "МВФ, фискальная политика в Перу",
+    "kind": "историческое исследование",
+    "url": "https://www.elibrary.imf.org/display/book/9781513599748/ch005.xml",
+    "coverage": {
+      "X-26": "Фискальная политика Перу, 1985–1990 годы."
+    }
+  },
+  {
+    "id": "X26-GATT-PERU",
+    "title": "ГАТТ, обзор торговой политики Перу",
+    "kind": "официальный обзор",
+    "url": "https://www.wto.org/gatt_docs/English/SULPDF/91750055.pdf#page=16",
+    "coverage": {
+      "X-26": "Динамика деловой активности, ограничения и этапы программы."
+    }
+  },
+  {
+    "id": "X26-DIPRES-CHILE-STRUCTURAL",
+    "title": "Бюджетное управление Чили, историческое описание структурного баланса",
+    "kind": "официальная методология",
+    "url": "https://www.dipres.gob.cl/598/w3-propertyvalue-16156.html",
+    "coverage": {
+      "X-26": "Чилийский структурный баланс и введение с 2001 года."
+    }
+  },
+  {
+    "id": "X26-IMF-CHILE-FISCAL",
+    "title": "МВФ, обзор фискальных правил и эксперты в случае Чили",
+    "kind": "официальное исследование",
+    "url": "https://www.imf.org/-/media/files/publications/sdn/2018/sdn1804-technical-background-papers.pdf#page=78",
+    "coverage": {
+      "X-26": "Правило, долгосрочная цена меди и экспертные оценки."
+    }
+  },
+  {
+    "id": "X26-WB-PERU-CONTEXT-1985",
+    "title": "Всемирный банк, Peru Country Economic Memorandum, исходные условия",
+    "kind": "исторический доклад",
+    "url": "https://documents1.worldbank.org/curated/en/781611468090298640/pdf/Peru-Country-economic-memorandum.pdf#page=14",
+    "coverage": {
+      "X-26": "Исходные условия, долговой календарь и внешние ограничения в 1985 году."
     }
   }
 ]
