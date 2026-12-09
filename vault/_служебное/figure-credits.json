@@ -397,5 +397,22 @@
     "credit": "Marsyas / Wikimedia Commons · клеротерион из Музея афинской Агоры",
     "url": "https://commons.wikimedia.org/wiki/File:AGMA_Kleroterion.jpg",
     "license": "CC BY-SA 2.5"
+  },
+  "H-07.svg": {
+    "kind": "data-figure",
+    "credit": "Метрополитен-музей · исторические даты для масштабной шкалы",
+    "url": "https://resources.metmuseum.org/resources/metpublications/pdf/The_World_between_Empires_Art_and_Identity_in_the_Ancient_Middle_East.pdf#page=18"
+  },
+  "H-07-portrait.png": {
+    "kind": "illustrative",
+    "credit": "The Metropolitan Museum of Art · 99.35.6, лицевая сторона ауреуса",
+    "url": "https://www.metmuseum.org/art/collection/search/246866",
+    "license": "Общественное достояние"
+  },
+  "H-07-shield.png": {
+    "kind": "illustrative",
+    "credit": "The Metropolitan Museum of Art · 99.35.6, оборот ауреуса",
+    "url": "https://www.metmuseum.org/art/collection/search/246866",
+    "license": "Общественное достояние"
   }
 }

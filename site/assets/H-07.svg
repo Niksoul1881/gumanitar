@@ -1,8 +1,48 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 322" role="img" aria-labelledby="t d">
-<title id="t">Республика, гражданские войны и принципат</title><desc id="d">II век до нашей эры — модель Полибия; 44 год — убийство Цезаря; 31–30 годы — Акций и присоединение Египта; 27 год — титул Август. Шкала не в масштабе.</desc>
-<rect width="760" height="322" rx="22" fill="#f3eddf"/>
-<g font-family="Georgia,serif" fill="#222922"><text x="34" y="46" font-size="26">Республика, гражданские войны и принципат</text>
-<text x="34" y="76" font-size="15">Все даты до н. э. Расстояния между отметками условные.</text>
-<path d="M56 133H704" stroke="#66786a" stroke-width="2"/>
-<circle cx="56" cy="133" r="6" fill="#783524"/><text x="34" y="185" font-size="17" fill="#783524">II век</text><text x="34" y="215" font-size="18">Полибий</text><text x="34" y="242" font-size="14">Республика и провинции</text><circle cx="265" cy="133" r="6" fill="#783524"/><text x="214" y="185" font-size="17" fill="#783524">44</text><text x="214" y="215" font-size="18">Цезарь убит</text><text x="214" y="242" font-size="14">Войны продолжаются</text><circle cx="475" cy="133" r="6" fill="#783524"/><text x="393" y="185" font-size="17" fill="#783524">31–30</text><text x="393" y="215" font-size="18">Акций и Египет</text><text x="393" y="242" font-size="14">Победа Октавиана</text><circle cx="704" cy="133" r="6" fill="#783524"/><text x="573" y="185" font-size="17" fill="#783524">27</text><text x="573" y="215" font-size="18">Имя Август</text><text x="573" y="242" font-size="14">Начало принципата</text>
-<text x="34" y="286" font-size="15">Рим владел провинциями ещё до появления императора.</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 335" role="img" aria-labelledby="t d">
+<title id="t">Поздняя республика и оформление принципата, 44–19 годы до нашей эры</title><desc id="d">44 — убит Цезарь, 31 — Акций, 30 — присоединение Египта, 27 — имя Август, 23 — новое сочетание полномочий, 20–19 — ауреус. Ось пропорциональна времени.</desc>
+<rect width="820" height="335" rx="16" fill="#faf6ec"/>
+<g font-family="system-ui,sans-serif">
+<text x="28" y="38" font-size="23" font-weight="700" text-anchor="start" fill="#282723">Поздняя республика и оформление принципата</text>
+<text x="28" y="64" font-size="14" font-weight="400" text-anchor="start" fill="#645b4e">Одна шкала, несколько разных исторических перемен</text>
+<path d="M62 174L757 174" stroke="#b2a08a" stroke-width="2" fill="none"/>
+<path d="M62 169L62 179" stroke="#9e8d75" stroke-width="1.5" fill="none"/>
+<path d="M173.2 169L173.2 179" stroke="#9e8d75" stroke-width="1.5" fill="none"/>
+<path d="M312.2 169L312.2 179" stroke="#9e8d75" stroke-width="1.5" fill="none"/>
+<path d="M451.2 169L451.2 179" stroke="#9e8d75" stroke-width="1.5" fill="none"/>
+<path d="M590.2 169L590.2 179" stroke="#9e8d75" stroke-width="1.5" fill="none"/>
+<path d="M729.2 169L729.2 179" stroke="#9e8d75" stroke-width="1.5" fill="none"/>
+<path d="M757 169L757 179" stroke="#9e8d75" stroke-width="1.5" fill="none"/>
+<text x="62" y="199" font-size="12" font-weight="400" text-anchor="middle" fill="#645b4e">44</text>
+<text x="173.2" y="199" font-size="12" font-weight="400" text-anchor="middle" fill="#645b4e">40</text>
+<text x="312.2" y="199" font-size="12" font-weight="400" text-anchor="middle" fill="#645b4e">35</text>
+<text x="451.2" y="199" font-size="12" font-weight="400" text-anchor="middle" fill="#645b4e">30</text>
+<text x="590.2" y="199" font-size="12" font-weight="400" text-anchor="middle" fill="#645b4e">25</text>
+<text x="723.2" y="199" font-size="12" font-weight="400" text-anchor="middle" fill="#645b4e">20</text>
+<text x="762" y="199" font-size="12" font-weight="400" text-anchor="middle" fill="#645b4e">19</text>
+<path d="M62 174L62 135" stroke="#17645d" stroke-width="1.5" fill="none"/>
+<circle cx="62" cy="174" r="4" fill="#17645d"/>
+<text x="62" y="110" font-size="14" font-weight="700" text-anchor="start" fill="#282723">44 · убит Цезарь</text>
+<text x="62" y="129" font-size="12" font-weight="400" text-anchor="start" fill="#62594e">Не прекращение всех старых органов</text>
+<path d="M423.4 174L423.4 135" stroke="#17645d" stroke-width="1.5" fill="none"/>
+<circle cx="423.4" cy="174" r="4" fill="#17645d"/>
+<text x="412.4" y="110" font-size="14" font-weight="700" text-anchor="end" fill="#282723">31 · Акций</text>
+<text x="412.4" y="129" font-size="12" font-weight="400" text-anchor="end" fill="#62594e">Военный итог</text>
+<path d="M451.2 174L451.2 222" stroke="#17645d" stroke-width="1.5" fill="none"/>
+<circle cx="451.2" cy="174" r="4" fill="#17645d"/>
+<text x="445.2" y="242" font-size="14" font-weight="700" text-anchor="end" fill="#282723">30 · присоединение Египта</text>
+<text x="445.2" y="261" font-size="12" font-weight="400" text-anchor="end" fill="#62594e">Изменение территории и управления</text>
+<path d="M534.6 174L534.6 153" stroke="#17645d" stroke-width="1.5" fill="none"/>
+<circle cx="534.6" cy="174" r="4" fill="#17645d"/>
+<text x="546.6" y="128" font-size="14" font-weight="700" text-anchor="start" fill="#282723">27 · имя Август</text>
+<text x="546.6" y="147" font-size="12" font-weight="400" text-anchor="start" fill="#62594e">Политическое оформление</text>
+<path d="M645.8 174L645.8 222" stroke="#17645d" stroke-width="1.5" fill="none"/>
+<circle cx="645.8" cy="174" r="4" fill="#17645d"/>
+<text x="763.8" y="242" font-size="14" font-weight="700" text-anchor="end" fill="#282723">23 · новая комбинация полномочий</text>
+<text x="763.8" y="261" font-size="12" font-weight="400" text-anchor="end" fill="#62594e">Вместо ежегодного консульства</text>
+<path d="M729.2 166L757 166" stroke="#88612c" stroke-width="3" fill="none"/>
+<path d="M757 166L757 103" stroke="#88612c" stroke-width="1.5" fill="none"/>
+<text x="757" y="80" font-size="14" font-weight="700" text-anchor="end" fill="#282723">20–19 · ауреус из коллекции Met</text>
+<text x="757" y="99" font-size="12" font-weight="400" text-anchor="end" fill="#62594e">Монета, не новая должность</text>
+<text x="28" y="308" font-size="12" font-weight="400" text-anchor="start" fill="#645b4e">Все даты — до н. э. Расстояния на оси пропорциональны числу лет.</text>
+</g>
+</svg>

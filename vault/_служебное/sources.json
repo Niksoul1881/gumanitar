@@ -12280,5 +12280,77 @@
     "coverage": {
       "H-06": "Сравнение отбора, обсуждения и связи рекомендаций с публичным решением."
     }
+  },
+  {
+    "id": "MET-AUGUSTUS-AUREUS-99356",
+    "title": "The Metropolitan Museum of Art. Gold aureus of Augustus, 99.35.6",
+    "kind": "артефакт и музейный каталог",
+    "url": "https://www.metmuseum.org/art/collection/search/246866",
+    "coverage": {
+      "H-07": "Ауреус 20–19 годов до н. э., дата, портрет, формула SPQR и изображение щита."
+    }
+  },
+  {
+    "id": "CASSIUS-DIO-53",
+    "title": "Кассий Дион. Римская история, книга 53",
+    "kind": "первичный исторический текст",
+    "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/53%2A.html",
+    "coverage": {
+      "H-07": "Поздняя реконструкция распределения провинций, трибунских полномочий и режима."
+    }
+  },
+  {
+    "id": "MILLAR-AUGUSTUS-PROVINCES",
+    "title": "Fergus Millar. The Emperor, the Senate and the Provinces",
+    "kind": "научная статья",
+    "url": "https://www.cambridge.org/core/journals/journal-of-roman-studies/article/abs/emperor-the-senate-and-the-provinces/30EA64F3B2CCA0164D10415D6D3FB538",
+    "coverage": {
+      "H-07": "Границы источников о соглашениях 27 и 23 годов до н. э."
+    }
+  },
+  {
+    "id": "CAMBRIDGE-AUGUSTUS-INTRO",
+    "title": "Cambridge University Press. Introduction, с. 4",
+    "kind": "научное издание",
+    "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/F428724D75B1AB75FDE9C941C446CCC2/9781139046565c1_p1-53_CBO.pdf/introduction.pdf#page=4",
+    "coverage": {
+      "H-07": "Корректировка положения Августа в 23 году и отказ от ежегодного консульства."
+    }
+  },
+  {
+    "id": "SWISS-FEDERAL-PRESIDENCY-ROLE",
+    "title": "Swiss Confederation. Role of the President",
+    "kind": "официальное описание",
+    "url": "https://www.admin.ch/en/federal-presidency-role",
+    "coverage": {
+      "H-07": "Годовой срок и роль первого среди равных."
+    }
+  },
+  {
+    "id": "CONSILIUM-TWO-COUNCILS",
+    "title": "Consilium. European Council and Council of the EU",
+    "kind": "официальное объяснение",
+    "url": "https://www.consilium.europa.eu/en/feature-stories/european-council-and-council-of-the-eu/",
+    "coverage": {
+      "H-07": "Различие постоянной должности и ротационного председательства."
+    }
+  },
+  {
+    "id": "US-SENATE-POWERS-PROCEDURES",
+    "title": "US Senate. Powers and Procedures",
+    "kind": "официальное описание",
+    "url": "https://www.senate.gov/about/powers-procedures.htm",
+    "coverage": {
+      "H-07": "Разделение выдвижения и согласия при назначении."
+    }
+  },
+  {
+    "id": "UK-PARLIAMENT-SECONDARY-LEGISLATION",
+    "title": "UK Parliament. What is secondary legislation?",
+    "kind": "официальное описание",
+    "url": "https://www.parliament.uk/about/how/laws/secondary-legislation/index/",
+    "coverage": {
+      "H-07": "Распределение полномочий при делегированном законодательстве."
+    }
   }
 ]

@@ -183,5 +183,35 @@
         "sha256": "c9b2d4fba42c423a88609c850b7192a09fe494104a4d1d626e69c17ba4e08814"
       }
     ]
+  },
+  "H-07-portrait.png": {
+    "original": "3936b38e4514cf41af2ceb9e0a18f78fe046fd16d4d2042f996260e7ae010b4b",
+    "variants": [
+      {
+        "file": "H-07-portrait-2da2b4c717e5-480.webp",
+        "width": 480,
+        "sha256": "d02e3c3ef5e8946c42182b6a533987762f1bad066b0ecd4fa225df4cc9c208ed"
+      },
+      {
+        "file": "H-07-portrait-2da2b4c717e5-1200.webp",
+        "width": 1200,
+        "sha256": "d727cee8759ffcdbcce3f66718a825411a8e2111395008bda1c09bc382dffe30"
+      }
+    ]
+  },
+  "H-07-shield.png": {
+    "original": "95a707e1c854936277e7a8196b66940569fc88f479eff2cb0ca99a4d8d7cea98",
+    "variants": [
+      {
+        "file": "H-07-shield-7f8b2eac4d32-480.webp",
+        "width": 480,
+        "sha256": "e0519ae4a15e563bd01b643688903139fe85508048563231be275f57042804b3"
+      },
+      {
+        "file": "H-07-shield-7f8b2eac4d32-1200.webp",
+        "width": 1200,
+        "sha256": "4707f3b33eafed18f3d4ae0b6a60cd38b91098f9723f4c5778ffe85366ef092d"
+      }
+    ]
   }
 }
