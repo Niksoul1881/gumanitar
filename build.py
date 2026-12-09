@@ -240,16 +240,32 @@ with (root / "figure-inventory.csv").open("w", encoding="utf-8", newline="") as 
 lesson_dir = root / "site/lessons"
 lesson_dir.mkdir(exist_ok=True)
 lesson_index = {}
+figures_by_lesson = {}
+for name, lesson_ids in figure_chapters.items():
+    info = {"size": asset_sizes[name]}
+    if name in media_previews:
+        info["variants"] = media_previews[name]
+    if name in figure_credits:
+        info["credit"] = figure_credits[name]
+    if name in generated_figures:
+        info["mermaid"] = True
+    for lesson_id in sorted(lesson_ids):
+        figures_by_lesson.setdefault(lesson_id, {})[name] = info
 for id, text in chapters.items():
     quiz = chapter_quizzes.get(id)
     representation = json.dumps(quiz, ensure_ascii=False) if quiz else ""
+    figures = json.dumps(figures_by_lesson[id], ensure_ascii=False, sort_keys=True, separators=(",", ":")) if id in figures_by_lesson else ""
     identity = text + ("\0quiz:json\0" + representation if quiz else "")
+    if figures:
+        identity += "\0figures:json\0" + figures
     revision = hashlib.sha256(identity.encode("utf-8")).hexdigest()[:12]
     name = f"{id}.{revision}.js"
     lesson_index[id] = f"lessons/{name}"
     body = "window.LESSONS ||= {};\nwindow.LESSONS[" + json.dumps(id) + "] = " + json.dumps(text, ensure_ascii=False) + ";\n"
     if quiz:
         body += "window.LESSON_QUIZZES ||= {};\nwindow.LESSON_QUIZZES[" + json.dumps(id) + "] = " + representation + ";\n"
+    if figures:
+        body += "window.LESSON_FIGURES ||= {};\nwindow.LESSON_FIGURES[" + json.dumps(id) + "] = " + figures + ";\n"
     (lesson_dir / name).write_text(body, encoding="utf-8")
 payload_dir = root / "site/data"
 payload_dir.mkdir(exist_ok=True)
@@ -355,7 +371,7 @@ payloads["areaChecks"] = write_payload("areaChecks", [[code, guide["checks"]] fo
 
 palette = json.loads((root / "area-palette.json").read_text(encoding="utf-8"))
 assert set(palette) == set(areas) and all(re.fullmatch(r"#[0-9A-Fa-f]{6}", color) for color in palette.values())
-data = {"areaPalette": palette, "areaGuides": {code: {"why": guide["why"]} for code, guide in area_guides.items()}, "reviewCounts": Counter(c["chapter"] for c in cards), "reviewHashes": review_hash_deltas, "dailyCards": daily_cards, "fullText": search_entry, "people": people, "debates": debate_index, "books": list(books.values()), "payloads": payloads, "assetSizes": asset_sizes, "mediaPreviews": media_previews, "figureCredits": figure_credits, "diagramFigures": sorted(generated_figures), "charts": charts, "terms": term_index, "timeline": timeline, "assessment": assessment, "areas": areas, "chapters": lesson_index, "records": [{key: value for key, value in record.items() if key != "visual"} for record in records.values()], "weeks": weeks, "standaloneSourceIds": standalone_source_ids}
+data = {"areaPalette": palette, "areaGuides": {code: {"why": guide["why"]} for code, guide in area_guides.items()}, "reviewCounts": Counter(c["chapter"] for c in cards), "reviewHashes": review_hash_deltas, "dailyCards": daily_cards, "fullText": search_entry, "people": people, "debates": debate_index, "books": list(books.values()), "payloads": payloads, "charts": charts, "terms": term_index, "timeline": timeline, "assessment": assessment, "areas": areas, "chapters": lesson_index, "records": [{key: value for key, value in record.items() if key != "visual"} for record in records.values()], "weeks": weeks, "standaloneSourceIds": standalone_source_ids}
 (root/"site/catalogue.js").write_text("window.CATALOGUE = " + json.dumps(data, ensure_ascii=False, separators=(",", ":")) + ";\n", encoding="utf-8")
 public_base = "https://niksoul1881.github.io/gumanitar/"
 site_dir = root / "site"

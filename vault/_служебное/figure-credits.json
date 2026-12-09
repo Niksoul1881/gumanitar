@@ -385,5 +385,17 @@
     "credit": "The Metropolitan Museum of Art · 1988.433.3, глиняная табличка",
     "url": "https://www.metmuseum.org/art/collection/search/327385",
     "license": "Общественное достояние"
+  },
+  "H-06.svg": {
+    "kind": "data-figure",
+    "credit": "Natural Earth · геометрия современных берегов для авторской карты",
+    "url": "https://www.naturalearthdata.com/downloads/50m-physical-vectors/50m-land/",
+    "license": "Геоданные в общественном достоянии"
+  },
+  "H-06-kleroterion.png": {
+    "kind": "illustrative",
+    "credit": "Marsyas / Wikimedia Commons · клеротерион из Музея афинской Агоры",
+    "url": "https://commons.wikimedia.org/wiki/File:AGMA_Kleroterion.jpg",
+    "license": "CC BY-SA 2.5"
   }
 }

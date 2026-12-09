@@ -3645,7 +3645,7 @@
     "id": "MIT-ATHEN-CONSTITUTION",
     "title": "Афинская полития. Internet Classics Archive",
     "kind": "исторический, учебный или географический источник",
-    "url": "https://classics.mit.edu/Aristotle/athenian_const.2.2.html",
+    "url": "https://classics.mit.edu/Aristotle/athenian_const.3.3.html",
     "coverage": {
       "H-06": "Разделение работы собрания и совета, жребий и подготовка повестки."
     }
@@ -3672,7 +3672,7 @@
     "id": "ASCSA-CORINTH-HISTORY",
     "title": "American School of Classical Studies at Athens. History of Corinth",
     "kind": "исторический, учебный или географический источник",
-    "url": "https://ascsa.org/excavations/ancient-corinth/about-the-excavations-1/history-timeline",
+    "url": "https://www.ascsa.edu.gr/excavations/ancient-corinth/about-the-excavations-1/history-timeline",
     "coverage": {
       "H-06": "Расположение Коринфа и перешейка между морскими и сухопутными путями."
     }
@@ -9681,7 +9681,8 @@
       "X-23": "Условия использования физической геометрии обзорной карты.",
       "X-24": "Общественное достояние для физической геометрии карты.",
       "X-25": "Общественное достояние для физической геометрии карты.",
-      "X-26": "Общественное достояние для физической геометрии карты."
+      "X-26": "Общественное достояние для физической геометрии карты.",
+      "H-06": "Условия повторного использования берегового контура."
     }
   },
   {
@@ -12197,6 +12198,87 @@
     "url": "https://www.usgs.gov/water-science-school/science/how-streamflow-measured",
     "coverage": {
       "H-05": "Различие уровня и расхода воды, связь измерений для конкретного пункта."
+    }
+  },
+  {
+    "id": "AIO-STRATON-SIDON",
+    "title": "Attic Inscriptions Online. Honours for Straton king of Sidon",
+    "kind": "первичный источник и комментарий",
+    "url": "https://www.atticinscriptions.com/inscription/AIUK11/1",
+    "coverage": {
+      "H-06": "Почести, поправка о льготах, публикация и неопределённость даты."
+    }
+  },
+  {
+    "id": "PERSEUS-THUCYDIDES-1-87",
+    "title": "Фукидид. История Пелопоннесской войны I.87",
+    "kind": "первичный источник",
+    "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0003.tlg001.perseus-eng6/chapter%3A1.87/",
+    "coverage": {
+      "H-06": "Спартанский эпизод постановки вопроса, голосования и обращения к союзникам."
+    }
+  },
+  {
+    "id": "HESPERIA-LECHAION-SCOTTON",
+    "title": "Scotton и соавторы. The Lechaion Harbor and Settlement Land Project",
+    "kind": "археологический отчёт",
+    "url": "https://ascsa.edu.gr/publications/hesperia/article/93/4/617-700",
+    "coverage": {
+      "H-06": "Проверка фактического использования коринфской гавани и датировка ранних следов."
+    }
+  },
+  {
+    "id": "COMMONS-KLEROTERION-MARSYAS",
+    "title": "Marsyas. AGMA Kleroterion",
+    "kind": "фотография артефакта",
+    "url": "https://commons.wikimedia.org/wiki/File:AGMA_Kleroterion.jpg",
+    "coverage": {
+      "H-06": "Фотография клеротериона Афинской Агоры, CC BY-SA 2.5."
+    }
+  },
+  {
+    "id": "CC-BY-SA-2-5",
+    "title": "Creative Commons. Attribution-ShareAlike 2.5",
+    "kind": "лицензия",
+    "url": "https://creativecommons.org/licenses/by-sa/2.5/",
+    "coverage": {
+      "H-06": "Лицензия на фотографию клеротериона."
+    }
+  },
+  {
+    "id": "IRELAND-ASSEMBLY-BIODIVERSITY-SELECTION",
+    "title": "Citizens’ Assembly. Selection of members",
+    "kind": "описание процедуры",
+    "url": "https://citizensassembly.ie/previous-assemblies/citizens-assembly-on-biodiversity-loss/selection-of-members/",
+    "coverage": {
+      "H-06": "Границы набора и этапы случайного отбора."
+    }
+  },
+  {
+    "id": "PARIS-BUDGET-PARTICIPATIF-2025",
+    "title": "Ville de Paris. Budget participatif, vote 2025",
+    "kind": "муниципальный порядок",
+    "url": "https://www.paris.fr/pages/budget-participatif-c-est-l-heure-de-voter-24049",
+    "coverage": {
+      "H-06": "Различие между подачей проектов и голосованием за часть бюджета."
+    }
+  },
+  {
+    "id": "UK-PARLIAMENT-PETITIONS",
+    "title": "UK Parliament. Petitions",
+    "kind": "описание процедуры",
+    "url": "https://www.parliament.uk/petitions/",
+    "coverage": {
+      "H-06": "Различие между правом предложить вопрос и решением о дебатах."
+    }
+  },
+  {
+    "id": "OECD-DELIBERATIVE-WAVE",
+    "title": "OECD. Innovative Citizen Participation and New Democratic Institutions",
+    "kind": "сравнительный отчёт",
+    "url": "https://www.oecd.org/en/publications/innovative-citizen-participation-and-new-democratic-institutions_339306da-en.html",
+    "coverage": {
+      "H-06": "Сравнение отбора, обсуждения и связи рекомендаций с публичным решением."
     }
   }
 ]

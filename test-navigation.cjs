@@ -442,7 +442,7 @@ assert.equal(location.hash,'#person-locke');
 console.log('People: linked biographies, source and debate links, reverse chapter navigation passed');
 
 assert(env.window.CATALOGUE.terms.every(t=>!('definition' in t)));
-assert(env.window.CATALOGUE.assetSizes['A-02.svg'].every(Number.isFinite));
+assert(env.window.LESSON_FIGURES['A-02']['A-02.svg'].size.every(Number.isFinite));
 get('search').value='';buttons[0].onclick();
 assert.equal(get('topics').children.length,24);
 get('topics-more').onclick();
@@ -645,15 +645,27 @@ console.log('Reader debates: all editorial comparisons load inline on demand');
 location.hash='#E-01';handlers.hashchange();
 const mermaidFigure=get('reading').children.find(e=>e.className==='reader-figure');
 assert.equal(mermaidFigure.children[0].src,'assets/E-01-mmd1.svg');
-assert(env.window.CATALOGUE.diagramFigures.includes('E-01-mmd1.svg'));
+assert.equal(env.window.LESSON_FIGURES['E-01']['E-01-mmd1.svg'].mermaid,true);
 assert(!env.window.LESSONS['E-01'].includes('flowchart TD'));
 assert(fs.readFileSync('site/assets/E-01-mmd1.svg','utf8').startsWith('<!-- mermaid-sha256: '));
 console.log('Mermaid: Markdown diagram emits a versioned SVG figure with normal reader controls');
 
-for(const [filename,variants] of Object.entries(env.window.CATALOGUE.mediaPreviews)){
- assert.equal(variants.at(-1).width,env.window.CATALOGUE.assetSizes[filename][0]);
- for(const variant of variants)assert(fs.existsSync('site/assets/'+variant.file));
+const figureKeys=['assetSizes','mediaPreviews','figureCredits','diagramFigures'];
+for(const field of figureKeys)assert(!Object.hasOwn(env.window.CATALOGUE,field));
+let testedVariants=0;
+for(const [id,file] of Object.entries(env.window.CATALOGUE.chapters)){
+ const metaEnv={window:{}};
+ vm.runInNewContext(fs.readFileSync('site/'+file,'utf8'),metaEnv);
+ for(const [filename,meta] of Object.entries(metaEnv.window.LESSON_FIGURES?.[id]||{})){
+  assert(metaEnv.window.LESSONS[id].includes(']('+filename+')'));
+  assert(meta.size.every(n=>Number.isFinite(n)&&n>0));
+  if(!meta.variants)continue;
+  testedVariants++;
+  assert.equal(meta.variants.at(-1).width,meta.size[0]);
+  for(const variant of meta.variants)assert(fs.existsSync('site/assets/'+variant.file));
+ }
 }
+assert(testedVariants>0);
 location.hash='#M-10';handlers.hashchange();
 assert.equal(get('reading').children.filter(e=>e.className==='reader-figure'&&e.children[0]?.tag==='picture').length,4);
 console.log('Responsive images: every screenshot has a full-resolution WebP and a PNG fallback');

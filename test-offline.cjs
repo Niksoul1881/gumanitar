@@ -47,7 +47,7 @@ const root=path.resolve(__dirname,'site');
  await c('Emulation.setDeviceMetricsOverride',{width:1440,height:900,deviceScaleFactor:1,mobile:false});
  await c('Page.navigate',{url:origin+'/read/M-10.html'});
  await until("document.querySelectorAll('picture source').length===4");
- const owid=await ev("window.CATALOGUE.mediaPreviews['M-10-owid.png']");
+ const owid=await ev("window.LESSON_FIGURES['M-10']['M-10-owid.png'].variants");
  for(let i=0;i<80&&!(await cached(owid.at(-1).file));i++)await new Promise(r=>setTimeout(r,75));
  assert(await cached(owid.at(-1).file),'full WebP not retained for offline');
  assert(!(await cached(owid[0].file)),'small variant must not already be cached in this scenario');

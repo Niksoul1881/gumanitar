@@ -666,11 +666,14 @@ function supportsWebp(){
  return webpCapability;
 }
 function figureFor(filename, alt, number){
- const figure=el('figure',''), img=el('img',''), size=d.assetSizes[filename];
+ const meta=window.LESSON_FIGURES?.[active]?.[filename];
+ // Old catalogues and cached lesson bundles still provide the same data.
+ const figure=el('figure',''), img=el('img',''), size=meta?.size||d.assetSizes?.[filename];
+ const mermaid=meta?.mermaid||d.diagramFigures?.includes(filename);
  figure.className='reader-figure';
  img.alt=alt;if(size){[img.width,img.height]=size;img.setAttribute('style','aspect-ratio:'+size[0]+'/'+size[1]);}
  img.loading='lazy';img.decoding='async';
- const variants=d.mediaPreviews[filename];
+ const variants=meta?.variants||d.mediaPreviews?.[filename];
  let illustration=img;
  if(variants?.length){
   const picture=el('picture',''), source=el('source','');
@@ -695,8 +698,8 @@ function figureFor(filename, alt, number){
   }
  }
 
- if(d.diagramFigures.includes(filename)){img.className='reader-diagram';evidence.append(el('span','Схема из Mermaid-блока Markdown этой главы.'));}
- const credit=d.figureCredits[filename];
+ if(mermaid){img.className='reader-diagram';evidence.append(el('span','Схема из Mermaid-блока Markdown этой главы.'));}
+ const credit=meta?.credit||d.figureCredits?.[filename];
  if(credit?.kind==='capture'){
   const origin=el('a',credit.credit);origin.href=credit.url;
   evidence.append(el('span','Снимок интерфейса.'),origin,el('small','Лицензия не указана в материалах главы.'));
@@ -714,7 +717,7 @@ function figureFor(filename, alt, number){
   const origin=el('a',credit.license?'Источник иллюстрации':'История рисунка в репозитории');origin.href=credit.url;
   evidence.append(el('span',credit.credit),origin,el('small',credit.license||'Лицензия не указана в материалах главы.'));
  }
- if(!credit&&!chart&&!d.diagramFigures.includes(filename)){
+ if(!credit&&!chart&&!mermaid){
   const pending=el('small','Происхождение и лицензия рисунка пока не проверены.');pending.className='figure-credit-pending';evidence.append(pending);
  }
  const zoom=el('button','Увеличить рисунок');zoom.type='button';

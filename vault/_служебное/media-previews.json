@@ -168,5 +168,20 @@
         "sha256": "a17811244c251eb9268f5a5ee82737a9d8035e209c7b1fe65800094a9de180bc"
       }
     ]
+  },
+  "H-06-kleroterion.png": {
+    "original": "ebb49751f0147713a3639eb625894afe41fd7b595d39b9784ad5977e5b79ce71",
+    "variants": [
+      {
+        "file": "H-06-kleroterion-a607c30a0632-480.webp",
+        "width": 480,
+        "sha256": "c85d903cbefc33f43d6400b133f7bb065f4ada7249556c3adf9d45b017bbcd90"
+      },
+      {
+        "file": "H-06-kleroterion-a607c30a0632-1000.webp",
+        "width": 1000,
+        "sha256": "c9b2d4fba42c423a88609c850b7192a09fe494104a4d1d626e69c17ba4e08814"
+      }
+    ]
   }
 }
