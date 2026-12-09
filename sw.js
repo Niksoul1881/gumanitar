@@ -14,7 +14,7 @@ const isLesson=address=>{
 };
 const isData=address=>{
  const u=new URL(address,scope);
- return u.origin===scope.origin && u.pathname.startsWith(scope.pathname+'data/') && /^(review|sources|glossary|areaChecks|debates)\.[0-9a-f]{12}\.js$/.test(u.pathname.split('/').pop());
+ return u.origin===scope.origin && u.pathname.startsWith(scope.pathname+'data/') && /^(review|sources|glossary|areaChecks|debates|chartData)\.[0-9a-f]{12}\.js$/.test(u.pathname.split('/').pop());
 };
 const isSearchAsset=address=>{
  const u=new URL(address,scope);
