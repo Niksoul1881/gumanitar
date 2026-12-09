@@ -329,5 +329,11 @@
     "credit": "Физическая геометрия Natural Earth · карта и подписи проекта",
     "url": "https://www.naturalearthdata.com/about/terms-of-use/",
     "license": "Геоданные в общественном достоянии"
+  },
+  "X-25.svg": {
+    "kind": "scheme",
+    "credit": "Физическая геометрия Natural Earth · карта и подписи проекта",
+    "url": "https://www.naturalearthdata.com/about/terms-of-use/",
+    "license": "Геоданные в общественном достоянии"
   }
 }
