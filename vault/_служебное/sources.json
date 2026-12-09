@@ -1323,7 +1323,8 @@
     "url": "https://www.archives.gov/founding-docs/constitution-transcript",
     "kind": "официальный источник",
     "coverage": {
-      "P-22": "Исполнительная власть, президентский срок и импичмент."
+      "P-22": "Исполнительная власть, президентский срок и импичмент.",
+      "X-20": "Статьи I–III и VI, полномочия, принятие закона и верховенство."
     }
   },
   {
@@ -11311,6 +11312,87 @@
     "url": "https://www.cambridge.org/core/journals/international-organization/article/abs/rationalist-explanations-for-war/E3B716A4034C11ECF8CE8732BC2F80DD",
     "coverage": {
       "X-19": "Объяснение трудностей переговоров через информацию и обязательства."
+    }
+  },
+  {
+    "id": "X20-US-CONSTITUTION-EXPLAINED",
+    "title": "Национальный архив США, What Does the Constitution Say?",
+    "kind": "официальное введение",
+    "url": "https://www.archives.gov/founding-docs/constitution/what-does-it-say",
+    "coverage": {
+      "X-20": "Карта статей и тема распределения функций."
+    }
+  },
+  {
+    "id": "X20-US-BILL-OF-RIGHTS",
+    "title": "Национальный архив США, Билль о правах",
+    "kind": "конституционный текст",
+    "url": "https://www.archives.gov/founding-docs/bill-of-rights-transcript",
+    "coverage": {
+      "X-20": "Первоначальные поправки, включая Десятую."
+    }
+  },
+  {
+    "id": "X20-US-COURTS-STRUCTURE",
+    "title": "U.S. Courts, Comparing Federal & State Courts",
+    "kind": "официальная справка",
+    "url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/comparing-federal-state-courts",
+    "coverage": {
+      "X-20": "Структура, отдельные системы и возможный пересмотр федерального вопроса."
+    }
+  },
+  {
+    "id": "X20-US-SENATE-PARTIES",
+    "title": "Сенат США, Parties and Leadership",
+    "kind": "официальная справка",
+    "url": "https://www.senate.gov/about/origins-foundations/parties-leadership.htm",
+    "coverage": {
+      "X-20": "Руководство партийных объединений и повседневная организация работы."
+    }
+  },
+  {
+    "id": "X20-US-MARBURY",
+    "title": "Национальный архив США, Marbury v. Madison",
+    "kind": "историческое судебное решение",
+    "url": "https://www.archives.gov/milestone-documents/marbury-v-madison",
+    "coverage": {
+      "X-20": "Требуемая мера, юрисдикция, место Конституции при судебной проверке."
+    }
+  },
+  {
+    "id": "X20-US-CORNELL-MARBURY",
+    "title": "Cornell LII, Marbury v. Madison and Judicial Review",
+    "kind": "правовой комментарий",
+    "url": "https://www.law.cornell.edu/constitution-conan/article-3/section-1/marbury-v-madison-and-judicial-review",
+    "coverage": {
+      "X-20": "Различие между правом, мерой защиты и пределом первоначальной юрисдикции."
+    }
+  },
+  {
+    "id": "X20-US-MCCULLOCH",
+    "title": "Национальный архив США, McCulloch v. Maryland",
+    "kind": "историческое судебное решение",
+    "url": "https://www.archives.gov/milestone-documents/mcculloch-v-maryland",
+    "coverage": {
+      "X-20": "Средство исполнения федерального полномочия и налог штата на банк."
+    }
+  },
+  {
+    "id": "X20-US-ARIZONA-2012",
+    "title": "Верховный суд США, Arizona v. United States, 567 U.S. 387",
+    "kind": "судебное решение",
+    "url": "https://www.supremecourt.gov/opinions/boundvolumes/567bv.pdf#page=439",
+    "coverage": {
+      "X-20": "Разные основания оценки отдельных положений закона штата."
+    }
+  },
+  {
+    "id": "X20-US-SEVENTEENTH",
+    "title": "Национальный архив США, Семнадцатая поправка",
+    "kind": "конституционный текст",
+    "url": "https://www.archives.gov/milestone-documents/17th-amendment",
+    "coverage": {
+      "X-20": "Прямые выборы сенаторов, равное представительство штатов и сроки."
     }
   }
 ]
