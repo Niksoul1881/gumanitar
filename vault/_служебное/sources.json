@@ -119,8 +119,7 @@
     "kind": "исследовательская лекция",
     "url": "https://www.nobelprize.org/uploads/2018/06/ostrom_lecture.pdf",
     "coverage": {
-      "O-07": "Управление общими ресурсами за пределами противопоставления рынка и единого центра.",
-      "S-16": "Разнообразие правил для общественных благ и общих ресурсов."
+      "O-07": "Управление общими ресурсами за пределами противопоставления рынка и единого центра."
     }
   },
   {
@@ -5178,7 +5177,7 @@
     "kind": "учебный или исследовательский источник",
     "url": "https://books.google.com/books/about/The_logic_of_collective_action.html?id=jzTeOLtf7_wC",
     "coverage": {
-      "S-16": "Стимулы к вкладу и различие общих и избирательных выгод."
+      "S-16": "Коллективное действие, стимулы и управление общими ресурсами."
     }
   },
   {
@@ -7099,6 +7098,33 @@
     "url": "https://www.psy.miami.edu/_assets/pdf/rpo-articles/milgram-1963.pdf",
     "coverage": {
       "S-15": "Эксперименты о конформности, подчинении и границах репликации."
+    }
+  },
+  {
+    "id": "S16-REF-02",
+    "title": "web.pdx.edu OstromPolyGov.pdf",
+    "kind": "Источник",
+    "url": "https://web.pdx.edu/~nwallace/EHP/OstromPolyGov.pdf",
+    "coverage": {
+      "S-16": "Коллективное действие, стимулы и управление общими ресурсами."
+    }
+  },
+  {
+    "id": "S16-REF-03",
+    "title": "www.nobelprize.org ostrom_lecture.pdf#page=1",
+    "kind": "Источник",
+    "url": "https://www.nobelprize.org/uploads/2018/06/ostrom_lecture.pdf#page=1",
+    "coverage": {
+      "S-16": "Коллективное действие, стимулы и управление общими ресурсами."
+    }
+  },
+  {
+    "id": "S16-REF-04",
+    "title": "www.nobelprize.org ostrom_lecture.pdf#page=5",
+    "kind": "Источник",
+    "url": "https://www.nobelprize.org/uploads/2018/06/ostrom_lecture.pdf#page=5",
+    "coverage": {
+      "S-16": "Коллективное действие, стимулы и управление общими ресурсами."
     }
   }
 ]
