@@ -8401,5 +8401,32 @@
     "coverage": {
       "F-27": "Метод, опыт и публичное рассуждение в Новое время и эпоху Просвещения."
     }
+  },
+  {
+    "id": "F28-REF-01",
+    "title": "plato.stanford.edu hegel",
+    "kind": "Источник",
+    "url": "https://plato.stanford.edu/entries/hegel/",
+    "coverage": {
+      "F-28": "Свобода, воля и генеалогия ценностей у Гегеля, Шопенгауэра и Ницше."
+    }
+  },
+  {
+    "id": "F28-REF-02",
+    "title": "plato.stanford.edu nietzsche",
+    "kind": "Источник",
+    "url": "https://plato.stanford.edu/entries/nietzsche/",
+    "coverage": {
+      "F-28": "Свобода, воля и генеалогия ценностей у Гегеля, Шопенгауэра и Ницше."
+    }
+  },
+  {
+    "id": "F28-REF-03",
+    "title": "plato.stanford.edu schopenhauer",
+    "kind": "Источник",
+    "url": "https://plato.stanford.edu/entries/schopenhauer/",
+    "coverage": {
+      "F-28": "Свобода, воля и генеалогия ценностей у Гегеля, Шопенгауэра и Ницше."
+    }
   }
 ]
