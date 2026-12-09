@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 835 325" role="img" aria-labelledby="t d">
+<title id="t">Цинь, Хань и Маурьи на общей хронологической шкале</title><desc id="d">Маурьи около 320–185 годов до нашей эры. Цинь 221–206 до нашей эры. Западная Хань 206 до нашей эры – 9 нашей эры. Восточная Хань 25–220 нашей эры. Полосы Цинь и Маурьев частично перекрываются по времени.</desc>
+<rect width="835" height="325" rx="15" fill="#faf6ec"/>
+<g font-family="system-ui,sans-serif">
+<text x="27.00" y="39" font-size="25" font-weight="700" text-anchor="start" fill="#282723">Китай и Индия на общей шкале времени</text>
+<text x="27.00" y="67" font-size="14" font-weight="400" text-anchor="start" fill="#645b4e">Одновременность не означает обмен или одинаковое устройство власти.</text>
+<text x="27.00" y="161" font-size="15" font-weight="700" text-anchor="start" fill="#282723">Северная Индия</text>
+<text x="27.00" y="226" font-size="15" font-weight="700" text-anchor="start" fill="#282723">Китай</text>
+<path d="M226.94 110L226.94 273" stroke="#d4c8b7" stroke-width="1" fill="none"/>
+<text x="226.94" y="98" font-size="13" font-weight="400" text-anchor="middle" fill="#282723">300 до н. э.</text>
+<path d="M336.78 110L336.78 273" stroke="#d4c8b7" stroke-width="1" fill="none"/>
+<text x="336.78" y="98" font-size="13" font-weight="400" text-anchor="middle" fill="#282723">200 до н. э.</text>
+<path d="M446.62 110L446.62 273" stroke="#d4c8b7" stroke-width="1" fill="none"/>
+<text x="446.62" y="98" font-size="13" font-weight="400" text-anchor="middle" fill="#282723">100 до н. э.</text>
+<path d="M556.46 110L556.46 273" stroke="#d4c8b7" stroke-width="1" fill="none"/>
+<text x="556.46" y="98" font-size="13" font-weight="400" text-anchor="middle" fill="#282723">1 н. э.</text>
+<path d="M665.21 110L665.21 273" stroke="#d4c8b7" stroke-width="1" fill="none"/>
+<text x="665.21" y="98" font-size="13" font-weight="400" text-anchor="middle" fill="#282723">100 н. э.</text>
+<path d="M775.05 110L775.05 273" stroke="#d4c8b7" stroke-width="1" fill="none"/>
+<text x="775.05" y="98" font-size="13" font-weight="400" text-anchor="middle" fill="#282723">200 н. э.</text>
+<rect x="203.87" y="143" width="149.38" height="26" rx="3" fill="#d1ab71"/>
+<text x="286.25" y="161" font-size="14" font-weight="700" text-anchor="middle" fill="#282723">Маурьи</text>
+<text x="279.66" y="187" font-size="12" font-weight="400" text-anchor="middle" fill="#282723">ок. 320–185 до н. э.</text>
+<rect x="313.71" y="208" width="16.48" height="26" rx="3" fill="#775237"/>
+<rect x="330.19" y="208" width="235.06" height="26" rx="3" fill="#6eaa9b"/>
+<rect x="582.82" y="208" width="214.19" height="26" rx="3" fill="#91b9ae"/>
+<text x="440.03" y="226" font-size="14" font-weight="700" text-anchor="middle" fill="#282723">Западная Хань</text>
+<text x="691.57" y="226" font-size="14" font-weight="700" text-anchor="middle" fill="#282723">Восточная Хань</text>
+<text x="440.03" y="253" font-size="12" font-weight="400" text-anchor="middle" fill="#282723">206 до н. э. – 9 н. э.</text>
+<text x="691.57" y="253" font-size="12" font-weight="400" text-anchor="middle" fill="#282723">25–220 н. э.</text>
+<path d="M321.40 207L321.40 198" stroke="#775237" stroke-width="1" fill="none"/>
+<text x="331.40" y="198" font-size="13" font-weight="700" text-anchor="start" fill="#282723">Цинь · 221–206 до н. э.</text>
+<text x="27.00" y="304" font-size="12" font-weight="400" text-anchor="start" fill="#645b4e">Границы приблизительны. Перерыв между Западной и Восточной Хань показан как разрыв.</text>
+</g>
+</svg>
