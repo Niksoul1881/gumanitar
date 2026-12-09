@@ -5137,7 +5137,7 @@
     "kind": "учебный или исследовательский источник",
     "url": "https://mitsloan.mit.edu/ideas-made-to-matter/5-enduring-management-ideas-mit-sloans-edgar-schein",
     "coverage": {
-      "S-14": "Артефакты, заявленные ценности и базовые предположения."
+      "S-14": "Организационная культура, полномочия, зависимость или разбор инцидентов."
     }
   },
   {
@@ -5146,7 +5146,7 @@
     "kind": "учебный или исследовательский источник",
     "url": "https://openstax.org/books/organizational-behavior/pages/13-1-power-in-interpersonal-relations",
     "coverage": {
-      "S-14": "Роль зависимости и ресурсов во влиянии."
+      "S-14": "Организационная культура, полномочия, зависимость или разбор инцидентов."
     }
   },
   {
@@ -5154,9 +5154,7 @@
     "title": "OpenStax. Organizational Behavior, Chapter 9 Key Terms",
     "kind": "учебный или исследовательский источник",
     "url": "https://openstax.org/books/organizational-behavior/pages/9-key-terms",
-    "coverage": {
-      "S-14": "Формальные и неформальные группы."
-    }
+    "coverage": {}
   },
   {
     "id": "ASCH-1955-PRESSURE",
@@ -7040,6 +7038,24 @@
     "url": "https://www.gov.uk/service-manual/helping-people-to-use-your-service/designing-assisted-digital",
     "coverage": {
       "S-13": "Альтернативный доступ к электронным услугам."
+    }
+  },
+  {
+    "id": "S14-REF-03",
+    "title": "openstax.org 9-1-work-groups-basic-considerations",
+    "kind": "Источник",
+    "url": "https://openstax.org/books/organizational-behavior/pages/9-1-work-groups-basic-considerations",
+    "coverage": {
+      "S-14": "Организационная культура, полномочия, зависимость или разбор инцидентов."
+    }
+  },
+  {
+    "id": "S14-REF-04",
+    "title": "sre.google postmortem-culture",
+    "kind": "Источник",
+    "url": "https://sre.google/sre-book/postmortem-culture/",
+    "coverage": {
+      "S-14": "Организационная культура, полномочия, зависимость или разбор инцидентов."
     }
   }
 ]
