@@ -275,7 +275,7 @@
     "kind": "справочная статья",
     "url": "https://plato.stanford.edu/entries/abduction/",
     "coverage": {
-      "F-02": "Абдукция как вывод к лучшему объяснению и отличие объяснительной поддержки от гарантии."
+      "F-02": "Дедуктивное следование, индуктивная поддержка и абдукция."
     }
   },
   {
@@ -7758,6 +7758,24 @@
     "url": "https://plato.stanford.edu/archives/sum2026/entries/experimental-philosophy/",
     "coverage": {
       "F-01": "Философский анализ, эмпирическая проверка и нормативные посылки."
+    }
+  },
+  {
+    "id": "F02-REF-02",
+    "title": "plato.stanford.edu logic-inductive",
+    "kind": "Источник",
+    "url": "https://plato.stanford.edu/entries/logic-inductive/",
+    "coverage": {
+      "F-02": "Дедуктивное следование, индуктивная поддержка и абдукция."
+    }
+  },
+  {
+    "id": "F02-REF-03",
+    "title": "plato.stanford.edu logical-consequence",
+    "kind": "Источник",
+    "url": "https://plato.stanford.edu/entries/logical-consequence/",
+    "coverage": {
+      "F-02": "Дедуктивное следование, индуктивная поддержка и абдукция."
     }
   }
 ]
