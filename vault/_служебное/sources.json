@@ -5931,7 +5931,8 @@
     "kind": "исторический, музейный или географический источник",
     "url": "https://legacy.slavevoyages.org/blog/downloads-trans-atlantic",
     "coverage": {
-      "H-17": "Описания версий базы и оценка полного масштаба."
+      "H-17": "Описания версий базы и оценка полного масштаба.",
+      "H-21": "Оценки, наборы данных и границы учёта."
     }
   },
   {
@@ -6121,6 +6122,60 @@
     "url": "https://www.tandfonline.com/doi/abs/10.3200/HMTS.37.2.87-102",
     "coverage": {
       "H-20": "Османские фискальные обследования."
+    }
+  },
+  {
+    "id": "H21-SRC-01",
+    "title": "Historic England. Slavery After 1807",
+    "kind": "исторический, музейный или географический источник",
+    "url": "https://historicengland.org.uk/research/inclusive-heritage/the-slave-trade-and-abolition/sites-of-memory/ending-slavery/slavery-after-1807/",
+    "coverage": {
+      "H-21": "Последующие кампании и правовые изменения."
+    }
+  },
+  {
+    "id": "H21-SRC-04",
+    "title": "UNESCO. Decision on Valongo Wharf",
+    "kind": "исторический, музейный или географический источник",
+    "url": "https://whc.unesco.org/en/decisions/6907/",
+    "coverage": {
+      "H-21": "Контекст охраны и археологической атрибуции."
+    }
+  },
+  {
+    "id": "H21-SRC-05",
+    "title": "UNESCO. Valongo Wharf",
+    "kind": "исторический, музейный или географический источник",
+    "url": "https://whc.unesco.org/en/list/1548/",
+    "coverage": {
+      "H-21": "Место высадки, строительство и раскопки."
+    }
+  },
+  {
+    "id": "H21-SRC-06",
+    "title": "Olaudah Equiano. The Interesting Narrative",
+    "kind": "исторический, музейный или географический источник",
+    "url": "https://www.gutenberg.org/files/15399/15399-h/15399-h.htm",
+    "coverage": {
+      "H-21": "Обращение к парламенту и авторское свидетельство."
+    }
+  },
+  {
+    "id": "H21-SRC-07",
+    "title": "An Act for the Abolition of the Slave Trade",
+    "kind": "исторический, музейный или географический источник",
+    "url": "https://www.legislation.gov.uk/ukpga/Geo3Sess1/47/36/pdfs/ukpga_18070036_en.pdf#page=1",
+    "coverage": {
+      "H-21": "Текст закона 1807 года."
+    }
+  },
+  {
+    "id": "H21-SRC-10",
+    "title": "UK Parliament. Parliament and the British Slave Trade",
+    "kind": "исторический, музейный или географический источник",
+    "url": "https://www.parliament.uk/about/living-heritage/transformingsociety/tradeindustry/slavetrade/",
+    "coverage": {
+      "H-21": "Парламентский запрет британской работорговли в 1807 году."
     }
   }
 ]
