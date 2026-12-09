@@ -7841,5 +7841,32 @@
     "coverage": {
       "F-05": "Опыт, причинное ожидание и условия объективного познания."
     }
+  },
+  {
+    "id": "F06-REF-01",
+    "title": "plato.stanford.edu truth-coherence",
+    "kind": "Источник",
+    "url": "https://plato.stanford.edu/entries/truth-coherence/",
+    "coverage": {
+      "F-06": "Соответствие, когеренция и прагматические теории истины."
+    }
+  },
+  {
+    "id": "F06-REF-02",
+    "title": "plato.stanford.edu truth-pragmatic",
+    "kind": "Источник",
+    "url": "https://plato.stanford.edu/entries/truth-pragmatic/",
+    "coverage": {
+      "F-06": "Соответствие, когеренция и прагматические теории истины."
+    }
+  },
+  {
+    "id": "F06-REF-03",
+    "title": "plato.stanford.edu truth",
+    "kind": "Источник",
+    "url": "https://plato.stanford.edu/entries/truth/",
+    "coverage": {
+      "F-06": "Соответствие, когеренция и прагматические теории истины."
+    }
   }
 ]
