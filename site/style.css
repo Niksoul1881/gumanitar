@@ -233,6 +233,7 @@ button,input,.primary{min-height:44px;border-radius:12px}kbd{font-size:.72rem;co
 .data-plot text{fill:var(--ink);font:14px ui-monospace,monospace}
 .data-grid{stroke:var(--line)}
 .data-guide{stroke:var(--ink);opacity:.55;stroke-dasharray:3 3}
+.data-break{stroke:var(--ink);opacity:.42;stroke-dasharray:6 5}
 .data-series{fill:none;stroke-width:3}.data-dot{stroke:var(--paper);stroke-width:2}
 .data-series.series-0{stroke:var(--accent)}.data-dot.series-0{fill:var(--accent)}
 .data-series.series-1{stroke:var(--ink);stroke-dasharray:7 4}.data-dot.series-1{fill:var(--ink)}

@@ -241,5 +241,24 @@
     "sources": [
       "WB-OIL-RENTS-WDI"
     ]
+  },
+  "X-22": {
+    "file": "X-22-gini-fred.csv",
+    "unit": "индекс Джини",
+    "labels": [
+      "Денежные доходы домохозяйств"
+    ],
+    "bounds": [
+      0.36,
+      0.51
+    ],
+    "breaks": [
+      1993,
+      2013,
+      2017
+    ],
+    "sources": [
+      "FRED-GINIALLRH-TABLE"
+    ]
   }
 }

@@ -213,6 +213,9 @@ for id, chart in charts.items():
     assert all(map(isfinite, points))
     years = [row[0] for row in chart["rows"]]
     assert years == sorted(set(years))
+    if breaks := chart.get("breaks"):
+        assert isinstance(breaks, list) and all(type(year) is int for year in breaks)
+        assert breaks == sorted(set(breaks)) and all(year in years[1:] for year in breaks)
     for src in chart["sources"]:
         assert id in source_by_id[src]["coverage"]
     # Keep the original downloadable CSV as the only copy of each dataset.

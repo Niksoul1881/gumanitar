@@ -45,6 +45,12 @@ for(const chart of Object.values(env.window.CATALOGUE.charts)){
  }else assert.deepEqual(rows,csv.map(row=>row.map(cell=>cell.trim()===''?null:Number(cell))),chart.file);
 }
 assert.equal(vm.runInContext("chartRows({rows:[[2000,1],[2001,2]]})[1][1]",env),2);
+const testBreaks={labels:['Срез'],bounds:[0,6],breaks:[2002],sources:[],unit:'доля',raw:'year,value\n2000,1\n2001,2\n2002,4\n2003,5\n'};
+const brokenChart=vm.runInContext("chartExplorer('T-00','Разрыв',"+JSON.stringify(testBreaks)+")",env);
+brokenChart.open=true;brokenChart.ontoggle();
+const brokenSvg=brokenChart.children.find(node=>node.tag==='svg');
+assert.equal(brokenSvg.children.filter(node=>node.attrs.class==='data-break').length,1);
+assert.equal((brokenSvg.children.find(node=>node.tag==='path').attrs.d.match(/M/g)||[]).length,2);
 const quotedChart={series:['A, B'],raw:'country,year,value\n"A, B",2000,1\n"A, B",2001,2\n'};
 assert.equal(vm.runInContext('chartRows('+JSON.stringify(quotedChart)+')[1][1]',env),2);
 const links=e=>typeof e==='string'?[]:[...(e.href?[e.href]:[]),...e.children.flatMap(links)];

@@ -1397,6 +1397,15 @@ function mountChart(group,id,title,chart){
  for(const i of [0,Math.floor((rows.length-1)/2),rows.length-1].filter((n,i,a)=>a.indexOf(n)===i)){
   chartSvg.append(svgNode('text',{x:x(rows[i][0]),y:228,'text-anchor':'middle'},String(rows[i][0])));
  }
+ const breaks=new Set(chart.breaks||[]);
+ if(breaks.size){
+  for(const date of breaks){
+   const prev=rows[rows.findIndex(row=>row[0]===date)-1]?.[0]??date;
+   const cx=x((prev+date)/2);
+   chartSvg.append(svgNode('line',{x1:cx,x2:cx,y1:41,y2:207,class:'data-break'}));
+  }
+  group.append(el('p','Изменения методики: '+[...breaks].join(', ')+'. Значения опубликованы, но линия не соединяет разные методы.'));
+ }
  const guide=svgNode('line',{y1:41,y2:207,class:'data-guide'});chartSvg.append(guide);
  const dots=[], lines=[], filters=[];
  const legends=el('fieldset','');legends.className='data-legend';
@@ -1405,6 +1414,7 @@ function mountChart(group,id,title,chart){
   let connected=false;
   const path=rows.map(r=>{
    if(!Number.isFinite(r[i+1])){connected=false;return '';}
+   if(breaks.has(r[0]))connected=false;
    const point=(connected?'L':'M')+x(r[0])+','+y(r[i+1]);connected=true;return point;
   }).join(' ');
   const line=svgNode('path',{d:path,class:'data-series series-'+i});

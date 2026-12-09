@@ -5053,7 +5053,8 @@
     "kind": "исследовательский источник",
     "url": "https://opportunityinsights.org/paper/the-fading-american-dream/",
     "coverage": {
-      "S-09": "Четти и коллеги: динамика абсолютной межпоколенческой мобильности и методика."
+      "S-09": "Четти и коллеги: динамика абсолютной межпоколенческой мобильности и методика.",
+      "X-22": "Абсолютная мобильность, реальный доход поколений."
     }
   },
   {
@@ -11522,6 +11523,105 @@
     "url": "https://press.princeton.edu/books/hardcover/9780691192840/after-victory",
     "coverage": {
       "X-21": "Институционализация ресурсов и стратегическое самоограничение."
+    }
+  },
+  {
+    "id": "CENSUS-HISTORICAL-INEQUALITY",
+    "title": "Бюро переписи США, таблицы об историческом неравенстве",
+    "kind": "официальные таблицы",
+    "url": "https://www.census.gov/data/tables/time-series/demo/income-poverty/historical-income-inequality.html",
+    "coverage": {
+      "X-22": "Определения и наборы таблиц по неравенству."
+    }
+  },
+  {
+    "id": "CHETTY-RACE-ECONOMIC-OPPORTUNITY",
+    "title": "Chetty, Hendren, Jones and Porter, Race and Economic Opportunity in the United States",
+    "kind": "научная статья",
+    "url": "https://academic.oup.com/qje/article/135/2/711/5687353",
+    "coverage": {
+      "X-22": "Сопоставление взрослых результатов при похожем родительском доходе."
+    }
+  },
+  {
+    "id": "FRED-GINIALLRH-TABLE",
+    "title": "FRED, значения GINIALLRH",
+    "kind": "официальный ряд",
+    "url": "https://fred.stlouisfed.org/data/GINIALLRH",
+    "coverage": {
+      "X-22": "Денежные доходы домохозяйств, 59 наблюдений с 1967 по 2025 год; срез 16 сентября 2026."
+    }
+  },
+  {
+    "id": "CENSUS-INCOME-TABLES-2025",
+    "title": "Бюро переписи США, таблицы о доходах за 2025 год",
+    "kind": "официальные таблицы",
+    "url": "https://www.census.gov/data/tables/2026/demo/income-poverty/p60-289.html",
+    "coverage": {
+      "X-22": "Отдельные показатели денежных и посленалоговых доходов."
+    }
+  },
+  {
+    "id": "CENSUS-GINI-METHODOLOGY-BREAKS",
+    "title": "Бюро переписи США, примечания к историческому графику Джини",
+    "kind": "официальные примечания",
+    "url": "https://www.census.gov/content/dam/Census/newsroom/press-kits/2019/iphi/presentation-income-poverty.pdf#page=10",
+    "coverage": {
+      "X-22": "Различия методов в 1993, 2013 и 2017 годах."
+    }
+  },
+  {
+    "id": "CENSUS-CPS-ASEC-REDESIGN",
+    "title": "Бюро переписи США, изменения CPS ASEC",
+    "kind": "методологическая справка",
+    "url": "https://www.census.gov/newsroom/blogs/research-matters/2019/09/cps-asec.html",
+    "coverage": {
+      "X-22": "Переход к переработанным вопросам и новой обработке."
+    }
+  },
+  {
+    "id": "CENSUS-INCOME-2025",
+    "title": "Бюро переписи США, Income in the United States: 2025",
+    "kind": "официальный отчёт",
+    "url": "https://www.alpha.cms.adsd.census.gov/library/publications/2026/demo/p60-289.html",
+    "coverage": {
+      "X-22": "Сравнение оценок за 2024 и 2025 годы с учётом статистической неопределённости."
+    }
+  },
+  {
+    "id": "CENSUS-RACE-DEFINITION",
+    "title": "Бюро переписи США, About the Topic of Race",
+    "kind": "методологическая справка",
+    "url": "https://www.census.gov/topics/population/race/about.html",
+    "coverage": {
+      "X-22": "Самоописание и социальная природа категорий."
+    }
+  },
+  {
+    "id": "CHETTY-MTO-2016",
+    "title": "Chetty, Hendren and Katz, Moving to Opportunity",
+    "kind": "научная статья",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29546974/",
+    "coverage": {
+      "X-22": "Случайное предложение жилищного ваучера и оценки переезда в младшем возрасте."
+    }
+  },
+  {
+    "id": "CHETTY-CHANGING-OPPORTUNITY",
+    "title": "Opportunity Insights, Changing Opportunity",
+    "kind": "научное исследование",
+    "url": "https://opportunityinsights.org/paper/changingopportunity/",
+    "coverage": {
+      "X-22": "Сопоставление мобильности когорт 1978–1992 годов."
+    }
+  },
+  {
+    "id": "RICHMOND-MAPPING-INEQUALITY-INTRO",
+    "title": "University of Richmond, Mapping Inequality",
+    "kind": "научный цифровой архив",
+    "url": "https://dsl.richmond.edu/panorama/redlining/introduction",
+    "coverage": {
+      "X-22": "Исторические карты кредитной оценки и ограничения их причинной интерпретации."
     }
   }
 ]
