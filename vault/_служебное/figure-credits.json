@@ -255,5 +255,10 @@
     "kind": "data-figure",
     "credit": "Infurna и Luthar, 2016, обсуждение результатов · визуализация проекта",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4800830/"
+  },
+  "K-13.svg": {
+    "kind": "data-figure",
+    "credit": "Kahneman и Tversky, 1979, задачи 3 и 4 · визуализация проекта",
+    "url": "https://web.mit.edu/curhan/www/docs/Articles/15341_Readings/Behavioral_Decision_Theory/Kahneman_Tversky_1979_Prospect_theory.pdf"
   }
 }

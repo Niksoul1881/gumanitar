@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="319" viewBox="0 0 640 319" role="img" aria-labelledby="title description">
+<title id="title">Доля выбора меньшего выигрыша в двух задачах</title>
+<desc id="description">Меньший выигрыш в 3000 выбрали 80 процентов при гарантии и 35 процентов при шансе 25 процентов. В каждой задаче 95 участников. Сравниваемые варианты 4000 доступны с шансом 80 и 20 процентов соответственно.</desc>
+<rect width="640" height="319" rx="18" fill="#f7f4ee"/>
+<g font-family="system-ui,sans-serif" fill="#222b34">
+<text x="34" y="46" font-size="24" font-weight="700">Выбор варианта с выигрышем 3 000</text>
+<text x="34" y="76" font-size="16">Доля выбравших этот вариант · в каждой задаче 95 ответов</text>
+<line x1="233.0" x2="233.0" y1="112" y2="230" stroke="#d7ccbd"/>
+<text x="233.0" y="264" text-anchor="middle" font-size="15">0%</text>
+<line x1="313.0" x2="313.0" y1="112" y2="230" stroke="#d7ccbd"/>
+<text x="313.0" y="264" text-anchor="middle" font-size="15">25%</text>
+<line x1="393.0" x2="393.0" y1="112" y2="230" stroke="#d7ccbd"/>
+<text x="393.0" y="264" text-anchor="middle" font-size="15">50%</text>
+<line x1="473.0" x2="473.0" y1="112" y2="230" stroke="#d7ccbd"/>
+<text x="473.0" y="264" text-anchor="middle" font-size="15">75%</text>
+<line x1="553.0" x2="553.0" y1="112" y2="230" stroke="#d7ccbd"/>
+<text x="553.0" y="264" text-anchor="middle" font-size="15">100%</text>
+<text x="34" y="151" font-size="16">3 000 гарантированно</text>
+<rect x="233" y="132" width="256.00" height="26" rx="4" fill="#416d85"/>
+<text x="499.00" y="151" font-size="16" font-weight="700">80%</text>
+<text x="34" y="205" font-size="16">3 000 с шансом 25%</text>
+<rect x="233" y="186" width="112.00" height="26" rx="4" fill="#416d85"/>
+<text x="355.00" y="205" font-size="16" font-weight="700">35%</text>
+<text x="34" y="301" font-size="15">Канеман и Тверски, 1979 · задачи 3 и 4</text>
+</g>
+</svg>

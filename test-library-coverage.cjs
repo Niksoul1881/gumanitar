@@ -26,12 +26,17 @@ const mime={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=u
     await p.locator('#library-query').fill('Causal Inference');
     await p.locator('#library-list').getByRole('link',{name:'Causal Inference: What If',exact:true}).click();
     for(const id of ['O-13','M-05','M-06']) await p.locator('#library-list a[href="#'+id+'"]').waitFor();
+    await p.goto(base+'?library-check='+Date.now()+'#library');
+    await p.locator('#library-query').fill('Risk, Uncertainty, and Profit');
+    await p.locator('#library-list').getByRole('link',{name:'Risk, Uncertainty, and Profit',exact:true}).click();
+    await p.locator('#library-list a[href="#K-13"]').waitFor();
+    await p.locator('#library-list a[href="#source-KNIGHT-RISK-UNCERTAINTY"]').waitFor();
     const response=await p.request.get(base+'sitemap.xml?library-check='+Date.now());
     assert(response.ok());
     const publicRoot='https://niksoul1881.github.io/gumanitar/';
     const sitemap=Array.from((await response.text()).matchAll(/<loc>(.*?)<\/loc>/g), m=>m[1]).sort();
     assert.deepEqual(sitemap,[publicRoot,...Object.keys(areas).map(code=>publicRoot+'area/'+code+'.html'),...Object.keys(chapters).map(id=>publicRoot+'read/'+id+'.html')].sort());
     assert.deepEqual(errors,[]);
-    console.log('Library WebKit: OpenStax and causal-inference books, exact source and links, full sitemap coverage');
+    console.log('Library WebKit: OpenStax, causal-inference and Knight books, exact source and links, full sitemap coverage');
   } finally {if(b) await b.close();server.close();}
 })().catch(err=>{console.error(err);process.exitCode=1;});
