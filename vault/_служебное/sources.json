@@ -8156,5 +8156,32 @@
     "coverage": {
       "F-17": "Негативная и позитивная свобода, самоуправление и недоминирование."
     }
+  },
+  {
+    "id": "F18-REF-01",
+    "title": "plato.stanford.edu communitarianism",
+    "kind": "Источник",
+    "url": "https://plato.stanford.edu/entries/communitarianism/",
+    "coverage": {
+      "F-18": "Либертарианство, коммунитаризм и республиканское недоминирование."
+    }
+  },
+  {
+    "id": "F18-REF-02",
+    "title": "plato.stanford.edu libertarianism",
+    "kind": "Источник",
+    "url": "https://plato.stanford.edu/entries/libertarianism/",
+    "coverage": {
+      "F-18": "Либертарианство, коммунитаризм и республиканское недоминирование."
+    }
+  },
+  {
+    "id": "F18-REF-03",
+    "title": "plato.stanford.edu republicanism",
+    "kind": "Источник",
+    "url": "https://plato.stanford.edu/entries/republicanism/",
+    "coverage": {
+      "F-18": "Либертарианство, коммунитаризм и республиканское недоминирование."
+    }
   }
 ]
