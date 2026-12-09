@@ -8309,5 +8309,32 @@
     "coverage": {
       "F-23": "Игра в имитацию Тьюринга и аргумент китайской комнаты Сёрла."
     }
+  },
+  {
+    "id": "F24-REF-01",
+    "title": "plato.stanford.edu aristotle",
+    "kind": "Источник",
+    "url": "https://plato.stanford.edu/entries/aristotle/",
+    "coverage": {
+      "F-24": "Античные объяснения изменения, знания и причин."
+    }
+  },
+  {
+    "id": "F24-REF-02",
+    "title": "plato.stanford.edu plato",
+    "kind": "Источник",
+    "url": "https://plato.stanford.edu/entries/plato/",
+    "coverage": {
+      "F-24": "Античные объяснения изменения, знания и причин."
+    }
+  },
+  {
+    "id": "F24-REF-03",
+    "title": "plato.stanford.edu presocratics",
+    "kind": "Источник",
+    "url": "https://plato.stanford.edu/entries/presocratics/",
+    "coverage": {
+      "F-24": "Античные объяснения изменения, знания и причин."
+    }
   }
 ]
