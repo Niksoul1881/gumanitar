@@ -286,7 +286,8 @@
     "kind": "учебник",
     "url": "https://openstax.org/books/world-history-volume-1/pages/2-3-the-neolithic-revolution",
     "coverage": {
-      "H-04": "Разные траектории земледелия, оседлости и смешанных источников пищи."
+      "H-04": "Разные траектории земледелия, оседлости и смешанных источников пищи.",
+      "A-11": "Оседлость, хранение и ранние государства."
     }
   },
   {
@@ -295,7 +296,8 @@
     "kind": "описание памятника",
     "url": "https://whc.unesco.org/en/list/1405/",
     "coverage": {
-      "H-04": "Датировка слоёв восточного холма, плотность застройки и доступ к жилищам через крыши."
+      "H-04": "Датировка слоёв восточного холма, плотность застройки и доступ к жилищам через крыши.",
+      "A-11": "Оседлость, хранение и ранние государства."
     }
   },
   {
@@ -7283,6 +7285,15 @@
     "url": "https://openstax.org/books/introduction-anthropology/pages/7-6-exchange-value-and-consumption",
     "coverage": {
       "A-04": "Дар, взаимность и условия обмена."
+    }
+  },
+  {
+    "id": "A11-REF-03",
+    "title": "www.metmuseum.org uruk-the-first-city",
+    "kind": "Источник",
+    "url": "https://www.metmuseum.org/essays/uruk-the-first-city",
+    "coverage": {
+      "A-11": "Оседлость, хранение и ранние государства."
     }
   }
 ]
