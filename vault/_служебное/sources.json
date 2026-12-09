@@ -7895,5 +7895,41 @@
     "coverage": {
       "F-07": "Свобода воли, детерминизм и моральная ответственность."
     }
+  },
+  {
+    "id": "F08-REF-01",
+    "title": "consc.net facing.html",
+    "kind": "Источник",
+    "url": "https://consc.net/papers/facing.html",
+    "coverage": {
+      "F-08": "Феноменальный опыт, отчёт и объяснение сознания."
+    }
+  },
+  {
+    "id": "F08-REF-02",
+    "title": "plato.stanford.edu consciousness",
+    "kind": "Источник",
+    "url": "https://plato.stanford.edu/entries/consciousness/",
+    "coverage": {
+      "F-08": "Феноменальный опыт, отчёт и объяснение сознания."
+    }
+  },
+  {
+    "id": "F08-REF-03",
+    "title": "plato.stanford.edu qualia-knowledge",
+    "kind": "Источник",
+    "url": "https://plato.stanford.edu/entries/qualia-knowledge/",
+    "coverage": {
+      "F-08": "Феноменальный опыт, отчёт и объяснение сознания."
+    }
+  },
+  {
+    "id": "F08-REF-04",
+    "title": "plato.stanford.edu zombies",
+    "kind": "Источник",
+    "url": "https://plato.stanford.edu/entries/zombies/",
+    "coverage": {
+      "F-08": "Феноменальный опыт, отчёт и объяснение сознания."
+    }
   }
 ]
