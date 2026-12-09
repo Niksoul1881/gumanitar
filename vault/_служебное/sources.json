@@ -204,7 +204,8 @@
       "G-02": "Задачи ООН и полномочия Совета Безопасности.",
       "G-10": "Компетенция органов ООН, решения Совбеза и исполнение судебных решений.",
       "O-11": "Различие процедурных и непроцедурных голосований в Совете Безопасности.",
-      "X-04": "Полномочия и отличия голосования Ассамблеи и Совета."
+      "X-04": "Полномочия и отличия голосования Ассамблеи и Совета.",
+      "X-21": "Состав органов и процедура Совета Безопасности."
     }
   },
   {
@@ -782,7 +783,8 @@
     "kind": "историческое разъяснение",
     "url": "https://www.federalreservehistory.org/essays/bretton-woods-created",
     "coverage": {
-      "E-22": "Конференция 1944 года, паритет к золоту и прекращение конвертации."
+      "E-22": "Конференция 1944 года, паритет к золоту и прекращение конвертации.",
+      "X-21": "Система паритетов, её устройство и пределы."
     }
   },
   {
@@ -1324,7 +1326,8 @@
     "kind": "официальный источник",
     "coverage": {
       "P-22": "Исполнительная власть, президентский срок и импичмент.",
-      "X-20": "Статьи I–III и VI, полномочия, принятие закона и верховенство."
+      "X-20": "Статьи I–III и VI, полномочия, принятие закона и верховенство.",
+      "X-21": "Статья II о процедуре согласия на договор."
     }
   },
   {
@@ -11393,6 +11396,132 @@
     "url": "https://www.archives.gov/milestone-documents/17th-amendment",
     "coverage": {
       "X-20": "Прямые выборы сенаторов, равное представительство штатов и сроки."
+    }
+  },
+  {
+    "id": "X21-HISTORY-05",
+    "title": "Сенат США, отклонение Версальского договора",
+    "kind": "историческая справка",
+    "url": "https://www.senate.gov/about/powers-procedures/treaties/senate-rejects-treaty-of-versailles.htm",
+    "coverage": {
+      "X-21": "Порядок спора о Версальском договоре в Сенате."
+    }
+  },
+  {
+    "id": "X21-HISTORY-01",
+    "title": "Сенат США, прощальное обращение Вашингтона",
+    "kind": "исторический документ",
+    "url": "https://www.senate.gov/artandhistory/history/resources/pdf/Washingtons_Farewell_Address.pdf#page=26",
+    "coverage": {
+      "X-21": "Политическая позиция о длительных союзах и существующих обязательствах."
+    }
+  },
+  {
+    "id": "X21-HISTORY-02",
+    "title": "Национальный архив США, доктрина Монро",
+    "kind": "исторический документ",
+    "url": "https://www.archives.gov/milestone-documents/monroe-doctrine",
+    "coverage": {
+      "X-21": "Послание в Конгресс и его территориальная рамка."
+    }
+  },
+  {
+    "id": "X21-HISTORY-03",
+    "title": "Office of the Historian, Филиппино-американская война",
+    "kind": "исторический обзор",
+    "url": "https://history.state.gov/milestones/1899-1913/war",
+    "coverage": {
+      "X-21": "Договор 1898 года, местная агентность и Филиппино-американская война."
+    }
+  },
+  {
+    "id": "X21-HISTORY-06",
+    "title": "Congressional Visitor Center, оговорки к Версальскому договору",
+    "kind": "исторический документ",
+    "url": "https://www.visitthecapitol.gov/artifact/treaty-peace-germany-reservations",
+    "coverage": {
+      "X-21": "Оговорки к договору и заключительное голосование."
+    }
+  },
+  {
+    "id": "X21-HISTORY-07",
+    "title": "Сенат США, реестр отклонённых договоров",
+    "kind": "официальный реестр",
+    "url": "https://www.senate.gov/legislative/RejectedTreaties.htm",
+    "coverage": {
+      "X-21": "Даты и итоги голосований по договорам."
+    }
+  },
+  {
+    "id": "X21-HISTORY-08",
+    "title": "Архив Всемирного банка, Бреттон-Вудс и создание Всемирного банка",
+    "kind": "официальный архив",
+    "url": "https://www.worldbank.org/en/archive/history/exhibits/Bretton-Woods-and-the-Birth-of-the-World-Bank",
+    "coverage": {
+      "X-21": "Участники конференции и учредительные соглашения."
+    }
+  },
+  {
+    "id": "X21-HISTORY-10",
+    "title": "МВФ, устройство системы паритетов",
+    "kind": "публикация МВФ",
+    "url": "https://www.elibrary.imf.org/display/book/9781589065338/ch01.xml",
+    "coverage": {
+      "X-21": "Действие прежней системы паритетов и правила конверсии."
+    }
+  },
+  {
+    "id": "X21-HISTORY-12",
+    "title": "НАТО, Североатлантический договор, статьи 4–6",
+    "kind": "международный договор",
+    "url": "https://nato.int/en/about-us/official-texts-and-resources/official-texts/1949/04/04/the-north-atlantic-treaty",
+    "coverage": {
+      "X-21": "Статьи 4–6 о консультациях и коллективной обороне."
+    }
+  },
+  {
+    "id": "X21-HISTORY-13",
+    "title": "МВФ, переосмысление международной денежной системы",
+    "kind": "публикация МВФ",
+    "url": "https://www.imf.org/en/Blogs/Articles/2021/08/16/from-the-history-books-the-rethinking-of-the-international-monetary-system",
+    "coverage": {
+      "X-21": "Приостановка конвертируемости 1971 года."
+    }
+  },
+  {
+    "id": "X21-HISTORY-14",
+    "title": "Office of the Historian, кризис вокруг Кувейта и коалиция 1990–1991 годов",
+    "kind": "историческая справка",
+    "url": "https://history.state.gov/milestones/1989-1992/gulf-war",
+    "coverage": {
+      "X-21": "Резолюция и коалиция в эпизоде 1990–1991 годов."
+    }
+  },
+  {
+    "id": "X21-DOCUMENT-01",
+    "title": "Верховный суд Филиппин, Конституция Малолоса",
+    "kind": "исторический конституционный текст",
+    "url": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/3/365",
+    "coverage": {
+      "X-21": "Филиппинский институциональный проект и права в Конституции Малолоса."
+    }
+  },
+  {
+    "id": "X21-DOCUMENT-02",
+    "title": "Congressional Record, голосование по Уставу ООН 28 июля 1945 года",
+    "kind": "архив голосования",
+    "url": "https://www.senate.gov/about/resources/pdf/un-charter-roll-call-vote-1945.pdf",
+    "coverage": {
+      "X-21": "Сенатское согласие на Устав ООН, 28 июля 1945 года."
+    }
+  },
+  {
+    "id": "X21-DOCUMENT-03",
+    "title": "Джон Айкенберри, After Victory",
+    "kind": "научная книга",
+    "url": "https://press.princeton.edu/books/hardcover/9780691192840/after-victory",
+    "coverage": {
+      "X-21": "Институционализация ресурсов и стратегическое самоограничение."
     }
   }
 ]
