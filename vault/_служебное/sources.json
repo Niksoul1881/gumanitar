@@ -3275,7 +3275,8 @@
     "coverage": {
       "M-09": "Основной пример: охват исследования и несколько критериев репликации.",
       "M-18": "2015 год, повторное исследование с новыми данными и несколько критериев согласованности.",
-      "O-14": "Выборка из 100 работ, доля значимых репликаций и границы обобщения."
+      "O-14": "Выборка из 100 работ, доля значимых репликаций и границы обобщения.",
+      "K-01": "Число повторённых работ, критерии воспроизводимости и пределы обобщения."
     }
   },
   {
@@ -8627,6 +8628,87 @@
     "url": "https://fred.stlouisfed.org/docs/api/fred/realtime_period.html",
     "coverage": {
       "M-10": "Различие даты наблюдения и периода доступности ревизии. Выбор прошлой версии ряда в ALFRED."
+    }
+  },
+  {
+    "id": "UNI-LEIPZIG-WUNDT",
+    "title": "Университет Лейпцига: Вильгельм Вундт",
+    "kind": "университетская история",
+    "url": "https://www.uni-leipzig.de/en/newsdetail/artikel/universitaet-leipzig-ehrt-wilhelm-wundt-2020-08-24",
+    "coverage": {
+      "K-01": "Лейпцигская лаборатория и значение 1879 года для институционализации."
+    }
+  },
+  {
+    "id": "OPENSTAX-PSY-HISTORY",
+    "title": "OpenStax Psychology 2e, § 1.2 History of Psychology",
+    "kind": "открытый учебник",
+    "url": "https://openstax.org/books/psychology-2e/pages/1-2-history-of-psychology",
+    "coverage": {
+      "K-01": "Исторические подходы Вундта, Уильяма Джеймса, бихевиористов и когнитивных психологов."
+    }
+  },
+  {
+    "id": "SEP-WUNDT",
+    "title": "Stanford Encyclopedia of Philosophy: Wilhelm Maximilian Wundt",
+    "kind": "справочная статья",
+    "url": "https://plato.stanford.edu/entries/wilhelm-wundt/",
+    "coverage": {
+      "K-01": "Различие экспериментальных и сравнительно-исторических методов в работе Вундта."
+    }
+  },
+  {
+    "id": "WATSON-1913",
+    "title": "Джон Б. Уотсон, Psychology as the Behaviorist Views It",
+    "kind": "первичный текст",
+    "url": "https://psychclassics.yorku.ca/Watson/views",
+    "coverage": {
+      "K-01": "Программа изучения наблюдаемого поведения и роль контролируемого наблюдения."
+    }
+  },
+  {
+    "id": "MILLER-2003",
+    "title": "Джордж Миллер, The Cognitive Revolution: A Historical Perspective",
+    "kind": "исторический очерк",
+    "url": "https://www.sciencedirect.com/science/article/pii/S1364661303000299",
+    "coverage": {
+      "K-01": "Междисциплинарное становление когнитивной науки в 1950-е годы."
+    }
+  },
+  {
+    "id": "STROOP-1935",
+    "title": "Джон Ридли Струп, Studies of Interference in Serial Verbal Reactions",
+    "kind": "первичное исследование",
+    "url": "https://psychclassics.yorku.ca/Stroop/",
+    "coverage": {
+      "K-01": "Условия, исходы и пределы интерпретации опытов о помехе при чтении и назывании цветов."
+    }
+  },
+  {
+    "id": "MANYLABS2",
+    "title": "Klein и соавторы, Many Labs 2",
+    "kind": "многоцентровое исследование",
+    "url": "https://doi.org/10.1177/2515245918810225",
+    "coverage": {
+      "K-01": "Сравнение повторений психологических эффектов между площадками и выборками."
+    }
+  },
+  {
+    "id": "MURRE-DROS-2015",
+    "title": "Murre и Dros, Replication and Analysis of Ebbinghaus’ Forgetting Curve",
+    "kind": "первичное исследование",
+    "url": "https://doi.org/10.1371/journal.pone.0120644",
+    "coverage": {
+      "K-01": "Исторический опыт с забыванием и современное повторение и анализ."
+    }
+  },
+  {
+    "id": "COS-PREREG",
+    "title": "Center for Open Science: Preregistration",
+    "kind": "методические материалы",
+    "url": "https://www.cos.io/initiatives/prereg",
+    "coverage": {
+      "K-01": "План исследования до анализа данных и открытое описание изменений."
     }
   }
 ]
