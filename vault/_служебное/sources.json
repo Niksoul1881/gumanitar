@@ -8989,5 +8989,77 @@
     "coverage": {
       "K-07": "Сравнение шкал MBTI и черт без подтверждения дихотомии в исследуемых данных."
     }
+  },
+  {
+    "id": "OPENSTAX-LIFE-INTRO",
+    "title": "OpenStax, Psychology 2e, глава 9: Lifespan Development",
+    "kind": "открытый учебник",
+    "url": "https://openstax.org/books/psychology-2e/pages/9-introduction",
+    "coverage": {
+      "K-08": "Введение в исследования возрастного развития."
+    }
+  },
+  {
+    "id": "OPENSTAX-LIFE-WHAT",
+    "title": "OpenStax, Psychology 2e, § 9.1 What Is Lifespan Development?",
+    "kind": "открытый учебник",
+    "url": "https://openstax.org/books/psychology-2e/pages/9-1-what-is-lifespan-development",
+    "coverage": {
+      "K-08": "Области и базовые вопросы психологии развития."
+    }
+  },
+  {
+    "id": "OPENSTAX-LIFE-THEORIES",
+    "title": "OpenStax, Psychology 2e, § 9.2 Lifespan Theories",
+    "kind": "открытый учебник",
+    "url": "https://openstax.org/books/psychology-2e/pages/9-2-lifespan-theories",
+    "coverage": {
+      "K-08": "Теории Пиаже и Выготского и отличия их вопросов."
+    }
+  },
+  {
+    "id": "BALTES-LIFESPAN",
+    "title": "Baltes и соавторы, Lifespan Psychology, 1999",
+    "kind": "теоретический обзор",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/15012462/",
+    "coverage": {
+      "K-08": "Многомерность роста, поддержания и компенсации изменений."
+    }
+  },
+  {
+    "id": "WOOD-BRUNER-ROSS-1976",
+    "title": "Wood, Bruner и Ross, The Role of Tutoring in Problem Solving, 1976",
+    "kind": "эмпирическая статья",
+    "url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/j.1469-7610.1976.tb00381.x",
+    "coverage": {
+      "K-08": "Поддержанное выполнение конструктивной задачи."
+    }
+  },
+  {
+    "id": "SCHAIE-ADULT-DEVELOPMENT",
+    "title": "Schaie, The Course of Adult Intellectual Development, 1994",
+    "kind": "исследовательский обзор",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/8203802/?dopt=Abstract",
+    "coverage": {
+      "K-08": "Возраст и когорта в дизайне Сиэтлского продольного исследования."
+    }
+  },
+  {
+    "id": "HARTSHORNE-SECOND-LANGUAGE",
+    "title": "Hartshorne, Tenenbaum и Pinker, A Critical Period for Second Language Acquisition, 2018",
+    "kind": "эмпирическая статья",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0010027718300994",
+    "coverage": {
+      "K-08": "Возраст старта, опыта и проверки грамматики, границы параметра модели."
+    }
+  },
+  {
+    "id": "DUNCAN-MAGNUSON-PRESCHOOL",
+    "title": "Duncan и Magnuson, Investing in Preschool Programs, 2013",
+    "kind": "исследовательский обзор",
+    "url": "https://www.aeaweb.org/articles?id=10.1257%2Fjep.27.2.109",
+    "coverage": {
+      "K-08": "Различие непосредственных и долгосрочных исходов дошкольных программ."
+    }
   }
 ]
