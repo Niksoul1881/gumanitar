@@ -184,5 +184,31 @@
     "kind": "data-figure",
     "credit": "Всемирный банк, World Development Indicators через FRED, SPPOPGROWWLD; выбранные годы 1970–2020, округлено",
     "url": "https://fred.stlouisfed.org/data/SPPOPGROWWLD"
+  },
+  "O-10-fig1-ravnovesie.svg": {
+    "kind": "illustrative",
+    "credit": "Учебный график из материалов проекта «Элитный гуманитарий»",
+    "url": "https://github.com/Niksoul1881/gumanitar"
+  },
+  "O-10-fig2-sdvigi.svg": {
+    "kind": "illustrative",
+    "credit": "Учебный график из материалов проекта «Элитный гуманитарий»",
+    "url": "https://github.com/Niksoul1881/gumanitar"
+  },
+  "O-10-fig3-potolok.svg": {
+    "kind": "illustrative",
+    "credit": "Учебный график из материалов проекта «Элитный гуманитарий»",
+    "url": "https://github.com/Niksoul1881/gumanitar"
+  },
+  "O-10-fig4-elastichnost.svg": {
+    "kind": "illustrative",
+    "credit": "Учебный график из материалов проекта «Элитный гуманитарий»",
+    "url": "https://github.com/Niksoul1881/gumanitar"
+  },
+  "O-10-fig5-yaytsa-bls.svg": {
+    "kind": "data-figure",
+    "credit": "BLS, серия APU0000708111, через FRED · график подготовлен для проекта",
+    "url": "https://fred.stlouisfed.org/series/APU0000708111",
+    "license": "Данные — общественное достояние США, требуется указание источника. Лицензия графика отдельно не указана."
   }
 }
