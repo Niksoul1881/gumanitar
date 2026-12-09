@@ -6303,5 +6303,14 @@
     "coverage": {
       "H-23": "Обсуждение и декрет об отмене рабства."
     }
+  },
+  {
+    "id": "H24-SRC-JENNY",
+    "title": "Robert C. Allen. The Industrial Revolution in Miniature",
+    "kind": "исторический, музейный или географический источник",
+    "url": "https://www.cambridge.org/core/journals/journal-of-economic-history/article/industrial-revolution-in-miniature-the-spinning-jenny-in-britain-france-and-india/C635E725AAFC87D7F59030A2F478D886",
+    "coverage": {
+      "H-24": "Сравнение окупаемости прядильной машины в Британии, Франции и Индии."
+    }
   }
 ]
