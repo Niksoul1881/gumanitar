@@ -4931,7 +4931,7 @@
     "kind": "учебный или статистический источник",
     "url": "https://openstax.org/books/introduction-sociology-3e/pages/14-1-what-is-marriage-what-is-a-family",
     "coverage": {
-      "S-05": "Социологические определения семьи и жизненные траектории."
+      "S-05": "OpenStax: определения семьи и семейные траектории."
     }
   },
   {
@@ -4940,7 +4940,7 @@
     "kind": "учебный или статистический источник",
     "url": "https://www.census.gov/newsroom/press-releases/2020/estimates-families-living-arrangements.html",
     "coverage": {
-      "S-05": "Сравнение долей домохозяйств из одного человека в 1960 и 2020 годах."
+      "S-05": "US Census: доля домохозяйств из одного человека и историческая сопоставимость оценок."
     }
   },
   {
@@ -4949,7 +4949,7 @@
     "kind": "учебный или статистический источник",
     "url": "https://www.census.gov/content/dam/Census/library/visualizations/time-series/demo/families-and-households/hh-4.pdf#page=1",
     "coverage": {
-      "S-05": "Длинный ряд CPS, различие абсолютного числа и доли домохозяйств."
+      "S-05": "US Census: доля домохозяйств из одного человека и историческая сопоставимость оценок."
     }
   },
   {
