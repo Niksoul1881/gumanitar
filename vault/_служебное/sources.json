@@ -8336,5 +8336,32 @@
     "coverage": {
       "F-24": "Античные объяснения изменения, знания и причин."
     }
+  },
+  {
+    "id": "F25-REF-01",
+    "title": "plato.stanford.edu epicurus",
+    "kind": "Источник",
+    "url": "https://plato.stanford.edu/entries/epicurus/",
+    "coverage": {
+      "F-25": "Стоическая работа с суждением, эпикурейская этика и античный скептицизм."
+    }
+  },
+  {
+    "id": "F25-REF-02",
+    "title": "plato.stanford.edu skepticism-ancient",
+    "kind": "Источник",
+    "url": "https://plato.stanford.edu/entries/skepticism-ancient/",
+    "coverage": {
+      "F-25": "Стоическая работа с суждением, эпикурейская этика и античный скептицизм."
+    }
+  },
+  {
+    "id": "F25-REF-03",
+    "title": "plato.stanford.edu stoicism",
+    "kind": "Источник",
+    "url": "https://plato.stanford.edu/entries/stoicism/",
+    "coverage": {
+      "F-25": "Стоическая работа с суждением, эпикурейская этика и античный скептицизм."
+    }
   }
 ]
