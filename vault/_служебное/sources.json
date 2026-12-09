@@ -11140,5 +11140,86 @@
     "coverage": {
       "X-17": "Альтернативный исторический тест и границы общего вывода."
     }
+  },
+  {
+    "id": "X18-HALLAQ-INTRO",
+    "title": "Ваэль Халляк, An Introduction to Islamic Law",
+    "kind": "научная книга",
+    "url": "https://assets.cambridge.org/97805218/61465/frontmatter/9780521861465_frontmatter.pdf",
+    "coverage": {
+      "X-18": "Обзор традиции и её исторических изменений."
+    }
+  },
+  {
+    "id": "X18-HALLAQ-LEGAL-THEORIES",
+    "title": "Ваэль Халляк, A History of Islamic Legal Theories: The formative period",
+    "kind": "научная глава",
+    "url": "https://www.cambridge.org/core/books/abs/history-of-islamic-legal-theories/formative-period/FBB24D4D3510E4BB214108C7372AA9B7",
+    "coverage": {
+      "X-18": "Развитие источников и способов правового рассуждения."
+    }
+  },
+  {
+    "id": "X18-TURKEY-LAW-431",
+    "title": "Турецкий закон № 431 от 3 марта 1924 года",
+    "kind": "исторический правовой акт",
+    "url": "https://www.lexpera.com.tr/mevzuat/kanunlar/hilafetin-ilgasina-ve-hanedani-osmaninin-turkiye-cumhuriyeti-memaliki-haricine-cikarilmasina-dair/3",
+    "coverage": {
+      "X-18": "Упразднение халифата в Турецкой Республике и положение бывшей династии."
+    }
+  },
+  {
+    "id": "X18-IRAN-CONSTITUTION",
+    "title": "Конституция Ирана, редакция 1989 года, Constitute Project",
+    "kind": "конституционный текст",
+    "url": "https://www.constituteproject.org/constitution/Iran_1989",
+    "coverage": {
+      "X-18": "Статьи 4–6, 91, 94, 96, 112; религиозные критерии, выборы, состав и проверка законодательства."
+    }
+  },
+  {
+    "id": "X18-IRAN-CONSTITUTION-PDF",
+    "title": "Constitute Project, Конституция Ирана в редакции 1989 года, PDF",
+    "kind": "конституционный текст",
+    "url": "https://www.constituteproject.org/constitution/Iran_1989.pdf",
+    "coverage": {
+      "X-18": "Документ в формате PDF с указанными в главе статьями."
+    }
+  },
+  {
+    "id": "X18-TUNISIA-CONSTITUTION-2014",
+    "title": "Конституция Туниса 2014 года, Législation du secteur de la sécurité",
+    "kind": "конституционный текст",
+    "url": "https://legislation-securite.tn/latest-laws/constitution-de-la-republique-tunisienne-du-27-janvier-2014/",
+    "coverage": {
+      "X-18": "Религия, гражданское государство, свобода убеждений и совести."
+    }
+  },
+  {
+    "id": "X18-TUNISIA-CONSTITUTION-2022",
+    "title": "Конституция Туниса 2022 года, Digithèque MJP",
+    "kind": "конституционный текст",
+    "url": "https://mjp.univ-perp.fr/constit/tn2022.htm",
+    "coverage": {
+      "X-18": "Статья 5 о государстве и названных религиозных целях."
+    }
+  },
+  {
+    "id": "X18-ILO-TUNISIA-2022",
+    "title": "МОТ, NATLEX, Конституция Туниса 2022 года",
+    "kind": "официальный каталог",
+    "url": "https://natlex.ilo.org/dyn/natlex2/r/natlex/fe/details?p3_isn=114214",
+    "coverage": {
+      "X-18": "Запись о промульгации 17 августа и публикации 18 августа 2022 года."
+    }
+  },
+  {
+    "id": "X18-ENNAHDA-PARTY-CHANGE",
+    "title": "Party Politics, Islamism, party change, and strategic conciliation",
+    "kind": "научная статья",
+    "url": "https://journals.sagepub.com/doi/full/10.1177/13540688231192393",
+    "coverage": {
+      "X-18": "История изменения программы «Ан-Нахды» и гипотезы о её поведении."
+    }
   }
 ]
