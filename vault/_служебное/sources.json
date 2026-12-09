@@ -6231,5 +6231,77 @@
     "coverage": {
       "H-22": "Первое и переработанное второе издания."
     }
+  },
+  {
+    "id": "H23-SRC-01",
+    "title": "Museum of the American Revolution. Exploring New Jersey Voters",
+    "kind": "исторический, музейный или географический источник",
+    "url": "https://www.amrevmuseum.org/virtualexhibits/when-women-lost-the-vote-a-revolutionary-story/pages/exploring-new-jersey-voters-1800-1807",
+    "coverage": {
+      "H-23": "Избирательные списки и местная практика."
+    }
+  },
+  {
+    "id": "H23-SRC-02",
+    "title": "Museum of the American Revolution. Free Voters of Color",
+    "kind": "исторический, музейный или географический источник",
+    "url": "https://www.amrevmuseum.org/virtualexhibits/when-women-lost-the-vote-a-revolutionary-story/pages/no-racial-requirement-2",
+    "coverage": {
+      "H-23": "Участие свободных чернокожих избирателей."
+    }
+  },
+  {
+    "id": "H23-SRC-03",
+    "title": "Museum of the American Revolution. New Jersey Constitution",
+    "kind": "исторический, музейный или географический источник",
+    "url": "https://www.amrevmuseum.org/when-women-lost-the-vote-big-idea-2-expansion-of-rights-and-the-new-jersey-constitution",
+    "coverage": {
+      "H-23": "Правила участия в Нью-Джерси."
+    }
+  },
+  {
+    "id": "H23-SRC-05",
+    "title": "National Archives. Articles of Confederation",
+    "kind": "исторический, музейный или географический источник",
+    "url": "https://www.archives.gov/milestone-documents/articles-of-confederation",
+    "coverage": {
+      "H-23": "Один голос от каждого штата и устройство союза."
+    }
+  },
+  {
+    "id": "H23-SRC-07",
+    "title": "Assemblée nationale. Rétablissement de l’esclavage",
+    "kind": "исторический, музейный или географический источник",
+    "url": "https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/consulat-et-premier-empire/retablissement-progressif-de-lesclavage",
+    "coverage": {
+      "H-23": "Восстановление рабства при консульстве и территориальные различия."
+    }
+  },
+  {
+    "id": "H23-SRC-10",
+    "title": "Assemblée nationale. Constitution de 1791",
+    "kind": "исторический, музейный или географический источник",
+    "url": "https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/revolution-francaise/la-premiere-constitution-ecrite-francaise",
+    "coverage": {
+      "H-23": "Конституционная монархия и активные граждане."
+    }
+  },
+  {
+    "id": "H23-SRC-12",
+    "title": "Élysée. Constitution de 1791",
+    "kind": "исторический, музейный или географический источник",
+    "url": "https://www.elysee.fr/la-presidence/la-constitution-du-3-septembre-1791",
+    "coverage": {
+      "H-23": "Текст положений о первичных собраниях."
+    }
+  },
+  {
+    "id": "H23-SRC-13",
+    "title": "Assemblée nationale. Abolition de 1794",
+    "kind": "исторический, музейный или географический источник",
+    "url": "https://www2.assemblee-nationale.fr/decouvrir-l-assemblee/histoire/grands-discours-parlementaires/dufay-et-danton-4-fevrier-1794",
+    "coverage": {
+      "H-23": "Обсуждение и декрет об отмене рабства."
+    }
   }
 ]
