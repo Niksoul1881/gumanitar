@@ -44,6 +44,35 @@ const mime={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=u
   console.log('WebKit mobile: title and Russian full-text search');
   await visit('/area/E.html','#area-steps li');
   assert.equal(await page.locator('#area-start').getAttribute('href'),'#O-09');
+  await visit('/read/D-14.html','#reading h2');
+  const sourceItem=page.locator('#reading li').filter({hasText:'Опыт передаётся через общие проекты'});
+  await sourceItem.locator('a').waitFor();
+  assert.equal(await sourceItem.locator('strong').innerText(),'Обучение.');
+  assert.equal(await sourceItem.locator('a').getAttribute('href'),'https://www.nber.org/papers/w9931');
+  const blocks=await page.evaluate(()=>{
+   const fragment=document.createElement('div');
+   renderReading(['| **Польза** | [Документ](https://example.com/doc) |','|---|---|','| $P_1$ | [[O-10]] |','','> [!question]- Проверка','> Первый абзац','>','> [Документ](https://example.com/doc) и **вывод**.','', '- <b>текст</b> [тест](javascript:alert(1))'].join('\n'),fragment);
+   return {
+    bold:fragment.querySelector('th strong')?.textContent,
+    tableLink:fragment.querySelector('th a')?.getAttribute('href'),
+    formula:fragment.querySelector('td sub')?.textContent,
+    wiki:fragment.querySelector('td a')?.getAttribute('href'),
+    callout:fragment.querySelector('details a')?.getAttribute('href'),
+    paragraphs:fragment.querySelectorAll('details p').length,
+    hasUnsafe:!!fragment.querySelector('li b, li a'),
+    literal:fragment.querySelector('li').textContent
+   };
+  });
+  assert.equal(blocks.bold,'Польза');
+  assert.equal(blocks.tableLink,'https://example.com/doc');
+  assert.equal(blocks.formula,'1');
+  assert.match(blocks.wiki,/O-10/);
+  assert.equal(blocks.callout,'https://example.com/doc');
+  assert.equal(blocks.paragraphs,2);
+  assert.equal(blocks.hasUnsafe,false);
+  assert.match(blocks.literal,/<b>текст<\/b>/);
+  console.log('WebKit reader: list, table and callout inline formatting');
+
   await visit('/read/A-02.html','#reading h2');
   await page.locator('.sidenote-marker').first().tap();
   await page.locator('.sidenote-card:not([hidden])').first().waitFor();

@@ -904,6 +904,21 @@ function appendReadingText(parent,text){
   else parent.append(el('code',part.slice(1,-1)));
  }
 }
+function appendBlockReadingText(parent,text,outline){
+ const references=/(\[[^\]]+\]\(https:\/\/[^)]+\)|\[\[[A-Z]-\d+\]\]|\[ПРОВЕРИТЬ\])/;
+ for(const [i,part] of text.split(references).entries()){
+  if(i%2===0){appendReadingText(parent,part);continue;}
+  if(part==='[ПРОВЕРИТЬ]'){
+   const mark=el('mark','Требует проверки');mark.className='verify-mark';parent.append(mark);continue;
+  }
+  if(part.startsWith('[[')){
+   const id=part.slice(2,-2);parent.append(outline?lessonPreview(id):topicLink(id));continue;
+  }
+  const link=part.match(/^\[([^\]]+)\]\((https:\/\/[^)]+)\)$/);
+  const a=el('a',link[1]);a.href=link[2];parent.append(a);
+ }
+}
+
 function renderReading(markdown, out=$('reading'), outline=null){
  if(outline)dismissTermHint();
  let termCount=0, openSidenote=null;
@@ -939,7 +954,7 @@ function renderReading(markdown, out=$('reading'), outline=null){
    }
    const head=table.children.length===0,row=el('tr','');
    for(const cell of cells){
-    const item=el(head?'th':'td',cell);
+    const item=el(head?'th':'td','');appendBlockReadingText(item,cell,outline);
     if(head)item.setAttribute('scope','col');
     row.append(item);
    }
@@ -960,11 +975,11 @@ function renderReading(markdown, out=$('reading'), outline=null){
    list=null; continue;
   }
   if(quote && /^>\s*$/.test(line))continue;
-  if(line.startsWith('> ') && quote){const p=el('p','');appendReadingText(p,line.slice(2));quote.append(p);continue;}
+  if(line.startsWith('> ') && quote){const p=el('p','');appendBlockReadingText(p,line.slice(2),outline);quote.append(p);continue;}
   quote=null;
   if(line.startsWith('- ')){
    if(!list){list=el('ul','');out.append(list);}
-   list.append(el('li',line.slice(2)));continue;
+   const item=el('li','');appendBlockReadingText(item,line.slice(2),outline);list.append(item);continue;
   }
   list=null;
   const im=line.match(/^!\[([^\]]+)\]\(([A-Z]-\d+(?:(?:-mmd\d+|-fig\d+-[a-z0-9]+(?:-[a-z0-9]+)*(?:-[a-z0-9]+)*(?:-[a-z0-9]+)*(?:-[a-z0-9]+)*)?\.svg|-[a-z0-9]+\.png))\)$/);
