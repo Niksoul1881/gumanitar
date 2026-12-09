@@ -7403,7 +7403,8 @@
     "kind": "Источник",
     "url": "https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/",
     "coverage": {
-      "A-08": "Институты мировых религий и карта религиозной принадлежности."
+      "A-08": "Институты мировых религий и карта религиозной принадлежности.",
+      "A-15": "Секуляризация, демография и новые религиозные движения."
     }
   },
   {
@@ -7412,7 +7413,8 @@
     "kind": "Источник",
     "url": "https://berkleycenter.georgetown.edu/publications/public-religions-in-the-modern-world",
     "coverage": {
-      "A-09": "Религия, государство и измерение секуляризации."
+      "A-09": "Религия, государство и измерение секуляризации.",
+      "A-15": "Секуляризация, демография и новые религиозные движения."
     }
   },
   {
@@ -7467,6 +7469,78 @@
     "url": "https://www.pewresearch.org/religion/2025/02/26/religious-landscape-study-executive-summary/",
     "coverage": {
       "A-09": "Религия, государство и измерение секуляризации."
+    }
+  },
+  {
+    "id": "A15-REF-02",
+    "title": "digital.pitts.emory.edu 2019-EvangelicalismCatalog.pdf#page=73",
+    "kind": "Источник",
+    "url": "https://digital.pitts.emory.edu/files/exfiles/gallery/2019-EvangelicalismCatalog.pdf#page=73",
+    "coverage": {
+      "A-15": "Секуляризация, демография и новые религиозные движения."
+    }
+  },
+  {
+    "id": "A15-REF-03",
+    "title": "eprints.lse.ac.uk __lse.ac.uk_storage_LIBRARY_Secondary_libfile_shared_repository_Content_Barker%2C%20E_Not-so-new%20religious%20movements_Barker_Not-so-new%20religious%20movements_2015.pdf#page=2",
+    "kind": "Источник",
+    "url": "https://eprints.lse.ac.uk/60946/1/__lse.ac.uk_storage_LIBRARY_Secondary_libfile_shared_repository_Content_Barker%2C%20E_Not-so-new%20religious%20movements_Barker_Not-so-new%20religious%20movements_2015.pdf#page=2",
+    "coverage": {
+      "A-15": "Секуляризация, демография и новые религиозные движения."
+    }
+  },
+  {
+    "id": "A15-REF-04",
+    "title": "iskcon.org history",
+    "kind": "Источник",
+    "url": "https://iskcon.org/history/",
+    "coverage": {
+      "A-15": "Секуляризация, демография и новые религиозные движения."
+    }
+  },
+  {
+    "id": "A15-REF-05",
+    "title": "onlinelibrary.wiley.com 9781405165518.wbeosn020",
+    "kind": "Источник",
+    "url": "https://onlinelibrary.wiley.com/doi/10.1002/9781405165518.wbeosn020",
+    "coverage": {
+      "A-15": "Секуляризация, демография и новые религиозные движения."
+    }
+  },
+  {
+    "id": "A15-REF-06",
+    "title": "pluralism.org the_rush_of_gurus_1.pdf#page=1",
+    "kind": "Источник",
+    "url": "https://pluralism.org/sites/g/files/omnuum10836/files/pluralism/files/the_rush_of_gurus_1.pdf#page=1",
+    "coverage": {
+      "A-15": "Секуляризация, демография и новые религиозные движения."
+    }
+  },
+  {
+    "id": "A15-REF-07",
+    "title": "www.pewresearch.org factors-driving-religious-change-2010-2020",
+    "kind": "Источник",
+    "url": "https://www.pewresearch.org/2025/06/09/factors-driving-religious-change-2010-2020/",
+    "coverage": {
+      "A-15": "Секуляризация, демография и новые религиозные движения."
+    }
+  },
+  {
+    "id": "A15-REF-08",
+    "title": "www.pewresearch.org religion-in-europe",
+    "kind": "Источник",
+    "url": "https://www.pewresearch.org/2025/06/09/religion-in-europe/",
+    "coverage": {
+      "A-15": "Секуляризация, демография и новые религиозные движения."
+    }
+  },
+  {
+    "id": "A15-REF-09",
+    "title": "www.pewresearch.org religiously-unaffiliated-population-change",
+    "kind": "Источник",
+    "url": "https://www.pewresearch.org/2025/06/09/religiously-unaffiliated-population-change/",
+    "coverage": {
+      "A-15": "Секуляризация, демография и новые религиозные движения."
     }
   }
 ]
