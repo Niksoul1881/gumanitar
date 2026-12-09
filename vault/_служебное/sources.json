@@ -8619,5 +8619,14 @@
     "coverage": {
       "O-12": "Пункты 54–65: значение карт, материалы IGN и связь фактического администрирования с правовым титулом."
     }
+  },
+  {
+    "id": "FRED-REALTIME",
+    "title": "Federal Reserve Bank of St. Louis: FRED API Real-Time Periods",
+    "kind": "официальная документация",
+    "url": "https://fred.stlouisfed.org/docs/api/fred/realtime_period.html",
+    "coverage": {
+      "M-10": "Различие даты наблюдения и периода доступности ревизии. Выбор прошлой версии ряда в ALFRED."
+    }
   }
 ]
