@@ -5121,7 +5121,7 @@
     "kind": "учебный или исследовательский источник",
     "url": "https://openstax.org/books/introduction-sociology-2e/pages/6-3-formal-organizations",
     "coverage": {
-      "S-13": "Веберовский идеальный тип бюрократии и его признаки."
+      "S-13": "Идеальный тип и формальные признаки бюрократии."
     }
   },
   {
@@ -5129,9 +5129,7 @@
     "title": "Robert K. Merton. Bureaucratic Structure and Personality",
     "kind": "учебный или исследовательский источник",
     "url": "https://www.csun.edu/~snk1966/Robert%20K%20Merton%20-%20Bureaucratic%20Structure%20and%20Personality.pdf",
-    "coverage": {
-      "S-13": "Смещение целей и превращение дисциплины в источник негибкости."
-    }
+    "coverage": {}
   },
   {
     "id": "MIT-SCHEIN-CULTURE",
@@ -7015,6 +7013,33 @@
     "url": "https://openstax.org/books/introduction-sociology-3e/pages/4-2-theoretical-perspectives-on-society",
     "coverage": {
       "S-07": "OpenStax: социологические подходы к труду и взаимозависимости."
+    }
+  },
+  {
+    "id": "S13-REF-02",
+    "title": "OpenStax Introduction to Sociology 3e: Formal Organizations",
+    "kind": "Учебник",
+    "url": "https://openstax.org/books/introduction-sociology-3e/pages/6-3-formal-organizations",
+    "coverage": {
+      "S-13": "Идеальный тип и формальные признаки бюрократии."
+    }
+  },
+  {
+    "id": "S13-REF-03",
+    "title": "Robert Merton: Bureaucratic Structure and Personality",
+    "kind": "Статья",
+    "url": "https://www.d.umn.edu/cla/faculty/jhamlin/4111/Merton/Social%20Theory%20and%20Social%20Structure%20Bureaucratic%20Structure%20a.htm",
+    "coverage": {
+      "S-13": "Дисциплина, выученная неспособность и смещение целей."
+    }
+  },
+  {
+    "id": "S13-REF-04",
+    "title": "GOV.UK Service Manual: Designing assisted digital support",
+    "kind": "Руководство",
+    "url": "https://www.gov.uk/service-manual/helping-people-to-use-your-service/designing-assisted-digital",
+    "coverage": {
+      "S-13": "Альтернативный доступ к электронным услугам."
     }
   }
 ]
