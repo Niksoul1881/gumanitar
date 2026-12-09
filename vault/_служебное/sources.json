@@ -12771,5 +12771,86 @@
     "coverage": {
       "H-13": "Датировка 1330-ми, персидский сюжет и техника, сопоставляемая с китайской живописью."
     }
+  },
+  {
+    "id": "SMITHSONIAN-BELITUNG-CHANGSHA-COUNT",
+    "title": "Smithsonian. Shipwrecked: Tang Treasures and Monsoon Winds, раздел Changsha Wares",
+    "kind": "музейный каталог, издание источника или исследование",
+    "url": "https://asia.si.edu/wp-content/uploads/2023/06/shipwrecked-01-intro.pdf#page=21",
+    "coverage": {
+      "H-14": "Две группы поднятых предметов, 55 000 чаш и 2 500 других; возможный более поздний рейс по селадонам."
+    }
+  },
+  {
+    "id": "MET-CHANGSHA-BIRD-BOWL",
+    "title": "Metropolitan Museum. Bowl with bird, 1986.97.3",
+    "kind": "музейный каталог, издание источника или исследование",
+    "url": "https://www.metmuseum.org/art/collection/search/42399",
+    "coverage": {
+      "H-14": "Чаша Чанша IX века, отдельный образец для сравнения, не датированная чаша из Белитунга."
+    }
+  },
+  {
+    "id": "MET-NISHAPUR-CHINESE-EWER",
+    "title": "Metropolitan Museum. Fragment of an Imported Chinese Ewer, 40.170.455a, b",
+    "kind": "музейный каталог, издание источника или исследование",
+    "url": "https://www.metmuseum.org/art/collection/search/450127",
+    "coverage": {
+      "H-14": "Китайский привозной фрагмент IX века, найденный в Нишапуре."
+    }
+  },
+  {
+    "id": "MET-NISHAPUR-CERAMIC-COMPARISON",
+    "title": "Metropolitan Museum. Medieval Globalism: Fragments of Chinese Ceramics in Nishapur",
+    "kind": "музейный каталог, издание источника или исследование",
+    "url": "https://www.metmuseum.org/zh/perspectives/medieval-globalism-chinese-ceramics-iran",
+    "coverage": {
+      "H-14": "Музейные сопоставления керамики Чанша и фрагментов Нишапура с Белитунгом."
+    }
+  },
+  {
+    "id": "PGP-ENA-NS-48-2",
+    "title": "Princeton Geniza Project. Letter ENA NS 48.2",
+    "kind": "музейный каталог, издание источника или исследование",
+    "url": "https://geniza.princeton.edu/en/documents/5408/",
+    "coverage": {
+      "H-14": "Жалоба Мадмуна на первоочередной выбор товара в Адене; пределы отождествления продукта."
+    }
+  },
+  {
+    "id": "PGP-AIU-XII-116",
+    "title": "Princeton Geniza Project. Letter AIU XII.116",
+    "kind": "музейный каталог, издание источника или исследование",
+    "url": "https://geniza.princeton.edu/en/documents/31027/",
+    "coverage": {
+      "H-14": "Близкое письмо, сопоставляемое с ENA NS 48.2; возможные черновики и версии."
+    }
+  },
+  {
+    "id": "ELBAUM-TWO-INDIAN-OCEAN-LETTERS",
+    "title": "Alan Elbaum. Trade Letters from the Indian Ocean, Invisible East",
+    "kind": "музейный каталог, издание источника или исследование",
+    "url": "https://ora.ox.ac.uk/objects/uuid%3A2c513b7c-1d95-45e6-aa6b-bea301fd1698/files/rxp68kj77c#page=1",
+    "coverage": {
+      "H-14": "Датировка, участники и анализ сходства двух писем."
+    }
+  },
+  {
+    "id": "PGP-INDIAN-OCEAN-ARCHIVE",
+    "title": "Princeton Geniza Lab. Indian Ocean Documents from the Cairo Geniza",
+    "kind": "музейный каталог, издание источника или исследование",
+    "url": "https://genizalab.princeton.edu/projects/indian-ocean-documents-cairo-geniza",
+    "coverage": {
+      "H-14": "Охват корпуса о Красном море, Адене и Индии."
+    }
+  },
+  {
+    "id": "CAMBRIDGE-INDIAN-OCEAN-NAVIGATION",
+    "title": "Worlds of the Indian Ocean. The Geography of the Indian Ocean and Its Navigation",
+    "kind": "музейный каталог, издание источника или исследование",
+    "url": "https://www.cambridge.org/core/books/worlds-of-the-indian-ocean/introduction-the-geography-of-the-indian-ocean-and-its-navigation/51FBAA962D1AE6BB7EBE364165AC7536",
+    "coverage": {
+      "H-14": "Муссонные окна и различия условий между районами и сезонами."
+    }
   }
 ]

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="830" height="330" viewBox="0 0 830 330" role="img" aria-labelledby="title description">
+<title id="title">Белитунг. Две группы поднятых предметов</title>
+<desc id="description">По двум группам, приведённым в каталоге, поднято 55 тысяч чаш Чанша и около 2,5 тысячи других предметов. Размеры полос показывают число предметов, не вес и не стоимость.</desc>
+<rect width="830" height="330" rx="18" fill="#faf7ef"/><g font-family="system-ui,Arial,sans-serif">
+<text x="35" y="47" text-anchor="start" font-weight="720" font-size="29" fill="#28352e">Белитунг. Две группы поднятых предметов</text>
+<text x="35" y="76" text-anchor="start" font-weight="400" font-size="18" fill="#57594d">Число предметов, приведённое в каталоге Smithsonian</text>
+<line x1="210.0" y1="102" x2="210.0" y2="242" stroke="#ded5c0"/>
+<text x="210.0" y="268" text-anchor="middle" font-weight="400" font-size="16" fill="#28352e">0</text>
+<line x1="303.3333333333333" y1="102" x2="303.3333333333333" y2="242" stroke="#ded5c0"/>
+<text x="303.3333333333333" y="268" text-anchor="middle" font-weight="400" font-size="16" fill="#28352e">10 тыс.</text>
+<line x1="396.66666666666663" y1="102" x2="396.66666666666663" y2="242" stroke="#ded5c0"/>
+<text x="396.66666666666663" y="268" text-anchor="middle" font-weight="400" font-size="16" fill="#28352e">20 тыс.</text>
+<line x1="490.0" y1="102" x2="490.0" y2="242" stroke="#ded5c0"/>
+<text x="490.0" y="268" text-anchor="middle" font-weight="400" font-size="16" fill="#28352e">30 тыс.</text>
+<line x1="583.3333333333333" y1="102" x2="583.3333333333333" y2="242" stroke="#ded5c0"/>
+<text x="583.3333333333333" y="268" text-anchor="middle" font-weight="400" font-size="16" fill="#28352e">40 тыс.</text>
+<line x1="676.6666666666667" y1="102" x2="676.6666666666667" y2="242" stroke="#ded5c0"/>
+<text x="676.6666666666667" y="268" text-anchor="middle" font-weight="400" font-size="16" fill="#28352e">50 тыс.</text>
+<line x1="770.0" y1="102" x2="770.0" y2="242" stroke="#ded5c0"/>
+<text x="770.0" y="268" text-anchor="middle" font-weight="400" font-size="16" fill="#28352e">60 тыс.</text>
+<text x="196" y="145" text-anchor="end" font-weight="600" font-size="20" fill="#28352e">Чаши Чанша</text>
+<rect x="210" y="117" width="513.3333333333334" height="40" rx="4" fill="#387468"/>
+<text x="734.3333333333334" y="145" text-anchor="start" font-weight="700" font-size="19" fill="#28352e">55 000</text>
+<text x="196" y="209" text-anchor="end" font-weight="600" font-size="20" fill="#28352e">Другие предметы</text>
+<rect x="210" y="181" width="23.333333333333332" height="40" rx="4" fill="#a0623d"/>
+<text x="244.33333333333334" y="209" text-anchor="start" font-weight="700" font-size="19" fill="#28352e">2 500</text>
+<text x="35" y="306" text-anchor="start" font-weight="400" font-size="17" fill="#57594d">Восстановленные группы, не полный манифест и не денежная стоимость.</text>
+</g></svg>
