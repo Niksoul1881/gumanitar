@@ -7868,5 +7868,32 @@
     "coverage": {
       "F-06": "Соответствие, когеренция и прагматические теории истины."
     }
+  },
+  {
+    "id": "F07-REF-01",
+    "title": "plato.stanford.edu compatibilism",
+    "kind": "Источник",
+    "url": "https://plato.stanford.edu/entries/compatibilism/",
+    "coverage": {
+      "F-07": "Свобода воли, детерминизм и моральная ответственность."
+    }
+  },
+  {
+    "id": "F07-REF-02",
+    "title": "plato.stanford.edu determinism-causal",
+    "kind": "Источник",
+    "url": "https://plato.stanford.edu/entries/determinism-causal/",
+    "coverage": {
+      "F-07": "Свобода воли, детерминизм и моральная ответственность."
+    }
+  },
+  {
+    "id": "F07-REF-03",
+    "title": "plato.stanford.edu freewill",
+    "kind": "Источник",
+    "url": "https://plato.stanford.edu/entries/freewill/",
+    "coverage": {
+      "F-07": "Свобода воли, детерминизм и моральная ответственность."
+    }
   }
 ]
