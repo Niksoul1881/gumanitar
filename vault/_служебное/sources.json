@@ -8520,5 +8520,23 @@
     "coverage": {
       "F-29": "Структуры опыта, свобода и фактичность."
     }
+  },
+  {
+    "id": "O01-RECALL-FULL",
+    "url": "https://psychnet.wustl.edu/memory/wp-content/uploads/2018/04/Roediger-Karpicke-2006_PsychSci.pdf#page=3",
+    "title": "Roediger и Karpicke, Test-Enhanced Learning, эксперимент 1",
+    "kind": "Исследование",
+    "coverage": {
+      "O-01": "42% после перечитывания и 56% после воспроизведения через неделю, доля смысловых единиц."
+    }
+  },
+  {
+    "id": "O01-SPACING-PUBMED",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19076480/",
+    "title": "Cepeda и коллеги, Spacing Effects in Learning",
+    "kind": "Исследование",
+    "coverage": {
+      "O-01": "Интервал повторения зависит от горизонта проверки."
+    }
   }
 ]

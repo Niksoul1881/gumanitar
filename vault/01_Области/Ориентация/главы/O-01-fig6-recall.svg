@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" role="img" aria-labelledby="title desc">
+<title id="title">Воспроизведение через неделю</title><desc id="desc">Перечитывание 42 процента, воспроизведение без подсказки 56 процентов смысловых единиц.</desc>
+<rect width="640" height="300" fill="#f7f4ee"/>
+<g font-family="system-ui,sans-serif" fill="#202830">
+<text x="30" y="46" font-size="26" font-weight="700">Что вспомнили через неделю</text>
+<text x="30" y="75" font-size="16">Доля смысловых единиц, эксперимент 1</text>
+<text x="30" y="145" font-size="19">Перечитали</text><rect x="174" y="121" width="168" height="34" rx="4" fill="#9b5b16"/><text x="352" y="145" font-size="21" font-weight="700">42%</text>
+<text x="30" y="216" font-size="19">Вспомнили</text><rect x="174" y="192" width="224" height="34" rx="4" fill="#245b85"/><text x="408" y="216" font-size="21" font-weight="700">56%</text>
+<line x1="174" y1="244" x2="574" y2="244" stroke="#66717a"/>
+<text x="174" y="265" font-size="14">0%</text><text x="574" y="265" font-size="14" text-anchor="end">100%</text>
+<text x="30" y="288" font-size="14">Источник: Roediger &amp; Karpicke, 2006, эксперимент 1.</text></g></svg>

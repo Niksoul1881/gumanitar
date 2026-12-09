@@ -210,5 +210,10 @@
     "credit": "BLS, серия APU0000708111, через FRED · график подготовлен для проекта",
     "url": "https://fred.stlouisfed.org/series/APU0000708111",
     "license": "Данные — общественное достояние США, требуется указание источника. Лицензия графика отдельно не указана."
+  },
+  "O-01-fig6-recall.svg": {
+    "kind": "data-figure",
+    "credit": "Roediger и Karpicke (2006), эксперимент 1 · график проекта",
+    "url": "https://psychnet.wustl.edu/memory/wp-content/uploads/2018/04/Roediger-Karpicke-2006_PsychSci.pdf#page=3"
   }
 }
