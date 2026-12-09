@@ -7314,5 +7314,32 @@
     "coverage": {
       "A-05": "Ритуал, обряды перехода и признание статуса."
     }
+  },
+  {
+    "id": "A06-REF-01",
+    "title": "ehrafworldcultures.yale.edu 012",
+    "kind": "Источник",
+    "url": "https://ehrafworldcultures.yale.edu/cultures/ol06/documents/012",
+    "coverage": {
+      "A-06": "Миф, происхождение и использование рассказа."
+    }
+  },
+  {
+    "id": "A06-REF-02",
+    "title": "openstax.org 13-3-myth-and-religious-doctrine",
+    "kind": "Источник",
+    "url": "https://openstax.org/books/introduction-anthropology/pages/13-3-myth-and-religious-doctrine",
+    "coverage": {
+      "A-06": "Миф, происхождение и использование рассказа."
+    }
+  },
+  {
+    "id": "A06-REF-03",
+    "title": "rcin.org.pl WA004_20187_U6900_Malinowski-Myth.pdf#page=23",
+    "kind": "Источник",
+    "url": "https://rcin.org.pl/Content/31582/WA004_20187_U6900_Malinowski-Myth.pdf#page=23",
+    "coverage": {
+      "A-06": "Миф, происхождение и использование рассказа."
+    }
   }
 ]
