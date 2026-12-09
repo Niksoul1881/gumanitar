@@ -13,9 +13,7 @@
     "title": "Experimental Philosophy",
     "kind": "справочная статья",
     "url": "https://plato.stanford.edu/entries/experimental-philosophy/",
-    "coverage": {
-      "F-01": "Эмпирические методы могут проверять предположения, возникающие в философии."
-    }
+    "coverage": {}
   },
   {
     "id": "LOC-WRIGHT",
@@ -7742,6 +7740,24 @@
     "url": "https://openstax.org/books/introduction-to-anthropology/pages/13-4-rituals-of-transition-and-conformity",
     "coverage": {
       "A-16": "Полевой разбор ритуала и этические принципы."
+    }
+  },
+  {
+    "id": "F01-REF-01",
+    "title": "classics.mit.edu euthyfro.html",
+    "kind": "Источник",
+    "url": "https://classics.mit.edu/Plato/euthyfro.html",
+    "coverage": {
+      "F-01": "Философский анализ, эмпирическая проверка и нормативные посылки."
+    }
+  },
+  {
+    "id": "F01-REF-02",
+    "title": "plato.stanford.edu experimental-philosophy",
+    "kind": "Источник",
+    "url": "https://plato.stanford.edu/archives/sum2026/entries/experimental-philosophy/",
+    "coverage": {
+      "F-01": "Философский анализ, эмпирическая проверка и нормативные посылки."
     }
   }
 ]
