@@ -5165,7 +5165,8 @@
     "kind": "учебный или исследовательский источник",
     "url": "https://web.mit.edu/curhan/www/docs/Articles/15341_Readings/Influence_Compliance/Asch_1955_Opinions_and_social_pressure.pdf",
     "coverage": {
-      "S-15": "Эксперименты о конформности, подчинении и границах репликации."
+      "S-15": "Эксперименты о конформности, подчинении и границах репликации.",
+      "K-09": "Основная серия и отдельные точки при разных размерах группы."
     }
   },
   {
@@ -5254,7 +5255,8 @@
     "kind": "учебный или исследовательский источник",
     "url": "https://openstax.org/books/psychology-2e/pages/12-4-conformity-compliance-and-obedience",
     "coverage": {
-      "S-22": "Подчинение, полномочия и оправданность распоряжений."
+      "S-22": "Подчинение, полномочия и оправданность распоряжений.",
+      "K-09": "Различие конформизма, выполнения просьбы и подчинения."
     }
   },
   {
@@ -9177,6 +9179,60 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/25987508/",
     "coverage": {
       "K-13": "Оценка прогнозов по серии вопросов."
+    }
+  },
+  {
+    "id": "DEUTSCH-GERARD-SOCIAL-INFLUENCE",
+    "title": "Deutsch и Gerard, A Study of Normative and Informational Social Influences, 1955",
+    "kind": "эмпирическая статья",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/13286010/",
+    "coverage": {
+      "K-09": "Нормативное и информационное влияние."
+    }
+  },
+  {
+    "id": "STASSER-TITUS-1985",
+    "title": "Stasser и Titus, Pooling of Unshared Information in Group Decision Making, 1985",
+    "kind": "эмпирическая статья",
+    "url": "https://www.uni-muenster.de/imperia/md/content/psyifp/aeechterhoff/vorlesungkommunikation/stasser_titus_unsharedinfogroupdisc_jpsp1985.pdf",
+    "coverage": {
+      "K-09": "Общая и уникальная информация в принятии групповых решений."
+    }
+  },
+  {
+    "id": "CIALDINI-RENO-KALLGREN-1990",
+    "title": "Cialdini, Reno и Kallgren, A Focus Theory of Normative Conduct, 1990",
+    "kind": "эмпирическая статья",
+    "url": "https://public.websites.umich.edu/~prestos/Consumption/pdfs/Cialdinietal1990.pdf",
+    "coverage": {
+      "K-09": "Различие описательных и предписывающих норм."
+    }
+  },
+  {
+    "id": "BOND-SMITH-CONFORMITY",
+    "title": "Bond и Smith, Culture and Conformity, 1996",
+    "kind": "метаанализ",
+    "url": "https://openurl.ebsco.com/contentitem/pdh%3A1996-01401-008?crl=f&id=ebsco%3Apdh%3A1996-01401-008&sid=ebsco%3Aplink%3Ascholar",
+    "coverage": {
+      "K-09": "Вариативность результатов задания Аша по условиям и выборкам."
+    }
+  },
+  {
+    "id": "LORENZ-CROWD-ESTIMATES",
+    "title": "Lorenz и соавторы, How Social Influence Can Undermine the Wisdom of Crowd Effect, 2011",
+    "kind": "эмпирическая статья",
+    "url": "https://www.sg.ethz.ch/publications/2011/lorenz2011how-social-influence/PNAS-2011-Lorenz-9020-5.pdf",
+    "coverage": {
+      "K-09": "Сближение оценок, уверенность и коллективная ошибка."
+    }
+  },
+  {
+    "id": "JAYLES-SOCIAL-INFORMATION",
+    "title": "Jayles и соавторы, How Social Information Can Improve Estimation Accuracy in Human Groups, 2017",
+    "kind": "эмпирическая статья",
+    "url": "https://doi.org/10.1073/pnas.1703695114",
+    "coverage": {
+      "K-09": "Условия, при которых социальные сведения помогают групповой оценке."
     }
   }
 ]

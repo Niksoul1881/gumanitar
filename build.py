@@ -261,7 +261,7 @@ term_index = [{k: t[k] for k in ("id", "title", "en", "area")} for t in terms]
 # Index works already cited in public lessons. Do not ingest a personal reading plan.
 coverage_refs = {
     ("Фрэнк Найт", "Risk, Uncertainty, and Profit"): ["KNIGHT-RISK-UNCERTAINTY"],
-    ("OpenStax", "Psychology 2e"): ["OPENSTAX-PSY-HISTORY", "OPENSTAX-PERCEPTION", "OPENSTAX-MEM-FUNCTION", "OPENSTAX-MOTIVATION", "OPENSTAX-EMOTION", "OPENSTAX-TRAIT-THEORISTS", "OPENSTAX-LIFE-INTRO", "OPENSTAX-LIFE-WHAT", "OPENSTAX-LIFE-THEORIES", "OPENSTAX-STRESS-WHAT", "OPENSTAX-STRESS-REGULATION"],
+    ("OpenStax", "Psychology 2e"): ["OPENSTAX-PSY-HISTORY", "OPENSTAX-PERCEPTION", "OPENSTAX-MEM-FUNCTION", "OPENSTAX-MOTIVATION", "OPENSTAX-EMOTION", "OPENSTAX-TRAIT-THEORISTS", "OPENSTAX-LIFE-INTRO", "OPENSTAX-LIFE-WHAT", "OPENSTAX-LIFE-THEORIES", "OPENSTAX-STRESS-WHAT", "OPENSTAX-STRESS-REGULATION", "OPENSTAX-OBEDIENCE"],
     ("Мигель Эрнан и Джеймс Робинс", "Causal Inference: What If"): ["WHATIF", "HERNAN-ROBINS-WHATIF"],
     ("Полибий", "Всеобщая история"): ["UCHICAGO-POLYBIUS-6"],
     ("Аристотель", "Риторика"): ["ARISTOTLE-RHETORIC-I", "ARISTOTLE-RHETORIC-III"],
