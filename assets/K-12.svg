@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="386" viewBox="0 0 640 386" role="img" aria-labelledby="title description">
+<title id="title">Как менялись оценки доли устойчивых траекторий</title>
+<desc id="description">Ранние работы и повторный анализ соответственно: смерть супруга 59 и 47 процентов, развод 72 и 36 процентов, безработица 69 и 48 процентов. Это оценки модельных групп по удовлетворённости жизнью, не доля людей с каким-либо диагнозом.</desc>
+<rect width="640" height="386" rx="18" fill="#f7f4ee"/>
+<g font-family="system-ui,sans-serif" fill="#222b34">
+<text x="34" y="46" font-size="24" font-weight="700">Разные модели дают разные доли</text>
+<text x="34" y="76" font-size="16">Модельная группа со стабильной удовлетворённостью жизнью</text>
+<line x1="191.0" x2="191.0" y1="110" y2="286" stroke="#d7ccbd"/>
+<text x="191.0" y="306" text-anchor="middle" font-size="15">0%</text>
+<line x1="282.75" x2="282.75" y1="110" y2="286" stroke="#d7ccbd"/>
+<text x="282.75" y="306" text-anchor="middle" font-size="15">25%</text>
+<line x1="374.5" x2="374.5" y1="110" y2="286" stroke="#d7ccbd"/>
+<text x="374.5" y="306" text-anchor="middle" font-size="15">50%</text>
+<line x1="466.25" x2="466.25" y1="110" y2="286" stroke="#d7ccbd"/>
+<text x="466.25" y="306" text-anchor="middle" font-size="15">75%</text>
+<line x1="558.0" x2="558.0" y1="110" y2="286" stroke="#d7ccbd"/>
+<text x="558.0" y="306" text-anchor="middle" font-size="15">100%</text>
+<text x="34" y="146" font-size="16">Смерть супруга</text>
+<rect x="191" y="122" width="216.53" height="18" rx="3" fill="#7c8a93"/>
+<text x="415.53" y="136" font-size="15" font-weight="700">59%</text>
+<rect x="191" y="145" width="172.49" height="18" rx="3" fill="#386b83"/>
+<text x="371.49" y="159" font-size="15" font-weight="700">47%</text>
+<text x="34" y="205" font-size="16">Развод</text>
+<rect x="191" y="181" width="264.24" height="18" rx="3" fill="#7c8a93"/>
+<text x="463.24" y="195" font-size="15" font-weight="700">72%</text>
+<rect x="191" y="204" width="132.12" height="18" rx="3" fill="#386b83"/>
+<text x="331.12" y="218" font-size="15" font-weight="700">36%</text>
+<text x="34" y="264" font-size="16">Безработица</text>
+<rect x="191" y="240" width="253.23" height="18" rx="3" fill="#7c8a93"/>
+<text x="452.23" y="254" font-size="15" font-weight="700">69%</text>
+<rect x="191" y="263" width="176.16" height="18" rx="3" fill="#386b83"/>
+<text x="375.16" y="277" font-size="15" font-weight="700">48%</text>
+<rect x="34" y="326" width="14" height="14" fill="#7c8a93"/><text x="57" y="338" font-size="15">Ранние работы</text>
+<rect x="224" y="326" width="14" height="14" fill="#386b83"/><text x="247" y="338" font-size="15">Повторный анализ</text>
+<text x="34" y="370" font-size="15">Инфурна и Лутар, 2016 · обсуждение результатов</text>
+</g>
+</svg>
