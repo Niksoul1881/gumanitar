@@ -8237,5 +8237,23 @@
     "coverage": {
       "F-20": "Фальсифицируемость, нормальная наука и исследовательские программы."
     }
+  },
+  {
+    "id": "F21-REF-01",
+    "title": "plato.stanford.edu causation-mani",
+    "kind": "Источник",
+    "url": "https://plato.stanford.edu/entries/causation-mani/",
+    "coverage": {
+      "F-21": "Научное объяснение, вмешательство и причинность."
+    }
+  },
+  {
+    "id": "F21-REF-02",
+    "title": "plato.stanford.edu scientific-explanation-20th",
+    "kind": "Источник",
+    "url": "https://plato.stanford.edu/entries/scientific-explanation-20th/",
+    "coverage": {
+      "F-21": "Научное объяснение, вмешательство и причинность."
+    }
   }
 ]
