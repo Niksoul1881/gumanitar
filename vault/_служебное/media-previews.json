@@ -44,6 +44,21 @@
       }
     ]
   },
+  "X-16-mpk1426.png": {
+    "original": "5260c7b2f29513c05fadd6352f583afde0d5512b8805126a5986f08dc85668e2",
+    "variants": [
+      {
+        "file": "X-16-mpk1426-51fddff5b117-480.webp",
+        "width": 480,
+        "sha256": "942ff67b0fe8d5fae5645cd459a2bdcd2c284ce535c77cdb6f1b59e0cf1dd47f"
+      },
+      {
+        "file": "X-16-mpk1426-51fddff5b117-1280.webp",
+        "width": 1280,
+        "sha256": "5ea07b76d76c638fd7595f6305ae589821f116d43f7ecb93f3e2748375aae0a5"
+      }
+    ]
+  },
   "M-10-fred.png": {
     "original": "68ec78aea1af7ebec7468edf94d9138ae5d7c4b1757d98e10c5b8fedbf7c495b",
     "variants": [

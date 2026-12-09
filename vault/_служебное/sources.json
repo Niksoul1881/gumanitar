@@ -10949,5 +10949,140 @@
     "coverage": {
       "X-15": "Выборка потомков и различение личного переезда и истории семьи."
     }
+  },
+  {
+    "id": "X16-DONALDSON-SYKES-PICOT",
+    "title": "М. Дональдсон, Sykes–Picot",
+    "kind": "научная глава",
+    "url": "https://discovery.ucl.ac.uk/id/eprint/10127048/",
+    "coverage": {
+      "X-16": "Значение соглашения и пределы его объяснительной силы."
+    }
+  },
+  {
+    "id": "X16-TNA-MPK1-426",
+    "title": "The National Archives, MPK1/426 (Wikimedia Commons)",
+    "kind": "архивная карта",
+    "url": "https://commons.wikimedia.org/wiki/File:MPK1-426_Sykes_Picot_Agreement_Map_signed_8_May_1916.jpg",
+    "coverage": {
+      "X-16": "Подлинный лист 8 мая 1916 года и статус общественного достояния."
+    }
+  },
+  {
+    "id": "X16-SYKES-PICOT-AVALON",
+    "title": "Avalon Project, The Sykes–Picot Agreement",
+    "kind": "исторический документ",
+    "url": "https://avalon.law.yale.edu/20th_century/sykes.asp",
+    "coverage": {
+      "X-16": "Условия для областей A, B и зон с иными правами."
+    }
+  },
+  {
+    "id": "X16-SYKES-PICOT-UNISPAL",
+    "title": "ООН, текст соглашения от 16 мая 1916 года",
+    "kind": "исторический документ",
+    "url": "https://www.un.org/unispal/document/auto-insert-199840/",
+    "coverage": {
+      "X-16": "Датировка обмена и различные виды контроля."
+    }
+  },
+  {
+    "id": "X16-FRUS-MANDATES",
+    "title": "FRUS, статья 22 и распределение мандатов",
+    "kind": "исторический документ",
+    "url": "https://history.state.gov/historicaldocuments/frus1919Parisv13/ch10subch1",
+    "coverage": {
+      "X-16": "Статья 22, Сан-Ремо и институциональный контекст."
+    }
+  },
+  {
+    "id": "X16-PALESTINE-MANDATE",
+    "title": "ООН, мандат на Палестину",
+    "kind": "международный документ",
+    "url": "https://www.un.org/unispal/document/auto-insert-186346/",
+    "coverage": {
+      "X-16": "Условия мандата и статья 25."
+    }
+  },
+  {
+    "id": "X16-TRANSJORDAN",
+    "title": "ООН, меморандум по Трансиордании",
+    "kind": "международный документ",
+    "url": "https://www.un.org/unispal/document/auto-insert-201057/",
+    "coverage": {
+      "X-16": "Различия в применении мандата."
+    }
+  },
+  {
+    "id": "X16-FRUS-IRAQ",
+    "title": "FRUS, применение статьи 22 к Ираку",
+    "kind": "международный документ",
+    "url": "https://history.state.gov/historicaldocuments/frus1925v02/d189",
+    "coverage": {
+      "X-16": "Роль отдельных англо-иракских договорённостей."
+    }
+  },
+  {
+    "id": "X16-LAUSANNE",
+    "title": "МИД Турции, Лозаннский договор",
+    "kind": "договор",
+    "url": "https://www.mfa.gov.tr/treaty-with-turkey-and-other-instruments-signed-at-lausanne.en.mfa",
+    "coverage": {
+      "X-16": "Статья 3(2): процедура по иракской границе."
+    }
+  },
+  {
+    "id": "X16-PCIJ-MOSUL",
+    "title": "ООН, резюме консультативных заключений Постоянной палаты",
+    "kind": "материалы дела",
+    "url": "https://legal.un.org/PCIJsummaries/documents/english/PCIJ_FinalText.pdf#page=95",
+    "coverage": {
+      "X-16": "Предмет консультации и этапы разграничения."
+    }
+  },
+  {
+    "id": "X16-ANKARA-TREATY",
+    "title": "League of Nations Treaty Series, том 64, Анкарский договор",
+    "kind": "договор",
+    "url": "https://treaties.un.org/doc/Publication/UNTS/LON/Volume%2064/v64.pdf",
+    "coverage": {
+      "X-16": "Установление межгосударственного рубежа в 1926 году."
+    }
+  },
+  {
+    "id": "X16-SYRIAN-CONSTITUTION",
+    "title": "International Journal of Middle East Studies, конституция Сирийского королевства",
+    "kind": "научная статья",
+    "url": "https://www.cambridge.org/core/journals/international-journal-of-middle-east-studies/article/constitution-of-the-syrian-kingdom-19191920-and-the-french-archival-question/9014FEF5094A71700114AEF3BBC9A557",
+    "coverage": {
+      "X-16": "Представительные институты и история конституционных текстов."
+    }
+  },
+  {
+    "id": "X16-IRAQ-REVOLT",
+    "title": "International Journal of Middle East Studies, The 1920 Revolt in Iraq Reconsidered",
+    "kind": "научная статья",
+    "url": "https://www.cambridge.org/core/journals/international-journal-of-middle-east-studies/article/abs/1920-revolt-in-iraq-reconsideredthe-role-of-tribes-in-national-politics1/34ADB82C2E5CAA4CE2542729F531B322",
+    "coverage": {
+      "X-16": "Роль местных групп и их различия."
+    }
+  },
+  {
+    "id": "X16-GREATER-SYRIA",
+    "title": "Nationalities Papers, исследование мандатов в Великой Сирии",
+    "kind": "научная статья",
+    "url": "https://www.cambridge.org/core/journals/nationalities-papers/article/denying-the-right-to-have-rights-europes-imposition-of-mandates-in-greater-syria-and-the-rise-of-islamist-movements/D3CF5B0967384E641BF9BEF5F2A66C74",
+    "coverage": {
+      "X-16": "Местная политическая мобилизация и внешние ограничения."
+    }
+  },
+  {
+    "id": "X16-MATERIAL-1",
+    "title": "Cambridge University Press, A History of Iraq, глава об османском наследии",
+    "kind": "публикация источника",
+    "url": "https://assets.cambridge.org/97805215/54046/sample/9780521554046ws.pdf",
+    "coverage": {
+      "X-16": "Источник к разделу об османском управлении или мандатах."
+    }
   }
 ]

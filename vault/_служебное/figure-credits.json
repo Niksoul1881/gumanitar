@@ -305,5 +305,11 @@
     "credit": "Карта автора проекта по геометрии Natural Earth, 1:50m",
     "url": "https://www.naturalearthdata.com/about/terms-of-use/",
     "license": "Геометрия Natural Earth — общественное достояние"
+  },
+  "X-16-mpk1426.png": {
+    "kind": "illustrative",
+    "credit": "The National Archives, MPK1/426 · Королевское географическое общество, пометы Сайкса и Пико",
+    "url": "https://commons.wikimedia.org/wiki/File:MPK1-426_Sykes_Picot_Agreement_Map_signed_8_May_1916.jpg",
+    "license": "Общественное достояние"
   }
 }
