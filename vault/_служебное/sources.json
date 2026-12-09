@@ -8255,5 +8255,23 @@
     "coverage": {
       "F-21": "Научное объяснение, вмешательство и причинность."
     }
+  },
+  {
+    "id": "F22-REF-01",
+    "title": "plato.stanford.edu frege",
+    "kind": "Источник",
+    "url": "https://plato.stanford.edu/entries/frege/",
+    "coverage": {
+      "F-22": "Смысл и референт у Фреге, логическая картина и языковые игры у Витгенштейна."
+    }
+  },
+  {
+    "id": "F22-REF-02",
+    "title": "plato.stanford.edu wittgenstein",
+    "kind": "Источник",
+    "url": "https://plato.stanford.edu/entries/wittgenstein/",
+    "coverage": {
+      "F-22": "Смысл и референт у Фреге, логическая картина и языковые игры у Витгенштейна."
+    }
   }
 ]
