@@ -708,6 +708,7 @@ function figureFor(filename, alt, number){
  if(credit?.kind==='data-figure'){
   const source=el('a',credit.credit);source.href=credit.url;
   evidence.append(el('span','Источник данных для рисунка'),source);
+  if(credit.license)evidence.append(el('small',credit.license));
  }
  if(credit?.kind==='illustrative'){
   const history=el('a','История рисунка в репозитории');history.href=credit.url;
@@ -926,7 +927,7 @@ function renderReading(markdown, out=$('reading'), outline=null){
  let practice=false, question='', prose='', exerciseCount=0, figureCount=0, pendingFigure=null;
  for(const raw of lines){
   let line=raw.trim();
-  const isCaption=!!pendingFigure&&/^\*?Рис\.\s*\d+/i.test(line);
+  const isCaption=!!pendingFigure&&/^\*?(?:Рис\.|Схема)\s*\d+/i.test(line);
   if(line&&!isCaption)pendingFigure=null;
   if(isCaption)line=line.replace(/^\*|\*$/g,'');
   if(line.startsWith('|') && line.endsWith('|')){
@@ -958,6 +959,7 @@ function renderReading(markdown, out=$('reading'), outline=null){
    if(outline&&call[1].toLowerCase()==='summary'){quote.tabIndex=-1;quote.className+=' callout-summary';addOutlineStop(outline,quote,'Коротко');}
    list=null; continue;
   }
+  if(quote && /^>\s*$/.test(line))continue;
   if(line.startsWith('> ') && quote){const p=el('p','');appendReadingText(p,line.slice(2));quote.append(p);continue;}
   quote=null;
   if(line.startsWith('- ')){
