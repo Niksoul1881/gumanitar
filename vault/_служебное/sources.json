@@ -10535,5 +10535,158 @@
     "coverage": {
       "X-11": "Сценарии, не фактические перевозки, и пограничные задержки."
     }
+  },
+  {
+    "id": "EUROPE-DISC-1400-1800",
+    "title": "Detering, Marsico and Walser-Bürgler, Contesting Europe, Introduction",
+    "kind": "академическая глава",
+    "url": "https://flore.unifi.it/handle/2158/1278768",
+    "coverage": {
+      "X-12": "Различие раннемодерных трактовок Европы и ролей источников."
+    }
+  },
+  {
+    "id": "MET-ROMAN-PROVINCES",
+    "title": "The Metropolitan Museum of Art, Art of the Roman Provinces",
+    "kind": "музейное исследование",
+    "url": "https://www.metmuseum.org/fr/essays/art-of-the-roman-provinces-1-500-a-d",
+    "coverage": {
+      "X-12": "Северная Африка и другие провинции как часть римского мира."
+    }
+  },
+  {
+    "id": "SEP-KANT-SPR2025",
+    "title": "Stanford Encyclopedia of Philosophy, Kant’s Social and Political Philosophy",
+    "kind": "академический обзор",
+    "url": "https://plato.stanford.edu/archives/spr2025/entries/kant-social-political/",
+    "coverage": {
+      "X-12": "Международный союз и философский аргумент о мире."
+    }
+  },
+  {
+    "id": "EU-SCHUMAN-MAY-1950",
+    "title": "Европейский союз, Декларация Шумана 9 мая 1950 года",
+    "kind": "первичный текст",
+    "url": "https://european-union.europa.eu/principles-countries-history/history-eu/1945-59/schuman-declaration-may-1950_en",
+    "coverage": {
+      "X-12": "Предложение об общей Высшей власти для отраслей."
+    }
+  },
+  {
+    "id": "EU-PARL-FIRST-TREATIES",
+    "title": "Европейский парламент, The First Treaties",
+    "kind": "хронология",
+    "url": "https://www.europarl.europa.eu/factsheets/en/sheet/1/the-history-of-the-european-union",
+    "coverage": {
+      "X-12": "Парижский и Римские договоры, подпись и вступление в силу."
+    }
+  },
+  {
+    "id": "EU-PARL-MAASTRICHT",
+    "title": "Европейский парламент, Maastricht Treaty",
+    "kind": "официальная справка",
+    "url": "https://www.europarl.europa.eu/about-parliament/en/in-the-past/the-parliament-and-the-treaties/maastricht-treaty",
+    "coverage": {
+      "X-12": "Дата и роль Маастрихтского договора."
+    }
+  },
+  {
+    "id": "EU-ABC-OF-LAW",
+    "title": "Публикации ЕС, The ABC of EU Law",
+    "kind": "официальный обзор",
+    "url": "https://op.europa.eu/webpub/com/abc-of-eu-law/en/",
+    "coverage": {
+      "X-12": "Свободы рынка и правовые институты."
+    }
+  },
+  {
+    "id": "EU-TEU-ARTICLE-5",
+    "title": "EUR-Lex, Договор о Европейском союзе, статья 5",
+    "kind": "первичный договор",
+    "url": "https://eur-lex.europa.eu/eli/treaty/teu_2016/art_5/oj/eng",
+    "coverage": {
+      "X-12": "Предоставление компетенций, субсидиарность и пропорциональность."
+    }
+  },
+  {
+    "id": "EU-TEU-CONSOLIDATED-2016",
+    "title": "EUR-Lex, Договор о Европейском союзе, сводный текст",
+    "kind": "первичный договор",
+    "url": "https://eur-lex.europa.eu/eli/treaty/teu_2016/oj/eng",
+    "coverage": {
+      "X-12": "Статьи 49–50 и полномочия институтов."
+    }
+  },
+  {
+    "id": "CONSILIUM-EU-COUNCILS-TREATIES",
+    "title": "Consilium, How EU Treaties Shaped the Councils",
+    "kind": "официальная справка",
+    "url": "https://www.consilium.europa.eu/en/policies/how-eu-treaties-shaped-the-council-of-the-eu-and-the-european-council/",
+    "coverage": {
+      "X-12": "Различие ролей Европейского совета и Совета ЕС."
+    }
+  },
+  {
+    "id": "COE-KEY-FACTS",
+    "title": "Совет Европы, основные факты",
+    "kind": "официальная справка",
+    "url": "https://www.coe.int/en/web/portal/the-council-of-europe-key-facts",
+    "coverage": {
+      "X-12": "1949 год и самостоятельная договорная система."
+    }
+  },
+  {
+    "id": "COE-ECHR-ACCESSION-QA",
+    "title": "Совет Европы, вопросы и ответы о Конвенции",
+    "kind": "официальная справка",
+    "url": "https://www.coe.int/en/web/portal/eu-accession-echr-questions-and-answers",
+    "coverage": {
+      "X-12": "Различие системы Конвенции и институтов ЕС."
+    }
+  },
+  {
+    "id": "EU-ENLARGEMENT-SUMMARY",
+    "title": "EUR-Lex, EU enlargement policy",
+    "kind": "официальная хронология",
+    "url": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=legissum%3Aenlargement",
+    "coverage": {
+      "X-12": "Волны расширения и правовое основание статьи 49."
+    }
+  },
+  {
+    "id": "CONSILIUM-UK-EXIT-TIMELINE",
+    "title": "Consilium, хронология выхода Великобритании",
+    "kind": "официальная хронология",
+    "url": "https://www.consilium.europa.eu/en/policies/the-eu-uk-withdrawal-agreement/timeline-eu-uk-withdrawal-agreement/",
+    "coverage": {
+      "X-12": "Уведомление, выход и окончание переходного периода."
+    }
+  },
+  {
+    "id": "MORAVCSIK-LIBERAL-INTERGOVERNMENTALISM",
+    "title": "Andrew Moravcsik, A Liberal Intergovernmentalist Approach to the EC",
+    "kind": "академическая статья",
+    "url": "https://www.princeton.edu/~amoravcs/library/preferences1.pdf",
+    "coverage": {
+      "X-12": "Роль предпочтений правительств и межгосударственных переговоров."
+    }
+  },
+  {
+    "id": "LIBERAL-NATIONALISM-EU-INTEGRATION-2024",
+    "title": "Journal of European Integration, Regionalism and Liberal Nationalism in the European Union",
+    "kind": "академическая статья",
+    "url": "https://doi.org/10.1080/13501763.2024.2321987",
+    "coverage": {
+      "X-12": "Роль политических представлений в контексте теорий интеграции."
+    }
+  },
+  {
+    "id": "MET-CAROLINGIAN-ART",
+    "title": "The Metropolitan Museum of Art, Carolingian Art",
+    "kind": "музейное исследование",
+    "url": "https://www.metmuseum.org/essays/carolingian-art",
+    "coverage": {
+      "X-12": "Коронация 800 года и использование позднеантичных образцов."
+    }
   }
 ]

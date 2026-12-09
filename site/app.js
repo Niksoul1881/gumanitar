@@ -1345,6 +1345,26 @@ function svgNode(tag,attrs,value){
  if(value)e.textContent=value;
  return e;
 }
+const parsedChartRows=new WeakMap();
+function chartRows(chart){
+ if(chart.rows)return chart.rows; // reader cached with older catalogue
+ const cached=parsedChartRows.get(chart);if(cached)return cached;
+ const values=chart.raw.trim().split(/\r?\n/).slice(1).map(line=>
+  Array.from(line.matchAll(/(?:^|,)("(?:[^"]|"")*"|[^,]*)/g),([,cell])=>
+   cell.startsWith('"')?cell.slice(1,-1).replaceAll('""','"'):cell));
+ let rows;
+ if(chart.series){
+  const grid=new Map();
+  for(const [country,year,value] of values){
+   const y=Number(year);
+   if(!grid.has(y))grid.set(y,new Map());
+   grid.get(y).set(country,Number(value));
+  }
+  rows=[...grid].sort(([a],[b])=>a-b).map(([y,points])=>[y,...chart.series.map(country=>points.get(country))]);
+ }else rows=values.map(row=>row.map(Number));
+ parsedChartRows.set(chart,rows);
+ return rows;
+}
 function chartExplorer(id,title,chart){
  const group=el('details','');group.className='chart-explorer';
  group.append(el('summary','Исследовать данные графика'));
@@ -1356,7 +1376,7 @@ function chartExplorer(id,title,chart){
  return group;
 }
 function mountChart(group,id,title,chart){
- const {rows, labels}=chart, first=rows[0][0], last=rows.at(-1)[0], all=rows.flatMap(row=>row.slice(1));
+ const {labels}=chart, rows=chartRows(chart), first=rows[0][0], last=rows.at(-1)[0], all=rows.flatMap(row=>row.slice(1));
  const [min,max]=chart.bounds||[Math.min(0,...all),Math.max(0,...all)], span=max-min||1;
  const x=year=>70+(year-first)/(last-first)*510, y=v=>207-(v-min)/span*166;
  const fmt=new Intl.NumberFormat('ru-RU',{maximumFractionDigits:3});
@@ -1642,7 +1662,7 @@ function mountAtlasData(){
  atlasIndicator.value='';
  atlasIndicator.onchange=()=>{
   const chart=d.charts[atlasIndicator.value];
-  if(chart){atlasObservationYear.max=String(chart.rows.length-1);atlasObservationYear.value=atlasObservationYear.max;}
+  if(chart){atlasObservationYear.max=String(chartRows(chart).length-1);atlasObservationYear.value=atlasObservationYear.max;}
   paintAtlasData();
  };
  atlasObservationYear.addEventListener('input',paintAtlasData);
@@ -1654,7 +1674,7 @@ function paintAtlasData(){
  map.replaceChildren();list.replaceChildren();links.replaceChildren();
  $('atlas-observation-control').hidden=!spec;
  if(!spec){$('atlas-observation').textContent='Выбери показатель, чтобы показать наблюдения.';return;}
- const chart=d.charts[spec.id], row=chart.rows[Number(atlasObservationYear.value)];
+ const chart=d.charts[spec.id], row=chartRows(chart)[Number(atlasObservationYear.value)];
  if(!row)return;
  const year=String(row[0]), fmt=new Intl.NumberFormat('ru-RU',{maximumFractionDigits:2});
  $('atlas-observation').textContent=year+' · '+chart.unit;
@@ -2406,7 +2426,7 @@ function updateToday(){
 }
 document.addEventListener?.('visibilitychange',()=>{if(!document.hidden)updateToday();});
 const reviewSelect=$('review-chapter');
-const cardChapters=new Set(d.reviewChapters);
+const cardChapters=new Set(Object.keys(d.reviewCounts));
 $('review-export').onclick=e=>{
  const cards=window.ENCYCLOPEDIA_DATA.review;
  if(!cards)return;

@@ -33,6 +33,18 @@ assert(env.window.CATALOGUE.records.every(record=>!Object.hasOwn(record,'visual'
 assert.equal(env.window.CATALOGUE.sourceIds,undefined);
 for(const name of [...Object.values(env.window.CATALOGUE.chapters),...Object.values(env.window.CATALOGUE.payloads)])vm.runInContext(fs.readFileSync('site/'+name,'utf8'),env);
 vm.runInContext(fs.readFileSync('site/app.js','utf8'),env);
+for(const chart of Object.values(env.window.CATALOGUE.charts)){
+ assert.equal(chart.rows,undefined,'Catalogue must not carry a second copy of chart observations');
+ const rows=JSON.parse(vm.runInContext('JSON.stringify(chartRows('+JSON.stringify(chart)+'))',env));
+ const csv=chart.raw.trim().split(/\r?\n/).slice(1).map(row=>row.split(','));
+ if(chart.series){
+  const years=Array.from(new Set(csv.map(row=>Number(row[1])))).sort((a,b)=>a-b);
+  assert.deepEqual(rows,years.map(year=>[year,...chart.series.map(country=>Number(csv.find(row=>row[0]===country&&Number(row[1])===year)[2]))]),chart.file);
+ }else assert.deepEqual(rows,csv.map(row=>row.map(Number)),chart.file);
+}
+assert.equal(vm.runInContext("chartRows({rows:[[2000,1],[2001,2]]})[1][1]",env),2);
+const quotedChart={series:['A, B'],raw:'country,year,value\n"A, B",2000,1\n"A, B",2001,2\n'};
+assert.equal(vm.runInContext('chartRows('+JSON.stringify(quotedChart)+')[1][1]',env),2);
 const links=e=>typeof e==='string'?[]:[...(e.href?[e.href]:[]),...e.children.flatMap(links)];
 const plannedId=env.window.CATALOGUE.records.find(r=>!env.window.CATALOGUE.chapters[r.id])?.id;
 assert.equal(get('weeks').children.length,0);
@@ -544,8 +556,8 @@ assert.equal(get('atlas-data-points').children.length,2);
 assert.equal(get('atlas-observation-values').children.length,2);
 assert(links(get('atlas-observation-source')).includes('#source-WB-URBAN-BRA-IND'));
 get('atlas-observation-year').value='0';vm.runInContext('paintAtlasData()',env);
-assert(get('atlas-observation').textContent.startsWith(String(env.window.CATALOGUE.charts['D-09'].rows[0][0])));
-assert.equal(get('atlas-observation-year').getAttribute('aria-valuetext'),String(env.window.CATALOGUE.charts['D-09'].rows[0][0]));
+assert(get('atlas-observation').textContent.startsWith(String(env.window.CATALOGUE.charts['D-09'].raw.trim().split(/\r?\n/)[1].split(',')[0])));
+assert.equal(get('atlas-observation-year').getAttribute('aria-valuetext'),String(env.window.CATALOGUE.charts['D-09'].raw.trim().split(/\r?\n/)[1].split(',')[0]));
 console.log('Atlas data overlays: original country observations, selected year and registered source');
 
 const quizzes=env.window.LESSON_QUIZZES['E-01'];
