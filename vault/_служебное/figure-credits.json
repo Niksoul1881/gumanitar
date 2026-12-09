@@ -341,5 +341,10 @@
     "credit": "Физическая геометрия Natural Earth · карта и подписи проекта",
     "url": "https://www.naturalearthdata.com/about/terms-of-use/",
     "license": "Геоданные в общественном достоянии"
+  },
+  "H-02.svg": {
+    "kind": "data-figure",
+    "credit": "Метрополитен-музей · даты Сун и Юань для авторской шкалы",
+    "url": "https://www.metmuseum.org/fr/toah/ht/07/eac.html"
   }
 }

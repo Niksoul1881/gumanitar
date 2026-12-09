@@ -254,6 +254,33 @@
     }
   },
   {
+    "id": "CAMBRIDGE-MIDDLE-IMPERIAL-CHINA",
+    "title": "Middle Imperial China, 900–1350",
+    "kind": "научный сборник",
+    "url": "https://www.cambridge.org/core/books/middle-imperial-china-9001350/EE7B23448976FEC93075E91E945C2E8A/listing",
+    "coverage": {
+      "H-02": "Начальная отметка Юань в сводной хронологии — 1279 год."
+    }
+  },
+  {
+    "id": "PAST-PRESENT-GLOBAL-MIDDLE-AGES",
+    "title": "Towards a Global Middle Ages",
+    "kind": "научный журнал",
+    "url": "https://ora.ox.ac.uk/objects/uuid%3Ab4ed05aa-e861-4ad1-9566-bb2cb5d66f4e",
+    "coverage": {
+      "H-02": "Достоинства общей сравнительной рамки при внимании к связям регионов."
+    }
+  },
+  {
+    "id": "ANNALES-MEDIEVAL-GLOBAL-TURN",
+    "title": "Medieval Studies after the Global Turn",
+    "kind": "научный журнал",
+    "url": "https://www.cambridge.org/core/journals/annales-histoire-sciences-sociales-english-edition/article/medieval-studies-after-the-global-turn/6172182D961BBEA9ADD0FF921B94E760",
+    "coverage": {
+      "H-02": "Дискуссия о методе и рисках расширения понятия Средневековья."
+    }
+  },
+  {
     "id": "UK-NATIONAL-ARCHIVES-FIRE",
     "title": "Great Fire of London: Examine the Evidence",
     "kind": "архивная подборка",
