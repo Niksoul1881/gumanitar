@@ -414,5 +414,22 @@
     "credit": "The Metropolitan Museum of Art · 99.35.6, оборот ауреуса",
     "url": "https://www.metmuseum.org/art/collection/search/246866",
     "license": "Общественное достояние"
+  },
+  "H-08.svg": {
+    "kind": "data-figure",
+    "credit": "Natural Earth · геометрия современных берегов для авторской карты",
+    "url": "https://www.naturalearthdata.com/downloads/50m-physical-vectors/50m-land/",
+    "license": "Геоданные в общественном достоянии"
+  },
+  "H-08-fig2-dynasties.svg": {
+    "kind": "data-figure",
+    "credit": "Smithsonian и Metropolitan Museum · исторические интервалы для авторской шкалы",
+    "url": "https://asia.si.edu/education/educator-resources/teaching-china-with-the-smithsonian/interactives/timelines/timeline-of-chinese-history-art-and-culture/"
+  },
+  "H-08-weight.png": {
+    "kind": "illustrative",
+    "credit": "NIST Museum · фотография современной реплики бронзовой гири на восемь цзиней",
+    "url": "https://www.nist.gov/nist-museum/beautiful-measures-exhibit/replica-bronze-weight-8-jin",
+    "license": "Разрешено распространять с указанием источника по условиям NIST"
   }
 }

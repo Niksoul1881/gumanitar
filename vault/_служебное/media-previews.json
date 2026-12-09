@@ -213,5 +213,20 @@
         "sha256": "4707f3b33eafed18f3d4ae0b6a60cd38b91098f9723f4c5778ffe85366ef092d"
       }
     ]
+  },
+  "H-08-weight.png": {
+    "original": "6180ec1d56b5804fd602b0c639037b1b446c7efbaaec0f8bc085f405ea38d925",
+    "variants": [
+      {
+        "file": "H-08-weight-76a98981f154-480.webp",
+        "width": 480,
+        "sha256": "f4598709571c1e6d8d533f4e29504d40e6f50765048b9574f4c5eaec7078e05b"
+      },
+      {
+        "file": "H-08-weight-76a98981f154-1200.webp",
+        "width": 1200,
+        "sha256": "7bb9857898361efdcfd3ea285dd62b9a3f17f2a5d81cb5384e7c4a445615d8b1"
+      }
+    ]
   }
 }

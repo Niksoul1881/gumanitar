@@ -9682,7 +9682,8 @@
       "X-24": "Общественное достояние для физической геометрии карты.",
       "X-25": "Общественное достояние для физической геометрии карты.",
       "X-26": "Общественное достояние для физической геометрии карты.",
-      "H-06": "Условия повторного использования берегового контура."
+      "H-06": "Условия повторного использования берегового контура.",
+      "H-08": "Право использования основы авторской карты."
     }
   },
   {
@@ -12188,7 +12189,8 @@
     "kind": "описание стандарта",
     "url": "https://standard.open-contracting.org/latest/en/primer/how/",
     "coverage": {
-      "H-05": "Планирование, закупка, контракт, исполнение и связывающий идентификатор."
+      "H-05": "Планирование, закупка, контракт, исполнение и связывающий идентификатор.",
+      "H-08": "Общая форма записи и раздельные стадии исполнения."
     }
   },
   {
@@ -12351,6 +12353,96 @@
     "url": "https://www.parliament.uk/about/how/laws/secondary-legislation/index/",
     "coverage": {
       "H-07": "Распределение полномочий при делегированном законодательстве."
+    }
+  },
+  {
+    "id": "LI-QIN-METAL-WEIGHTS",
+    "title": "Kin Sum Li. To rule by manufacture",
+    "kind": "научная статья",
+    "url": "https://scholars.hkbu.edu.hk/en/publications/to-rule-by-manufacture-measurement-regulation-and-metal-weight-pr/",
+    "coverage": {
+      "H-08": "Производство гирь и гипотеза о нескольких местных мастерских при общей норме."
+    }
+  },
+  {
+    "id": "STAACK-QIN-DOCUMENT-STANDARDS",
+    "title": "Thies Staack. The pragmatics of standardization",
+    "kind": "научная статья",
+    "url": "https://www.cambridge.org/core/journals/bulletin-of-the-school-of-oriental-and-african-studies/article/pragmatics-of-standardization-document-standards-and-their-implementation-in-qin-administration-late-third-century-bce/16C2D2DFC1CEF3FE3311B8EAF1DCB08E",
+    "coverage": {
+      "H-08": "Разная степень стандартизации размеров и разметки документов о выдаче зерна в Лие."
+    }
+  },
+  {
+    "id": "SINICA-HAN-GRANARY-2-BCE",
+    "title": "Academia Sinica. Granary Register of 2 B.C.",
+    "kind": "музейный каталог первичного предмета",
+    "url": "https://museum.sinica.edu.tw/en/exhibition/93/item/1004/",
+    "coverage": {
+      "H-08": "Содержание реестра и способы восстановить порядок фрагментов."
+    }
+  },
+  {
+    "id": "SINICA-HAN-SLIPS-LIFE-CYCLE",
+    "title": "Academia Sinica. The Life Cycle of Han Dynasty Wooden Slips",
+    "kind": "музейная выставка",
+    "url": "https://museum.sinica.edu.tw/en/exhibitions/93/",
+    "coverage": {
+      "H-08": "Сопоставление фрагментов и использование цифрового поиска."
+    }
+  },
+  {
+    "id": "THAPAR-RUMMINDEI-PILLAR",
+    "title": "Romila Thapar. Translation of the Rummindei Pillar Inscription",
+    "kind": "перевод первичного источника",
+    "url": "https://projects.mcah.columbia.edu/indianart/pdf/asoka_thapar.pdf#page=8",
+    "coverage": {
+      "H-08": "Царское объявление о месте рождения Будды и о взносе Лумбини."
+    }
+  },
+  {
+    "id": "COLUMBIA-ANALECTS-2-3",
+    "title": "Columbia University. Selections from the Confucian Analects, 2.3",
+    "kind": "перевод первичного источника",
+    "url": "https://afe.easia.columbia.edu/ps/china/confucius_analects.pdf#page=1",
+    "coverage": {
+      "H-08": "Контраст между предписанием, наказанием, нравственным примером и ритуалом."
+    }
+  },
+  {
+    "id": "NIST-QIN-REPLICA-MUSEUM",
+    "title": "NIST Museum. Replica Bronze Weight for 8 Jin",
+    "kind": "музейная карточка и фотография",
+    "url": "https://www.nist.gov/nist-museum/beautiful-measures-exhibit/replica-bronze-weight-8-jin",
+    "coverage": {
+      "H-08": "Современная реплика с надписью, а не археологический оригинал."
+    }
+  },
+  {
+    "id": "NIST-IMAGE-USE",
+    "title": "NIST. Copyrights & Disclaimers",
+    "kind": "условия использования материалов",
+    "url": "https://www.nist.gov/copyrights-disclaimers",
+    "coverage": {
+      "H-08": "Разрешённое распространение материалов NIST без указания обратного с атрибуцией."
+    }
+  },
+  {
+    "id": "NIST-METROLOGICAL-TRACEABILITY",
+    "title": "NIST. Metrological Traceability",
+    "kind": "методическое описание",
+    "url": "https://www.nist.gov/metrology/metrological-traceability",
+    "coverage": {
+      "H-08": "Прослеживаемость результата по документированной цепочке калибровок."
+    }
+  },
+  {
+    "id": "EU-COMMISSION-LANGUAGE-USE",
+    "title": "European Commission. The Commission’s use of languages",
+    "kind": "официальное описание",
+    "url": "https://commission.europa.eu/about/service-standards-and-principles/commissions-use-languages_en",
+    "coverage": {
+      "H-08": "Разная доступность и назначение официальных языковых версий."
     }
   }
 ]
