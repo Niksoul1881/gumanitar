@@ -7542,5 +7542,68 @@
     "coverage": {
       "A-15": "Секуляризация, демография и новые религиозные движения."
     }
+  },
+  {
+    "id": "A10-REF-01",
+    "title": "agonzalez.web.wesleyan.edu Clifford_PredicamentCulture.pdf#page=37",
+    "kind": "Источник",
+    "url": "https://agonzalez.web.wesleyan.edu/span264/texts/Clifford_PredicamentCulture.pdf#page=37",
+    "coverage": {
+      "A-10": "Ориентализм, колониальное знание и критика Саида."
+    }
+  },
+  {
+    "id": "A10-REF-02",
+    "title": "heritage.bnf.fr description-legypte-0",
+    "kind": "Источник",
+    "url": "https://heritage.bnf.fr/bibliothequesorient/description-legypte-0",
+    "coverage": {
+      "A-10": "Ориентализм, колониальное знание и критика Саида."
+    }
+  },
+  {
+    "id": "A10-REF-03",
+    "title": "sites.evergreen.edu Said_full.pdf",
+    "kind": "Источник",
+    "url": "https://sites.evergreen.edu/politicalshakespeares/wp-content/uploads/sites/33/2014/12/Said_full.pdf",
+    "coverage": {
+      "A-10": "Ориентализм, колониальное знание и критика Саида."
+    }
+  },
+  {
+    "id": "A10-REF-04",
+    "title": "theagora.study w_orientalism_reverse",
+    "kind": "Источник",
+    "url": "https://theagora.study/w/w_orientalism_reverse/",
+    "coverage": {
+      "A-10": "Ориентализм, колониальное знание и критика Саида."
+    }
+  },
+  {
+    "id": "A10-REF-05",
+    "title": "www.loc.gov ?st=gallery",
+    "kind": "Источник",
+    "url": "https://www.loc.gov/resource/gdcwdl.wdl_02410/?st=gallery",
+    "coverage": {
+      "A-10": "Ориентализм, колониальное знание и критика Саида."
+    }
+  },
+  {
+    "id": "A10-REF-06",
+    "title": "www.nybooks.com the-question-of-orientalism",
+    "kind": "Источник",
+    "url": "https://www.nybooks.com/articles/1982/06/24/the-question-of-orientalism/",
+    "coverage": {
+      "A-10": "Ориентализм, колониальное знание и критика Саида."
+    }
+  },
+  {
+    "id": "A10-REF-07",
+    "title": "www.nybooks.com orientalism-an-exchange",
+    "kind": "Источник",
+    "url": "https://www.nybooks.com/articles/1982/08/12/orientalism-an-exchange/",
+    "coverage": {
+      "A-10": "Ориентализм, колониальное знание и критика Саида."
+    }
   }
 ]
