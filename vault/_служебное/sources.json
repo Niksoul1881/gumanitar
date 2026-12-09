@@ -7931,5 +7931,32 @@
     "coverage": {
       "F-08": "Феноменальный опыт, отчёт и объяснение сознания."
     }
+  },
+  {
+    "id": "F09-REF-01",
+    "title": "plato.stanford.edu identity-personal",
+    "kind": "Источник",
+    "url": "https://plato.stanford.edu/entries/identity-personal/",
+    "coverage": {
+      "F-09": "Память, психологическая непрерывность и личное тождество."
+    }
+  },
+  {
+    "id": "F09-REF-02",
+    "title": "plato.stanford.edu index.html",
+    "kind": "Источник",
+    "url": "https://plato.stanford.edu/entries/locke-personal-identity/index.html",
+    "coverage": {
+      "F-09": "Память, психологическая непрерывность и личное тождество."
+    }
+  },
+  {
+    "id": "F09-REF-03",
+    "title": "www.yorku.ca locke_pi.htm",
+    "kind": "Источник",
+    "url": "https://www.yorku.ca/blogan/locke_pi.htm",
+    "coverage": {
+      "F-09": "Память, психологическая непрерывность и личное тождество."
+    }
   }
 ]
