@@ -5272,7 +5272,8 @@
     "kind": "учебный или исследовательский источник",
     "url": "https://openstax.org/books/introduction-anthropology/pages/3-2-the-winkiness-of-culture",
     "coverage": {
-      "A-01": "Культура, смысл взаимодействия и наблюдение."
+      "A-01": "Культура, смысл взаимодействия и наблюдение.",
+      "A-05": "Ритуал, обряды перехода и признание статуса."
     }
   },
   {
@@ -7294,6 +7295,24 @@
     "url": "https://www.metmuseum.org/essays/uruk-the-first-city",
     "coverage": {
       "A-11": "Оседлость, хранение и ранние государства."
+    }
+  },
+  {
+    "id": "A05-REF-01",
+    "title": "openstax.org 13-4-rituals-of-transition-and-conformity",
+    "kind": "Источник",
+    "url": "https://openstax.org/books/introduction-anthropology/pages/13-4-rituals-of-transition-and-conformity",
+    "coverage": {
+      "A-05": "Ритуал, обряды перехода и признание статуса."
+    }
+  },
+  {
+    "id": "A05-REF-03",
+    "title": "press.uchicago.edu bo38180827.html",
+    "kind": "Источник",
+    "url": "https://press.uchicago.edu/ucp/books/book/chicago/R/bo38180827.html",
+    "coverage": {
+      "A-05": "Ритуал, обряды перехода и признание статуса."
     }
   }
 ]
