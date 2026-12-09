@@ -9372,5 +9372,59 @@
     "coverage": {
       "K-14": "Статистика первых гипотез в обычных и зарегистрированных отчётах."
     }
+  },
+  {
+    "id": "ISR-AMERICAN-VOTER",
+    "title": "University of Michigan ISR, The American Voter, 1960",
+    "kind": "институциональная справка",
+    "url": "https://isr.umich.edu/timeline_year/1960/",
+    "coverage": {
+      "K-15": "Описание книги для истории вопроса о партийной идентификации."
+    }
+  },
+  {
+    "id": "HEALY-MALHOTRA-2013",
+    "title": "Healy и Malhotra, Retrospective Voting Reconsidered, 2013",
+    "kind": "академический обзор",
+    "url": "https://www.annualreviews.org/content/journals/10.1146/annurev-polisci-032211-212920",
+    "coverage": {
+      "K-15": "Подотчётность, результаты работы и ретроспективное голосование."
+    }
+  },
+  {
+    "id": "TODOROV-FACES-2005",
+    "title": "Todorov и соавторы, Inferences of Competence from Faces Predict Election Outcomes, 2005",
+    "kind": "эмпирическое исследование",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/15947187/",
+    "coverage": {
+      "K-15": "Связь первого впечатления с исходами гонок в выбранном контексте."
+    }
+  },
+  {
+    "id": "TABER-LODGE-2006",
+    "title": "Taber и Lodge, Motivated Skepticism in the Evaluation of Political Beliefs, 2006",
+    "kind": "эмпирическое исследование",
+    "url": "https://onlinelibrary.wiley.com/doi/pdf/10.1111/j.1540-5907.2006.00214.x",
+    "coverage": {
+      "K-15": "Эксперименты по оценке согласующихся и несогласующихся аргументов."
+    }
+  },
+  {
+    "id": "GRAHAM-EXPRESSIVE-RESPONDING-2026",
+    "title": "Graham, Partisan Expressive Responding, 2026",
+    "kind": "повторный метаанализ",
+    "url": "https://www.cambridge.org/core/journals/american-political-science-review/article/partisan-expressive-responding-lessons-from-two-decades-of-research/73790D60FCFCBF25BE422548844FBF2A",
+    "coverage": {
+      "K-15": "Различие между ответом, убеждением и результатом экспериментального вмешательства."
+    }
+  },
+  {
+    "id": "IYENGAR-AFFECTIVE-POLARIZATION-2019",
+    "title": "Iyengar и соавторы, The Origins and Consequences of Affective Polarization in the United States, 2019",
+    "kind": "академический обзор",
+    "url": "https://doi.org/10.1146/annurev-polisci-051117-073034",
+    "coverage": {
+      "K-15": "Понятие аффективной поляризации и границы контекста."
+    }
   }
 ]
