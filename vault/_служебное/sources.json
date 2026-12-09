@@ -8183,5 +8183,32 @@
     "coverage": {
       "F-18": "Либертарианство, коммунитаризм и республиканское недоминирование."
     }
+  },
+  {
+    "id": "F19-REF-01",
+    "title": "plato.stanford.edu marx",
+    "kind": "Источник",
+    "url": "https://plato.stanford.edu/entries/marx/",
+    "coverage": {
+      "F-19": "Исторический материализм, производство и политическое действие."
+    }
+  },
+  {
+    "id": "F19-REF-02",
+    "title": "www.marxists.org ch01.htm",
+    "kind": "Источник",
+    "url": "https://www.marxists.org/archive/marx/works/1852/18th-brumaire/ch01.htm",
+    "coverage": {
+      "F-19": "Исторический материализм, производство и политическое действие."
+    }
+  },
+  {
+    "id": "F19-REF-03",
+    "title": "www.marxists.org preface.htm",
+    "kind": "Источник",
+    "url": "https://www.marxists.org/archive/marx/works/1859/critique-pol-economy/preface.htm",
+    "coverage": {
+      "F-19": "Исторический материализм, производство и политическое действие."
+    }
   }
 ]
