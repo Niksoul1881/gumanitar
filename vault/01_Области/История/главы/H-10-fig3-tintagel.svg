@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="790" height="403" viewBox="0 0 790 403" role="img" aria-labelledby="title description">
+<title id="title">Тинтагель. Фрагменты амфор в четырёх контекстах</title>
+<desc id="description">Длины четырёх столбцов равны 21, 2, 23 и 2. Сегменты различают три типа позднеримских амфор и фрагменты без уточнения. Контексты не являются временным рядом.</desc>
+<rect width="790" height="403" rx="18" fill="#faf7ef"/>
+<g font-family="system-ui,Arial,sans-serif" fill="#222520">
+<text x="32" y="44" text-anchor="start" font-size="29" font-weight="700" fill="#222520">Тинтагель. Фрагменты амфор</text>
+<text x="32" y="72" text-anchor="start" font-size="18" font-weight="400" fill="#50554c">Раскоп Tristan, терраса. Четыре выбранных контекста</text>
+<line x1="116" y1="97" x2="116" y2="285" stroke="#ded5c0"/>
+<text x="116" y="307" text-anchor="middle" font-size="17" font-weight="400" fill="#222520">0</text>
+<line x1="226" y1="97" x2="226" y2="285" stroke="#ded5c0"/>
+<text x="226" y="307" text-anchor="middle" font-size="17" font-weight="400" fill="#222520">5</text>
+<line x1="336" y1="97" x2="336" y2="285" stroke="#ded5c0"/>
+<text x="336" y="307" text-anchor="middle" font-size="17" font-weight="400" fill="#222520">10</text>
+<line x1="446" y1="97" x2="446" y2="285" stroke="#ded5c0"/>
+<text x="446" y="307" text-anchor="middle" font-size="17" font-weight="400" fill="#222520">15</text>
+<line x1="556" y1="97" x2="556" y2="285" stroke="#ded5c0"/>
+<text x="556" y="307" text-anchor="middle" font-size="17" font-weight="400" fill="#222520">20</text>
+<line x1="666" y1="97" x2="666" y2="285" stroke="#ded5c0"/>
+<text x="666" y="307" text-anchor="middle" font-size="17" font-weight="400" fill="#222520">25</text>
+<text x="91" y="125" text-anchor="end" font-size="20" font-weight="700" fill="#222520">101</text>
+<rect x="116" y="104" width="110" height="31" fill="#2c746d" stroke="#faf7ef" stroke-width="1"/>
+<rect x="226" y="104" width="110" height="31" fill="#5b70a0" stroke="#faf7ef" stroke-width="1"/>
+<rect x="336" y="104" width="242" height="31" fill="#c5a15b" stroke="#faf7ef" stroke-width="1"/>
+<text x="589" y="125" text-anchor="start" font-size="19" font-weight="700" fill="#222520">21</text>
+<text x="91" y="171" text-anchor="end" font-size="20" font-weight="700" fill="#222520">102</text>
+<rect x="116" y="150" width="22" height="31" fill="#2c746d" stroke="#faf7ef" stroke-width="1"/>
+<rect x="138" y="150" width="22" height="31" fill="#c5a15b" stroke="#faf7ef" stroke-width="1"/>
+<text x="171" y="171" text-anchor="start" font-size="19" font-weight="700" fill="#222520">2</text>
+<text x="91" y="217" text-anchor="end" font-size="20" font-weight="700" fill="#222520">103</text>
+<rect x="116" y="196" width="132" height="31" fill="#96513c" stroke="#faf7ef" stroke-width="1"/>
+<rect x="248" y="196" width="44" height="31" fill="#2c746d" stroke="#faf7ef" stroke-width="1"/>
+<rect x="292" y="196" width="110" height="31" fill="#5b70a0" stroke="#faf7ef" stroke-width="1"/>
+<rect x="402" y="196" width="220" height="31" fill="#c5a15b" stroke="#faf7ef" stroke-width="1"/>
+<text x="633" y="217" text-anchor="start" font-size="19" font-weight="700" fill="#222520">23</text>
+<text x="91" y="263" text-anchor="end" font-size="20" font-weight="700" fill="#222520">104</text>
+<rect x="116" y="242" width="22" height="31" fill="#96513c" stroke="#faf7ef" stroke-width="1"/>
+<rect x="138" y="242" width="22" height="31" fill="#c5a15b" stroke="#faf7ef" stroke-width="1"/>
+<text x="171" y="263" text-anchor="start" font-size="19" font-weight="700" fill="#222520">2</text>
+<rect x="32" y="329" width="16" height="16" rx="3" fill="#96513c"/>
+<text x="56" y="343" text-anchor="start" font-size="17" font-weight="400" fill="#222520">LRA1</text>
+<rect x="137" y="329" width="16" height="16" rx="3" fill="#2c746d"/>
+<text x="161" y="343" text-anchor="start" font-size="17" font-weight="400" fill="#222520">LRA2</text>
+<rect x="242" y="329" width="16" height="16" rx="3" fill="#5b70a0"/>
+<text x="266" y="343" text-anchor="start" font-size="17" font-weight="400" fill="#222520">LRA3</text>
+<rect x="347" y="329" width="16" height="16" rx="3" fill="#c5a15b"/>
+<text x="371" y="343" text-anchor="start" font-size="17" font-weight="400" fill="#222520">LRA без уточнения</text>
+<text x="32" y="379" text-anchor="start" font-size="17" font-weight="400" fill="#50554c">Контексты не обозначают годы. Посчитаны фрагменты, не сосуды.</text>
+</g></svg>

@@ -12461,7 +12461,8 @@
     "kind": "историческое исследование или музейный каталог",
     "url": "https://britisharchaeology.ashmus.ox.ac.uk/roman-oxon/oxon-pottery.html",
     "coverage": {
-      "H-09": "Закрытие гончарен и повторное использование сосудов; локальная, не общеимперская история."
+      "H-09": "Закрытие гончарен и повторное использование сосудов; локальная, не общеимперская история.",
+      "H-10": "Закрытие гончарен Оксфордшира и находки ранее изготовленных сосудов в поздних контекстах."
     }
   },
   {
@@ -12470,7 +12471,8 @@
     "kind": "историческое исследование или музейный каталог",
     "url": "https://blog.oup.com/2005/09/the_end_of_comp/",
     "coverage": {
-      "H-09": "Региональное различие в материальных последствиях, производство и распространение керамики."
+      "H-09": "Региональное различие в материальных последствиях, производство и распространение керамики.",
+      "H-10": "Интерпретация материальных потерь через распространённость и сложность производства керамики."
     }
   },
   {
@@ -12534,6 +12536,78 @@
     "url": "https://academic.oup.com/book/33066",
     "coverage": {
       "H-09": "Оглавление книги: поздние Маурьи и объяснения упадка разбираются отдельно."
+    }
+  },
+  {
+    "id": "TCARP16-TRISTAN-CERAMICS",
+    "title": "Cornwall Archaeological Unit. TCARP16, раскопки Тинтагеля 2016, § 5.2.6–5.2.7",
+    "kind": "историческое исследование, каталог или отчёт",
+    "url": "https://www.english-heritage.org.uk/siteassets/home/about-us/search-news/press-releases/press-releases-2017/tintagel-archaeology-report/3408851.pdf#page=82",
+    "coverage": {
+      "H-10": "Контексты Tristan, группы амфор и числа фрагментов на с. 71–72 отчёта."
+    }
+  },
+  {
+    "id": "TCARP16-TINTAGEL-CONTACTS",
+    "title": "Cornwall Archaeological Unit. TCARP16, заключение о связях Тинтагеля",
+    "kind": "историческое исследование, каталог или отчёт",
+    "url": "https://www.english-heritage.org.uk/siteassets/home/about-us/search-news/press-releases/press-releases-2017/tintagel-archaeology-report/3408851.pdf#page=118",
+    "coverage": {
+      "H-10": "Импортная керамика позднего V и VI веков, контакты со Средиземноморьем."
+    }
+  },
+  {
+    "id": "RAVENNA-SAN-VITALE-HISTORY",
+    "title": "Ravenna Turismo. Basilica of San Vitale",
+    "kind": "историческое исследование, каталог или отчёт",
+    "url": "https://www.turismo.ra.it/en/culture-and-history/religious-buildings/basilica-san-vitale/",
+    "coverage": {
+      "H-10": "Проект при остготском правлении и освящение при Юстиниане в 547 году."
+    }
+  },
+  {
+    "id": "SBN-SAN-VITALE-RAVENNA",
+    "title": "Catalogo Generale dei Beni Culturali. Basilica di San Vitale",
+    "kind": "историческое исследование, каталог или отчёт",
+    "url": "https://catalogo.beniculturali.it/detail/ibc/ArchaeologicalProperty/162090",
+    "coverage": {
+      "H-10": "Паспорт памятника и хронология памятника, не точная дата заказа."
+    }
+  },
+  {
+    "id": "MOLLERUS-JUSTINIAN-MOSAIC",
+    "title": "Sharon Mollerus. Mosaic of Emperor Justinian, Basilica of San Vitale",
+    "kind": "историческое исследование, каталог или отчёт",
+    "url": "https://flickr.com/photos/38315261@N00/6098678686",
+    "coverage": {
+      "H-10": "Исходная фотография мозаики. Автор и лицензия CC BY 2.0 подтверждены в Commons."
+    }
+  },
+  {
+    "id": "BROWN-WORLD-LATE-ANTIQUITY-PUBLISHER",
+    "title": "Peter Brown. The World of Late Antiquity — страница издателя",
+    "kind": "историческое исследование, каталог или отчёт",
+    "url": "https://www.thamesandhudsonusa.com/books/the-world-of-late-antiquity-ce-150-750-softcover-new",
+    "coverage": {
+      "H-10": "Характеристика поздней античности через социальные и культурные преобразования."
+    }
+  },
+  {
+    "id": "TINTAGEL-TRISTAN-CONTEXT-128",
+    "title": "Cornwall Archaeological Unit. TCARP16, контекст 128 на верхней восточной террасе",
+    "kind": "историческое исследование или архивный отчёт",
+    "url": "https://www.english-heritage.org.uk/siteassets/home/about-us/search-news/press-releases/press-releases-2017/tintagel-archaeology-report/3408851.pdf#page=83",
+    "coverage": {
+      "H-10": "Пример различия категорий находок и предварительного определения основания сосуда."
+    }
+  },
+  {
+    "id": "BURY-RAVENNA-540",
+    "title": "J. B. Bury. History of the Later Roman Empire, гл. 18 (D)",
+    "kind": "историческое исследование или архивный отчёт",
+    "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/secondary/BURLAT/18D%2A.html",
+    "coverage": {
+      "H-10": "Веха смены власти в Равенне в 540 году между замыслом Сан-Витале и освящением."
     }
   }
 ]

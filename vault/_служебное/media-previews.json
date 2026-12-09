@@ -243,5 +243,20 @@
         "sha256": "a007d57be48a602b6c00ddcc1b07d36d07585e4234abfc09ce81761570561ede"
       }
     ]
+  },
+  "H-10-sanvitale.png": {
+    "original": "e17fe7521302ca6d9053b73f8675d7991484a10d765bbb549af251109150ebf0",
+    "variants": [
+      {
+        "file": "H-10-sanvitale-4fd182049eb2-480.webp",
+        "width": 480,
+        "sha256": "59bc59be1c952d90689d05ae36ac3c98c9ece7c001bdfd3a6d85dc0d417c81cc"
+      },
+      {
+        "file": "H-10-sanvitale-4fd182049eb2-1024.webp",
+        "width": 1024,
+        "sha256": "fef402973d908e59f60065e4040ca1f8f940f5aa6daee2e8b8e8153798f14fb5"
+      }
+    ]
   }
 }

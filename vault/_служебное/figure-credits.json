@@ -443,5 +443,23 @@
     "credit": "График автора проекта по датам из ANU, The Met и источников о римском Западе. Ссылки приведены в главе.",
     "license": "Как у главы",
     "url": "https://www.metmuseum.org/essays/mauryan-empire-ca-323-185-b-c"
+  },
+  "H-10-fig3-tintagel.svg": {
+    "kind": "data-figure",
+    "credit": "График автора проекта по отчёту Cornwall Archaeological Unit, § 5.2.6–5.2.7.",
+    "url": "https://www.english-heritage.org.uk/siteassets/home/about-us/search-news/press-releases/press-releases-2017/tintagel-archaeology-report/3408851.pdf#page=82",
+    "license": "Как у главы"
+  },
+  "H-10-sanvitale.png": {
+    "kind": "illustrative",
+    "credit": "Шэрон Моллерус (Sharon Mollerus) · мозаика с Юстинианом и сопровождающими в Сан-Витале. Конвертация в PNG без кадрирования.",
+    "url": "https://commons.wikimedia.org/wiki/File:Mosaic_of_Emperor_Justinian,_Basilica_of_San_Vitale,_Ravenna_(6098678686).jpg",
+    "license": "CC BY 2.0"
+  },
+  "H-10.svg": {
+    "kind": "scheme",
+    "credit": "Карта автора проекта по современной береговой основе Natural Earth. Исторические границы не показаны.",
+    "url": "https://www.naturalearthdata.com/downloads/50m-physical-vectors/50m-land/",
+    "license": "Основа Natural Earth — public domain; оформление — как у главы"
   }
 }
