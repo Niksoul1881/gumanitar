@@ -10317,5 +10317,113 @@
     "coverage": {
       "X-09": "Поиск законов, официальной базы и правовых материалов."
     }
+  },
+  {
+    "id": "WDI-CHN-HOUSEHOLD-CONSUMPTION",
+    "title": "World Development Indicators, China, household and NPISH consumption",
+    "kind": "набор данных",
+    "url": "https://data.worldbank.org/indicator/NE.CON.PRVT.ZS?locations=CN",
+    "coverage": {
+      "X-10": "Доли конечного потребления домашних хозяйств и НКООДХ в ВВП, 2000–2024."
+    }
+  },
+  {
+    "id": "WDI-CHN-CAPITAL-FORMATION",
+    "title": "World Development Indicators, China, gross capital formation",
+    "kind": "набор данных",
+    "url": "https://data.worldbank.org/indicator/NE.GDI.TOTL.ZS?locations=CN",
+    "coverage": {
+      "X-10": "Валовое накопление в долях ВВП, 2000–2024."
+    }
+  },
+  {
+    "id": "WDI-CHN-EXPORTS",
+    "title": "World Development Indicators, China, exports of goods and services",
+    "kind": "набор данных",
+    "url": "https://data.worldbank.org/indicator/NE.EXP.GNFS.ZS?locations=CN",
+    "coverage": {
+      "X-10": "Доля валового экспорта в ВВП, 2000–2024."
+    }
+  },
+  {
+    "id": "ZHU-CHINA-GROWTH-JEP",
+    "title": "Xiaodong Zhu, Understanding China’s Growth",
+    "kind": "академическая статья",
+    "url": "https://www.aeaweb.org/articles?id=10.1257%2Fjep.26.4.103",
+    "coverage": {
+      "X-10": "Разложение источников долгосрочного роста и роль перераспределения ресурсов."
+    }
+  },
+  {
+    "id": "BRANDT-ZHU-CHINA-GROWTH",
+    "title": "Loren Brandt and Xiaodong Zhu, Accounting for China’s Growth",
+    "kind": "исследование",
+    "url": "https://www.iza.org/index.php/publications/dp/4764/accounting-for-chinas-growth",
+    "coverage": {
+      "X-10": "Взаимозависимость накопления, перераспределения и производительности."
+    }
+  },
+  {
+    "id": "BRANDT-HSIEH-ZHU-STRUCTURAL",
+    "title": "Brandt, Hsieh and Zhu, Growth and Structural Transformation in China",
+    "kind": "академическая глава",
+    "url": "https://www.cambridge.org/core/books/abs/chinas-great-economic-transformation/growth-and-structural-transformation-in-china/77F98991FBF780C577540704C9A60CB9",
+    "coverage": {
+      "X-10": "Перемещение занятости между секторами."
+    }
+  },
+  {
+    "id": "WB-CHINA-UPDATE-202512",
+    "title": "World Bank, China Economic Update, December 2025",
+    "kind": "экономический обзор",
+    "url": "https://thedocs.worldbank.org/en/doc/600cd53e2bb24d516b8c3489e5d2c187-0070012025/original/CEU-December-2025-EN.pdf",
+    "coverage": {
+      "X-10": "Сбережения, недвижимость, финансирование инвестиций и отдача."
+    }
+  },
+  {
+    "id": "WB-CHINA-UPDATE-202607",
+    "title": "World Bank, Rebalancing Growth, July 2026",
+    "kind": "экономический обзор",
+    "url": "https://www.worldbank.org/en/news/press-release/2026/07/07/rebalancing-growth-china-economic-update",
+    "coverage": {
+      "X-10": "Проблема изменения состава спроса и датированные оценки."
+    }
+  },
+  {
+    "id": "IMF-CHINA-ARTICLE-IV-2025",
+    "title": "IMF, China 2025 Article IV Consultation",
+    "kind": "экономический обзор",
+    "url": "https://www.imf.org/en/news/articles/2026/02/18/pr-26053-china-imf-executive-board-concludes-2025-article-iv-consultation",
+    "coverage": {
+      "X-10": "Ограничения производительности, структуры спроса и вложений."
+    }
+  },
+  {
+    "id": "IMF-CHINA-26-044",
+    "title": "IMF, China Country Report No. 26/044",
+    "kind": "экономический доклад",
+    "url": "https://www.imf.org/-/media/files/publications/cr/2026/english/1chnea2026001-source-pdf.pdf#page=12",
+    "coverage": {
+      "X-10": "Доли жилищных инвестиций 2020 и 2025 годов с оговоркой об определении."
+    }
+  },
+  {
+    "id": "IMF-CHINA-HOUSEHOLD-SAVINGS",
+    "title": "IMF, Reforms to Reduce China’s High Household Savings",
+    "kind": "исследование",
+    "url": "https://www.imf.org/en/publications/wp/issues/2025/12/12/reforms-to-reduce-chinas-high-household-savings-572507",
+    "coverage": {
+      "X-10": "Различие между осторожностью семей, риском дохода и каналами цен на жильё."
+    }
+  },
+  {
+    "id": "OECD-TIVA",
+    "title": "OECD, Trade in Value-Added",
+    "kind": "методология и база",
+    "url": "https://www.oecd.org/en/topics/sub-issues/trade-in-value-added.html",
+    "coverage": {
+      "X-10": "Различие между валовым экспортом и происхождением добавленной стоимости."
+    }
   }
 ]

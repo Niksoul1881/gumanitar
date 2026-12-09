@@ -174,5 +174,23 @@
     "sources": [
       "WDI-CHN-GDP-PC-KD"
     ]
+  },
+  "X-10": {
+    "file": "X-10-wdi.csv",
+    "unit": "% ВВП",
+    "labels": [
+      "Потребление домохозяйств и НКО",
+      "Валовое накопление",
+      "Валовой экспорт"
+    ],
+    "bounds": [
+      0,
+      52
+    ],
+    "sources": [
+      "WDI-CHN-HOUSEHOLD-CONSUMPTION",
+      "WDI-CHN-CAPITAL-FORMATION",
+      "WDI-CHN-EXPORTS"
+    ]
   }
 }
