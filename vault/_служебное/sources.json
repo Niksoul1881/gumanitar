@@ -5162,7 +5162,7 @@
     "kind": "учебный или исследовательский источник",
     "url": "https://web.mit.edu/curhan/www/docs/Articles/15341_Readings/Influence_Compliance/Asch_1955_Opinions_and_social_pressure.pdf",
     "coverage": {
-      "S-15": "Сравнение длин линий и доля ответов при давлении большинства."
+      "S-15": "Эксперименты о конформности, подчинении и границах репликации."
     }
   },
   {
@@ -5170,9 +5170,7 @@
     "title": "Jerry Burger. Replicating Milgram",
     "kind": "учебный или исследовательский источник",
     "url": "https://www.apa.org/pubs/journals/releases/amp-64-1-1.pdf",
-    "coverage": {
-      "S-15": "Описание исходного результата Милгрэма и ограничений частичного повторения."
-    }
+    "coverage": {}
   },
   {
     "id": "OLSON-COLLECTIVE-ACTION",
@@ -7056,6 +7054,51 @@
     "url": "https://sre.google/sre-book/postmortem-culture/",
     "coverage": {
       "S-14": "Организационная культура, полномочия, зависимость или разбор инцидентов."
+    }
+  },
+  {
+    "id": "S15-REF-01",
+    "title": "doi.org h0040525",
+    "kind": "Источник",
+    "url": "https://doi.org/10.1037/h0040525",
+    "coverage": {
+      "S-15": "Эксперименты о конформности, подчинении и границах репликации."
+    }
+  },
+  {
+    "id": "S15-REF-02",
+    "title": "pubmed.ncbi.nlm.nih.gov 19209958",
+    "kind": "Источник",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19209958/",
+    "coverage": {
+      "S-15": "Эксперименты о конформности, подчинении и границах репликации."
+    }
+  },
+  {
+    "id": "S15-REF-03",
+    "title": "pubmed.ncbi.nlm.nih.gov 26168469",
+    "kind": "Источник",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26168469/",
+    "coverage": {
+      "S-15": "Эксперименты о конформности, подчинении и границах репликации."
+    }
+  },
+  {
+    "id": "S15-REF-05",
+    "title": "www.psy.miami.edu burger-2009.pdf",
+    "kind": "Источник",
+    "url": "https://www.psy.miami.edu/_assets/pdf/rpo-articles/burger-2009.pdf",
+    "coverage": {
+      "S-15": "Эксперименты о конформности, подчинении и границах репликации."
+    }
+  },
+  {
+    "id": "S15-REF-06",
+    "title": "www.psy.miami.edu milgram-1963.pdf",
+    "kind": "Источник",
+    "url": "https://www.psy.miami.edu/_assets/pdf/rpo-articles/milgram-1963.pdf",
+    "coverage": {
+      "S-15": "Эксперименты о конформности, подчинении и границах репликации."
     }
   }
 ]
