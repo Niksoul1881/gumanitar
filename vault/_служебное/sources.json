@@ -10868,5 +10868,86 @@
     "coverage": {
       "X-14": "Сравнение условий и отдельных видов социальной защиты."
     }
+  },
+  {
+    "id": "EUROSTAT-MIGR-ASYAPPCTZA",
+    "title": "Eurostat, Asylum Applicants by Type, Citizenship, Age and Sex",
+    "kind": "набор данных",
+    "url": "https://ec.europa.eu/eurostat/databrowser/view/migr_asyappctza/default/line?category=migr.migr_asy.migr_asyapp&lang=en",
+    "coverage": {
+      "X-15": "Срез FRST, EXT_EU27_2020, EU27_2020, 2014–2025; обновление 3 сентября 2026."
+    }
+  },
+  {
+    "id": "EUROSTAT-POPULATION-DIVERSITY-2025",
+    "title": "Eurostat, EU Population Diversity by Citizenship and Country of Birth",
+    "kind": "статистическая публикация",
+    "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=EU_population_diversity_by_citizenship_and_country_of_birth",
+    "coverage": {
+      "X-15": "Срез населения ЕС на 1 января 2025 и определения по гражданству и рождению."
+    }
+  },
+  {
+    "id": "EUROSTAT-ASYLUM-ANNUAL",
+    "title": "Eurostat, Asylum Applications — Annual Statistics",
+    "kind": "статистическая публикация",
+    "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Asylum_applications_-_annual_statistics",
+    "coverage": {
+      "X-15": "Различение первых заявителей, рассмотренных дел и результатов."
+    }
+  },
+  {
+    "id": "OECD-EC-SETTLING-IN-2023",
+    "title": "OECD and European Commission, Indicators of Immigrant Integration 2023",
+    "kind": "сравнительное исследование",
+    "url": "https://www.oecd.org/en/publications/2023/06/indicators-of-immigrant-integration-2023_70d202c4.html",
+    "coverage": {
+      "X-15": "Несколько областей участия и отдельное сравнение поколений."
+    }
+  },
+  {
+    "id": "OECD-MIGRATION-OUTLOOK-2025-FIRMS",
+    "title": "OECD, Immigrant Integration: The Role of Firms",
+    "kind": "сравнительное исследование",
+    "url": "https://www.oecd.org/en/publications/international-migration-outlook-2025_ae26c893-en/full-report/immigrant-integration-the-role-of-firms_db745b4c.html",
+    "coverage": {
+      "X-15": "Разложение заработков, выборка 15 стран и роль фирм."
+    }
+  },
+  {
+    "id": "CARD-DUSTMANN-PRESTON-ESS",
+    "title": "Card, Dustmann and Preston, Understanding Attitudes to Immigration",
+    "kind": "исследование",
+    "url": "https://davidcard.berkeley.edu/papers/euroimmig.pdf",
+    "coverage": {
+      "X-15": "Формулировки в первом модуле ESS и различие аспектов отношения к миграции."
+    }
+  },
+  {
+    "id": "DAVIDOV-ESS-IMMIGRATION-COMPARABILITY",
+    "title": "Davidov et al., The Comparability of Measurements of Attitudes toward Immigration",
+    "kind": "академическая статья",
+    "url": "https://academic.oup.com/poq/article/79/S1/244/2460966",
+    "coverage": {
+      "X-15": "Сопоставимость измерений по странам и раундам опроса."
+    }
+  },
+  {
+    "id": "INSEE-TEO2-METADATA",
+    "title": "INSEE, Trajectories and Origins 2",
+    "kind": "документация обследования",
+    "url": "https://www.insee.fr/en/metadonnees/source/operation/s2086/presentation",
+    "coverage": {
+      "X-15": "Охват метропольной Франции, вопросы самоописания и доступа."
+    }
+  },
+  {
+    "id": "INED-TEO2-RESPONDENTS",
+    "title": "INED, Respondents of the TeO2 Survey",
+    "kind": "методология выборки",
+    "url": "https://teo.site.ined.fr/en/qui-est-interroge/personnes-enquetees",
+    "coverage": {
+      "X-15": "Выборка потомков и различение личного переезда и истории семьи."
+    }
   }
 ]

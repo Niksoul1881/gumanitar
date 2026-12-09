@@ -208,5 +208,19 @@
     "sources": [
       "ECB-IRS-CONVERGENCE"
     ]
+  },
+  "X-15": {
+    "file": "X-15-eurostat.csv",
+    "unit": "человек",
+    "labels": [
+      "Впервые учтённые заявители"
+    ],
+    "bounds": [
+      0,
+      1320000
+    ],
+    "sources": [
+      "EUROSTAT-MIGR-ASYAPPCTZA"
+    ]
   }
 }
