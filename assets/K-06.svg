@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="350" viewBox="0 0 640 350" role="img" aria-labelledby="title description">
+<title id="title">Срок приблизиться к модельному плато автоматичности</title>
+<desc id="description">У 39 участников с подходящими кривыми минимум составил 18 дней, первый квартиль 39, медиана 66, третий квартиль 102, максимум 254. Реальные наблюдения длились 84 дня.</desc>
+<defs><pattern id="dash" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M0 8L8 0" stroke="#d7ccbd" stroke-width="1"/></pattern></defs>
+<rect width="640" height="350" rx="18" fill="#f7f4ee"/>
+<g font-family="system-ui,sans-serif" fill="#222b34">
+<text x="34" y="46" font-size="24" font-weight="700">Срок до 95% модельного плато</text>
+<text x="34" y="76" font-size="16">Дни · 39 участников, у которых кривая хорошо описала данные</text>
+<rect x="226.08" y="106" width="368.92" height="143" fill="url(#dash)"/>
+<line x1="226.08" x2="226.08" y1="102" y2="250" stroke="#855d46" stroke-dasharray="4 4"/>
+<text x="236.08" y="128" font-size="15">После 84 дней — за окном наблюдения</text>
+<line x1="87.73" x2="582.42" y1="184" y2="184" stroke="#415d73" stroke-width="4"/>
+<rect x="131.75" y="171" width="132.06" height="26" rx="5" fill="#8bb1bf" stroke="#2f546f"/>
+<line x1="188.35" x2="188.35" y1="166" y2="202" stroke="#1b364c" stroke-width="5"/>
+<text x="87.73" y="174" text-anchor="middle" font-size="16" font-weight="700">18</text>
+<text x="131.75" y="224" text-anchor="middle" font-size="16" font-weight="700">39</text>
+<text x="188.35" y="153" text-anchor="middle" font-size="16" font-weight="700">66</text>
+<text x="263.81" y="224" text-anchor="middle" font-size="16" font-weight="700">102</text>
+<text x="582.42" y="174" text-anchor="middle" font-size="16" font-weight="700">254</text>
+<line x1="50.0" x2="595.0" y1="250" y2="250" stroke="#938373"/>
+<text x="50.0" y="277" text-anchor="middle" font-size="15">0</text>
+<text x="154.81" y="277" text-anchor="middle" font-size="15">50</text>
+<text x="259.62" y="277" text-anchor="middle" font-size="15">100</text>
+<text x="364.42" y="277" text-anchor="middle" font-size="15">150</text>
+<text x="469.23" y="277" text-anchor="middle" font-size="15">200</text>
+<text x="574.04" y="277" text-anchor="middle" font-size="15">250</text>
+<text x="34" y="313" font-size="15">Полоса — средняя половина оценок · вертикальная отметка — медиана</text>
+<text x="34" y="337" font-size="14">Лалли и соавторы, 2010 · таблица 2</text>
+</g>
+</svg>
