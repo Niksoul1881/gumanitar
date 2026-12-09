@@ -10218,5 +10218,104 @@
     "coverage": {
       "X-08": "Годовой ряд 1978–2005 для графика; дата версии ряда 2026-11-11."
     }
+  },
+  {
+    "id": "PRC-MOJ-CONSTITUTION",
+    "title": "Министерство юстиции КНР, Конституция КНР",
+    "kind": "конституция",
+    "url": "https://en.moj.gov.cn/2021-06/22/c_634901.htm",
+    "coverage": {
+      "X-09": "Различие между руководящей ролью КПК и полномочиями государственных органов."
+    }
+  },
+  {
+    "id": "PRC-NPC-2018-AMENDMENT",
+    "title": "ВСНП, Поправки к Конституции КНР от 11 марта 2018 года",
+    "kind": "конституционная поправка",
+    "url": "https://en.npc.gov.cn.cdurl.cn/2018-03/11/c_1145428.htm",
+    "coverage": {
+      "X-09": "Статья 45 поправок. Изменение правила о сроках в статье 79."
+    }
+  },
+  {
+    "id": "CPC-CONSTITUTION-2022",
+    "title": "Устав Коммунистической партии Китая, редакция 2022 года",
+    "kind": "партийный устав",
+    "url": "https://english.court.gov.cn/2022-10/27/c_824962.htm",
+    "coverage": {
+      "X-09": "Формирование руководящих органов КПК и проверка дисциплины."
+    }
+  },
+  {
+    "id": "CRS-PRC-SYSTEM-IF12505",
+    "title": "Congressional Research Service, China Primer: China’s Political System",
+    "kind": "аналитический обзор",
+    "url": "https://www.everycrsreport.com/reports/IF12505.html",
+    "coverage": {
+      "X-09": "Связь партийных и административных структур и различие между государственными и консультативными органами."
+    }
+  },
+  {
+    "id": "SPP-PIPL-2021",
+    "title": "Государственная прокуратура КНР, Personal Information Protection Law",
+    "kind": "закон",
+    "url": "https://en.spp.gov.cn/2021-12/29/c_948419.htm",
+    "coverage": {
+      "X-09": "Дата принятия, компетентный орган и отдельная глава о трансграничной передаче."
+    }
+  },
+  {
+    "id": "CAC-DATA-FLOWS-2024",
+    "title": "Управление по вопросам киберпространства КНР, правила от 22 марта 2024 года",
+    "kind": "ведомственные правила",
+    "url": "https://www.cac.gov.cn/2024-03/22/c_1712776611775634.htm",
+    "coverage": {
+      "X-09": "Пример ведомственного акта, ссылающегося на законы."
+    }
+  },
+  {
+    "id": "CAC-DATA-FLOWS-QA-2024",
+    "title": "Управление по вопросам киберпространства КНР, ответы на вопросы от 22 марта 2024 года",
+    "kind": "официальное разъяснение",
+    "url": "https://www.cac.gov.cn/2024-03/22/c_1712776611649184.htm",
+    "coverage": {
+      "X-09": "Разграничение текста правил и ответа на вопросы к ним."
+    }
+  },
+  {
+    "id": "MERTHA-FRAGMENTED-AUTHORITARIANISM",
+    "title": "Andrew Mertha, Fragmented Authoritarianism 2.0",
+    "kind": "академическая статья",
+    "url": "https://www.cambridge.org/core/journals/china-quarterly/article/abs/fragmented-authoritarianism-20-political-pluralization-in-the-chinese-policy-process/EA5E4FE9316DA47EB53C777C879DCA29",
+    "coverage": {
+      "X-09": "Как исследовать согласование между участниками процесса и границы обобщения."
+    }
+  },
+  {
+    "id": "HEILMANN-LOCAL-EXPERIMENTS",
+    "title": "Sebastian Heilmann, From Local Experiments to National Policy",
+    "kind": "академическая статья",
+    "url": "https://www.journals.uchicago.edu/doi/10.1086/tcj.59.20066378",
+    "coverage": {
+      "X-09": "Местные опыты и перенос решений на национальный уровень."
+    }
+  },
+  {
+    "id": "CHINA-QUARTERLY-PRINCIPLE-EXPERIMENTS",
+    "title": "The China Quarterly, Principle-guided Policy Experimentation in China",
+    "kind": "академическая статья",
+    "url": "https://www.cambridge.org/core/journals/china-quarterly/article/abs/principleguided-policy-experimentation-in-china-from-rural-tax-and-fee-reform-to-hu-and-wens-abolition-of-agricultural-tax/1850A8CC4ABE11EBC2B485B0E4B8CD23",
+    "coverage": {
+      "X-09": "Роль руководства сверху и местных опытов на примере сельской налоговой реформы."
+    }
+  },
+  {
+    "id": "LOC-CHINA-LEGISLATIVE-GUIDE",
+    "title": "Library of Congress, Guide to Law Online: China",
+    "kind": "библиографический путеводитель",
+    "url": "https://guides.loc.gov/law-china/legislative",
+    "coverage": {
+      "X-09": "Поиск законов, официальной базы и правовых материалов."
+    }
   }
 ]
