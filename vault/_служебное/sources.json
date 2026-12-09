@@ -8773,5 +8773,50 @@
     "coverage": {
       "K-02": "Почему цвет не должен быть единственным визуальным способом выражать важную информацию."
     }
+  },
+  {
+    "id": "OPENSTAX-MEM-FUNCTION",
+    "title": "OpenStax, Psychology 2e, § 8.1 How Memory Functions",
+    "kind": "открытый учебник",
+    "url": "https://openstax.org/books/psychology-2e/pages/8-1-how-memory-functions",
+    "coverage": {
+      "K-03": "Кодирование, хранение и извлечение."
+    }
+  },
+  {
+    "id": "MURRE-DROS-FORGETTING",
+    "title": "Murre и Dros, Replication and Analysis of Ebbinghaus’ Forgetting Curve, 2015",
+    "kind": "репликация",
+    "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0120644",
+    "coverage": {
+      "K-03": "Повторение процедуры оценки забывания через повторное заучивание."
+    }
+  },
+  {
+    "id": "ROEDIGER-KARPICKE-TEST",
+    "title": "Roediger и Karpicke, Test-Enhanced Learning, 2006",
+    "kind": "экспериментальная статья",
+    "url": "https://journals.sagepub.com/doi/10.1111/j.1467-9280.2006.01693.x",
+    "coverage": {
+      "K-03": "Сравнение повторного чтения и воспроизведения при разных задержках."
+    }
+  },
+  {
+    "id": "CEPEDA-DISTRIBUTED",
+    "title": "Cepeda и соавторы, Distributed Practice in Verbal Recall Tasks, 2006",
+    "kind": "количественный обзор",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16719566/",
+    "coverage": {
+      "K-03": "Интервал между занятиями и задержка до целевой проверки."
+    }
+  },
+  {
+    "id": "LOFTUS-PALMER-1974",
+    "title": "Loftus и Palmer, Reconstruction of Automobile Destruction, 1974",
+    "kind": "экспериментальная статья",
+    "url": "https://web.stanford.edu/class/psych205/papers/Loftus-Palmer-1974.pdf",
+    "coverage": {
+      "K-03": "Второй эксперимент и числители таблицы 2."
+    }
   }
 ]
