@@ -311,5 +311,11 @@
     "credit": "The National Archives, MPK1/426 · Королевское географическое общество, пометы Сайкса и Пико",
     "url": "https://commons.wikimedia.org/wiki/File:MPK1-426_Sykes_Picot_Agreement_Map_signed_8_May_1916.jpg",
     "license": "Общественное достояние"
+  },
+  "X-19.svg": {
+    "kind": "scheme",
+    "credit": "Физическая геометрия Natural Earth · карта и подписи проекта",
+    "url": "https://www.naturalearthdata.com/about/terms-of-use/",
+    "license": "Геоданные в общественном достоянии"
   }
 }

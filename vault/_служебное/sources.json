@@ -9640,7 +9640,8 @@
     "coverage": {
       "X-01": "Правовой статус исходных физических векторов.",
       "X-02": "Правовой статус современной подложки и координат.",
-      "X-11": "Общественное достояние физической геометрии карты."
+      "X-11": "Общественное достояние физической геометрии карты.",
+      "X-19": "Статус общественного достояния для физической геометрии карты."
     }
   },
   {
@@ -11220,6 +11221,96 @@
     "url": "https://journals.sagepub.com/doi/full/10.1177/13540688231192393",
     "coverage": {
       "X-18": "История изменения программы «Ан-Нахды» и гипотезы о её поведении."
+    }
+  },
+  {
+    "id": "X19-UNGA-181",
+    "title": "ООН, резолюция 181 (II), 1947",
+    "kind": "международный документ",
+    "url": "https://www.un.org/unispal/document/auto-insert-185393/",
+    "coverage": {
+      "X-19": "Рекомендованный план раздела и особый режим для Иерусалима."
+    }
+  },
+  {
+    "id": "X19-UNISPAL-HISTORY",
+    "title": "ООН, история вопроса о Палестине",
+    "kind": "историческая справка",
+    "url": "https://www.un.org/unispal/history/",
+    "coverage": {
+      "X-19": "Хронология, окончание мандата и различие нескольких этапов."
+    }
+  },
+  {
+    "id": "X19-EGYPT-ISRAEL-1949",
+    "title": "ООН, египетско-израильское общее соглашение о перемирии",
+    "kind": "соглашение",
+    "url": "https://www.un.org/unispal/document/auto-insert-186096/",
+    "coverage": {
+      "X-19": "Статья V: назначение линии и оговорка о границах."
+    }
+  },
+  {
+    "id": "X19-OSLO-1993",
+    "title": "ООН, Декларация принципов от 13 сентября 1993 года",
+    "kind": "соглашение",
+    "url": "https://www.un.org/unispal/document/auto-insert-180015/",
+    "coverage": {
+      "X-19": "Временное самоуправление и вопросы переговоров об окончательном статусе."
+    }
+  },
+  {
+    "id": "X19-UNSC-2254",
+    "title": "СБ ООН, резолюция 2254 от 18 декабря 2015 года",
+    "kind": "международный документ",
+    "url": "https://digitallibrary.un.org/record/814715?v=pdf",
+    "coverage": {
+      "X-19": "Дипломатические цели и рамка политического процесса в Сирии."
+    }
+  },
+  {
+    "id": "X19-YEMEN-TRUCE-2022",
+    "title": "ООН, заявление посланника о перемирии в Йемене",
+    "kind": "заявление посредника",
+    "url": "https://www.un.org/sg/en/content/sg/notes-correspondents/2022-04-01/note-correspondents-press-statement-the-un-special-envoy-for-yemen-hans-grundberg-two-month-truce",
+    "coverage": {
+      "X-19": "Первоначальный срок и дата запуска согласованного перемирия."
+    }
+  },
+  {
+    "id": "X19-YEMEN-TRUCE-TIMELINE",
+    "title": "Офис посланника ООН, ход исполнения перемирия",
+    "kind": "историческая хронология",
+    "url": "https://osesgy.unmissions.org/en/node/15891",
+    "coverage": {
+      "X-19": "Консультации, продления и отдельно фиксируемые меры."
+    }
+  },
+  {
+    "id": "X19-YEMEN-MEDIATION",
+    "title": "Офис посланника ООН, история посредничества в Йемене",
+    "kind": "официальная справка",
+    "url": "https://osesgy.unmissions.org/en/osesgy-background",
+    "coverage": {
+      "X-19": "Стокгольмское соглашение, ход и истечение перемирия в 2022 году."
+    }
+  },
+  {
+    "id": "X19-UN-MEDIATION-GUIDANCE",
+    "title": "ООН, United Nations Guidance for Effective Mediation",
+    "kind": "методическое руководство",
+    "url": "https://peacemaker.un.org/en/documents/united-nations-guidance-effective-mediation",
+    "coverage": {
+      "X-19": "Согласие, беспристрастность, включённость и опора на внутреннее участие."
+    }
+  },
+  {
+    "id": "X19-FEARON-RATIONALIST-1995",
+    "title": "Джеймс Фирон, Rationalist Explanations for War",
+    "kind": "научная статья",
+    "url": "https://www.cambridge.org/core/journals/international-organization/article/abs/rationalist-explanations-for-war/E3B716A4034C11ECF8CE8732BC2F80DD",
+    "coverage": {
+      "X-19": "Объяснение трудностей переговоров через информацию и обязательства."
     }
   }
 ]
