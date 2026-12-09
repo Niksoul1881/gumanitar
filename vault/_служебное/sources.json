@@ -7341,5 +7341,32 @@
     "coverage": {
       "A-06": "Миф, происхождение и использование рассказа."
     }
+  },
+  {
+    "id": "A07-REF-01",
+    "title": "openstax.org 13-1-what-is-religion",
+    "kind": "Источник",
+    "url": "https://openstax.org/books/introduction-anthropology/pages/13-1-what-is-religion",
+    "coverage": {
+      "A-07": "Определения религии и измерение принадлежности."
+    }
+  },
+  {
+    "id": "A07-REF-02",
+    "title": "plato.stanford.edu concept-religion",
+    "kind": "Источник",
+    "url": "https://plato.stanford.edu/entries/concept-religion/",
+    "coverage": {
+      "A-07": "Определения религии и измерение принадлежности."
+    }
+  },
+  {
+    "id": "A07-REF-03",
+    "title": "www.pewresearch.org global-religious-change-methodology",
+    "kind": "Источник",
+    "url": "https://www.pewresearch.org/religion/2025/06/09/global-religious-change-methodology/",
+    "coverage": {
+      "A-07": "Определения религии и измерение принадлежности."
+    }
   }
 ]
