@@ -12035,5 +12035,59 @@
     "coverage": {
       "X-26": "Исходные условия, долговой календарь и внешние ограничения в 1985 году."
     }
+  },
+  {
+    "id": "LONDON-MUSEUM-GREAT-FIRE",
+    "title": "London Museum. The Great Fire of London",
+    "kind": "музейная коллекция",
+    "url": "https://www.londonmuseum.org.uk/collections/london-stories/great-fire-of-london/",
+    "coverage": {
+      "H-03": "Очаг и неопределённость первого воспламенения, условия распространения, карта ущерба и предметы."
+    }
+  },
+  {
+    "id": "SEP-CAUSATION-COUNTERFACTUAL",
+    "title": "Stanford Encyclopedia of Philosophy. Counterfactual Theories of Causation",
+    "kind": "научная энциклопедия",
+    "url": "https://plato.stanford.edu/entries/causation-counterfactual/",
+    "coverage": {
+      "H-03": "Контрфактический подход Льюиса и случаи замещения причинного пути."
+    }
+  },
+  {
+    "id": "NTSB-EAST-PALESTINE",
+    "title": "NTSB. East Palestine derailment investigation",
+    "kind": "отчёт расследования",
+    "url": "https://www.ntsb.gov/eastpalestine/Pages/default.aspx",
+    "coverage": {
+      "H-03": "Различие между причиной схода поезда и объяснением дальнейших действий."
+    }
+  },
+  {
+    "id": "UNCTAD-NAVIGATING-TROUBLED-WATERS",
+    "title": "UNCTAD. Navigating troubled waters",
+    "kind": "аналитический доклад",
+    "url": "https://unctad.org/publication/navigating-troubled-waters-impact-global-trade-disruption-shipping-routes-red-sea-black",
+    "coverage": {
+      "H-03": "Изменения морских маршрутов в 2024 году и пути влияния на сроки и издержки."
+    }
+  },
+  {
+    "id": "BLS-AVERAGE-PRICE-DATA",
+    "title": "BLS. CPI: Average Price Data",
+    "kind": "методика статистики",
+    "url": "https://www.bls.gov/cpi/factsheets/average-prices.htm",
+    "coverage": {
+      "H-03": "Различие между оценкой уровня средней цены и индексом изменения цены."
+    }
+  },
+  {
+    "id": "CLOUDFLARE-2019-OUTAGE",
+    "title": "Cloudflare. Details of the outage on July 2, 2019",
+    "kind": "отчёт об инциденте",
+    "url": "https://blog.cloudflare.com/details-of-the-cloudflare-outage-on-july-2-2019/",
+    "coverage": {
+      "H-03": "Раздельное описание момента запуска, масштаба и восстановления после сбоя."
+    }
   }
 ]

@@ -346,5 +346,10 @@
     "kind": "data-figure",
     "credit": "Метрополитен-музей · даты Сун и Юань для авторской шкалы",
     "url": "https://www.metmuseum.org/fr/toah/ht/07/eac.html"
+  },
+  "H-03.svg": {
+    "kind": "data-figure",
+    "credit": "Национальный архив Великобритании · архивная основа авторской схемы",
+    "url": "https://cdn.nationalarchives.gov.uk/documents/education/great-fire-of-london-examine-the-evidence.pdf"
   }
 }
