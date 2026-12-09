@@ -250,5 +250,10 @@
     "kind": "data-figure",
     "credit": "Soto и John, 2017, исследование 3, таблица 4 · визуализация проекта",
     "url": "https://www.colby.edu/wp-content/uploads/2013/08/Soto_John_2017.pdf"
+  },
+  "K-12.svg": {
+    "kind": "data-figure",
+    "credit": "Infurna и Luthar, 2016, обсуждение результатов · визуализация проекта",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4800830/"
   }
 }

@@ -260,7 +260,7 @@ payloads = {"review": write_payload("review", cards), "sources": write_payload("
 term_index = [{k: t[k] for k in ("id", "title", "en", "area")} for t in terms]
 # Index works already cited in public lessons. Do not ingest a personal reading plan.
 coverage_refs = {
-    ("OpenStax", "Psychology 2e"): ["OPENSTAX-PSY-HISTORY", "OPENSTAX-PERCEPTION", "OPENSTAX-MEM-FUNCTION", "OPENSTAX-MOTIVATION", "OPENSTAX-EMOTION", "OPENSTAX-TRAIT-THEORISTS", "OPENSTAX-LIFE-INTRO", "OPENSTAX-LIFE-WHAT", "OPENSTAX-LIFE-THEORIES"],
+    ("OpenStax", "Psychology 2e"): ["OPENSTAX-PSY-HISTORY", "OPENSTAX-PERCEPTION", "OPENSTAX-MEM-FUNCTION", "OPENSTAX-MOTIVATION", "OPENSTAX-EMOTION", "OPENSTAX-TRAIT-THEORISTS", "OPENSTAX-LIFE-INTRO", "OPENSTAX-LIFE-WHAT", "OPENSTAX-LIFE-THEORIES", "OPENSTAX-STRESS-WHAT", "OPENSTAX-STRESS-REGULATION"],
     ("Мигель Эрнан и Джеймс Робинс", "Causal Inference: What If"): ["WHATIF", "HERNAN-ROBINS-WHATIF"],
     ("Полибий", "Всеобщая история"): ["UCHICAGO-POLYBIUS-6"],
     ("Аристотель", "Риторика"): ["ARISTOTLE-RHETORIC-I", "ARISTOTLE-RHETORIC-III"],

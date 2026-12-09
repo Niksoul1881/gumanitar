@@ -20,7 +20,7 @@ const mime={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=u
     await p.locator('#library-list a[href="#K-03"]').waitFor();
     await p.locator('#library-list a[href="#source-OPENSTAX-MEM-FUNCTION"]').waitFor();
     const {books,areas,chapters}=await p.evaluate(()=>window.CATALOGUE);
-    assert.deepEqual(books.find(x=>x.title==='Psychology 2e').chapters.filter(x=>x.startsWith('K-')),['K-01','K-02','K-03','K-05','K-07','K-08']);
+    assert.deepEqual(books.find(x=>x.title==='Psychology 2e').chapters.filter(x=>x.startsWith('K-')),['K-01','K-02','K-03','K-05','K-07','K-08','K-12']);
     assert.equal(new Set(books.map(b=>b.id)).size,books.length);
     await p.goto(base+'?library-check='+Date.now()+'#library');
     await p.locator('#library-query').fill('Causal Inference');

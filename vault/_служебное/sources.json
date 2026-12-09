@@ -9061,5 +9061,77 @@
     "coverage": {
       "K-08": "Различие непосредственных и долгосрочных исходов дошкольных программ."
     }
+  },
+  {
+    "id": "OPENSTAX-STRESS-WHAT",
+    "title": "OpenStax, Psychology 2e, § 14.1 What Is Stress?",
+    "kind": "открытый учебник",
+    "url": "https://openstax.org/books/psychology-2e/pages/14-1-what-is-stress",
+    "coverage": {
+      "K-12": "Стрессоры, оценка ситуации и реакции."
+    }
+  },
+  {
+    "id": "OPENSTAX-STRESS-REGULATION",
+    "title": "OpenStax, Psychology 2e, § 14.4 Regulation of Stress",
+    "kind": "открытый учебник",
+    "url": "https://openstax.org/books/psychology-2e/pages/14-4-regulation-of-stress",
+    "coverage": {
+      "K-12": "Поддержка и способы справляться с нагрузкой."
+    }
+  },
+  {
+    "id": "MCEWEN-ALLOSTATIC",
+    "title": "McEwen, Protective and Damaging Effects of Stress Mediators, 1998",
+    "kind": "медицинский обзор",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/9428819/",
+    "coverage": {
+      "K-12": "Краткая мобилизация и аллостатическая нагрузка."
+    }
+  },
+  {
+    "id": "WHO-PTSD-FACTS",
+    "title": "ВОЗ, Post-traumatic stress disorder",
+    "kind": "справка организации здравоохранения",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/post-traumatic-stress-disorder",
+    "coverage": {
+      "K-12": "Различие дистресса и клинического состояния, описываемого как ПТСР."
+    }
+  },
+  {
+    "id": "BONANNO-DIMINICH-ADJUSTMENT",
+    "title": "Bonanno и Diminich, Positive Adjustment to Adversity, 2013",
+    "kind": "исследовательский обзор",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/23215790/",
+    "coverage": {
+      "K-12": "Траектории после отдельных событий и при продолжительной нагрузке."
+    }
+  },
+  {
+    "id": "INFURNA-LUTHAR-RESILIENCE",
+    "title": "Infurna и Luthar, Resilience to Major Life Stressors Is Not as Common as Thought, 2016",
+    "kind": "повторный анализ",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4800830/",
+    "coverage": {
+      "K-12": "Чувствительность оценок траекторий и сводные числа для графика."
+    }
+  },
+  {
+    "id": "BONANNO-COMMENT-INFURNA",
+    "title": "Bonanno и соавторы, Commentary on Infurna and Luthar, 2016",
+    "kind": "научный комментарий",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26993273/",
+    "coverage": {
+      "K-12": "Возражения к интерпретации и настройкам модели."
+    }
+  },
+  {
+    "id": "MASTEN-ORDINARY-MAGIC",
+    "title": "Masten, Ordinary Magic, 2001",
+    "kind": "исследовательский обзор",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/11315249/",
+    "coverage": {
+      "K-12": "Обычные ресурсы и системы, поддерживающие адаптацию."
+    }
   }
 ]
