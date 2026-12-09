@@ -7405,5 +7405,68 @@
     "coverage": {
       "A-08": "Институты мировых религий и карта религиозной принадлежности."
     }
+  },
+  {
+    "id": "A09-REF-01",
+    "title": "berkleycenter.georgetown.edu public-religions-in-the-modern-world",
+    "kind": "Источник",
+    "url": "https://berkleycenter.georgetown.edu/publications/public-religions-in-the-modern-world",
+    "coverage": {
+      "A-09": "Религия, государство и измерение секуляризации."
+    }
+  },
+  {
+    "id": "A09-REF-02",
+    "title": "sourcebooks.web.fordham.edu worms1.asp",
+    "kind": "Источник",
+    "url": "https://sourcebooks.web.fordham.edu/source/worms1.asp",
+    "coverage": {
+      "A-09": "Религия, государство и измерение секуляризации."
+    }
+  },
+  {
+    "id": "A09-REF-03",
+    "title": "www.law.cornell.edu the-free-exercise-clause-overview",
+    "kind": "Источник",
+    "url": "https://www.law.cornell.edu/constitution-conan/amendment-1/the-free-exercise-clause-overview",
+    "coverage": {
+      "A-09": "Религия, государство и измерение секуляризации."
+    }
+  },
+  {
+    "id": "A09-REF-04",
+    "title": "www.legifrance.gouv.fr 1905-12-11",
+    "kind": "Источник",
+    "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000508749/1905-12-11/",
+    "coverage": {
+      "A-09": "Религия, государство и измерение секуляризации."
+    }
+  },
+  {
+    "id": "A09-REF-05",
+    "title": "www.pewresearch.org religious-landscape-study-religious-identity",
+    "kind": "Источник",
+    "url": "https://www.pewresearch.org/2025/02/26/religious-landscape-study-religious-identity/",
+    "coverage": {
+      "A-09": "Религия, государство и измерение секуляризации."
+    }
+  },
+  {
+    "id": "A09-REF-06",
+    "title": "www.pewresearch.org decline-of-christianity-in-the-us-has-slowed-may-have-leveled-off",
+    "kind": "Источник",
+    "url": "https://www.pewresearch.org/religion/2025/02/26/decline-of-christianity-in-the-us-has-slowed-may-have-leveled-off/",
+    "coverage": {
+      "A-09": "Религия, государство и измерение секуляризации."
+    }
+  },
+  {
+    "id": "A09-REF-07",
+    "title": "www.pewresearch.org religious-landscape-study-executive-summary",
+    "kind": "Источник",
+    "url": "https://www.pewresearch.org/religion/2025/02/26/religious-landscape-study-executive-summary/",
+    "coverage": {
+      "A-09": "Религия, государство и измерение секуляризации."
+    }
   }
 ]
