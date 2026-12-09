@@ -9882,5 +9882,104 @@
     "coverage": {
       "X-04": "Подписание и стороны договора в марте 1918 года."
     }
+  },
+  {
+    "id": "WDI-RUS-POP-AGE-0-14",
+    "title": "World Development Indicators, Russia, population ages 0–14",
+    "kind": "набор данных",
+    "url": "https://data.worldbank.org/indicator/SP.POP.0014.TO.ZS?locations=RU",
+    "coverage": {
+      "X-05": "Доля 0–14 лет, исторические годы 1990–2023."
+    }
+  },
+  {
+    "id": "WDI-RUS-POP-AGE-15-64",
+    "title": "World Development Indicators, Russia, population ages 15–64",
+    "kind": "набор данных",
+    "url": "https://data.worldbank.org/indicator/SP.POP.1564.TO.ZS?locations=RU",
+    "coverage": {
+      "X-05": "Доля 15–64 лет и пример расчёта возрастной нагрузки."
+    }
+  },
+  {
+    "id": "WDI-RUS-POP-AGE-65-UP",
+    "title": "World Development Indicators, Russia, population ages 65+",
+    "kind": "набор данных",
+    "url": "https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS?locations=RU",
+    "coverage": {
+      "X-05": "Доля людей в возрасте от 65 лет, 1990–2023."
+    }
+  },
+  {
+    "id": "WDI-RUS-CRUDE-BIRTH-RATE",
+    "title": "World Development Indicators, Russia, crude birth rate",
+    "kind": "набор данных",
+    "url": "https://data.worldbank.org/indicator/SP.DYN.CBRT.IN?locations=RU",
+    "coverage": {
+      "X-05": "Рождения за год на 1 000 населения."
+    }
+  },
+  {
+    "id": "WDI-RUS-CRUDE-DEATH-RATE",
+    "title": "World Development Indicators, Russia, crude death rate",
+    "kind": "набор данных",
+    "url": "https://data.worldbank.org/indicator/SP.DYN.CDRT.IN?locations=RU",
+    "coverage": {
+      "X-05": "Смерти за год на 1 000 населения."
+    }
+  },
+  {
+    "id": "WDI-RUS-TOTAL-FERTILITY",
+    "title": "World Development Indicators, Russia, fertility rate",
+    "kind": "набор данных",
+    "url": "https://data.worldbank.org/indicator/SP.DYN.TFRT.IN?locations=RU",
+    "coverage": {
+      "X-05": "Исторические значения СКР, не итог жизни поколения."
+    }
+  },
+  {
+    "id": "WDI-TFR-DEFINITION",
+    "title": "World Development Indicators, SP.DYN.TFRT.IN, definition",
+    "kind": "методика показателя",
+    "url": "https://databank.worldbank.org/metadataglossary/world-development-indicators/series/SP.DYN.TFRT.IN",
+    "coverage": {
+      "X-05": "Синтетический показатель по коэффициентам выбранного периода."
+    }
+  },
+  {
+    "id": "ROSSTAT-VITAL-EVENTS",
+    "title": "Росстат, Естественное движение населения",
+    "kind": "статистическая публикация",
+    "url": "https://rosstat.gov.ru/compendium/document/13269",
+    "coverage": {
+      "X-05": "Национальная регистрация событий рождения и смерти."
+    }
+  },
+  {
+    "id": "ROSSTAT-OSN-SEPTEMBER-2024",
+    "title": "Росстат, Социально-экономическое положение России, сентябрь 2024",
+    "kind": "статистический выпуск",
+    "url": "https://rosstat.gov.ru/storage/mediabank/osn-09-2024.pdf",
+    "coverage": {
+      "X-05": "Пример неполного периода и примечаний об учёте переписи."
+    }
+  },
+  {
+    "id": "UN-WPP-2024",
+    "title": "UN Population Division, World Population Prospects",
+    "kind": "демографические оценки и прогнозы",
+    "url": "https://population.un.org/wpp/",
+    "coverage": {
+      "X-05": "Различие исторических оценок и сценариев."
+    }
+  },
+  {
+    "id": "UN-WPP-2024-DATA-SOURCES",
+    "title": "UN Population Division, World Population Prospects 2024, Data Sources",
+    "kind": "описание источников",
+    "url": "https://population.un.org/wpp/assets/Excel%20Files/4_Metadata/WPP2024_Data_Sources.pdf",
+    "coverage": {
+      "X-05": "Происхождение переписей и исходных оценок для России."
+    }
   }
 ]

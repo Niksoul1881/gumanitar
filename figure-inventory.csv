@@ -562,3 +562,6 @@ X-03-mmd2.svg,X-03,mermaid,,,
 X-03.svg,X-03,data-chart,,WB-RUS-REAL-GDP-GROWTH WB-OIL-RENTS-WDI,
 X-04-mmd1.svg,X-04,mermaid,,,
 X-04.svg,X-04,scheme,CShapes 2.0 (Schvitz и соавторы) · адаптация и компоновка проекта,https://creativecommons.org/licenses/by-nc-sa/4.0/,CC BY-NC-SA 4.0
+X-05-fig2-natural-change.svg,X-05,data-figure,"Всемирный банк, World Development Indicators · общие коэффициенты рождения и смерти",https://data.worldbank.org/indicator/SP.DYN.CBRT.IN?locations=RU,
+X-05-mmd1.svg,X-05,mermaid,,,
+X-05.svg,X-05,data-chart,,WDI-RUS-POP-AGE-0-14 WDI-RUS-POP-AGE-15-64 WDI-RUS-POP-AGE-65-UP,

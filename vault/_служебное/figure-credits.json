@@ -288,5 +288,10 @@
     "credit": "CShapes 2.0 (Schvitz и соавторы) · адаптация и компоновка проекта",
     "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
     "license": "CC BY-NC-SA 4.0"
+  },
+  "X-05-fig2-natural-change.svg": {
+    "kind": "data-figure",
+    "credit": "Всемирный банк, World Development Indicators · общие коэффициенты рождения и смерти",
+    "url": "https://data.worldbank.org/indicator/SP.DYN.CBRT.IN?locations=RU"
   }
 }

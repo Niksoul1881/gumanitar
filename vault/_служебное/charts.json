@@ -142,5 +142,23 @@
       "WB-RUS-REAL-GDP-GROWTH",
       "WB-OIL-RENTS-WDI"
     ]
+  },
+  "X-05": {
+    "file": "X-05-age-wdi.csv",
+    "unit": "% населения",
+    "labels": [
+      "0–14 лет",
+      "15–64 года",
+      "65 лет и старше"
+    ],
+    "bounds": [
+      0,
+      100
+    ],
+    "sources": [
+      "WDI-RUS-POP-AGE-0-14",
+      "WDI-RUS-POP-AGE-15-64",
+      "WDI-RUS-POP-AGE-65-UP"
+    ]
   }
 }
