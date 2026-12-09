@@ -485,5 +485,23 @@
     "credit": "The Metropolitan Museum of Art · объект 457626. Преобразование в PNG без кадрирования.",
     "url": "https://www.metmuseum.org/art/collection/search/457626",
     "license": "Public Domain"
+  },
+  "H-12.svg": {
+    "kind": "scheme",
+    "credit": "Схема автора проекта: личная верность, держание и местная обязанность. Сопоставление вопросов, не реконструкция общего договора.",
+    "url": "https://sourcebooks.fordham.edu/source/fulbert1.asp",
+    "license": "Как у главы"
+  },
+  "H-12-weedon.png": {
+    "kind": "illustrative",
+    "credit": "Ф. У. Мейтленд (ред.), 1889, с. 11. Скан печатной страницы из Internet Archive, записи Уидон-Бека.",
+    "url": "https://archive.org/download/selectpleasinman00maitrich/selectpleasinman00maitrich.pdf#page=101",
+    "license": "Общественное достояние"
+  },
+  "H-12-ogbourne.png": {
+    "kind": "illustrative",
+    "credit": "Ф. У. Мейтленд (ред.), 1889, с. 10. Скан печатной страницы из Internet Archive, записи Литл-Огборна.",
+    "url": "https://archive.org/download/selectpleasinman00maitrich/selectpleasinman00maitrich.pdf#page=99",
+    "license": "Общественное достояние"
   }
 }

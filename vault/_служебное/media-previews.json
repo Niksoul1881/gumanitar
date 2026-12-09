@@ -288,5 +288,35 @@
         "sha256": "7e638a9ffedb291334fa8c4856fc19d611ed260ede4d68edb5c0a983edb71cb8"
       }
     ]
+  },
+  "H-12-ogbourne.png": {
+    "original": "e5ff1fb111dbf6212d40850eeaf0c3b48ab3ed6077dd2395b9306fa03f101eb7",
+    "variants": [
+      {
+        "file": "H-12-ogbourne-9a7b60c24ef9-480.webp",
+        "width": 480,
+        "sha256": "42a2ef792d028e90185ff65de40ac2842b40e36955b1daa1663bf59f5ece78ab"
+      },
+      {
+        "file": "H-12-ogbourne-9a7b60c24ef9-689.webp",
+        "width": 689,
+        "sha256": "2730fdafb94daaf8ab0e7c98fde2c20b174afe9a728113bd37944f5c9366b57f"
+      }
+    ]
+  },
+  "H-12-weedon.png": {
+    "original": "208555cb956606bae9ba022ffc36ca02a11b134ea8e710938eecd82d9d5c03bc",
+    "variants": [
+      {
+        "file": "H-12-weedon-c2f6cea7e609-480.webp",
+        "width": 480,
+        "sha256": "12a3b88658021f6b7642a480a583c5e807ea8290fe3709dbeab4c54d2819b3c5"
+      },
+      {
+        "file": "H-12-weedon-c2f6cea7e609-689.webp",
+        "width": 689,
+        "sha256": "bd3c60b20c208ff3be61ff44ac0170e1cc8da7a41993e96928575ead4a97b02b"
+      }
+    ]
   }
 }

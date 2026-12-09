@@ -12681,5 +12681,68 @@
     "coverage": {
       "H-11": "Атрибуция золотого выпуска с фигурой и спор о связи с конкретным выпуском Юстиниана II."
     }
+  },
+  {
+    "id": "MAITLAND-BEC-1247-P10",
+    "title": "F. W. Maitland (ред.). Select Pleas, с. 10, Литл-Огборн и Уонтедж",
+    "kind": "историческое исследование, справочник или издание источника",
+    "url": "https://archive.org/download/selectpleasinman00maitrich/selectpleasinman00maitrich.pdf#page=99",
+    "coverage": {
+      "H-12": "Коллективные записи 6 шиллингов 8 пенсов за пропуск работ, без персональной разбивки."
+    }
+  },
+  {
+    "id": "MAITLAND-BEC-1247-P11",
+    "title": "F. W. Maitland (ред.). Select Pleas, с. 11, Уидон-Бек",
+    "kind": "историческое исследование, справочник или издание источника",
+    "url": "https://archive.org/download/selectpleasinman00maitrich/selectpleasinman00maitrich.pdf#page=101",
+    "coverage": {
+      "H-12": "Ввод во владение, клятва, поручители, 4 и 5 шиллингов рельефа; отметка об уплате у Дейнта."
+    }
+  },
+  {
+    "id": "MAITLAND-BEC-1247-P12",
+    "title": "F. W. Maitland (ред.). Select Pleas, с. 12, Wretham",
+    "kind": "историческое исследование, справочник или издание источника",
+    "url": "https://archive.org/download/selectpleasinman00maitrich/selectpleasinman00maitrich.pdf#page=103",
+    "coverage": {
+      "H-12": "Пять шиллингов за разрешение вступить в брак; основание, поручитель и срок."
+    }
+  },
+  {
+    "id": "FORDHAM-MANORIAL-PLEAS",
+    "title": "Medieval Sourcebook. A Manorial Court, 1246–1249",
+    "kind": "историческое исследование, справочник или издание источника",
+    "url": "https://sourcebooks.fordham.edu/source/manor-pleas.asp",
+    "coverage": {
+      "H-12": "Спор о повреждении посевов отделён от повинностей перед владельцем; подборка разных случаев."
+    }
+  },
+  {
+    "id": "CAMPOP-MANORIAL-COURTS",
+    "title": "Cambridge Group. Private Law and Medieval Village Society",
+    "kind": "историческое исследование, справочник или издание источника",
+    "url": "https://www.campop.geog.cam.ac.uk/research/projects/privatelaw/",
+    "coverage": {
+      "H-12": "Разные виды дел и метод выборки 103 серий из 26 хранилищ."
+    }
+  },
+  {
+    "id": "FORDHAM-1275-MANOR-ADMIN",
+    "title": "Medieval Sourcebook. The Administration of Manors, около 1275",
+    "kind": "историческое исследование, справочник или издание источника",
+    "url": "https://sourcebooks.fordham.edu/source/1275manors1.asp",
+    "coverage": {
+      "H-12": "Управленческие наставления, различие описи, положенной работы и отчёта управляющего."
+    }
+  },
+  {
+    "id": "NOTTINGHAM-HISTORICAL-MONEY",
+    "title": "University of Nottingham. Money, historical measures",
+    "kind": "историческое исследование, справочник или издание источника",
+    "url": "https://www.nottingham.ac.uk/manuscriptsandspecialcollections/researchguidance/weightsandmeasures/money.aspx",
+    "coverage": {
+      "H-12": "Соотношение шиллинга и пенса в исторических денежных единицах."
+    }
   }
 ]
