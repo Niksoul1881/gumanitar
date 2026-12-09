@@ -8048,5 +8048,23 @@
     "coverage": {
       "F-13": "Эвдемония, добродетель и практическая мудрость у Аристотеля."
     }
+  },
+  {
+    "id": "F14-REF-01",
+    "title": "openyls.law.yale.edu 56_94YaleLJ1395_1984_1985_.pdf",
+    "kind": "Источник",
+    "url": "https://openyls.law.yale.edu/bitstream/handle/20.500.13051/16338/56_94YaleLJ1395_1984_1985_.pdf",
+    "coverage": {
+      "F-14": "Мысленные эксперименты, вагонетка и двойной эффект."
+    }
+  },
+  {
+    "id": "F14-REF-02",
+    "title": "plato.stanford.edu double-effect",
+    "kind": "Источник",
+    "url": "https://plato.stanford.edu/entries/double-effect/",
+    "coverage": {
+      "F-14": "Мысленные эксперименты, вагонетка и двойной эффект."
+    }
   }
 ]
