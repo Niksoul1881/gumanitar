@@ -2741,5 +2741,17 @@
     "credit": "Данные годового отчёта Панамского канала за 2025 год. Авторская графика.",
     "url": "https://pancanal.com/wp-content/uploads/2026/02/Informe-2025Eng.pdf#page=48",
     "license": "CC BY 4.0"
+  },
+  "D-13.svg": {
+    "kind": "data-figure",
+    "credit": "NASA GISS, GISTEMP v4. Авторская графика.",
+    "url": "https://data.giss.nasa.gov/gistemp/tabledata_v4/GLB.Ts%2BdSST.txt",
+    "license": "CC BY 4.0"
+  },
+  "D-13-fig4-probability.svg": {
+    "kind": "scheme",
+    "credit": "Учебный расчёт с неизменной ежегодной вероятностью. Авторская графика.",
+    "url": "https://www.usgs.gov/water-science-school/science/floods-and-recurrence-intervals",
+    "license": "CC BY 4.0"
   }
 }

@@ -2003,7 +2003,7 @@
     "url": "https://data.giss.nasa.gov/gistemp/tabledata_v4/GLB.Ts%2BdSST.txt",
     "kind": "справочный источник",
     "coverage": {
-      "D-13": "Годовые глобальные температурные аномалии и база 1951–1980."
+      "D-13": "Годовые аномалии с 2004 по 2025 год, столбец J–D и база 1951–1980."
     }
   },
   {
@@ -2012,7 +2012,7 @@
     "url": "https://www.ipcc.ch/report/ar6/wg2/chapter/chapter-1/",
     "kind": "справочный источник",
     "coverage": {
-      "D-13": "Взаимодействие климатических опасностей, экспозиции и уязвимости."
+      "D-13": "Взаимодействие климатической опасности, экспозиции, уязвимости и мер реагирования."
     }
   },
   {
@@ -2021,7 +2021,7 @@
     "url": "https://www.usgs.gov/water-science-school/science/floods-and-recurrence-intervals",
     "kind": "справочный источник",
     "coverage": {
-      "D-13": "Годовая вероятность превышения и интервал повторяемости паводков."
+      "D-13": "Вероятность превышения за год, смысл интервала повторяемости и 30-летний иллюстративный расчёт."
     }
   },
   {
@@ -22017,6 +22017,24 @@
     "url": "https://pancanal.com/en/presents-financial-results-for-fy24-with-a-focus-on-sustainability-and-the-future/",
     "coverage": {
       "D-12": "Охват категории глубокосидящих судов и роль мер экономии воды во время засухи."
+    }
+  },
+  {
+    "id": "D13-REV-REF-02",
+    "title": "NASA — итоги анализа глобальной температуры за 2025 год",
+    "kind": "Публикация ведомства",
+    "url": "https://www.nasa.gov/news-release/nasa-releases-global-temperature-data/",
+    "coverage": {
+      "D-13": "Оценка 2025 года +1,19 °C и практически неразличимые с учётом погрешности 2025 и 2023 годы."
+    }
+  },
+  {
+    "id": "D13-REV-REF-04",
+    "title": "IPCC AR6 WGI, глава 11 — Weather and Climate Extreme Events in a Changing Climate",
+    "kind": "Отчёт",
+    "url": "https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-11/",
+    "coverage": {
+      "D-13": "Атрибуция: сравнение интенсивностей при равной вероятности или вероятностей при равной интенсивности."
     }
   }
 ]

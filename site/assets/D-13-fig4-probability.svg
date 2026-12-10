@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="437" viewBox="0 0 780 437" role="img" aria-labelledby="t d">
+<title id="t">Вероятность хотя бы одного превышения за несколько лет</title><desc id="d">Учебная кривая при неизменной ежегодной вероятности 1% и независимых годах. За 30 лет около 26%.</desc>
+<rect width="780" height="437" rx="18" fill="#f3f5ef"/><g font-family="system-ui, sans-serif">
+<text x="32" y="44" text-anchor="start" font-size="25" font-weight="760" fill="#283e43">Хотя бы одно превышение за выбранный срок</text>
+<text x="32" y="74" text-anchor="start" font-size="16" font-weight="500" fill="#283e43">Учебная модель: 1 % за год, неизменные и независимые годы</text>
+<path d="M70 343.00H708" stroke="#b3c4ba" stroke-width="1"/>
+<text x="61" y="348.0" text-anchor="end" font-size="15" font-weight="500" fill="#283e43">0%</text>
+<path d="M70 297.00H708" stroke="#b3c4ba" stroke-width="1"/>
+<text x="61" y="302.0" text-anchor="end" font-size="15" font-weight="500" fill="#283e43">10%</text>
+<path d="M70 251.00H708" stroke="#b3c4ba" stroke-width="1"/>
+<text x="61" y="256.0" text-anchor="end" font-size="15" font-weight="500" fill="#283e43">20%</text>
+<path d="M70 205.00H708" stroke="#b3c4ba" stroke-width="1"/>
+<text x="61" y="210.0" text-anchor="end" font-size="15" font-weight="500" fill="#283e43">30%</text>
+<path d="M70 159.00H708" stroke="#b3c4ba" stroke-width="1"/>
+<text x="61" y="164.0" text-anchor="end" font-size="15" font-weight="500" fill="#283e43">40%</text>
+<path d="M70 113.00H708" stroke="#b3c4ba" stroke-width="1"/>
+<text x="61" y="118.0" text-anchor="end" font-size="15" font-weight="500" fill="#283e43">50%</text>
+<path d="M70.00 343v5" stroke="#718a7e"/>
+<text x="70.0" y="369" text-anchor="middle" font-size="16" font-weight="500" fill="#283e43">0</text>
+<path d="M197.60 343v5" stroke="#718a7e"/>
+<text x="197.6" y="369" text-anchor="middle" font-size="16" font-weight="500" fill="#283e43">10</text>
+<path d="M325.20 343v5" stroke="#718a7e"/>
+<text x="325.2" y="369" text-anchor="middle" font-size="16" font-weight="500" fill="#283e43">20</text>
+<path d="M452.80 343v5" stroke="#718a7e"/>
+<text x="452.8" y="369" text-anchor="middle" font-size="16" font-weight="500" fill="#283e43">30</text>
+<path d="M580.40 343v5" stroke="#718a7e"/>
+<text x="580.4" y="369" text-anchor="middle" font-size="16" font-weight="500" fill="#283e43">40</text>
+<path d="M708.00 343v5" stroke="#718a7e"/>
+<text x="708.0" y="369" text-anchor="middle" font-size="16" font-weight="500" fill="#283e43">50</text>
+<path d="M70 113V343H708" fill="none" stroke="#718a7e" stroke-width="1.5"/>
+<polyline points="70.00,343.00 82.76,338.40 95.52,333.85 108.28,329.34 121.04,324.87 133.80,320.46 146.56,316.08 159.32,311.75 172.08,307.46 184.84,303.22 197.60,299.02 210.36,294.86 223.12,290.74 235.88,286.66 248.64,282.62 261.40,278.63 274.16,274.67 286.92,270.75 299.68,266.88 312.44,263.04 325.20,259.24 337.96,255.47 350.72,251.75 363.48,248.06 376.24,244.41 389.00,240.80 401.76,237.22 414.52,233.68 427.28,230.17 440.04,226.70 452.80,223.26 465.56,219.86 478.32,216.49 491.08,213.16 503.84,209.85 516.60,206.59 529.36,203.35 542.12,200.15 554.88,196.98 567.64,193.84 580.40,190.73 593.16,187.65 605.92,184.60 618.68,181.59 631.44,178.60 644.20,175.65 656.96,172.72 669.72,169.82 682.48,166.95 695.24,164.11 708.00,161.30" fill="none" stroke="#146b6a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M452.80 343V223.26" stroke="#a24634" stroke-width="2" stroke-dasharray="4 4"/>
+<circle cx="452.80" cy="223.26" r="5" fill="#a24634"/>
+<text x="442.8" y="210.2621717586089" text-anchor="end" font-size="18" font-weight="750" fill="#853d31">30 лет: ≈ 26 %</text>
+<text x="32" y="411" text-anchor="start" font-size="16" font-weight="500" fill="#283e43">Горизонт в годах. Не прогноз для конкретной реки или участка.</text>
+</g></svg>
