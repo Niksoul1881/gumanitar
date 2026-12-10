@@ -1197,7 +1197,7 @@
     "url": "https://www.idea.int/sites/default/files/publications/electoral-system-design-database-codebook.pdf",
     "kind": "справочник",
     "coverage": {
-      "P-12": "Относительное большинство, списочное представительство и разновидности смешанных систем."
+      "P-12": "Классификация формул, округов, списков и смешанных систем."
     }
   },
   {
@@ -19524,6 +19524,60 @@
     "url": "https://constitucion.congreso.es/constitucion-1978/elaboracion/cortesconstituyentes",
     "coverage": {
       "P-11": "Выборы 1977 года и конституционный референдум 1978 года."
+    }
+  },
+  {
+    "id": "P12-REV-REF-02",
+    "title": "Избирательная комиссия Новой Зеландии. What is MMP?",
+    "kind": "Первичный источник",
+    "url": "https://elections.nz/democracy-in-nz/what-is-new-zealands-system-of-government/what-is-mmp/",
+    "coverage": {
+      "P-12": "Два голоса, порог и альтернативное условие допуска."
+    }
+  },
+  {
+    "id": "P12-REV-REF-03",
+    "title": "Избирательная комиссия Новой Зеландии. Финальные данные общих выборов 2023 года",
+    "kind": "Набор данных",
+    "url": "https://www.electionresults.govt.nz/electionresults_2023/index.html",
+    "coverage": {
+      "P-12": "Голоса, округа, списки и 122 мандата."
+    }
+  },
+  {
+    "id": "P12-REV-REF-04",
+    "title": "Избирательная комиссия. Расчёт Sainte-Laguë",
+    "kind": "Первичный источник",
+    "url": "https://elections.nz/assets/OIA-requests/2023/2023-44-Document-1-released.pdf",
+    "coverage": {
+      "P-12": "Нечётные делители и назначение 120 базовых мест."
+    }
+  },
+  {
+    "id": "P12-REV-REF-05",
+    "title": "Избирательная комиссия. How are MPs elected?",
+    "kind": "Первичный источник",
+    "url": "https://elections.nz/democracy-in-nz/what-is-new-zealands-system-of-government/how-are-mps-elected",
+    "coverage": {
+      "P-12": "Заполнение списков и сохранение окружного превышения."
+    }
+  },
+  {
+    "id": "P12-REV-REF-06",
+    "title": "Избирательная комиссия. Структура результатов общих выборов 2023 года",
+    "kind": "Первичный источник",
+    "url": "https://elections.nz/media-and-news/2023/official-results-for-the-2023-general-election",
+    "coverage": {
+      "P-12": "Официальное подтверждение превышения на два места; голосовые данные берутся из обновлённой таблицы."
+    }
+  },
+  {
+    "id": "P12-REV-REF-07",
+    "title": "Избирательная комиссия. Port Waikato by-election official results",
+    "kind": "Первичный источник",
+    "url": "https://elections.nz/media-and-news/2023/port-waikato",
+    "coverage": {
+      "P-12": "Отдельные довыборы, после которых в парламенте стало 123 места."
     }
   }
 ]

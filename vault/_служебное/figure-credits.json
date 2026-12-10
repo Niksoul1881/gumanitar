@@ -2221,5 +2221,17 @@
     "credit": "Федеральное статистическое ведомство Швейцарии, таблицы 3.2.1 и 3.2.2: результаты и явка.",
     "url": "https://www.swissstats.bfs.admin.ch/data/webviewer/appId/ch.admin.bfs.swissstat/article/issue211721022100-05/package",
     "license": "CC BY 4.0"
+  },
+  "P-12.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема двух пересчётов при неизменных учебных голосах.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
+  },
+  "P-12-fig3-nz-mmp.svg": {
+    "kind": "data-figure",
+    "credit": "Electoral Commission New Zealand, финальная таблица общих выборов 2023 года, округа и списки.",
+    "url": "https://www.electionresults.govt.nz/electionresults_2023/index.html",
+    "license": "CC BY 4.0"
   }
 }
