@@ -1812,5 +1812,11 @@
     "credit": "Авторская схема видимого действия, контекста и интерпретации.",
     "url": "https://openstax.org/books/introduction-anthropology/pages/3-2-the-winkiness-of-culture",
     "license": "Как у главы."
+  },
+  "A-02-fig4-observed.svg": {
+    "kind": "data-figure",
+    "credit": "Авторский график по наблюдениям Geertz. Deep Play, с. 69 в переиздании 2005 года.",
+    "url": "https://www.sas.rochester.edu/psc/clarke/214/Geertz72.pdf#page=14",
+    "license": "CC BY 4.0 для авторского графика."
   }
 }

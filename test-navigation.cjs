@@ -127,7 +127,7 @@ assert.equal(get('continue-reading').href,'read/A-01.html');
 assert(links(get('chapter-context')).includes('#A-02'));
 location.hash='#A-02';handlers.hashchange();
 assert.equal(get('chapter-outline').hidden,false);
-assert.equal(images(get('reading')).length,1);
+assert.deepEqual(images(get('reading')),['assets/A-02.svg','assets/A-02-fig4-observed.svg']);
 assert.equal(get('reader-dock').hidden,false);
 assert.equal(get('reader-progress').hidden,false);
 assert.equal(get('lesson-prev').href,'#A-01');
