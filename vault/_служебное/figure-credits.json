@@ -72,9 +72,10 @@
     "url": "https://www.stat.go.jp/english/data/jinsui/2024np/index.html"
   },
   "D-10.svg": {
-    "kind": "illustrative",
-    "credit": "Схема вымышленного водосбора, не карта реального места.",
-    "url": "https://github.com/Niksoul1881/gumanitar/commit/7b27a84666ee969148dd12c0c17410cb499e4f7a"
+    "kind": "scheme",
+    "credit": "Авторская условная схема водосбора и дороги.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
   },
   "D-14.svg": {
     "kind": "illustrative",
@@ -2714,6 +2715,12 @@
     "kind": "data-figure",
     "credit": "Данные ООН, глава IV сводки WPP 2024. Авторская графика.",
     "url": "https://www.un.org/development/desa/pd/sites/www.un.org.development.desa.pd/files/wpp2024_summary_of_results_final_web.pdf",
+    "license": "CC BY 4.0"
+  },
+  "D-10-fig4-water-2022.svg": {
+    "kind": "data-figure",
+    "credit": "Данные Всемирного банка / FAO AQUASTAT. Авторская графика.",
+    "url": "https://databank.worldbank.org/metadataglossary/world-development-indicators/series/ER.H2O.FWST.ZS",
     "license": "CC BY 4.0"
   }
 }

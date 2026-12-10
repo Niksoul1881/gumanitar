@@ -1951,7 +1951,7 @@
     "url": "https://www.fao.org/aquastat/ru/overview/methodology/water-use/",
     "kind": "методический источник",
     "coverage": {
-      "D-10": "Различие между забором и потреблением воды, сектора водозабора."
+      "D-10": "Водозабор, сектора водопользования и возврат использованной воды."
     }
   },
   {
@@ -1960,7 +1960,7 @@
     "url": "https://www.fao.org/4/al936e/al936e00.pdf",
     "kind": "методический источник",
     "coverage": {
-      "D-10": "Четыре измерения продовольственной безопасности."
+      "D-10": "Четыре измерения, включая отличие наличия от доступа и стабильности."
     }
   },
   {
@@ -21920,6 +21920,42 @@
     "url": "https://www.un.org/development/desa/pd/sites/www.un.org.development.desa.pd/files/wpp2024_summary_of_results_final_web.pdf",
     "coverage": {
       "D-17": "Глава IV, сравнение центральных значений и 95%-х интервалов на 2100 год."
+    }
+  },
+  {
+    "id": "D10-REV-REF-02",
+    "title": "FAO — SDG 6, indicator 6.4.2",
+    "kind": "справка",
+    "url": "https://www.fao.org/sustainable-development-goals-data-portal/data/indicators/642-water-stress/sdg-6-indicators-of-water-use-efficiency-and-water-stress/",
+    "coverage": {
+      "D-10": "Формула водного стресса с учётом экологических потребностей."
+    }
+  },
+  {
+    "id": "D10-REV-REF-03",
+    "title": "World Bank WDI / AQUASTAT — ER.H2O.FWST.ZS",
+    "kind": "данные",
+    "url": "https://databank.worldbank.org/metadataglossary/world-development-indicators/series/ER.H2O.FWST.ZS",
+    "coverage": {
+      "D-10": "Водный стресс Египта, Испании и Бразилии за 2022 год, официальные числа ряда."
+    }
+  },
+  {
+    "id": "D10-REV-REF-04",
+    "title": "World Bank WDI / AQUASTAT — ER.H2O.FWAG.ZS",
+    "kind": "данные",
+    "url": "https://databank.worldbank.org/metadataglossary/world-development-indicators/series/ER.H2O.FWAG.ZS",
+    "coverage": {
+      "D-10": "Доля сельского хозяйства в общем заборе трёх стран за 2022 год."
+    }
+  },
+  {
+    "id": "D10-REV-REF-05",
+    "title": "UN SDG metadata — Indicator 6.4.2",
+    "kind": "справка",
+    "url": "https://unstats.un.org/sdgs/metadata/files/metadata-06-04-02.pdf#page=2",
+    "coverage": {
+      "D-10": "Пределы измерения на национальном уровне и допустимость значения выше 100 %."
     }
   }
 ]

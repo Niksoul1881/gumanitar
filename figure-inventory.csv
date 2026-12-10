@@ -36,7 +36,8 @@ D-08-fig4-pension-outlays.svg,D-08,data-figure,"Данные ОЭСР, табл�
 D-08.svg,D-08,data-figure,"Данные Всемирного банка, WDI. Авторская графика.",https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS?locations=JP-IT,CC BY 4.0
 D-09-fig4-city-definitions.svg,D-09,data-figure,"Данные ООН, таблица 2.2. Авторская графика.",https://population.un.org/wup/assets/Publications/undesa_pd_2025_wup2025_summary_of_results_final.pdf#page=45,CC BY 4.0
 D-09.svg,D-09,data-figure,"Данные Всемирного банка, WDI. Авторская графика.",https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=BR-IN,CC BY 4.0
-D-10.svg,D-10,illustrative,"Схема вымышленного водосбора, не карта реального места.",https://github.com/Niksoul1881/gumanitar/commit/7b27a84666ee969148dd12c0c17410cb499e4f7a,
+D-10-fig4-water-2022.svg,D-10,data-figure,Данные Всемирного банка / FAO AQUASTAT. Авторская графика.,https://databank.worldbank.org/metadataglossary/world-development-indicators/series/ER.H2O.FWST.ZS,CC BY 4.0
+D-10.svg,D-10,scheme,Авторская условная схема водосбора и дороги.,https://creativecommons.org/licenses/by/4.0/,CC BY 4.0
 D-11.svg,D-11,data-figure,"Ember · Global Electricity Review 2024, глава 1",https://ember-energy.org/latest-insights/global-electricity-review-2024/electricity-transition-in-2023/,
 D-12.svg,D-12,needs-review,,,
 D-13.svg,D-13,data-chart,,NASA-GISTEMP-GLB,
