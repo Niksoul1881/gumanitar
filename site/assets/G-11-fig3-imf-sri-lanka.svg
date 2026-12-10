@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="662" height="494" viewBox="0 0 662 494" role="img" aria-labelledby="heading description">
+<title id="heading">Шри-Ланка: одобренная программа и накопленный объём финансирования</title>
+<desc id="description">Из одобренных 2 286 миллионов СДР на выбранные даты предоставлено с начала программы 254, 508 и 1 778 миллионов соответственно.</desc>
+<rect width="662" height="494" rx="16" fill="#fbf8ee"/>
+<g font-family="system-ui,sans-serif">
+<text x="30" y="46" font-size="24" font-weight="750" fill="#223b33">Одобрено не значит уже предоставлено</text>
+<text x="30" y="79" font-size="17" fill="#485c52">Шри-Ланка, программа МВФ, млн СДР</text>
+<text x="250" y="121" font-size="15" font-weight="680" fill="#343f37">Общий одобренный объём: 2 286</text>
+<text x="30" y="163" fill="#243f35" font-size="16" font-weight="680">Одобрение программы</text>
+<text x="30" y="187" fill="#43594d" font-size="15">20.03.2023</text>
+<rect x="250" y="153" width="360" height="23" rx="4" fill="#dfe7df"/>
+<rect x="250" y="153" width="40.0" height="23" rx="4" fill="#367363"/>
+<text x="298.0" y="170" fill="#263e35" font-size="17" font-weight="680">254</text><text x="30" y="245" fill="#243f35" font-size="16" font-weight="680">Первый обзор</text>
+<text x="30" y="269" fill="#43594d" font-size="15">12.12.2023</text>
+<rect x="250" y="235" width="360" height="23" rx="4" fill="#dfe7df"/>
+<rect x="250" y="235" width="80.0" height="23" rx="4" fill="#367363"/>
+<text x="338.0" y="252" fill="#263e35" font-size="17" font-weight="680">508</text><text x="30" y="327" fill="#243f35" font-size="16" font-weight="680">Пятый и шестой обзоры</text>
+<text x="30" y="351" fill="#43594d" font-size="15">27.05.2026</text>
+<rect x="250" y="317" width="360" height="23" rx="4" fill="#dfe7df"/>
+<rect x="250" y="317" width="280.0" height="23" rx="4" fill="#367363"/>
+<text x="538.0" y="334" fill="#263e35" font-size="17" font-weight="680">1 778</text>
+<rect x="30" y="390" width="18" height="15" rx="3" fill="#367363"/>
+<text x="58" y="402" font-size="15" fill="#485c52">Предоставлено с начала программы на выбранную дату</text>
+<text x="30" y="441" font-size="15" fill="#485c52">Столбцы накопительные, их не надо складывать.</text>
+<text x="30" y="469" font-size="14" fill="#485c52">Источник: решения и сообщения Исполнительного совета МВФ.</text>
+</g></svg>

@@ -2469,5 +2469,11 @@
     "credit": "Международный суд, решение от 25 сентября 1997 года, пункт 155. Авторское оформление.",
     "url": "https://legal.un.org/avl/studymaterials/rcil-africa/2013/Book5.pdf#page=148",
     "license": "CC BY 4.0"
+  },
+  "G-11-fig3-imf-sri-lanka.svg": {
+    "kind": "data-figure",
+    "credit": "МВФ, три сообщения Исполнительного совета по Шри-Ланке. Авторское оформление.",
+    "url": "https://www.imf.org/en/news/articles/2023/03/20/pr2379-imf-executive-board-approves-under-the-new-eff-arrangement-for-sri-lanka",
+    "license": "CC BY 4.0"
   }
 }

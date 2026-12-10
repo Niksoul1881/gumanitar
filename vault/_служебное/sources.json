@@ -1556,7 +1556,7 @@
     "kind": "договор или исследование",
     "coverage": {
       "G-08": "Условия консультаций, обязанность оказать помощь, выбор формы и географический охват.",
-      "G-11": "Консультации и коллективная оборона по договору."
+      "G-11": "Различие между консультациями и обязательством помощи."
     }
   },
   {
@@ -1611,9 +1611,7 @@
     "title": "EUR-Lex. Principle of conferral",
     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=LEGISSUM%3Aconferral",
     "kind": "официальный документ",
-    "coverage": {
-      "G-11": "Принцип наделения ЕС компетенциями по договорам."
-    }
+    "coverage": {}
   },
   {
     "id": "WTO-ABOUT",
@@ -1630,7 +1628,7 @@
     "url": "https://www.imf.org/en/About/Factsheets/IMF-Lending",
     "kind": "официальный документ",
     "coverage": {
-      "G-11": "Финансирование при потребностях платёжного баланса и условия программ."
+      "G-11": "Финансирование при потребностях платёжного баланса, обзоры и условия программ."
     }
   },
   {
@@ -20711,6 +20709,78 @@
     "url": "https://law.justia.com/cases/foreign/international/1997-icj-rep-7.html",
     "coverage": {
       "G-10": "Полный текст решения для сверки формулировок и голосов по пункту 155."
+    }
+  },
+  {
+    "id": "G11-REV-REF-02",
+    "title": "EUR-Lex, Договор о Европейском союзе, статья 5",
+    "kind": "первоисточник",
+    "url": "https://eur-lex.europa.eu/eli/treaty/teu_2012/art_5/oj/eng",
+    "coverage": {
+      "G-11": "Наделение, субсидиарность и пропорциональность."
+    }
+  },
+  {
+    "id": "G11-REV-REF-03",
+    "title": "EUR-Lex, Договор о функционировании ЕС, статья 3",
+    "kind": "первоисточник",
+    "url": "https://eur-lex.europa.eu/eli/treaty/tfeu_2012/art_3/oj/eng",
+    "coverage": {
+      "G-11": "Исключительные полномочия, в том числе общая торговая политика."
+    }
+  },
+  {
+    "id": "G11-REV-REF-05",
+    "title": "ВТО, соглашение о процедурах разрешения споров",
+    "kind": "первоисточник",
+    "url": "https://www.wto.org/english/tratop_e/dispu_e/dsu_e.htm",
+    "coverage": {
+      "G-11": "Участники спора и процедурные стадии."
+    }
+  },
+  {
+    "id": "G11-REV-REF-06",
+    "title": "ВТО, карточка дела DS58",
+    "kind": "первоисточник",
+    "url": "https://www.wto.org/english/tratop_e/dispu_e/cases_e/ds58_e.htm",
+    "coverage": {
+      "G-11": "Стороны, мера, исходный доклад и последующая стадия исполнения."
+    }
+  },
+  {
+    "id": "G11-REV-REF-08",
+    "title": "МВФ, справка о СДР",
+    "kind": "источниковая справка",
+    "url": "https://www.imf.org/en/about/factsheets/sheets/2023/special-drawing-rights-sdr",
+    "coverage": {
+      "G-11": "Международный резервный актив и расчётная единица."
+    }
+  },
+  {
+    "id": "G11-REV-REF-09",
+    "title": "МВФ, одобрение программы Шри-Ланки от 20 марта 2023",
+    "kind": "данные",
+    "url": "https://www.imf.org/en/news/articles/2023/03/20/pr2379-imf-executive-board-approves-under-the-new-eff-arrangement-for-sri-lanka",
+    "coverage": {
+      "G-11": "Исходный объём программы и первоначально доступная сумма в СДР."
+    }
+  },
+  {
+    "id": "G11-REV-REF-10",
+    "title": "МВФ, первый обзор от 12 декабря 2023",
+    "kind": "данные",
+    "url": "https://www.imf.org/en/news/articles/2023/12/12/pr23439-sri-lanka-imf-executive-board-completes-first-review-under-eff-arrangement",
+    "coverage": {
+      "G-11": "Отдельная часть и накопленный объём на дату."
+    }
+  },
+  {
+    "id": "G11-REV-REF-11",
+    "title": "МВФ, пятый и шестой обзоры от 27 мая 2026",
+    "kind": "данные",
+    "url": "https://www.imf.org/en/news/articles/2026/05/27/pr26172-sri-lanka-imf-completes-combined-5th-and-6th-reviews-under-eff",
+    "coverage": {
+      "G-11": "Размер доступа после обзоров и накопленная сумма."
     }
   }
 ]
