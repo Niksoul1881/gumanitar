@@ -648,9 +648,11 @@ S-09-fig3-scenarios.svg,S-09,data-figure,Авторский график оце�
 S-09-mmd1.svg,S-09,scheme,Авторская схема двух шкал межпоколенческого сравнения.,https://opportunityinsights.org/paper/the-fading-american-dream/,Как у главы.
 S-09-mmd2.svg,S-09,scheme,Авторская схема назначения жилищного ваучера.,https://ftp.aeaweb.org/articles?id=10.1257/aer.20150572,Как у главы.
 S-09.svg,S-09,data-figure,Авторский график по онлайн-таблице 1 Четти и коллег.,https://opportunityinsights.org/paper/the-fading-american-dream/,Как у главы.
-S-10-mmd1.svg,S-10,mermaid,,,
-S-10-mmd2.svg,S-10,mermaid,,,
-S-10.svg,S-10,needs-review,,,
+S-10-fig2-areas.svg,S-10,data-figure,"Авторский график разложения разрыва между зонами, Nature, рисунок 3b.",https://economics.mit.edu/sites/default/files/2023-07/Social%20Capital%20II%20Determinants%20of%20Economic%20Connectedness.pdf#page=6,Как у главы.
+S-10-mmd1.svg,S-10,scheme,Авторская схема ресурсов в учебном случае.,https://web.stanford.edu/~eckert/Courses/ParisPapers/Bourdieu1986.pdf,Как у главы.
+S-10-mmd2.svg,S-10,scheme,Авторская схема переходов между формами капитала.,https://web.stanford.edu/~eckert/Courses/ParisPapers/Bourdieu1986.pdf,Как у главы.
+S-10-mmd3.svg,S-10,scheme,Авторская схема от совместного присутствия к помощи.,https://economics.mit.edu/sites/default/files/2023-07/Social%20Capital%20II%20Determinants%20of%20Economic%20Connectedness.pdf#page=5,Как у главы.
+S-10.svg,S-10,data-figure,"Авторский график индекса связанности, Nature, рисунок 3a.",https://economics.mit.edu/sites/default/files/2023-07/Social%20Capital%20II%20Determinants%20of%20Economic%20Connectedness.pdf#page=5,Как у главы.
 S-11-mmd1.svg,S-11,mermaid,,,
 S-11-mmd2.svg,S-11,mermaid,,,
 S-11.svg,S-11,needs-review,,,

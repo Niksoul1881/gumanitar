@@ -16520,7 +16520,8 @@
     "kind": "источник главы S-06",
     "url": "https://www.marxists.org/reference/subject/philosophy/works/fr/bourdieu-forms-capital.htm",
     "coverage": {
-      "S-06": "Ссылка в S-06: Бурдьё, «Формы капитала»"
+      "S-06": "Ссылка в S-06: Бурдьё, «Формы капитала»",
+      "S-10": "Ссылка в S-10: Бурдьё, раздел о социальном капитале"
     }
   },
   {
@@ -16701,6 +16702,60 @@
     "url": "https://economics.mit.edu/sites/default/files/inline-files/science.aal4617.pdf#page=5",
     "coverage": {
       "S-09": "Ссылка в S-09: Статья в Science, проверки устойчивости и рисунок 3"
+    }
+  },
+  {
+    "id": "S10-REV-03",
+    "title": "Ларо, статья «Invisible Inequality», методы и таблица 1",
+    "kind": "источник главы S-10",
+    "url": "https://sociology.sas.upenn.edu/sites/default/files/Lareau2003_Invisible_Inequality.pdf#page=5",
+    "coverage": {
+      "S-10": "Ссылка в S-10: Ларо, статья «Invisible Inequality», методы и таблица 1"
+    }
+  },
+  {
+    "id": "S10-REV-04",
+    "title": "Ларо, статья в American Sociological Review",
+    "kind": "источник главы S-10",
+    "url": "https://journals.sagepub.com/doi/10.1177/000312240206700507",
+    "coverage": {
+      "S-10": "Ссылка в S-10: Ларо, статья в American Sociological Review"
+    }
+  },
+  {
+    "id": "S10-REV-06",
+    "title": "Четти и коллеги, Nature, «Social capital I»",
+    "kind": "источник главы S-10",
+    "url": "https://www.nature.com/articles/s41586-022-04996-4",
+    "coverage": {
+      "S-10": "Ссылка в S-10: Четти и коллеги, Nature, «Social capital I»"
+    }
+  },
+  {
+    "id": "S10-REV-07",
+    "title": "Четти и коллеги, «Social capital II», определение показателей",
+    "kind": "источник главы S-10",
+    "url": "https://economics.mit.edu/sites/default/files/2023-07/Social%20Capital%20II%20Determinants%20of%20Economic%20Connectedness.pdf#page=2",
+    "coverage": {
+      "S-10": "Ссылка в S-10: Четти и коллеги, «Social capital II», определение показателей"
+    }
+  },
+  {
+    "id": "S10-REV-08",
+    "title": "Четти и коллеги, рисунок 3a",
+    "kind": "источник главы S-10",
+    "url": "https://economics.mit.edu/sites/default/files/2023-07/Social%20Capital%20II%20Determinants%20of%20Economic%20Connectedness.pdf#page=5",
+    "coverage": {
+      "S-10": "Ссылка в S-10: Четти и коллеги, рисунок 3a"
+    }
+  },
+  {
+    "id": "S10-REV-09",
+    "title": "Четти и коллеги, раздел о различии между почтовыми зонами",
+    "kind": "источник главы S-10",
+    "url": "https://economics.mit.edu/sites/default/files/2023-07/Social%20Capital%20II%20Determinants%20of%20Economic%20Connectedness.pdf#page=6",
+    "coverage": {
+      "S-10": "Ссылка в S-10: Четти и коллеги, раздел о различии между почтовыми зонами"
     }
   }
 ]

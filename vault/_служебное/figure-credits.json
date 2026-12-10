@@ -1553,5 +1553,35 @@
     "credit": "Авторский график оценок рисунка 5 статьи в Science.",
     "url": "https://economics.mit.edu/sites/default/files/inline-files/science.aal4617.pdf#page=1",
     "license": "Как у главы."
+  },
+  "S-10-mmd1.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема ресурсов в учебном случае.",
+    "url": "https://web.stanford.edu/~eckert/Courses/ParisPapers/Bourdieu1986.pdf",
+    "license": "Как у главы."
+  },
+  "S-10-mmd2.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема переходов между формами капитала.",
+    "url": "https://web.stanford.edu/~eckert/Courses/ParisPapers/Bourdieu1986.pdf",
+    "license": "Как у главы."
+  },
+  "S-10-mmd3.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема от совместного присутствия к помощи.",
+    "url": "https://economics.mit.edu/sites/default/files/2023-07/Social%20Capital%20II%20Determinants%20of%20Economic%20Connectedness.pdf#page=5",
+    "license": "Как у главы."
+  },
+  "S-10.svg": {
+    "kind": "data-figure",
+    "credit": "Авторский график индекса связанности, Nature, рисунок 3a.",
+    "url": "https://economics.mit.edu/sites/default/files/2023-07/Social%20Capital%20II%20Determinants%20of%20Economic%20Connectedness.pdf#page=5",
+    "license": "Как у главы."
+  },
+  "S-10-fig2-areas.svg": {
+    "kind": "data-figure",
+    "credit": "Авторский график разложения разрыва между зонами, Nature, рисунок 3b.",
+    "url": "https://economics.mit.edu/sites/default/files/2023-07/Social%20Capital%20II%20Determinants%20of%20Economic%20Connectedness.pdf#page=6",
+    "license": "Как у главы."
   }
 }
