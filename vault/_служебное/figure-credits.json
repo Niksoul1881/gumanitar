@@ -166,9 +166,10 @@
     "url": "https://github.com/Niksoul1881/gumanitar/commit/8964ca86cae0f59157b47fdd3886a6592a2935b6"
   },
   "P-04.svg": {
-    "kind": "illustrative",
-    "credit": "Учебная карта вымышленных стран и условного сообщества.",
-    "url": "https://github.com/Niksoul1881/gumanitar/commit/6e47cca7e73b6ade935f099ccbfc02ddc1b19514"
+    "kind": "scheme",
+    "credit": "Авторская условная схема, не географические данные.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
   },
   "P-20.svg": {
     "kind": "illustrative",
@@ -2136,5 +2137,11 @@
     "credit": "Парламентский архив Hansard: ответ Казначейства 18 ноября 1941 года.",
     "url": "https://hansard.parliament.uk/Commons/1941-11-18/debates/a98c86f7-da97-4b32-8df7-0bea88f7ccd9/IncomeTax",
     "license": "CC BY 4.0"
+  },
+  "P-04-fig4-swiss-cantons.svg": {
+    "kind": "data-figure",
+    "credit": "Границы © swisstopo, swissBOUNDARIES3D, январь 2024; языковой статус — Федеральная канцелярия Швейцарии.",
+    "url": "https://www.swisstopo.admin.ch/en/terms-of-use-free-geodata-and-geoservices",
+    "license": "OGD swisstopo · с указанием источника"
   }
 }

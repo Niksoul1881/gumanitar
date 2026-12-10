@@ -1056,7 +1056,7 @@
     "url": "https://plato.stanford.edu/archives/spr2019/entries/nationalism/",
     "kind": "справочник",
     "coverage": {
-      "P-04": "Различие нации и государства."
+      "P-04": "Нация, национальное самоописание и политические требования."
     }
   },
   {
@@ -1065,7 +1065,7 @@
     "url": "https://www.idea.int/sites/default/files/publications/federalism-primer.pdf",
     "kind": "справочник",
     "coverage": {
-      "P-04": "Гарантированная автономия субъектов и участие в общих решениях.",
+      "P-04": "Собственное и совместное управление как признаки федерализма.",
       "P-20": "Гарантированная автономия субъектов и участие в общем управлении."
     }
   },
@@ -19033,6 +19033,60 @@
     "url": "https://www.cambridge.org/core/journals/european-journal-of-sociology-archives-europeennes-de-sociologie/article/abs/the-autonomous-power-of-the-state-its-origins-mechanisms-and-results/338F971178F06BCD3ABC9C573E67B2D8",
     "coverage": {
       "P-03": "Различение деспотической и инфраструктурной власти как аналитических измерений."
+    }
+  },
+  {
+    "id": "P04-REV-REF-01",
+    "title": "Scotland Act 1998, § 28",
+    "kind": "Первичный источник",
+    "url": "https://www.legislation.gov.uk/ukpga/1998/46/section/28",
+    "coverage": {
+      "P-04": "Законодательные полномочия шотландского парламента и формальное сохранение полномочий парламента Великобритании."
+    }
+  },
+  {
+    "id": "P04-REV-REF-02",
+    "title": "Федеральная конституция Швейцарии",
+    "kind": "Первичный источник",
+    "url": "https://www.parlament.ch/centers/documents/en/20240301_BV-en.pdf",
+    "coverage": {
+      "P-04": "Статьи о кантонах, национальных и официальных языках, двойном большинстве и представительстве."
+    }
+  },
+  {
+    "id": "P04-REV-REF-03",
+    "title": "Федеральная канцелярия Швейцарии. Федерализм",
+    "kind": "Официальный обзор",
+    "url": "https://ch-info.swiss/en/die-schweiz/foederalismus",
+    "coverage": {
+      "P-04": "26 кантонов, три официально двуязычных и один трёхъязычный."
+    }
+  },
+  {
+    "id": "P04-REV-REF-04",
+    "title": "swisstopo. swissBOUNDARIES3D",
+    "kind": "Набор геоданных",
+    "url": "https://www.swisstopo.admin.ch/en/landscape-model-swissboundaries3d",
+    "coverage": {
+      "P-04": "Официальные границы кантонов, срез на январь 2024 года использован для карты."
+    }
+  },
+  {
+    "id": "P04-REV-REF-05",
+    "title": "Конституция кантона Граубюнден, статья 3",
+    "kind": "Первичный источник",
+    "url": "https://www.gr-lex.gr.ch/app/de/texts_of_law/110.100/versions/924",
+    "coverage": {
+      "P-04": "Три языка кантона и языковые полномочия муниципалитетов и регионов."
+    }
+  },
+  {
+    "id": "P04-REV-REF-08",
+    "title": "swisstopo. Условия открытых геоданных",
+    "kind": "Лицензия",
+    "url": "https://www.swisstopo.admin.ch/en/terms-of-use-free-geodata-and-geoservices",
+    "coverage": {
+      "P-04": "Условия атрибуции официальных открытых геоданных на карте."
     }
   }
 ]
