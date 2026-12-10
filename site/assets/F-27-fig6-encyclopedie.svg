@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="650" height="742" viewBox="0 0 650 742" role="img" aria-labelledby="title description">
+<title id="title">Текст и контроль. История публикации Энциклопедии</title>
+<desc id="description">Шесть событий 1751–1772 годов. Интервалы одинаковые для чтения и не пропорциональны времени.</desc>
+<rect x="0" y="0" width="650" height="742" rx="24" fill="#faf7ed"/>
+<text x="34" y="52" font-family="Georgia, serif" font-size="33" fill="#231933">Как выходила «Энциклопедия»</text>
+<text x="35" y="86" font-family="Arial, sans-serif" font-size="21" fill="#4a4155">Дата на титуле и доступ к тексту — разные вещи</text>
+<line x1="124" y1="128" x2="124" y2="655" stroke="#a9a0a9" stroke-width="2"/>
+<g font-family="Arial, sans-serif">
+<text x="32" y="153" fill="#231933" font-size="26" font-weight="700">1751</text>
+<circle cx="124" cy="146" r="7" fill="#14564e" stroke="#faf7ed" stroke-width="3"/>
+<rect x="146" y="117" width="470" height="80" rx="12" fill="#e8f4ed"/>
+<text x="163" y="137" fill="#14564e" font-size="15" font-weight="700" letter-spacing="1.5">ПУБЛИКАЦИЯ</text>
+<text x="163" y="162" fill="#231933" font-size="24" font-weight="700">Первый текстовый том</text>
+<text x="163" y="186" fill="#453e4d" font-size="19">Первый выпуск в июне</text>
+<text x="32" y="244" fill="#231933" font-size="26" font-weight="700">1752</text>
+<circle cx="124" cy="237" r="7" fill="#793522" stroke="#faf7ed" stroke-width="3"/>
+<rect x="146" y="208" width="470" height="80" rx="12" fill="#f8eadd"/>
+<text x="163" y="228" fill="#793522" font-size="15" font-weight="700" letter-spacing="1.5">КОНТРОЛЬ</text>
+<text x="163" y="253" fill="#231933" font-size="24" font-weight="700">Запрет первых двух томов</text>
+<text x="163" y="277" fill="#453e4d" font-size="19">Решение королевского совета</text>
+<text x="32" y="335" fill="#231933" font-size="26" font-weight="700">1759</text>
+<circle cx="124" cy="328" r="7" fill="#793522" stroke="#faf7ed" stroke-width="3"/>
+<rect x="146" y="299" width="470" height="80" rx="12" fill="#f8eadd"/>
+<text x="163" y="319" fill="#793522" font-size="15" font-weight="700" letter-spacing="1.5">КОНТРОЛЬ</text>
+<text x="163" y="344" fill="#231933" font-size="24" font-weight="700">Привилегия отозвана</text>
+<text x="163" y="368" fill="#453e4d" font-size="19">Уже вышло семь текстовых томов</text>
+<text x="32" y="426" fill="#231933" font-size="26" font-weight="700">1764</text>
+<circle cx="124" cy="419" r="7" fill="#793522" stroke="#faf7ed" stroke-width="3"/>
+<rect x="146" y="390" width="470" height="80" rx="12" fill="#f8eadd"/>
+<text x="163" y="410" fill="#793522" font-size="15" font-weight="700" letter-spacing="1.5">КОНТРОЛЬ</text>
+<text x="163" y="435" fill="#231933" font-size="24" font-weight="700">Дидро обнаруживает правки</text>
+<text x="163" y="459" fill="#453e4d" font-size="19">Ле Бретон менял текст до выпуска</text>
+<text x="32" y="517" fill="#231933" font-size="26" font-weight="700">1766</text>
+<circle cx="124" cy="510" r="7" fill="#14564e" stroke="#faf7ed" stroke-width="3"/>
+<rect x="146" y="481" width="470" height="80" rx="12" fill="#e8f4ed"/>
+<text x="163" y="501" fill="#14564e" font-size="15" font-weight="700" letter-spacing="1.5">ПУБЛИКАЦИЯ</text>
+<text x="163" y="526" fill="#231933" font-size="24" font-weight="700">Последние 10 томов текста</text>
+<text x="163" y="550" fill="#453e4d" font-size="19">На титульных листах указан 1765 год</text>
+<text x="32" y="608" fill="#231933" font-size="26" font-weight="700">1772</text>
+<circle cx="124" cy="601" r="7" fill="#14564e" stroke="#faf7ed" stroke-width="3"/>
+<rect x="146" y="572" width="470" height="80" rx="12" fill="#e8f4ed"/>
+<text x="163" y="592" fill="#14564e" font-size="15" font-weight="700" letter-spacing="1.5">ПУБЛИКАЦИЯ</text>
+<text x="163" y="617" fill="#231933" font-size="24" font-weight="700">Последние тома иллюстраций</text>
+<text x="163" y="641" fill="#453e4d" font-size="19">Завершение исходного проекта</text>
+<text x="35" y="701" font-size="18" fill="#4a4155">ARTFL · Чикагский университет · интервалы условны</text>
+</g></svg>

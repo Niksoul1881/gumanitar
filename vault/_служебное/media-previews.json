@@ -939,6 +939,21 @@
       }
     ]
   },
+  "F-27-printing.png": {
+    "original": "fb6907c2f6821bf07d66c77d6c619a8e8bed7af2b8f55e7963cf32c436ed70ec",
+    "variants": [
+      {
+        "file": "F-27-printing-a4f8b6a6a0dd-480.webp",
+        "width": 480,
+        "sha256": "941abc41e6aba5bd9169624e942cb48d59df2f6f2aba45d9d3f17e890f710ade"
+      },
+      {
+        "file": "F-27-printing-a4f8b6a6a0dd-840.webp",
+        "width": 840,
+        "sha256": "9746db0d1d43095919a212c22b176ae69c57cb93fa9db58e360db7635438ef95"
+      }
+    ]
+  },
   "E-29-voucher.png": {
     "original": "b4f331be4e5657c2c28712f07718cd83254672ab25f93216b88425df37394381",
     "variants": [
