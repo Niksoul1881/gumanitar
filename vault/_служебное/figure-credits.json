@@ -875,5 +875,41 @@
     "credit": "График автора проекта по округлённым данным Д. Манделя, таблица 8.1, с. 254. Остаток вычислен из строк таблицы.",
     "url": "https://djvu.online/file/DMEN8IWFnlZGI",
     "license": "График как у главы. Источник чисел указан."
+  },
+  "H-31.svg": {
+    "kind": "data-figure",
+    "credit": "График автора по уровням реального ВВП, BEA / FRED, GDPCA.",
+    "url": "https://fred.stlouisfed.org/data/GDPCA",
+    "license": "График как у главы."
+  },
+  "H-31-fig2-bank-suspensions.svg": {
+    "kind": "data-figure",
+    "credit": "График автора по числу приостановок коммерческих банков, FDIC, таблица 5.",
+    "url": "https://www.fdic.gov/system/files/2024-06/brief-history-deposit-insurance-3.pdf#page=2",
+    "license": "График как у главы."
+  },
+  "H-31-goldact.png": {
+    "kind": "illustrative",
+    "credit": "Факсимиле закона Великобритании от 21 сентября 1931 года, с. 340.",
+    "url": "https://www.legislation.gov.uk/ukpga/Geo5/21-22/46/pdfs/ukpga_19310046_en.pdf#page=1",
+    "license": "Crown copyright, Open Government Licence 3.0."
+  },
+  "H-31-mmd1.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема двух баз сравнения выпуска.",
+    "url": "https://fred.stlouisfed.org/data/GDPCA",
+    "license": "Как у главы."
+  },
+  "H-31-mmd2.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема проверки заголовка о восстановлении.",
+    "url": "https://www.nber.org/research/data/us-business-cycle-expansions-and-contractions",
+    "license": "Как у главы."
+  },
+  "H-31-mmd3.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема трёх объяснений углубления спада.",
+    "url": "https://www.federalreservehistory.org/essays/great-depression/",
+    "license": "Как у главы."
   }
 }

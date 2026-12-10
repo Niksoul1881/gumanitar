@@ -763,5 +763,20 @@
         "sha256": "d663e2abad4d26b7c6c9ae2706bd80b15890552f37bc1cb4f9521e9a1a08882f"
       }
     ]
+  },
+  "H-31-goldact.png": {
+    "original": "a8b16c52e2d1a8303f24707991e0143e68f0dae83ba429ab094722e01b38e6ed",
+    "variants": [
+      {
+        "file": "H-31-goldact-4909f0686830-480.webp",
+        "width": 480,
+        "sha256": "949bf42ecd21ad8a4734d90be8a220c2c183ef6b68a423e59a0e2d32a4fa79a3"
+      },
+      {
+        "file": "H-31-goldact-4909f0686830-870.webp",
+        "width": 870,
+        "sha256": "44b88132b8d36bd2090c7bc87abf89e7d6aa07d31d56afb3c9273c38470f5725"
+      }
+    ]
   }
 }

@@ -262,10 +262,12 @@ H-30-mmd1.svg,H-30,mermaid,,,
 H-30-mmd2.svg,H-30,mermaid,,,
 H-30-mmd3.svg,H-30,mermaid,,,
 H-30.svg,H-30,scheme,Авторская схема выбранных рубежей. Схема не отражает календарный масштаб.,https://encyclopedia.1914-1918-online.net/article/russian-civil-war/,Как у главы
-H-31-mmd1.svg,H-31,mermaid,,,
-H-31-mmd2.svg,H-31,mermaid,,,
-H-31-mmd3.svg,H-31,mermaid,,,
-H-31.svg,H-31,needs-review,,,
+H-31-fig2-bank-suspensions.svg,H-31,data-figure,"График автора по числу приостановок коммерческих банков, FDIC, таблица 5.",https://www.fdic.gov/system/files/2024-06/brief-history-deposit-insurance-3.pdf#page=2,График как у главы.
+H-31-goldact.png,H-31,illustrative,"Факсимиле закона Великобритании от 21 сентября 1931 года, с. 340.",https://www.legislation.gov.uk/ukpga/Geo5/21-22/46/pdfs/ukpga_19310046_en.pdf#page=1,"Crown copyright, Open Government Licence 3.0."
+H-31-mmd1.svg,H-31,scheme,Авторская схема двух баз сравнения выпуска.,https://fred.stlouisfed.org/data/GDPCA,Как у главы.
+H-31-mmd2.svg,H-31,scheme,Авторская схема проверки заголовка о восстановлении.,https://www.nber.org/research/data/us-business-cycle-expansions-and-contractions,Как у главы.
+H-31-mmd3.svg,H-31,scheme,Авторская схема трёх объяснений углубления спада.,https://www.federalreservehistory.org/essays/great-depression/,Как у главы.
+H-31.svg,H-31,data-figure,"График автора по уровням реального ВВП, BEA / FRED, GDPCA.",https://fred.stlouisfed.org/data/GDPCA,График как у главы.
 H-32-mmd1.svg,H-32,mermaid,,,
 H-32-mmd2.svg,H-32,mermaid,,,
 H-32-mmd3.svg,H-32,mermaid,,,

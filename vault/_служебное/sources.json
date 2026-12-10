@@ -14003,7 +14003,8 @@
     "kind": "первичный, библиотечный или исследовательский источник",
     "url": "https://legislation.github.io/data-documentation/reuse-licence.html",
     "coverage": {
-      "H-28": "Open Government Licence v3.0 и формат атрибуции изображения."
+      "H-28": "Open Government Licence v3.0 и формат атрибуции изображения.",
+      "H-31": "Ссылка в H-31: Open Government Licence 3.0"
     }
   },
   {
@@ -14382,6 +14383,159 @@
     "url": "https://www.prlib.ru/section/705006",
     "coverage": {
       "H-30": "Местные отклики и документы о прекращении работы."
+    }
+  },
+  {
+    "id": "H31-REV-02",
+    "title": "таблицу уровней BEA",
+    "kind": "источник главы H-31",
+    "url": "https://fred.stlouisfed.org/data/GDPCA",
+    "coverage": {
+      "H-31": "Ссылка в H-31: таблицу уровней BEA"
+    }
+  },
+  {
+    "id": "H31-REV-04",
+    "title": "NBER",
+    "kind": "источник главы H-31",
+    "url": "https://www.nber.org/research/data/us-business-cycle-expansions-and-contractions",
+    "coverage": {
+      "H-31": "Ссылка в H-31: NBER"
+    }
+  },
+  {
+    "id": "H31-REV-05",
+    "title": "таблицу FDIC",
+    "kind": "источник главы H-31",
+    "url": "https://www.fdic.gov/system/files/2024-06/brief-history-deposit-insurance-3.pdf#page=2",
+    "coverage": {
+      "H-31": "Ссылка в H-31: таблицу FDIC"
+    }
+  },
+  {
+    "id": "H31-REV-06",
+    "title": "Federal Reserve Bulletin, декабрь 1937, Bank Suspensions",
+    "kind": "источник главы H-31",
+    "url": "https://fraser.stlouisfed.org/title/bank-suspensions-1921-1936-682/fulltext",
+    "coverage": {
+      "H-31": "Ссылка в H-31: Federal Reserve Bulletin, декабрь 1937, Bank Suspensions"
+    }
+  },
+  {
+    "id": "H31-REV-07",
+    "title": "Ирвинг Фишер. Debt-Deflation Theory",
+    "kind": "источник главы H-31",
+    "url": "https://fraser.stlouisfed.org/title/debt-deflation-theory-great-depressions-3596/fulltext",
+    "coverage": {
+      "H-31": "Ссылка в H-31: Ирвинг Фишер. Debt-Deflation Theory"
+    }
+  },
+  {
+    "id": "H31-REV-08",
+    "title": "Бернанке. Не денежные последствия финансового кризиса",
+    "kind": "источник главы H-31",
+    "url": "https://www.nber.org/papers/w1054",
+    "coverage": {
+      "H-31": "Ссылка в H-31: Бернанке. Не денежные последствия финансового кризиса"
+    }
+  },
+  {
+    "id": "H31-REV-09",
+    "title": "Richardson и Troost, Journal of Political Economy",
+    "kind": "источник главы H-31",
+    "url": "https://www.journals.uchicago.edu/doi/abs/10.1086/649603",
+    "coverage": {
+      "H-31": "Ссылка в H-31: Richardson и Troost, Journal of Political Economy"
+    }
+  },
+  {
+    "id": "H31-REV-10",
+    "title": "Полный текст, авторская копия",
+    "kind": "источник главы H-31",
+    "url": "https://sites.socsci.uci.edu/~garyr/papers/Richardson_Troost_2009_JPE.pdf#page=3",
+    "coverage": {
+      "H-31": "Ссылка в H-31: Полный текст, авторская копия"
+    }
+  },
+  {
+    "id": "H31-REV-12",
+    "title": "Факсимиле закона",
+    "kind": "источник главы H-31",
+    "url": "https://www.legislation.gov.uk/ukpga/Geo5/21-22/46/pdfs/ukpga_19310046_en.pdf#page=1",
+    "coverage": {
+      "H-31": "Ссылка в H-31: Факсимиле закона"
+    }
+  },
+  {
+    "id": "H31-REV-14",
+    "title": "Бернанке и Джеймс, 24 страны",
+    "kind": "источник главы H-31",
+    "url": "https://www.nber.org/papers/w3488",
+    "coverage": {
+      "H-31": "Ссылка в H-31: Бернанке и Джеймс, 24 страны"
+    }
+  },
+  {
+    "id": "H31-REV-15",
+    "title": "МВФ, исторический обзор",
+    "kind": "источник главы H-31",
+    "url": "https://www.elibrary.imf.org/display/book/9781589061071/ch003.xml",
+    "coverage": {
+      "H-31": "Ссылка в H-31: МВФ, исторический обзор"
+    }
+  },
+  {
+    "id": "H31-REV-16",
+    "title": "Эйхенгрин, Франция и золотой блок",
+    "kind": "источник главы H-31",
+    "url": "https://academic.oup.com/book/36016/chapter-abstract/313268170",
+    "coverage": {
+      "H-31": "Ссылка в H-31: Эйхенгрин, Франция и золотой блок"
+    }
+  },
+  {
+    "id": "H31-REV-19",
+    "title": "Текст закона, 48 Stat. 1",
+    "kind": "источник главы H-31",
+    "url": "https://www.govinfo.gov/content/pkg/STATUTE-48/pdf/STATUTE-48-Pg1.pdf#page=1",
+    "coverage": {
+      "H-31": "Ссылка в H-31: Текст закона, 48 Stat. 1"
+    }
+  },
+  {
+    "id": "H31-REV-20",
+    "title": "Стенограмма радиообращения",
+    "kind": "источник главы H-31",
+    "url": "https://prod.millercenter.org/the-presidency/presidential-speeches/march-12-1933-fireside-chat-1-banking-crisis",
+    "coverage": {
+      "H-31": "Ссылка в H-31: Стенограмма радиообращения"
+    }
+  },
+  {
+    "id": "H31-REV-22",
+    "title": "FDIC, история страхования вкладов, с. 27–28",
+    "kind": "источник главы H-31",
+    "url": "https://www.fdic.gov/system/files/2024-06/brief-history-deposit-insurance-3.pdf#page=8",
+    "coverage": {
+      "H-31": "Ссылка в H-31: FDIC, история страхования вкладов, с. 27–28"
+    }
+  },
+  {
+    "id": "H31-REV-23",
+    "title": "Historical Statistics of the United States, методика",
+    "kind": "источник главы H-31",
+    "url": "https://hsus.cambridge.org/HSUSWeb/toc/showEssayIdBa.ESS.02.html",
+    "coverage": {
+      "H-31": "Ссылка в H-31: Historical Statistics of the United States, методика"
+    }
+  },
+  {
+    "id": "H31-REV-24",
+    "title": "Майкл Дарби, статья о реконструкции занятости",
+    "kind": "источник главы H-31",
+    "url": "https://www.journals.uchicago.edu/doi/pdf/10.1086/260407",
+    "coverage": {
+      "H-31": "Ссылка в H-31: Майкл Дарби, статья о реконструкции занятости"
     }
   }
 ]
