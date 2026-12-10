@@ -13221,5 +13221,68 @@
     "coverage": {
       "H-21": "Компенсационные документы и окончание режима ученичества."
     }
+  },
+  {
+    "id": "ETH-NEWTON-PRINCIPIA-1687",
+    "title": "Isaac Newton. Principia, 1687, ETH-Bibliothek Rar 4011",
+    "url": "https://doi.org/10.3931/e-rara-440",
+    "kind": "историческое издание, каталог или исследование",
+    "coverage": {
+      "H-22": "Первое издание, предложение IV книги III на с. 406–407, условия употребления."
+    }
+  },
+  {
+    "id": "ETH-NEWTON-PRINCIPIA-P407",
+    "title": "Isaac Newton. Principia, 1687, p. 407",
+    "url": "https://www.e-rara.ch/zut/content/pageview/130238",
+    "kind": "историческое издание, каталог или исследование",
+    "coverage": {
+      "H-22": "Факсимиле страницы с числом 60 × 60, временным пересчётом и сравнением с измерениями Гюйгенса."
+    }
+  },
+  {
+    "id": "NEWTON-MOON-TEST-REASONING",
+    "title": "Do Newton’s rules of reasoning guarantee truth … must they?",
+    "url": "https://doi.org/10.1016/j.shpsa.2004.02.001",
+    "kind": "историческое издание, каталог или исследование",
+    "coverage": {
+      "H-22": "Историографическое различение вычисления и вывода о причине."
+    }
+  },
+  {
+    "id": "MET-ENCYCLOPEDIE-RELIEUR",
+    "title": "The Met, Encyclopédie, Relieur, plate I",
+    "url": "https://www.metmuseum.org/art/collection/search/591843",
+    "kind": "историческое издание, каталог или исследование",
+    "coverage": {
+      "H-22": "Изображение мастерской, условные обозначения, отдельные рисунки оборудования, статус Public Domain."
+    }
+  },
+  {
+    "id": "ARTFL-DIDEROT-PROSPECTUS",
+    "title": "Diderot. Prospectus, ARTFL Encyclopédie",
+    "url": "https://encyclopedie.uchicago.edu/front-matter/prospectus",
+    "kind": "историческое издание, каталог или исследование",
+    "coverage": {
+      "H-22": "Заявленное назначение изображений и связь операций, рисунков и текста."
+    }
+  },
+  {
+    "id": "VANDERBILT-ENCYCLOPEDIE-TREE",
+    "title": "Vanderbilt Library. Systême figuré des connoissances humaines",
+    "url": "https://gallery.library.vanderbilt.edu/exhibits/show/picturing-our-world-exhibit/item/720",
+    "kind": "историческое издание, каталог или исследование",
+    "coverage": {
+      "H-22": "Факсимиле схемы, дата разработки, дата факсимильной публикации и права."
+    }
+  },
+  {
+    "id": "ENCYCLOPEDIE-SYSTEME-TEXT-1751",
+    "title": "Diderot et d’Alembert. Explication détaillée du système des connaissances humaines",
+    "url": "https://fr.wikisource.org/wiki/L%E2%80%99Encyclop%C3%A9die/1re_%C3%A9dition/Explication_d%C3%A9taill%C3%A9e_du_syst%C3%A8me_des_connaissances_humaines",
+    "kind": "историческое издание, каталог или исследование",
+    "coverage": {
+      "H-22": "Отношение памяти, разума и воображения к ветвям знаний."
+    }
   }
 ]

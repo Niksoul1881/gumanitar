@@ -695,5 +695,29 @@
     "credit": "Схема автора проекта по текстам двух актов и материалу The National Archives. Интервалы не в масштабе.",
     "url": "https://www.nationalarchives.gov.uk/explore-the-collection/explore-by-time-period/georgians/1833-abolition-of-slavery-act-and-compensation-claims/",
     "license": "Как у главы"
+  },
+  "H-22-newtonmoon.png": {
+    "kind": "illustrative",
+    "credit": "Исаак Ньютон, Principia, 1687, книга III, с. 407. ETH-Bibliothek Zürich, Rar 4011, DOI 10.3931/e-rara-440.",
+    "url": "https://www.e-rara.ch/zut/content/pageview/130238",
+    "license": "Public Domain Mark 1.0"
+  },
+  "H-22-bindery.png": {
+    "kind": "illustrative",
+    "credit": "«Relieur», таблица I, том 8 иллюстраций «Энциклопедии», по карточке Метрополитен-музея, Watson Library.",
+    "url": "https://www.metmuseum.org/art/collection/search/591843",
+    "license": "Public domain, The Met Open Access"
+  },
+  "H-22-knowledgetree.png": {
+    "kind": "illustrative",
+    "credit": "Дидро и д’Аламбер, схема замысла 1751 года. Факсимильная публикация 1950 года, Vanderbilt University, Morris Wachs Collection.",
+    "url": "https://gallery.library.vanderbilt.edu/exhibits/show/picturing-our-world-exhibit/item/720",
+    "license": "Public domain"
+  },
+  "H-22.svg": {
+    "kind": "scheme",
+    "credit": "Вводная схема автора проекта: организация объяснений и организация справочника.",
+    "url": "https://encyclopedie.uchicago.edu/",
+    "license": "Как у главы"
   }
 }

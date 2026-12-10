@@ -528,5 +528,50 @@
         "sha256": "d7d2924f99ceb79d05d08988fa66d2871c3ae1086ca449f0113f8f6efa3f6e61"
       }
     ]
+  },
+  "H-22-bindery.png": {
+    "original": "a11e39354d7e20a942b806889bc1aa34712ffb03f7b2bbe71a4313102f715098",
+    "variants": [
+      {
+        "file": "H-22-bindery-527fa5070f1c-480.webp",
+        "width": 480,
+        "sha256": "a9c4d744ecc578dbb7a028350c9178094686d33d7d6043aa2a03163c625e946c"
+      },
+      {
+        "file": "H-22-bindery-527fa5070f1c-847.webp",
+        "width": 847,
+        "sha256": "b00e0ebb94b1cd4f86c1d6b225428c749da4cb46fa66fa2459356b939e8ec95c"
+      }
+    ]
+  },
+  "H-22-knowledgetree.png": {
+    "original": "17771141dc29dbb6823e6ba6fef0cbbc5053a4133692f90d03adfb3b3fe006d6",
+    "variants": [
+      {
+        "file": "H-22-knowledgetree-8ca2bb26955b-480.webp",
+        "width": 480,
+        "sha256": "19126a4c589b754bb2ec1f3c6dcd6a6be32c675f4caa873c785798ccc9447076"
+      },
+      {
+        "file": "H-22-knowledgetree-8ca2bb26955b-768.webp",
+        "width": 768,
+        "sha256": "b52ac438ac6c987633dc181afcf387177803a5fd3e5aebfd3dd8b50b7bfadcdc"
+      }
+    ]
+  },
+  "H-22-newtonmoon.png": {
+    "original": "5ccbb9f47502ec8953afb51064828adca341e7b4ca6981f9289fd726ceac0dd7",
+    "variants": [
+      {
+        "file": "H-22-newtonmoon-e2b006defd60-480.webp",
+        "width": 480,
+        "sha256": "1063879536b9333ed09d137b97729f08f4040ea079124cadf334c7e6e3bc6a09"
+      },
+      {
+        "file": "H-22-newtonmoon-e2b006defd60-1058.webp",
+        "width": 1058,
+        "sha256": "aba72b839dd2e639a5895b89f39bb7d82938bcb0f3fb598c43b8f00144daeeca"
+      }
+    ]
   }
 }
