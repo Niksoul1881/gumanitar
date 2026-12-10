@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="650" height="543" viewBox="0 0 650 543" role="img" aria-labelledby="tit desc">
+<title id="tit">Три ситуации исполнительной власти в отдельном мнении Джексона</title>
+<desc id="desc">Разрешение Конгресса, отсутствие разрешения и запрета, действие вопреки воле Конгресса. Это отдельное согласное мнение по делу Youngstown 1952 года, а не формулировка всех судей.</desc>
+<rect width="650" height="543" rx="22" fill="#faf7ed"/>
+<g font-family="Arial, sans-serif">
+<text x="34" y="46" font-size="29" font-weight="700" fill="#231933">Как Джексон проверяет полномочие</text>
+<text x="35" y="79" font-size="21" fill="#4a4155">Youngstown · США, 1952 год · отдельное мнение</text>
+<rect x="34" y="110" width="581" height="104" rx="13" fill="#ddeee3"/>
+<circle cx="64" cy="143" r="16" fill="#2f5c52"/>
+<text x="64" y="150" text-anchor="middle" fill="#fff" font-size="20" font-weight="700">1</text>
+<text x="93" y="146" fill="#231933" font-size="24" font-weight="700">Конгресс разрешил действие</text>
+<text x="93" y="174" fill="#39313e" font-size="20">Президент опирается на свои</text>
+<text x="93" y="197" fill="#39313e" font-size="20">и делегируемые полномочия.</text>
+<rect x="34" y="229" width="581" height="104" rx="13" fill="#f5ebd8"/>
+<circle cx="64" cy="262" r="16" fill="#795932"/>
+<text x="64" y="269" text-anchor="middle" fill="#fff" font-size="20" font-weight="700">2</text>
+<text x="93" y="265" fill="#231933" font-size="24" font-weight="700">Нет ни разрешения, ни запрета</text>
+<text x="93" y="293" fill="#39313e" font-size="20">Учитываются собственная компетенция</text>
+<text x="93" y="316" fill="#39313e" font-size="20">и неопределённость её границ.</text>
+<rect x="34" y="348" width="581" height="104" rx="13" fill="#f4e3df"/>
+<circle cx="64" cy="381" r="16" fill="#823e38"/>
+<text x="64" y="388" text-anchor="middle" fill="#fff" font-size="20" font-weight="700">3</text>
+<text x="93" y="384" fill="#231933" font-size="24" font-weight="700">Действие вопреки воле Конгресса</text>
+<text x="93" y="412" fill="#39313e" font-size="20">Проверяются собственные полномочия</text>
+<text x="93" y="435" fill="#39313e" font-size="20">с учётом компетенции законодателя.</text>
+<line x1="35" x2="614" y1="472" y2="472" stroke="#ad9eac"/>
+<text x="35" y="502" font-size="18" fill="#4a4155">343 U.S. 579, 635–638 (1952) · согласное мнение Р. Джексона</text>
+<text x="35" y="526" font-size="18" fill="#4a4155">Три ситуации, а не доли голосов судей.</text>
+</g></svg>

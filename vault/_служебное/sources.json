@@ -1125,7 +1125,7 @@
     "url": "https://www.ohchr.org/sites/default/files/Documents/Publications/Handouts/Handout4-2.pdf",
     "kind": "справочник",
     "coverage": {
-      "P-07": "Принципы независимого и беспристрастного рассмотрения."
+      "P-07": "Решение на основе фактов и права без неправомерного давления, назначение и гарантии."
     }
   },
   {
@@ -19245,6 +19245,51 @@
     "url": "https://research.un.org/en/undhr/draftingcommittee",
     "coverage": {
       "P-06": "Начальный состав редакционной группы и этапы подготовки."
+    }
+  },
+  {
+    "id": "P07-REV-REF-01",
+    "title": "Джеймс Мэдисон. Федералист № 47",
+    "kind": "Первичный источник",
+    "url": "https://avalon.law.yale.edu/18th_century/fed47.asp",
+    "coverage": {
+      "P-07": "Концентрация полномочий и допустимость частичного пересечения функций."
+    }
+  },
+  {
+    "id": "P07-REV-REF-02",
+    "title": "Джеймс Мэдисон. Федералист № 51",
+    "kind": "Первичный источник",
+    "url": "https://avalon.law.yale.edu/18th_century/fed51.asp?hl=en-US",
+    "coverage": {
+      "P-07": "Институциональные гарантии и мотивы сдерживания."
+    }
+  },
+  {
+    "id": "P07-REV-REF-04",
+    "title": "Монтескьё. О духе законов, книга XI",
+    "kind": "Первичный источник",
+    "url": "https://en.wikisource.org/wiki/The_Spirit_of_Laws_%281758%29/Book_XI",
+    "coverage": {
+      "P-07": "Глава 6, разделение функций и политическая свобода."
+    }
+  },
+  {
+    "id": "P07-REV-REF-05",
+    "title": "Верховный суд США. Youngstown Sheet & Tube Co. v. Sawyer, 343 U.S. 579",
+    "kind": "Первичный источник",
+    "url": "https://www.govinfo.gov/content/pkg/USREPORTS-343/pdf/USREPORTS-343-579.pdf",
+    "coverage": {
+      "P-07": "Итог, текст указа и отдельное согласное мнение Джексона."
+    }
+  },
+  {
+    "id": "P07-REV-REF-06",
+    "title": "Oyez. Youngstown Sheet & Tube v. Sawyer",
+    "kind": "Справочник",
+    "url": "https://www.oyez.org/cases/1940-1955/343us579",
+    "coverage": {
+      "P-07": "Дата и итог шесть против трёх."
     }
   }
 ]

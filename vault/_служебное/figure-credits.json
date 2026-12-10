@@ -2161,5 +2161,17 @@
     "credit": "Цифровая библиотека ООН, протокол A/RES/217(III)[A], 10 декабря 1948 года.",
     "url": "https://digitallibrary.un.org/record/670964?ln=en",
     "license": "CC BY 4.0"
+  },
+  "P-07.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема трёх основных функций власти.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
+  },
+  "P-07-fig3-jackson.svg": {
+    "kind": "data-figure",
+    "credit": "Согласное мнение Роберта Джексона, 343 U.S. 579, с. 635–638.",
+    "url": "https://www.govinfo.gov/content/pkg/USREPORTS-343/pdf/USREPORTS-343-579.pdf",
+    "license": "CC BY 4.0"
   }
 }
