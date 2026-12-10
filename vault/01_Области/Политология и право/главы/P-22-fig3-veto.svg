@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="325" viewBox="0 0 740 325" role="img" aria-labelledby="title description">
+<title id="title">Обе палаты США преодолели вето</title>
+<desc id="description">Из поданных голосов за и против, Палата 78,7 процента за, Сенат 86,2 процента. Оба результата выше двух третей.</desc>
+<rect width="740" height="325" rx="18" fill="#fbfaf6"/>
+<g font-family="system-ui, sans-serif" fill="#202c39">
+<text x="30" y="46" font-size="26" font-weight="700">Две трети нужны в каждой палате</text>
+<text x="30" y="78" font-size="19">Голоса за преодоление вето, H.R. 6395</text>
+<text x="30" y="116" font-size="20">Палата представителей</text>
+<text x="710" y="116" text-anchor="end" font-size="20" font-weight="700">322 из 409 · 78,7 %</text>
+<rect x="30" y="128" width="680" height="22" rx="6" fill="#e2e8e4"/>
+<rect x="30" y="128" width="535.4" height="22" rx="6" fill="#24796c"/>
+<path d="M483.3 124v30" stroke="#1b2b35" stroke-width="3"/>
+<text x="30" y="191" font-size="20">Сенат</text>
+<text x="710" y="191" text-anchor="end" font-size="20" font-weight="700">81 из 94 · 86,2 %</text>
+<rect x="30" y="203" width="680" height="22" rx="6" fill="#e2e8e4"/>
+<rect x="30" y="203" width="586.0" height="22" rx="6" fill="#24796c"/>
+<path d="M483.3 199v30" stroke="#1b2b35" stroke-width="3"/>
+<text x="483.3" y="253" text-anchor="middle" font-size="18">порог ⅔</text>
+<text x="30" y="293" font-size="17">Доли среди голосов «за» и «против», не от полного состава</text>
+</g></svg>

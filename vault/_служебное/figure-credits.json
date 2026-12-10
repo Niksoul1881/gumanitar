@@ -2318,5 +2318,11 @@
     "credit": "Кард и Крюгер, табл. 3, строка 3. Изменение среднего FTE на ресторан.",
     "url": "https://webdoc.agsci.colostate.edu/koontz/arec-econ535/papers/Card%20Krueger%20%28AER%201994%29.pdf",
     "license": "CC BY 4.0"
+  },
+  "P-22-fig3-veto.svg": {
+    "kind": "data-figure",
+    "credit": "Палата представителей, голосование 253 (322–87) и Сенат США, голосование 292 (81–13).",
+    "url": "https://clerk.house.gov/evs/2020/roll253",
+    "license": "CC BY 4.0"
   }
 }

@@ -1332,7 +1332,7 @@
     "url": "https://www.archives.gov/founding-docs/constitution-transcript",
     "kind": "официальный источник",
     "coverage": {
-      "P-22": "Исполнительная власть, президентский срок и импичмент.",
+      "P-22": "Статьи I и II. Вето, импичмент и отдельный порядок президентского мандата.",
       "X-20": "Статьи I–III и VI, полномочия, принятие закона и верховенство.",
       "X-21": "Статья II о процедуре согласия на договор.",
       "H-23": "Сопоставление названного акта, исторического контекста и его следов в документах."
@@ -1343,18 +1343,14 @@
     "title": "House of Commons Library. Commanding confidence",
     "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-10915/",
     "kind": "официальный источник",
-    "coverage": {
-      "P-22": "Доверие Палаты общин и последствия его утраты."
-    }
+    "coverage": {}
   },
   {
     "id": "FR-CONSTITUTION",
     "title": "Légifrance. Constitution du 4 octobre 1958",
     "url": "https://www.legifrance.gouv.fr/loda/texte_lc/LEGITEXT000006071194/",
     "kind": "официальный источник",
-    "coverage": {
-      "P-22": "Назначение премьера и ответственность правительства по статьям 8, 20, 49 и 50."
-    }
+    "coverage": {}
   },
   {
     "id": "GERMANY-BASIC-LAW",
@@ -1362,7 +1358,6 @@
     "url": "https://www.gesetze-im-internet.de/englisch_gg/englisch_gg.html",
     "kind": "официальный источник",
     "coverage": {
-      "P-22": "Избрание канцлера и конструктивный вотум по статьям 63 и 67.",
       "P-08": "Статьи 1, 20, 94, 100: достоинство, социальное государство, полномочия и конкретный контроль."
     }
   },
@@ -20001,6 +19996,96 @@
     "url": "https://users.ssc.wisc.edu/~gwallace/Papers/Dube%20et%20al.%20%282010%29.pdf",
     "coverage": {
       "P-21": "Смежные округа, период 1990–2006 и статистика QCEW."
+    }
+  },
+  {
+    "id": "P22-REV-REF-02",
+    "title": "Палата представителей США. Голосование 253",
+    "kind": "Первичный источник",
+    "url": "https://clerk.house.gov/evs/2020/roll253",
+    "coverage": {
+      "P-22": "322 против 87 по преодолению вето, 28 декабря 2020 года."
+    }
+  },
+  {
+    "id": "P22-REV-REF-03",
+    "title": "Сенат США. Голосование 292",
+    "kind": "Первичный источник",
+    "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1162/vote_116_2_00292.htm",
+    "coverage": {
+      "P-22": "81 против 13, преодоление вето, 1 января 2021 года."
+    }
+  },
+  {
+    "id": "P22-REV-REF-04",
+    "title": "Библиотека Палаты общин. Commanding confidence",
+    "kind": "Парламентский обзор",
+    "url": "https://commonslibrary.parliament.uk/research-briefings/CBP-10915/",
+    "coverage": {
+      "P-22": "Конвенция о доверии, назначение премьера, утрата доверия."
+    }
+  },
+  {
+    "id": "P22-REV-REF-05",
+    "title": "Палата общин. Hansard, 28 марта 1979 года",
+    "kind": "Первичный источник",
+    "url": "https://api.parliament.uk/historic-hansard/commons/1979/mar/28/her-majestys-government-opposition-motion",
+    "coverage": {
+      "P-22": "Ход дебатов, 311 против 310, заявление Каллагана."
+    }
+  },
+  {
+    "id": "P22-REV-REF-06",
+    "title": "Великобритания. Dissolution and Calling of Parliament Act 2022",
+    "kind": "Первичный источник",
+    "url": "https://www.legislation.gov.uk/ukpga/2022/11/contents",
+    "coverage": {
+      "P-22": "Отмена Fixed-term Parliaments Act 2011 и восстановление прежней прерогативы."
+    }
+  },
+  {
+    "id": "P22-REV-REF-07",
+    "title": "Légifrance. Конституция Франции 1958 года",
+    "kind": "Первичный источник",
+    "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356/",
+    "coverage": {
+      "P-22": "Статьи 8, 20, 49 и 50 о назначении премьера, ответственности и резолюции порицания."
+    }
+  },
+  {
+    "id": "P22-REV-REF-08",
+    "title": "Национальное собрание Франции. Стенограмма 4 декабря 2024 года",
+    "kind": "Первичный источник",
+    "url": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/session-ordinaire-de-2024-2025/seance-du-mercredi-04-decembre-2024",
+    "coverage": {
+      "P-22": "331 при пороге 288, отклонение согласованного текста и действие статьи 50."
+    }
+  },
+  {
+    "id": "P22-REV-REF-09",
+    "title": "Сенат Франции. Годовой отчёт 2024–2025",
+    "kind": "Первичный источник",
+    "url": "https://www.senat.fr/fileadmin/cru-1771941570/Seance/Statistiques/Rapport_annuel/2024-2025/Tome_I.pdf#page=152",
+    "coverage": {
+      "P-22": "Парламентская последовательность, подача отставки 5 декабря."
+    }
+  },
+  {
+    "id": "P22-REV-REF-10",
+    "title": "ФРГ. Основной закон",
+    "kind": "Первичный источник",
+    "url": "https://www.gesetze-im-internet.de/englisch_gg/print_englisch_gg.html",
+    "coverage": {
+      "P-22": "Статьи 50–51, 63, 67, 68 и 77 об участии земель, канцлере и законодательстве."
+    }
+  },
+  {
+    "id": "P22-REV-REF-11",
+    "title": "Бундестаг. Стенограмма от 1 октября 1982 года",
+    "kind": "Первичный источник",
+    "url": "https://dserver.bundestag.de/btp/09/09118.pdf",
+    "coverage": {
+      "P-22": "Голосование по кандидатуре Гельмута Коля и объявление результата."
     }
   }
 ]
