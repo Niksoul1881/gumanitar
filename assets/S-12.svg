@@ -1,1 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="340" viewBox="0 0 900 340" role="img" aria-labelledby="t"><title id="t">Приглашения на собеседование: 9,65% и 6,45%</title><rect width="900" height="340" rx="18" fill="#192b39"/><g fill="#f3f0e5" font-family="system-ui,sans-serif"><text x="35" y="46" font-size="26">Как работодатели отвечали на резюме</text><text x="35" y="80" font-size="17">Доля приглашений на собеседование, % отправленных резюме</text><path d="M296 109V249" stroke="#f3f0e5" stroke-width="2"/><text x="35" y="153" font-size="17">Имена, типичные для белых</text><text x="35" y="220" font-size="17">Имена, типичные для чернокожих</text><rect x="297" y="129" width="482.5" height="33" fill="#e9b564"/><rect x="297" y="196" width="322.5" height="33" fill="#a2d4d7"/><text x="791" y="152" font-size="18">9,65%</text><text x="631" y="219" font-size="18">6,45%</text><text x="35" y="296" font-size="16" fill="#b5d6e5">Bertrand и Mullainathan, 2004, таблица 1. Категории сигналов имён из исследования.</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="325" viewBox="0 0 640 325" role="img" aria-labelledby="name details">
+<title id="name">Отклики в эксперименте с резюме</title>
+<desc id="details">Отклики на два сигнала имени: 9,65% и 6,45%. Найм не измерялся.</desc>
+<rect width="640" height="325" fill="#ffffff"/>
+<g fill="#152539" font-family="DejaVu Sans, Arial, sans-serif">
+<text x="60" y="38" font-size="29" font-weight="700">Отклики на резюме</text>
+<text x="60" y="66" font-size="18">Доля заявок, на которые ответили</text>
+<path d="M60 106V250 M175 106V250 M290 106V250 M405 106V250 M520 106V250" stroke="#d4dce4"/>
+<text x="60" y="99" font-size="19">Имена, ассоциированные с белыми американцами</text>
+<rect x="60" y="109" width="443.90" height="31" rx="3" fill="#155a84"/><text x="513.90" y="131" fill="#152539" font-size="18" font-weight="600">9,65%</text>
+<text x="60" y="181" font-size="19">Имена, ассоциированные с чернокожими американцами</text>
+<rect x="60" y="191" width="296.70" height="31" rx="3" fill="#99451b"/><text x="366.70" y="213" fill="#152539" font-size="18" font-weight="600">6,45%</text>
+<path d="M60 250H520" stroke="#4b5c6e"/>
+<g text-anchor="middle" font-size="15"><text x="60" y="269">0%</text><text x="175" y="269">2,5%</text><text x="290" y="269">5%</text><text x="405" y="269">7,5%</text><text x="520" y="269">10%</text></g>
+<text x="60" y="301" font-size="16">Бертран и Муллайнатан, 2004, таблица 1. По 2 435 заявок.</text>
+</g></svg>
