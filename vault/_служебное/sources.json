@@ -17251,5 +17251,50 @@
     "coverage": {
       "A-06": "Эпиметей, Пандора, сосуд и тяготы человеческой жизни, стихи 42–105."
     }
+  },
+  {
+    "id": "A07-REV-04",
+    "title": "Бреннер, Лаплант и Рид. Sources of Inconsistency in the Measurement of Religious Affiliation, таблица 2",
+    "url": "https://research-portal.uu.nl/ws/portalfiles/portal/248171682/srad048.pdf#page=9",
+    "kind": "рецензируемая статья",
+    "coverage": {
+      "A-07": "Опросный эксперимент, два вопроса и агрегированные доли."
+    }
+  },
+  {
+    "id": "A07-REV-05",
+    "title": "Бреннер, Лаплант и Рид. Когнитивные интервью",
+    "url": "https://research-portal.uu.nl/ws/portalfiles/portal/248171682/srad048.pdf#page=13",
+    "kind": "рецензируемая статья",
+    "coverage": {
+      "A-07": "Сопоставление самоописания, практики и значения формулировки, с. 415–417."
+    }
+  },
+  {
+    "id": "A07-REV-06",
+    "title": "Pew Research Center. Spirituality Among Americans",
+    "url": "https://www.pewresearch.org/religion/2023/12/07/spirituality-among-americans/",
+    "kind": "опрос Pew Research Center",
+    "coverage": {
+      "A-07": "Описание исследования и выборки 2023 года."
+    }
+  },
+  {
+    "id": "A07-REV-07",
+    "title": "Pew Research Center. Spirituality Among Americans: Methodology",
+    "url": "https://www.pewresearch.org/religion/2023/12/07/spirituality-methodology/",
+    "kind": "опрос Pew Research Center",
+    "coverage": {
+      "A-07": "Правило построения категорий и сравнение с альтернативной классификацией."
+    }
+  },
+  {
+    "id": "A07-REV-08",
+    "title": "Pew Research Center. Who are spiritual but not religious Americans?",
+    "url": "https://www.pewresearch.org/religion/2023/12/07/who-are-spiritual-but-not-religious-americans/",
+    "kind": "опрос Pew Research Center",
+    "coverage": {
+      "A-07": "Отдельный показатель религиозной принадлежности среди группы."
+    }
   }
 ]

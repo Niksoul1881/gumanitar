@@ -1842,5 +1842,11 @@
     "credit": "Авторская схема по двум текстам Гесиода (Теогония, 535–616; Труды и дни, 42–105).",
     "url": "https://chs.harvard.edu/primary-source/hesiod-theogony-sb/",
     "license": "Как у главы."
+  },
+  "A-07-fig4-affiliation.svg": {
+    "kind": "data-figure",
+    "credit": "Авторский график по Brenner, LaPlante & Reed, таблица 2.",
+    "url": "https://research-portal.uu.nl/ws/portalfiles/portal/248171682/srad048.pdf#page=9",
+    "license": "Как у главы."
   }
 }
