@@ -2088,5 +2088,11 @@
     "credit": "Первоначальный текст закона FLSA 1938 года, § 7(a).",
     "url": "https://www.govinfo.gov/content/pkg/STATUTE-52/pdf/STATUTE-52-Pg1060.pdf#page=4",
     "license": "CC BY 4.0"
+  },
+  "F-29-fig6-claim-channels.svg": {
+    "kind": "data-figure",
+    "credit": "DWP, Universal Credit Full Service Claimant Survey, первая волна, рисунок 4.1.",
+    "url": "https://assets.publishing.service.gov.uk/media/5b1a4f9eed915d2cc380163f/universal-credit-full-service-claimant-survey.pdf#page=31",
+    "license": "CC BY 4.0"
   }
 }

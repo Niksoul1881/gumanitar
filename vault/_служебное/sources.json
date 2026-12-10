@@ -8480,7 +8480,7 @@
     "kind": "Источник",
     "url": "https://plato.stanford.edu/entries/beauvoir/",
     "coverage": {
-      "F-29": "Структуры опыта, свобода и фактичность."
+      "F-29": "Свобода, конкретная ситуация и отношения с другими."
     }
   },
   {
@@ -8489,7 +8489,7 @@
     "kind": "Источник",
     "url": "https://plato.stanford.edu/entries/existentialism/",
     "coverage": {
-      "F-29": "Структуры опыта, свобода и фактичность."
+      "F-29": "Фактичность, ситуация, выбор и дурная вера."
     }
   },
   {
@@ -8498,7 +8498,7 @@
     "kind": "Источник",
     "url": "https://plato.stanford.edu/entries/phenomenology/",
     "coverage": {
-      "F-29": "Структуры опыта, свобода и фактичность."
+      "F-29": "Цели феноменологического описания и роль интенциональности."
     }
   },
   {
@@ -18801,6 +18801,51 @@
     "url": "https://web.viu.ca/johnstoi/nietzsche/genealogy2.htm",
     "coverage": {
       "F-28": "§§ 12–13: невыводимость происхождения из поздней функции."
+    }
+  },
+  {
+    "id": "F29-REV-REF-04",
+    "title": "DWP. Universal Credit Full Service Claimant Survey, рис. 4.1",
+    "kind": "Первичный источник",
+    "url": "https://assets.publishing.service.gov.uk/media/5b1a4f9eed915d2cc380163f/universal-credit-full-service-claimant-survey.pdf#page=31",
+    "coverage": {
+      "F-29": "Пять способов подачи заявления по результатам первой волны, 1 014 ответивших."
+    }
+  },
+  {
+    "id": "F29-REV-REF-05",
+    "title": "Эдмунд Гуссерль. Идеи к чистой феноменологии I",
+    "kind": "Первичный источник",
+    "url": "https://kotenshobou.org/genten/husserl-ideen-1-genten",
+    "coverage": {
+      "F-29": "§§ 41–44: явление по сторонам и вещь."
+    }
+  },
+  {
+    "id": "F29-REV-REF-06",
+    "title": "Мартин Хайдеггер. Бытие и время",
+    "kind": "Первичный источник",
+    "url": "https://web.english.upenn.edu/~cavitch/pdf-library/Heidegger_Sein_und_Zeit.pdf#page=87",
+    "coverage": {
+      "F-29": "§§ 15–16: подручность и разновидности нарушения повседневного пользования."
+    }
+  },
+  {
+    "id": "F29-REV-REF-07",
+    "title": "Жан-Поль Сартр. Экзистенциализм — это гуманизм",
+    "kind": "Первичный источник",
+    "url": "https://www.marxists.org/reference/archive/sartre/works/exist/sartre.htm",
+    "coverage": {
+      "F-29": "Неоднозначный выбор молодого человека во время войны."
+    }
+  },
+  {
+    "id": "F29-REV-REF-08",
+    "title": "Симона де Бовуар. Этика двусмысленности, часть II",
+    "kind": "Первичный источник",
+    "url": "https://www.marxists.org/reference/subject/ethics/de-beauvoir/ambiguity/ch02.htm",
+    "coverage": {
+      "F-29": "Этическая взаимозависимость и свобода другого."
     }
   }
 ]
