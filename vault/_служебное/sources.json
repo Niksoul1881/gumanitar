@@ -2232,7 +2232,7 @@
     "url": "https://owl.purdue.edu/owl/general_writing/the_writing_process/feedback/editor-reviewer_feedback.html",
     "kind": "учебный источник",
     "coverage": {
-      "R-08": "Приоритет смысловых и структурных исправлений."
+      "R-08": "Приоритет крупных правок, работа с конфликтующими комментариями и журнал изменений."
     }
   },
   {
@@ -2241,7 +2241,7 @@
     "url": "https://owl.purdue.edu/owl/general_writing/the_writing_process/proofreading/proofreading_for_errors.html",
     "kind": "учебный источник",
     "coverage": {
-      "R-08": "Способы отдельной финальной вычитки."
+      "R-08": "Отдельные проверки ошибок в финальном тексте."
     }
   },
   {
@@ -22279,6 +22279,24 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/38008266/",
     "coverage": {
       "R-07": "Тест понимания двух текстов, различия в процентных пунктах и интервалы неопределённости."
+    }
+  },
+  {
+    "id": "R08-REV-REF-03",
+    "title": "EPA — Response to the Petitions to Reconsider, раздел 2.1.3",
+    "kind": "Первичный документ",
+    "url": "https://www.epa.gov/sites/default/files/2021-05/documents/response-volume2.pdf#page=9",
+    "coverage": {
+      "R-08": "Воспроизведённое заявление IPCC от 20 января 2010 года и разбор охвата исправления."
+    }
+  },
+  {
+    "id": "R08-REV-REF-04",
+    "title": "Federal Register, 13 августа 2010, с. 49577",
+    "kind": "Первичный документ",
+    "url": "https://www.govinfo.gov/content/pkg/FR-2010-08-13/pdf/2010-19153.pdf#page=22",
+    "coverage": {
+      "R-08": "Документирование ошибки с датой 2035 и границ исправления."
     }
   }
 ]
