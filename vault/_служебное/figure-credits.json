@@ -1824,5 +1824,11 @@
     "credit": "Авторский график по ONS, Families in England and Wales, раздел 6.",
     "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/families/articles/familiesinenglandandwales/census2021",
     "license": "Как у главы."
+  },
+  "A-04-fig3-mailing.svg": {
+    "kind": "data-figure",
+    "credit": "Авторский график по Falk, 2007, Gift-Exchange in the Field, таблица I.",
+    "url": "https://www.iza.org/files/ectra_falk_gift-exchange.pdf#page=5",
+    "license": "Как у главы."
   }
 }
