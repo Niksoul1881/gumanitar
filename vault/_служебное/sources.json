@@ -7994,7 +7994,8 @@
     "kind": "Источник",
     "url": "https://www.gutenberg.org/files/11224/11224-h/11224-h.htm",
     "coverage": {
-      "F-11": "Классический утилитаризм Бентама и Милля."
+      "F-11": "Классический утилитаризм Бентама и Милля.",
+      "F-10": "Глава II: благополучие всех затронутых, а не только действующего."
     }
   },
   {
@@ -18069,6 +18070,51 @@
     "url": "https://www.uvm.edu/~lderosse/courses/metaph/Parfit%281971%29.pdf",
     "coverage": {
       "F-09": "Разделение и различение тождества и практической заботы о выживании."
+    }
+  },
+  {
+    "id": "F10-REF-04",
+    "title": "Аристотель. Никомахова этика, книга II",
+    "kind": "Первичный источник",
+    "url": "https://classics.mit.edu/Aristotle/nicomachaen.2.ii.html",
+    "coverage": {
+      "F-10": "Добродетель, привычка и мера, не сводимая к арифметическому среднему."
+    }
+  },
+  {
+    "id": "F10-REF-05",
+    "title": "Аристотель. Никомахова этика, книга VI",
+    "kind": "Первичный источник",
+    "url": "https://classics.mit.edu/Aristotle/nicomachaen.6.vi.html",
+    "coverage": {
+      "F-10": "Практическая мудрость и суждение об обстоятельствах."
+    }
+  },
+  {
+    "id": "F10-REF-06",
+    "title": "CFPB. Wells Fargo Bank Consent Order, September 8, 2016",
+    "kind": "Первичный источник",
+    "url": "https://files.consumerfinance.gov/f/documents/092016_cfpb_WFBconsentorder.pdf",
+    "coverage": {
+      "F-10": "Пункты 14–16 и 23: типы нарушения, период анализа и две оценки."
+    }
+  },
+  {
+    "id": "F10-REF-07",
+    "title": "Иммануил Кант. Основоположение к метафизике нравов",
+    "kind": "Первичный источник",
+    "url": "https://www.gutenberg.org/cache/epub/5682/pg5682-images.html",
+    "coverage": {
+      "F-10": "Раздел II: формулы универсального закона и человечества."
+    }
+  },
+  {
+    "id": "F10-REF-08",
+    "title": "Wells Fargo Independent Directors’ Sales Practices Investigation Report (SEC, 2017)",
+    "kind": "Отчёт",
+    "url": "https://www.sec.gov/Archives/edgar/data/72971/000119312517118654/d375947ddefa14a.htm",
+    "coverage": {
+      "F-10": "Давление планов, стимулы, организационная структура и объявленные изменения."
     }
   }
 ]
