@@ -13411,5 +13411,113 @@
     "coverage": {
       "H-23": "Источник к конкретному документу, предмету или месту, указанному в главе."
     }
+  },
+  {
+    "id": "SMG-WATT-CONDENSER-1765",
+    "title": "Science Museum Group, Watt’s second separate condenser",
+    "url": "https://collection.sciencemuseumgroup.org.uk/objects/co50928/watts-second-separate-condenser-1765-condensers",
+    "kind": "историческое исследование, каталог или реестр",
+    "coverage": {
+      "H-24": "Модель, атрибуция, дата 1765 года."
+    }
+  },
+  {
+    "id": "SMG-WATT-PATENT-1769",
+    "title": "Science Museum Group, James Watt",
+    "url": "https://collection.sciencemuseumgroup.org.uk/people/cp37593/james-watt",
+    "kind": "историческое исследование, каталог или реестр",
+    "coverage": {
+      "H-24": "Разработка отдельной камеры конденсации, патент 1769 года."
+    }
+  },
+  {
+    "id": "PENNY-1836-JENNY",
+    "title": "The Penny Magazine, 9 July 1836, Spinning Jenny",
+    "url": "https://commons.wikimedia.org/wiki/File%3APenny_Magazine_1836_269_Hargreaves%27_Spinning_Jenny.jpg",
+    "kind": "историческое исследование, каталог или реестр",
+    "coverage": {
+      "H-24": "Гравюра усовершенствованной модели, дата, происхождение, Public Domain Mark 1.0."
+    }
+  },
+  {
+    "id": "ALLEN-SPINNING-WHEELS",
+    "title": "Allen, Spinning their wheels",
+    "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/ehr.12850",
+    "kind": "историческое исследование, каталог или реестр",
+    "coverage": {
+      "H-24": "Проверка состава сравниваемых групп, возражения к интерпретации источников оплаты."
+    }
+  },
+  {
+    "id": "HUMPHRIES-SCHNEIDER-LOSING-THREAD",
+    "title": "Humphries and Schneider, Losing the thread",
+    "url": "https://ora.ox.ac.uk/objects/uuid%3A16dffa03-cdee-42ad-b34f-9811b92412ca",
+    "kind": "историческое исследование, каталог или реестр",
+    "coverage": {
+      "H-24": "Ответ на возражения Аллена о репрезентативности и оценке оплаты и производительности."
+    }
+  },
+  {
+    "id": "HUMPHRIES-SCHNEIDER-SPINNING",
+    "title": "Humphries and Schneider, Spinning the Industrial Revolution",
+    "url": "https://ora.ox.ac.uk/objects/uuid%3A4f321519-a0b7-4879-a521-139cbca81b25",
+    "kind": "историческое исследование, каталог или реестр",
+    "coverage": {
+      "H-24": "Архивная оценка оплаты и производительности ручного прядения и расхождение с тезисом Аллена."
+    }
+  },
+  {
+    "id": "ALLEN-TRANSPORT-COAL-2023",
+    "title": "Allen, The Transportation Revolution and the English Coal Industry",
+    "url": "https://www.cambridge.org/core/journals/journal-of-economic-history/article/transportation-revolution-and-the-english-coal-industry-16951842-a-geographical-approach/466EB05BBF01300DD05E135CA6151C94",
+    "kind": "историческое исследование, каталог или реестр",
+    "coverage": {
+      "H-24": "Сопоставление цен у шахты, стоимости перевозки и цен для покупателей."
+    }
+  },
+  {
+    "id": "HEBLICH-REDDING-VOTH-W30451",
+    "title": "Heblich, Redding and Voth, Slavery and the British Industrial Revolution",
+    "url": "https://www.nber.org/papers/w30451",
+    "kind": "историческое исследование, каталог или реестр",
+    "coverage": {
+      "H-24": "Рабочая статья, данные о компенсациях, способ оценивания, контрфактическая модель."
+    }
+  },
+  {
+    "id": "ALLEN-JENNY-WP-P11",
+    "title": "Allen, The Industrial Revolution in Miniature, working paper 375, p. 11",
+    "url": "https://www.nuff.ox.ac.uk/Users/Allen/unpublished/jenny5-dp.pdf#page=12",
+    "kind": "историческое исследование, каталог или реестр",
+    "coverage": {
+      "H-24": "Параметры загрузки и прироста производительности, трактовка расчётной доходности."
+    }
+  },
+  {
+    "id": "ALLEN-JENNY-WP-T1",
+    "title": "Allen, The Industrial Revolution in Miniature, working paper 375, table 1",
+    "url": "https://www.nuff.ox.ac.uk/Users/Allen/unpublished/jenny5-dp.pdf#page=18",
+    "kind": "историческое исследование, каталог или реестр",
+    "coverage": {
+      "H-24": "Расчётные сценарии по стране, загрузке и приросту выработки."
+    }
+  },
+  {
+    "id": "STYLES-SPINNING-JENNY-2020",
+    "title": "Styles, The Rise and Fall of the Spinning Jenny",
+    "url": "https://www.tandfonline.com/doi/full/10.1080/00404969.2020.1812472",
+    "kind": "историческое исследование, каталог или реестр",
+    "coverage": {
+      "H-24": "Отраслевой состав и технические задачи, локальные и международные сравнения."
+    }
+  },
+  {
+    "id": "UCL-LEGACIES-BRITISH-SLAVERY",
+    "title": "UCL, Legacies of British Slavery",
+    "url": "https://www.ucl.ac.uk/social-historical-sciences/history/research/research-projects-and-centres/centre-study-legacies-british-slavery-cslbs/cslbs-projects-and-partners/legacies-british-slave-ownership",
+    "kind": "историческое исследование, каталог или реестр",
+    "coverage": {
+      "H-24": "Реестры компенсаций, авторы, условия использования данных."
+    }
   }
 ]

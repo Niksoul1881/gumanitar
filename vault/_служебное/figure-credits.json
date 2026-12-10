@@ -737,5 +737,23 @@
     "credit": "Вводная хронология автора проекта по документам двух революций.",
     "url": "https://www.archives.gov/founding-docs/declaration-transcript",
     "license": "Как у главы"
+  },
+  "H-24-jenny.png": {
+    "kind": "illustrative",
+    "credit": "The Penny Magazine, 9 июля 1836, неизвестный гравёр. Позднее изображение коммерческого варианта прядильной машины.",
+    "url": "https://commons.wikimedia.org/wiki/File%3APenny_Magazine_1836_269_Hargreaves%27_Spinning_Jenny.jpg",
+    "license": "Public Domain Mark 1.0"
+  },
+  "H-24-fig3-jenny-allen.svg": {
+    "kind": "data-figure",
+    "credit": "График автора проекта по расчётным сценариям Роберта Аллена, Oxford Working Paper 375, таблица 1.",
+    "url": "https://www.nuff.ox.ac.uk/Users/Allen/unpublished/jenny5-dp.pdf#page=18",
+    "license": "График как у главы. Источник чисел указан."
+  },
+  "H-24.svg": {
+    "kind": "data-figure",
+    "credit": "График автора проекта по таблице 1 исследования угля и шерстяного производства в Глостершире. Значения выпуска восходят к региональным оценкам Сидни Полларда.",
+    "url": "https://ora.ox.ac.uk/objects/uuid%3Af542b099-398f-45df-b564-57f627615b2c/files/rt148fh48b#page=4",
+    "license": "График как у главы. Источник чисел указан."
   }
 }

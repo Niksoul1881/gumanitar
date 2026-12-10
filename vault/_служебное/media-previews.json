@@ -603,5 +603,20 @@
         "sha256": "5ccbff8f82398f22a6fcd7f79c873255c8d6716264f00c19f219a976788230fe"
       }
     ]
+  },
+  "H-24-jenny.png": {
+    "original": "1d4d5fa304340c5ff7eff9ca48298a3fa2254e1588a3a180b25b5929496edb0a",
+    "variants": [
+      {
+        "file": "H-24-jenny-d641dcc90c42-480.webp",
+        "width": 480,
+        "sha256": "691ca4caa86b68667917673fa14197ecb2ae30d167dc5845b4ccb9715c1bce53"
+      },
+      {
+        "file": "H-24-jenny-d641dcc90c42-1340.webp",
+        "width": 1340,
+        "sha256": "3ae8dc8b9766b47dde2a0f484c0f30b7bfd4222f81f58c528d905c111f51c96f"
+      }
+    ]
   }
 }
