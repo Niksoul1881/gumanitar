@@ -1,4 +1,19 @@
 {
+  "A-10-frontispiece.png": {
+    "original": "fa072846bad0770b8d88dbc4bcab96938588a84c33d1746499c075aeb742c9a0",
+    "variants": [
+      {
+        "file": "A-10-frontispiece-f4ac435bfa61-480.webp",
+        "width": 480,
+        "sha256": "1c04bec56cb3bad3b9bd067274b3c594b5c119bfcb03ac8487b0ebdaeee3a5ce"
+      },
+      {
+        "file": "A-10-frontispiece-f4ac435bfa61-960.webp",
+        "width": 960,
+        "sha256": "66cf94233265ca020a18f746b089128eac49fe0dc96f602d00551f94dff43545"
+      }
+    ]
+  },
   "X-01-map.png": {
     "original": "28cebf92746d2d63419ba30e993f6d11efbf1e2f07ba4d806d57dfafa0ff9594",
     "variants": [

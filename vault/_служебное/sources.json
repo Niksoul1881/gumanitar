@@ -7541,9 +7541,7 @@
     "title": "agonzalez.web.wesleyan.edu Clifford_PredicamentCulture.pdf#page=37",
     "kind": "Источник",
     "url": "https://agonzalez.web.wesleyan.edu/span264/texts/Clifford_PredicamentCulture.pdf#page=37",
-    "coverage": {
-      "A-10": "Ориентализм, колониальное знание и критика Саида."
-    }
+    "coverage": {}
   },
   {
     "id": "A10-REF-02",
@@ -7568,18 +7566,14 @@
     "title": "theagora.study w_orientalism_reverse",
     "kind": "Источник",
     "url": "https://theagora.study/w/w_orientalism_reverse/",
-    "coverage": {
-      "A-10": "Ориентализм, колониальное знание и критика Саида."
-    }
+    "coverage": {}
   },
   {
     "id": "A10-REF-05",
     "title": "www.loc.gov ?st=gallery",
     "kind": "Источник",
     "url": "https://www.loc.gov/resource/gdcwdl.wdl_02410/?st=gallery",
-    "coverage": {
-      "A-10": "Ориентализм, колониальное знание и критика Саида."
-    }
+    "coverage": {}
   },
   {
     "id": "A10-REF-06",
@@ -17395,6 +17389,94 @@
     "kind": "методика опроса",
     "coverage": {
       "A-09": "Проверка сопоставимости волн дополнительным телефонным опросом."
+    }
+  },
+  {
+    "id": "A10-SOURCE-01",
+    "title": "BnF. Цветная гравюра Луи-Жана Алле, 1825",
+    "kind": "Каталог",
+    "url": "https://catalogue.bnf.fr/ark:/12148/cb48605819f",
+    "coverage": {
+      "A-10": "Атрибуция, дата и связь со вторым изданием."
+    }
+  },
+  {
+    "id": "A10-SOURCE-02",
+    "title": "Wikimedia Commons. Цветной лист второго издания «Описания Египта»",
+    "kind": "Первичный источник",
+    "url": "https://commons.wikimedia.org/wiki/File%3ADescription_de_l%27%C3%89gypte_Frontispiece.png",
+    "coverage": {
+      "A-10": "Надпись на гравюре и композиционный анализ. Дату экземпляра уточняет BnF."
+    }
+  },
+  {
+    "id": "A10-SOURCE-03",
+    "title": "Принстонский университет. Издание хроники аль-Джабарти",
+    "kind": "Каталог",
+    "url": "https://nes.princeton.edu/publications/al-jabartis-history-egypt-edited-and-introduction-jane-hathaway",
+    "coverage": {}
+  },
+  {
+    "id": "A10-SOURCE-04",
+    "title": "Британский музей. Путеводитель по выставке о дешифровке египетского письма",
+    "kind": "Музейный каталог",
+    "url": "https://www.britishmuseum.org/sites/default/files/2022-10/Hieroglyphs_unlocking_ancient_Egypt_large_print_guide_The_British_Museum.pdf#page=23",
+    "coverage": {
+      "A-10": "Египетское постановление, три письма и другие копии декрета."
+    }
+  },
+  {
+    "id": "A10-SOURCE-05",
+    "title": "Британский музей. Экземпляр соглашения о капитуляции в Александрии",
+    "kind": "Музейный каталог",
+    "url": "https://www.britishmuseum.org/sites/default/files/2022-10/Hieroglyphs_unlocking_ancient_Egypt_large_print_guide_The_British_Museum_2.pdf#page=39",
+    "coverage": {
+      "A-10": "Статья 16 и происхождение документа, The National Archives WO 1/345."
+    }
+  },
+  {
+    "id": "A10-SOURCE-06",
+    "title": "Cambridge History of the Napoleonic Wars. Crossing Borders",
+    "kind": "Исследование",
+    "url": "https://www.cambridge.org/core/books/abs/cambridge-history-of-the-napoleonic-wars/crossing-borders-encounters-with-the-other/199D5C5034F30BCE53BD8938E8A7C0C5",
+    "coverage": {
+      "A-10": "Каирский хронист аль-Джабарти и оценка французской экспедиции."
+    }
+  },
+  {
+    "id": "A10-READ-01",
+    "title": "Клиффорд. Рецензия на «Ориентализм», History and Theory, 1980",
+    "kind": "Рецензия",
+    "url": "https://www.jstor.org/stable/2504800",
+    "coverage": {
+      "A-10": "Критика слишком широкого охвата и степени последовательности модели."
+    }
+  },
+  {
+    "id": "A10-READ-02",
+    "title": "Аль-Азм. Ориентализм и ориентализм наоборот",
+    "kind": "Эссе",
+    "url": "https://libcom.org/article/orientalism-and-orientalism-reverse-sadik-jalal-al-azm",
+    "coverage": {
+      "A-10": "Разбор сохранения сущностного противопоставления при смене оценки."
+    }
+  },
+  {
+    "id": "A10-READ-03",
+    "title": "Историческая служба Минобороны Франции. «Описание Египта», первый том листов о древностях",
+    "kind": "Первичный источник",
+    "url": "https://bibliotheques-numeriques.defense.gouv.fr/shd/document/c15e3a69-4879-480d-b909-e885ac57b789?cote=R%C3%A9serve+54&portal=332254",
+    "coverage": {
+      "A-10": "Экземпляр первого тома первого издания, 1809, цифровая копия."
+    }
+  },
+  {
+    "id": "A10-READ-04",
+    "title": "Markus Wiener Publishers. Избранные главы аль-Джабарти в редакции Джейн Хэтэуэй",
+    "kind": "Каталог",
+    "url": "https://markuswiener.com/books/al-jabartis-history-of-egypt/",
+    "coverage": {
+      "A-10": "Издание фрагментов хроники, включая французскую оккупацию."
     }
   }
 ]
