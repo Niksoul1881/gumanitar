@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="598" height="535" viewBox="0 0 598 535" role="img" aria-labelledby="h d">
+<title id="h">Карибский кризис: даты переговоров и последующего соглашения</title>
+<desc id="d">В октябре 1962 года публичное обращение, встреча и объявление советского решения. В ноябре снят карантин. В июне 1963 года подписано соглашение об установлении прямой связи.</desc>
+<rect width="598" height="535" fill="#fcf8ee" rx="16"/>
+<g font-family="system-ui, sans-serif">
+<text x="29" y="46" fill="#233b32" font-size="27" font-weight="750">Кризис и то, что было после</text>
+<text x="29" y="77" fill="#42594d" font-size="15">Порядок событий, интервалы не в масштабе</text>
+<path d="M40 118V350" stroke="#718f96" stroke-width="2"/>
+<path d="M40 358V439" stroke="#a27e6d" stroke-width="2" stroke-dasharray="4 5"/>
+<rect x="24" y="413" width="550" height="64" rx="9" fill="#f3e7d8"/>
+<circle cx="40" cy="124" r="6" fill="#2e596a" stroke="#fcf8ee" stroke-width="2"/>
+<text x="58" y="130" fill="#2e596a" font-weight="680" font-size="16">22.10.1962</text>
+<text x="164" y="130" fill="#243f35" font-weight="700" font-size="18">Публичное обращение Кеннеди</text>
+<text x="164" y="154" fill="#3e544b" font-size="15">Кризис становится открытым.</text><circle cx="40" cy="199" r="6" fill="#2e596a" stroke="#fcf8ee" stroke-width="2"/>
+<text x="58" y="205" fill="#2e596a" font-weight="680" font-size="16">27.10.1962</text>
+<text x="164" y="205" fill="#243f35" font-weight="700" font-size="18">Встреча Кеннеди и Добрынина</text>
+<text x="164" y="229" fill="#3e544b" font-size="15">Закрыто обсуждают условия.</text><circle cx="40" cy="274" r="6" fill="#2e596a" stroke="#fcf8ee" stroke-width="2"/>
+<text x="58" y="280" fill="#2e596a" font-weight="680" font-size="16">28.10.1962</text>
+<text x="164" y="280" fill="#243f35" font-weight="700" font-size="18">Объявление советского решения</text>
+<text x="164" y="304" fill="#3e544b" font-size="15">Согласие на вывод ракет с Кубы.</text><circle cx="40" cy="349" r="6" fill="#2e596a" stroke="#fcf8ee" stroke-width="2"/>
+<text x="58" y="355" fill="#2e596a" font-weight="680" font-size="16">20.11.1962</text>
+<text x="164" y="355" fill="#243f35" font-weight="700" font-size="18">Снятие карантина</text>
+<text x="164" y="379" fill="#3e544b" font-size="15">Изменение ранее введённой меры.</text><circle cx="40" cy="448" r="6" fill="#794a3c" stroke="#fcf8ee" stroke-width="2"/>
+<text x="58" y="454" fill="#794a3c" font-weight="680" font-size="16">20.06.1963</text>
+<text x="164" y="454" fill="#243f35" font-weight="700" font-size="18">Подписание меморандума о связи</text>
+<text x="164" y="478" fill="#3e544b" font-size="15">Мера для будущих кризисов.</text>
+<text x="28" y="507" fill="#465a4f" font-size="13">По документам FRUS, обзору Госдепартамента США и UN Treaty Series.</text>
+</g></svg>
