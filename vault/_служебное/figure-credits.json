@@ -1830,5 +1830,11 @@
     "credit": "Авторский график по Falk, 2007, Gift-Exchange in the Field, таблица I.",
     "url": "https://www.iza.org/files/ectra_falk_gift-exchange.pdf#page=5",
     "license": "Как у главы."
+  },
+  "A-05-fig4-synchrony.svg": {
+    "kind": "data-figure",
+    "credit": "Авторский график по Wiltermuth & Heath (2009), Study 1.",
+    "url": "https://www2.psych.ubc.ca/~schaller/Psyc591Readings/WiltermuthHeath2009.pdf#page=2",
+    "license": "Как у главы."
   }
 }

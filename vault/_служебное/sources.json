@@ -17188,5 +17188,32 @@
     "coverage": {
       "A-04": "Полевые эксперименты с повышенной оплатой и динамикой усилий."
     }
+  },
+  {
+    "id": "A05-REV-02",
+    "title": "Скотт Уилтермут и Чип Хит. Synchrony and Cooperation",
+    "url": "https://www2.psych.ubc.ca/~schaller/Psyc591Readings/WiltermuthHeath2009.pdf#page=2",
+    "kind": "рецензируемая статья",
+    "coverage": {
+      "A-05": "Первое исследование: ходьба, ожидание координации и средние первого раунда."
+    }
+  },
+  {
+    "id": "A05-REV-03",
+    "title": "С. Этвуд и соавторы. Expectancy Effects Threaten the Inferential Validity of Synchrony-Prosociality Research",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9987344/",
+    "kind": "рецензируемая статья",
+    "coverage": {
+      "A-05": "Сопоставление ожидаемых и наблюдаемых оценок, пределы вывода о механизме."
+    }
+  },
+  {
+    "id": "A05-REV-04",
+    "title": "Мартин Ланг и соавторы. The role of ritual behaviour in anxiety reduction",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7423266/",
+    "kind": "рецензируемая статья",
+    "coverage": {
+      "A-05": "Привычный индивидуальный обряд, самоотчёт и вариабельность сердечного ритма в выборке на Маврикии."
+    }
   }
 ]
