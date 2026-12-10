@@ -643,8 +643,11 @@ S-08-mmd1.svg,S-08,scheme,Авторская схема двух источни�
 S-08-mmd2.svg,S-08,scheme,Авторская схема трёх осей социального положения у Вебера.,https://www.mwg-digital.badw.de/de/klassen/,Как у главы.
 S-08-mmd3.svg,S-08,scheme,Авторская схема проверки фактического влияния.,https://www.mwg-digital.badw.de/de/klassen/,Как у главы.
 S-08.svg,S-08,data-figure,"Авторский график изменений по таблице 2 SCF, Федеральный резерв.",https://www.federalreserve.gov/publications/files/scf26.pdf#page=18,Как у главы.
-S-09-mmd1.svg,S-09,mermaid,,,
-S-09.svg,S-09,needs-review,,,
+S-09-fig2-matrix.svg,S-09,data-figure,Авторская тепловая карта по таблице II статьи QJE.,https://milescorak.com/wp-content/uploads/2018/11/chetty-hendren-kline-saez-2014-qje-where-land-opportunity.pdf#page=25,Как у главы.
+S-09-fig3-scenarios.svg,S-09,data-figure,Авторский график оценок рисунка 5 статьи в Science.,https://economics.mit.edu/sites/default/files/inline-files/science.aal4617.pdf#page=1,Как у главы.
+S-09-mmd1.svg,S-09,scheme,Авторская схема двух шкал межпоколенческого сравнения.,https://opportunityinsights.org/paper/the-fading-american-dream/,Как у главы.
+S-09-mmd2.svg,S-09,scheme,Авторская схема назначения жилищного ваучера.,https://ftp.aeaweb.org/articles?id=10.1257/aer.20150572,Как у главы.
+S-09.svg,S-09,data-figure,Авторский график по онлайн-таблице 1 Четти и коллег.,https://opportunityinsights.org/paper/the-fading-american-dream/,Как у главы.
 S-10-mmd1.svg,S-10,mermaid,,,
 S-10-mmd2.svg,S-10,mermaid,,,
 S-10.svg,S-10,needs-review,,,

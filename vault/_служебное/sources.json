@@ -16648,5 +16648,59 @@
     "coverage": {
       "S-08": "Ссылка в S-08: Федеральный резерв, тематический блок об активах"
     }
+  },
+  {
+    "id": "S09-REV-04",
+    "title": "Четти и коллеги, QJE, таблица II, с. 1577",
+    "kind": "источник главы S-09",
+    "url": "https://milescorak.com/wp-content/uploads/2018/11/chetty-hendren-kline-saez-2014-qje-where-land-opportunity.pdf#page=25",
+    "coverage": {
+      "S-09": "Ссылка в S-09: Четти и коллеги, QJE, таблица II, с. 1577"
+    }
+  },
+  {
+    "id": "S09-REV-05",
+    "title": "Четти и коллеги, QJE, национальная связь рангов",
+    "kind": "источник главы S-09",
+    "url": "https://milescorak.com/wp-content/uploads/2018/11/chetty-hendren-kline-saez-2014-qje-where-land-opportunity.pdf#page=1",
+    "coverage": {
+      "S-09": "Ссылка в S-09: Четти и коллеги, QJE, национальная связь рангов"
+    }
+  },
+  {
+    "id": "S09-REV-06",
+    "title": "Статья в Science, рисунок 5 и методы сценариев",
+    "kind": "источник главы S-09",
+    "url": "https://economics.mit.edu/sites/default/files/inline-files/science.aal4617.pdf#page=7",
+    "coverage": {
+      "S-09": "Ссылка в S-09: Статья в Science, рисунок 5 и методы сценариев"
+    }
+  },
+  {
+    "id": "S09-REV-07",
+    "title": "Четти, Хендрен и Кац, American Economic Review, 2016",
+    "kind": "источник главы S-09",
+    "url": "https://ftp.aeaweb.org/articles?id=10.1257/aer.20150572",
+    "coverage": {
+      "S-09": "Ссылка в S-09: Четти, Хендрен и Кац, American Economic Review, 2016"
+    }
+  },
+  {
+    "id": "S09-REV-08",
+    "title": "Полный текст, таблица 3 и обсуждение",
+    "kind": "источник главы S-09",
+    "url": "https://lanekenworthy.net/wp-content/uploads/2019/04/chettyetal2016.pdf#page=17",
+    "coverage": {
+      "S-09": "Ссылка в S-09: Полный текст, таблица 3 и обсуждение"
+    }
+  },
+  {
+    "id": "S09-REV-09",
+    "title": "Статья в Science, проверки устойчивости и рисунок 3",
+    "kind": "источник главы S-09",
+    "url": "https://economics.mit.edu/sites/default/files/inline-files/science.aal4617.pdf#page=5",
+    "coverage": {
+      "S-09": "Ссылка в S-09: Статья в Science, проверки устойчивости и рисунок 3"
+    }
   }
 ]

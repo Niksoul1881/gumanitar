@@ -1523,5 +1523,35 @@
     "credit": "Авторский график медиан и средних по таблице 2 SCF, Федеральный резерв.",
     "url": "https://www.federalreserve.gov/publications/files/scf26.pdf#page=18",
     "license": "Как у главы."
+  },
+  "S-09-mmd1.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема двух шкал межпоколенческого сравнения.",
+    "url": "https://opportunityinsights.org/paper/the-fading-american-dream/",
+    "license": "Как у главы."
+  },
+  "S-09-mmd2.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема назначения жилищного ваучера.",
+    "url": "https://ftp.aeaweb.org/articles?id=10.1257/aer.20150572",
+    "license": "Как у главы."
+  },
+  "S-09.svg": {
+    "kind": "data-figure",
+    "credit": "Авторский график по онлайн-таблице 1 Четти и коллег.",
+    "url": "https://opportunityinsights.org/paper/the-fading-american-dream/",
+    "license": "Как у главы."
+  },
+  "S-09-fig2-matrix.svg": {
+    "kind": "data-figure",
+    "credit": "Авторская тепловая карта по таблице II статьи QJE.",
+    "url": "https://milescorak.com/wp-content/uploads/2018/11/chetty-hendren-kline-saez-2014-qje-where-land-opportunity.pdf#page=25",
+    "license": "Как у главы."
+  },
+  "S-09-fig3-scenarios.svg": {
+    "kind": "data-figure",
+    "credit": "Авторский график оценок рисунка 5 статьи в Science.",
+    "url": "https://economics.mit.edu/sites/default/files/inline-files/science.aal4617.pdf#page=1",
+    "license": "Как у главы."
   }
 }
