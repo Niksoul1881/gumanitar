@@ -13059,5 +13059,59 @@
     "coverage": {
       "H-18": "Предел обобщения раннего успеха немецкой евангелической печати."
     }
+  },
+  {
+    "id": "BOE-ACT-1694-SECTION-XVIII",
+    "title": "Parliament of England. Bank of England Act 1694, section XVIII",
+    "url": "https://www.legislation.gov.uk/aep/WillandMar/5-6/20/section/XVIII/enacted",
+    "kind": "историческое издание, каталог или исследование",
+    "coverage": {
+      "H-19": "Размер подписки и пропорция распределения доходов. Правило назначения, не ведомость."
+    }
+  },
+  {
+    "id": "FRITSCHY-HOLLAND-A1",
+    "title": "Wantje Fritschy. Public Finance in Holland, table A1",
+    "url": "https://pages.ucsd.edu/~bslantchev/courses/ps143a/readings/Fritschy%20-%20A%20%27Financial%20Revolution%27%20Reconsidered%3B%20Public%20Finance%20in%20Holland%20during%20the%20Dutch%20Revolt%2C%201568-1648.pdf#page=27",
+    "kind": "историческое издание, каталог или исследование",
+    "coverage": {
+      "H-19": "Реконструкция расходов и процентной нагрузки провинции Голландия на с. 82."
+    }
+  },
+  {
+    "id": "RIJKSMUSEUM-EIGHTY-YEARS-WAR",
+    "title": "Rijksmuseum. Tachtigjarige Oorlog",
+    "url": "https://www.rijksmuseum.nl/en/collection/node/Tachtigjarige-Oorlog--48df629bd498ec1a62faa562776a82fe",
+    "kind": "историческое издание, каталог или исследование",
+    "coverage": {
+      "H-19": "Хронология войны и Двенадцатилетнего перемирия."
+    }
+  },
+  {
+    "id": "RIJKSMUSEUM-RP-P-OB-80-857",
+    "title": "Rijksmuseum. Allegorie op het Twaalfjarig Bestand, 1609",
+    "url": "https://id.rijksmuseum.nl/200494886",
+    "kind": "историческое издание, каталог или исследование",
+    "coverage": {
+      "H-19": "Офорт, сюжет, датировка, предмет и общественное достояние."
+    }
+  },
+  {
+    "id": "TRACY-HOLLAND-PROVINCIAL-DEBT",
+    "title": "James D. Tracy. A Financial Revolution in the Habsburg Netherlands",
+    "url": "https://www.ucpress.edu/books/a-financial-revolution-in-the-habsburg-netherlands/hardcover",
+    "kind": "историческое издание, каталог или исследование",
+    "coverage": {
+      "H-19": "Становление провинциальных аннуитетов и поддерживающих их налогов."
+    }
+  },
+  {
+    "id": "FRITSCHY-HOLLAND-REVOLT-PUBLIC-FINANCE",
+    "title": "Wantje Fritschy. A Financial Revolution Reconsidered",
+    "url": "https://research.vu.nl/en/publications/a-financial-revolution-reconsidered-public-finance-in-holland-dur/",
+    "kind": "историческое издание, каталог или исследование",
+    "coverage": {
+      "H-19": "Роль налогов и хронология заметного увеличения поступлений."
+    }
   }
 ]

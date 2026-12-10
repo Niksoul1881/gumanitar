@@ -453,5 +453,20 @@
         "sha256": "bfa8476586e69db4519ffc5ee160fc3888656f00587ea32b7d3bd9d25e0a586d"
       }
     ]
+  },
+  "H-19-truce.png": {
+    "original": "dab418e93fc648a9002dff094f5b7ed8d8b4561d60d89aab2376d1ee5fb28a16",
+    "variants": [
+      {
+        "file": "H-19-truce-3a853d9aff7a-480.webp",
+        "width": 480,
+        "sha256": "466f9ff226e50947de6efe9749641f9320969321715c706e184d8c240aff4826"
+      },
+      {
+        "file": "H-19-truce-3a853d9aff7a-1500.webp",
+        "width": 1500,
+        "sha256": "e85cc4ca0181df4fa15e4316bb073a1ad74d3b11ee9e4ad21416849aec43dd2f"
+      }
+    ]
   }
 }

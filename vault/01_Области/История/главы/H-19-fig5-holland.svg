@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="456" viewBox="0 0 640 456" role="img" aria-labelledby="title description">
+<title id="title">Голландия: расходы и проценты, 1606–1612</title><desc id="description">Реконструкция таблицы A1 Фритсхи. Военные расходы снизились с 6,12 млн флоринов в 1608 году до 4,15 млн в 1610 году; процентная нагрузка в обоих годах около 1,4 млн.</desc>
+<rect width="640" height="456" rx="16" fill="#fbf5e9"/>
+<g font-family="system-ui, sans-serif" fill="#241f1a">
+<text x="26" y="43" text-anchor="start" font-size="31" fill="#241f1a" font-weight="700">Голландия: расходы и проценты</text>
+<text x="27" y="75" text-anchor="start" font-size="21" fill="#5c5144" font-weight="400">Млн номинальных флоринов · 1606–1612</text>
+<path d="M74.00 334.00L590.00 334.00" fill="none" stroke="#d7cdbb" stroke-width="1"/>
+<text x="58" y="340" text-anchor="end" font-size="20" fill="#5c5144" font-weight="400">0</text>
+<path d="M74.00 302.86L590.00 302.86" fill="none" stroke="#d7cdbb" stroke-width="1"/>
+<text x="58" y="309" text-anchor="end" font-size="20" fill="#5c5144" font-weight="400">1</text>
+<path d="M74.00 271.71L590.00 271.71" fill="none" stroke="#d7cdbb" stroke-width="1"/>
+<text x="58" y="278" text-anchor="end" font-size="20" fill="#5c5144" font-weight="400">2</text>
+<path d="M74.00 240.57L590.00 240.57" fill="none" stroke="#d7cdbb" stroke-width="1"/>
+<text x="58" y="247" text-anchor="end" font-size="20" fill="#5c5144" font-weight="400">3</text>
+<path d="M74.00 209.43L590.00 209.43" fill="none" stroke="#d7cdbb" stroke-width="1"/>
+<text x="58" y="215" text-anchor="end" font-size="20" fill="#5c5144" font-weight="400">4</text>
+<path d="M74.00 178.29L590.00 178.29" fill="none" stroke="#d7cdbb" stroke-width="1"/>
+<text x="58" y="184" text-anchor="end" font-size="20" fill="#5c5144" font-weight="400">5</text>
+<path d="M74.00 147.14L590.00 147.14" fill="none" stroke="#d7cdbb" stroke-width="1"/>
+<text x="58" y="153" text-anchor="end" font-size="20" fill="#5c5144" font-weight="400">6</text>
+<path d="M74.00 116.00L590.00 116.00" fill="none" stroke="#d7cdbb" stroke-width="1"/>
+<text x="58" y="122" text-anchor="end" font-size="20" fill="#5c5144" font-weight="400">7</text>
+<text x="74" y="362" text-anchor="middle" font-size="20" fill="#5c5144" font-weight="400">1606</text>
+<text x="160" y="362" text-anchor="middle" font-size="20" fill="#5c5144" font-weight="400">1607</text>
+<text x="246" y="362" text-anchor="middle" font-size="20" fill="#5c5144" font-weight="400">1608</text>
+<text x="332" y="362" text-anchor="middle" font-size="20" fill="#5c5144" font-weight="400">1609</text>
+<text x="418" y="362" text-anchor="middle" font-size="20" fill="#5c5144" font-weight="400">1610</text>
+<text x="504" y="362" text-anchor="middle" font-size="20" fill="#5c5144" font-weight="400">1611</text>
+<text x="590" y="362" text-anchor="middle" font-size="20" fill="#5c5144" font-weight="400">1612</text>
+<path d="M332.00 114.00L332.00 334.00" fill="none" stroke="#7e7567" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="343" y="124" text-anchor="start" font-size="18" fill="#5c5144" font-weight="400">Начало перемирия</text>
+<path d="M74.00 156.48L160.00 147.37" fill="none" stroke="#a14736" stroke-width="3"/>
+<path d="M160.00 147.37L246.00 143.50" fill="none" stroke="#a14736" stroke-width="3"/>
+<path d="M246.00 143.50L332.00 163.13" fill="none" stroke="#a14736" stroke-width="3"/>
+<path d="M332.00 163.13L418.00 204.66" fill="none" stroke="#a14736" stroke-width="3"/>
+<path d="M418.00 204.66L504.00 202.26" fill="none" stroke="#a14736" stroke-width="3"/>
+<path d="M504.00 202.26L590.00 208.60" fill="none" stroke="#a14736" stroke-width="3"/>
+<circle cx="74" cy="156.48" r="4.7" fill="#a14736"/>
+<circle cx="160" cy="147.37" r="4.7" fill="#a14736"/>
+<circle cx="246" cy="143.50" r="4.7" fill="#a14736"/>
+<circle cx="332" cy="163.13" r="4.7" fill="#a14736"/>
+<circle cx="418" cy="204.66" r="4.7" fill="#a14736"/>
+<circle cx="504" cy="202.26" r="4.7" fill="#a14736"/>
+<circle cx="590" cy="208.60" r="4.7" fill="#a14736"/>
+<path d="M28.00 394.00L62.00 394.00" fill="none" stroke="#a14736" stroke-width="3"/>
+<text x="72" y="401" text-anchor="start" font-size="21" fill="#241f1a" font-weight="400">Военные расходы</text>
+<path d="M74.00 295.50L160.00 293.73" fill="none" stroke="#26665e" stroke-width="3" stroke-dasharray="6 5"/>
+<path d="M160.00 293.73L246.00 290.41" fill="none" stroke="#26665e" stroke-width="3" stroke-dasharray="6 5"/>
+<path d="M246.00 290.41L332.00 290.40" fill="none" stroke="#26665e" stroke-width="3" stroke-dasharray="6 5"/>
+<path d="M332.00 290.40L418.00 290.40" fill="none" stroke="#26665e" stroke-width="3" stroke-dasharray="6 5"/>
+<path d="M418.00 290.40L504.00 288.36" fill="none" stroke="#26665e" stroke-width="3" stroke-dasharray="6 5"/>
+<path d="M504.00 288.36L590.00 293.94" fill="none" stroke="#26665e" stroke-width="3" stroke-dasharray="6 5"/>
+<rect x="70" y="291.50" width="8" height="8" fill="#26665e"/>
+<rect x="156" y="289.73" width="8" height="8" fill="#26665e"/>
+<rect x="242" y="286.41" width="8" height="8" fill="#26665e"/>
+<rect x="328" y="286.40" width="8" height="8" fill="#26665e"/>
+<rect x="414" y="286.40" width="8" height="8" fill="#26665e"/>
+<rect x="500" y="284.36" width="8" height="8" fill="#26665e"/>
+<rect x="586" y="289.94" width="8" height="8" fill="#26665e"/>
+<path d="M324.00 394.00L358.00 394.00" fill="none" stroke="#26665e" stroke-width="3" stroke-dasharray="6 5"/>
+<text x="368" y="401" text-anchor="start" font-size="21" fill="#241f1a" font-weight="400">Процентная нагрузка</text>
+<text x="28" y="435" text-anchor="start" font-size="18" fill="#5c5144" font-weight="400">Реконструкция: Вантье Фритсхи, таблица A1, с. 82.</text>
+</g></svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="322" viewBox="0 0 640 322" role="img" aria-labelledby="title description">
+<title id="title">Закон 1694 года: состав годового фонда</title><desc id="description">Из 140 тысяч фунтов годового фонда 100 тысяч отведены займу Банка: 96 тысяч процентов и 4 тысячи на управление. 40 тысяч — отдельные пожизненные аннуитеты.</desc>
+<rect width="640" height="322" rx="16" fill="#fbf5e9"/>
+<g font-family="system-ui, sans-serif" fill="#241f1a">
+<text x="26" y="47" text-anchor="start" font-size="28" fill="#241f1a" font-weight="700">Англия: назначение годового фонда</text>
+<text x="27" y="84" text-anchor="start" font-size="22" fill="#5c5144" font-weight="400">140 000 фунтов в год · закон 1694 года</text>
+<rect x="34" y="106" width="77" height="44" rx="4" fill="#26665e"/>
+<rect x="114" y="106" width="77" height="44" rx="4" fill="#26665e"/>
+<rect x="194" y="106" width="77" height="44" rx="4" fill="#26665e"/>
+<rect x="274" y="106" width="77" height="44" rx="4" fill="#26665e"/>
+<rect x="354" y="106" width="77" height="44" rx="4" fill="#26665e"/>
+<rect x="434" y="106" width="77" height="44" rx="4" fill="#af7740"/>
+<rect x="514" y="106" width="77" height="44" rx="4" fill="#af7740"/>
+<text x="34" y="184" text-anchor="start" font-size="28" fill="#26665e" font-weight="700">5/7 · 100 000</text>
+<text x="434" y="184" text-anchor="start" font-size="26" fill="#81502e" font-weight="700">2/7 · 40 000</text>
+<text x="34" y="219" text-anchor="start" font-size="22" fill="#241f1a" font-weight="400">96 000 — проценты</text>
+<text x="34" y="249" text-anchor="start" font-size="22" fill="#241f1a" font-weight="400">4 000 — управление</text>
+<text x="434" y="219" text-anchor="start" font-size="21" fill="#241f1a" font-weight="400">Отдельные</text>
+<text x="434" y="247" text-anchor="start" font-size="21" fill="#241f1a" font-weight="400">аннуитеты</text>
+<text x="33" y="292" text-anchor="start" font-size="18" fill="#5c5144" font-weight="400">Правило назначения доходов, не выписка поступлений.</text>
+</g></svg>
