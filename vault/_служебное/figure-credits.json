@@ -2457,5 +2457,17 @@
     "credit": "Учебный расчёт водного баланса, авторский набор данных.",
     "url": "https://creativecommons.org/licenses/by/4.0/",
     "license": "CC BY 4.0"
+  },
+  "G-10.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема нормы, компетенции и юридического эффекта.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
+  },
+  "G-10-fig3-icj-votes.svg": {
+    "kind": "data-figure",
+    "credit": "Международный суд, решение от 25 сентября 1997 года, пункт 155. Авторское оформление.",
+    "url": "https://legal.un.org/avl/studymaterials/rcil-africa/2013/Book5.pdf#page=148",
+    "license": "CC BY 4.0"
   }
 }
