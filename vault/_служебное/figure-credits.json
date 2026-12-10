@@ -2815,5 +2815,17 @@
     "credit": "Данные ORR. Авторская графика.",
     "url": "https://www.orr.gov.uk/annual-assessment-network-rail-2025-2026/train-service-performance",
     "license": "CC BY 4.0"
+  },
+  "R-03.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема шести ролей в аргументе.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
+  },
+  "R-03-fig5-ons-comparison.svg": {
+    "kind": "data-figure",
+    "credit": "Данные Office for National Statistics. Авторская графика.",
+    "url": "https://www.ons.gov.uk/businessindustryandtrade/retailindustry/bulletins/retailsales/december2025",
+    "license": "CC BY 4.0"
   }
 }

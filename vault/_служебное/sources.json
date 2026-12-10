@@ -60,7 +60,7 @@
     "url": "https://owl.purdue.edu/owl/general_writing/academic_writing/historical_perspectives_on_argumentation/toulmin_argument.html",
     "coverage": {
       "R-01": "Роли тезиса, основания, связки и оговорок в рабочем аргументе.",
-      "R-03": "Шесть компонентов аргумента, роль основания, подкрепления, оговорки и исключения.",
+      "R-03": "Шесть ролей: тезис, данные, связка, подкрепление, оговорка и исключение.",
       "O-04": "Тезис, данные, правило перехода и элементы ограничения и возражения."
     }
   },
@@ -22173,6 +22173,42 @@
     "url": "https://dataportal.orr.gov.uk/media/lvqlsyh3/passenger-performance-quality-report.pdf#page=5",
     "coverage": {
       "R-02": "Зарегистрированные остановки и различие между статистикой пунктуальности и показателем отмен."
+    }
+  },
+  {
+    "id": "R03-REV-REF-01",
+    "title": "Stephen Toulmin — The Uses of Argument, III: The Layout of Arguments",
+    "kind": "Первоисточник",
+    "url": "https://www.cambridge.org/core/books/abs/uses-of-argument/layout-of-arguments/0CF09834F2802518330E754858CC0655",
+    "coverage": {
+      "R-03": "Исторический контекст и устройство аргумента, издание Cambridge University Press."
+    }
+  },
+  {
+    "id": "R03-REV-REF-03",
+    "title": "David Hitchcock — Toulmin’s Warrants",
+    "kind": "Научная работа",
+    "url": "https://www.humanities.mcmaster.ca/~hitchckd/Toulminswarrants.pdf#page=1",
+    "coverage": {
+      "R-03": "Различие между фактическим основанием и правилом вывода."
+    }
+  },
+  {
+    "id": "R03-REV-REF-04",
+    "title": "ONS — Retail sales, Great Britain: December 2025, выпуск 23 января 2026 года",
+    "kind": "Данные",
+    "url": "https://www.ons.gov.uk/businessindustryandtrade/retailindustry/bulletins/retailsales/december2025",
+    "coverage": {
+      "R-03": "Сопоставление месячного, квартального и годового окон розничных продаж."
+    }
+  },
+  {
+    "id": "R03-REV-REF-05",
+    "title": "ONS — Retail sales, Great Britain: November 2025",
+    "kind": "Данные",
+    "url": "https://www.ons.gov.uk/businessindustryandtrade/retailindustry/bulletins/retailsales/november2025",
+    "coverage": {
+      "R-03": "Версия октябрьской оценки до обновления в следующем бюллетене."
     }
   }
 ]
