@@ -18078,7 +18078,8 @@
     "kind": "Первичный источник",
     "url": "https://classics.mit.edu/Aristotle/nicomachaen.2.ii.html",
     "coverage": {
-      "F-10": "Добродетель, привычка и мера, не сводимая к арифметическому среднему."
+      "F-10": "Добродетель, привычка и мера, не сводимая к арифметическому среднему.",
+      "F-13": "Привычки, устойчивость характера и условия добродетельного действия."
     }
   },
   {
@@ -18087,7 +18088,8 @@
     "kind": "Первичный источник",
     "url": "https://classics.mit.edu/Aristotle/nicomachaen.6.vi.html",
     "coverage": {
-      "F-10": "Практическая мудрость и суждение об обстоятельствах."
+      "F-10": "Практическая мудрость и суждение об обстоятельствах.",
+      "F-13": "Рассудительность, сноровка и связь с добродетелью."
     }
   },
   {
@@ -18187,6 +18189,33 @@
     "url": "https://www.cambridge.org/core/books/abs/practical-philosophy/on-a-supposed-right-to-lie-from-philanthropy-1797/D16F283E22DE7203B7E8ACCAA007DBE6",
     "coverage": {
       "F-12": "Исторический контекст ответа Канта и спора с Констаном."
+    }
+  },
+  {
+    "id": "F13-REF-03",
+    "title": "Аристотель. Никомахова этика, книга I",
+    "kind": "Первичный источник",
+    "url": "https://classics.mit.edu/Aristotle/nicomachaen.1.i.html",
+    "coverage": {
+      "F-13": "Благо как деятельность на протяжении жизни."
+    }
+  },
+  {
+    "id": "F13-REF-04",
+    "title": "Комиссия Роджерса. The Decision to Launch",
+    "kind": "Отчёт",
+    "url": "https://www.nasa.gov/history/rogersrep/v1ch5.htm",
+    "coverage": {
+      "F-13": "Что обсуждалось накануне запуска и какие возражения не дошли до принимающих решение."
+    }
+  },
+  {
+    "id": "F13-REF-05",
+    "title": "Комиссия Роджерса. An Accident Rooted in History",
+    "kind": "Отчёт",
+    "url": "https://www.nasa.gov/history/rogersrep/v1ch6.htm",
+    "coverage": {
+      "F-13": "Раздел Temperature Effects: сравнение данных только с признаками и всех учтённых полётов."
     }
   }
 ]
