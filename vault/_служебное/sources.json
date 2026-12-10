@@ -13113,5 +13113,50 @@
     "coverage": {
       "H-19": "Роль налогов и хронология заметного увеличения поступлений."
     }
+  },
+  {
+    "id": "MET-TUGHRA-38-149-1",
+    "title": "The Met. Tughra of Sultan Süleiman, 38.149.1",
+    "url": "https://www.metmuseum.org/art/collection/search/449533",
+    "kind": "историческое издание, каталог или исследование",
+    "coverage": {
+      "H-20": "Предмет, дата, чтение официального знака и роль придворного мастера."
+    }
+  },
+  {
+    "id": "MET-SHAH-JAHAN-55-121-10-21",
+    "title": "The Met. Shah Jahan on Horseback, folio 55.121.10.21",
+    "url": "https://www.metmuseum.org/art/collection/search/451267",
+    "kind": "историческое издание, каталог или исследование",
+    "coverage": {
+      "H-20": "Обе стороны листа, атрибуция конкретных работ, даты и права."
+    }
+  },
+  {
+    "id": "ARCHNET-MASJID-I-IMAM-ISFAHAN",
+    "title": "Archnet. Masjid-i Imam (Isfahan)",
+    "url": "https://www.archnet.org/sites/1622?media_content_id=119802",
+    "kind": "историческое издание, каталог или исследование",
+    "coverage": {
+      "H-20": "Различие между надписью портала и завершением основных работ."
+    }
+  },
+  {
+    "id": "ELLIOTT-QING-MANCHU-ARCHIVES",
+    "title": "Mark C. Elliott. The Manchu-Language Archives of the Qing Dynasty and the Origins of the Palace Memorial System",
+    "url": "https://scholar.harvard.edu/files/elliott/files/elliott_lic_manchu_language_archives_and_palace_memorial_system.pdf",
+    "kind": "историческое издание, каталог или исследование",
+    "coverage": {
+      "H-20": "Сравнение шести томов 1653 года на с. 21, пропуски языковых версий и характер архивных записей."
+    }
+  },
+  {
+    "id": "NCERT-MUGHAL-JAMA-HASIL",
+    "title": "NCERT. Peasants, Zamindars and the State, p. 213",
+    "url": "https://www.ncert.nic.in/textbook/pdf/lehs204.pdf#page=18",
+    "kind": "историческое издание, каталог или исследование",
+    "coverage": {
+      "H-20": "Джама и хасил: различие начисленной и фактически собранной суммы."
+    }
   }
 ]

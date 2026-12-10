@@ -647,5 +647,29 @@
     "credit": "Анонимный офорт, 1609, Rijksmuseum, RP-P-OB-80.857.",
     "url": "https://id.rijksmuseum.nl/200494886",
     "license": "Public domain"
+  },
+  "H-20-tughra.png": {
+    "kind": "illustrative",
+    "credit": "Стамбул, около 1555–1560. The Metropolitan Museum of Art, Rogers Fund, 1938, 38.149.1.",
+    "url": "https://www.metmuseum.org/art/collection/search/449533",
+    "license": "Public domain, The Met Open Access"
+  },
+  "H-20-shahportrait.png": {
+    "kind": "illustrative",
+    "credit": "Паяг, конный портрет, оборот листа, около 1630. The Metropolitan Museum of Art, 55.121.10.21.",
+    "url": "https://www.metmuseum.org/art/collection/search/451267",
+    "license": "Public domain, The Met Open Access"
+  },
+  "H-20-shahcalligraphy.png": {
+    "kind": "illustrative",
+    "credit": "Мир Али Харави, каллиграфия, лицевая сторона, около 1530–1550. The Metropolitan Museum of Art, 55.121.10.21.",
+    "url": "https://www.metmuseum.org/art/collection/search/451267",
+    "license": "Public domain, The Met Open Access"
+  },
+  "H-20.svg": {
+    "kind": "scheme",
+    "credit": "Картосхема автора проекта: географические ориентиры, не одновременные границы держав.",
+    "url": "https://afe.easia.columbia.edu/qing/index.html",
+    "license": "Как у главы"
   }
 }

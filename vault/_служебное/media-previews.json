@@ -468,5 +468,50 @@
         "sha256": "e85cc4ca0181df4fa15e4316bb073a1ad74d3b11ee9e4ad21416849aec43dd2f"
       }
     ]
+  },
+  "H-20-shahcalligraphy.png": {
+    "original": "7788242a797ee26d7cb76431082364f6d78eae771482f55c5bf9b082ec1e7b82",
+    "variants": [
+      {
+        "file": "H-20-shahcalligraphy-ab7c368477d3-480.webp",
+        "width": 480,
+        "sha256": "ae99d5edeaf182bad64d9d6ff1a30f9ac09c6b4a82acca42e2f695839c52c04e"
+      },
+      {
+        "file": "H-20-shahcalligraphy-ab7c368477d3-974.webp",
+        "width": 974,
+        "sha256": "39513a624f79538acb68948d0a441e679ff6d3e8513594e06bf873b84e6c235e"
+      }
+    ]
+  },
+  "H-20-shahportrait.png": {
+    "original": "3476ecc40121dca1610c10c31ab7f7350687c1454dd0aebb98c23694a6de9617",
+    "variants": [
+      {
+        "file": "H-20-shahportrait-83d0093599ab-480.webp",
+        "width": 480,
+        "sha256": "fa91c9c04a58a128dd5a99f1ad86220ff25ea0d2d3800c9552b0d479ff041dd9"
+      },
+      {
+        "file": "H-20-shahportrait-83d0093599ab-979.webp",
+        "width": 979,
+        "sha256": "3661a33424dd3e41f8a1fc8bc100065ecc872bd2451ef006f293ad133f2d0e89"
+      }
+    ]
+  },
+  "H-20-tughra.png": {
+    "original": "58d0a5ddb39853a9f8e6d06cf0308c524edc2a6bb72df64e4e6cbb545fa8a398",
+    "variants": [
+      {
+        "file": "H-20-tughra-9435315ef83d-480.webp",
+        "width": 480,
+        "sha256": "270b6ad66497149c630ae544f185fd66637315db10b99344199402fa819880a3"
+      },
+      {
+        "file": "H-20-tughra-9435315ef83d-1300.webp",
+        "width": 1300,
+        "sha256": "ecb8400254dca19f88b1550de0da9bc3c96fdbbded71708555ef428aeae67f70"
+      }
+    ]
   }
 }
