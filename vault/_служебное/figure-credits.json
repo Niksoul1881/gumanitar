@@ -1836,5 +1836,11 @@
     "credit": "Авторский график по Wiltermuth & Heath (2009), Study 1.",
     "url": "https://www2.psych.ubc.ca/~schaller/Psyc591Readings/WiltermuthHeath2009.pdf#page=2",
     "license": "Как у главы."
+  },
+  "A-06-mmd1.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема по двум текстам Гесиода (Теогония, 535–616; Труды и дни, 42–105).",
+    "url": "https://chs.harvard.edu/primary-source/hesiod-theogony-sb/",
+    "license": "Как у главы."
   }
 }
