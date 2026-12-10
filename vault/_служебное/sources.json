@@ -1869,7 +1869,7 @@
     "url": "https://data.worldbank.org/indicator/SP.DYN.CBRT.IN?locations=KR",
     "kind": "статистический и учебный источник",
     "coverage": {
-      "D-06": "Рождения на тысячу жителей в Республике Корея."
+      "D-06": "Семь точек SP.DYN.CBRT.IN за 1960–2020 годы."
     }
   },
   {
@@ -1878,7 +1878,7 @@
     "url": "https://data.worldbank.org/indicator/SP.DYN.CDRT.IN?locations=KR",
     "kind": "статистический и учебный источник",
     "coverage": {
-      "D-06": "Смерти на тысячу жителей в Республике Корея."
+      "D-06": "Семь точек SP.DYN.CDRT.IN за 1960–2020 годы."
     }
   },
   {
@@ -1886,9 +1886,7 @@
     "title": "Our World in Data. Demographic transition",
     "url": "https://ourworldindata.org/demographic-transition",
     "kind": "статистический и учебный источник",
-    "coverage": {
-      "D-06": "Несинхронное снижение смертности и рождаемости и динамика роста населения."
-    }
+    "coverage": {}
   },
   {
     "id": "WB-AGE-STRUCTURE-2023",
@@ -21771,6 +21769,42 @@
     "url": "https://population.un.org/wup/assets/Publications/undesa_pd_2025_wup2025_summary_of_results_final.pdf#page=45",
     "coverage": {
       "D-09": "Оценки на 2025 год разных выпусков для Джакарты, Дакки, Токио и Нью-Дели."
+    }
+  },
+  {
+    "id": "D06-REV-REF-01",
+    "title": "UN DESA — World Population Prospects 2024: Summary of Results",
+    "kind": "справка",
+    "url": "https://desapublications.un.org/publications/world-population-prospects-2024-summary-results",
+    "coverage": {
+      "D-06": "Переход к более долгой жизни и меньшему размеру семей как аналитическая рамка."
+    }
+  },
+  {
+    "id": "D06-REV-REF-02",
+    "title": "UN DESA — Population momentum, World Population Prospects 2024",
+    "kind": "справка",
+    "url": "https://www.un.org/development/desa/pd/sites/www.un.org.development.desa.pd/files/wpp2024_summary_of_results_final_web.pdf#page=23",
+    "coverage": {
+      "D-06": "Возрастная структура и её влияние на последующее изменение населения."
+    }
+  },
+  {
+    "id": "D06-REV-REF-05",
+    "title": "Korea Ministry of Data and Statistics — таблица годовых событий",
+    "kind": "данные",
+    "url": "https://www.kostat.go.kr/boardDownload.es?bid=204&list_no=443686&seq=1#page=29",
+    "coverage": {
+      "D-06": "Исторические значения рождений, смертей и естественного изменения для 2016–2020 годов."
+    }
+  },
+  {
+    "id": "D06-REV-REF-06",
+    "title": "Korea Ministry of Data and Statistics — Preliminary Results of Birth and Death Statistics in 2020",
+    "kind": "первоисточник",
+    "url": "https://mods.go.kr/board.es?act=view&bid=11773&list_no=388763&mid=a20108100000&nPage=1&ref_bid=",
+    "coverage": {
+      "D-06": "Свидетельство первого отрицательного естественного изменения. Точные значения заимствованы из поздней исторической таблицы."
     }
   }
 ]
