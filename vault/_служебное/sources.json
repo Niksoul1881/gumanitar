@@ -17062,5 +17062,32 @@
     "coverage": {
       "S-01": "Kesavan et al., Management Science"
     }
+  },
+  {
+    "id": "S02-REV-02",
+    "title": "Роберт Мертон, «The Role-Set», 1957, начало статьи",
+    "url": "https://www.csun.edu/~snk1966/Merton%20-%20Role-Set.pdf#page=1",
+    "kind": "рецензируемая статья",
+    "coverage": {
+      "S-02": "Роберт Мертон, «The Role-Set», 1957, начало статьи"
+    }
+  },
+  {
+    "id": "S02-REV-03",
+    "title": "Издание «The Presentation of Self in Everyday Life», Эрвинг Гофман",
+    "url": "https://www.penguinrandomhouse.com/books/61106/the-presentation-of-self-in-everyday-life-by-erving-goffman/",
+    "kind": "издание книги",
+    "coverage": {
+      "S-02": "Издание «The Presentation of Self in Everyday Life», Эрвинг Гофман"
+    }
+  },
+  {
+    "id": "S02-REV-05",
+    "title": "Шульц и соавторы, опубликованная статья, рисунок 1а",
+    "url": "https://sparq.stanford.edu/sites/g/files/sbiybj19021/files/media/file/schultz_et_al._2007_-_power_of_social_norms.pdf#page=3",
+    "kind": "рецензируемая статья",
+    "coverage": {
+      "S-02": "Шульц и соавторы, опубликованная статья, рисунок 1а"
+    }
   }
 ]
