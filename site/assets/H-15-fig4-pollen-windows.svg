@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="830" height="370" viewBox="0 0 830 370" role="img" aria-labelledby="title description">
+<title id="title">Три окна сравнения пыльцевых данных</title>
+<desc id="description">1250–1350 с 1351–1450, 1301–1350 с 1351–1400, 1325–1350 с 1351–1375. Ширина полос показывает длительность окна, не величину изменения.</desc>
+<rect width="830" height="370" rx="18" fill="#faf7ef"/><g font-family="system-ui,Arial,sans-serif">
+<text x="35" y="47" text-anchor="start" font-weight="720" font-size="30" fill="#26322a">Три окна сравнения пыльцевых данных</text>
+<text x="35" y="76" text-anchor="start" font-weight="400" font-size="18" fill="#57594d">Периоды в методике исследования Издебского и соавторов</text>
+<line x1="54.0" y1="110" x2="54.0" y2="281" stroke="#ded5c0"/>
+<text x="54.0" y="104" text-anchor="middle" font-weight="400" font-size="15" fill="#26322a">1250</text>
+<line x1="143.5" y1="110" x2="143.5" y2="281" stroke="#ded5c0"/>
+<text x="143.5" y="104" text-anchor="middle" font-weight="400" font-size="15" fill="#26322a">1275</text>
+<line x1="233.0" y1="110" x2="233.0" y2="281" stroke="#ded5c0"/>
+<text x="233.0" y="104" text-anchor="middle" font-weight="400" font-size="15" fill="#26322a">1300</text>
+<line x1="322.5" y1="110" x2="322.5" y2="281" stroke="#ded5c0"/>
+<text x="322.5" y="104" text-anchor="middle" font-weight="400" font-size="15" fill="#26322a">1325</text>
+<line x1="412.0" y1="110" x2="412.0" y2="281" stroke="#ded5c0"/>
+<text x="412.0" y="104" text-anchor="middle" font-weight="400" font-size="15" fill="#26322a">1350</text>
+<line x1="501.5" y1="110" x2="501.5" y2="281" stroke="#ded5c0"/>
+<text x="501.5" y="104" text-anchor="middle" font-weight="400" font-size="15" fill="#26322a">1375</text>
+<line x1="591.0" y1="110" x2="591.0" y2="281" stroke="#ded5c0"/>
+<text x="591.0" y="104" text-anchor="middle" font-weight="400" font-size="15" fill="#26322a">1400</text>
+<line x1="680.5" y1="110" x2="680.5" y2="281" stroke="#ded5c0"/>
+<text x="680.5" y="104" text-anchor="middle" font-weight="400" font-size="15" fill="#26322a">1425</text>
+<line x1="770.0" y1="110" x2="770.0" y2="281" stroke="#ded5c0"/>
+<text x="770.0" y="104" text-anchor="middle" font-weight="400" font-size="15" fill="#26322a">1450</text>
+<rect x="54.0" y="128" width="361.58" height="31" rx="3" fill="#42786d" stroke="#faf7ef"/>
+<text x="234.79" y="150" text-anchor="middle" font-weight="700" font-size="15" fill="#ffffff">1250–1350</text>
+<rect x="415.58" y="128" width="358.00" height="31" rx="3" fill="#996247" stroke="#faf7ef"/>
+<text x="594.58" y="150" text-anchor="middle" font-weight="700" font-size="15" fill="#ffffff">1351–1450</text>
+<rect x="236.58" y="181" width="179.00" height="31" rx="3" fill="#42786d" stroke="#faf7ef"/>
+<text x="326.08" y="203" text-anchor="middle" font-weight="700" font-size="15" fill="#ffffff">1301–1350</text>
+<rect x="415.58" y="181" width="179.00" height="31" rx="3" fill="#996247" stroke="#faf7ef"/>
+<text x="505.08000000000004" y="203" text-anchor="middle" font-weight="700" font-size="15" fill="#ffffff">1351–1400</text>
+<rect x="322.5" y="234" width="93.08" height="31" rx="3" fill="#42786d" stroke="#faf7ef"/>
+<text x="369.03999999999996" y="256" text-anchor="middle" font-weight="700" font-size="15" fill="#ffffff">1325–1350</text>
+<rect x="415.58" y="234" width="89.50" height="31" rx="3" fill="#996247" stroke="#faf7ef"/>
+<text x="460.33" y="256" text-anchor="middle" font-weight="700" font-size="15" fill="#ffffff">1351–1375</text>
+<text x="35" y="322" text-anchor="start" font-weight="400" font-size="17" fill="#57594d">Длина полосы показывает период сравнения, а не величину изменения.</text>
+<text x="35" y="346" text-anchor="start" font-weight="400" font-size="17" fill="#57594d">Граница аналитического окна не является датой гибели людей.</text>
+</g></svg>

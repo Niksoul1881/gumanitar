@@ -368,5 +368,20 @@
         "sha256": "58d87e338c5d3f4d94dbb332fbb646ad585397e223990f7974daa334d78f5bba"
       }
     ]
+  },
+  "H-15-statute.png": {
+    "original": "45cb2494a74128839272ff767fc950100ecb205e122f1c3575acc31f9dcd3fef",
+    "variants": [
+      {
+        "file": "H-15-statute-6543bf8e30b7-480.webp",
+        "width": 480,
+        "sha256": "c248aee014a91f13c5ab3d6fd5b545d67921a2f3b69a5b6ee3d47af69ac35459"
+      },
+      {
+        "file": "H-15-statute-6543bf8e30b7-540.webp",
+        "width": 540,
+        "sha256": "cd0c60c0d49cd9d253a7a1ddef795129c450640456e0523b2d03f38839548eb7"
+      }
+    ]
   }
 }

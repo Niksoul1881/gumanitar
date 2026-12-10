@@ -12852,5 +12852,32 @@
     "coverage": {
       "H-14": "Муссонные окна и различия условий между районами и сезонами."
     }
+  },
+  {
+    "id": "ADAMS-STEPHENS-STATUTE-P116",
+    "title": "Adams and Stephens. Select Documents of English Constitutional History, 1901, с. 116",
+    "kind": "историческое издание или исследование",
+    "url": "https://archive.org/download/documentsofengli00adamiala/documentsofengli00adamiala.pdf#page=140",
+    "coverage": {
+      "H-15": "Фрагмент перевода Статута о работниках 1351 года, преамбула и порядок сообщения о нарушениях."
+    }
+  },
+  {
+    "id": "BAILEY-COURTS-1349-1400",
+    "title": "Mark Bailey. The implementation of national labour legislation in England after the Black Death",
+    "kind": "историческое издание или исследование",
+    "url": "https://onlinelibrary.wiley.com/doi/10.1111/ehr.13355?af=R",
+    "coverage": {
+      "H-15": "Колчестерский случай 1372 года, отдельный ряд заседаний пяти маноров, разные органы исполнения."
+    }
+  },
+  {
+    "id": "IZDEBSKI-POLLEN-METHODS-WINDOWS",
+    "title": "Izdebski et al. Palaeoecological data indicates land-use changes across Europe, методика",
+    "kind": "историческое издание или исследование",
+    "url": "https://www.nature.com/articles/s41559-021-01652-4.pdf#page=7",
+    "coverage": {
+      "H-15": "261 пыльцевая запись и три пары интервалов, используемых для сопоставления землепользования."
+    }
   }
 ]

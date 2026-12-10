@@ -551,5 +551,23 @@
     "credit": "The Metropolitan Museum of Art · 40.170.455a, b, фрагмент китайского кувшина из Нишапура. Перевод в PNG без кадрирования.",
     "url": "https://www.metmuseum.org/art/collection/search/450127",
     "license": "Public Domain"
+  },
+  "H-15.svg": {
+    "kind": "data-figure",
+    "credit": "График автора по LSE Working Paper 379, таблица A7, Clark Labourer (Forward). Пересчёт к базе 1330–1339 = 100.",
+    "url": "https://www.lse.ac.uk/Economic-History/Assets/Documents/WorkingPapers/Economic-History/2025/WP-379.pdf#page=56",
+    "license": "Как у главы"
+  },
+  "H-15-statute.png": {
+    "kind": "illustrative",
+    "credit": "Дж. Б. Адамс и Г. М. Стивенс (ред.), 1901, с. 116. Скан печатного перевода Статута 1351 года, Internet Archive.",
+    "url": "https://archive.org/download/documentsofengli00adamiala/documentsofengli00adamiala.pdf#page=140",
+    "license": "Общественное достояние"
+  },
+  "H-15-fig4-pollen-windows.svg": {
+    "kind": "data-figure",
+    "credit": "График автора по интервалам сравнения из методики Издебского и соавторов. Не график смертности.",
+    "url": "https://www.nature.com/articles/s41559-021-01652-4.pdf#page=7",
+    "license": "Как у главы"
   }
 }
