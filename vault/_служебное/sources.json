@@ -3395,7 +3395,8 @@
     "kind": "публичный каталог данных",
     "url": "https://fred.stlouisfed.org/series/UNRATE",
     "coverage": {
-      "M-10": "Ежемесячный ряд BLS в процентах с сезонной корректировкой."
+      "M-10": "Ежемесячный ряд BLS в процентах с сезонной корректировкой.",
+      "H-39": "Ссылка в H-39: BLS / FRED, UNRATE"
     }
   },
   {
@@ -4860,9 +4861,7 @@
     "title": "BLS / FRED. Unemployment Rate, UNRATE",
     "kind": "статистический или исследовательский источник",
     "url": "https://fred.stlouisfed.org/data/UNRATE",
-    "coverage": {
-      "H-39": "BLS/FRED: значения сезонно скорректированной безработицы США."
-    }
+    "coverage": {}
   },
   {
     "id": "BLS-RECESSION-2007",
@@ -6990,9 +6989,7 @@
     "title": "Свидетельство Томаса о разногласиях в FCIC",
     "kind": "исторический или исследовательский источник",
     "url": "https://www.govinfo.gov/content/pkg/CHRG-112hhrg64556/pdf/CHRG-112hhrg64556.pdf#page=15",
-    "coverage": {
-      "H-39": "Свидетельство Томаса о разногласиях в FCIC."
-    }
+    "coverage": {}
   },
   {
     "id": "S07-SRC-04",
@@ -15897,7 +15894,8 @@
     "kind": "источник главы H-38",
     "url": "https://www.federalreserve.gov/newsevents/reform_cpff.htm",
     "coverage": {
-      "H-38": "Ссылка в H-38: Дата запуска CPFF"
+      "H-38": "Ссылка в H-38: Дата запуска CPFF",
+      "H-39": "Ссылка в H-39: ФРС, CPFF"
     }
   },
   {
@@ -15916,6 +15914,78 @@
     "url": "https://iilj.org/wp-content/uploads/2016/08/Keohane-etal-The-Promise-of-Institutionalist-Theory-1995.pdf#page=1",
     "coverage": {
       "H-38": "Ссылка в H-38: Кеохейн и Мартин, 1995"
+    }
+  },
+  {
+    "id": "H39-REV-01",
+    "title": "Комитет NBER",
+    "kind": "источник главы H-39",
+    "url": "https://www.nber.org/news/business-cycle-dating-committee-announcement-september-20-2010",
+    "coverage": {
+      "H-39": "Ссылка в H-39: Комитет NBER"
+    }
+  },
+  {
+    "id": "H39-REV-03",
+    "title": "BLS / FRED, PAYEMS",
+    "kind": "источник главы H-39",
+    "url": "https://fred.stlouisfed.org/series/PAYEMS",
+    "coverage": {
+      "H-39": "Ссылка в H-39: BLS / FRED, PAYEMS"
+    }
+  },
+  {
+    "id": "H39-REV-06",
+    "title": "FCIC, с. 356–357",
+    "kind": "источник главы H-39",
+    "url": "https://www.govinfo.gov/content/pkg/GPO-FCIC/pdf/GPO-FCIC.pdf#page=385",
+    "coverage": {
+      "H-39": "Ссылка в H-39: FCIC, с. 356–357"
+    }
+  },
+  {
+    "id": "H39-REV-07",
+    "title": "FCIC, с. 357",
+    "kind": "источник главы H-39",
+    "url": "https://www.govinfo.gov/content/pkg/GPO-FCIC/pdf/GPO-FCIC.pdf#page=386",
+    "coverage": {
+      "H-39": "Ссылка в H-39: FCIC, с. 357"
+    }
+  },
+  {
+    "id": "H39-REV-09",
+    "title": "BEA / FRED, GDPC1",
+    "kind": "источник главы H-39",
+    "url": "https://fred.stlouisfed.org/series/GDPC1",
+    "coverage": {
+      "H-39": "Ссылка в H-39: BEA / FRED, GDPC1"
+    }
+  },
+  {
+    "id": "H39-REV-13",
+    "title": "Публичный закон 111–203, содержание",
+    "kind": "источник главы H-39",
+    "url": "https://www.govinfo.gov/content/pkg/PLAW-111publ203/pdf/PLAW-111publ203.pdf#page=2",
+    "coverage": {
+      "H-39": "Ссылка в H-39: Публичный закон 111–203, содержание"
+    }
+  },
+  {
+    "id": "H39-REV-14",
+    "title": "FCIC, выводы большинства",
+    "kind": "источник главы H-39",
+    "url": "https://www.govinfo.gov/content/pkg/GPO-FCIC/pdf/GPO-FCIC.pdf#page=18",
+    "coverage": {
+      "H-39": "Ссылка в H-39: FCIC, выводы большинства"
+    }
+  },
+  {
+    "id": "H39-REV-15",
+    "title": "FCIC, особое мнение",
+    "kind": "источник главы H-39",
+    "url": "https://www.govinfo.gov/content/pkg/GPO-FCIC/pdf/GPO-FCIC.pdf#page=443",
+    "coverage": {
+      "H-39": "Ссылка в H-39: FCIC, особое мнение"
     }
   }
 ]

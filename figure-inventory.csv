@@ -310,10 +310,12 @@ H-38-mmd1.svg,H-38,scheme,Авторская последовательност�
 H-38-mmd2.svg,H-38,scheme,"Авторская схема различия мандата, действий и результатов.",https://digitallibrary.un.org/record/405039?ln=ru,Как у главы.
 H-38-mmd3.svg,H-38,scheme,Авторская учебная схема четырёх независимых измерений.,https://www.wto.org/English/thewto_e/acc_e/a1_chine_e.htm,Как у главы.
 H-38.svg,H-38,scheme,"Авторская картосхема четырёх ориентиров, без картографических измерений.",https://european-union.europa.eu/principles-countries-history/history-eu/2000-09_en,Как у главы.
-H-39-mmd1.svg,H-39,mermaid,,,
-H-39-mmd2.svg,H-39,mermaid,,,
-H-39-mmd3.svg,H-39,mermaid,,,
-H-39.svg,H-39,needs-review,,,
+H-39-fig2-payroll.svg,H-39,data-figure,"Авторский график. Число рабочих мест BLS / FRED, PAYEMS.",https://fred.stlouisfed.org/series/PAYEMS,Как у главы.
+H-39-fig3-gdp.svg,H-39,data-figure,"Авторский график. Индекс квартального реального ВВП BEA / FRED, GDPC1.",https://fred.stlouisfed.org/series/GDPC1,Как у главы.
+H-39-mmd1.svg,H-39,scheme,Авторская схема обратной связи между продажей активов и кредитом.,https://www.federalreservehistory.org/essays/great-recession-and-its-aftermath,Как у главы.
+H-39-mmd2.svg,H-39,scheme,Авторская схема распространения кризиса через кредит и заказы.,https://www.imf.org/en/publications/weo/issues/2016/12/31/a-policy-driven-multispeed-recovery,Как у главы.
+H-39-mmd3.svg,H-39,scheme,Авторская схема раздельной проверки экстренной поддержки и надзора.,https://www.govinfo.gov/content/pkg/PLAW-111publ203/pdf/PLAW-111publ203.pdf#page=2,Как у главы.
+H-39.svg,H-39,data-figure,"Авторский график. Данные доли безработных BLS / FRED, UNRATE.",https://fred.stlouisfed.org/series/UNRATE,Как у главы.
 K-01-mmd1.svg,K-01,mermaid,,,
 K-01-mmd2.svg,K-01,mermaid,,,
 K-01-mmd3.svg,K-01,mermaid,,,
