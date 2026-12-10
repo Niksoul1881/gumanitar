@@ -803,5 +803,23 @@
     "credit": "Первый лист акта Конгресса от 6 мая 1882 года, National Archives, RG 11, NAID 5752153. Цифровая копия, кадрирование и коррекция контраста по карточке Commons.",
     "url": "https://commons.wikimedia.org/wiki/File%3AChineseexclusionact.JPG",
     "license": "Public Domain Mark 1.0"
+  },
+  "H-27.svg": {
+    "kind": "scheme",
+    "url": "https://www.prlib.ru/history/619022",
+    "credit": "Хронологическая схема автора проекта.",
+    "license": "Как у главы"
+  },
+  "H-27-kustodiev.png": {
+    "kind": "illustrative",
+    "credit": "Борис Кустодиев. Чтение манифеста (Освобождение крестьян), 1907. Позднейшее изображение.",
+    "url": "https://commons.wikimedia.org/wiki/File%3AReading_of_the_Manifest_%28Liberation_of_peasants%29_-_Kustodiev%2C_1907.jpg",
+    "license": "Общественное достояние"
+  },
+  "H-27-sarya.png": {
+    "kind": "illustrative",
+    "credit": "Национальный исторический архив Беларуси, ф. 2642, оп. 1, д. 216, л. 218 об. и 219. Обрезка для чтения.",
+    "url": "https://commons.wikimedia.org/wiki/File%3A%D0%A4%D1%80%D0%B0%D0%B3%D0%BC%D0%B5%D0%BD%D1%82_%D1%83%D1%81%D1%82%D0%B0%D0%B2%D0%BD%D0%BE%D0%B9_%D0%B3%D1%80%D0%B0%D0%BC%D0%BE%D1%82%D1%8B%2C_1862.jpg",
+    "license": "Общественное достояние. Public Domain Mark 1.0"
   }
 }

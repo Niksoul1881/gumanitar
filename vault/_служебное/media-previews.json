@@ -693,5 +693,35 @@
         "sha256": "79fbdfd224140b17cea277298c2f7d2b5e7842b0e0a808423b60c87e27e66d17"
       }
     ]
+  },
+  "H-27-kustodiev.png": {
+    "original": "b2b80afcba1b6a5c9b23f83d5fba6a1a8efacd88d5bd89100f631531eef83608",
+    "variants": [
+      {
+        "file": "H-27-kustodiev-f5117c41a82d-480.webp",
+        "width": 480,
+        "sha256": "65092972038b8b693ab3f45ff1e5209d44e70b063e13a0b0300f8f5b904464f1"
+      },
+      {
+        "file": "H-27-kustodiev-f5117c41a82d-1450.webp",
+        "width": 1450,
+        "sha256": "f7c7d12ef8986897dbf0f859cae05ff155e6c002bb32d8863dcd8fa85689bc6f"
+      }
+    ]
+  },
+  "H-27-sarya.png": {
+    "original": "5639d4e01d93fd927198525f1d05a104afb1402e920721721f91e7e66a0e4290",
+    "variants": [
+      {
+        "file": "H-27-sarya-0b8473e89ef6-480.webp",
+        "width": 480,
+        "sha256": "54c95276832a012488d29ef1a83f3cd796eeaef71760c80af6511dd6bf07690a"
+      },
+      {
+        "file": "H-27-sarya-0b8473e89ef6-1623.webp",
+        "width": 1623,
+        "sha256": "495a53633a95a7184899e4d0d3290a9728fc66ef33fb5d6b4457048b7c775e25"
+      }
+    ]
   }
 }
