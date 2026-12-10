@@ -2416,7 +2416,7 @@
     "url": "https://edoc.coe.int/en/media/7495-information-disorder-toward-an-interdisciplinary-framework-for-research-and-policy-making.html",
     "kind": "исследование",
     "coverage": {
-      "R-20": "Различие ошибочной, намеренно ложной и вредящей подлинной информации."
+      "R-20": "Разделение ложности, вреда и намерения, роли участников распространения."
     }
   },
   {
@@ -2424,18 +2424,14 @@
     "title": "Vosoughi, Roy and Aral. The Spread of True and False News Online",
     "url": "https://doi.org/10.1126/science.aap9559",
     "kind": "исследование",
-    "coverage": {
-      "R-20": "Распространение проверенных сообщений в исторической выборке Twitter."
-    }
+    "coverage": {}
   },
   {
     "id": "PENNYCOOK-ACCURACY-PROMPT",
     "title": "Pennycook et al. Shifting attention to accuracy can reduce misinformation online",
     "url": "https://doi.org/10.1038/s41586-021-03344-2",
     "kind": "исследование",
-    "coverage": {
-      "R-20": "Эксперименты с напоминанием о точности перед распространением."
-    }
+    "coverage": {}
   },
   {
     "id": "DUKE-POLICY-MEMOS",
@@ -22596,6 +22592,24 @@
     "url": "https://www.stat.go.jp/english/data/jinsui/pdf/suikei_r2.pdf#page=2",
     "coverage": {
       "R-19": "База расчёта и правила исключения ряда краткосрочных перемещений."
+    }
+  },
+  {
+    "id": "R20-REV-REF-02",
+    "title": "Соруш Восуги, Деб Рой и Синан Арал — The Spread of True and False News Online",
+    "kind": "Научная работа",
+    "url": "https://politics.media.mit.edu/papers/Vosoughi_Science.pdf",
+    "coverage": {
+      "R-20": "Траектории распространения Twitter в 2006–2017 годах, рисунок 2F и время до размера 1 500."
+    }
+  },
+  {
+    "id": "R20-REV-REF-03",
+    "title": "Гордон Пенникук и коллеги — Shifting attention to accuracy can reduce misinformation online",
+    "kind": "Научная работа",
+    "url": "https://www.nature.com/articles/s41586-021-03344-2",
+    "coverage": {
+      "R-20": "Опросные и полевой эксперименты о точности и выборе новостей для пересылки."
     }
   }
 ]

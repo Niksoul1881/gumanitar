@@ -3025,5 +3025,17 @@
     "credit": "Statistics Bureau of Japan, оценка населения на 1 октября 2024 года. Авторская графика.",
     "url": "https://www.stat.go.jp/data/jinsui/2024np/pdf/2024gaiyou.pdf#page=2",
     "license": "CC BY 4.0"
+  },
+  "R-20.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема различия между происхождением ролика и состоянием мира.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
+  },
+  "R-20-fig5-twitter-cascades.svg": {
+    "kind": "data-figure",
+    "credit": "Vosoughi, Roy & Aral, Science (2018), рис. 2F. Авторская графика.",
+    "url": "https://politics.media.mit.edu/papers/Vosoughi_Science.pdf",
+    "license": "CC BY 4.0"
   }
 }
