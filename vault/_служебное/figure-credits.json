@@ -2082,5 +2082,11 @@
     "credit": "Гуссье, рисунок. Робер Бенар, гравюра. Paris Musées / Musée Carnavalet, G.33153.",
     "url": "https://www.parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/planche-de-l-encyclopedie-de-diderot-et-d-alembert-pl-1-imprimerie-en",
     "license": "CC0 1.0"
+  },
+  "F-28-fig6-hours.svg": {
+    "kind": "data-figure",
+    "credit": "Первоначальный текст закона FLSA 1938 года, § 7(a).",
+    "url": "https://www.govinfo.gov/content/pkg/STATUTE-52/pdf/STATUTE-52-Pg1060.pdf#page=4",
+    "license": "CC BY 4.0"
   }
 }

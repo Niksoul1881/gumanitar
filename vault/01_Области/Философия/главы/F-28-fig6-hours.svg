@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="473" viewBox="0 0 700 473" aria-labelledby="title description" role="img">
+<title id="title">Порог сверхурочной оплаты по закону США 1938 года</title>
+<desc id="description">44 часа в первый год, 42 во второй, 40 часов после второго года. Правовой порог, не средняя фактическая продолжительность работы.</desc>
+<rect width="700" height="473" fill="#faf7ed" rx="22"/>
+<g font-family="Arial, sans-serif">
+<text x="34" y="46" font-size="29" font-weight="700" fill="#231933">Когда начиналась сверхурочная оплата</text>
+<text x="35" y="77" font-size="21" fill="#4a4155">Закон США 1938 года · часы работы в неделю</text>
+<line x1="79" x2="653" y1="364" y2="364" stroke="#c8c0c6"/>
+<text x="65" y="371" text-anchor="end" font-size="20" fill="#41374a">0</text>
+<line x1="79" x2="653" y1="314" y2="314" stroke="#c8c0c6"/>
+<text x="65" y="321" text-anchor="end" font-size="20" fill="#41374a">10</text>
+<line x1="79" x2="653" y1="264" y2="264" stroke="#c8c0c6"/>
+<text x="65" y="271" text-anchor="end" font-size="20" fill="#41374a">20</text>
+<line x1="79" x2="653" y1="214" y2="214" stroke="#c8c0c6"/>
+<text x="65" y="221" text-anchor="end" font-size="20" fill="#41374a">30</text>
+<line x1="79" x2="653" y1="164" y2="164" stroke="#c8c0c6"/>
+<text x="65" y="171" text-anchor="end" font-size="20" fill="#41374a">40</text>
+<line x1="79" x2="653" y1="114" y2="114" stroke="#c8c0c6"/>
+<text x="65" y="121" text-anchor="end" font-size="20" fill="#41374a">50</text>
+<rect x="135" y="144" width="76" height="220" fill="#2f594d" rx="4"/>
+<text x="173" y="137" text-anchor="middle" fill="#244138" font-size="26" font-weight="700">44</text>
+<text x="173" y="397" text-anchor="middle" fill="#231933" font-size="21">Первый год</text>
+<rect x="312" y="154" width="76" height="210" fill="#2f594d" rx="4"/>
+<text x="350" y="147" text-anchor="middle" fill="#244138" font-size="26" font-weight="700">42</text>
+<text x="350" y="397" text-anchor="middle" fill="#231933" font-size="21">Второй год</text>
+<rect x="489" y="164" width="76" height="200" fill="#2f594d" rx="4"/>
+<text x="527" y="157" text-anchor="middle" fill="#244138" font-size="26" font-weight="700">40</text>
+<text x="527" y="397" text-anchor="middle" fill="#231933" font-size="21">После второго года</text>
+<text x="35" y="436" font-size="19" fill="#4a4155">§ 7(a), 52 Stat. 1063 · изображена норма, не фактические часы</text>
+</g></svg>

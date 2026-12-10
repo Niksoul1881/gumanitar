@@ -8381,7 +8381,7 @@
     "kind": "Источник",
     "url": "https://plato.stanford.edu/entries/hegel/",
     "coverage": {
-      "F-28": "Свобода, воля и генеалогия ценностей у Гегеля, Шопенгауэра и Ницше."
+      "F-28": "Философия Гегеля, развитие знания и свободы."
     }
   },
   {
@@ -8390,7 +8390,7 @@
     "kind": "Источник",
     "url": "https://plato.stanford.edu/entries/nietzsche/",
     "coverage": {
-      "F-28": "Свобода, воля и генеалогия ценностей у Гегеля, Шопенгауэра и Ницше."
+      "F-28": "Оценки, генеалогический метод и спор о переоценке."
     }
   },
   {
@@ -8399,7 +8399,7 @@
     "kind": "Источник",
     "url": "https://plato.stanford.edu/entries/schopenhauer/",
     "coverage": {
-      "F-28": "Свобода, воля и генеалогия ценностей у Гегеля, Шопенгауэра и Ницше."
+      "F-28": "Воля, представление, пессимизм и искусство."
     }
   },
   {
@@ -18747,6 +18747,60 @@
     "url": "https://www.parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/planche-de-l-encyclopedie-de-diderot-et-d-alembert-pl-1-imprimerie-en",
     "coverage": {
       "F-27": "Рисунок Гуссье, гравюра Бенара, цифровая копия Музея Карнавале."
+    }
+  },
+  {
+    "id": "F28-REV-REF-04",
+    "title": "Дэвид Монтгомери. Труд в индустриальную эпоху",
+    "kind": "Исторический обзор",
+    "url": "https://www.dol.gov/general/aboutdol/history/chapter3",
+    "coverage": {
+      "F-28": "Профсоюзная кампания за восьмичасовой рабочий день к маю 1886 года."
+    }
+  },
+  {
+    "id": "F28-REV-REF-05",
+    "title": "Fair Labor Standards Act 1938. § 7(a), 52 Stat. 1063",
+    "kind": "Первичный источник",
+    "url": "https://www.govinfo.gov/content/pkg/STATUTE-52/pdf/STATUTE-52-Pg1060.pdf#page=4",
+    "coverage": {
+      "F-28": "Исходные значения порога 44, 42 и 40 часов, повышенная оплата и ограничения охвата."
+    }
+  },
+  {
+    "id": "F28-REV-REF-06",
+    "title": "Гегель. Феноменология духа: чувственная достоверность",
+    "kind": "Первичный источник",
+    "url": "https://www.marxists.org/reference/archive/hegel/works/ph/phaa.htm",
+    "coverage": {
+      "F-28": "Опыт перечитывания и изменение предмета «теперь»."
+    }
+  },
+  {
+    "id": "F28-REV-REF-07",
+    "title": "Гегель. Философия права: Нравственность",
+    "kind": "Первичный источник",
+    "url": "https://www.marxists.org/reference/archive/hegel/works/pr/prethica.htm",
+    "coverage": {
+      "F-28": "§§ 142–149: институты и действительность свободы."
+    }
+  },
+  {
+    "id": "F28-REV-REF-08",
+    "title": "Шопенгауэр. Мир как воля и представление, том I",
+    "kind": "Первичный источник",
+    "url": "https://www.gutenberg.org/files/38427/38427-h/38427-h.html",
+    "coverage": {
+      "F-28": "§ 18 о теле и § 57 о боли, стремлении и скуке."
+    }
+  },
+  {
+    "id": "F28-REV-REF-09",
+    "title": "Ницше. К генеалогии морали, второй трактат",
+    "kind": "Первичный источник",
+    "url": "https://web.viu.ca/johnstoi/nietzsche/genealogy2.htm",
+    "coverage": {
+      "F-28": "§§ 12–13: невыводимость происхождения из поздней функции."
     }
   }
 ]
