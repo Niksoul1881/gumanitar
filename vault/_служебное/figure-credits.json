@@ -1343,5 +1343,35 @@
     "credit": "Авторская схема разных причин роста цены.",
     "license": "Как у главы.",
     "url": "https://www.econlib.org/library/Essays/hykKnw.html"
+  },
+  "S-03-mmd1.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема сравнения письменной нормы и повторяющейся реакции.",
+    "url": "https://openstax.org/books/introduction-sociology-3e/pages/5-3-agents-of-socialization",
+    "license": "Как у главы."
+  },
+  "S-03-mmd2.svg": {
+    "kind": "scheme",
+    "credit": "Авторская учебная адаптация понятия обобщённого другого у Мида.",
+    "url": "https://brocku.ca/MeadProject/Mead/pubs2/mindself/Mead_1934_20.html",
+    "license": "Как у главы."
+  },
+  "S-03-mmd3.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема трёх измерений рабочей адаптации.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/17484552/",
+    "license": "Как у главы."
+  },
+  "S-03-mmd4.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема от события до административной записи.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5899505/",
+    "license": "Как у главы."
+  },
+  "S-03-fig1-selection.svg": {
+    "kind": "scheme",
+    "credit": "Авторский график знаменателя по учебным числам главы.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/17484552/",
+    "license": "Как у главы."
   }
 }

@@ -613,10 +613,11 @@ S-02-mmd1.svg,S-02,mermaid,,,
 S-02-mmd2.svg,S-02,mermaid,,,
 S-02-mmd3.svg,S-02,mermaid,,,
 S-02.svg,S-02,needs-review,,,
-S-03-mmd1.svg,S-03,mermaid,,,
-S-03-mmd2.svg,S-03,mermaid,,,
-S-03-mmd3.svg,S-03,mermaid,,,
-S-03.svg,S-03,needs-review,,,
+S-03-fig1-selection.svg,S-03,scheme,Авторский график знаменателя по учебным числам главы.,https://pubmed.ncbi.nlm.nih.gov/17484552/,Как у главы.
+S-03-mmd1.svg,S-03,scheme,Авторская схема сравнения письменной нормы и повторяющейся реакции.,https://openstax.org/books/introduction-sociology-3e/pages/5-3-agents-of-socialization,Как у главы.
+S-03-mmd2.svg,S-03,scheme,Авторская учебная адаптация понятия обобщённого другого у Мида.,https://brocku.ca/MeadProject/Mead/pubs2/mindself/Mead_1934_20.html,Как у главы.
+S-03-mmd3.svg,S-03,scheme,Авторская схема трёх измерений рабочей адаптации.,https://pubmed.ncbi.nlm.nih.gov/17484552/,Как у главы.
+S-03-mmd4.svg,S-03,scheme,Авторская схема от события до административной записи.,https://pmc.ncbi.nlm.nih.gov/articles/PMC5899505/,Как у главы.
 S-04-mmd1.svg,S-04,mermaid,,,
 S-04-mmd2.svg,S-04,mermaid,,,
 S-04.svg,S-04,needs-review,,,

@@ -16377,5 +16377,32 @@
     "coverage": {
       "E-31": "Ссылка в E-31: Federal Reserve History, Великая инфляция"
     }
+  },
+  {
+    "id": "S03-REV-02",
+    "title": "Мид, *Mind, Self and Society*, § 20",
+    "kind": "источник главы S-03",
+    "url": "https://brocku.ca/MeadProject/Mead/pubs2/mindself/Mead_1934_20.html",
+    "coverage": {
+      "S-03": "Ссылка в S-03: Мид, *Mind, Self and Society*, § 20"
+    }
+  },
+  {
+    "id": "S03-REV-05",
+    "title": "Палук, Шеперд и Аронов, PNAS, 2016",
+    "kind": "источник главы S-03",
+    "url": "https://www.pnas.org/doi/10.1073/pnas.1514483113",
+    "coverage": {
+      "S-03": "Ссылка в S-03: Палук, Шеперд и Аронов, PNAS, 2016"
+    }
+  },
+  {
+    "id": "S03-REV-06",
+    "title": "Авторская поправка, PNAS, 2018",
+    "kind": "источник главы S-03",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5899505/",
+    "coverage": {
+      "S-03": "Ссылка в S-03: Авторская поправка, PNAS, 2018"
+    }
   }
 ]
