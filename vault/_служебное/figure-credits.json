@@ -2185,5 +2185,17 @@
     "credit": "Федеральный конституционный суд Германии, решение от 9 февраля 2010 года, резолютивная часть.",
     "url": "https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/EN/2010/02/ls20100209_1bvl000109en.html",
     "license": "CC BY 4.0"
+  },
+  "P-09.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема видов правовой проверки.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
+  },
+  "P-09-fig3-horizon-paths.svg": {
+    "kind": "data-figure",
+    "credit": "Судебные решения Bates и Hamilton, документы Horizon IT Inquiry и Post Office (Horizon System) Offences Act 2024.",
+    "url": "https://www.judiciary.uk/wp-content/uploads/2019/12/bates-v-post-office-judgment.pdf",
+    "license": "CC BY 4.0"
   }
 }

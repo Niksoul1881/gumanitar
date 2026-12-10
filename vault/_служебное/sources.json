@@ -1141,7 +1141,7 @@
     "url": "https://academic.oup.com/icon/article/11/1/125/776211",
     "kind": "учебный источник",
     "coverage": {
-      "P-09": "Различение частного и публичного права и пересечения между ними."
+      "P-09": "Вводное сравнение частного и публичного права и границы классификации."
     }
   },
   {
@@ -1149,9 +1149,7 @@
     "title": "OpenStax. Criminal versus Civil Laws",
     "url": "https://openstax.org/books/introduction-political-science/pages/11-4-criminal-versus-civil-laws",
     "kind": "учебный источник",
-    "coverage": {
-      "P-09": "Различие целей и процедур уголовного и гражданского разбирательства."
-    }
+    "coverage": {}
   },
   {
     "id": "BERKELEY-LEGAL-TRADITIONS",
@@ -19325,6 +19323,69 @@
     "url": "https://www.bundesverfassungsgericht.de/SharedDocs/Pressemitteilungen/EN/2010/bvg10-005.html",
     "coverage": {
       "P-08": "Несовместимость правил, сохранение выплат и срок 31 декабря 2010 года."
+    }
+  },
+  {
+    "id": "P09-REV-REF-02",
+    "title": "Высокий суд Англии и Уэльса. Bates v Post Office, No. 6",
+    "kind": "Первичный источник",
+    "url": "https://www.judiciary.uk/wp-content/uploads/2019/12/bates-v-post-office-judgment.pdf",
+    "coverage": {
+      "P-09": "Групповой гражданский процесс и общие вопросы надёжности Horizon."
+    }
+  },
+  {
+    "id": "P09-REV-REF-03",
+    "title": "Апелляционный суд. Hamilton and Others v Post Office, [2021] EWCA Crim 577",
+    "kind": "Первичный источник",
+    "url": "https://www.judiciary.uk/judgments/hamilton-others-v-post-office-limited/",
+    "coverage": {
+      "P-09": "Уголовная апелляция и провалы расследования и раскрытия материалов."
+    }
+  },
+  {
+    "id": "P09-REV-REF-04",
+    "title": "CCRC. 39 Convictions Quashed in Post Office Cases",
+    "kind": "Первичный источник",
+    "url": "https://ccrc.gov.uk/news/39-convictions-quashed-in-post-office-cases/",
+    "coverage": {
+      "P-09": "Датированное официальное сообщение об отмене приговоров в 39 делах."
+    }
+  },
+  {
+    "id": "P09-REV-REF-05",
+    "title": "Horizon IT Inquiry. Key Documents",
+    "kind": "Первичный источник",
+    "url": "https://www.postofficehorizoninquiry.org.uk/key-documents",
+    "coverage": {
+      "P-09": "Границы фаз и документы отдельного публичного расследования."
+    }
+  },
+  {
+    "id": "P09-REV-REF-06",
+    "title": "Inquiries Act 2005, раздел 2",
+    "kind": "Первичный источник",
+    "url": "https://www.legislation.gov.uk/ukpga/2005/12/section/2",
+    "coverage": {
+      "P-09": "Запрет комиссии определять гражданскую или уголовную ответственность."
+    }
+  },
+  {
+    "id": "P09-REV-REF-07",
+    "title": "Post Office (Horizon System) Offences Act 2024",
+    "kind": "Первичный источник",
+    "url": "https://www.legislation.gov.uk/ukpga/2024/14",
+    "coverage": {
+      "P-09": "Территория и условия законодательной отмены предусмотренных актом приговоров."
+    }
+  },
+  {
+    "id": "P09-REV-REF-08",
+    "title": "Международный пакт о гражданских и политических правах, статья 14",
+    "kind": "Международный стандарт",
+    "url": "https://www.ohchr.org/sites/default/files/ccpr.pdf",
+    "coverage": {
+      "P-09": "Равенство перед судом, презумпция невиновности и минимальные гарантии защиты."
     }
   }
 ]
