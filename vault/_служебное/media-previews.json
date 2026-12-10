@@ -753,5 +753,15 @@
         "sha256": "7779263505869b1d55cdb80e557c83b1a16a444e1f80e13b82379ba1a97f0fe6"
       }
     ]
+  },
+  "H-30-abdication.png": {
+    "original": "6bfce8688ff282c39e72f2b099d5a685f0b440983c98db4e4b554f7601f72f96",
+    "variants": [
+      {
+        "file": "H-30-abdication-d663e2abad4d-556.webp",
+        "width": 556,
+        "sha256": "d663e2abad4d26b7c6c9ae2706bd80b15890552f37bc1cb4f9521e9a1a08882f"
+      }
+    ]
   }
 }

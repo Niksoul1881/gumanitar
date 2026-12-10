@@ -851,5 +851,29 @@
     "credit": "Телеграмма правительства Австро-Венгрии, 28 июля 1914. Оригинал в Архиве Сербии. Использован снимок Commons.",
     "url": "https://commons.wikimedia.org/wiki/File%3ATelegramWW1.jpg",
     "license": "Public Domain Mark 1.0"
+  },
+  "H-30.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема выбранных рубежей. Схема не отражает календарный масштаб.",
+    "url": "https://encyclopedia.1914-1918-online.net/article/russian-civil-war/",
+    "license": "Как у главы"
+  },
+  "H-30-abdication.png": {
+    "kind": "illustrative",
+    "credit": "ГА РФ. Акт об отречении Николая II, 2 марта 1917 года, факсимиле в каталоге (PDF с. 24). Извлечено изображение листа, оформление каталога не использовано.",
+    "url": "https://statearchive.ru/assets/files/GARF_90.pdf#page=24",
+    "license": "Общественное достояние. Архивный документ 1917 года."
+  },
+  "H-30-fig2-flour.svg": {
+    "kind": "data-figure",
+    "credit": "График автора проекта по двум наблюдениям запаса муки у самоуправления и уполномоченного. С. А. Нефёдов, Quaestio Rossica, 2017, с. 647.",
+    "url": "https://elar.urfu.ru/bitstream/10995/52249/1/qr_3_2017_03.pdf#page=13",
+    "license": "График как у главы. Источник чисел указан."
+  },
+  "H-30-fig4-election.svg": {
+    "kind": "data-figure",
+    "credit": "График автора проекта по округлённым данным Д. Манделя, таблица 8.1, с. 254. Остаток вычислен из строк таблицы.",
+    "url": "https://djvu.online/file/DMEN8IWFnlZGI",
+    "license": "График как у главы. Источник чисел указан."
   }
 }
