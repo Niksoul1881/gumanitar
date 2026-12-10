@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="650" height="418" viewBox="0 0 650 418" role="img" aria-labelledby="tit desc">
+<title id="tit">Места PRI и абсолютное большинство в нижней палате Мексики</title>
+<desc id="desc">На выборах 1997 года PRI получила 239 из 500 мест. Для абсолютного большинства всех членов необходимо 251 место.</desc>
+<rect width="650" height="418" rx="20" fill="#faf7ed"/>
+<g font-family="Arial, sans-serif">
+<text x="35" y="46" font-size="29" font-weight="700" fill="#231933">239 мест не дают большинства</text>
+<text x="35" y="79" font-size="21" fill="#4a4155">Мексика · Палата депутатов · выборы 1997 года</text>
+<rect x="40" y="148" width="560" height="38" rx="6" fill="#e2dbde"/>
+<rect x="40" y="148" width="267.68" height="38" rx="6" fill="#296c5c"/>
+<text x="52" y="174" font-size="22" font-weight="700" fill="#fff">239 · PRI</text>
+<text x="588" y="173" text-anchor="end" font-size="21" fill="#231933">261 · остальные</text>
+<line x1="321.12" x2="321.12" y1="129" y2="229" stroke="#4b3055" stroke-dasharray="6 4" stroke-width="3"/>
+<text x="321.12" y="260" text-anchor="middle" font-size="21" font-weight="700" fill="#4b3055">251 · абсолютное большинство</text>
+<text x="40" y="219" font-size="17" fill="#4a4155">0 мест</text><text x="600" y="219" text-anchor="end" font-size="17" fill="#4a4155">500 мест</text>
+<text x="35" y="302" font-size="20" fill="#4a4155">До собственного большинства не хватает 12 мест.</text>
+<text x="35" y="332" font-size="17" fill="#4a4155">«Остальные» — арифметическая группа, не название коалиции.</text>
+<line x1="35" x2="614" y1="359" y2="359" stroke="#ad9eac"/>
+<text x="35" y="384" font-size="17" fill="#4a4155">Источник · материалы Палаты депутатов Мексики</text>
+</g></svg>

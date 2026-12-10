@@ -2251,5 +2251,17 @@
     "credit": "Библиотека Национального конгресса Чили, историческая хронология перехода.",
     "url": "https://www.bcn.cl/conmemoracion50-septiembre-1973/golpe_estado.html",
     "license": "CC BY 4.0"
+  },
+  "P-15-fig2-germany-timeline.svg": {
+    "kind": "data-figure",
+    "credit": "Даты нацистского законодательства по Музею Холокоста США и German History in Documents and Images.",
+    "url": "https://encyclopedia.ushmm.org/content/en/article/the-enabling-act",
+    "license": "CC BY 4.0"
+  },
+  "P-15-fig4-mexico-seats.svg": {
+    "kind": "data-figure",
+    "credit": "Палата депутатов Мексики, распределение мест в нижней палате по итогам выборов 1997 года.",
+    "url": "https://www.diputados.gob.mx/sedia/sia/redipal/CRV-XI-18/t1/CRV-XI-28-18_AlfredoSainez.pdf#page=8",
+    "license": "CC BY 4.0"
   }
 }

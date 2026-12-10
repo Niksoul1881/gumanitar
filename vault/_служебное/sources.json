@@ -1225,7 +1225,7 @@
     "kind": "исследование",
     "coverage": {
       "P-14": "Реальные площадки состязания при систематически неравных условиях.",
-      "P-15": "Реальная конкуренция при систематически неравных условиях."
+      "P-15": "Реальные площадки конкуренции в систематически неравных условиях."
     }
   },
   {
@@ -1234,7 +1234,7 @@
     "url": "https://www.rienner.com/title/Totalitarian_and_Authoritarian_Regimes",
     "kind": "исследование",
     "coverage": {
-      "P-15": "Различение типов по идеологии, мобилизации и плюрализму."
+      "P-15": "Роль плюрализма, идеологии и политической мобилизации в сравнении типов."
     }
   },
   {
@@ -6662,7 +6662,8 @@
     "kind": "музейный и исследовательский источник",
     "url": "https://encyclopedia.ushmm.org/content/en/article/1933-key-dates",
     "coverage": {
-      "H-32": "Различие между назначением, чрезвычайными полномочиями и запретом партий."
+      "H-32": "Различие между назначением, чрезвычайными полномочиями и запретом партий.",
+      "P-15": "Закон о партиях от 14 июля 1933 года."
     }
   },
   {
@@ -6716,7 +6717,8 @@
     "kind": "музейный и исследовательский источник",
     "url": "https://encyclopedia.ushmm.org/content/en/article/the-enabling-act",
     "coverage": {
-      "H-32": "Содержание закона и условия его принятия."
+      "H-32": "Содержание закона и условия его принятия.",
+      "P-15": "Датировка, парламентский контекст и правовой эффект акта."
     }
   },
   {
@@ -19695,6 +19697,69 @@
     "url": "https://bibliotecadigital.indh.cl/items/edb83a4d-9121-48ee-8e66-09fe31e926fe",
     "coverage": {
       "P-14": "Датировка финального доклада и предмет расследования."
+    }
+  },
+  {
+    "id": "P15-REV-REF-05",
+    "title": "German History in Documents and Images. Закон о единстве партии и государства",
+    "kind": "Первичный источник",
+    "url": "https://germanhistorydocs.org/en/nazi-germany-1933-1945/ghdi%3Adocument-1502",
+    "coverage": {
+      "P-15": "Связь НСДАП со структурами государства в декабре 1933 года."
+    }
+  },
+  {
+    "id": "P15-REV-REF-06",
+    "title": "German History in Documents and Images. Закон о гитлерюгенде 1936 года",
+    "kind": "Первичный источник",
+    "url": "https://germanhistorydocs.org/en/nazi-germany-1933-1945/law-on-the-hitler-youth-december-1-1936",
+    "coverage": {
+      "P-15": "Институционализация подконтрольного воспитания молодёжи."
+    }
+  },
+  {
+    "id": "P15-REV-REF-07",
+    "title": "Музей Холокоста США. Hitler Youth",
+    "kind": "Справочник",
+    "url": "https://encyclopedia.ushmm.org/content/en/article/hitler-youth-2",
+    "coverage": {
+      "P-15": "Предписание 1939 года и контекст обязательного участия."
+    }
+  },
+  {
+    "id": "P15-REV-REF-08",
+    "title": "INE. История Федерального избирательного института",
+    "kind": "Первичный источник",
+    "url": "https://portalanterior.ine.mx/archivos3/portal/historico/contenido/menuitem.cdd858023b32d5b7787e6910d08600a0/",
+    "coverage": {
+      "P-15": "Автономия IFE после мексиканской реформы 1996 года."
+    }
+  },
+  {
+    "id": "P15-REV-REF-09",
+    "title": "Палата депутатов Мексики. Исследование итогов выборов 1997 года",
+    "kind": "Исследование",
+    "url": "https://www.diputados.gob.mx/sedia/sia/redipal/CRV-XI-18/t1/CRV-XI-28-18_AlfredoSainez.pdf#page=8",
+    "coverage": {
+      "P-15": "Доля 47,8 процента и 239 мест PRI в Палате депутатов."
+    }
+  },
+  {
+    "id": "P15-REV-REF-10",
+    "title": "Федеральный избирательный трибунал Мексики. Акт о выборах 2000 года",
+    "kind": "Первичный источник",
+    "url": "https://www.te.gob.mx/transparencia/media/pdf/94b09cce3205872.pdf#page=34",
+    "coverage": {
+      "P-15": "15 988 545 голосов за Фокса и признание его избранным президентом."
+    }
+  },
+  {
+    "id": "P15-REV-REF-11",
+    "title": "INE. Хронология реформ и президентской смены",
+    "kind": "Первичный источник",
+    "url": "https://central-estatico.ine.mx/2019/06/27/el-sistema-electoral-actual-garantiza-la-certeza-de-las-elecciones-conoces-como-se-ha-construido/",
+    "coverage": {
+      "P-15": "Реформа IFE и президентская смена по итогам 2000 года."
     }
   }
 ]

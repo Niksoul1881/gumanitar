@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="650" height="555" viewBox="0 0 650 555" role="img" aria-labelledby="tit desc">
+<title id="tit">Документальные вехи в нацистской Германии</title>
+<desc id="desc">Чрезвычайные полномочия в марте 1933, монополия партии в июле 1933, закон о молодёжной организации в 1936 и конкретизация обязательного участия в 1939.</desc>
+<rect width="650" height="555" rx="20" fill="#faf7ed"/>
+<g font-family="Arial, sans-serif">
+<text x="35" y="46" font-size="29" font-weight="700" fill="#231933">Власть и организованное участие</text>
+<text x="35" y="79" font-size="21" fill="#4a4155">Нацистская Германия · четыре правовые вехи</text>
+<line x1="62" x2="62" y1="130" y2="445" stroke="#92779c" stroke-width="2"/>
+<circle cx="62" cy="134" r="8" fill="#655071"/>
+<rect x="84" y="104" width="530" height="88" rx="10" fill="#eee7ec"/>
+<text x="100" y="125" font-size="15" font-weight="700" fill="#543b5b">23 МАРТА 1933</text>
+<text x="100" y="153" font-size="23" font-weight="700" fill="#231933">Чрезвычайные полномочия</text>
+<text x="100" y="178" font-size="17" fill="#39313e">Изменён обычный процесс принятия законов.</text>
+<circle cx="62" cy="235" r="8" fill="#655071"/>
+<rect x="84" y="205" width="530" height="88" rx="10" fill="#eee7ec"/>
+<text x="100" y="226" font-size="15" font-weight="700" fill="#543b5b">14 ИЮЛЯ 1933</text>
+<text x="100" y="254" font-size="23" font-weight="700" fill="#231933">Монополия партии</text>
+<text x="100" y="279" font-size="17" fill="#39313e">НСДАП закреплена как единственная легальная партия.</text>
+<circle cx="62" cy="336" r="8" fill="#655071"/>
+<rect x="84" y="306" width="530" height="88" rx="10" fill="#eee7ec"/>
+<text x="100" y="327" font-size="15" font-weight="700" fill="#543b5b">1 ДЕКАБРЯ 1936</text>
+<text x="100" y="355" font-size="23" font-weight="700" fill="#231933">Воспитание молодёжи</text>
+<text x="100" y="380" font-size="17" fill="#39313e">Притязание на единое подконтрольное воспитание.</text>
+<circle cx="62" cy="437" r="8" fill="#655071"/>
+<rect x="84" y="407" width="530" height="88" rx="10" fill="#eee7ec"/>
+<text x="100" y="428" font-size="15" font-weight="700" fill="#543b5b">МАРТ 1939</text>
+<text x="100" y="456" font-size="23" font-weight="700" fill="#231933">Обязательное участие</text>
+<text x="100" y="481" font-size="17" fill="#39313e">Уточнена правовая обязанность для подпадавших групп.</text>
+<line x1="35" x2="614" y1="510" y2="510" stroke="#ad9eac"/>
+<text x="35" y="535" font-size="17" fill="#4a4155">Источники · USHMM и German History in Documents and Images</text>
+</g></svg>
