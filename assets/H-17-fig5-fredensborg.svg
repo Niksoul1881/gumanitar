@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="420" viewBox="0 0 640 420" role="img" aria-labelledby="title description">
+<title id="title">Fredensborg. Учёт людей при отправлении</title>
+<desc id="description">Апрель 1768 года. 260 порабощённых людей в основном итоге, включая девять палубных работников, плюс пять человек в отдельной записи. Всего 265.</desc>
+<rect width="640" height="420" rx="20" fill="#f3ebdc"/>
+<g font-family="Georgia, serif" fill="#2a251f">
+ <text x="34" y="52" font-size="32" font-weight="bold">Fredensborg</text>
+ <text x="34" y="85" font-size="24">Учёт при отправлении · апрель 1768</text>
+ <rect x="34" y="115" width="572" height="69" rx="10" fill="#e2d5bf"/>
+ <text x="54" y="160" font-size="32" font-weight="bold">260</text>
+ <text x="145" y="143" font-size="23">Основной итог</text>
+ <text x="145" y="170" font-size="19">Включает 9 палубных работников</text>
+ <rect x="34" y="195" width="572" height="65" rx="10" fill="#e2d5bf"/>
+ <text x="54" y="237" font-size="32" font-weight="bold">+ 5</text>
+ <text x="145" y="236" font-size="23">Отдельная запись</text>
+ <path d="M34 281H606" stroke="#7b5d46" stroke-width="2"/>
+ <text x="54" y="334" font-size="37" font-weight="bold">265</text>
+ <text x="145" y="329" font-size="24">Порабощённых людей на борту</text>
+ <text x="34" y="378" font-size="19">Источник: запись помощника, публикация KUBEN.</text>
+ <text x="34" y="401" font-size="19">Не показывает число людей при прибытии.</text>
+</g></svg>
