@@ -2959,5 +2959,17 @@
     "credit": "Учебные данные. Авторская графика.",
     "url": "https://creativecommons.org/licenses/by/4.0/",
     "license": "CC BY 4.0"
+  },
+  "R-15.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема сопоставления тезиса и ответа.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
+  },
+  "R-15-fig5-search-outcomes.svg": {
+    "kind": "data-figure",
+    "credit": "Учебные данные. Авторская графика.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
   }
 }

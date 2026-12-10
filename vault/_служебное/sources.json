@@ -2338,7 +2338,7 @@
     "url": "https://plato.stanford.edu/entries/fallacies/",
     "kind": "справочный источник",
     "coverage": {
-      "R-15": "Нерелевантный вывод, соломенное чучело и варианты ad hominem.",
+      "R-15": "Нерелевантный вывод, искажение тезиса и формы ad hominem.",
       "F-03": "Формальные и неформальные ошибки аргументации."
     }
   },
@@ -22449,6 +22449,33 @@
     "url": "https://www.unep.org/ozonaction/index.php/who-we-are/about-montreal-protocol",
     "coverage": {
       "R-14": "Создание Многостороннего фонда в 1991 году и формы поддержки выполнения."
+    }
+  },
+  {
+    "id": "R15-REV-REF-02",
+    "title": "Purdue OWL — Logical Fallacies",
+    "kind": "Учебный источник",
+    "url": "https://owl.purdue.edu/owl/general_writing/academic_writing/logic_in_argumentative_writing/fallacies.html",
+    "coverage": {
+      "R-15": "Прикладные различия между уходом в сторону, чучелом и нападением на автора."
+    }
+  },
+  {
+    "id": "R15-REV-REF-03",
+    "title": "Чарльз Дарвин — The Descent of Man, гл. VI, редакция 1877 года",
+    "kind": "Первичный документ",
+    "url": "https://darwin-online.org.uk/converted/published/1877_Descent_F948/1877_Descent_F948.html",
+    "coverage": {
+      "R-15": "Различие между общим предком и ныне живущими видами."
+    }
+  },
+  {
+    "id": "R15-REV-REF-04",
+    "title": "Smithsonian Institution — Human Origins: Frequently Asked Questions",
+    "kind": "Официальная справка",
+    "url": "https://humanorigins.si.edu/education/frequently-asked-questions",
+    "coverage": {
+      "R-15": "Современное пояснение о родстве людей и ныне живущих приматов."
     }
   }
 ]
