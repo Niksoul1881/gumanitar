@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="650" height="655" viewBox="0 0 650 655" role="img" aria-labelledby="tit desc">
+<title id="tit">Пять дат политических изменений в Чили</title>
+<desc id="desc">Плебисцит 1988 года, выборы 1989 года, смена президента в 1990 году, смена командования армии в 1998 году и конституционная реформа 2005 года.</desc>
+<rect width="650" height="655" rx="20" fill="#faf7ed"/>
+<g font-family="Arial, sans-serif">
+<text x="35" y="46" font-size="29" font-weight="700" fill="#231933">Переход не укладывается в одну дату</text>
+<text x="35" y="79" font-size="21" fill="#4a4155">Чили · 1988–2005 годы</text>
+<line x1="62" x2="62" y1="133" y2="557" stroke="#92779c" stroke-width="2"/>
+<circle cx="62" cy="136" r="8" fill="#286758"/>
+<rect x="84" y="106" width="530" height="88" rx="10" fill="#e8eee6"/>
+<text x="100" y="127" font-size="15" font-weight="700" fill="#543b5b">5 ОКТЯБРЯ 1988</text>
+<text x="100" y="155" font-size="23" font-weight="700" fill="#231933">Отклонили продолжение срока</text>
+<text x="100" y="180" font-size="17" fill="#39313e">Итог плебисцита по кандидатуре Пиночета.</text>
+<circle cx="62" cy="237" r="8" fill="#286758"/>
+<rect x="84" y="207" width="530" height="88" rx="10" fill="#e8eee6"/>
+<text x="100" y="228" font-size="15" font-weight="700" fill="#543b5b">14 ДЕКАБРЯ 1989</text>
+<text x="100" y="256" font-size="23" font-weight="700" fill="#231933">Избрали президента и парламент</text>
+<text x="100" y="281" font-size="17" fill="#39313e">На президентских выборах победил Эйлвин.</text>
+<circle cx="62" cy="338" r="8" fill="#286758"/>
+<rect x="84" y="308" width="530" height="88" rx="10" fill="#e8eee6"/>
+<text x="100" y="329" font-size="15" font-weight="700" fill="#543b5b">11 МАРТА 1990</text>
+<text x="100" y="357" font-size="23" font-weight="700" fill="#231933">Эйлвин вступил в должность</text>
+<text x="100" y="382" font-size="17" fill="#39313e">Пиночет сохранил командование армией.</text>
+<circle cx="62" cy="439" r="8" fill="#286758"/>
+<rect x="84" y="409" width="530" height="88" rx="10" fill="#e8eee6"/>
+<text x="100" y="430" font-size="15" font-weight="700" fill="#543b5b">МАРТ 1998</text>
+<text x="100" y="458" font-size="23" font-weight="700" fill="#231933">Сменился главнокомандующий</text>
+<text x="100" y="483" font-size="17" fill="#39313e">Пиночет ушёл из армии и вошёл в Сенат.</text>
+<circle cx="62" cy="540" r="8" fill="#286758"/>
+<rect x="84" y="510" width="530" height="88" rx="10" fill="#e8eee6"/>
+<text x="100" y="531" font-size="15" font-weight="700" fill="#543b5b">АВГУСТ 2005</text>
+<text x="100" y="559" font-size="23" font-weight="700" fill="#231933">Опубликован закон о поправках</text>
+<text x="100" y="584" font-size="17" fill="#39313e">Убраны назначенные сенаторы и другие ограничения.</text>
+<line x1="35" x2="614" y1="609" y2="609" stroke="#ad9eac"/>
+<text x="35" y="633" font-size="17" fill="#4a4155">Источник · Библиотека Национального конгресса Чили</text>
+</g></svg>

@@ -1215,7 +1215,7 @@
     "url": "https://doi.org/10.1017/s1537592714000851",
     "kind": "исследование",
     "coverage": {
-      "P-14": "Различение ухода лидера, падения режима и демократизации."
+      "P-14": "Различие ухода лидера, изменения режима и перехода к демократии."
     }
   },
   {
@@ -1224,7 +1224,7 @@
     "url": "https://www.journalofdemocracy.org/articles/elections-without-democracy-the-rise-of-competitive-authoritarianism/",
     "kind": "исследование",
     "coverage": {
-      "P-14": "Конкурентные площадки и неравные условия при авторитарном правлении.",
+      "P-14": "Реальные площадки состязания при систематически неравных условиях.",
       "P-15": "Реальная конкуренция при систематически неравных условиях."
     }
   },
@@ -19632,6 +19632,69 @@
     "url": "https://www.lamoncloa.gob.es/presidente/actividades/Paginas/2023/201123-sanchez-anuncia-composicion-gobierno.aspx",
     "coverage": {
       "P-13": "Объявление коалиционного кабинета Социалистической партии и Sumar."
+    }
+  },
+  {
+    "id": "P14-REV-REF-03",
+    "title": "Библиотека Национального конгресса Чили. Документ о выдвижении 1988 года",
+    "kind": "Первичный источник",
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=130480",
+    "coverage": {
+      "P-14": "Формальная процедура предложения кандидатуры Пиночета."
+    }
+  },
+  {
+    "id": "P14-REV-REF-04",
+    "title": "Электоральный трибунал Чили. Итоговый акт по плебисциту 1988 года",
+    "kind": "Первичный источник",
+    "url": "https://tribunalcalificador.cl/wp-content/uploads/2020/05/SENTENCIA-PLEBISCITO-1988.pdf#page=12",
+    "coverage": {
+      "P-14": "Голоса за и против, пустые и недействительные бюллетени."
+    }
+  },
+  {
+    "id": "P14-REV-REF-05",
+    "title": "Библиотека Национального конгресса Чили. Конституционная хронология",
+    "kind": "Справочник",
+    "url": "https://www.bcn.cl/historiapolitica/constituciones/detalle_constitucion?handle=10221.1%2F60446",
+    "coverage": {
+      "P-14": "Плебисцит, поправки и выборы 1989 года."
+    }
+  },
+  {
+    "id": "P14-REV-REF-06",
+    "title": "Библиотека Национального конгресса Чили. Биография Патрисио Эйлвина",
+    "kind": "Справочник",
+    "url": "https://www.bcn.cl/historiapolitica/resenas_parlamentarias/wiki/Patricio_Aylwin_Az%C3%B3car",
+    "coverage": {
+      "P-14": "Избрание и передача президентских полномочий."
+    }
+  },
+  {
+    "id": "P14-REV-REF-07",
+    "title": "Библиотека Национального конгресса Чили. Переворот и его последствия",
+    "kind": "Справочник",
+    "url": "https://www.bcn.cl/conmemoracion50-septiembre-1973/golpe_estado.html",
+    "coverage": {
+      "P-14": "Даты перехода, сохранявшиеся институты и реформа 2005 года."
+    }
+  },
+  {
+    "id": "P14-REV-REF-08",
+    "title": "Библиотека Национального конгресса Чили. Биография Аугусто Пиночета",
+    "kind": "Справочник",
+    "url": "https://www.bcn.cl/historiapolitica/resenas_biograficas/wiki/Augusto_Pinochet_Ugarte",
+    "coverage": {
+      "P-14": "Окончание президентских и армейских полномочий."
+    }
+  },
+  {
+    "id": "P14-REV-REF-09",
+    "title": "Национальный институт прав человека Чили. Доклад комиссии Реттига",
+    "kind": "Первичный источник",
+    "url": "https://bibliotecadigital.indh.cl/items/edb83a4d-9121-48ee-8e66-09fe31e926fe",
+    "coverage": {
+      "P-14": "Датировка финального доклада и предмет расследования."
     }
   }
 ]

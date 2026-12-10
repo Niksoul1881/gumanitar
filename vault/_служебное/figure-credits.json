@@ -2239,5 +2239,17 @@
     "credit": "Конгресс депутатов Испании. Первые голосования 27 сентября и 16 ноября 2023 года.",
     "url": "https://www.congreso.es/es/cem/sesiones-de-investidura",
     "license": "CC BY 4.0"
+  },
+  "P-14-fig3-chile-ballots.svg": {
+    "kind": "data-figure",
+    "credit": "Электоральный трибунал Чили, итоговый подсчёт плебисцита 1988 года.",
+    "url": "https://tribunalcalificador.cl/wp-content/uploads/2020/05/SENTENCIA-PLEBISCITO-1988.pdf#page=12",
+    "license": "CC BY 4.0"
+  },
+  "P-14-fig4-chile-timeline.svg": {
+    "kind": "data-figure",
+    "credit": "Библиотека Национального конгресса Чили, историческая хронология перехода.",
+    "url": "https://www.bcn.cl/conmemoracion50-septiembre-1973/golpe_estado.html",
+    "license": "CC BY 4.0"
   }
 }

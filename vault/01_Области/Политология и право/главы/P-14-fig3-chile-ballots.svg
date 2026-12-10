@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="650" height="490" viewBox="0 0 650 490" role="img" aria-labelledby="tit desc">
+<title id="tit">Доля голосов против на чилийском плебисците 1988 года</title>
+<desc id="desc">Числитель 3 967 579. Среди двух выраженных ответов 55,99 процента, среди всех подсчитанных бюллетеней 54,71 процента.</desc>
+<rect width="650" height="490" rx="20" fill="#faf7ed"/>
+<g font-family="Arial, sans-serif">
+<text x="34" y="46" font-size="29" font-weight="700" fill="#231933">Два способа посчитать долю «против»</text>
+<text x="35" y="79" font-size="20" fill="#4a4155">Чили · плебисцит 5 октября 1988 года</text>
+<text x="35" y="111" font-size="20" fill="#4a4155">В обоих расчётах 3 967 579 голосов «против»</text>
+<text x="35" y="154" font-size="22" font-weight="700" fill="#231933">Среди ответов «за» и «против»</text>
+<text x="35" y="182" font-size="18" fill="#4a4155">Знаменатель: 7 086 689</text>
+<rect x="35" y="195" width="500" height="26" rx="5" fill="#e8e1de"/>
+<rect x="35" y="195" width="279.93" height="26" rx="5" fill="#286758"/>
+<text x="327.93" y="214" font-size="19" font-weight="700" fill="#231933">55,99 %</text>
+<text x="35" y="241" font-size="15" fill="#4a4155">0 %</text><text x="535" y="241" text-anchor="end" font-size="15" fill="#4a4155">100 %</text>
+<text x="35" y="274" font-size="22" font-weight="700" fill="#231933">Среди всех подсчитанных бюллетеней</text>
+<text x="35" y="302" font-size="18" fill="#4a4155">Знаменатель: 7 251 943</text>
+<rect x="35" y="315" width="500" height="26" rx="5" fill="#e8e1de"/>
+<rect x="35" y="315" width="273.55" height="26" rx="5" fill="#286758"/>
+<text x="321.55" y="334" font-size="19" font-weight="700" fill="#231933">54,71 %</text>
+<text x="35" y="361" font-size="15" fill="#4a4155">0 %</text><text x="535" y="361" text-anchor="end" font-size="15" fill="#4a4155">100 %</text>
+<line x1="35" x2="614" y1="399" y2="399" stroke="#ad9eac"/>
+<text x="35" y="429" font-size="19" fill="#4a4155">Пустые и недействительные включены только во второй расчёт.</text>
+<text x="35" y="458" font-size="17" fill="#4a4155">Источник · итоговый акт электорального трибунала</text>
+</g></svg>
