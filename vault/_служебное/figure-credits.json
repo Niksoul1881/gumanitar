@@ -176,9 +176,10 @@
     "url": "https://github.com/Niksoul1881/gumanitar/commit/48d9cdd4fce3c69823bc8d3fb50f2fa40e375120"
   },
   "S-19.svg": {
-    "kind": "illustrative",
-    "credit": "Карта вымышленного района для примера о доступе к поликлинике.",
-    "url": "https://github.com/Niksoul1881/gumanitar/commit/5235b11cfe5eb056a63ef0ff92bc3fb4c321deb3"
+    "kind": "scheme",
+    "credit": "Авторская схема двух маршрутов через реку и к поликлинике.",
+    "url": "https://www.itf-oecd.org/what-urban-access-framework",
+    "license": "Как у главы."
   },
   "O-03-mmd3.svg": {
     "kind": "data-figure",
@@ -1708,6 +1709,12 @@
     "kind": "data-figure",
     "credit": "Авторский график по опросу ОЭСР 2025 года, глава 1 отчёта.",
     "url": "https://www.oecd.org/en/publications/oecd-survey-on-drivers-of-trust-in-public-institutions-2026-results_9eb63fec-en/full-report/drivers-of-trust-over-time-lessons-from-the-third-wave-of-the-oecd-trust-survey_440749ab.html",
+    "license": "Как у главы."
+  },
+  "S-19-fig2-hospitals.svg": {
+    "kind": "data-figure",
+    "credit": "Авторский график по ITF, отчёт 2019 года, с. 50 и рисунок 27.",
+    "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2019/05/benchmarking-accessibility-in-cities_f0c47d1b/4b1f722b-en.pdf#page=51",
     "license": "Как у главы."
   }
 }

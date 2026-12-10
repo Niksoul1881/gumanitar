@@ -1,0 +1,8 @@
+zone,mean_reachable_hospitals,benchmark
+Lisbon,1,city
+Sofia,2,city
+Tallinn,5.5,city
+Bucharest,7.7,city
+Glasgow,10,city
+Ghent,13,city
+European_commuting_zones,8.7,benchmark

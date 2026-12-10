@@ -16951,5 +16951,32 @@
     "coverage": {
       "S-18": "ОЭСР, глава 1 отчёта 2026 года"
     }
+  },
+  {
+    "id": "S19-REV-04",
+    "title": "ITF, Benchmarking Accessibility in Cities",
+    "url": "https://itf-oecd.org/benchmarking-accessibility-cities",
+    "kind": "источник главы S-19",
+    "coverage": {
+      "S-19": "ITF, Benchmarking Accessibility in Cities"
+    }
+  },
+  {
+    "id": "S19-REV-05",
+    "title": "ITF, Benchmarking Accessibility in Cities, с. 50–52",
+    "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2019/05/benchmarking-accessibility-in-cities_f0c47d1b/4b1f722b-en.pdf#page=51",
+    "kind": "источник главы S-19",
+    "coverage": {
+      "S-19": "ITF, Benchmarking Accessibility in Cities, с. 50–52"
+    }
+  },
+  {
+    "id": "S19-REV-06",
+    "title": "Четти, Хендрен и Кац, авторское описание Moving to Opportunity",
+    "url": "https://hendren.scholars.harvard.edu/publications/effects-exposure-better-neighborhoods-children-new-evidence-moving-opportunity",
+    "kind": "источник главы S-19",
+    "coverage": {
+      "S-19": "Четти, Хендрен и Кац, авторское описание Moving to Opportunity"
+    }
   }
 ]
