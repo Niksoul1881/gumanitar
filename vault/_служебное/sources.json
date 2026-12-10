@@ -18007,5 +18007,68 @@
     "coverage": {
       "F-08": "Страница 130: исходная формулировка мысленного эксперимента Мэри."
     }
+  },
+  {
+    "id": "F09-REF-04",
+    "title": "Томас Рид. Essays on the Intellectual Powers of Man, эссе III, гл. VI",
+    "kind": "Первичный источник",
+    "url": "https://earlymoderntexts.com/assets/pdfs/reid1785essay3.pdf#page=16",
+    "coverage": {
+      "F-09": "Возражение храброго офицера; свидетельство о тождестве и критерий."
+    }
+  },
+  {
+    "id": "F09-REF-05",
+    "title": "O’Kane, Kensinger & Corkin. Evidence for Semantic Learning in Profound Amnesia",
+    "kind": "Исследование",
+    "url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/hipo.20005",
+    "coverage": {
+      "F-09": "Задачи дополнения фамилий и узнавания известных людей."
+    }
+  },
+  {
+    "id": "F09-REF-06",
+    "title": "Larry Squire. The Legacy of Patient H.M. for Neuroscience",
+    "kind": "Обзор",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2649674/",
+    "coverage": {
+      "F-09": "Отличие освоения двигательного навыка от возможности припомнить упражнение."
+    }
+  },
+  {
+    "id": "F09-REF-07",
+    "title": "Scoville & Milner. Loss of Recent Memory After Bilateral Hippocampal Lesions",
+    "kind": "Исследование",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC497229/",
+    "coverage": {
+      "F-09": "Первичное описание памяти пациента H.M. после операции."
+    }
+  },
+  {
+    "id": "F09-REF-08",
+    "title": "O’Kane et al. Полный текст, с. 418–419",
+    "kind": "Исследование",
+    "url": "https://static1.squarespace.com/static/5a94a03f5cfd7987c5882f0a/t/60ba8a6937239e3e2360c367/1622837865774/okane_kensinger_hippo04.pdf#page=2",
+    "coverage": {
+      "F-09": "Методика и четыре числа графика: 18, 12, 33 и 23 фамилии."
+    }
+  },
+  {
+    "id": "F09-REF-09",
+    "title": "Джон Локк. Опыт о человеческом разумении, кн. II, гл. XXVII",
+    "kind": "Первичный источник",
+    "url": "https://www.gutenberg.org/cache/epub/10615/pg10615-images.html",
+    "coverage": {
+      "F-09": "Тождество массы, живого человека и лица; пример принца и сапожника."
+    }
+  },
+  {
+    "id": "F09-REF-10",
+    "title": "Дерек Парфит. Personal Identity (1971)",
+    "kind": "Первичный источник",
+    "url": "https://www.uvm.edu/~lderosse/courses/metaph/Parfit%281971%29.pdf",
+    "coverage": {
+      "F-09": "Разделение и различение тождества и практической заботы о выживании."
+    }
   }
 ]
