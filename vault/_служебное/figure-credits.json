@@ -2155,5 +2155,11 @@
     "credit": "Конституционный суд и правительство ЮАР: хронология сертификации.",
     "url": "https://www.concourt.org.za/index.php/about-us/the-constitution/the-certification-process",
     "license": "CC BY 4.0"
+  },
+  "P-06-fig3-udhr-vote.svg": {
+    "kind": "data-figure",
+    "credit": "Цифровая библиотека ООН, протокол A/RES/217(III)[A], 10 декабря 1948 года.",
+    "url": "https://digitallibrary.un.org/record/670964?ln=en",
+    "license": "CC BY 4.0"
   }
 }
