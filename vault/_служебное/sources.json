@@ -16978,5 +16978,32 @@
     "coverage": {
       "S-19": "Четти, Хендрен и Кац, авторское описание Moving to Opportunity"
     }
+  },
+  {
+    "id": "S20-REV-02",
+    "title": "Певерилл Сквайр, ретроспективный анализ провала опроса",
+    "url": "https://academic.oup.com/poq/article-abstract/52/1/125/1878544?login=false",
+    "kind": "источник главы S-20",
+    "coverage": {
+      "S-20": "Певерилл Сквайр, ретроспективный анализ провала опроса"
+    }
+  },
+  {
+    "id": "S20-REV-04",
+    "title": "Pew Research Center, эксперимент со способом проведения опроса",
+    "url": "https://www.pewresearch.org/wp-content/uploads/2015/05/2015-05-13_mode-study_REPORT.pdf#page=3",
+    "kind": "источник главы S-20",
+    "coverage": {
+      "S-20": "Pew Research Center, эксперимент со способом проведения опроса"
+    }
+  },
+  {
+    "id": "S20-REV-05",
+    "title": "AAPOR, отчёт о предвыборных опросах, таблица 3",
+    "url": "https://aapor.org/wp-content/uploads/2022/11/AAPOR-Task-Force-on-2020-Pre-Election-Polling_Report-FNL.pdf#page=17",
+    "kind": "источник главы S-20",
+    "coverage": {
+      "S-20": "AAPOR, отчёт о предвыборных опросах, таблица 3"
+    }
   }
 ]

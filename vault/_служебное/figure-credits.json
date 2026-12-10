@@ -1716,5 +1716,17 @@
     "credit": "Авторский график по ITF, отчёт 2019 года, с. 50 и рисунок 27.",
     "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2019/05/benchmarking-accessibility-in-cities_f0c47d1b/4b1f722b-en.pdf#page=51",
     "license": "Как у главы."
+  },
+  "S-20.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема разности долей и её выборочной неопределённости.",
+    "url": "https://aapor.org/standards-and-ethics/best-practices/",
+    "license": "Как у главы."
+  },
+  "S-20-fig2-polling.svg": {
+    "kind": "data-figure",
+    "credit": "Авторский график по отчёту AAPOR, таблица 3.",
+    "url": "https://aapor.org/wp-content/uploads/2022/11/AAPOR-Task-Force-on-2020-Pre-Election-Polling_Report-FNL.pdf#page=17",
+    "license": "Как у главы."
   }
 }
