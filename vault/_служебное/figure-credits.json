@@ -1373,5 +1373,35 @@
     "credit": "Авторский график знаменателя по учебным числам главы.",
     "url": "https://pubmed.ncbi.nlm.nih.gov/17484552/",
     "license": "Как у главы."
+  },
+  "S-04-mmd1.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема двух связанных кругов по определению моста у Грановеттера.",
+    "url": "https://cpi.stanford.edu/_media/pdf/Reference%20Media/Granovetter_1973_Social%20Networks.pdf",
+    "license": "Как у главы."
+  },
+  "S-04-mmd2.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема различия доставки и новизны информации.",
+    "url": "https://cpi.stanford.edu/_media/pdf/Reference%20Media/Granovetter_1973_Social%20Networks.pdf",
+    "license": "Как у главы."
+  },
+  "S-04-mmd3.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема резервного маршрута для учебного примера.",
+    "url": "https://cpi.stanford.edu/_media/pdf/Reference%20Media/Granovetter_1973_Social%20Networks.pdf",
+    "license": "Как у главы."
+  },
+  "S-04-mmd4.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема экспериментального назначения рекомендаций.",
+    "url": "https://ide.mit.edu/wp-content/uploads/2022/09/abl4476.pdf",
+    "license": "Как у главы."
+  },
+  "S-04-fig1-karate.svg": {
+    "kind": "data-figure",
+    "credit": "Авторский график исторических данных клуба Закари из NetworkX.",
+    "url": "https://networkx.org/documentation/stable/reference/generated/networkx.generators.social.karate_club_graph.html",
+    "license": "Как у главы."
   }
 }

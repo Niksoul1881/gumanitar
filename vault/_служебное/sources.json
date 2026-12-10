@@ -16404,5 +16404,50 @@
     "coverage": {
       "S-03": "Ссылка в S-03: Авторская поправка, PNAS, 2018"
     }
+  },
+  {
+    "id": "S04-REV-02",
+    "title": "Марк Грановеттер об обычных и локальных мостах",
+    "kind": "источник главы S-04",
+    "url": "https://smg.media.mit.edu/classes/library/granovetter.weak.ties/granovetter.html",
+    "coverage": {
+      "S-04": "Ссылка в S-04: Марк Грановеттер об обычных и локальных мостах"
+    }
+  },
+  {
+    "id": "S04-REV-03",
+    "title": "Закари, статья 1977 года",
+    "kind": "источник главы S-04",
+    "url": "https://www.journals.uchicago.edu/doi/10.1086/jar.33.4.3629752",
+    "coverage": {
+      "S-04": "Ссылка в S-04: Закари, статья 1977 года"
+    }
+  },
+  {
+    "id": "S04-REV-04",
+    "title": "Описание открытых данных в NetworkX",
+    "kind": "источник главы S-04",
+    "url": "https://networkx.org/documentation/stable/reference/generated/networkx.generators.social.karate_club_graph.html",
+    "coverage": {
+      "S-04": "Ссылка в S-04: Описание открытых данных в NetworkX"
+    }
+  },
+  {
+    "id": "S04-REV-05",
+    "title": "Раджкумар и коллеги, Science, методы и рис. 1",
+    "kind": "источник главы S-04",
+    "url": "https://ide.mit.edu/wp-content/uploads/2022/09/abl4476.pdf",
+    "coverage": {
+      "S-04": "Ссылка в S-04: Раджкумар и коллеги, Science, методы и рис. 1"
+    }
+  },
+  {
+    "id": "S04-REV-06",
+    "title": "Раджкумар и коллеги, рис. 3 и обсуждение",
+    "kind": "источник главы S-04",
+    "url": "https://ide.mit.edu/wp-content/uploads/2022/09/abl4476.pdf#page=4",
+    "coverage": {
+      "S-04": "Ссылка в S-04: Раджкумар и коллеги, рис. 3 и обсуждение"
+    }
   }
 ]
