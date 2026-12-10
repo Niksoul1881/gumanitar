@@ -1433,5 +1433,35 @@
     "credit": "Авторский график по таблице 1 ATUS 2024, BLS.",
     "url": "https://www.bls.gov/news.release/archives/atus_06262025.htm",
     "license": "Как у главы."
+  },
+  "S-06-mmd1.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема этапов обучения и найма.",
+    "url": "https://openstax.org/books/introduction-sociology-3e/pages/16-2-theoretical-perspectives-on-education",
+    "license": "Как у главы."
+  },
+  "S-06-mmd2.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема механизмов сигнализации по учебным числам.",
+    "url": "https://doi.org/10.2307/1882010",
+    "license": "Как у главы."
+  },
+  "S-06-mmd3.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема форм культурного капитала.",
+    "url": "https://www.marxists.org/reference/subject/philosophy/works/fr/bourdieu-forms-capital.htm",
+    "license": "Как у главы."
+  },
+  "S-06.svg": {
+    "kind": "data-figure",
+    "credit": "Авторский график оценок Кларка и Марторелла из таблицы 4.",
+    "url": "https://masteringmetrics.com/wp-content/uploads/2015/02/clark_martorell_2014.pdf",
+    "license": "Как у главы."
+  },
+  "S-06-fig2-callback.svg": {
+    "kind": "data-figure",
+    "credit": "Авторский график оценок Деминга и коллег из таблицы 5.",
+    "url": "https://www.daviddeming.com/s/Demingetal_AER_2016.pdf#page=18",
+    "license": "Как у главы."
   }
 }

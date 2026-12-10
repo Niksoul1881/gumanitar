@@ -628,9 +628,11 @@ S-05-fig3-time.svg,S-05,data-figure,"Авторский график по таб
 S-05-mmd1.svg,S-05,scheme,Авторская схема трёх единиц наблюдения.,https://openstax.org/books/introduction-sociology-3e/pages/14-1-what-is-marriage-what-is-a-family,Как у главы.
 S-05-mmd2.svg,S-05,scheme,Авторская схема эффектов состава и внутригрупповых изменений.,https://www.un.org/development/desa/pd/data/household-size-and-composition,Как у главы.
 S-05.svg,S-05,data-figure,"Авторский график деценниальных переписей США, рисунок 4.",https://www2.census.gov/library/publications/decennial/2020/census-briefs/c2020br-10.pdf#page=12,Как у главы.
-S-06-mmd1.svg,S-06,mermaid,,,
-S-06-mmd2.svg,S-06,mermaid,,,
-S-06.svg,S-06,needs-review,,,
+S-06-fig2-callback.svg,S-06,data-figure,Авторский график оценок Деминга и коллег из таблицы 5.,https://www.daviddeming.com/s/Demingetal_AER_2016.pdf#page=18,Как у главы.
+S-06-mmd1.svg,S-06,scheme,Авторская схема этапов обучения и найма.,https://openstax.org/books/introduction-sociology-3e/pages/16-2-theoretical-perspectives-on-education,Как у главы.
+S-06-mmd2.svg,S-06,scheme,Авторская схема механизмов сигнализации по учебным числам.,https://doi.org/10.2307/1882010,Как у главы.
+S-06-mmd3.svg,S-06,scheme,Авторская схема форм культурного капитала.,https://www.marxists.org/reference/subject/philosophy/works/fr/bourdieu-forms-capital.htm,Как у главы.
+S-06.svg,S-06,data-figure,Авторский график оценок Кларка и Марторелла из таблицы 4.,https://masteringmetrics.com/wp-content/uploads/2015/02/clark_martorell_2014.pdf,Как у главы.
 S-07-mmd1.svg,S-07,mermaid,,,
 S-07-mmd2.svg,S-07,mermaid,,,
 S-07.svg,S-07,needs-review,,,

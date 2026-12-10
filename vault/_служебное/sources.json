@@ -16494,5 +16494,59 @@
     "coverage": {
       "S-05": "Ссылка в S-05: BLS, ATUS 2024, таблица 1"
     }
+  },
+  {
+    "id": "S06-REV-02",
+    "title": "Крюгер, анализ Project STAR",
+    "kind": "источник главы S-06",
+    "url": "https://academic.oup.com/qje/article-abstract/114/2/497/1844226",
+    "coverage": {
+      "S-06": "Ссылка в S-06: Крюгер, анализ Project STAR"
+    }
+  },
+  {
+    "id": "S06-REV-03",
+    "title": "Четти и коллеги, долгосрочное наблюдение Project STAR",
+    "kind": "источник главы S-06",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22256342/",
+    "coverage": {
+      "S-06": "Ссылка в S-06: Четти и коллеги, долгосрочное наблюдение Project STAR"
+    }
+  },
+  {
+    "id": "S06-REV-05",
+    "title": "Бурдьё, «Формы капитала»",
+    "kind": "источник главы S-06",
+    "url": "https://www.marxists.org/reference/subject/philosophy/works/fr/bourdieu-forms-capital.htm",
+    "coverage": {
+      "S-06": "Ссылка в S-06: Бурдьё, «Формы капитала»"
+    }
+  },
+  {
+    "id": "S06-REV-07",
+    "title": "Полный текст, раздел IV и рисунок 1",
+    "kind": "источник главы S-06",
+    "url": "https://masteringmetrics.com/wp-content/uploads/2015/02/clark_martorell_2014.pdf",
+    "coverage": {
+      "S-06": "Ссылка в S-06: Полный текст, раздел IV и рисунок 1"
+    }
+  },
+  {
+    "id": "S06-REV-08",
+    "title": "Деминг и коллеги, AER, 2016",
+    "kind": "источник главы S-06",
+    "url": "https://www.aeaweb.org/articles?id=10.1257/aer.20141757",
+    "coverage": {
+      "S-06": "Ссылка в S-06: Деминг и коллеги, AER, 2016"
+    }
+  },
+  {
+    "id": "S06-REV-09",
+    "title": "Полный текст, таблица 5, столбец 4",
+    "kind": "источник главы S-06",
+    "url": "https://www.daviddeming.com/s/Demingetal_AER_2016.pdf#page=18",
+    "coverage": {
+      "S-06": "Ссылка в S-06: Полный текст, таблица 5, столбец 4"
+    }
   }
 ]
