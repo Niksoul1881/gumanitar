@@ -2791,5 +2791,17 @@
     "credit": "Статистическое бюро Японии, национальный годовой баланс. Авторская графика.",
     "url": "https://www.stat.go.jp/data/jinsui/2024np/pdf/2024gaiyou.pdf#page=2",
     "license": "CC BY 4.0"
+  },
+  "R-01.svg": {
+    "kind": "scheme",
+    "credit": "Авторская условная схема аргумента.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
+  },
+  "R-01-fig4-composition.svg": {
+    "kind": "scheme",
+    "credit": "Учебные числа, авторская графика.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
   }
 }

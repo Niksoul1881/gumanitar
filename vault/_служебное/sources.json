@@ -59,7 +59,7 @@
     "kind": "методическое руководство",
     "url": "https://owl.purdue.edu/owl/general_writing/academic_writing/historical_perspectives_on_argumentation/toulmin_argument.html",
     "coverage": {
-      "R-01": "Связка между основаниями и тезисом. Пример доставки вымышленный.",
+      "R-01": "Роли тезиса, основания, связки и оговорок в рабочем аргументе.",
       "R-03": "Шесть компонентов аргумента, роль основания, подкрепления, оговорки и исключения.",
       "O-04": "Тезис, данные, правило перехода и элементы ограничения и возражения."
     }
@@ -22103,6 +22103,42 @@
     "url": "https://www.stat.go.jp/english/data/jinsui/1.html",
     "coverage": {
       "D-18": "Методика национальных оценок, базовая перепись и периодичность выпуска."
+    }
+  },
+  {
+    "id": "R01-REV-REF-01",
+    "title": "Аристотель — Риторика, I.2, перевод John Henry Freese",
+    "kind": "Первоисточник",
+    "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0086.tlg038.perseus-eng2%3A1.2/",
+    "coverage": {
+      "R-01": "Пример и энтимема: способы аргументации и опора на известную читателю посылку."
+    }
+  },
+  {
+    "id": "R01-REV-REF-02",
+    "title": "Stanford Encyclopedia of Philosophy — Aristotle’s Rhetoric",
+    "kind": "Справочник",
+    "url": "https://plato.stanford.edu/entries/aristotle-rhetoric/",
+    "coverage": {
+      "R-01": "Границы толкования энтимемы как аргумента с пропущенной посылкой."
+    }
+  },
+  {
+    "id": "R01-REV-REF-04",
+    "title": "Kohavi и соавторы — Online Experimentation at Microsoft, раздел 4.6",
+    "kind": "Исследовательский отчёт",
+    "url": "https://ai.stanford.edu/~ronnyk/ExPThinkWeek2009Public.pdf#page=6",
+    "coverage": {
+      "R-01": "Ограниченный эксперимент с обозначением поиска и изменение числа поисков на 1,23 %."
+    }
+  },
+  {
+    "id": "R01-REV-REF-05",
+    "title": "Kohavi, Longbotham, Sommerfield и Henne — Controlled Experiments on the Web",
+    "kind": "Научная работа",
+    "url": "https://link.springer.com/article/10.1007/s10618-008-0114-1",
+    "coverage": {
+      "R-01": "Ограничения и постановка контрольного онлайн-эксперимента."
     }
   }
 ]

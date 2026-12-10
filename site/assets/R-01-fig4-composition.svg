@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="810" height="465" viewBox="0 0 810 465" role="img" aria-labelledby="t d">
+<title id="t">Общая конверсия выросла, а внутри двух групп снизилась</title>
+<desc id="d">Учебные значения: всего 10 и 12 процентов, заинтересованные 20 и 18, прочие примерно 3,33 и 3. Изменились доли групп.</desc>
+<rect width="810" height="465" rx="20" fill="#eef4f3"/><g font-family="system-ui, sans-serif">
+<text x="31" y="43" font-size="26" fill="#243f45" font-weight="760">Общий результат и результат внутри групп</text>
+<text x="31" y="75" font-size="17" fill="#243f45" font-weight="500">Доля заказов от посещений. Учебные числа.</text>
+<rect x="31" y="94" width="20.00" height="10" rx="3" fill="#6e87a1"/>
+<text x="58" y="104" font-size="15" fill="#243f45" font-weight="500">До</text>
+<rect x="141" y="94" width="20.00" height="10" rx="3" fill="#28776e"/>
+<text x="168" y="104" font-size="15" fill="#243f45" font-weight="500">После</text>
+<text x="31" y="159" font-size="17" fill="#243f45" font-weight="700">Все посещения</text>
+<rect x="218" y="136" width="230.00" height="21" rx="3" fill="#6e87a1"/>
+<text x="457.0" y="153" font-size="16" fill="#243f45" font-weight="720">10 %</text>
+<rect x="218" y="161" width="276.00" height="21" rx="3" fill="#28776e"/>
+<text x="503.0" y="178" font-size="16" fill="#243f45" font-weight="720">12 %</text>
+<text x="31" y="238" font-size="17" fill="#243f45" font-weight="700">Заинтересованные</text>
+<rect x="218" y="215" width="460.00" height="21" rx="3" fill="#6e87a1"/>
+<text x="687.0" y="232" font-size="16" fill="#243f45" font-weight="720">20 %</text>
+<rect x="218" y="240" width="414.00" height="21" rx="3" fill="#28776e"/>
+<text x="641.0" y="257" font-size="16" fill="#243f45" font-weight="720">18 %</text>
+<text x="31" y="317" font-size="17" fill="#243f45" font-weight="700">Прочие</text>
+<rect x="218" y="294" width="76.67" height="21" rx="3" fill="#6e87a1"/>
+<text x="303.6666666666667" y="311" font-size="16" fill="#243f45" font-weight="720">3,33 %</text>
+<rect x="218" y="319" width="69.00" height="21" rx="3" fill="#28776e"/>
+<text x="296.0" y="336" font-size="16" fill="#243f45" font-weight="720">3 %</text>
+<text x="31" y="397" font-size="16" fill="#243f45" font-weight="500">Доля заинтересованных выросла с 40 % до 60 % посещений.</text>
+<text x="31" y="433" font-size="16" fill="#243f45" font-weight="500">Это не наблюдение магазина и не результат теста доставки.</text>
+</g></svg>

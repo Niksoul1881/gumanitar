@@ -1,0 +1,5 @@
+period,segment,visits,orders
+before,interested,400,80
+before,other,600,20
+after,interested,600,108
+after,other,400,12
