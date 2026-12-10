@@ -2010,5 +2010,11 @@
     "credit": "График автора по OECD, PISA 2022 Results, том I, глава 4, рисунок I.4.4.",
     "url": "https://www.oecd.org/en/publications/pisa-2022-results-volume-i_53f23881-en/full-report/equity-in-education-in-pisa-2022_4008c06e.html",
     "license": "CC BY 4.0"
+  },
+  "F-17-fig6-scotland-buses.svg": {
+    "kind": "data-figure",
+    "credit": "График автора по Transport Scotland, оценка первого года, раздел Awareness, uptake and use.",
+    "url": "https://www.transport.gov.scot/publication/year-1-evaluation-young-persons-free-bus-travel-scheme/awareness-uptake-and-use-of-the-scheme/",
+    "license": "CC BY 4.0"
   }
 }

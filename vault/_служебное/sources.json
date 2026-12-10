@@ -8110,9 +8110,7 @@
     "title": "berlin.wolf.ox.ac.uk tcl-b.pdf",
     "kind": "Источник",
     "url": "https://berlin.wolf.ox.ac.uk/published_works/tcl/tcl-b.pdf",
-    "coverage": {
-      "F-17": "Негативная и позитивная свобода, самоуправление и недоминирование."
-    }
+    "coverage": {}
   },
   {
     "id": "F17-REF-02",
@@ -8120,7 +8118,7 @@
     "kind": "Источник",
     "url": "https://plato.stanford.edu/entries/berlin/",
     "coverage": {
-      "F-17": "Негативная и позитивная свобода, самоуправление и недоминирование."
+      "F-17": "Контекст лекции, плюрализм и связь двух смыслов свободы."
     }
   },
   {
@@ -8129,7 +8127,7 @@
     "kind": "Источник",
     "url": "https://plato.stanford.edu/entries/liberty-positive-negative/",
     "coverage": {
-      "F-17": "Негативная и позитивная свобода, самоуправление и недоминирование."
+      "F-17": "Источники ограничений, автономия и республиканское недоминирование."
     }
   },
   {
@@ -18306,6 +18304,42 @@
     "url": "https://www.oecd.org/en/publications/pisa-2022-results-volume-i_53f23881-en/full-report/equity-in-education-in-pisa-2022_4008c06e.html",
     "coverage": {
       "F-16": "Рис. I.4.3 и I.4.4: сравнение верхней и нижней социально-экономических четвертей."
+    }
+  },
+  {
+    "id": "F17-REV-REF-01",
+    "title": "Исайя Берлин. Две концепции свободы",
+    "kind": "Первичный источник",
+    "url": "https://web.ics.purdue.edu/~mjacovid/Two%20Concepts.pdf",
+    "coverage": {
+      "F-17": "§§ I–II и VIII: определение обоих смыслов свободы, пределы принуждения, множественность благ."
+    }
+  },
+  {
+    "id": "F17-REV-REF-04",
+    "title": "Isaiah Berlin Virtual Library. Две концепции свободы",
+    "kind": "Архив",
+    "url": "https://berlin.wolf.ox.ac.uk/published_works/tcl/index.html",
+    "coverage": {
+      "F-17": "История редакций, текст произнесённой лекции и источники книжных версий."
+    }
+  },
+  {
+    "id": "F17-REV-REF-05",
+    "title": "Transport Scotland. Awareness, uptake and use",
+    "kind": "Отчёт",
+    "url": "https://www.transport.gov.scot/publication/year-1-evaluation-young-persons-free-bus-travel-scheme/awareness-uptake-and-use-of-the-scheme/",
+    "coverage": {
+      "F-17": "Возрастные доли регистрации и административный счёт поездок."
+    }
+  },
+  {
+    "id": "F17-REV-REF-06",
+    "title": "Transport Scotland. Impact on young people and families",
+    "kind": "Отчёт",
+    "url": "https://www.transport.gov.scot/publication/year-1-evaluation-young-persons-free-bus-travel-scheme/impact-on-young-people-and-families/",
+    "coverage": {
+      "F-17": "Сообщения опрошенных о доступности маршрутов, расписании и новых возможностях."
     }
   }
 ]
