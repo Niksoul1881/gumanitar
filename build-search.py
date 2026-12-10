@@ -8,6 +8,8 @@ import shutil
 import subprocess
 import tempfile
 
+from prune_pagefind import remove_old_indexes
+
 VERSION = "1.6.0"
 ROOT = Path(__file__).resolve().parent
 SITE = ROOT / "site"
@@ -63,5 +65,8 @@ with tempfile.TemporaryDirectory(prefix="gumanitar-pagefind-") as target:
                    "pagefind-modular-ui.js", "pagefind-ui.css", "pagefind-ui.js", "pagefind-highlight.js"):
         (output / unused).unlink(missing_ok=True)
     assert (output / "pagefind.js").is_file()
-    (SITE / "pagefind-current.txt").write_text(revision + "\n",encoding="ascii")
+    pointer = SITE / "pagefind-current.txt"
+    previous = pointer.read_text(encoding="ascii").strip() if pointer.is_file() else ""
+    pointer.write_text(revision + "\n", encoding="ascii")
+    remove_old_indexes(SITE, revision, previous, apply=True)
     print(f"Pagefind index {revision}: {len(items)} public lessons")

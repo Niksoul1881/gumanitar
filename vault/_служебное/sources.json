@@ -17728,5 +17728,23 @@
     "coverage": {
       "F-02": "Перепроверка знаменателей, округления и исторических границ сравнения."
     }
+  },
+  {
+    "id": "F03-ADM-01",
+    "title": "Бикел, Хаммел, О’Коннелл. Sex Bias in Graduate Admissions, 1975",
+    "kind": "Исследование",
+    "url": "https://doi.org/10.1126/science.187.4175.398",
+    "coverage": {
+      "F-03": "Общий масштаб исторической работы и проблема агрегации."
+    }
+  },
+  {
+    "id": "F03-ADM-02",
+    "title": "R. UCBAdmissions",
+    "kind": "Данные",
+    "url": "https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/UCBAdmissions.html",
+    "coverage": {
+      "F-03": "Частоты для шести подразделений, Беркли, 1973."
+    }
   }
 ]

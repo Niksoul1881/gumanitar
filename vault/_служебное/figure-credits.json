@@ -1932,5 +1932,11 @@
     "credit": "Авторская схема трёх видов вывода на вымышленном примере.",
     "url": "https://niksoul1881.github.io/gumanitar/assets/F-02.svg",
     "license": "Как у главы."
+  },
+  "F-03-fig5-admissions.svg": {
+    "kind": "data-figure",
+    "credit": "Авторский график по R datasets::UCBAdmissions, 4526 заявок. Отдельно наблюдавшиеся и стандартизованные доли.",
+    "url": "https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/UCBAdmissions.html",
+    "license": "Авторский график — как у главы."
   }
 }
