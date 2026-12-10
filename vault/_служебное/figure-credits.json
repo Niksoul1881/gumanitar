@@ -2233,5 +2233,11 @@
     "credit": "Electoral Commission New Zealand, финальная таблица общих выборов 2023 года, округа и списки.",
     "url": "https://www.electionresults.govt.nz/electionresults_2023/index.html",
     "license": "CC BY 4.0"
+  },
+  "P-13-fig3-spain-investiture.svg": {
+    "kind": "data-figure",
+    "credit": "Конгресс депутатов Испании. Первые голосования 27 сентября и 16 ноября 2023 года.",
+    "url": "https://www.congreso.es/es/cem/sesiones-de-investidura",
+    "license": "CC BY 4.0"
   }
 }

@@ -1206,7 +1206,7 @@
     "url": "https://journals.sagepub.com/doi/10.1177/001041407901200101",
     "kind": "исследование",
     "coverage": {
-      "P-13": "Индекс эффективного числа партий для сравнения концентрации голосов и мест."
+      "P-13": "Определение эффективного числа участников и сравнение концентрации."
     }
   },
   {
@@ -19578,6 +19578,60 @@
     "url": "https://elections.nz/media-and-news/2023/port-waikato",
     "coverage": {
       "P-12": "Отдельные довыборы, после которых в парламенте стало 123 места."
+    }
+  },
+  {
+    "id": "P13-REV-REF-01",
+    "title": "Party Systems and Voter Alignments Revisited. Липсет о социальных расколах",
+    "kind": "Исследование",
+    "url": "https://api.pageplace.de/preview/DT0400.9781134560042_A24931289/preview-9781134560042_A24931289.pdf#page=19",
+    "coverage": {
+      "P-13": "Организация интересов и историческое объяснение партийных систем."
+    }
+  },
+  {
+    "id": "P13-REV-REF-03",
+    "title": "Центральная избирательная комиссия Испании. BOE-A-2023-18907",
+    "kind": "Набор данных",
+    "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2023-18907",
+    "coverage": {
+      "P-13": "Таблица II результатов выборов 23 июля 2023 года и раздельные строки PSOE и PSC."
+    }
+  },
+  {
+    "id": "P13-REV-REF-04",
+    "title": "Конституция Испании, статья 99",
+    "kind": "Первичный источник",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a99",
+    "coverage": {
+      "P-13": "Пороги голосований об инвеституре и время между попытками."
+    }
+  },
+  {
+    "id": "P13-REV-REF-05",
+    "title": "Конгресс депутатов. Sesiones de Investidura",
+    "kind": "Первичный источник",
+    "url": "https://www.congreso.es/es/cem/sesiones-de-investidura",
+    "coverage": {
+      "P-13": "Результаты попыток Фейхоо и Санчеса в 2023 году."
+    }
+  },
+  {
+    "id": "P13-REV-REF-06",
+    "title": "Конгресс депутатов. Сообщение об инвеституре Санчеса",
+    "kind": "Первичный источник",
+    "url": "https://www.congreso.es/es/notas-de-prensa?_notasprensa_mvcPath=detalle&_notasprensa_notaId=45970",
+    "coverage": {
+      "P-13": "Группы и депутаты, проголосовавшие за на ноябрьском голосовании."
+    }
+  },
+  {
+    "id": "P13-REV-REF-07",
+    "title": "Ла Монклоа. Объявление состава правительства",
+    "kind": "Первичный источник",
+    "url": "https://www.lamoncloa.gob.es/presidente/actividades/Paginas/2023/201123-sanchez-anuncia-composicion-gobierno.aspx",
+    "coverage": {
+      "P-13": "Объявление коалиционного кабинета Социалистической партии и Sumar."
     }
   }
 ]
