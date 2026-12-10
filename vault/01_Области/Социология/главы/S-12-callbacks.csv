@@ -1,0 +1,4 @@
+location,n_per_signal,callback_white_signal_pct,callback_black_signal_pct
+all,2435,9.65,6.45
+chicago,1352,8.06,5.40
+boston,1083,11.63,7.76

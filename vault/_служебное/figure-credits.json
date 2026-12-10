@@ -1613,5 +1613,23 @@
     "credit": "Авторский график датских оценок, Kleven et al., рисунок 1.",
     "license": "Как у главы.",
     "url": "https://jenni.uchicago.edu/Fertility/Kleven_Landais_Sogaaard_2019_AEJAE_v11_n4.pdf#page=10"
+  },
+  "S-12.svg": {
+    "kind": "data-figure",
+    "credit": "Авторский график по Бертран и Муллайнатану, таблица 1.",
+    "url": "https://jenni.uchicago.edu/econ341/readings/Bertrand_Mullainathan_2004_AER_v94_n4.pdf",
+    "license": "Как у главы."
+  },
+  "S-12-mmd1.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема трёх уровней наблюдения.",
+    "url": "https://openstax.org/books/introduction-sociology-3e/pages/11-1-racial-ethnic-and-minority-groups",
+    "license": "Как у главы."
+  },
+  "S-12-mmd2.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема измеряемого этапа найма.",
+    "url": "https://jenni.uchicago.edu/econ341/readings/Bertrand_Mullainathan_2004_AER_v94_n4.pdf",
+    "license": "Как у главы."
   }
 }
