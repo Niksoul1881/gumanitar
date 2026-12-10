@@ -573,5 +573,35 @@
         "sha256": "aba72b839dd2e639a5895b89f39bb7d82938bcb0f3fb598c43b8f00144daeeca"
       }
     ]
+  },
+  "H-23-dunlap.png": {
+    "original": "34da2e846a1d7dafafa99a5974c08442417f72a2371607a36597f458b855b4ab",
+    "variants": [
+      {
+        "file": "H-23-dunlap-9b9be45dacb7-480.webp",
+        "width": 480,
+        "sha256": "432007b543220bb6645665a13aa26107556384a26bff382017b001530f92b98a"
+      },
+      {
+        "file": "H-23-dunlap-9b9be45dacb7-986.webp",
+        "width": 986,
+        "sha256": "7b58eb781e274a003ab06e8bf23290dcdad5a6fa081dc4ced30612804c455a3a"
+      }
+    ]
+  },
+  "H-23-lebarbier.png": {
+    "original": "95b183601550e59c997f2abbbd9573c36531ed1f5dc39ff0a4f78e898961ba4b",
+    "variants": [
+      {
+        "file": "H-23-lebarbier-5b2a9800235e-480.webp",
+        "width": 480,
+        "sha256": "29740c8053a4cb701f4636b45abe83ac2b077e65252e0867eedc6efc4b1125f3"
+      },
+      {
+        "file": "H-23-lebarbier-5b2a9800235e-1400.webp",
+        "width": 1400,
+        "sha256": "5ccbff8f82398f22a6fcd7f79c873255c8d6716264f00c19f219a976788230fe"
+      }
+    ]
   }
 }

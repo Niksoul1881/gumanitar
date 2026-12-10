@@ -1354,7 +1354,8 @@
     "coverage": {
       "P-22": "Исполнительная власть, президентский срок и импичмент.",
       "X-20": "Статьи I–III и VI, полномочия, принятие закона и верховенство.",
-      "X-21": "Статья II о процедуре согласия на договор."
+      "X-21": "Статья II о процедуре согласия на договор.",
+      "H-23": "Сопоставление названного акта, исторического контекста и его следов в документах."
     }
   },
   {
@@ -13283,6 +13284,132 @@
     "kind": "историческое издание, каталог или исследование",
     "coverage": {
       "H-22": "Отношение памяти, разума и воображения к ветвям знаний."
+    }
+  },
+  {
+    "id": "H23-DOC-1467",
+    "title": "Office of the Historian. Parliamentary taxation of colonies, 1763–1775",
+    "url": "https://history.state.gov/milestones/1750-1775/parliamentary-taxation",
+    "kind": "архивный документ, каталог или исторический комментарий",
+    "coverage": {
+      "H-23": "Источник к конкретному документу, предмету или месту, указанному в главе."
+    }
+  },
+  {
+    "id": "H23-DOC-1468",
+    "title": "Office of the Historian. The Declaration of Independence, 1776",
+    "url": "https://history.state.gov/milestones/1776-1783/declaration",
+    "kind": "архивный документ, каталог или исторический комментарий",
+    "coverage": {
+      "H-23": "Источник к конкретному документу, предмету или месту, указанному в главе."
+    }
+  },
+  {
+    "id": "H23-DOC-1469",
+    "title": "Museum of the American Revolution. Strength in Numbers",
+    "url": "https://www.amrevmuseum.org/virtualexhibits/when-women-lost-the-vote-a-revolutionary-story/pages/strength-in-numbers",
+    "kind": "архивный документ, каталог или исторический комментарий",
+    "coverage": {
+      "H-23": "Источник к конкретному документу, предмету или месту, указанному в главе."
+    }
+  },
+  {
+    "id": "H23-DOC-1470",
+    "title": "Museum of the American Revolution. When Women Lost the Vote, timeline",
+    "url": "https://www.amrevmuseum.org/virtualexhibits/when-women-lost-the-vote-a-revolutionary-story/timeline",
+    "kind": "архивный документ, каталог или исторический комментарий",
+    "coverage": {
+      "H-23": "Источник к конкретному документу, предмету или месту, указанному в главе."
+    }
+  },
+  {
+    "id": "H23-DOC-1471",
+    "title": "National Archives. John Dunlap broadside",
+    "url": "https://www.archives.gov/dc/highlights/dunlap-broadside",
+    "kind": "архивный документ, каталог или исторический комментарий",
+    "coverage": {
+      "H-23": "Источник к конкретному документу, предмету или месту, указанному в главе."
+    }
+  },
+  {
+    "id": "H23-DOC-1472",
+    "title": "National Archives. The Declaration of Independence: A History",
+    "url": "https://www.archives.gov/founding-docs/declaration-history",
+    "kind": "архивный документ, каталог или исторический комментарий",
+    "coverage": {
+      "H-23": "Источник к конкретному документу, предмету или месту, указанному в главе."
+    }
+  },
+  {
+    "id": "H23-DOC-1473",
+    "title": "National Archives. How did the Declaration happen?",
+    "url": "https://www.archives.gov/founding-docs/declaration/how-did-it-happen",
+    "kind": "архивный документ, каталог или исторический комментарий",
+    "coverage": {
+      "H-23": "Источник к конкретному документу, предмету или месту, указанному в главе."
+    }
+  },
+  {
+    "id": "H23-DOC-1474",
+    "title": "Assemblée nationale. Formation de la Constituante",
+    "url": "https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/revolution-francaise/assemblee-nationale-constituante",
+    "kind": "архивный документ, каталог или исторический комментарий",
+    "coverage": {
+      "H-23": "Источник к конкретному документу, предмету или месту, указанному в главе."
+    }
+  },
+  {
+    "id": "H23-DOC-1475",
+    "title": "Conseil constitutionnel. Déclaration de 1789, texte",
+    "url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/declaration-des-droits-de-l-homme-et-du-citoyen-de-1789",
+    "kind": "архивный документ, каталог или исторический комментарий",
+    "coverage": {
+      "H-23": "Источник к конкретному документу, предмету или месту, указанному в главе."
+    }
+  },
+  {
+    "id": "H23-DOC-1476",
+    "title": "Archives nationales. Décret d’abolition de l’esclavage, dossier, p. 8",
+    "url": "https://www.culture.gouv.fr/mc/content/download/310540/file/20220511_DP-AN_Decret-abolition-esclavage.pdf?inLanguage=fre-FR&version=1#page=8",
+    "kind": "архивный документ, каталог или исторический комментарий",
+    "coverage": {
+      "H-23": "Источник к конкретному документу, предмету или месту, указанному в главе."
+    }
+  },
+  {
+    "id": "H23-DOC-1477",
+    "title": "Library of Congress. British reforms and colonial resistance",
+    "url": "https://www.loc.gov/classroom-materials/united-states-history-primary-source-timeline/american-revolution-1763-1783/british-reforms-1767-1772/",
+    "kind": "архивный документ, каталог или исторический комментарий",
+    "coverage": {
+      "H-23": "Источник к конкретному документу, предмету или месту, указанному в главе."
+    }
+  },
+  {
+    "id": "H23-DOC-1478",
+    "title": "Paris Musées. Le Barbier, Déclaration des droits, P809",
+    "url": "https://www.parismuseescollections.paris.fr/en/musee-carnavalet/oeuvres/declaration-des-droits-de-l-homme-et-du-citoyen",
+    "kind": "архивный документ, каталог или исторический комментарий",
+    "coverage": {
+      "H-23": "Источник к конкретному документу, предмету или месту, указанному в главе."
+    }
+  },
+  {
+    "id": "H23-DOC-1479",
+    "title": "Archives parlementaires. Décret du 16 pluviôse an II, page 284",
+    "url": "https://www.persee.fr/doc/arcpa_0000-0000_1962_num_84_1_34717_t1_0284_0000_5",
+    "kind": "архивный документ, каталог или исторический комментарий",
+    "coverage": {
+      "H-23": "Источник к конкретному документу, предмету или месту, указанному в главе."
+    }
+  },
+  {
+    "id": "H23-DOC-1480",
+    "title": "Assemblée nationale. Séances et motions des 15–17 juin 1789",
+    "url": "https://www2.assemblee-nationale.fr/decouvrir-l-assemblee/histoire/les-grands-discours-parlementaires/revolution-francaise/sieyes-mirabeau-et-bergasse-15-17-juin-1789",
+    "kind": "архивный документ, каталог или исторический комментарий",
+    "coverage": {
+      "H-23": "Источник к конкретному документу, предмету или месту, указанному в главе."
     }
   }
 ]

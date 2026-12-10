@@ -719,5 +719,23 @@
     "credit": "Вводная схема автора проекта: организация объяснений и организация справочника.",
     "url": "https://encyclopedie.uchicago.edu/",
     "license": "Как у главы"
+  },
+  "H-23-dunlap.png": {
+    "kind": "illustrative",
+    "credit": "Джон Данлэп, первый печатный выпуск Декларации независимости, 4 июля 1776 года. National Archives, Continental Congress Papers, NAID 301682.",
+    "url": "https://www.archives.gov/dc/highlights/dunlap-broadside",
+    "license": "Public domain"
+  },
+  "H-23-lebarbier.png": {
+    "kind": "illustrative",
+    "credit": "Жан-Жак-Франсуа Ле Барбье, автор модели, около 1789 года. Paris Musées / Musée Carnavalet – Histoire de Paris, P809.",
+    "url": "https://www.parismuseescollections.paris.fr/en/musee-carnavalet/oeuvres/declaration-des-droits-de-l-homme-et-du-citoyen",
+    "license": "CC0 1.0"
+  },
+  "H-23.svg": {
+    "kind": "scheme",
+    "credit": "Вводная хронология автора проекта по документам двух революций.",
+    "url": "https://www.archives.gov/founding-docs/declaration-transcript",
+    "license": "Как у главы"
   }
 }
