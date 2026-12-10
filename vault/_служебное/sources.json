@@ -5267,7 +5267,9 @@
     "title": "Robert K. Merton. Manifest and Latent Functions",
     "kind": "учебный или исследовательский источник",
     "url": "https://www.d.umn.edu/cla/faculty/jhamlin/4111/Merton/Social%20Theory%20and%20Social%20Structure.htm",
-    "coverage": {}
+    "coverage": {
+      "S-21": "Роберт Мертон, Social Theory and Social Structure"
+    }
   },
   {
     "id": "OPENSTAX-OBEDIENCE",
@@ -17004,6 +17006,33 @@
     "kind": "источник главы S-20",
     "coverage": {
       "S-20": "AAPOR, отчёт о предвыборных опросах, таблица 3"
+    }
+  },
+  {
+    "id": "S21-REV-03",
+    "title": "Герберт Блумер, Symbolic Interactionism",
+    "url": "https://www.ucpress.edu/book/9780520056763/symbolic-interactionism",
+    "kind": "источник главы S-21",
+    "coverage": {
+      "S-21": "Герберт Блумер, Symbolic Interactionism"
+    }
+  },
+  {
+    "id": "S21-REV-04",
+    "title": "GAO-18-258, государственные школы США",
+    "url": "https://www.gao.gov/products/gao-18-258",
+    "kind": "источник главы S-21",
+    "coverage": {
+      "S-21": "GAO-18-258, государственные школы США"
+    }
+  },
+  {
+    "id": "S21-REV-05",
+    "title": "GAO, пояснение к графику",
+    "url": "https://www.gao.gov/blog/racial-disparities-education-and-role-government",
+    "kind": "источник главы S-21",
+    "coverage": {
+      "S-21": "GAO, пояснение к графику"
     }
   }
 ]

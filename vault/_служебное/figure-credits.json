@@ -1728,5 +1728,17 @@
     "credit": "Авторский график по отчёту AAPOR, таблица 3.",
     "url": "https://aapor.org/wp-content/uploads/2022/11/AAPOR-Task-Force-on-2020-Pre-Election-Polling_Report-FNL.pdf#page=17",
     "license": "Как у главы."
+  },
+  "S-21.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема трёх объяснительных перспектив.",
+    "url": "https://openstax.org/books/introduction-sociology-3e/pages/1-3-theoretical-perspectives-in-sociology",
+    "license": "Как у главы."
+  },
+  "S-21-fig2-school.svg": {
+    "kind": "data-figure",
+    "credit": "Авторский график по отчёту GAO-18-258, государственные школы 2013/14.",
+    "url": "https://www.gao.gov/products/gao-18-258",
+    "license": "Как у главы."
   }
 }

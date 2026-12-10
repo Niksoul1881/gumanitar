@@ -1,0 +1,4 @@
+group,enrolled_pct,suspended_pct,rounded_suspended
+black_students,15.5,39.0,true
+boys,51.4,69.7,false
+students_with_disabilities,11.7,25.0,true
