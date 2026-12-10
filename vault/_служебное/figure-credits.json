@@ -44,9 +44,10 @@
     "license": "CC BY 4.0"
   },
   "D-04.svg": {
-    "kind": "illustrative",
-    "credit": "Учебная карта вымышленных поселений и связей между ними.",
-    "url": "https://github.com/Niksoul1881/gumanitar/commit/25cdfa88c090026e5695f45c3cf0cdbd0b78fa43"
+    "kind": "scheme",
+    "credit": "Авторская схема условной сети поездок и переправ.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
   },
   "D-05.svg": {
     "kind": "data-figure",
@@ -2645,6 +2646,12 @@
     "kind": "data-figure",
     "credit": "Данные Колледж и соавторов, таблица 2. Авторская графика.",
     "url": "https://www.journals.uchicago.edu/doi/10.1086/422086",
+    "license": "CC BY 4.0"
+  },
+  "D-04-fig4-chicago.svg": {
+    "kind": "data-figure",
+    "credit": "Данные Бюро переписи США, таблица 23. Авторская графика.",
+    "url": "https://www2.census.gov/prod2/statcomp/documents/1910-02.pdf#page=32",
     "license": "CC BY 4.0"
   }
 }

@@ -1812,8 +1812,7 @@
     "url": "https://www.usgs.gov/water-science-school/science/watersheds-and-drainage-basins",
     "kind": "учебный источник",
     "coverage": {
-      "D-02": "Определение водосбора и факторы поверхностного стока и инфильтрации.",
-      "D-04": "Физические связи в пределах водосбора."
+      "D-02": "Определение водосбора и факторы поверхностного стока и инфильтрации."
     }
   },
   {
@@ -1846,9 +1845,7 @@
     "title": "World Bank. World Development Report 2009: Reshaping Economic Geography",
     "url": "https://documents.worldbank.org/curated/en/420071468320712385/pdf/437380v20WDR0B0erview0200900PUBLIC0.pdf",
     "kind": "учебный источник",
-    "coverage": {
-      "D-04": "Плотность, расстояние и барьеры в экономической географии."
-    }
+    "coverage": {}
   },
   {
     "id": "UNDESA-MIG-STOCK-2024-FACTS",
@@ -2045,7 +2042,8 @@
     "url": "https://www.nber.org/papers/w9931",
     "kind": "исследование",
     "coverage": {
-      "D-14": "Совместное использование ресурсов, подбор и обучение."
+      "D-14": "Совместное использование ресурсов, подбор и обучение.",
+      "D-04": "Совместное использование, подбор и обучение как механизмы агломерационных выгод."
     }
   },
   {
@@ -21662,6 +21660,51 @@
     "url": "https://zenodo.org/records/10401227",
     "coverage": {
       "D-03": "Опубликованные дополнительные материалы двух количественных проверок."
+    }
+  },
+  {
+    "id": "D04-REV-REF-02",
+    "title": "US Census Bureau — Metropolitan and Micropolitan Statistical Area Glossary",
+    "kind": "справка",
+    "url": "https://www.census.gov/programs-surveys/metro-micro/about/glossary.html",
+    "coverage": {
+      "D-04": "Как ядро и трудовые поездки входят в американское статистическое определение."
+    }
+  },
+  {
+    "id": "D04-REV-REF-03",
+    "title": "Statistical Abstract of the United States, 1910 — Principal Cities, table 23",
+    "kind": "данные",
+    "url": "https://www2.census.gov/prod2/statcomp/documents/1910-02.pdf#page=32",
+    "coverage": {
+      "D-04": "Строка Chicago, Ill., восемь переписных показателей с 1840 по 1910 год."
+    }
+  },
+  {
+    "id": "D04-REV-REF-04",
+    "title": "US Census — Population of Illinois by Counties and Minor Civil Divisions, 1900",
+    "kind": "первоисточник",
+    "url": "https://www2.census.gov/prod2/decennial/documents/03322287no1-60ch3.pdf#page=70",
+    "coverage": {
+      "D-04": "Сопоставление абсолютных и относительных прибавок и отметка об изменении границы в 1880–1890 годах."
+    }
+  },
+  {
+    "id": "D04-REV-REF-05",
+    "title": "National Park Service — Illinois and Michigan Canal National Heritage Area",
+    "kind": "архивная справка",
+    "url": "https://www.nps.gov/ilmi/learn/historyculture/chicago-portage.htm",
+    "coverage": {
+      "D-04": "Открытие канала в 1848 году и значение водной связи для перевозок."
+    }
+  },
+  {
+    "id": "D04-REV-REF-06",
+    "title": "University of Chicago Library — South Lakefront, Hyde Park",
+    "kind": "архивная справка",
+    "url": "https://ecuip.lib.uchicago.edu/diglib/social/cityofneighborhoods/southlakefront/con_southlakefront-history-08.html",
+    "coverage": {
+      "D-04": "Перестройка территории, голосования и включение Гайд-Парка в Чикаго в 1889 году."
     }
   }
 ]
