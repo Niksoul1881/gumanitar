@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="420" viewBox="0 0 840 420" role="img" aria-labelledby="t d">
+<title id="t">Розничные продажи Великобритании, разные окна сравнения</title>
+<desc id="d">Выпуск ONS от 23 января 2026 года: плюс 0,4 за месяц, минус 0,3 за квартал, плюс 2,5 за год, проценты.</desc>
+<rect width="840" height="420" rx="20" fill="#eef4f3"/><g font-family="system-ui, sans-serif">
+<text x="31" y="43" text-anchor="start" font-size="26" fill="#243f45" font-weight="760">Розничные продажи: один выпуск, три окна</text>
+<text x="31" y="75" text-anchor="start" font-size="17" fill="#243f45" font-weight="500">Изменение реального объёма, %, с сезонной корректировкой.</text>
+<line x1="386" y1="110" x2="386" y2="313" stroke="#69837c" stroke-width="1.5"/>
+<text x="386" y="105" text-anchor="middle" font-size="15" fill="#243f45" font-weight="500">0</text>
+<text x="31" y="150" text-anchor="start" font-size="17" fill="#243f45" font-weight="670">Декабрь к ноябрю 2025</text>
+<rect x="386.00" y="128" width="56.00" height="28" rx="4" fill="#31786d"/>
+<text x="452.0" y="149" text-anchor="start" font-size="17" fill="#243f45" font-weight="730">+0,4</text>
+<text x="31" y="214" text-anchor="start" font-size="17" fill="#243f45" font-weight="670">IV квартал к III кварталу 2025</text>
+<rect x="344.00" y="192" width="42.00" height="28" rx="4" fill="#a14e38"/>
+<text x="335.0" y="213" text-anchor="end" font-size="17" fill="#243f45" font-weight="730">−0,3</text>
+<text x="31" y="278" text-anchor="start" font-size="17" fill="#243f45" font-weight="670">Декабрь 2025 к декабрю 2024</text>
+<rect x="386.00" y="256" width="350.00" height="28" rx="4" fill="#31786d"/>
+<text x="746.0" y="277" text-anchor="start" font-size="17" fill="#243f45" font-weight="730">+2,5</text>
+<text x="31" y="353" text-anchor="start" font-size="16" fill="#243f45" font-weight="500">Показатели нельзя складывать: у них разные базы сравнения.</text>
+<text x="31" y="390" text-anchor="start" font-size="16" fill="#243f45" font-weight="500">Источник: ONS, Retail sales, Great Britain: December 2025, 23.01.2026.</text>
+</g></svg>
