@@ -17953,5 +17953,59 @@
     "coverage": {
       "F-07": "Задача самопроизвольного движения, потенциал готовности, оценка времени намерения."
     }
+  },
+  {
+    "id": "F08-REF-05",
+    "title": "Томас Нагель. Каково быть летучей мышью?",
+    "kind": "Первичный источник",
+    "url": "https://mcb.berkeley.edu/courses/mcb61/Nagel_Bat_Philosophical_Review_1974.pdf",
+    "coverage": {
+      "F-08": "Субъективный характер переживания и пределы воображения чужой точки зрения."
+    }
+  },
+  {
+    "id": "F08-REF-06",
+    "title": "Zaretskaya, Narinyan. Introspection, attention or awareness?",
+    "kind": "Комментарий",
+    "url": "https://www.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2014.00527/full",
+    "coverage": {
+      "F-08": "Альтернатива через внимание и предел переноса результата на всю лобную кору."
+    }
+  },
+  {
+    "id": "F08-REF-07",
+    "title": "Frässle et al. Binocular Rivalry: Frontal Activity Relates to Introspection and Action But Not to Perception",
+    "kind": "Исследование",
+    "url": "https://www.jneurosci.org/content/jneuro/34/5/1738.full.pdf",
+    "coverage": {
+      "F-08": "Исследовательский дизайн, измерение движения глаза и размера зрачка, режимы отчёта."
+    }
+  },
+  {
+    "id": "F08-REF-08",
+    "title": "Frässle et al., стр. 1742: поведенческая проверка индикаторов",
+    "kind": "Исследование",
+    "url": "https://www.jneurosci.org/content/jneuro/34/5/1738.full.pdf#page=5",
+    "coverage": {
+      "F-08": "Четыре доли совпадения с кнопочным отчётом и индивидуальный подбор задержки."
+    }
+  },
+  {
+    "id": "F08-REF-09",
+    "title": "Frässle et al., стр. 1744–1746: визуализация и обсуждение",
+    "kind": "Исследование",
+    "url": "https://www.jneurosci.org/content/jneuro/34/5/1738.full.pdf#page=7",
+    "coverage": {
+      "F-08": "Сравнение режимов отчёта, лобной активности и ограничений контраста."
+    }
+  },
+  {
+    "id": "F08-REF-10",
+    "title": "Фрэнк Джексон. Epiphenomenal Qualia",
+    "kind": "Первичный источник",
+    "url": "https://zoo.cs.yale.edu/classes/cs471/13s/13s-papers/jackson-epiphenomenal-qualia.pdf#page=5",
+    "coverage": {
+      "F-08": "Страница 130: исходная формулировка мысленного эксперимента Мэри."
+    }
   }
 ]

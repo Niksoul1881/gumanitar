@@ -1956,5 +1956,11 @@
     "credit": "График автора по Maoz, Yaffe, Koch, Mudrik, eLife 2019, раздел EEG results. Те же 18 участников в двух условиях.",
     "url": "https://elifesciences.org/articles/39787",
     "license": "Авторский график — как у главы."
+  },
+  "F-08-fig5-rivalry.svg": {
+    "kind": "data-figure",
+    "credit": "График автора по Frässle et al., J. Neurosci., 2014, с. 1742. Доли согласия движения глаза и размера зрачка с кнопочным ответом.",
+    "url": "https://www.jneurosci.org/content/jneuro/34/5/1738.full.pdf#page=5",
+    "license": "Авторский график — как у главы."
   }
 }
