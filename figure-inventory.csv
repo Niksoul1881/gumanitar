@@ -31,7 +31,8 @@ D-05.svg,D-05,data-figure,"Данные ООН, International Migrant Stock 2024
 D-06.svg,D-06,data-chart,,WB-KOR-BIRTH-RATE WB-KOR-DEATH-RATE,
 D-07.svg,D-07,data-figure,"Всемирный банк · WDI, пример ряда по возрасту и полу",https://data.worldbank.org/indicator/SP.POP.1564.MA.IN,
 D-08.svg,D-08,data-chart,,WB-AGE-65-JPN-ITA,
-D-09.svg,D-09,data-chart,,WB-URBAN-BRA-IND,
+D-09-fig4-city-definitions.svg,D-09,data-figure,"Данные ООН, таблица 2.2. Авторская графика.",https://population.un.org/wup/assets/Publications/undesa_pd_2025_wup2025_summary_of_results_final.pdf#page=45,CC BY 4.0
+D-09.svg,D-09,data-figure,"Данные Всемирного банка, WDI. Авторская графика.",https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=BR-IN,CC BY 4.0
 D-10.svg,D-10,illustrative,"Схема вымышленного водосбора, не карта реального места.",https://github.com/Niksoul1881/gumanitar/commit/7b27a84666ee969148dd12c0c17410cb499e4f7a,
 D-11.svg,D-11,data-figure,"Ember · Global Electricity Review 2024, глава 1",https://ember-energy.org/latest-insights/global-electricity-review-2024/electricity-transition-in-2023/,
 D-12.svg,D-12,needs-review,,,

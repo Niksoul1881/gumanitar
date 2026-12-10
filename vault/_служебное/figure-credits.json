@@ -2660,5 +2660,17 @@
     "credit": "Данные ONS, выпуск 27 ноября 2025 года. Авторская графика.",
     "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/internationalmigration/bulletins/longterminternationalmigrationprovisional/yearendingjune2025",
     "license": "CC BY 4.0"
+  },
+  "D-09.svg": {
+    "kind": "data-figure",
+    "credit": "Данные Всемирного банка, WDI. Авторская графика.",
+    "url": "https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=BR-IN",
+    "license": "CC BY 4.0"
+  },
+  "D-09-fig4-city-definitions.svg": {
+    "kind": "data-figure",
+    "credit": "Данные ООН, таблица 2.2. Авторская графика.",
+    "url": "https://population.un.org/wup/assets/Publications/undesa_pd_2025_wup2025_summary_of_results_final.pdf#page=45",
+    "license": "CC BY 4.0"
   }
 }

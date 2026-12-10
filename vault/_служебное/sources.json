@@ -1932,7 +1932,7 @@
     "url": "https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=BR-IN",
     "kind": "статистический источник",
     "coverage": {
-      "D-09": "Исторические значения доли городских жителей Бразилии и Индии."
+      "D-09": "Точки 1960–2025 в серии SP.URB.TOTL.IN.ZS по национальным определениям."
     }
   },
   {
@@ -1940,18 +1940,14 @@
     "title": "UN DESA. World Urbanization Prospects 2025 Methodology",
     "url": "https://population.un.org/wup/assets/Publications/undesa_pd_2025_wup2025_methodological_report.pdf",
     "kind": "статистический источник",
-    "coverage": {
-      "D-09": "Гармонизированная классификация и различия национальных определений."
-    }
+    "coverage": {}
   },
   {
     "id": "UNDESA-WORLD-CITIES-2025",
     "title": "UN DESA. The World’s Cities in 2025",
     "url": "https://www.un.org/development/desa/pd/sites/www.un.org.development.desa.pd/files/undesa_pd_2025_data-booklet_world_cities_in_2025.pdf",
     "kind": "статистический источник",
-    "coverage": {
-      "D-09": "Порог мегагорода в методике выпуска 2025 года."
-    }
+    "coverage": {}
   },
   {
     "id": "FAO-AQUASTAT-WATER-USE",
@@ -21739,6 +21735,42 @@
     "url": "https://www.worldbank.org/en/publication/wdr2023",
     "coverage": {
       "D-05": "Глава 1: аналитическое различие между мотивом и соответствием навыков потребностям места назначения."
+    }
+  },
+  {
+    "id": "D09-REV-REF-02",
+    "title": "World Bank WDI — Metadata for SP.URB.TOTL.IN.ZS",
+    "kind": "справка",
+    "url": "https://databank.worldbank.org/metadataglossary/world-development-indicators/series/SP.URB.TOTL.IN.ZS",
+    "coverage": {
+      "D-09": "Определение показателя, национальные городские классификации и ограничения сравнения."
+    }
+  },
+  {
+    "id": "D09-REV-REF-03",
+    "title": "UN DESA — World Urbanization Prospects 2025, методология",
+    "kind": "справка",
+    "url": "https://population.un.org/wup/assets/Publications/undesa_pd_2025_wup2025_methodological_report.pdf#page=24",
+    "coverage": {
+      "D-09": "Глава II: сетка, пороги и три класса Degree of Urbanization."
+    }
+  },
+  {
+    "id": "D09-REV-REF-04",
+    "title": "UN DESA — World Urbanization Prospects 2025, Summary of Results",
+    "kind": "данные",
+    "url": "https://population.un.org/wup/assets/Publications/undesa_pd_2025_wup2025_summary_of_results_final.pdf",
+    "coverage": {
+      "D-09": "Рисунок 2.1: порог и числа мегагородов; приложение: три категории населения Индии."
+    }
+  },
+  {
+    "id": "D09-REV-REF-05",
+    "title": "UN DESA — World Urbanization Prospects 2025, Table 2.2",
+    "kind": "данные",
+    "url": "https://population.un.org/wup/assets/Publications/undesa_pd_2025_wup2025_summary_of_results_final.pdf#page=45",
+    "coverage": {
+      "D-09": "Оценки на 2025 год разных выпусков для Джакарты, Дакки, Токио и Нью-Дели."
     }
   }
 ]
