@@ -2409,5 +2409,17 @@
     "credit": "Статистическое бюро Японии, оценки на 1 октября 2023 и 2024. Авторское оформление.",
     "url": "https://www.stat.go.jp/english/data/jinsui/2024np/",
     "license": "CC BY 4.0"
+  },
+  "G-06.svg": {
+    "kind": "scheme",
+    "credit": "Авторская учебная схема ресурсов, институтов и последствий.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
+  },
+  "G-06-fig3-milex-regions.svg": {
+    "kind": "data-figure",
+    "credit": "SIPRI Military Expenditure Database, апрель 2026, таблица 2. Авторское оформление.",
+    "url": "https://www.sipri.org/sites/default/files/2026-04/2604_milex_2025.pdf#page=6",
+    "license": "CC BY 4.0"
   }
 }

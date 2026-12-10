@@ -130,7 +130,8 @@ G-03.svg,G-03,scheme,Авторская учебная схема уровней
 G-04-fig3-suez-map.svg,G-04,data-figure,"Natural Earth Land 1:110m, v5.1.2, public domain. Линии и оформление автора проекта.",https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_110m_land.geojson,CC BY 4.0
 G-04.svg,G-04,scheme,Авторская учебная схема материка и морских связей.,https://creativecommons.org/licenses/by/4.0/,CC BY 4.0
 G-05-fig3-japan-age.svg,G-05,data-figure,"Статистическое бюро Японии, оценки на 1 октября 2023 и 2024. Авторское оформление.",https://www.stat.go.jp/english/data/jinsui/2024np/,CC BY 4.0
-G-06.svg,G-06,needs-review,,,
+G-06-fig3-milex-regions.svg,G-06,data-figure,"SIPRI Military Expenditure Database, апрель 2026, таблица 2. Авторское оформление.",https://www.sipri.org/sites/default/files/2026-04/2604_milex_2025.pdf#page=6,CC BY 4.0
+G-06.svg,G-06,scheme,"Авторская учебная схема ресурсов, институтов и последствий.",https://creativecommons.org/licenses/by/4.0/,CC BY 4.0
 G-07.svg,G-07,needs-review,,,
 G-08.svg,G-08,needs-review,,,
 G-09.svg,G-09,needs-review,,,

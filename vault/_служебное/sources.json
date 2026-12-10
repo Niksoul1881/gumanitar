@@ -1518,7 +1518,7 @@
     "url": "https://www.sipri.org/databases/milex/frequently-asked-questions",
     "kind": "методический источник",
     "coverage": {
-      "G-06": "Расходы как поток ресурсов и ограничения международных сравнений."
+      "G-06": "Охват расходов, ограничения сравнимости и выбор единицы."
     }
   },
   {
@@ -1527,7 +1527,7 @@
     "url": "https://www.icrc.org/en/document/international-humanitarian-law-and-cyber-operations-during-armed-conflicts",
     "kind": "методический источник",
     "coverage": {
-      "G-06": "Риски для гражданских услуг и применимость гуманитарного права.",
+      "G-06": "Гражданские последствия и применимость гуманитарного права в контексте вооружённого конфликта.",
       "G-23": "Гражданские последствия, атрибуция и правовой контекст вооружённого конфликта."
     }
   },
@@ -20509,6 +20509,24 @@
     "url": "https://www.regjeringen.no/en/documents/meld.-st.-7-2025-2026/id3155109/?ch=1",
     "coverage": {
       "G-05": "Ожидаемая реальная доходность 3 % как ориентир, а не наблюдаемый годовой результат."
+    }
+  },
+  {
+    "id": "G06-REV-REF-02",
+    "title": "SIPRI, Trends in World Military Expenditure 2025, таблица 2",
+    "kind": "данные",
+    "url": "https://www.sipri.org/sites/default/files/2026-04/2604_milex_2025.pdf#page=6",
+    "coverage": {
+      "G-06": "Региональные объёмы в текущих долларах, реальный темп и оговорки к охвату."
+    }
+  },
+  {
+    "id": "G06-REV-REF-03",
+    "title": "SIPRI Yearbook 2026, глава о мировых ядерных силах",
+    "kind": "данные",
+    "url": "https://www.sipri.org/sites/default/files/YB26%2008%20World%20Nuclear%20Forces.pdf#page=1",
+    "coverage": {
+      "G-06": "Оценки на январь 2026, границы категорий и оговорки к изменению."
     }
   }
 ]
