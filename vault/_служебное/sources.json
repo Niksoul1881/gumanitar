@@ -2196,7 +2196,7 @@
     "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Rhetorica_ad_Herennium/1%2A.html",
     "kind": "первичный источник",
     "coverage": {
-      "R-06": "Шесть частей и их функции."
+      "R-06": "Диспозиция и шесть функций речи в историческом изложении."
     }
   },
   {
@@ -2205,7 +2205,7 @@
     "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Rhetorica_ad_Herennium/3%2A.html",
     "kind": "первичный источник",
     "coverage": {
-      "R-06": "Диспозиция по правилам и по ситуации."
+      "R-06": "Расположение материала и перестановки функций по обстоятельствам."
     }
   },
   {
@@ -22252,6 +22252,24 @@
     "url": "https://science.nasa.gov/asset/webb/exoplanet-lhs-475-b-transmission-spectrum/",
     "coverage": {
       "R-05": "Ограничения интерпретации спектра и роль дополнительных наблюдений."
+    }
+  },
+  {
+    "id": "R06-REV-REF-03",
+    "title": "Library of Congress — Gettysburg Address: Primary Documents",
+    "kind": "Архив",
+    "url": "https://guides.loc.gov/gettysburg-address/introduction",
+    "coverage": {
+      "R-06": "Дата, церемония и сведения о рукописных версиях."
+    }
+  },
+  {
+    "id": "R06-REV-REF-04",
+    "title": "National Park Service — Gettysburg Address, Bliss copy",
+    "kind": "Первоисточник",
+    "url": "https://www.nps.gov/linc/learn/historyculture/gettysburgaddress.htm",
+    "coverage": {
+      "R-06": "Текст версии Блисса для сопоставления функций памятной речи."
     }
   }
 ]

@@ -2851,5 +2851,17 @@
     "credit": "Учебные данные. Авторская графика.",
     "url": "https://creativecommons.org/licenses/by/4.0/",
     "license": "CC BY 4.0"
+  },
+  "R-06.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема классической диспозиции.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
+  },
+  "R-06-fig5-queues.svg": {
+    "kind": "scheme",
+    "credit": "Учебные данные. Авторская графика.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
   }
 }

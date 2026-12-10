@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="463" viewBox="0 0 840 463" role="img" aria-labelledby="t d">
+<title id="t">Учебные результаты испытания очереди самовывоза</title>
+<desc id="d">Медиана самовывоза 18 и 12 минут, медиана консультаций 10 и 12, 90-й процентиль консультаций 20 и 28. Последний рост на 8 минут превышает порог в 4.</desc>
+<rect width="840" height="463" rx="20" fill="#eef4f3"/><g font-family="system-ui, sans-serif">
+<text x="31" y="43" font-size="24" fill="#243f45" font-weight="760">Пилот ускорил выдачу, но выросло долгое ожидание</text>
+<text x="31" y="76" font-size="17" fill="#243f45" font-weight="500">Учебные результаты. Сопоставимые пиковые часы, минуты.</text>
+<rect x="31" y="96" width="20.00" height="10" rx="3" fill="#6e87a1"/>
+<text x="58" y="107" font-size="15" fill="#243f45" font-weight="500">База</text>
+<rect x="145" y="96" width="20.00" height="10" rx="3" fill="#28776e"/>
+<text x="172" y="107" font-size="15" fill="#243f45" font-weight="500">Пилот</text>
+<text x="31" y="159" font-size="17" fill="#243f45" font-weight="680">Самовывоз: медиана</text>
+<rect x="344" y="137" width="270.00" height="21" rx="3" fill="#6e87a1"/>
+<text x="624" y="154" font-size="16" fill="#243f45" font-weight="720">18</text>
+<rect x="344" y="162" width="180.00" height="21" rx="3" fill="#28776e"/>
+<text x="534" y="179" font-size="16" fill="#243f45" font-weight="720">12</text>
+<text x="31" y="232" font-size="17" fill="#243f45" font-weight="680">Консультации: медиана</text>
+<rect x="344" y="210" width="150.00" height="21" rx="3" fill="#6e87a1"/>
+<text x="504" y="227" font-size="16" fill="#243f45" font-weight="720">10</text>
+<rect x="344" y="235" width="180.00" height="21" rx="3" fill="#28776e"/>
+<text x="534" y="252" font-size="16" fill="#243f45" font-weight="720">12</text>
+<text x="31" y="305" font-size="17" fill="#243f45" font-weight="680">Консультации: 90-й процентиль</text>
+<rect x="344" y="283" width="300.00" height="21" rx="3" fill="#6e87a1"/>
+<text x="654" y="300" font-size="16" fill="#243f45" font-weight="720">20</text>
+<rect x="344" y="308" width="420.00" height="21" rx="3" fill="#28776e"/>
+<text x="774" y="325" font-size="16" fill="#243f45" font-weight="720">28</text>
+<text x="31" y="379" font-size="17" fill="#243f45" font-weight="720">Порог для долгих ожиданий: рост не более чем на 4 минуты.</text>
+<text x="31" y="423" font-size="17" fill="#243f45" font-weight="500">Фактический в сценарии рост: +8 минут. Текущий вариант не расширяем.</text>
+</g></svg>
