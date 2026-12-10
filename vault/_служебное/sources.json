@@ -1812,7 +1812,7 @@
     "url": "https://www.usgs.gov/water-science-school/science/watersheds-and-drainage-basins",
     "kind": "учебный источник",
     "coverage": {
-      "D-02": "Водосбор, водораздел и связь верхних и нижних участков.",
+      "D-02": "Определение водосбора и факторы поверхностного стока и инфильтрации.",
       "D-04": "Физические связи в пределах водосбора."
     }
   },
@@ -1821,9 +1821,7 @@
     "title": "NOAA. What is the difference between climate and weather?",
     "url": "https://www.noaa.gov/explainers/what-s-difference-between-climate-and-weather",
     "kind": "учебный источник",
-    "coverage": {
-      "D-02": "Различение погоды и многолетних климатических закономерностей."
-    }
+    "coverage": {}
   },
   {
     "id": "DIAMOND-GUNS-GERMS-STEEL",
@@ -21610,6 +21608,42 @@
     "url": "https://www.census.gov/geographies/mapping-files/2020/geo/carto-boundary-file.html",
     "coverage": {
       "D-01": "Описание генерализации картографических границ и использования разного масштаба."
+    }
+  },
+  {
+    "id": "D02-REV-REF-01",
+    "title": "NOAA NCEI — Summary of Monthly Normals 1991–2020, USW00012916",
+    "kind": "данные",
+    "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&endDate=9996-12-31&format=pdf&startDate=0001-01-01&stations=USW00012916#page=2",
+    "coverage": {
+      "D-02": "Страница 2, осадки: сверен столбец Precipitation Mean, 12 месяцев и годовое значение. CSV хранит исходные дюймы."
+    }
+  },
+  {
+    "id": "D02-REV-REF-02",
+    "title": "NOAA — Understanding Climate Normals",
+    "kind": "справка",
+    "url": "https://www.noaa.gov/explainers/understanding-climate-normals",
+    "coverage": {
+      "D-02": "Методика климатических норм и ограничения сравнения."
+    }
+  },
+  {
+    "id": "D02-REV-REF-04",
+    "title": "USGS — S. Jeffress Williams, свидетельство 20 октября 2005 года",
+    "kind": "первоисточник",
+    "url": "https://www.usgs.gov/congressional/statement-s-jeffress-williams-coastal-marine-geologist-usgs-woods-hole-science-center",
+    "coverage": {
+      "D-02": "Прирусловые валы, история дренажа и освоения низин. Не оценка современного состояния."
+    }
+  },
+  {
+    "id": "D02-REV-REF-05",
+    "title": "NPS — Jerome Greene, Special History Study: The Defense of New Orleans, 1718–1900",
+    "kind": "исследовательский и архивный обзор",
+    "url": "https://irma.nps.gov/DataStore/Reference/Profile/2194942",
+    "coverage": {
+      "D-02": "Год основания, положение города на Миссисипи и его коммерческое развитие."
     }
   }
 ]

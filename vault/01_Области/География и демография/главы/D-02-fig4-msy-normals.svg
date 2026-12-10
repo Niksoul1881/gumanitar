@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="510" viewBox="0 0 780 510" role="img" aria-labelledby="t d">
+<title id="t">Новый Орлеан: нормы осадков по месяцам</title>
+<desc id="d">Станция аэропорта, 1991–2020. Максимум в июне, 193,5 мм. Минимум в октябре, 94,0 мм.</desc>
+<rect width="780" height="510" rx="14" fill="#f3f8f6"/>
+<g font-family="system-ui, sans-serif" fill="#132c35">
+<text x="34" y="46" font-size="29" font-weight="700">Новый Орлеан: месячные нормы осадков</text>
+<text x="34" y="79" font-size="20">Станция аэропорта USW00012916 · 1991–2020</text>
+<text x="28" y="109" font-size="17">мм</text>
+<path d="M66 394.00H746" stroke="#92adb0" stroke-width="1"/><text x="56" y="400.00" text-anchor="end" font-size="18">0</text>
+<path d="M66 328.00H746" stroke="#92adb0" stroke-width="1"/><text x="56" y="334.00" text-anchor="end" font-size="18">50</text>
+<path d="M66 262.00H746" stroke="#92adb0" stroke-width="1"/><text x="56" y="268.00" text-anchor="end" font-size="18">100</text>
+<path d="M66 196.00H746" stroke="#92adb0" stroke-width="1"/><text x="56" y="202.00" text-anchor="end" font-size="18">150</text>
+<path d="M66 130.00H746" stroke="#92adb0" stroke-width="1"/><text x="56" y="136.00" text-anchor="end" font-size="18">200</text>
+<rect x="75" y="220.32" width="43" height="173.68" rx="3" fill="#367a85"><title>янв: 131.6 мм</title></rect>
+<text x="96.5" y="419" text-anchor="middle" font-size="18">янв</text>
+<rect x="131" y="255.53" width="43" height="138.47" rx="3" fill="#367a85"><title>фев: 104.9 мм</title></rect>
+<text x="152.5" y="419" text-anchor="middle" font-size="18">фев</text>
+<rect x="187" y="247.82" width="43" height="146.18" rx="3" fill="#367a85"><title>мар: 110.7 мм</title></rect>
+<text x="208.5" y="419" text-anchor="middle" font-size="18">мар</text>
+<rect x="243" y="218.98" width="43" height="175.02" rx="3" fill="#367a85"><title>апр: 132.6 мм</title></rect>
+<text x="264.5" y="419" text-anchor="middle" font-size="18">апр</text>
+<rect x="299" y="204.90" width="43" height="189.10" rx="3" fill="#367a85"><title>май: 143.3 мм</title></rect>
+<text x="320.5" y="419" text-anchor="middle" font-size="18">май</text>
+<rect x="355" y="138.52" width="43" height="255.48" rx="3" fill="#155969"><title>июн: 193.5 мм</title></rect>
+<text x="376.5" y="419" text-anchor="middle" font-size="18">июн</text>
+<text x="376.5" y="129.52" text-anchor="middle" font-weight="700" font-size="19">193,5</text>
+<rect x="411" y="166.34" width="43" height="227.66" rx="3" fill="#367a85"><title>июл: 172.5 мм</title></rect>
+<text x="432.5" y="419" text-anchor="middle" font-size="18">июл</text>
+<rect x="467" y="162.32" width="43" height="231.68" rx="3" fill="#367a85"><title>авг: 175.5 мм</title></rect>
+<text x="488.5" y="419" text-anchor="middle" font-size="18">авг</text>
+<rect x="523" y="222.67" width="43" height="171.33" rx="3" fill="#367a85"><title>сен: 129.8 мм</title></rect>
+<text x="544.5" y="419" text-anchor="middle" font-size="18">сен</text>
+<rect x="579" y="269.95" width="43" height="124.05" rx="3" fill="#155969"><title>окт: 94.0 мм</title></rect>
+<text x="600.5" y="419" text-anchor="middle" font-size="18">окт</text>
+<text x="600.5" y="260.95" text-anchor="middle" font-weight="700" font-size="19">94,0</text>
+<rect x="635" y="264.25" width="43" height="129.75" rx="3" fill="#367a85"><title>ноя: 98.3 мм</title></rect>
+<text x="656.5" y="419" text-anchor="middle" font-size="18">ноя</text>
+<rect x="691" y="232.40" width="43" height="161.60" rx="3" fill="#367a85"><title>дек: 122.4 мм</title></rect>
+<text x="712.5" y="419" text-anchor="middle" font-size="18">дек</text>
+<text x="34" y="456" font-size="18">Данные: NOAA NCEI. Исходные дюймы × 25,4.</text>
+<text x="34" y="481" font-size="18">Нормы станции, не наблюдения отдельного года.</text></g></svg>
