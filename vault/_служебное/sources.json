@@ -1416,27 +1416,21 @@
     "title": "Acemoglu, Johnson and Robinson. The Colonial Origins of Comparative Development",
     "url": "https://www.nber.org/papers/w7771",
     "kind": "исследование",
-    "coverage": {
-      "P-25": "Гипотеза об историческом происхождении институтов и инструментальная стратегия."
-    }
+    "coverage": {}
   },
   {
     "id": "ALBOUY-SETTLER-MORTALITY",
     "title": "David Albouy. An Investigation of the Settler Mortality Data",
     "url": "https://www.nber.org/papers/w14130",
     "kind": "исследование",
-    "coverage": {
-      "P-25": "Критика сопоставимости исторических данных и устойчивости оценок."
-    }
+    "coverage": {}
   },
   {
     "id": "AJR-COLONIAL-REPLY",
     "title": "Acemoglu, Johnson and Robinson. Reply",
     "url": "https://dspace.mit.edu/entities/publication/3c5b2dac-64c9-4566-8a3e-7aba53c38941",
     "kind": "исследование",
-    "coverage": {
-      "P-25": "Ответ авторов на замечания к данным и спецификациям."
-    }
+    "coverage": {}
   },
   {
     "id": "WALT-ORIGINS-ALLIANCES",
@@ -20199,6 +20193,60 @@
     "url": "https://academic.oup.com/qje/article/135/4/1849/5851770",
     "coverage": {
       "P-24": "Эксперимент Кананги. Уплата 0,1 и 11,6 %, участие примерно +5 процентных пунктов."
+    }
+  },
+  {
+    "id": "P25-REV-REF-01",
+    "title": "Дуглас Норт. Institutions, 1991",
+    "kind": "Первичный источник",
+    "url": "https://web.stanford.edu/~avner/Greif_228_2005/North%20JEP%201991.pdf",
+    "coverage": {
+      "P-25": "Формальные и неформальные ограничения, институциональная структура стимулов."
+    }
+  },
+  {
+    "id": "P25-REV-REF-02",
+    "title": "Асемоглу, Джонсон, Робинсон. Institutions as a Fundamental Cause of Long-Run Growth",
+    "kind": "Первичный источник",
+    "url": "https://economics.mit.edu/sites/default/files/publications/institutions-as-the-fundamental-cause-of-long-run-.pdf",
+    "coverage": {
+      "P-25": "Динамическая рамка распределения ресурсов, политических и экономических институтов."
+    }
+  },
+  {
+    "id": "P25-REV-REF-03",
+    "title": "Асемоглу, Джонсон, Робинсон. The Colonial Origins of Comparative Development, 2001",
+    "kind": "Первичный источник",
+    "url": "https://cpi.stanford.edu/_media/pdf/Reference%20Media/Acemoglu%2C%20Johnson%2C%20and%20Robinson_2001_Development%20Economics.pdf",
+    "coverage": {
+      "P-25": "Определение показателей, таблица 4, приложение и условия идентификации."
+    }
+  },
+  {
+    "id": "P25-REV-REF-04",
+    "title": "Дэвид Албой. Комментарий, 2012",
+    "kind": "Исследование",
+    "url": "https://www.aeaweb.org/articles?id=10.1257%2Faer.102.6.3059",
+    "coverage": {
+      "P-25": "Возражения по 36 из 64 стран и чувствительности исходного ряда."
+    }
+  },
+  {
+    "id": "P25-REV-REF-05",
+    "title": "Асемоглу, Джонсон, Робинсон. Ответ, 2012",
+    "kind": "Исследование",
+    "url": "https://scholar.harvard.edu/files/jrobinson/files/colonial_origins_reply.pdf",
+    "coverage": {
+      "P-25": "Перекодирование данных, ограничение высоких значений и проверки устойчивости, таблица 1B."
+    }
+  },
+  {
+    "id": "P25-REV-REF-06",
+    "title": "MIT Economics. Data Archive",
+    "kind": "Набор данных",
+    "url": "https://economics.mit.edu/people/faculty/daron-acemoglu/data-archive",
+    "coverage": {
+      "P-25": "Данные и программы воспроизведения исходных таблиц и материалов ответа."
     }
   }
 ]
