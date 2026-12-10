@@ -1829,7 +1829,7 @@
     "url": "https://www.jareddiamond.org/Jared_Diamond/Guns%2C_Germs%2C_and_Steel.html",
     "kind": "исследование",
     "coverage": {
-      "D-03": "Авторское изложение гипотезы об ориентации осей и распространении земледелия."
+      "D-03": "Осевой аргумент и оговорка о несистематическом характере первоначальной аргументации."
     }
   },
   {
@@ -1838,7 +1838,7 @@
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10808877/",
     "kind": "исследование",
     "coverage": {
-      "D-03": "Количественная проверка экологических препятствий и вариация внутри континентов."
+      "D-03": "Две проверки осевой гипотезы, 54 признака основного анализа, сопоставление маршрутов и реконструкции для трёх дат."
     }
   },
   {
@@ -21644,6 +21644,24 @@
     "url": "https://irma.nps.gov/DataStore/Reference/Profile/2194942",
     "coverage": {
       "D-02": "Год основания, положение города на Миссисипи и его коммерческое развитие."
+    }
+  },
+  {
+    "id": "D03-REV-REF-03",
+    "title": "Colledge, Conolly, Shennan (2004) — Archaeobotanical Evidence for the Spread of Farming in the Eastern Mediterranean",
+    "kind": "исследование",
+    "url": "https://www.journals.uchicago.edu/doi/10.1086/422086",
+    "coverage": {
+      "D-03": "Таблица 2, девять датировок контекстов ранних зерновых в Леванте, и сравнительный анализ 40 памятников."
+    }
+  },
+  {
+    "id": "D03-REV-REF-04",
+    "title": "Chira, Gray, Botero — Supplementary Data Files",
+    "kind": "данные",
+    "url": "https://zenodo.org/records/10401227",
+    "coverage": {
+      "D-03": "Опубликованные дополнительные материалы двух количественных проверок."
     }
   }
 ]

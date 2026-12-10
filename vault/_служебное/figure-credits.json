@@ -38,9 +38,10 @@
     "license": "CC BY 4.0"
   },
   "D-03.svg": {
-    "kind": "illustrative",
-    "credit": "Учебная схема условных маршрутов между поселениями.",
-    "url": "https://github.com/Niksoul1881/gumanitar/commit/8d4f5cefc1cdc870232074a67975a2cd6f2d89cf"
+    "kind": "scheme",
+    "credit": "Авторская схема двух условных путей обмена.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
   },
   "D-04.svg": {
     "kind": "illustrative",
@@ -2638,6 +2639,12 @@
     "kind": "data-figure",
     "credit": "Данные NOAA NCEI, станция USW00012916. Авторская графика.",
     "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&endDate=9996-12-31&format=pdf&startDate=0001-01-01&stations=USW00012916#page=2",
+    "license": "CC BY 4.0"
+  },
+  "D-03-fig4-levant-dates.svg": {
+    "kind": "data-figure",
+    "credit": "Данные Колледж и соавторов, таблица 2. Авторская графика.",
+    "url": "https://www.journals.uchicago.edu/doi/10.1086/422086",
     "license": "CC BY 4.0"
   }
 }

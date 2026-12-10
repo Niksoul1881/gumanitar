@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="650" viewBox="0 0 820 650" role="img" aria-labelledby="t d">
+<title id="t">Радиоуглеродные датировки трёх памятников Леванта</title>
+<desc id="d">Девять строк из таблицы Колледж и соавторов: центр Cal BC и опубликованная величина 2 сигма в каждую сторону. Часть диапазонов пересекается.</desc>
+<rect width="820" height="650" rx="14" fill="#f3f6f1"/>
+<g font-family="system-ui,sans-serif" fill="#203936">
+<text x="30" y="46" font-size="29" font-weight="700">Как читать датировки трёх памятников</text>
+<text x="30" y="80" font-size="21">Точка: Cal BC. Отрезок: плюс-минус табличное 2σ.</text>
+<text x="224" y="119" font-size="17">Раньше</text><text x="785" y="119" text-anchor="end" font-size="17">Позже</text>
+<path d="M246.70 132V539" stroke="#adbfba"/><text x="246.70" y="564" text-anchor="middle" font-size="16">10000</text>
+<path d="M370.20 132V539" stroke="#adbfba"/><text x="370.20" y="564" text-anchor="middle" font-size="16">9500</text>
+<path d="M493.70 132V539" stroke="#adbfba"/><text x="493.70" y="564" text-anchor="middle" font-size="16">9000</text>
+<path d="M617.20 132V539" stroke="#adbfba"/><text x="617.20" y="564" text-anchor="middle" font-size="16">8500</text>
+<path d="M740.70 132V539" stroke="#adbfba"/><text x="740.70" y="564" text-anchor="middle" font-size="16">8000</text>
+<text x="22" y="162" font-size="17" font-weight="700" fill="#176d68">Ирак эд-Дубб</text>
+<text x="125" y="162" font-size="17">OxA2567</text>
+<path d="M246.70 157H444.30M246.70 151v12M444.30 151v12" fill="none" stroke="#176d68" stroke-width="3"/>
+<circle cx="345.50" cy="157" r="6" fill="#176d68"><title>OxA2567: 9600 ± 400 лет</title></circle>
+<text x="125" y="206" font-size="17">AA38140</text>
+<path d="M308.45 201H444.30M308.45 195v12M444.30 195v12" fill="none" stroke="#176d68" stroke-width="3"/>
+<circle cx="376.38" cy="201" r="6" fill="#176d68"><title>AA38140: 9475 ± 275 лет</title></circle>
+<text x="125" y="250" font-size="17">AA38145</text>
+<path d="M308.45 245H444.30M308.45 239v12M444.30 239v12" fill="none" stroke="#176d68" stroke-width="3"/>
+<circle cx="376.38" cy="245" r="6" fill="#176d68"><title>AA38145: 9475 ± 275 лет</title></circle>
+<text x="22" y="294" font-size="17" font-weight="700" fill="#684d83">Телль-Асвад</text>
+<text x="125" y="294" font-size="17">GIF2633</text>
+<path d="M345.50 289H580.15M345.50 283v12M580.15 283v12" fill="none" stroke="#684d83" stroke-width="3"/>
+<circle cx="462.82" cy="289" r="6" fill="#684d83"><title>GIF2633: 9125 ± 475 лет</title></circle>
+<text x="125" y="338" font-size="17">GIF2372</text>
+<path d="M419.60 333H592.50M419.60 327v12M592.50 327v12" fill="none" stroke="#684d83" stroke-width="3"/>
+<circle cx="506.05" cy="333" r="6" fill="#684d83"><title>GIF2372: 8950 ± 350 лет</title></circle>
+<text x="22" y="382" font-size="17" font-weight="700" fill="#915315">Иерихон</text>
+<text x="125" y="382" font-size="17">BM252</text>
+<path d="M456.65 377H678.95M456.65 371v12M678.95 371v12" fill="none" stroke="#915315" stroke-width="3"/>
+<circle cx="567.80" cy="377" r="6" fill="#915315"><title>BM252: 8700 ± 450 лет</title></circle>
+<text x="125" y="426" font-size="17">BM1226</text>
+<path d="M419.60 421H765.40M419.60 415v12M765.40 415v12" fill="none" stroke="#915315" stroke-width="3"/>
+<circle cx="592.50" cy="421" r="6" fill="#915315"><title>BM1226: 8600 ± 700 лет</title></circle>
+<text x="125" y="470" font-size="17">BM1787</text>
+<path d="M543.10 465H678.95M543.10 459v12M678.95 459v12" fill="none" stroke="#915315" stroke-width="3"/>
+<circle cx="611.02" cy="465" r="6" fill="#915315"><title>BM1787: 8525 ± 275 лет</title></circle>
+<text x="125" y="514" font-size="17">BM1321</text>
+<path d="M585.09 509H674.01M585.09 503v12M674.01 503v12" fill="none" stroke="#915315" stroke-width="3"/>
+<circle cx="629.55" cy="509" r="6" fill="#915315"><title>BM1321: 8450 ± 180 лет</title></circle>
+<text x="784" y="592" text-anchor="end" font-size="17">годы до н. э.</text>
+<text x="30" y="622" font-size="17">Данные: Колледж и соавт. (2004), таблица 2. Не длительность выращивания.</text></g></svg>

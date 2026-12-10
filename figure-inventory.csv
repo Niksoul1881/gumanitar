@@ -22,7 +22,8 @@ D-01-fig3-census-maps.svg,D-01,data-figure,Данные и геометрия п
 D-01.svg,D-01,scheme,Авторская схема сравнения числа и частоты.,https://creativecommons.org/licenses/by/4.0/,CC BY 4.0
 D-02-fig4-msy-normals.svg,D-02,data-figure,"Данные NOAA NCEI, станция USW00012916. Авторская графика.",https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&endDate=9996-12-31&format=pdf&startDate=0001-01-01&stations=USW00012916#page=2,CC BY 4.0
 D-02.svg,D-02,scheme,Авторская схема условного речного бассейна.,https://creativecommons.org/licenses/by/4.0/,CC BY 4.0
-D-03.svg,D-03,illustrative,Учебная схема условных маршрутов между поселениями.,https://github.com/Niksoul1881/gumanitar/commit/8d4f5cefc1cdc870232074a67975a2cd6f2d89cf,
+D-03-fig4-levant-dates.svg,D-03,data-figure,"Данные Колледж и соавторов, таблица 2. Авторская графика.",https://www.journals.uchicago.edu/doi/10.1086/422086,CC BY 4.0
+D-03.svg,D-03,scheme,Авторская схема двух условных путей обмена.,https://creativecommons.org/licenses/by/4.0/,CC BY 4.0
 D-04.svg,D-04,illustrative,Учебная карта вымышленных поселений и связей между ними.,https://github.com/Niksoul1881/gumanitar/commit/25cdfa88c090026e5695f45c3cf0cdbd0b78fa43,
 D-05.svg,D-05,data-figure,"UN DESA · International Migrant Stock 2024, рисунок 1",https://www.un.org/development/desa/pd/sites/www.un.org.development.desa.pd/files/undesa_pd_2025_intlmigstock_2024_key_facts_and_figures_advance-unedited.pdf#page=6,
 D-06.svg,D-06,data-chart,,WB-KOR-BIRTH-RATE WB-KOR-DEATH-RATE,
