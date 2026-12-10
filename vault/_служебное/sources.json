@@ -17611,5 +17611,41 @@
     "coverage": {
       "A-14": "Возражение против принятия традиции доминирующего общества за универсальную меру."
     }
+  },
+  {
+    "id": "A15-EMP-01",
+    "title": "The Fundamentals. Титульный лист первого тома",
+    "kind": "Первичный источник",
+    "url": "https://commons.wikimedia.org/wiki/File%3AThe_Fundamentals_v1_%28title_page%29.jpg",
+    "coverage": {
+      "A-15": "Издательство, анонимное посвящение, заголовок и номер первого тома."
+    }
+  },
+  {
+    "id": "A15-EMP-02",
+    "title": "University of Pennsylvania. The Fundamentals, 1910–1915",
+    "kind": "Каталог",
+    "url": "https://onlinebooks.library.upenn.edu/webbin/book/lookupid?key=olbp63772",
+    "coverage": {
+      "A-15": "Датировка серии и указатель открытых сканов."
+    }
+  },
+  {
+    "id": "A15-EMP-03",
+    "title": "Biola University. The Untold Story of The Fundamentals",
+    "kind": "Исследование",
+    "url": "https://www.biola.edu/blogs/biola-magazine/2014/the-untold-story-of-the-fundamentals",
+    "coverage": {
+      "A-15": "Финансирование, рассылка и дата выпуска первого тома."
+    }
+  },
+  {
+    "id": "A15-EMP-04",
+    "title": "Pew Research Center. Christian population change, 2010–2020",
+    "kind": "Данные",
+    "url": "https://www.pewresearch.org/religion/2025/06/09/christian-population-change/",
+    "coverage": {
+      "A-15": "Таблица численности христиан и остальных жителей мира, доли и региональные различия."
+    }
   }
 ]

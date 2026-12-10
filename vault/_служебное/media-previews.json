@@ -29,6 +29,21 @@
       }
     ]
   },
+  "A-15-fundamentals.png": {
+    "original": "96e2ad2e81de15bd2f1b801f51fbd0df63d9264d4a0699f1fa44902bc41d963f",
+    "variants": [
+      {
+        "file": "A-15-fundamentals-ef96654fe9b1-480.webp",
+        "width": 480,
+        "sha256": "736cb4e50f26a28ba2291706780b3417ba190b8d97cd2584cbe57bbb1223c46e"
+      },
+      {
+        "file": "A-15-fundamentals-ef96654fe9b1-933.webp",
+        "width": 933,
+        "sha256": "70a0cea8d118a9ba8463406b5244fe0d2469bfa90d45a55e4228e83509662bbe"
+      }
+    ]
+  },
   "X-01-map.png": {
     "original": "28cebf92746d2d63419ba30e993f6d11efbf1e2f07ba4d806d57dfafa0ff9594",
     "variants": [

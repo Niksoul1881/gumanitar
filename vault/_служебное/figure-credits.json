@@ -1896,5 +1896,23 @@
     "credit": "Авторский график по Хенриху и соавторам, 2005, таблица 2. Отказы среди всех предложений и среди предложений не выше 20% выплаты.",
     "url": "https://doi.org/10.1017/S0140525X05000142",
     "license": "Авторский график — как у главы."
+  },
+  "A-15-fig2-world-count-share.svg": {
+    "kind": "data-figure",
+    "credit": "Авторский график по Pew Research Center: численность христиан и остального населения мира в 2010 и 2020 годах.",
+    "url": "https://www.pewresearch.org/religion/2025/06/09/christian-population-change/",
+    "license": "Авторский график — как у главы."
+  },
+  "A-15-fundamentals.png": {
+    "kind": "capture",
+    "credit": "Testimony Publishing Company. The Fundamentals, vol. 1, 1910. Титульный лист. Цифровая копия Wikimedia Commons.",
+    "url": "https://commons.wikimedia.org/wiki/File%3AThe_Fundamentals_v1_%28title_page%29.jpg",
+    "license": "Общественное достояние."
+  },
+  "A-15.svg": {
+    "kind": "data-figure",
+    "credit": "Авторский график по Pew Research Center: оценки долей трёх выбранных категорий в населении мира, 2010 и 2020.",
+    "url": "https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/",
+    "license": "Авторский график — как у главы."
   }
 }
