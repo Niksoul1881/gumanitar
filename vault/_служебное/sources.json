@@ -2314,7 +2314,7 @@
     "url": "https://www.gla.ac.uk/myglasgow/learningandteaching/activelearning/guides/debates/",
     "kind": "учебный источник",
     "coverage": {
-      "R-13": "Регламент и основные части учебных дебатов."
+      "R-13": "Роли, регламент и последовательность аргумента, возражения и финала."
     }
   },
   {
@@ -2323,7 +2323,6 @@
     "url": "https://www.pon.harvard.edu/daily/negotiation-skills-daily/crafting-joint-gains-in-negotiation/",
     "kind": "учебный источник",
     "coverage": {
-      "R-13": "Выявление интересов и согласование критериев.",
       "R-14": "Интересы, варианты и критерии оценки."
     }
   },
@@ -22399,6 +22398,24 @@
     "url": "https://www.rice.edu/kennedy",
     "coverage": {
       "R-12": "Опубликованная стенограмма для анализа порядка вопроса, повтора и ответа."
+    }
+  },
+  {
+    "id": "R13-REV-REF-02",
+    "title": "Даниэль Канеман и Гэри Кляйн — Conditions for Intuitive Expertise, 2009",
+    "kind": "Научная работа",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19739881/",
+    "coverage": {
+      "R-13": "Пример совместного определения условий, при которых экспертная интуиция бывает надёжна."
+    }
+  },
+  {
+    "id": "R13-REV-REF-03",
+    "title": "Дж. Нейтан Матиас — Preventing harassment and increasing group participation, 2019",
+    "kind": "Научная работа",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6525516/",
+    "coverage": {
+      "R-13": "Полевой эксперимент в r/science, изменения сохранения комментариев и участия новичков."
     }
   }
 ]

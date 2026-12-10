@@ -2935,5 +2935,17 @@
     "credit": "Данные Сугая и соавторов, таблица 1. Авторская графика.",
     "url": "https://www.jstage.jst.go.jp/article/arele/27/0/27_97/_article/-char/en",
     "license": "CC BY 4.0"
+  },
+  "R-13.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема четырёх ходов публичного спора.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
+  },
+  "R-13-fig5-moderation-estimates.svg": {
+    "kind": "data-figure",
+    "credit": "Данные Матиаса, раздел Results. Авторская графика.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6525516/",
+    "license": "CC BY 4.0"
   }
 }
