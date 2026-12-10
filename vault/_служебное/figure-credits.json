@@ -755,5 +755,29 @@
     "credit": "График автора проекта по таблице 1 исследования угля и шерстяного производства в Глостершире. Значения выпуска восходят к региональным оценкам Сидни Полларда.",
     "url": "https://ora.ox.ac.uk/objects/uuid%3Af542b099-398f-45df-b564-57f627615b2c/files/rt148fh48b#page=4",
     "license": "График как у главы. Источник чисел указан."
+  },
+  "H-25-atto.png": {
+    "kind": "illustrative",
+    "credit": "Факсимиле Сената Италии. Legge 17 marzo 1861, n. 4671, собрание актов, том XXX, с. 433.",
+    "url": "https://www.senato.it/documenti/repository/notizie/2011/legge17marzo1861.pdf",
+    "license": "Public domain"
+  },
+  "H-25-werner.png": {
+    "kind": "illustrative",
+    "credit": "Антон фон Вернер, третья версия «Провозглашения Германской империи», 1885. Bismarck-Museum Friedrichsruh.",
+    "url": "https://commons.wikimedia.org/wiki/File%3AWernerprokla.jpg",
+    "license": "Public Domain Mark 1.0"
+  },
+  "H-25-shepherd.png": {
+    "kind": "illustrative",
+    "credit": "Уильям Р. Шеперд, Historical Atlas, 1911, лист 161. Perry-Castañeda Library Map Collection, University of Texas at Austin.",
+    "url": "https://maps.lib.utexas.edu/maps/historical/shepherd_1911/shepherd-c-161.jpg",
+    "license": "Public domain"
+  },
+  "H-25.svg": {
+    "kind": "scheme",
+    "credit": "Картосхема автора проекта: места, а не реконструкция государственных границ.",
+    "url": "https://maps.lib.utexas.edu/maps/historical/shepherd_1911/shepherd-c-161.jpg",
+    "license": "Как у главы"
   }
 }

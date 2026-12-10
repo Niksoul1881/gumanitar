@@ -13519,5 +13519,149 @@
     "coverage": {
       "H-24": "Реестры компенсаций, авторы, условия использования данных."
     }
+  },
+  {
+    "id": "WERNER-VERSSAILLES-1885",
+    "title": "Anton von Werner. Kaiserproklamation, third version, 1885",
+    "url": "https://commons.wikimedia.org/wiki/File%3AWernerprokla.jpg",
+    "kind": "первичный документ, архивный каталог или исследование",
+    "coverage": {
+      "H-25": "Репродукция картины, датировка, предмет изображения, права."
+    }
+  },
+  {
+    "id": "DE-REICH-1871-ORIGINAL",
+    "title": "Verfassung des Deutschen Reichs, 1871, Reichsgesetzblatt",
+    "url": "https://de.wikisource.org/wiki/Verfassung_des_Deutschen_Reichs_%281871%29",
+    "kind": "первичный документ, архивный каталог или исследование",
+    "coverage": {
+      "H-25": "Полный немецкий текст, почтовый режим в статьях 48–52."
+    }
+  },
+  {
+    "id": "BISMARCK-MARCH-1867",
+    "title": "Bismarck’s Speech in the North German Reichstag, 11 March 1867",
+    "url": "https://germanhistorydocs.org/en/forging-an-empire-bismarckian-germany-1866-1890/bismarck-s-speech-in-the-north-german-reichstag-in-defense-of-his-draft-constitution-march-11-1867",
+    "kind": "первичный документ, архивный каталог или исследование",
+    "coverage": {
+      "H-25": "Связь с югом через Таможенный союз и неустойчивость политической договорённости в 1867 году."
+    }
+  },
+  {
+    "id": "BISMARCK-PUTBUS-1866",
+    "title": "German History in Documents and Images. Putbus Dictations",
+    "url": "https://germanhistorydocs.org/en/forging-an-empire-bismarckian-germany-1866-1890/ghdi%3Adocument-1824",
+    "kind": "первичный документ, архивный каталог или исследование",
+    "coverage": {
+      "H-25": "Подготовка проекта и внесение поправок к конституции 1867 года."
+    }
+  },
+  {
+    "id": "MAZZINI-DUTIES-COUNTRY-V",
+    "title": "Giuseppe Mazzini. Duties Towards Your Country, ch. V, 1898 edition",
+    "url": "https://history.hanover.edu/texts/Mazzini/mazzini5.html",
+    "kind": "первичный документ, архивный каталог или исследование",
+    "coverage": {
+      "H-25": "Родина, политическое участие, образование, обязательства перед человечеством."
+    }
+  },
+  {
+    "id": "FRUS-1870-ROME-D279",
+    "title": "Foreign Relations of the United States, 1870, document 279",
+    "url": "https://history.state.gov/historicaldocuments/frus1870/d279",
+    "kind": "первичный документ, архивный каталог или исследование",
+    "coverage": {
+      "H-25": "Ожидания и политические заявления о Риме в дипломатической переписке."
+    }
+  },
+  {
+    "id": "SHEPHERD-ATLAS-1911-161",
+    "title": "W. R. Shepherd. Historical Atlas, 1911, p. 161",
+    "url": "https://maps.lib.utexas.edu/maps/historical/shepherd_1911/shepherd-c-161.jpg",
+    "kind": "первичный документ, архивный каталог или исследование",
+    "coverage": {
+      "H-25": "Двухпанельная карта объединений, разновременные границы и годы изменения статуса."
+    }
+  },
+  {
+    "id": "SEP-NATIONALISM",
+    "title": "Stanford Encyclopedia of Philosophy. Nationalism",
+    "url": "https://plato.stanford.edu/entries/nationalism/index.html",
+    "kind": "первичный документ, архивный каталог или исследование",
+    "coverage": {
+      "H-25": "Различие общности, политического устройства, проектов самоуправления."
+    }
+  },
+  {
+    "id": "ITALY-VENETO-PLEBISCITE-1866",
+    "title": "Camera dei deputati. 21 ottobre 1866",
+    "url": "https://storia.camera.it/cronologia/leg-regno-IX/1866/21-ottobre",
+    "kind": "первичный документ, архивный каталог или исследование",
+    "coverage": {
+      "H-25": "Отдельный этап присоединения Венето."
+    }
+  },
+  {
+    "id": "ITALY-VOTING-RULES-EARLY",
+    "title": "Camera dei deputati. Legislature",
+    "url": "https://storia.camera.it/legislature",
+    "kind": "первичный документ, архивный каталог или исследование",
+    "coverage": {
+      "H-25": "Имущественные и иные ограничения в электоральной системе раннего королевства."
+    }
+  },
+  {
+    "id": "BISMARCK-WERNER-UNIFORM",
+    "title": "Otto-von-Bismarck-Stiftung. Kleiderordnung mit Kalkül",
+    "url": "https://www.bismarck-stiftung.de/2023/05/09/kleiderordnung-mit-kalkuel/",
+    "kind": "первичный документ, архивный каталог или исследование",
+    "coverage": {
+      "H-25": "Музейная атрибуция формы, заказ и цвет мундира на событии и картине."
+    }
+  },
+  {
+    "id": "DE-NOVEMBER-TREATIES-1870",
+    "title": "Bundespräsidialamt. Novemberverträge",
+    "url": "https://www.bundespraesidium.de/novembervertraege/",
+    "kind": "первичный документ, архивный каталог или исследование",
+    "coverage": {
+      "H-25": "Даты вступления, конституционные изменения и особые условия."
+    }
+  },
+  {
+    "id": "BAVARIA-ARCHIVES-1871-VOTE",
+    "title": "Staatliche Archive Bayerns, Föderalismus, S. 19",
+    "url": "https://www.gda.bayern.de/fileadmin/user_upload/PDFs_fuer_Publikationen/Kleine_Ausstellungen/Kl-Katalog-01-Foederalismus-2-Aufl..pdf#page=19",
+    "kind": "первичный документ, архивный каталог или исследование",
+    "coverage": {
+      "H-25": "102 за, 48 против, необходимое большинство и дата действия ратифицированного договора."
+    }
+  },
+  {
+    "id": "BAVARIA-RESERVATRECHTE",
+    "title": "Historisches Lexikon Bayerns. Reservatrechte",
+    "url": "https://www.historisches-lexikon-bayerns.de/Lexikon/Reservatrechte",
+    "kind": "первичный документ, архивный каталог или исследование",
+    "coverage": {
+      "H-25": "Положение в переговорах и содержание особых прав Баварии."
+    }
+  },
+  {
+    "id": "ITALY-ALBERTINE-STATUTE-P4",
+    "title": "Presidenza della Repubblica. Statuto Albertino, artt. 33, 39",
+    "url": "https://www.quirinale.it/allegati_statici/costituzione/Statutoalbertino.pdf#page=4",
+    "kind": "первичный документ, архивный каталог или исследование",
+    "coverage": {
+      "H-25": "Правила состава Сената и выборности палаты депутатов."
+    }
+  },
+  {
+    "id": "ITALY-LAW-4671-1861",
+    "title": "Senato della Repubblica. Legge 17 marzo 1861, n. 4671",
+    "url": "https://www.senato.it/documenti/repository/notizie/2011/legge17marzo1861.pdf",
+    "kind": "первичный документ, архивный каталог или исследование",
+    "coverage": {
+      "H-25": "Официальное факсимиле первой страницы закона о принятии титула."
+    }
   }
 ]

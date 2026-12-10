@@ -618,5 +618,50 @@
         "sha256": "3ae8dc8b9766b47dde2a0f484c0f30b7bfd4222f81f58c528d905c111f51c96f"
       }
     ]
+  },
+  "H-25-atto.png": {
+    "original": "299119e3f4dbb35e39837e54fcde356204e827ef993d254875c87b96e2f5d1d3",
+    "variants": [
+      {
+        "file": "H-25-atto-ebc43f74a8e5-480.webp",
+        "width": 480,
+        "sha256": "0848b812d3546900ec1e72df4ba1c18b5086231eac0655ffd792e2f1bc0d972d"
+      },
+      {
+        "file": "H-25-atto-ebc43f74a8e5-639.webp",
+        "width": 639,
+        "sha256": "7394bceb859e5e3cde36d3f539ce63f67c5aa691d3cf6988239c3ec2886d9768"
+      }
+    ]
+  },
+  "H-25-shepherd.png": {
+    "original": "9de8f23ae5330495be2a342b8f12504e498187d70eb17caafbaf2971eca14c62",
+    "variants": [
+      {
+        "file": "H-25-shepherd-176c268a450e-480.webp",
+        "width": 480,
+        "sha256": "2919e7f72053a70058dda7183e42de4b422435effef4a87c6933148c40dfdf6c"
+      },
+      {
+        "file": "H-25-shepherd-176c268a450e-964.webp",
+        "width": 964,
+        "sha256": "fd2a36387029c3de46d78a3970c8e981b684e3a62422f5a58f3cd9451c74de2b"
+      }
+    ]
+  },
+  "H-25-werner.png": {
+    "original": "182f130b5028e2b25736bcc39eb4c22bc4ef1adaaa04adb5eaf91d9b95101530",
+    "variants": [
+      {
+        "file": "H-25-werner-f49e4e1d3fcc-480.webp",
+        "width": 480,
+        "sha256": "fc3fd3fadc84222aa45ba7aaaf9fe9236f3dab6545b6844e4960d7fca7fa9033"
+      },
+      {
+        "file": "H-25-werner-f49e4e1d3fcc-1482.webp",
+        "width": 1482,
+        "sha256": "83e3cc822abaa58396300ca02b54bec26099d385e05cee76c685a751509f9255"
+      }
+    ]
   }
 }
