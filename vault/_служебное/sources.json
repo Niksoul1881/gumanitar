@@ -17089,5 +17089,23 @@
     "coverage": {
       "S-02": "Шульц и соавторы, опубликованная статья, рисунок 1а"
     }
+  },
+  {
+    "id": "A01-REV-02",
+    "title": "Чарльз Гудвин. Professional Vision",
+    "url": "https://pages.ucsd.edu/~c8johnson/COGS102B/Goodwin94.pdf#page=5",
+    "kind": "статья в American Anthropologist",
+    "coverage": {
+      "A-01": "Полевое наблюдение, цветовая шкала Манселла и выбор категории. С. 608–609."
+    }
+  },
+  {
+    "id": "A01-REV-03",
+    "title": "Хорас Майнер. Body Ritual among the Nacirema",
+    "url": "https://www.faculty.umb.edu/jose.martinez/Site/Anth_106_files/miner_nacirema.pdf#page=1",
+    "kind": "статья в American Anthropologist",
+    "coverage": {
+      "A-01": "Сатирическая статья об экзотизации обыденных действий. С. 503–505."
+    }
   }
 ]
