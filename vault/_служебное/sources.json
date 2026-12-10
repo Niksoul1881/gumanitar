@@ -4801,9 +4801,7 @@
     "title": "UK Home Office. China, historical chronology",
     "kind": "статистический или исследовательский источник",
     "url": "https://www.justice.gov/file/265741/dl?inline=#page=164",
-    "coverage": {
-      "H-37": "Провозглашение КНР и основные рубежи эпохи Мао."
-    }
+    "coverage": {}
   },
   {
     "id": "WB-CHINA-REFORMS",
@@ -15690,6 +15688,123 @@
     "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/be05678dc42ddc67aae5be9ba9beebd367fb9a3f/",
     "coverage": {
       "H-36": "Ссылка в H-36: Статья 1259 ГК РФ, п. 6"
+    }
+  },
+  {
+    "id": "H37-REV-01",
+    "title": "Линь, таблица 3",
+    "kind": "источник главы H-37",
+    "url": "https://file.lianxh.cn/Refs/TE/Gong/Lin-1992-AER.pdf#page=7",
+    "coverage": {
+      "H-37": "Ссылка в H-37: Линь, таблица 3"
+    }
+  },
+  {
+    "id": "H37-REV-02",
+    "title": "Положение Гуандуна, архив ВТО",
+    "kind": "источник главы H-37",
+    "url": "https://www.wto.org/english/thewto_e/acc_e/chn_e/WTACCCHN46_LEG_8.pdf#page=1",
+    "coverage": {
+      "H-37": "Ссылка в H-37: Положение Гуандуна, архив ВТО"
+    }
+  },
+  {
+    "id": "H37-REV-06",
+    "title": "Резолюция ЦК КПК 1981 года, пп. 17–20",
+    "kind": "источник главы H-37",
+    "url": "https://china.usc.edu/node/20941",
+    "coverage": {
+      "H-37": "Ссылка в H-37: Резолюция ЦК КПК 1981 года, пп. 17–20"
+    }
+  },
+  {
+    "id": "H37-REV-07",
+    "title": "Мэн, Цянь и Яред, опубликованная статья",
+    "kind": "источник главы H-37",
+    "url": "https://doi.org/10.1093/restud/rdv016",
+    "coverage": {
+      "H-37": "Ссылка в H-37: Мэн, Цянь и Яред, опубликованная статья"
+    }
+  },
+  {
+    "id": "H37-REV-09",
+    "title": "Линь, таблица 4",
+    "kind": "источник главы H-37",
+    "url": "https://file.lianxh.cn/Refs/TE/Gong/Lin-1992-AER.pdf#page=9",
+    "coverage": {
+      "H-37": "Ссылка в H-37: Линь, таблица 4"
+    }
+  },
+  {
+    "id": "H37-REV-10",
+    "title": "Линь, таблицы 6–7 и их разбор",
+    "kind": "источник главы H-37",
+    "url": "https://file.lianxh.cn/Refs/TE/Gong/Lin-1992-AER.pdf#page=14",
+    "coverage": {
+      "H-37": "Ссылка в H-37: Линь, таблицы 6–7 и их разбор"
+    }
+  },
+  {
+    "id": "H37-REV-11",
+    "title": "Линь, с. 36–37, таблица 2",
+    "kind": "источник главы H-37",
+    "url": "https://file.lianxh.cn/Refs/TE/Gong/Lin-1992-AER.pdf#page=6",
+    "coverage": {
+      "H-37": "Ссылка в H-37: Линь, с. 36–37, таблица 2"
+    }
+  },
+  {
+    "id": "H37-REV-13",
+    "title": "Лау, Цянь и Ролан, модель двухколейного перехода",
+    "kind": "источник главы H-37",
+    "url": "https://web.stanford.edu/~ljlau/RecentWork/RecentWork/2000.pdf#page=2",
+    "coverage": {
+      "H-37": "Ссылка в H-37: Лау, Цянь и Ролан, модель двухколейного перехода"
+    }
+  },
+  {
+    "id": "H37-REV-14",
+    "title": "Положение Гуандуна, ст. 9 и 13",
+    "kind": "источник главы H-37",
+    "url": "https://www.wto.org/english/thewto_e/acc_e/chn_e/WTACCCHN46_LEG_8.pdf#page=2",
+    "coverage": {
+      "H-37": "Ссылка в H-37: Положение Гуандуна, ст. 9 и 13"
+    }
+  },
+  {
+    "id": "H37-REV-15",
+    "title": "Положение Гуандуна, ст. 12–16",
+    "kind": "источник главы H-37",
+    "url": "https://www.wto.org/english/thewto_e/acc_e/chn_e/WTACCCHN46_LEG_8.pdf#page=3",
+    "coverage": {
+      "H-37": "Ссылка в H-37: Положение Гуандуна, ст. 12–16"
+    }
+  },
+  {
+    "id": "H37-REV-16",
+    "title": "Всемирный банк о замедлении и госпредприятиях",
+    "kind": "источник главы H-37",
+    "url": "https://documents1.worldbank.org/curated/en/599651468024849734/pdf/345170CHA0Unde101OFFICIAL0USE0ONLY1.pdf#page=83",
+    "coverage": {
+      "H-37": "Ссылка в H-37: Всемирный банк о замедлении и госпредприятиях"
+    }
+  },
+  {
+    "id": "H37-REV-17",
+    "title": "Барри Нотон, глава о периоде после 1989 года",
+    "kind": "источник главы H-37",
+    "url": "https://www.cambridge.org/core/books/abs/growing-out-of-the-plan/posttiananmen-cycle-of-retrenchment-and-renewed-reform/6B5E53A0EF051310DFD4D7737D32D0BE",
+    "coverage": {
+      "H-37": "Ссылка в H-37: Барри Нотон, глава о периоде после 1989 года"
+    }
+  },
+  {
+    "id": "H37-REV-18",
+    "title": "Хронология реформ Всемирного банка",
+    "kind": "источник главы H-37",
+    "url": "https://thedocs.worldbank.org/en/doc/934911517472447837-0070022018/original/Reflectionson40yearsofreformsfinal.pdf#page=11",
+    "coverage": {
+      "H-37": "Ссылка в H-37: Хронология реформ Всемирного банка"
     }
   }
 ]

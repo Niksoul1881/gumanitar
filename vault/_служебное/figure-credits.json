@@ -1091,5 +1091,41 @@
     "credit": "Авторская схема различения финансового, институционального и переговорного механизмов.",
     "url": "https://warwick.ac.uk/fac/soc/economics/staff/mharrison/papers/command.pdf#page=1",
     "license": "Как у главы."
+  },
+  "H-37.svg": {
+    "kind": "data-figure",
+    "credit": "Авторский график. Андрес Солимано, таблица 9, историческая версия оценок.",
+    "url": "https://documents1.worldbank.org/curated/en/558311468766241711/pdf/multi0page.pdf#page=44",
+    "license": "Как у главы."
+  },
+  "H-37-fig2-rollout.svg": {
+    "kind": "data-figure",
+    "credit": "Авторский график по доле производственных бригад из таблицы 3 Джастина Ифу Линя.",
+    "url": "https://file.lianxh.cn/Refs/TE/Gong/Lin-1992-AER.pdf#page=7",
+    "license": "Как у главы."
+  },
+  "H-37-fig3-crops.svg": {
+    "kind": "data-figure",
+    "credit": "Авторский график трёх индексов из таблицы 4 Джастина Ифу Линя.",
+    "url": "https://file.lianxh.cn/Refs/TE/Gong/Lin-1992-AER.pdf#page=9",
+    "license": "Как у главы."
+  },
+  "H-37-mmd1.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема трёх разных предметов реформ.",
+    "url": "https://blogs.worldbank.org/en/eastasiapacific/reflections-on-forty-years-of-china-reforms",
+    "license": "Как у главы."
+  },
+  "H-37-mmd2.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема чтения исторического ряда ВВП.",
+    "url": "https://documents1.worldbank.org/curated/en/558311468766241711/pdf/multi0page.pdf#page=44",
+    "license": "Как у главы."
+  },
+  "H-37-mmd3.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема проверки трёх уровней хозяйственных изменений.",
+    "url": "https://documents.worldbank.org/curated/en/310891468018256346/pdf/WPS5583.pdf#page=11",
+    "license": "Как у главы."
   }
 }
