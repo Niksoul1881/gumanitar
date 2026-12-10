@@ -1746,5 +1746,35 @@
     "credit": "Авторская схема пяти вопросов о действии и отдельной проверки полномочия.",
     "url": "https://plato.stanford.edu/entries/authority/",
     "license": "Как у главы."
+  },
+  "S-01.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема перехода от объяснения к наблюдению.",
+    "url": "https://openstax.org/books/introduction-sociology-3e/pages/1-1-what-is-sociology",
+    "license": "Как у главы."
+  },
+  "S-01-mmd1.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема трёх уровней объяснения.",
+    "url": "https://openstax.org/books/introduction-sociology-3e/pages/1-1-what-is-sociology",
+    "license": "Как у главы."
+  },
+  "S-01-mmd2.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема проверки сравнения групп.",
+    "url": "https://openstax.org/books/introduction-sociology-3e/pages/2-2-research-methods",
+    "license": "Как у главы."
+  },
+  "S-01-mmd3.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема разведения конкурирующих объяснений.",
+    "url": "https://openstax.org/books/introduction-sociology-3e/pages/2-2-research-methods",
+    "license": "Как у главы."
+  },
+  "S-01-fig7-scheduling.svg": {
+    "kind": "data-figure",
+    "credit": "Авторский график оценки эффекта по Kesavan et al., 2022.",
+    "url": "https://doi.org/10.1287/mnsc.2021.4291",
+    "license": "Как у главы."
   }
 }

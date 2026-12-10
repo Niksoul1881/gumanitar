@@ -605,10 +605,11 @@ R-14.svg,R-14,needs-review,,,
 R-18.svg,R-18,needs-review,,,
 R-19.svg,R-19,needs-review,,,
 R-20.svg,R-20,needs-review,,,
-S-01-mmd1.svg,S-01,mermaid,,,
-S-01-mmd2.svg,S-01,mermaid,,,
-S-01-mmd3.svg,S-01,mermaid,,,
-S-01.svg,S-01,needs-review,,,
+S-01-fig7-scheduling.svg,S-01,data-figure,"Авторский график оценки эффекта по Kesavan et al., 2022.",https://doi.org/10.1287/mnsc.2021.4291,Как у главы.
+S-01-mmd1.svg,S-01,scheme,Авторская схема трёх уровней объяснения.,https://openstax.org/books/introduction-sociology-3e/pages/1-1-what-is-sociology,Как у главы.
+S-01-mmd2.svg,S-01,scheme,Авторская схема проверки сравнения групп.,https://openstax.org/books/introduction-sociology-3e/pages/2-2-research-methods,Как у главы.
+S-01-mmd3.svg,S-01,scheme,Авторская схема разведения конкурирующих объяснений.,https://openstax.org/books/introduction-sociology-3e/pages/2-2-research-methods,Как у главы.
+S-01.svg,S-01,scheme,Авторская схема перехода от объяснения к наблюдению.,https://openstax.org/books/introduction-sociology-3e/pages/1-1-what-is-sociology,Как у главы.
 S-02-mmd1.svg,S-02,mermaid,,,
 S-02-mmd2.svg,S-02,mermaid,,,
 S-02-mmd3.svg,S-02,mermaid,,,

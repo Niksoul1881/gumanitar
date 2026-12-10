@@ -17035,5 +17035,32 @@
     "coverage": {
       "S-21": "GAO, пояснение к графику"
     }
+  },
+  {
+    "id": "S01-REV-02",
+    "title": "Миллс, «The Promise», фрагмент The Sociological Imagination",
+    "url": "https://uk.sagepub.com/sites/default/files/upm-assets/114644_book_item_114644.pdf#page=1",
+    "kind": "источник главы S-01",
+    "coverage": {
+      "S-01": "Миллс, «The Promise», фрагмент The Sociological Imagination"
+    }
+  },
+  {
+    "id": "S01-REV-04",
+    "title": "Center for WorkLife Law, описание эксперимента",
+    "url": "https://worklifelaw.org/projects/stable-scheduling-study/report/",
+    "kind": "источник главы S-01",
+    "coverage": {
+      "S-01": "Center for WorkLife Law, описание эксперимента"
+    }
+  },
+  {
+    "id": "S01-REV-05",
+    "title": "Kesavan et al., Management Science",
+    "url": "https://doi.org/10.1287/mnsc.2021.4291",
+    "kind": "источник главы S-01",
+    "coverage": {
+      "S-01": "Kesavan et al., Management Science"
+    }
   }
 ]
