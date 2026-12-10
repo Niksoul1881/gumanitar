@@ -1736,7 +1736,7 @@
     "url": "https://www.cambridge.org/core/journals/international-organization/article/abs/anarchy-is-what-states-make-of-it-the-social-construction-of-power-politics/B03BC7C9AAC5211B6DC319C077C1A854",
     "kind": "исследование",
     "coverage": {
-      "G-18": "Взаимодействие, идентичности и формирование интересов при анархии.",
+      "G-18": "Статья 1992 года, анархия, самопомощь и воспроизводство отношений.",
       "G-20": "Конструктивистская версия об изменении ожиданий и роли партнёра."
     }
   },
@@ -1746,7 +1746,7 @@
     "url": "https://www.cambridge.org/core/journals/international-organization/article/abs/div-classtitleinternational-norm-dynamics-and-political-changediv/0A55ECBCC9E87EA49586E776EED8DB57",
     "kind": "исследование",
     "coverage": {
-      "G-18": "Появление, распространение и интернализация норм."
+      "G-18": "Статья 1998 года, возникновение, каскад и интернализация норм."
     }
   },
   {
@@ -21121,6 +21121,69 @@
     "url": "https://www.fda.gov/international-programs/international-arrangements/european-union-eu-mutual-recognition-agreement",
     "coverage": {
       "G-17": "Сфера соглашения и разночтение с исторической датой признания Эстонии."
+    }
+  },
+  {
+    "id": "G18-REV-REF-02",
+    "title": "Александр Вендт, Three Cultures of Anarchy",
+    "kind": "первоисточник",
+    "url": "https://www.cambridge.org/core/books/abs/social-theory-of-international-politics/three-cultures-of-anarchy/B1108AA3E93BD01A10A5212EBF778ECB",
+    "coverage": {
+      "G-18": "Глава 6 книги 1999 года, роли врага, соперника и друга, основания соблюдения."
+    }
+  },
+  {
+    "id": "G18-REV-REF-04",
+    "title": "South African History Online, South Africa and the Olympic Games",
+    "kind": "исследовательский и архивный обзор",
+    "url": "https://sahistory.org.za/article/south-africa-and-olympic-games",
+    "coverage": {
+      "G-18": "Южноафриканские организации, обращения Денниса Брутуса, роль расового разделения."
+    }
+  },
+  {
+    "id": "G18-REV-REF-05",
+    "title": "Olympedia, историческая справка о ЮАР",
+    "kind": "источниковая справка",
+    "url": "https://www.olympedia.org/countries/RSA",
+    "coverage": {
+      "G-18": "Неучастие в Токио и изменения статуса олимпийского комитета."
+    }
+  },
+  {
+    "id": "G18-REV-REF-06",
+    "title": "Олимпийский исследовательский центр, архив Игр в Барселоне",
+    "kind": "первоисточник",
+    "url": "https://library.olympics.com/default/basicfilesdownload.ashx?itemGuid=305A8223-3923-4927-892B-63BE9C4B18AB#page=4",
+    "coverage": {
+      "G-18": "Отзыв признания в 1970 году, решения МОК в 1991 году, участие в Барселоне."
+    }
+  },
+  {
+    "id": "G18-REV-REF-07",
+    "title": "Содружество, Глениглсское соглашение 1977 года",
+    "kind": "первоисточник",
+    "url": "https://comsec-web-static.s3.eu-west-1.amazonaws.com/s3fs-public/inline/GleneaglesAgreement.pdf#page=1",
+    "coverage": {
+      "G-18": "Заявление о спортивных контактах, его обоснование и пределы единообразия мер."
+    }
+  },
+  {
+    "id": "G18-REV-REF-08",
+    "title": "ООН, статус конвенции против апартеида в спорте",
+    "kind": "источниковая справка",
+    "url": "https://treaties-prod.un.org/Pages/ViewDetails.aspx?chapter=4&clang=_en&mtdsg_no=IV-10&src=TREATY",
+    "coverage": {
+      "G-18": "Принятие 10 декабря 1985 года и вступление в силу 3 апреля 1988 года."
+    }
+  },
+  {
+    "id": "G18-REV-REF-09",
+    "title": "ООН, текст конвенции против апартеида в спорте",
+    "kind": "первоисточник",
+    "url": "https://treaties.un.org/doc/Publication/UNTS/Volume%201500/v1500.pdf#page=187",
+    "coverage": {
+      "G-18": "Преамбула и содержание международных обязательств, отличных от решений МОК."
     }
   }
 ]
