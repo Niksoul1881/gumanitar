@@ -911,5 +911,41 @@
     "credit": "Авторская схема трёх объяснений углубления спада.",
     "url": "https://www.federalreservehistory.org/essays/great-depression/",
     "license": "Как у главы."
+  },
+  "H-32.svg": {
+    "kind": "scheme",
+    "credit": "Авторская картосхема городов, без исторических границ.",
+    "url": "https://encyclopedia.ushmm.org/content/en/article/world-war-ii-key-dates",
+    "license": "Как у главы."
+  },
+  "H-32-enabling.png": {
+    "kind": "illustrative",
+    "credit": "Erzer / Wikimedia Commons. Публикация Reichsgesetzblatt I № 25, с. 141.",
+    "url": "https://commons.wikimedia.org/wiki/File:Gesetz_zur_Behebung_der_Not_von_Volk_und_Staat_1933.jpg",
+    "license": "Общественное достояние. Официальный текст 1933 года."
+  },
+  "H-32-reims.png": {
+    "kind": "illustrative",
+    "credit": "Национальный архив США. Record Group 218, NAID 1747981. Факсимиле первого листа.",
+    "url": "https://artsandculture.google.com/asset/act-of-military-surrender-signed-at-reims/jgHMZRCtSBMgsw",
+    "license": "Общественное достояние, по отметке цифровой экспозиции NARA."
+  },
+  "H-32-mmd1.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема трёх раздельных исторических линий.",
+    "url": "https://encyclopedia.ushmm.org/content/en/article/introduction-to-the-holocaust",
+    "license": "Как у главы."
+  },
+  "H-32-mmd2.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема военных и институциональных рубежей 1945 года.",
+    "url": "https://www.un.org/en/about-us/un-charter/",
+    "license": "Как у главы."
+  },
+  "H-32-mmd3.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема разных вопросов о приходе нацистов к власти.",
+    "url": "https://encyclopedia.ushmm.org/content/en/article/the-enabling-act",
+    "license": "Как у главы."
   }
 }

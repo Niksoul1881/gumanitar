@@ -4634,9 +4634,7 @@
     "title": "USHMM. Holocaust Timeline of Events",
     "kind": "первичный, библиотечный или исследовательский источник",
     "url": "https://encyclopedia.ushmm.org/content/en/timeline/holocaust",
-    "coverage": {
-      "H-32": "Приход нацистов к власти, преследование и геноцид европейских евреев."
-    }
+    "coverage": {}
   },
   {
     "id": "UN-CHARTER-1945",
@@ -6765,9 +6763,7 @@
     "title": "USHMM — Связь региональных конфликтов и вступление США",
     "kind": "музейный и исследовательский источник",
     "url": "https://encyclopedia.ushmm.org/content/en/article/world-war-ii-in-depth?series=7",
-    "coverage": {
-      "H-32": "Связь региональных конфликтов и вступление США."
-    }
+    "coverage": {}
   },
   {
     "id": "H32-SRC-11",
@@ -14536,6 +14532,276 @@
     "url": "https://www.journals.uchicago.edu/doi/pdf/10.1086/260407",
     "coverage": {
       "H-31": "Ссылка в H-31: Майкл Дарби, статья о реконструкции занятости"
+    }
+  },
+  {
+    "id": "H32-REV-03",
+    "title": "USHMM, приход Гитлера к власти",
+    "kind": "источник главы H-32",
+    "url": "https://encyclopedia.ushmm.org/content/en/article/hitler-comes-to-power",
+    "coverage": {
+      "H-32": "Ссылка в H-32: USHMM, приход Гитлера к власти"
+    }
+  },
+  {
+    "id": "H32-REV-04",
+    "title": "USHMM, назначение 30 января",
+    "kind": "источник главы H-32",
+    "url": "https://encyclopedia.ushmm.org/content/en/timeline-event/holocaust/1933-1938/hitler-appointed-chancellor",
+    "coverage": {
+      "H-32": "Ссылка в H-32: USHMM, назначение 30 января"
+    }
+  },
+  {
+    "id": "H32-REV-06",
+    "title": "GHDI, декрет 28 февраля",
+    "kind": "источник главы H-32",
+    "url": "https://germanhistorydocs.org/en/nazi-germany-1933-1945/ghdi%3Adocument-2325",
+    "coverage": {
+      "H-32": "Ссылка в H-32: GHDI, декрет 28 февраля"
+    }
+  },
+  {
+    "id": "H32-REV-07",
+    "title": "GHDI, статьи 1–5 и обстоятельства голосования",
+    "kind": "источник главы H-32",
+    "url": "https://germanhistorydocs.org/en/nazi-germany-1933-1945/the-enabling-act-march-24-1933.pdf#page=1",
+    "coverage": {
+      "H-32": "Ссылка в H-32: GHDI, статьи 1–5 и обстоятельства голосования"
+    }
+  },
+  {
+    "id": "H32-REV-08",
+    "title": "Факсимиле Erzer / Wikimedia Commons",
+    "kind": "источник главы H-32",
+    "url": "https://commons.wikimedia.org/wiki/File:Gesetz_zur_Behebung_der_Not_von_Volk_und_Staat_1933.jpg",
+    "coverage": {
+      "H-32": "Ссылка в H-32: Факсимиле Erzer / Wikimedia Commons"
+    }
+  },
+  {
+    "id": "H32-REV-10",
+    "title": "USHMM, закон о главе государства",
+    "kind": "источник главы H-32",
+    "url": "https://encyclopedia.ushmm.org/content/en/article/law-on-the-head-of-state-of-the-german-reich-1",
+    "coverage": {
+      "H-32": "Ссылка в H-32: USHMM, закон о главе государства"
+    }
+  },
+  {
+    "id": "H32-REV-11",
+    "title": "Библиотека Конгресса, война 1937–1945",
+    "kind": "источник главы H-32",
+    "url": "https://guides.loc.gov/sino-japanese-war-1937-1945",
+    "coverage": {
+      "H-32": "Ссылка в H-32: Библиотека Конгресса, война 1937–1945"
+    }
+  },
+  {
+    "id": "H32-REV-12",
+    "title": "Японский центр азиатских исторических записей, 7 июля",
+    "kind": "источник главы H-32",
+    "url": "https://www.jacar.go.jp/english/exhibition/shuhou-english/timeline/nenpyo19370707.html",
+    "coverage": {
+      "H-32": "Ссылка в H-32: Японский центр азиатских исторических записей, 7 июля"
+    }
+  },
+  {
+    "id": "H32-REV-15",
+    "title": "Office of the Historian, ленд-лиз",
+    "kind": "источник главы H-32",
+    "url": "https://history.state.gov/milestones/1937-1945/lend-lease",
+    "coverage": {
+      "H-32": "Ссылка в H-32: Office of the Historian, ленд-лиз"
+    }
+  },
+  {
+    "id": "H32-REV-16",
+    "title": "Office of the Historian, союз США и СССР",
+    "kind": "источник главы H-32",
+    "url": "https://history.state.gov/milestones/1937-1945/us-soviet",
+    "coverage": {
+      "H-32": "Ссылка в H-32: Office of the Historian, союз США и СССР"
+    }
+  },
+  {
+    "id": "H32-REV-18",
+    "title": "USHMM, Нюрнбергские расовые законы",
+    "kind": "источник главы H-32",
+    "url": "https://encyclopedia.ushmm.org/content/en/article/nuremberg-laws",
+    "coverage": {
+      "H-32": "Ссылка в H-32: USHMM, Нюрнбергские расовые законы"
+    }
+  },
+  {
+    "id": "H32-REV-20",
+    "title": "USHMM, протокол",
+    "kind": "источник главы H-32",
+    "url": "https://encyclopedia.ushmm.org/content/en/article/wannsee-protocol",
+    "coverage": {
+      "H-32": "Ссылка в H-32: USHMM, протокол"
+    }
+  },
+  {
+    "id": "H32-REV-21",
+    "title": "Мемориал Ванзейской конференции, документы",
+    "kind": "источник главы H-32",
+    "url": "https://www.ghwk.de/eng/konferenz/protokoll-und-dokumente",
+    "coverage": {
+      "H-32": "Ссылка в H-32: Мемориал Ванзейской конференции, документы"
+    }
+  },
+  {
+    "id": "H32-REV-22",
+    "title": "USHMM, конференция и «окончательное решение»",
+    "kind": "источник главы H-32",
+    "url": "https://encyclopedia.ushmm.org/content/en/article/the-wannsee-conference-and-the-final-solution",
+    "coverage": {
+      "H-32": "Ссылка в H-32: USHMM, конференция и «окончательное решение»"
+    }
+  },
+  {
+    "id": "H32-REV-23",
+    "title": "Яд Вашем, база имён",
+    "kind": "источник главы H-32",
+    "url": "https://collections.yadvashem.org/en/names/",
+    "coverage": {
+      "H-32": "Ссылка в H-32: Яд Вашем, база имён"
+    }
+  },
+  {
+    "id": "H32-REV-25",
+    "title": "Национальный архив США, акт и транскрипция",
+    "kind": "источник главы H-32",
+    "url": "https://www.archives.gov/milestone-documents/surrender-of-germany",
+    "coverage": {
+      "H-32": "Ссылка в H-32: Национальный архив США, акт и транскрипция"
+    }
+  },
+  {
+    "id": "H32-REV-26",
+    "title": "каталог 1747981",
+    "kind": "источник главы H-32",
+    "url": "https://catalog.archives.gov/id/1747981",
+    "coverage": {
+      "H-32": "Ссылка в H-32: каталог 1747981"
+    }
+  },
+  {
+    "id": "H32-REV-27",
+    "title": "Отметка об общественном достоянии, цифровая экспозиция NARA",
+    "kind": "источник главы H-32",
+    "url": "https://artsandculture.google.com/asset/act-of-military-surrender-signed-at-reims/jgHMZRCtSBMgsw",
+    "coverage": {
+      "H-32": "Ссылка в H-32: Отметка об общественном достоянии, цифровая экспозиция NARA"
+    }
+  },
+  {
+    "id": "H32-REV-28",
+    "title": "Музей Берлин-Карлсхорст, документы капитуляции",
+    "kind": "источник главы H-32",
+    "url": "https://www.museum-karlshorst.de/english-the-german-surrender-in-may-1945/",
+    "coverage": {
+      "H-32": "Ссылка в H-32: Музей Берлин-Карлсхорст, документы капитуляции"
+    }
+  },
+  {
+    "id": "H32-REV-30",
+    "title": "Парламентская библиотека Японии, рескрипт",
+    "kind": "источник главы H-32",
+    "url": "https://www.ndl.go.jp/constitution/e/shiryo/01/017shoshi.html",
+    "coverage": {
+      "H-32": "Ссылка в H-32: Парламентская библиотека Японии, рескрипт"
+    }
+  },
+  {
+    "id": "H32-REV-31",
+    "title": "Национальный музей Второй мировой, памятные даты",
+    "kind": "источник главы H-32",
+    "url": "https://www.nationalww2museum.org/war/articles/what-and-when-v-j-day",
+    "coverage": {
+      "H-32": "Ссылка в H-32: Национальный музей Второй мировой, памятные даты"
+    }
+  },
+  {
+    "id": "H32-REV-32",
+    "title": "Национальный архив США, акт капитуляции Японии",
+    "kind": "источник главы H-32",
+    "url": "https://www.archives.gov/milestone-documents/surrender-of-japan",
+    "coverage": {
+      "H-32": "Ссылка в H-32: Национальный архив США, акт капитуляции Японии"
+    }
+  },
+  {
+    "id": "H32-REV-33",
+    "title": "ООН, происхождение термина",
+    "kind": "источник главы H-32",
+    "url": "https://www.un.org/en/yearbook/article/when-was-term-united-nations-first-used",
+    "coverage": {
+      "H-32": "Ссылка в H-32: ООН, происхождение термина"
+    }
+  },
+  {
+    "id": "H32-REV-34",
+    "title": "ООН, ст. 110",
+    "kind": "источник главы H-32",
+    "url": "https://www.un.org/en/about-us/un-charter/chapter-19",
+    "coverage": {
+      "H-32": "Ссылка в H-32: ООН, ст. 110"
+    }
+  },
+  {
+    "id": "H32-REV-35",
+    "title": "Договорная коллекция ООН",
+    "kind": "источник главы H-32",
+    "url": "https://treaties.un.org/Pages/ViewDetails.aspx?chapter=1&mtdsg_no=I-1&src=IND",
+    "coverage": {
+      "H-32": "Ссылка в H-32: Договорная коллекция ООН"
+    }
+  },
+  {
+    "id": "H32-REV-39",
+    "title": "Галофре-Вила и соавторы, опубликованная работа",
+    "kind": "источник главы H-32",
+    "url": "https://escholarship.org/uc/item/7mf9s4nq",
+    "coverage": {
+      "H-32": "Ссылка в H-32: Галофре-Вила и соавторы, опубликованная работа"
+    }
+  },
+  {
+    "id": "H32-REV-40",
+    "title": "Адена и соавторы, The Quarterly Journal of Economics",
+    "kind": "источник главы H-32",
+    "url": "https://doi.org/10.1093/qje/qjv030",
+    "coverage": {
+      "H-32": "Ссылка в H-32: Адена и соавторы, The Quarterly Journal of Economics"
+    }
+  },
+  {
+    "id": "H32-DEN-25",
+    "title": "USHMM, Дания",
+    "kind": "source archive",
+    "url": "https://encyclopedia.ushmm.org/content/en/article/denmark",
+    "coverage": {
+      "H-32": "USHMM, Дания"
+    }
+  },
+  {
+    "id": "H32-DEN-26",
+    "title": "USHMM, спасение в Дании",
+    "kind": "source archive",
+    "url": "https://encyclopedia.ushmm.org/content/en/article/rescue-in-denmark",
+    "coverage": {
+      "H-32": "USHMM, спасение в Дании"
+    }
+  },
+  {
+    "id": "H32-DEN-27",
+    "title": "USHMM, обзор спасения",
+    "kind": "source archive",
+    "url": "https://encyclopedia.ushmm.org/content/en/article/rescue?parent=en%2F11778",
+    "coverage": {
+      "H-32": "USHMM, обзор спасения"
     }
   }
 ]
