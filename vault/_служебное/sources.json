@@ -16868,5 +16868,68 @@
     "coverage": {
       "S-16": "Янссен и соавторы, статья и таблица 1"
     }
+  },
+  {
+    "id": "S17-REV-05",
+    "title": "Межпарламентский союз, отчёт о польских выборах 1989 года",
+    "url": "https://data.ipu.org/election-summary/HTML/2255_89.htm",
+    "kind": "источник главы S-17",
+    "coverage": {
+      "S-17": "Межпарламентский союз, отчёт о польских выборах 1989 года"
+    }
+  },
+  {
+    "id": "S17-REV-06",
+    "title": "Сенат Польши, «Архивы перелома 1989–1991»",
+    "url": "https://www.senat.gov.pl/en/archives-of-the-breakthrough-1989---1991/",
+    "kind": "источник главы S-17",
+    "coverage": {
+      "S-17": "Сенат Польши, «Архивы перелома 1989–1991»"
+    }
+  },
+  {
+    "id": "S17-REV-07",
+    "title": "Календарь Института национальной памяти Польши",
+    "url": "https://polskiemiesiace.ipn.gov.pl/mie/wszystkie-wydarzenia/czerwiec-1989/polska/kalendarium",
+    "kind": "источник главы S-17",
+    "coverage": {
+      "S-17": "Календарь Института национальной памяти Польши"
+    }
+  },
+  {
+    "id": "S17-REV-08",
+    "title": "Межпарламентский союз, выборы 1991 года",
+    "url": "https://data.ipu.org/election-summary/PDF/POLAND_1991_E.PDF#page=1",
+    "kind": "источник главы S-17",
+    "coverage": {
+      "S-17": "Межпарламентский союз, выборы 1991 года"
+    }
+  },
+  {
+    "id": "S17-REV-10",
+    "title": "Бундестаг, историческая выставка о мирной революции 1989–1990 годов",
+    "url": "https://www.bundestag.de/besuche/ausstellungen/verfassung/tafel34",
+    "kind": "источник главы S-17",
+    "coverage": {
+      "S-17": "Бундестаг, историческая выставка о мирной революции 1989–1990 годов"
+    }
+  },
+  {
+    "id": "S17-REV-11",
+    "title": "Межпарламентский союз, выборы Народной палаты",
+    "url": "https://data.ipu.org/election-summary/HTML/2121bis_90.htm",
+    "kind": "источник главы S-17",
+    "coverage": {
+      "S-17": "Межпарламентский союз, выборы Народной палаты"
+    }
+  },
+  {
+    "id": "S17-REV-12",
+    "title": "Скочпол, вводный раздел States and Social Revolutions",
+    "url": "https://assets.cambridge.org/97811075/69843/excerpt/9781107569843_excerpt.pdf#page=3",
+    "kind": "источник главы S-17",
+    "coverage": {
+      "S-17": "Скочпол, вводный раздел States and Social Revolutions"
+    }
   }
 ]

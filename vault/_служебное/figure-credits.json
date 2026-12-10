@@ -1685,5 +1685,17 @@
     "credit": "Авторский график по Янссену и соавторам, таблица 1.",
     "url": "https://www.cognitionandculture.net/wp-content/uploads/Lab_experiments_for_the_study_of_social.pdf#page=5",
     "license": "Как у главы."
+  },
+  "S-17.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема этапов польского движения и перехода.",
+    "url": "https://history.state.gov/milestones/1989-1992/fall-of-communism",
+    "license": "Как у главы."
+  },
+  "S-17-fig2-seats.svg": {
+    "kind": "data-figure",
+    "credit": "Авторский график состава двух палат по отчёту Сената Польши.",
+    "url": "https://www.senat.gov.pl/en/archives-of-the-breakthrough-1989---1991/",
+    "license": "Как у главы."
   }
 }
