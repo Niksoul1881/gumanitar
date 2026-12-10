@@ -1270,7 +1270,7 @@
     "url": "https://www.gov.uk/government/publications/the-green-book--2/the-green-book-2026",
     "kind": "методическое руководство",
     "coverage": {
-      "P-18": "Сравнение вариантов по выгодам, затратам и рискам."
+      "P-18": "Определение целей, сравнение вариантов, базовый сценарий, затраты и выгоды."
     }
   },
   {
@@ -1279,7 +1279,7 @@
     "url": "https://www.gov.uk/government/publications/the-magenta-book/magenta-book-central-government-guidance-on-evaluation-html",
     "kind": "методическое руководство",
     "coverage": {
-      "P-18": "Оценка процесса и воздействия, планирование проверки до запуска."
+      "P-18": "Оценка процесса, воздействия и соотношения результатов с ресурсами."
     }
   },
   {
@@ -19832,6 +19832,42 @@
     "url": "https://assets.publishing.service.gov.uk/media/5e7dd650e90e0706f7d69cc1/6.5577_HO_Windrush_Lessons_Learned_Review_LoResFinal.pdf",
     "coverage": {
       "P-17": "Охват 164 исторических дел, полный доступ к бумажным материалам в 102 случаях и описанные барьеры."
+    }
+  },
+  {
+    "id": "P18-REV-REF-03",
+    "title": "Город Бостон. Route 28 Fare-Free Pilot Evaluation",
+    "kind": "Первичный источник",
+    "url": "https://content.boston.gov/sites/default/files/file/2022/03/Route28_Report_FINAL_0.pdf",
+    "coverage": {
+      "P-18": "Условия, даты пилота и соглашение города и оператора."
+    }
+  },
+  {
+    "id": "P18-REV-REF-04",
+    "title": "Город Бостон. Route 28, посадки до и во время пилота",
+    "kind": "Набор данных",
+    "url": "https://content.boston.gov/sites/default/files/file/2022/03/Route28_Report_FINAL_0.pdf#page=11",
+    "coverage": {
+      "P-18": "Данные MBTA, конкретные окна подсчёта, 38 % для маршрута и 15 % для системы."
+    }
+  },
+  {
+    "id": "P18-REV-REF-05",
+    "title": "Город Бостон. Route 28, стоянка на остановках",
+    "kind": "Набор данных",
+    "url": "https://content.boston.gov/sites/default/files/file/2022/03/Route28_Report_FINAL_0.pdf#page=16",
+    "coverage": {
+      "P-18": "Стоянка в расчёте на посадку и отдельные измерительные окна."
+    }
+  },
+  {
+    "id": "P18-REV-REF-06",
+    "title": "Город Бостон. Free Route 23, 28, and 29 Bus Program",
+    "kind": "Первичный источник",
+    "url": "https://content.boston.gov/departments/transportation/free-route-23-28-and-29-bus-program",
+    "coverage": {
+      "P-18": "История программы и ссылка на оценку исходного маршрута."
     }
   }
 ]

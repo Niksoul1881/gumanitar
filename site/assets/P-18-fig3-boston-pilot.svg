@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="650" height="454" viewBox="0 0 650 454" role="img" aria-labelledby="tit desc">
+<title id="tit">Наблюдаемый рост автобусных поездок в Бостоне</title>
+<desc id="desc">Во время пилота 2021 года средние будние посадки выросли на 38 процентов на маршруте 28 и на 15 процентов в автобусной системе. Разница не является причинной оценкой.</desc>
+<rect width="650" height="454" rx="20" fill="#faf7ed"/>
+<g font-family="Arial, sans-serif">
+<text x="35" y="46" font-size="29" font-weight="700" fill="#231933">Как изменились будние поездки</text>
+<text x="35" y="80" font-size="20" fill="#4a4155">Бостон · сравнение до и во время пилота, 2021</text>
+<text x="35" y="109" font-size="18" fill="#4a4155">Рост к исходному периоду, проценты</text>
+<text x="35" y="143" font-size="21" font-weight="700" fill="#231933">Маршрут 28</text>
+<rect x="35" y="157" width="500" height="28" rx="5" fill="#e1d9e1"/>
+<rect x="35" y="157" width="475.00" height="28" rx="5" fill="#296c5c"/>
+<text x="519.00" y="179" font-size="20" font-weight="700" fill="#231933">+38 %</text>
+<text x="35" y="235" font-size="21" font-weight="700" fill="#231933">Автобусная система в целом</text>
+<rect x="35" y="249" width="500" height="28" rx="5" fill="#e1d9e1"/>
+<rect x="35" y="249" width="187.50" height="28" rx="5" fill="#705178"/>
+<text x="231.50" y="271" font-size="20" font-weight="700" fill="#231933">+15 %</text>
+<text x="35" y="301" font-size="17" fill="#4a4155">0 %</text><text x="535" y="301" text-anchor="end" font-size="17" fill="#4a4155">40 %</text>
+<line x1="35" x2="614" y1="330" y2="330" stroke="#ad9eac"/>
+<text x="35" y="362" font-size="19" fill="#4a4155">Разница 23 процентных пункта — описание, не эффект.</text>
+<text x="35" y="392" font-size="17" fill="#4a4155">Источник · City of Boston, Route 28 Fare-Free Pilot, с. 11</text>
+</g></svg>

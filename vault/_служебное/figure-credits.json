@@ -2287,5 +2287,17 @@
     "credit": "Отчёт Windrush 2020 года, описание материалов и охвата рассмотренных дел.",
     "url": "https://assets.publishing.service.gov.uk/media/5e7dd650e90e0706f7d69cc1/6.5577_HO_Windrush_Lessons_Learned_Review_LoResFinal.pdf",
     "license": "CC BY 4.0"
+  },
+  "P-18.svg": {
+    "kind": "scheme",
+    "credit": "Авторская карта вопросов от постановки проблемы до оценки.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
+  },
+  "P-18-fig3-boston-pilot.svg": {
+    "kind": "data-figure",
+    "credit": "Оценка пилота Route 28 в Бостоне: наблюдаемые изменения будних посадок.",
+    "url": "https://content.boston.gov/sites/default/files/file/2022/03/Route28_Report_FINAL_0.pdf#page=11",
+    "license": "CC BY 4.0"
   }
 }
