@@ -1699,7 +1699,8 @@
     "url": "https://www.eia.gov/energyexplained/natural-gas/liquefied-natural-gas.php",
     "kind": "официальный источник",
     "coverage": {
-      "G-14": "Физические звенья поставки СПГ и регазификация."
+      "G-14": "Физические звенья поставки СПГ и регазификация.",
+      "E-30": "Ссылка в E-30: EIA, сжиженный газ"
     }
   },
   {
@@ -15459,7 +15460,8 @@
     "kind": "источник главы H-36",
     "url": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/world-bank-commodities-price-data-the-pink-sheet",
     "coverage": {
-      "H-36": "Ссылка в H-36: Всемирный банк, годовой ряд"
+      "H-36": "Ссылка в H-36: Всемирный банк, годовой ряд",
+      "E-30": "Ссылка в E-30: Всемирный банк, региональные газовые ряды"
     }
   },
   {
@@ -16167,6 +16169,123 @@
     "url": "https://www.elibrary.imf.org/view/journals/002/2011/295/article-A004-en.xml",
     "coverage": {
       "E-29": "Ссылка в E-29: МВФ, нефтяные фонды и бюджетный механизм"
+    }
+  },
+  {
+    "id": "E30-REV-01",
+    "title": "EIA, ежедневный WTI",
+    "kind": "источник главы E-30",
+    "url": "https://www.eia.gov/dnav/pet/hist/rclc1D.htm",
+    "coverage": {
+      "E-30": "Ссылка в E-30: EIA, ежедневный WTI"
+    }
+  },
+  {
+    "id": "E30-REV-04",
+    "title": "EIA, Europe Brent Spot Price FOB",
+    "kind": "источник главы E-30",
+    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?f=a&n=pet&s=rbrte",
+    "coverage": {
+      "E-30": "Ссылка в E-30: EIA, Europe Brent Spot Price FOB"
+    }
+  },
+  {
+    "id": "E30-REV-05",
+    "title": "EIA, назначение нефтяных ориентиров",
+    "kind": "источник главы E-30",
+    "url": "https://www.eia.gov/todayinenergy/detail.php?id=18571",
+    "coverage": {
+      "E-30": "Ссылка в E-30: EIA, назначение нефтяных ориентиров"
+    }
+  },
+  {
+    "id": "E30-REV-06",
+    "title": "EIA, условия ближайшего WTI",
+    "kind": "источник главы E-30",
+    "url": "https://www.eia.gov/todayinenergy/detail.php?id=43495&mod=article_inline",
+    "coverage": {
+      "E-30": "Ссылка в E-30: EIA, условия ближайшего WTI"
+    }
+  },
+  {
+    "id": "E30-REV-08",
+    "title": "EIA, причины краткосрочных изменений цен",
+    "kind": "источник главы E-30",
+    "url": "https://www.eia.gov/energyexplained/natural-gas/factors-affecting-natural-gas-prices.php",
+    "coverage": {
+      "E-30": "Ссылка в E-30: EIA, причины краткосрочных изменений цен"
+    }
+  },
+  {
+    "id": "E30-REV-09",
+    "title": "IEA, историческое сравнение потоков и спроса",
+    "kind": "источник главы E-30",
+    "url": "https://www.iea.org/reports/gas-market-lessons-from-the-2022-2023-energy-crisis/anatomy-of-a-natural-gas-crisis",
+    "coverage": {
+      "E-30": "Ссылка в E-30: IEA, историческое сравнение потоков и спроса"
+    }
+  },
+  {
+    "id": "E30-REV-10",
+    "title": "EIA, итог дня и роль хранения",
+    "kind": "источник главы E-30",
+    "url": "https://www.eia.gov/Todayinenergy/detail.php?id=43875",
+    "coverage": {
+      "E-30": "Ссылка в E-30: EIA, итог дня и роль хранения"
+    }
+  },
+  {
+    "id": "E30-REV-11",
+    "title": "Всемирный банк, описание серий",
+    "kind": "источник главы E-30",
+    "url": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-December-2026.pdf#page=3",
+    "coverage": {
+      "E-30": "Ссылка в E-30: Всемирный банк, описание серий"
+    }
+  },
+  {
+    "id": "E30-REV-13",
+    "title": "EIA, основные понятия хранения газа",
+    "kind": "источник главы E-30",
+    "url": "https://www.eia.gov/naturalgas/storage/basics/",
+    "coverage": {
+      "E-30": "Ссылка в E-30: EIA, основные понятия хранения газа"
+    }
+  },
+  {
+    "id": "E30-REV-14",
+    "title": "IEA, обзор газового рынка за 2022 год",
+    "kind": "источник главы E-30",
+    "url": "https://www.iea.org/reports/gas-market-report-q1-2023",
+    "coverage": {
+      "E-30": "Ссылка в E-30: IEA, обзор газового рынка за 2022 год"
+    }
+  },
+  {
+    "id": "E30-REV-15",
+    "title": "EIA, термины для нефти",
+    "kind": "источник главы E-30",
+    "url": "https://www.eia.gov/dnav/pet/tbldefs/pet_crd_crpdn_tbldef2.asp",
+    "coverage": {
+      "E-30": "Ссылка в E-30: EIA, термины для нефти"
+    }
+  },
+  {
+    "id": "E30-REV-16",
+    "title": "EIA, единицы измерения газа",
+    "kind": "источник главы E-30",
+    "url": "https://www.eia.gov/tools/FAQs/faq.php?id=1417&t=5",
+    "coverage": {
+      "E-30": "Ссылка в E-30: EIA, единицы измерения газа"
+    }
+  },
+  {
+    "id": "E30-REV-17",
+    "title": "ОПЕК, решение от 12 апреля 2020 года",
+    "kind": "источник главы E-30",
+    "url": "https://opec.org/pr-detail/310-12-apr-2020.html",
+    "coverage": {
+      "E-30": "Ссылка в E-30: ОПЕК, решение от 12 апреля 2020 года"
     }
   }
 ]

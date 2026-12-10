@@ -58,7 +58,12 @@ E-29-mmd1.svg,E-29,scheme,Авторская схема предметов из�
 E-29-mmd2.svg,E-29,scheme,Авторская схема трёх мер августа 1998 года.,https://www.consultant.ru/document/cons_doc_LAW_19840/,Как у главы.
 E-29-voucher.png,E-29,capture,"Официальный указ № 914, фрагмент страницы 1, скан архива Президентского центра Б. Н. Ельцина.",https://yeltsin.ru/uploads/upload/2015/06/12/up-1992_0914.pdf#page=1,"Официальный документ, не объект авторских прав по ст. 1259(6) ГК РФ."
 E-29.svg,E-29,data-figure,Авторский график годового темпа реального ВВП по WDI.,https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=RU,Как у главы.
-E-30.svg,E-30,data-chart,,EIA-BRENT-ANNUAL,
+E-30-fig2-oil.svg,E-30,data-figure,Авторский график трёх ориентиров нефти по Pink Sheet.,https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/world-bank-commodities-price-data-the-pink-sheet,Как у главы.
+E-30-fig3-wti.svg,E-30,data-figure,Авторский график закрытия ближайшего фьючерса WTI из ежедневной таблицы EIA.,https://www.eia.gov/dnav/pet/hist/rclc1D.htm,Как у главы.
+E-30-fig4-gas.svg,E-30,data-figure,Авторский график трёх газовых ориентиров по Pink Sheet.,https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/world-bank-commodities-price-data-the-pink-sheet,Как у главы.
+E-30-mmd1.svg,E-30,scheme,Авторская схема последовательности поставки СПГ.,https://www.eia.gov/energyexplained/natural-gas/liquefied-natural-gas.php,Как у главы.
+E-30-mmd2.svg,E-30,scheme,Авторская схема проверки цены и причин её изменения.,https://www.iea.org/reports/gas-market-lessons-from-the-2022-2023-energy-crisis/anatomy-of-a-natural-gas-crisis,Как у главы.
+E-30.svg,E-30,data-figure,Авторский график годового Brent по EIA.,https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?f=a&n=pet&s=rbrte,Как у главы.
 F-01.svg,F-01,needs-review,,,
 F-02.svg,F-02,needs-review,,,
 F-30-mmd1.svg,F-30,mermaid,,,

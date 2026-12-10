@@ -1271,5 +1271,41 @@
     "credit": "Авторская схема трёх мер августа 1998 года.",
     "url": "https://www.consultant.ru/document/cons_doc_LAW_19840/",
     "license": "Как у главы."
+  },
+  "E-30.svg": {
+    "kind": "data-figure",
+    "credit": "Авторский график годового Brent по EIA.",
+    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?f=a&n=pet&s=rbrte",
+    "license": "Как у главы."
+  },
+  "E-30-fig2-oil.svg": {
+    "kind": "data-figure",
+    "credit": "Авторский график трёх ориентиров нефти по Pink Sheet.",
+    "url": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/world-bank-commodities-price-data-the-pink-sheet",
+    "license": "Как у главы."
+  },
+  "E-30-fig3-wti.svg": {
+    "kind": "data-figure",
+    "credit": "Авторский график закрытия ближайшего фьючерса WTI из ежедневной таблицы EIA.",
+    "url": "https://www.eia.gov/dnav/pet/hist/rclc1D.htm",
+    "license": "Как у главы."
+  },
+  "E-30-fig4-gas.svg": {
+    "kind": "data-figure",
+    "credit": "Авторский график трёх газовых ориентиров по Pink Sheet.",
+    "url": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/world-bank-commodities-price-data-the-pink-sheet",
+    "license": "Как у главы."
+  },
+  "E-30-mmd1.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема последовательности поставки СПГ.",
+    "url": "https://www.eia.gov/energyexplained/natural-gas/liquefied-natural-gas.php",
+    "license": "Как у главы."
+  },
+  "E-30-mmd2.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема проверки цены и причин её изменения.",
+    "url": "https://www.iea.org/reports/gas-market-lessons-from-the-2022-2023-energy-crisis/anatomy-of-a-natural-gas-crisis",
+    "license": "Как у главы."
   }
 }
