@@ -2403,5 +2403,11 @@
     "credit": "Natural Earth Land 1:110m, v5.1.2, public domain. Линии и оформление автора проекта.",
     "url": "https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_110m_land.geojson",
     "license": "CC BY 4.0"
+  },
+  "G-05-fig3-japan-age.svg": {
+    "kind": "data-figure",
+    "credit": "Статистическое бюро Японии, оценки на 1 октября 2023 и 2024. Авторское оформление.",
+    "url": "https://www.stat.go.jp/english/data/jinsui/2024np/",
+    "license": "CC BY 4.0"
   }
 }

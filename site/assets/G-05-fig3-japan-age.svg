@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="678" height="492" viewBox="0 0 678 492" role="img" aria-labelledby="g05age g05desc">
+<title id="g05age">Япония: изменение численности с 2023 по 2024 год</title>
+<desc id="g05desc">Численность всех жителей уменьшилась на 550 тысяч, людей до 15 лет на 343 тысячи, людей 15–64 лет на 224 тысячи. Группа 65 лет и старше выросла на 16 тысяч. Доля возрастной группы от 15 до 64 выросла с 59,5 до 59,6 процента.</desc>
+<rect width="678" height="492" rx="17" fill="#fbf8ee"/>
+<g font-family="system-ui, sans-serif">
+<text x="32" y="46" fill="#223630" font-size="26" font-weight="750">Япония: людей меньше, доля выше</text>
+<text x="32" y="79" fill="#374c4b" font-size="16">Оценки на 1 октября 2023 и 2024 года</text>
+<text x="32" y="122" fill="#374c4b" font-size="16">Изменение числа жителей, тыс. человек</text>
+<line x1="554" y1="138" x2="554" y2="383" stroke="#8c9a8f" stroke-width="1.5"/>
+<text x="554" y="400" fill="#47554d" font-size="15" text-anchor="middle">0</text>
+<text x="32" y="176" fill="#24332d" font-size="18">Все жители</text><rect x="268.0" y="160" width="286.0" height="22" rx="3" fill="#2e5869"/><text x="259.0" y="177" text-anchor="end" font-size="17" font-weight="750" fill="#2e5869">−550</text><text x="32" y="238" fill="#24332d" font-size="18">До 15 лет</text><rect x="375.6" y="222" width="178.4" height="22" rx="3" fill="#75634b"/><text x="366.6" y="239" text-anchor="end" font-size="17" font-weight="750" fill="#75634b">−343</text><text x="32" y="300" fill="#24332d" font-size="18">15–64 года</text><rect x="437.5" y="284" width="116.5" height="22" rx="3" fill="#883d49"/><text x="428.5" y="301" text-anchor="end" font-size="17" font-weight="750" fill="#883d49">−224</text><text x="32" y="362" fill="#24332d" font-size="18">65 лет и старше</text><rect x="554.0" y="346" width="8.3" height="22" rx="3" fill="#2e6652"/><text x="570.3" y="363" text-anchor="start" font-size="17" font-weight="750" fill="#2e6652">+16</text>
+<rect x="27" y="414" width="623" height="51" rx="9" fill="#eee2e2"/>
+<text x="46" y="447" fill="#6d3340" font-size="19" font-weight="650">Доля группы 15–64 лет: 59,5 % → 59,6 %</text>
+</g></svg>
