@@ -12924,5 +12924,86 @@
     "coverage": {
       "H-16": "Альтернативы и отношения с соседями до присоединения 1478 года."
     }
+  },
+  {
+    "id": "KUBEN-FREDENSBORG-1768",
+    "title": "KUBEN. Fredensborg перед атлантическим переходом, апрель 1768",
+    "kind": "историческое издание, каталог или исследование",
+    "url": "https://www.kubenarendal.no/publikasjoner/fredensborgs-siste-reise/23-april-1768-farvel-gullkysten/",
+    "coverage": {
+      "H-17": "Транскрипция записи судового помощника, основной итог и отдельная группа."
+    }
+  },
+  {
+    "id": "SNL-FREDENSBORG",
+    "title": "Store norske leksikon. Fredensborg",
+    "kind": "историческое издание, каталог или исследование",
+    "url": "https://snl.no/Fredensborg_-_dansk-norsk_slaveskip",
+    "coverage": {
+      "H-17": "Контекст рейса и число людей, принудительно взятых на борт."
+    }
+  },
+  {
+    "id": "SLAVEVOYAGES-TRANSATLANTIC-OVERVIEW",
+    "title": "SlaveVoyages. A Brief Overview of the Trans-Atlantic Slave Trade",
+    "kind": "историческое издание, каталог или исследование",
+    "url": "https://www.slavevoyages.org/voyage/essays",
+    "coverage": {
+      "H-17": "Оценки числа людей при отправлении и прибытии и охват системы."
+    }
+  },
+  {
+    "id": "NEWBERRY-LIGON-SUGAR",
+    "title": "Newberry Library. Sugar and Power in the Early Modern World",
+    "kind": "историческое издание, каталог или исследование",
+    "url": "https://dcc.newberry.org/?p=16944",
+    "coverage": {
+      "H-17": "План мельницы, указатель и пояснение отдельных этапов обработки."
+    }
+  },
+  {
+    "id": "LIGON-BARBADOS-1657",
+    "title": "Richard Ligon. A True & Exact History of the Island of Barbados, 1657",
+    "kind": "историческое издание, каталог или исследование",
+    "url": "https://archive.org/details/nby_516024",
+    "coverage": {
+      "H-17": "Первое издание, вклейка с планом и указателем."
+    }
+  },
+  {
+    "id": "NHC-LIGON-BARBADOS",
+    "title": "National Humanities Center. Ligon, Sugar production in Barbados",
+    "kind": "историческое издание, каталог или исследование",
+    "url": "https://nationalhumanitiescenter.org/pds/amerbegin/permanence/text1/LigonBarbados.pdf#page=1",
+    "coverage": {
+      "H-17": "Фрагмент о приобретении плантаций, людях и имуществе в учёте владельца."
+    }
+  },
+  {
+    "id": "SCHEIM-1498-CALICUT",
+    "title": "Dominic Scheim. The Roteiro on the Confrontation of Vasco da Gama with Muslim Merchants in Calicut",
+    "kind": "историческое издание, каталог или исследование",
+    "url": "https://ojs.ub.uni-konstanz.de/transmed/index.php/tmh/en/article/view/47",
+    "coverage": {
+      "H-17": "Позиция рассказчика и конкурирующие объяснения торгового напряжения."
+    }
+  },
+  {
+    "id": "BEAUJARD-PORTUGUESE-INDIAN-OCEAN",
+    "title": "Philippe Beaujard. The Portuguese in the Indian Ocean",
+    "kind": "историческое издание, каталог или исследование",
+    "url": "https://www.cambridge.org/core/books/abs/worlds-of-the-indian-ocean/portuguese-in-the-indian-ocean/478AC3ACFBA6DE0F35F73C0A97A8D091",
+    "coverage": {
+      "H-17": "Морской переход от Малинди к Каликуту с гуджаратским проводником."
+    }
+  },
+  {
+    "id": "SLAVEVOYAGES-METHODS-166",
+    "title": "SlaveVoyages. The Trans-Atlantic Slave Trade Database, methodology",
+    "url": "https://www.slavevoyages.org/blog/the-transatlantic-slave-trade-database/166",
+    "kind": "историческое издание, каталог или исследование",
+    "coverage": {
+      "H-17": "Методика заполнения полей, определения этапов и способы работы с неполным учётом."
+    }
   }
 ]

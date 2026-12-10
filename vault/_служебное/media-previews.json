@@ -413,5 +413,15 @@
         "sha256": "98980e1de13653d4303587c2d222f39977eb04a6b37586bfac03aedcf7de52ab"
       }
     ]
+  },
+  "H-17-mill.png": {
+    "original": "553d5a69c73a8933f70f177cc9a03c9cd09ac9d05e3788019d1ddee87106c923",
+    "variants": [
+      {
+        "file": "H-17-mill-c6bbaad80dc4-574.webp",
+        "width": 574,
+        "sha256": "c6bbaad80dc42df921c8a7bb6ab3429b802568e98649ab9d1d00feb4ac67511c"
+      }
+    ]
   }
 }

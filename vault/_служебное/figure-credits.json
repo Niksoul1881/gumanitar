@@ -587,5 +587,23 @@
     "credit": "ПСРЛ, т. III, 1841, с. 57. Печатное издание. Оцифровка «Руниверс», копия Костромской областной библиотеки.",
     "url": "https://bibl-kostroma.ru/wp-content/uploads/2024/09/Polnoe-sobranie-rus-letopisey-3.pdf#page=71",
     "license": "Общественное достояние"
+  },
+  "H-17.svg": {
+    "kind": "scheme",
+    "credit": "Карта автора проекта по современной береговой основе Natural Earth. Обобщённые направления, не маршруты или объёмы.",
+    "url": "https://www.naturalearthdata.com/downloads/50m-physical-vectors/50m-land/",
+    "license": "Основа Natural Earth — public domain; оформление — как у главы"
+  },
+  "H-17-mill.png": {
+    "kind": "illustrative",
+    "credit": "Ричард Лигон, 1657, вклейка напротив с. 84, лист 2. Цифровая копия Newberry Library.",
+    "url": "https://collections.newberry.org/archive/A-true---exact-history-of-the-island-of-Barbados---illustrated-with-a-mapp-of-the-island--as-also-the-principall-trees-and-plants-there--set-forth-in----2KXJ8ZSIR70LQ.html",
+    "license": "No Copyright – United States"
+  },
+  "H-17-fig5-fredensborg.svg": {
+    "kind": "data-figure",
+    "credit": "Схема автора по записи судового помощника Fredensborg в публикации KUBEN. Апрель 1768, один учёт при отправлении.",
+    "url": "https://www.kubenarendal.no/publikasjoner/fredensborgs-siste-reise/23-april-1768-farvel-gullkysten/",
+    "license": "Как у главы"
   }
 }
