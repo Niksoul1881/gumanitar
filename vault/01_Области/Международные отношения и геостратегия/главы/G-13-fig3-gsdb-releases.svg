@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="674" height="486" viewBox="0 0 674 486" role="img" aria-labelledby="heading description">
+<title id="heading">Изменение числа эпизодов между выпусками GSDB</title>
+<desc id="description">К 1547 эпизодам четвёртого выпуска прибавили 283, а 36 прежних исключили или объединили. В пятом выпуске 1794 эпизода.</desc>
+<rect width="674" height="486" rx="16" fill="#fbf8ee"/>
+<g font-family="system-ui,sans-serif">
+<text x="29" y="46" font-size="25" font-weight="750" fill="#223b33">Почему вырос объём базы GSDB</text>
+<text x="29" y="79" font-size="17" fill="#485c52">Число записанных эпизодов, переход от R4 к R5</text>
+<path d="M56 312H622" stroke="#99a79e"/>
+<path d="M160 149.6H218 M306 119.8H364 M452 123.6H510" stroke="#778981" stroke-dasharray="4 4"/>
+<rect x="72" y="149.6" width="88" height="162.4" rx="3" fill="#3e6f80"/><rect x="218" y="119.8" width="88" height="29.7" rx="3" fill="#39745e"/><rect x="364" y="119.8" width="88" height="3.8" rx="3" fill="#a14940"/><rect x="510" y="123.6" width="88" height="188.4" rx="3" fill="#3e6f80"/>
+<g font-size="19" font-weight="730" text-anchor="middle" fill="#243f35">
+<text x="116" y="136.6">1 547</text>
+<text x="262" y="106.8">+283</text>
+<text x="408" y="106.8">−36</text>
+<text x="554" y="110.6">1 794</text>
+</g>
+<g font-size="15" text-anchor="middle" fill="#43594d">
+<text x="116" y="340">Выпуск 4</text>
+<text x="262" y="340">Добавлено</text>
+<text x="408" y="340">Исключено</text><text x="408" y="362">или объединено</text>
+<text x="554" y="340">Выпуск 5</text>
+</g>
+<rect x="28" y="391" width="618" height="48" rx="7" fill="#e8eee8"/>
+<text x="44" y="422" font-size="16" fill="#3c5447">Прирост записей не равен числу новых мер за календарный год.</text>
+<text x="29" y="465" font-size="14" fill="#485c52">Источник: история выпусков Global Sanctions Data Base.</text>
+</g></svg>
