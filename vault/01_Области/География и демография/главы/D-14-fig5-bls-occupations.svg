@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="667" viewBox="0 0 860 667" role="img" aria-labelledby="t d">
+<title id="t">Профессиональная структура Сан-Хосе, май 2024</title>
+<desc id="d">Верхняя панель сравнивает доли профессий в Сан-Хосе и США. Нижняя показывает, во сколько раз местная доля выбранной профессии отличается от национальной.</desc>
+<rect width="860" height="667" rx="18" fill="#f3f5ef"/><g font-family="system-ui, sans-serif">
+<text x="31" y="43" font-size="26" fill="#283e43" font-weight="760">Сан-Хосе: доля профессии и её концентрация</text>
+<text x="31" y="75" font-size="19" fill="#283e43" font-weight="740">А. Доля всех учтённых рабочих мест, %</text>
+<rect x="31" y="90" width="20.00" height="10" rx="3" fill="#277c75"/>
+<text x="58" y="100" font-size="14" fill="#283e43" font-weight="500">Агломерация Сан-Хосе</text>
+<rect x="252" y="90" width="20.00" height="10" rx="3" fill="#7896af"/>
+<text x="279" y="100" font-size="14" fill="#283e43" font-weight="500">США</text>
+<text x="31" y="141" font-size="17" fill="#283e43" font-weight="500">Компьютерные и математические</text>
+<rect x="321" y="125" width="441.60" height="14" rx="3" fill="#277c75"/>
+<rect x="321" y="143" width="108.80" height="12" rx="3" fill="#7896af"/>
+<text x="770.6" y="137" font-size="15" fill="#283e43" font-weight="750">13,8</text>
+<text x="437.8" y="154" font-size="15" fill="#283e43" font-weight="500">3,4</text>
+<text x="31" y="193" font-size="17" fill="#283e43" font-weight="500">Управленческие</text>
+<rect x="321" y="177" width="336.00" height="14" rx="3" fill="#277c75"/>
+<rect x="321" y="195" width="227.20" height="12" rx="3" fill="#7896af"/>
+<text x="665.0" y="189" font-size="15" fill="#283e43" font-weight="750">10,5</text>
+<text x="556.2" y="206" font-size="15" fill="#283e43" font-weight="500">7,1</text>
+<text x="31" y="245" font-size="17" fill="#283e43" font-weight="500">Финансовые и деловые операции</text>
+<rect x="321" y="229" width="275.20" height="14" rx="3" fill="#277c75"/>
+<rect x="321" y="247" width="214.40" height="12" rx="3" fill="#7896af"/>
+<text x="604.2" y="241" font-size="15" fill="#283e43" font-weight="750">8,6</text>
+<text x="543.4" y="258" font-size="15" fill="#283e43" font-weight="500">6,7</text>
+<text x="31" y="297" font-size="17" fill="#283e43" font-weight="500">Архитектурные и инженерные</text>
+<rect x="321" y="281" width="121.60" height="14" rx="3" fill="#277c75"/>
+<rect x="321" y="299" width="54.40" height="12" rx="3" fill="#7896af"/>
+<text x="450.6" y="293" font-size="15" fill="#283e43" font-weight="750">3,8</text>
+<text x="383.4" y="310" font-size="15" fill="#283e43" font-weight="500">1,7</text>
+<text x="31" y="360" font-size="19" fill="#283e43" font-weight="740">Б. Коэффициент локализации по профессиям</text>
+<text x="31" y="387" font-size="15" fill="#283e43" font-weight="500">1,00 означает совпадение долей Сан-Хосе и США</text>
+<line x1="386" y1="404" x2="386" y2="609" stroke="#a54732" stroke-width="2" stroke-dasharray="4 4"/>
+<text x="31" y="429" font-size="17" fill="#283e43" font-weight="500">Разработчики ПО</text>
+<rect x="321" y="412" width="482.30" height="19" rx="3" fill="#277c75"/>
+<text x="813.3" y="428" font-size="16" fill="#283e43" font-weight="750">7,42</text>
+<text x="31" y="468" font-size="17" fill="#283e43" font-weight="500">Дизайнеры веб-интерфейсов</text>
+<rect x="321" y="451" width="340.60" height="19" rx="3" fill="#277c75"/>
+<text x="671.6" y="467" font-size="16" fill="#283e43" font-weight="750">5,24</text>
+<text x="31" y="507" font-size="17" fill="#283e43" font-weight="500">Специалисты по данным</text>
+<rect x="321" y="490" width="248.30" height="19" rx="3" fill="#277c75"/>
+<text x="579.3" y="506" font-size="16" fill="#283e43" font-weight="750">3,82</text>
+<text x="31" y="546" font-size="17" fill="#283e43" font-weight="500">Поддержка пользователей</text>
+<rect x="321" y="529" width="69.55" height="19" rx="3" fill="#277c75"/>
+<text x="400.55" y="545" font-size="16" fill="#283e43" font-weight="750">1,07</text>
+<text x="31" y="585" font-size="17" fill="#283e43" font-weight="500">Поддержка компьютерных сетей</text>
+<rect x="321" y="568" width="50.70" height="19" rx="3" fill="#277c75"/>
+<text x="381.7" y="584" font-size="16" fill="#283e43" font-weight="750">0,78</text>
+<text x="31" y="640" font-size="16" fill="#283e43" font-weight="500">Источник: BLS OEWS, май 2024, таблицы A и 1. Выборка профессий.</text>
+</g></svg>

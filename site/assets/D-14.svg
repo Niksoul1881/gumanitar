@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 430" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="430" viewBox="0 0 760 430" role="img" aria-labelledby="t d">
 <title id="t">Функциональная карта условного промышленного региона</title><desc id="d">В ядре сосредоточены покупатели, специалисты и лаборатория; соседний город поставляет детали, дальняя площадка связана с ядром транспортом.</desc>
 <defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse"><path d="M0 0L8 4L0 8Z" fill="#346658"/></marker></defs>
 <rect width="760" height="430" rx="18" fill="#f3ecd9"/>

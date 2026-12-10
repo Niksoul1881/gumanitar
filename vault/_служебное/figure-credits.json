@@ -79,9 +79,10 @@
     "license": "CC BY 4.0"
   },
   "D-14.svg": {
-    "kind": "illustrative",
-    "credit": "Учебная схема условного региона и связей между поселениями.",
-    "url": "https://github.com/Niksoul1881/gumanitar/commit/879599bfadc801b27cace452d9ef5a39cdd3fb05"
+    "kind": "scheme",
+    "credit": "Авторская условная схема сети промышленного региона.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
   },
   "E-03.svg": {
     "kind": "illustrative",
@@ -2752,6 +2753,12 @@
     "kind": "scheme",
     "credit": "Учебный расчёт с неизменной ежегодной вероятностью. Авторская графика.",
     "url": "https://www.usgs.gov/water-science-school/science/floods-and-recurrence-intervals",
+    "license": "CC BY 4.0"
+  },
+  "D-14-fig5-bls-occupations.svg": {
+    "kind": "data-figure",
+    "credit": "Данные BLS OEWS, май 2024. Авторская графика.",
+    "url": "https://www.bls.gov/regions/west/news-release/2025/occupationalemploymentandwages_sanjose_20250501.htm",
     "license": "CC BY 4.0"
   }
 }
