@@ -1403,5 +1403,35 @@
     "credit": "Авторский график исторических данных клуба Закари из NetworkX.",
     "url": "https://networkx.org/documentation/stable/reference/generated/networkx.generators.social.karate_club_graph.html",
     "license": "Как у главы."
+  },
+  "S-05-mmd1.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема трёх единиц наблюдения.",
+    "url": "https://openstax.org/books/introduction-sociology-3e/pages/14-1-what-is-marriage-what-is-a-family",
+    "license": "Как у главы."
+  },
+  "S-05-mmd2.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема эффектов состава и внутригрупповых изменений.",
+    "url": "https://www.un.org/development/desa/pd/data/household-size-and-composition",
+    "license": "Как у главы."
+  },
+  "S-05.svg": {
+    "kind": "data-figure",
+    "credit": "Авторский график деценниальных переписей США, рисунок 4.",
+    "url": "https://www2.census.gov/library/publications/decennial/2020/census-briefs/c2020br-10.pdf#page=12",
+    "license": "Как у главы."
+  },
+  "S-05-fig2-age.svg": {
+    "kind": "data-figure",
+    "credit": "Авторский график возрастных вкладов из рисунка 4 переписей США.",
+    "url": "https://www2.census.gov/library/publications/decennial/2020/census-briefs/c2020br-10.pdf#page=12",
+    "license": "Как у главы."
+  },
+  "S-05-fig3-time.svg": {
+    "kind": "data-figure",
+    "credit": "Авторский график по таблице 1 ATUS 2024, BLS.",
+    "url": "https://www.bls.gov/news.release/archives/atus_06262025.htm",
+    "license": "Как у главы."
   }
 }

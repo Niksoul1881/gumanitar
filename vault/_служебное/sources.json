@@ -16449,5 +16449,50 @@
     "coverage": {
       "S-04": "Ссылка в S-04: Раджкумар и коллеги, рис. 3 и обсуждение"
     }
+  },
+  {
+    "id": "S05-REV-02",
+    "title": "ООН о составе домохозяйств",
+    "kind": "источник главы S-05",
+    "url": "https://www.un.org/development/desa/pd/data/household-size-and-composition",
+    "coverage": {
+      "S-05": "Ссылка в S-05: ООН о составе домохозяйств"
+    }
+  },
+  {
+    "id": "S05-REV-03",
+    "title": "Кембриджское издание сборника",
+    "kind": "источник главы S-05",
+    "url": "https://www.cambridge.org/core/books/household-and-family-in-past-times/C52CAAA564B3CBE1050E3ED1829C0B41",
+    "coverage": {
+      "S-05": "Ссылка в S-05: Кембриджское издание сборника"
+    }
+  },
+  {
+    "id": "S05-REV-04",
+    "title": "Предисловие ко второму изданию",
+    "kind": "источник главы S-05",
+    "url": "https://www.cambridge.org/core/books/abs/household-and-family-in-past-times/preface-to-the-second-impression/B9DECA8FC94C08872E208FED4FFF6B04",
+    "coverage": {
+      "S-05": "Ссылка в S-05: Предисловие ко второму изданию"
+    }
+  },
+  {
+    "id": "S05-REV-05",
+    "title": "Бюро переписи США, деценниальные переписи, рисунок 4",
+    "kind": "источник главы S-05",
+    "url": "https://www2.census.gov/library/publications/decennial/2020/census-briefs/c2020br-10.pdf#page=12",
+    "coverage": {
+      "S-05": "Ссылка в S-05: Бюро переписи США, деценниальные переписи, рисунок 4"
+    }
+  },
+  {
+    "id": "S05-REV-08",
+    "title": "BLS, ATUS 2024, таблица 1",
+    "kind": "источник главы S-05",
+    "url": "https://www.bls.gov/news.release/archives/atus_06262025.htm",
+    "coverage": {
+      "S-05": "Ссылка в S-05: BLS, ATUS 2024, таблица 1"
+    }
   }
 ]

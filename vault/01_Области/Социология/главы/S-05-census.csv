@@ -1,0 +1,10 @@
+year,one_person_pct_of_all_households,one_person_aged_15_64_pct_of_all,one_person_aged_65_plus_pct_of_all,total_is_sum_of_rounded_components
+1940,7.7,,,false
+1950,9.3,,,false
+1960,13.3,,,false
+1970,17.6,,,false
+1980,22.7,,,false
+1990,24.6,15.0,9.6,true
+2000,25.8,16.6,9.2,true
+2010,26.7,17.3,9.4,false
+2020,27.6,16.5,11.1,false
