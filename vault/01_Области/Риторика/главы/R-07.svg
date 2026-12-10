@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="396" viewBox="0 0 840 396" role="img" aria-labelledby="t d">
+<title id="t">Три прохода ясной редакторской правки</title><desc id="d">Сначала защищаем смысл, затем заменяем слабые слова, затем сверяем исходное утверждение.</desc>
+<rect width="840" height="396" rx="20" fill="#eef4f3"/><g font-family="system-ui, sans-serif">
+<text x="32" y="44" text-anchor="start" font-size="26" fill="#243f45" font-weight="760">Редактура: убрать трение, сохранить смысл</text>
+<text x="32" y="75" text-anchor="start" font-size="17" fill="#243f45" font-weight="500">Исходный текст остаётся доступен для сверки.</text>
+<rect x="31" y="103" width="778" height="70" rx="8" fill="#d9eae4"/>
+<text x="48" y="132" text-anchor="start" font-size="20" fill="#243f45" font-weight="730">1  До правки</text>
+<text x="285" y="130" text-anchor="start" font-size="18" fill="#243f45" font-weight="500">Кто, что, когда?</text>
+<text x="285" y="156" text-anchor="start" font-size="17" fill="#243f45" font-weight="500">Где условие и мера уверенности?</text>
+<rect x="31" y="194" width="778" height="70" rx="8" fill="#e2e8ee"/>
+<text x="48" y="223" text-anchor="start" font-size="20" fill="#243f45" font-weight="730">2  Во время</text>
+<text x="285" y="221" text-anchor="start" font-size="18" fill="#243f45" font-weight="500">Назови действие глаголом.</text>
+<text x="285" y="247" text-anchor="start" font-size="17" fill="#243f45" font-weight="500">Убери повтор, а не оговорку.</text>
+<rect x="31" y="285" width="778" height="70" rx="8" fill="#d9eae4"/>
+<text x="48" y="314" text-anchor="start" font-size="20" fill="#243f45" font-weight="730">3  После</text>
+<text x="285" y="312" text-anchor="start" font-size="18" fill="#243f45" font-weight="500">Сверь числа и охват.</text>
+<text x="285" y="338" text-anchor="start" font-size="17" fill="#243f45" font-weight="500">Проверь, не появилось обещание.</text>
+</g></svg>

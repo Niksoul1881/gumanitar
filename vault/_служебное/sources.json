@@ -2214,7 +2214,7 @@
     "url": "https://digital.gov/guides/plain-language/writing",
     "kind": "учебный источник",
     "coverage": {
-      "R-07": "Язык для аудитории и явное указание исполнителя."
+      "R-07": "Аудитория, ясные действия и форма предложения."
     }
   },
   {
@@ -2223,7 +2223,7 @@
     "url": "https://owl.purdue.edu/owl/general_writing/academic_writing/conciseness/index.html",
     "kind": "учебный источник",
     "coverage": {
-      "R-07": "Точное слово и сокращение лишних конструкций."
+      "R-07": "Лаконичность как точность слова, а не механический подсчёт."
     }
   },
   {
@@ -22270,6 +22270,15 @@
     "url": "https://www.nps.gov/linc/learn/historyculture/gettysburgaddress.htm",
     "coverage": {
       "R-06": "Текст версии Блисса для сопоставления функций памятной речи."
+    }
+  },
+  {
+    "id": "R07-REV-REF-03",
+    "title": "Sayfi и соавторы — A multimethods randomized trial of plain language recommendations",
+    "kind": "Научная работа",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38008266/",
+    "coverage": {
+      "R-07": "Тест понимания двух текстов, различия в процентных пунктах и интервалы неопределённости."
     }
   }
 ]

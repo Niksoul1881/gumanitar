@@ -2863,5 +2863,17 @@
     "credit": "Учебные данные. Авторская графика.",
     "url": "https://creativecommons.org/licenses/by/4.0/",
     "license": "CC BY 4.0"
+  },
+  "R-07.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема трёх проходов правки.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
+  },
+  "R-07-fig5-comprehension.svg": {
+    "kind": "data-figure",
+    "credit": "Данные Sayfi и соавторов. Авторская графика.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38008266/",
+    "license": "CC BY 4.0"
   }
 }
