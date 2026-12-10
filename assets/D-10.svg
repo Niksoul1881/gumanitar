@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 484" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="484" viewBox="0 0 760 484" role="img" aria-labelledby="title desc">
 <title id="title">Условный водосбор</title><desc id="desc">Река течёт с северных холмов к городу. Поля забирают воду и частично возвращают её. Дорога пересекает реку по мосту.</desc>
 <defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#12677b"/></marker><pattern id="crops" width="12" height="12" patternUnits="userSpaceOnUse"><path d="M1 0v12 M6 0v12" stroke="#799056" stroke-width="2"/></pattern></defs>
 <rect width="760" height="484" rx="22" fill="#f3eedc"/>

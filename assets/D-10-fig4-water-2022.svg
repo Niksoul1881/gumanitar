@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="810" height="660" viewBox="0 0 810 660" role="img" aria-labelledby="t d">
+<title id="t">Вода: два показателя с разными знаменателями</title>
+<desc id="d">Водный стресс Египта, Испании, Бразилии: 141,2, 43,3 и 1,5 процента. Доля сельского хозяйства: 79,2, 65,3 и 60,8 процента соответственно.</desc>
+<rect width="810" height="660" rx="14" fill="#f3f6f1"/>
+<g font-family="system-ui, sans-serif" fill="#203936">
+<text x="32" y="46" font-weight="700" font-size="29">Оба в процентах, но знаменатели разные</text>
+<text x="32" y="80" font-size="19">Египет, Испания и Бразилия · 2022 год</text>
+<text x="32" y="128" font-size="20" font-weight="650">А · Водный стресс, % доступных ресурсов</text>
+<path d="M174.0 146V297" stroke="#a9bcb7"/><text x="174.0" y="317" text-anchor="middle" font-size="16">0</text>
+<path d="M356.7 146V297" stroke="#a9bcb7"/><text x="356.7" y="317" text-anchor="middle" font-size="16">50</text>
+<path d="M539.3 146V297" stroke="#a9bcb7"/><text x="539.3" y="317" text-anchor="middle" font-size="16">100</text>
+<path d="M722.0 146V297" stroke="#a9bcb7"/><text x="722.0" y="317" text-anchor="middle" font-size="16">150</text>
+<text x="31" y="178" font-size="19">Египет</text>
+<rect x="174" y="157" width="515.7" height="28" fill="#236b76" rx="3"/><text x="698.7" y="177" font-size="17">141,2</text>
+<text x="31" y="222" font-size="19">Испания</text>
+<rect x="174" y="201" width="158.0" height="28" fill="#236b76" rx="3"/><text x="341.0" y="221" font-size="17">43,3</text>
+<text x="31" y="266" font-size="19">Бразилия</text>
+<rect x="174" y="245" width="5.5" height="28" fill="#236b76" rx="3"/><text x="188.5" y="265" font-size="17">1,5</text>
+<text x="32" y="382" font-size="20" font-weight="650">Б · Сельское хозяйство, % общего забора</text>
+<path d="M174.0 400V551" stroke="#a9bcb7"/><text x="174.0" y="571" text-anchor="middle" font-size="16">0</text>
+<path d="M311.0 400V551" stroke="#a9bcb7"/><text x="311.0" y="571" text-anchor="middle" font-size="16">25</text>
+<path d="M448.0 400V551" stroke="#a9bcb7"/><text x="448.0" y="571" text-anchor="middle" font-size="16">50</text>
+<path d="M585.0 400V551" stroke="#a9bcb7"/><text x="585.0" y="571" text-anchor="middle" font-size="16">75</text>
+<path d="M722.0 400V551" stroke="#a9bcb7"/><text x="722.0" y="571" text-anchor="middle" font-size="16">100</text>
+<text x="31" y="432" font-size="19">Египет</text>
+<rect x="174" y="411" width="433.8" height="28" fill="#936027" rx="3"/><text x="616.8" y="431" font-size="17">79,2</text>
+<text x="31" y="476" font-size="19">Испания</text>
+<rect x="174" y="455" width="358.0" height="28" fill="#936027" rx="3"/><text x="541.0" y="475" font-size="17">65,3</text>
+<text x="31" y="520" font-size="19">Бразилия</text>
+<rect x="174" y="499" width="333.4" height="28" fill="#936027" rx="3"/><text x="516.4" y="519" font-size="17">60,8</text>
+<text x="32" y="625" font-size="16">Данные: WDI / AQUASTAT. Шкалы панелей разные, значения округлены.</text></g></svg>
