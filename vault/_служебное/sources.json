@@ -16796,5 +16796,32 @@
     "coverage": {
       "S-13": "Бхаргава и Маноли, статья, таблица 5"
     }
+  },
+  {
+    "id": "S14-REV-01",
+    "title": "Эдмондсон, статья и таблица 2",
+    "url": "https://web.mit.edu/curhan/www/docs/Articles/15341_Readings/Organizational_Learning_and_Change/Edmondson_1999_Psychological_safety.pdf#page=14",
+    "kind": "источник главы S-14",
+    "coverage": {
+      "S-14": "Эдмондсон, статья и таблица 2"
+    }
+  },
+  {
+    "id": "S14-REV-02",
+    "title": "Отчёт о «Колумбии», резюме",
+    "url": "https://www.nasa.gov/wp-content/uploads/static/history/columbia/reports/CAIBreportv1.pdf#page=9",
+    "kind": "источник главы S-14",
+    "coverage": {
+      "S-14": "Отчёт о «Колумбии», резюме"
+    }
+  },
+  {
+    "id": "S14-REV-03",
+    "title": "глава 6",
+    "url": "https://www.nasa.gov/wp-content/uploads/static/history/columbia/reports/CAIBreportv1.pdf#page=149",
+    "kind": "источник главы S-14",
+    "coverage": {
+      "S-14": "глава 6"
+    }
   }
 ]

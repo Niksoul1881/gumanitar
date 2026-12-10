@@ -1649,5 +1649,17 @@
     "credit": "Авторский график по Бхаргаве и Маноли, таблица 5, колонка 1.",
     "url": "https://www.cmu.edu/dietrich/sds/docs/bhargava/bhargava-aer-2015.pdf#page=19",
     "license": "Как у главы."
+  },
+  "S-14.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема трёх вопросов к решению о запуске.",
+    "url": "https://mitsloan.mit.edu/ideas-made-to-matter/5-enduring-management-ideas-mit-sloans-edgar-schein",
+    "license": "Как у главы."
+  },
+  "S-14-fig2-safety.svg": {
+    "kind": "data-figure",
+    "credit": "Авторский график по Эдмондсон, таблица 2.",
+    "url": "https://web.mit.edu/curhan/www/docs/Articles/15341_Readings/Organizational_Learning_and_Change/Edmondson_1999_Psychological_safety.pdf#page=14",
+    "license": "Как у главы."
   }
 }
