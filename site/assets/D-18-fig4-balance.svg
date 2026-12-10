@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="810" height="419" viewBox="0 0 810 419" role="img" aria-labelledby="t d">
+<title id="t">Компоненты годового изменения населения Японии</title><desc id="d">Естественный компонент −890, сальдо движения +340, итог −550 тысяч человек.</desc>
+<rect width="810" height="419" rx="20" fill="#eef4f3"/><g font-family="system-ui, sans-serif">
+<text x="30" y="44" text-anchor="start" font-size="27" fill="#243f45" font-weight="750">Почему население Японии сократилось</text>
+<text x="30" y="76" text-anchor="start" font-size="17" fill="#243f45" font-weight="500">Октябрь 2023 — сентябрь 2024, тысячи человек.</text>
+<line x1="551" y1="110" x2="551" y2="305" stroke="#69837c" stroke-width="1.5"/>
+<text x="551" y="105" text-anchor="middle" font-size="16" fill="#243f45" font-weight="500">0</text>
+<text x="30" y="154" text-anchor="start" font-size="17" fill="#243f45" font-weight="670">Естественное сальдо</text>
+<rect x="301.80" y="132" width="249.20" height="28" rx="4" fill="#a14e38"/>
+<text x="292.79999999999995" y="153" text-anchor="end" font-size="17" fill="#243f45" font-weight="730">−890</text>
+<text x="30" y="212" text-anchor="start" font-size="17" fill="#243f45" font-weight="670">Сальдо движения</text>
+<rect x="551.00" y="190" width="95.20" height="28" rx="4" fill="#31786d"/>
+<text x="656.2" y="211" text-anchor="start" font-size="17" fill="#243f45" font-weight="730">+340</text>
+<text x="30" y="270" text-anchor="start" font-size="17" fill="#243f45" font-weight="670">Изменение всего</text>
+<rect x="397.00" y="248" width="154.00" height="28" rx="4" fill="#526e91"/>
+<text x="388.0" y="269" text-anchor="end" font-size="17" fill="#243f45" font-weight="730">−550</text>
+<text x="30" y="342" text-anchor="start" font-size="17" fill="#243f45" font-weight="660">Естественная убыль больше положительного сальдо движения.</text>
+<text x="30" y="384" text-anchor="start" font-size="16" fill="#243f45" font-weight="500">Источник: Статистическое бюро Японии, таблица 2.</text>
+</g></svg>

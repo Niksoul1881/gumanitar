@@ -69,8 +69,9 @@
   },
   "D-18.svg": {
     "kind": "data-figure",
-    "credit": "Статистическое бюро Японии · население по возрасту на 1 октября 2024 года",
-    "url": "https://www.stat.go.jp/english/data/jinsui/2024np/index.html"
+    "credit": "Данные Статистического бюро Японии, оценка на 1 октября 2024. Авторская графика.",
+    "url": "https://www.stat.go.jp/english/data/jinsui/2024np/index.html",
+    "license": "CC BY 4.0"
   },
   "D-10.svg": {
     "kind": "scheme",
@@ -2783,6 +2784,12 @@
     "kind": "data-figure",
     "credit": "Данные Всемирного банка, Enterprise Survey, 2012. Авторская графика.",
     "url": "https://documents1.worldbank.org/curated/en/339481528903196232/pdf/RU-Connectivity-Study-June-12-2017.pdf#page=40",
+    "license": "CC BY 4.0"
+  },
+  "D-18-fig4-balance.svg": {
+    "kind": "data-figure",
+    "credit": "Статистическое бюро Японии, национальный годовой баланс. Авторская графика.",
+    "url": "https://www.stat.go.jp/data/jinsui/2024np/pdf/2024gaiyou.pdf#page=2",
     "license": "CC BY 4.0"
   }
 }
