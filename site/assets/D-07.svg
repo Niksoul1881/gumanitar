@@ -1,1 +1,51 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="358" viewBox="0 0 760 358" role="img" aria-labelledby="t"><title id="t">Укрупнённые возрастные пирамиды Японии и Нигера, 2023</title><rect width="760" height="358" rx="18" fill="#f3f0e8"/><g fill="#223f36" text-anchor="middle" font-family="system-ui,sans-serif"><text x="380" y="40" font-weight="700" font-size="24">Возрастная структура в 2023 году</text><text x="194" y="73" font-size="20" font-weight="700">Япония</text><text x="117" y="101" font-size="15">Мужчины</text><text x="271" y="101" font-size="15">Женщины</text><rect x="148.07208674502567" y="221" width="23.927913254974335" height="31" fill="#397c67"/><rect x="216" y="221" width="22.66924784757701" height="31" fill="#a24928"/><text x="194" y="241" font-size="12">0–14</text><text x="126.07208674502567" y="241" font-size="12">6,0</text><text x="260.669247847577" y="241" font-size="12">5,7</text><rect x="52.69292259308294" y="172" width="119.30707740691706" height="31" fill="#397c67"/><rect x="216" y="172" width="115.84851985658142" height="31" fill="#a24928"/><text x="194" y="192" font-size="12">15–64</text><text x="30.69292259308294" y="192" font-size="12">29,8</text><text x="353.84851985658145" y="192" font-size="12">29,0</text><rect x="120.01262642385576" y="123" width="51.987373576144236" height="31" fill="#397c67"/><rect x="216" y="123" width="66.25986805780593" height="31" fill="#a24928"/><text x="194" y="143" font-size="12">65+</text><text x="98.01262642385576" y="143" font-size="12">13,0</text><text x="304.25986805780593" y="143" font-size="12">16,6</text><text x="566" y="73" font-size="20" font-weight="700">Нигер</text><text x="489" y="101" font-size="15">Мужчины</text><text x="643" y="101" font-size="15">Женщины</text><rect x="448.5163610547546" y="221" width="95.48363894524536" height="31" fill="#397c67"/><rect x="588" y="221" width="92.37924995487361" height="31" fill="#a24928"/><text x="566" y="241" font-size="12">0–14</text><text x="426.5163610547546" y="241" font-size="12">23,9</text><text x="702.3792499548736" y="241" font-size="12">23,1</text><rect x="441.16691973880904" y="172" width="102.83308026119093" height="31" fill="#397c67"/><rect x="588" y="172" width="99.01989559120831" height="31" fill="#a24928"/><text x="566" y="192" font-size="12">15–64</text><text x="419.16691973880904" y="192" font-size="12">25,7</text><text x="709.0198955912083" y="192" font-size="12">24,8</text><rect x="539.2245474040272" y="123" width="4.775452595972777" height="31" fill="#397c67"/><rect x="588" y="123" width="5.508682651508995" height="31" fill="#a24928"/><text x="566" y="143" font-size="12">65+</text><text x="517.2245474040272" y="143" font-size="12">1,2</text><text x="615.508682651509" y="143" font-size="12">1,4</text><text x="380" y="310" font-size="16">Доля всего населения страны, % · три возрастные группы</text><text x="380" y="335" font-size="14">Источник: Всемирный банк, World Development Indicators</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="810" height="610" viewBox="0 0 810 610" role="img" aria-labelledby="t d">
+<title id="t">Один возрастной срез, две разные страны</title><desc id="d">Япония имеет большую старшую долю. У Нигера намного больше доля детей. Слева мужчины, справа женщины, все полосы на общей шкале.</desc>
+<rect width="810" height="610" rx="14" fill="#f3f6f1"/>
+<g font-family="system-ui, sans-serif" fill="#203936">
+<text x="32" y="46" font-weight="700" font-size="29">Один возрастной срез, две разные страны</text>
+<text x="32" y="80" font-size="19">Возраст и пол, доля населения страны · 2023 год</text>
+<text x="290" y="110" text-anchor="end" font-size="18" fill="#235c69">Мужчины</text><text x="514" y="110" font-size="18" fill="#885024">Женщины</text>
+<text x="30" y="147" font-size="20" font-weight="700">Япония</text>
+<path d="M368.0 162v135M442.0 162v135" stroke="#adbfba"/>
+<text x="368.0" y="317" text-anchor="middle" font-size="15">0</text><text x="442.0" y="317" text-anchor="middle" font-size="15">0</text>
+<path d="M289.0 162v135M521.0 162v135" stroke="#adbfba"/>
+<text x="289.0" y="317" text-anchor="middle" font-size="15">10</text><text x="521.0" y="317" text-anchor="middle" font-size="15">10</text>
+<path d="M210.0 162v135M600.0 162v135" stroke="#adbfba"/>
+<text x="210.0" y="317" text-anchor="middle" font-size="15">20</text><text x="600.0" y="317" text-anchor="middle" font-size="15">20</text>
+<path d="M131.0 162v135M679.0 162v135" stroke="#adbfba"/>
+<text x="131.0" y="317" text-anchor="middle" font-size="15">30</text><text x="679.0" y="317" text-anchor="middle" font-size="15">30</text>
+<rect x="265.3" y="173" width="102.7" height="22" rx="3" fill="#235c69"/>
+<rect x="442" y="173" width="130.9" height="22" rx="3" fill="#885024"/>
+<text x="405" y="190" text-anchor="middle" font-size="16">65+</text>
+<text x="259.3" y="190" text-anchor="end" font-size="15">13,0</text><text x="578.9" y="190" font-size="15">16,6</text>
+<rect x="132.4" y="213" width="235.6" height="22" rx="3" fill="#235c69"/>
+<rect x="442" y="213" width="228.8" height="22" rx="3" fill="#885024"/>
+<text x="405" y="230" text-anchor="middle" font-size="16">15-64</text>
+<text x="126.4" y="230" text-anchor="end" font-size="15">29,8</text><text x="676.8" y="230" font-size="15">29,0</text>
+<rect x="320.7" y="253" width="47.3" height="22" rx="3" fill="#235c69"/>
+<rect x="442" y="253" width="44.8" height="22" rx="3" fill="#885024"/>
+<text x="405" y="270" text-anchor="middle" font-size="16">0-14</text>
+<text x="314.7" y="270" text-anchor="end" font-size="15">6,0</text><text x="492.8" y="270" font-size="15">5,7</text>
+<text x="30" y="370" font-size="20" font-weight="700">Нигер</text>
+<path d="M368.0 385v135M442.0 385v135" stroke="#adbfba"/>
+<text x="368.0" y="540" text-anchor="middle" font-size="15">0</text><text x="442.0" y="540" text-anchor="middle" font-size="15">0</text>
+<path d="M289.0 385v135M521.0 385v135" stroke="#adbfba"/>
+<text x="289.0" y="540" text-anchor="middle" font-size="15">10</text><text x="521.0" y="540" text-anchor="middle" font-size="15">10</text>
+<path d="M210.0 385v135M600.0 385v135" stroke="#adbfba"/>
+<text x="210.0" y="540" text-anchor="middle" font-size="15">20</text><text x="600.0" y="540" text-anchor="middle" font-size="15">20</text>
+<path d="M131.0 385v135M679.0 385v135" stroke="#adbfba"/>
+<text x="131.0" y="540" text-anchor="middle" font-size="15">30</text><text x="679.0" y="540" text-anchor="middle" font-size="15">30</text>
+<rect x="358.6" y="396" width="9.4" height="22" rx="3" fill="#235c69"/>
+<rect x="442" y="396" width="10.9" height="22" rx="3" fill="#885024"/>
+<text x="405" y="413" text-anchor="middle" font-size="16">65+</text>
+<text x="352.6" y="413" text-anchor="end" font-size="15">1,2</text><text x="458.9" y="413" font-size="15">1,4</text>
+<rect x="164.9" y="436" width="203.1" height="22" rx="3" fill="#235c69"/>
+<rect x="442" y="436" width="195.6" height="22" rx="3" fill="#885024"/>
+<text x="405" y="453" text-anchor="middle" font-size="16">15-64</text>
+<text x="158.9" y="453" text-anchor="end" font-size="15">25,7</text><text x="643.6" y="453" font-size="15">24,8</text>
+<rect x="179.4" y="476" width="188.6" height="22" rx="3" fill="#235c69"/>
+<rect x="442" y="476" width="182.4" height="22" rx="3" fill="#885024"/>
+<text x="405" y="493" text-anchor="middle" font-size="16">0-14</text>
+<text x="173.4" y="493" text-anchor="end" font-size="15">23,9</text><text x="630.4" y="493" font-size="15">23,1</text>
+<text x="32" y="584" font-size="17">Данные: WDI. Общая шкала в процентах. Возрастные группы не равны по ширине.</text>
+</g></svg>

@@ -57,8 +57,9 @@
   },
   "D-07.svg": {
     "kind": "data-figure",
-    "credit": "Всемирный банк · WDI, пример ряда по возрасту и полу",
-    "url": "https://data.worldbank.org/indicator/SP.POP.1564.MA.IN"
+    "credit": "Данные Всемирного банка, WDI. Авторская графика.",
+    "url": "https://data.worldbank.org/indicator/SP.POP.1564.MA.IN?locations=JP-NE",
+    "license": "CC BY 4.0"
   },
   "D-11.svg": {
     "kind": "data-figure",
@@ -2683,6 +2684,12 @@
     "kind": "data-figure",
     "credit": "Данные статистического ведомства Республики Корея. Авторская графика.",
     "url": "https://www.kostat.go.kr/boardDownload.es?bid=204&list_no=443686&seq=1#page=29",
+    "license": "CC BY 4.0"
+  },
+  "D-07-fig4-age-ratios.svg": {
+    "kind": "data-figure",
+    "credit": "Данные Всемирного банка, WDI. Авторская графика.",
+    "url": "https://databank.worldbank.org/metadataglossary/population-estimates-and-projections/series/SP.POP.DPND",
     "license": "CC BY 4.0"
   }
 }

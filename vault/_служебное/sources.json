@@ -1894,7 +1894,7 @@
     "url": "https://data.worldbank.org/indicator/SP.POP.1564.MA.IN?locations=JP-NE",
     "kind": "статистический источник",
     "coverage": {
-      "D-07": "Пример ряда WDI, возрастно-половое сравнение Японии и Нигера. Все коды перечислены в главе."
+      "D-07": "Абсолютная численность группы 1564 / MA в Японии и Нигере, 2023 год."
     }
   },
   {
@@ -1902,9 +1902,7 @@
     "title": "UNFPA. Demographic Dividend Atlas",
     "url": "https://www.unfpa.org/data/demographic-dividend",
     "kind": "статистический источник",
-    "coverage": {
-      "D-07": "Возрастная структура как возможность, роль образования и занятости."
-    }
+    "coverage": {}
   },
   {
     "id": "WB-AGE-65-JPN-ITA",
@@ -21805,6 +21803,78 @@
     "url": "https://mods.go.kr/board.es?act=view&bid=11773&list_no=388763&mid=a20108100000&nPage=1&ref_bid=",
     "coverage": {
       "D-06": "Свидетельство первого отрицательного естественного изменения. Точные значения заимствованы из поздней исторической таблицы."
+    }
+  },
+  {
+    "id": "D07-REV-REF-01",
+    "title": "World Bank WDI — SP.POP.0014.MA.IN",
+    "kind": "данные",
+    "url": "https://data.worldbank.org/indicator/SP.POP.0014.MA.IN?locations=JP-NE",
+    "coverage": {
+      "D-07": "Абсолютная численность группы 0014 / MA в Японии и Нигере, 2023 год."
+    }
+  },
+  {
+    "id": "D07-REV-REF-02",
+    "title": "World Bank WDI — SP.POP.0014.FE.IN",
+    "kind": "данные",
+    "url": "https://data.worldbank.org/indicator/SP.POP.0014.FE.IN?locations=JP-NE",
+    "coverage": {
+      "D-07": "Абсолютная численность группы 0014 / FE в Японии и Нигере, 2023 год."
+    }
+  },
+  {
+    "id": "D07-REV-REF-04",
+    "title": "World Bank WDI — SP.POP.1564.FE.IN",
+    "kind": "данные",
+    "url": "https://data.worldbank.org/indicator/SP.POP.1564.FE.IN?locations=JP-NE",
+    "coverage": {
+      "D-07": "Абсолютная численность группы 1564 / FE в Японии и Нигере, 2023 год."
+    }
+  },
+  {
+    "id": "D07-REV-REF-05",
+    "title": "World Bank WDI — SP.POP.65UP.MA.IN",
+    "kind": "данные",
+    "url": "https://data.worldbank.org/indicator/SP.POP.65UP.MA.IN?locations=JP-NE",
+    "coverage": {
+      "D-07": "Абсолютная численность группы 65UP / MA в Японии и Нигере, 2023 год."
+    }
+  },
+  {
+    "id": "D07-REV-REF-06",
+    "title": "World Bank WDI — SP.POP.65UP.FE.IN",
+    "kind": "данные",
+    "url": "https://data.worldbank.org/indicator/SP.POP.65UP.FE.IN?locations=JP-NE",
+    "coverage": {
+      "D-07": "Абсолютная численность группы 65UP / FE в Японии и Нигере, 2023 год."
+    }
+  },
+  {
+    "id": "D07-REV-REF-07",
+    "title": "World Bank DataBank — Age dependency ratio",
+    "kind": "справка",
+    "url": "https://databank.worldbank.org/metadataglossary/population-estimates-and-projections/series/SP.POP.DPND",
+    "coverage": {
+      "D-07": "Как рассчитывать отношение 0–14 и 65+ к численности 15–64."
+    }
+  },
+  {
+    "id": "D07-REV-REF-08",
+    "title": "UNFPA — Demographic dividend",
+    "kind": "справка",
+    "url": "https://www.unfpa.org/demographic-dividend?page=0",
+    "coverage": {
+      "D-07": "Определение как потенциал и роль здоровья, образования и занятости."
+    }
+  },
+  {
+    "id": "D07-REV-REF-09",
+    "title": "Bloom, Williamson (1998) — Demographic Transitions and Economic Miracles in Emerging Asia",
+    "kind": "исследование",
+    "url": "https://academic.oup.com/wber/article-abstract/12/3/419/1632238",
+    "coverage": {
+      "D-07": "Возрастной состав как одна из переменных модели экономического роста Восточной Азии в 1965–1990 годах."
     }
   }
 ]
