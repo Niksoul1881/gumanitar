@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="810" height="570" viewBox="0 0 810 570" role="img" aria-labelledby="t d">
+<title id="t">Судоходство в зоне Полярного кодекса, два показателя PAME</title>
+<desc id="d">В 2013 и 2025 году 1298 и 1812 уникальных судов, пройденные расстояния 6,1 и 11,9 миллиона морских миль. Панели имеют разные шкалы.</desc>
+<rect width="810" height="570" rx="20" fill="#eef4f3"/><g font-family="system-ui, sans-serif">
+<text x="31" y="43" font-size="26" fill="#243f45" font-weight="760">Арктика: число судов и пройденное расстояние</text>
+<text x="31" y="74" font-size="16" fill="#243f45" font-weight="500">Зона Полярного кодекса. Отдельная шкала для каждого показателя.</text>
+<text x="31" y="129" font-size="20" fill="#243f45" font-weight="720">А. Уникальные суда, единиц</text>
+<text x="31" y="176" font-size="17" fill="#243f45" font-weight="650">2013</text>
+<rect x="122" y="156" width="337.48" height="27" rx="4" fill="#7d9bb2"/>
+<text x="470.48" y="176" font-size="17" fill="#243f45" font-weight="750">1 298</text>
+<text x="31" y="228" font-size="17" fill="#243f45" font-weight="650">2025</text>
+<rect x="122" y="208" width="471.12" height="27" rx="4" fill="#23746e"/>
+<text x="604.12" y="228" font-size="17" fill="#243f45" font-weight="750">1 812</text>
+<text x="31" y="330" font-size="20" fill="#243f45" font-weight="720">Б. Суммарное расстояние, млн морских миль</text>
+<text x="31" y="377" font-size="17" fill="#243f45" font-weight="650">2013</text>
+<rect x="122" y="357" width="244.00" height="27" rx="4" fill="#7d9bb2"/>
+<text x="377.0" y="377" font-size="17" fill="#243f45" font-weight="750">6,1</text>
+<text x="31" y="429" font-size="17" fill="#243f45" font-weight="650">2025</text>
+<rect x="122" y="409" width="476.00" height="27" rx="4" fill="#23746e"/>
+<text x="609.0" y="429" font-size="17" fill="#243f45" font-weight="750">11,9</text>
+<text x="31" y="506" font-size="18" fill="#243f45" font-weight="700">Ни один из этих рядов не измеряет тонны сквозного груза.</text>
+<text x="31" y="541" font-size="16" fill="#243f45" font-weight="500">Источник: PAME, Arctic Ship Traffic Data, сравнение 2013 и 2025.</text>
+</g></svg>

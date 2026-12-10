@@ -2760,5 +2760,17 @@
     "credit": "Данные BLS OEWS, май 2024. Авторская графика.",
     "url": "https://www.bls.gov/regions/west/news-release/2025/occupationalemploymentandwages_sanjose_20250501.htm",
     "license": "CC BY 4.0"
+  },
+  "D-15.svg": {
+    "kind": "scheme",
+    "credit": "Авторская условная схема исторических оптик по Евразии.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
+  },
+  "D-15-fig5-arctic-shipping.svg": {
+    "kind": "data-figure",
+    "credit": "Данные PAME Arctic Ship Traffic Data. Авторская графика.",
+    "url": "https://pame.is/ourwork/arctic-shipping/astd/",
+    "license": "CC BY 4.0"
   }
 }

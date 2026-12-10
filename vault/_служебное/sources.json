@@ -2058,7 +2058,7 @@
     "url": "https://www.jstor.org/stable/1775498",
     "kind": "справочный источник",
     "coverage": {
-      "D-15": "Исходная статья об осевой области Евразии."
+      "D-15": "Положение внутренней Евразии и историческая гипотеза о сухопутной связности."
     }
   },
   {
@@ -2066,18 +2066,14 @@
     "title": "Spykman. The Geography of the Peace",
     "url": "https://books.google.co.in/books/about/The_Geography_of_the_Peace.html?id=YpWDAAAAMAAJ",
     "kind": "справочный источник",
-    "coverage": {
-      "D-15": "Библиографическая карточка и указатель понятий, включая Римленд."
-    }
+    "coverage": {}
   },
   {
     "id": "PAME-ARCTIC-UNIQUE-SHIPS",
     "title": "PAME. Arctic Shipping: Small vessels in the Arctic",
     "url": "https://www.pame.is/news/arctic-shipping-pame-publishes-report-on-small-vessels-in-the-arctic/",
     "kind": "справочный источник",
-    "coverage": {
-      "D-15": "Число уникальных судов в 2013 и 2023 годах."
-    }
+    "coverage": {}
   },
   {
     "id": "RU-SETTLEMENT-TRANSFORMATION",
@@ -22053,6 +22049,42 @@
     "url": "https://www.journals.uchicago.edu/doi/10.1086/653714",
     "coverage": {
       "D-14": "Сравнение выбранных и ближайших альтернативных площадок крупных промышленных открытий."
+    }
+  },
+  {
+    "id": "D15-REV-REF-02",
+    "title": "Nicholas Spykman — The Geography of the Peace, 1944",
+    "kind": "Первоисточник",
+    "url": "https://onlinebooks.library.upenn.edu/webbin/book/lookupid?key=ha001433052",
+    "coverage": {
+      "D-15": "Библиографическая запись и электронное издание книги о роли прибрежного пояса Евразии."
+    }
+  },
+  {
+    "id": "D15-REV-REF-03",
+    "title": "PAME — Arctic Ship Traffic Data, сравнение 2013 и 2025",
+    "kind": "Данные",
+    "url": "https://pame.is/ourwork/arctic-shipping/astd/",
+    "coverage": {
+      "D-15": "Уникальные суда, суммарные морские мили, географический охват и рыболовная категория."
+    }
+  },
+  {
+    "id": "D15-REV-REF-04",
+    "title": "PAME — Arctic Shipping Update, срез 2013–2023 годов",
+    "kind": "Данные",
+    "url": "https://www.pame.is/news/arctic-shipping-update-37-increase-in-ships-in-the-arctic-over-10-years/",
+    "coverage": {
+      "D-15": "Сопоставление предыдущего выпуска, определение уникального судна и дистанция."
+    }
+  },
+  {
+    "id": "D15-REV-REF-05",
+    "title": "NSIDC — Arctic sea ice extent levels off; 2024 minimum set",
+    "kind": "Данные",
+    "url": "https://nsidc.org/sea-ice-today/analyses/arctic-sea-ice-extent-levels-2024-minimum-set",
+    "coverage": {
+      "D-15": "Годовые минимумы протяжённости морского льда 2024 и 2012 годов."
     }
   }
 ]
