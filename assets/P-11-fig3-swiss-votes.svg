@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="585" viewBox="0 0 640 585" role="img" aria-labelledby="tit desc">
+<title id="tit">Явка и голоса «за» на двух федеральных референдумах Швейцарии</title>
+<desc id="desc">Доля за 33,1 процента в 1959, 65,7 в 1971. Явка 66,7 и 57,7 процента. Два ряда имеют разные знаменатели.</desc>
+<rect width="640" height="585" rx="20" fill="#faf7ed"/>
+<g font-family="Arial, sans-serif">
+<text x="34" y="46" font-size="27" font-weight="700" fill="#231933">Два показателя, два знаменателя</text>
+<text x="35" y="79" font-size="20" fill="#4a4155">Швейцария · референдумы о праве женщин голосовать</text>
+<text x="35" y="118" font-size="25" font-weight="700" fill="#231933">Доля голосов «за»</text>
+<text x="35" y="147" font-size="18" fill="#4a4155">Среди действительных голосов «за» и «против»</text>
+<text x="35" y="181" font-size="19" fill="#231933">1959</text>
+<rect x="107" y="163" width="390" height="23" rx="5" fill="#e6dedf"/>
+<rect x="107" y="163" width="129.09" height="23" rx="5" fill="#705178"/>
+<text x="249.09" y="181" font-size="18" font-weight="700" fill="#231933">33,1 %</text>
+<text x="35" y="224" font-size="19" fill="#231933">1971</text>
+<rect x="107" y="206" width="390" height="23" rx="5" fill="#e6dedf"/>
+<rect x="107" y="206" width="256.23" height="23" rx="5" fill="#287667"/>
+<text x="376.23" y="224" font-size="18" font-weight="700" fill="#231933">65,7 %</text>
+<text x="107" y="269" font-size="15" fill="#4a4155">0 %</text><text x="497" y="269" text-anchor="end" font-size="15" fill="#4a4155">100 %</text>
+<text x="35" y="303" font-size="25" font-weight="700" fill="#231933">Явка</text>
+<text x="35" y="332" font-size="18" fill="#4a4155">Среди мужчин с правом голоса</text>
+<text x="35" y="366" font-size="19" fill="#231933">1959</text>
+<rect x="107" y="348" width="390" height="23" rx="5" fill="#e6dedf"/>
+<rect x="107" y="348" width="260.13" height="23" rx="5" fill="#705178"/>
+<text x="380.13" y="366" font-size="18" font-weight="700" fill="#231933">66,7 %</text>
+<text x="35" y="409" font-size="19" fill="#231933">1971</text>
+<rect x="107" y="391" width="390" height="23" rx="5" fill="#e6dedf"/>
+<rect x="107" y="391" width="225.03" height="23" rx="5" fill="#287667"/>
+<text x="345.03" y="409" font-size="18" font-weight="700" fill="#231933">57,7 %</text>
+<text x="107" y="454" font-size="15" fill="#4a4155">0 %</text><text x="497" y="454" text-anchor="end" font-size="15" fill="#4a4155">100 %</text>
+<line x1="35" x2="605" y1="493" y2="493" stroke="#ad9eac"/>
+<text x="35" y="523" font-size="19" fill="#4a4155">На обоих голосованиях электорат состоял из мужчин.</text>
+<text x="35" y="551" font-size="17" fill="#4a4155">Источник · Федеральное статистическое ведомство Швейцарии</text>
+</g></svg>
