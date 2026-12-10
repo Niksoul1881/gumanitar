@@ -136,9 +136,10 @@
     "url": "https://github.com/Niksoul1881/gumanitar/commit/803e92b12a1c3efb4e10ac6f9ffbc4aa18b056e4"
   },
   "G-04.svg": {
-    "kind": "illustrative",
-    "credit": "Схема условного материка, не карта реального региона.",
-    "url": "https://github.com/Niksoul1881/gumanitar/commit/aadd59f95661b2d1dffba2b19e703533019fbfbf"
+    "kind": "scheme",
+    "credit": "Авторская учебная схема материка и морских связей.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
   },
   "M-03.svg": {
     "kind": "illustrative",
@@ -2395,6 +2396,12 @@
     "kind": "data-figure",
     "credit": "SIPRI, выпуск за апрель 2025 года, табл. 1, пять верхних строк за 2024 год.",
     "url": "https://www.sipri.org/sites/default/files/2025-04/2504_fs_milex_2024.pdf",
+    "license": "CC BY 4.0"
+  },
+  "G-04-fig3-suez-map.svg": {
+    "kind": "data-figure",
+    "credit": "Natural Earth Land 1:110m, v5.1.2, public domain. Линии и оформление автора проекта.",
+    "url": "https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_110m_land.geojson",
     "license": "CC BY 4.0"
   }
 }

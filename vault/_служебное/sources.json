@@ -9589,7 +9589,8 @@
       "X-25": "Общественное достояние для физической геометрии карты.",
       "X-26": "Общественное достояние для физической геометрии карты.",
       "H-06": "Условия повторного использования берегового контура.",
-      "H-08": "Право использования основы авторской карты."
+      "H-08": "Право использования основы авторской карты.",
+      "G-04": "Открытый статус картографических данных (public domain)."
     }
   },
   {
@@ -20394,6 +20395,60 @@
     "url": "https://eur-lex.europa.eu/eli/treaty/tfeu_2016/art_3/oj/eng",
     "coverage": {
       "G-03": "Общая торговая политика среди областей исключительной компетенции ЕС."
+    }
+  },
+  {
+    "id": "G04-REV-REF-01",
+    "title": "А. Т. Мэхэн, The Influence of Sea Power upon History, глава I",
+    "kind": "первоисточник",
+    "url": "https://www.gutenberg.org/files/13529/13529-h/13529-h.htm",
+    "coverage": {
+      "G-04": "Условия морской силы по первому изданию, включая положение, берег, население и роль институтов."
+    }
+  },
+  {
+    "id": "G04-REV-REF-03",
+    "title": "Х. Маккиндер, Democratic Ideals and Reality, 1919",
+    "kind": "первоисточник",
+    "url": "https://www.loc.gov/resource/gdcmassbookdig.democraticideals00mack/?st=gallery",
+    "coverage": {
+      "G-04": "Отдельная публикация о развитии концепции Хартленда."
+    }
+  },
+  {
+    "id": "G04-REV-REF-05",
+    "title": "Научная публикация о классической геополитике и Римленде",
+    "kind": "исследовательская статья",
+    "url": "https://compass.onlinelibrary.wiley.com/doi/10.1111/gec3.12583",
+    "coverage": {
+      "G-04": "Рамка Спайкмена и периферийные районы Евразии."
+    }
+  },
+  {
+    "id": "G04-REV-REF-06",
+    "title": "Национальная библиотека Франции, запись о The Geography of the Peace",
+    "kind": "источниковая справка",
+    "url": "https://catalogue.bnf.fr/ark%3A/12148/cb313962733",
+    "coverage": {
+      "G-04": "Библиографическая проверка заглавия и года. Не источник цитат из книги."
+    }
+  },
+  {
+    "id": "G04-REV-REF-07",
+    "title": "UNCTAD, Review of Maritime Transport 2024, с исправлением",
+    "kind": "данные",
+    "url": "https://digitallibrary.un.org/record/4092120/files/UNCTAD_RMT_2024--UNCTAD_RMT_2024_Corr.1-EN.pdf#page=51",
+    "coverage": {
+      "G-04": "Исторические сравнения по Суэцу, Аденскому заливу и Панаме, глава II."
+    }
+  },
+  {
+    "id": "G04-REV-REF-08",
+    "title": "Natural Earth, Land 1:110m, выпуск 5.1.2",
+    "kind": "данные",
+    "url": "https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_110m_land.geojson",
+    "coverage": {
+      "G-04": "Набор геометрий суши для картографической основы рисунка 3."
     }
   }
 ]
