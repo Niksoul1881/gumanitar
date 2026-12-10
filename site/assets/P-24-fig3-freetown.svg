@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="310" viewBox="0 0 740 310" role="img" aria-labelledby="title description">
+<title id="title">Фритаун: поступления имущественного налога</title>
+<desc id="description">2017 год 4,25; 2020 год 15</desc>
+<rect width="740" height="310" rx="18" fill="#fbfaf6"/>
+<g font-family="system-ui, sans-serif" fill="#202c39">
+<text x="30" y="46" font-size="26" font-weight="700">Фритаун: поступления имущественного налога</text>
+<text x="30" y="76" font-size="19">Миллиарды номинальных леоне</text>
+<path d="M230.0 99V214" stroke="#6c7477"/><text x="230.0" y="237" text-anchor="middle" font-size="17">0</text>
+<path d="M363.8 99V214" stroke="#dde2df"/><text x="363.8" y="237" text-anchor="middle" font-size="17">5</text>
+<path d="M497.6 99V214" stroke="#dde2df"/><text x="497.6" y="237" text-anchor="middle" font-size="17">10</text>
+<path d="M631.5 99V214" stroke="#dde2df"/><text x="631.5" y="237" text-anchor="middle" font-size="17">15</text>
+<text x="30" y="131" font-size="20">2017 год</text><rect x="230" y="111" width="113.75" height="26" rx="3" fill="#536e94"/><text x="351.8" y="131" font-size="19" font-weight="700">4,25</text>
+<text x="30" y="189" font-size="20">2020 год</text><rect x="230" y="169" width="401.47" height="26" rx="3" fill="#24796c"/><text x="639.5" y="189" font-size="19" font-weight="700">15</text>
+<text x="30" y="280" font-size="17">Две кассовые точки, не оценка эффекта реформы</text></g></svg>

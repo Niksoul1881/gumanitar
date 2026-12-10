@@ -2330,5 +2330,23 @@
     "credit": "IFES ElectionGuide, 5 июля 2024 года. Доли среди двух опубликованных кандидатских итогов.",
     "url": "https://electionguide.org/elections/id/4488/",
     "license": "CC BY 4.0"
+  },
+  "P-24.svg": {
+    "kind": "scheme",
+    "credit": "География и налоговый учёт трёх вымышленных районов.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
+  },
+  "P-24-fig3-freetown.svg": {
+    "kind": "data-figure",
+    "credit": "Addis Tax Initiative по сведениям Freetown City Council. Поступления за 2017 и 2020 годы.",
+    "url": "https://www.addistaxinitiative.net/sites/default/files/resources/Executive%20Summary.pdf#page=3",
+    "license": "CC BY 4.0"
+  },
+  "P-24-fig4-kananga.svg": {
+    "kind": "data-figure",
+    "credit": "Вайгель, QJE. Уплата контрольной группой и группой кампании, 0,1 и 11,6 процента.",
+    "url": "https://academic.oup.com/qje/article/135/4/1849/5851770",
+    "license": "CC BY 4.0"
   }
 }

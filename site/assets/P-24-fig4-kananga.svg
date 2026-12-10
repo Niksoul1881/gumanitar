@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="310" viewBox="0 0 740 310" role="img" aria-labelledby="title description">
+<title id="title">Кананга: кто заплатил имущественный налог</title>
+<desc id="description">Контроль 0,1 %; Кампания 11,6 %</desc>
+<rect width="740" height="310" rx="18" fill="#fbfaf6"/>
+<g font-family="system-ui, sans-serif" fill="#202c39">
+<text x="30" y="46" font-size="26" font-weight="700">Кананга: кто заплатил имущественный налог</text>
+<text x="30" y="76" font-size="19">Доля уплаты, %</text>
+<path d="M230.0 99V214" stroke="#6c7477"/><text x="230.0" y="237" text-anchor="middle" font-size="17">0</text>
+<path d="M327.5 99V214" stroke="#dde2df"/><text x="327.5" y="237" text-anchor="middle" font-size="17">3</text>
+<path d="M425.0 99V214" stroke="#dde2df"/><text x="425.0" y="237" text-anchor="middle" font-size="17">6</text>
+<path d="M522.5 99V214" stroke="#dde2df"/><text x="522.5" y="237" text-anchor="middle" font-size="17">9</text>
+<path d="M620.0 99V214" stroke="#dde2df"/><text x="620.0" y="237" text-anchor="middle" font-size="17">12</text>
+<text x="30" y="131" font-size="20">Контроль</text><rect x="230" y="111" width="3.25" height="26" rx="3" fill="#536e94"/><text x="241.2" y="131" font-size="19" font-weight="700">0,1 %</text>
+<text x="30" y="189" font-size="20">Кампания</text><rect x="230" y="169" width="377.00" height="26" rx="3" fill="#24796c"/><text x="615.0" y="189" font-size="19" font-weight="700">11,6 %</text>
+<text x="30" y="280" font-size="17">Сравнение групп по назначению кампании</text></g></svg>

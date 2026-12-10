@@ -109,7 +109,8 @@
     "coverage": {
       "O-11": "Три идеальных типа легитимного господства.",
       "O-07": "Определение государства через территорию и претензию на монополию легитимного физического принуждения.",
-      "P-02": "Вводное различение оснований повиновения и претензии на легитимность."
+      "P-02": "Вводное различение оснований повиновения и претензии на легитимность.",
+      "P-24": "Территория и претензия на монополию легитимного применения физической силы."
     }
   },
   {
@@ -1046,8 +1047,7 @@
     "kind": "исследование",
     "url": "https://www.nber.org/papers/w13028",
     "coverage": {
-      "P-03": "Модель вложений в правовые и фискальные возможности.",
-      "P-24": "Различение правовой и фискальной способности."
+      "P-03": "Модель вложений в правовые и фискальные возможности."
     }
   },
   {
@@ -1409,9 +1409,7 @@
     "title": "IMF. Political Institutions, State Building, and Tax Capacity",
     "url": "https://www.elibrary.imf.org/view/journals/001/2016/233/article-A001-en.xml",
     "kind": "исследование",
-    "coverage": {
-      "P-24": "Взаимодействие налоговой, правовой и административной способностей."
-    }
+    "coverage": {}
   },
   {
     "id": "AJR-COLONIAL-ORIGINS",
@@ -20138,6 +20136,69 @@
     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A52024SC0696",
     "coverage": {
       "P-23": "Итоги муниципальных выборов и контекст местных и общенациональных институтов."
+    }
+  },
+  {
+    "id": "P24-REV-REF-01",
+    "title": "Тимоти Бесли и Торстен Перссон. The Origins of State Capacity",
+    "kind": "Исследование",
+    "url": "https://pubs.aeaweb.org/doi/abs/10.1257/aer.99.4.1218",
+    "coverage": {
+      "P-24": "Модель вложений в фискальную и правовую способность и их взаимодополнение."
+    }
+  },
+  {
+    "id": "P24-REV-REF-03",
+    "title": "МВФ. Building Tax Capacity in Developing Countries",
+    "kind": "Исследование",
+    "url": "https://www.elibrary.imf.org/view/journals/006/2023/006/article-A001-en.xml",
+    "coverage": {
+      "P-24": "Налоговая политика, администрирование и модельная оценка потенциала и усилия."
+    }
+  },
+  {
+    "id": "P24-REV-REF-04",
+    "title": "ICTD и IGC. Piloting a Points-Based Valuation in Freetown",
+    "kind": "Исследование",
+    "url": "https://ictd.ac/publication/simplifying-property-tax-administration-africa-piloting-points-based-valuation-freetown-sierra-leone/",
+    "coverage": {
+      "P-24": "Пилот балльной оценки недвижимости и местные условия его внедрения."
+    }
+  },
+  {
+    "id": "P24-REV-REF-05",
+    "title": "Addis Tax Initiative. Кейс имущественного налога Фритауна",
+    "kind": "Обзор",
+    "url": "https://www.addistaxinitiative.net/sites/default/files/resources/Executive%20Summary.pdf#page=3",
+    "coverage": {
+      "P-24": "Номинальные поступления 2017 и 2020 годов и отдельно оценочный потенциал."
+    }
+  },
+  {
+    "id": "P24-REV-REF-06",
+    "title": "African Tax Administration Forum. Property Tax Reform: Lessons from Freetown",
+    "kind": "Обзор",
+    "url": "https://ataftax.org/wp-content/uploads/2023/01/Property_Tax_Reform_Lessons_from_Freetown_ENG.pdf#page=4",
+    "coverage": {
+      "P-24": "Рост числа объектов в реестре к концу этапа поиска, не число оплат."
+    }
+  },
+  {
+    "id": "P24-REV-REF-07",
+    "title": "IDS. Collaborating to reform Freetown’s property tax system",
+    "kind": "Обзор",
+    "url": "https://www.ids.ac.uk/opinions/collaborating-to-reform-freetowns-property-tax-system/",
+    "coverage": {
+      "P-24": "Начало доставки счетов и пауза для пересмотра общенациональных рекомендаций."
+    }
+  },
+  {
+    "id": "P24-REV-REF-08",
+    "title": "Джонатан Вайгель. The Participation Dividend of Taxation",
+    "kind": "Первичный источник",
+    "url": "https://academic.oup.com/qje/article/135/4/1849/5851770",
+    "coverage": {
+      "P-24": "Эксперимент Кананги. Уплата 0,1 и 11,6 %, участие примерно +5 процентных пунктов."
     }
   }
 ]
