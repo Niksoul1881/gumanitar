@@ -723,5 +723,20 @@
         "sha256": "495a53633a95a7184899e4d0d3290a9728fc66ef33fb5d6b4457048b7c775e25"
       }
     ]
+  },
+  "H-28-india.png": {
+    "original": "10e7ce1ed777ee814ae78538301adec9c281ef95dff485c2d7ccf1466bde315a",
+    "variants": [
+      {
+        "file": "H-28-india-af1d4114a613-480.webp",
+        "width": 480,
+        "sha256": "42ee49f21dfaa6bdb376b9510dffb8e96ece0400bd91efeae2aa96e953c54341"
+      },
+      {
+        "file": "H-28-india-af1d4114a613-1137.webp",
+        "width": 1137,
+        "sha256": "fde6ce6c082c5f750f77c06935341c71707c67beaaf9efd82662661f2c7c2c6a"
+      }
+    ]
   }
 }
