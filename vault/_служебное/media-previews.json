@@ -838,5 +838,30 @@
         "sha256": "cb4b7d917f474409225dd3929f74f52a5c602fe0a027e715df185591da22101d"
       }
     ]
+  },
+  "H-34-armistice.png": {
+    "original": "f480c78516fac158a6032ad49275f7aebb9e229a83b5e73621861b593d0f118e",
+    "variants": [
+      {
+        "file": "H-34-armistice-e3d99cc2c46a-500.webp",
+        "width": 500,
+        "sha256": "e3d99cc2c46af5c81c8f6528737cdc8aa174f4e156e6044a47cee5afc4ac423f"
+      }
+    ]
+  },
+  "H-34-schabowski.png": {
+    "original": "c608197d4388ff5c0fdcc2d7d1aa1a6f4b7e97658ca208681521e885324e9dfe",
+    "variants": [
+      {
+        "file": "H-34-schabowski-23ea7ac40034-480.webp",
+        "width": 480,
+        "sha256": "a4d53a05467ca751863fe0f9b238546f4517d8a02630b43c3b3ce7d13dd479ec"
+      },
+      {
+        "file": "H-34-schabowski-23ea7ac40034-798.webp",
+        "width": 798,
+        "sha256": "92e2b33b43c2cd84967a2cd13f7512091efaf33ae6811b01528e04a503faee64"
+      }
+    ]
   }
 }

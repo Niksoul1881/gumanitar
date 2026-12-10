@@ -214,7 +214,8 @@
     "kind": "первичный международный документ",
     "url": "https://www.nato.int/en/about-us/official-texts-and-resources/official-texts/1949/04/04/the-north-atlantic-treaty",
     "coverage": {
-      "O-12": "Условия помощи, выбор формы действий и географический охват в статьях 5–6."
+      "O-12": "Условия помощи, выбор формы действий и географический охват в статьях 5–6.",
+      "H-34": "Ссылка в H-34: Североатлантический договор, ст. 5"
     }
   },
   {
@@ -4734,9 +4735,7 @@
     "title": "Office of the Historian. Foreword, 1981–1988",
     "kind": "первичный, библиотечный или исследовательский источник",
     "url": "https://history.state.gov/milestones/1981-1988/foreword",
-    "coverage": {
-      "H-34": "Распад СССР как один из рубежей конца холодной войны и спор о его причинах."
-    }
+    "coverage": {}
   },
   {
     "id": "ELLMAN-SOVIET-INDUSTRY",
@@ -4798,8 +4797,7 @@
     "kind": "первичный, статистический или исследовательский источник",
     "url": "https://history.state.gov/milestones/1989-1992/collapse-soviet-union",
     "coverage": {
-      "H-36": "Августовский путч и декабрьские решения о новом порядке.",
-      "H-34": "Связь, но не тождество перемен в Восточной Европе и распада СССР."
+      "H-36": "Августовский путч и декабрьские решения о новом порядке."
     }
   },
   {
@@ -6854,36 +6852,28 @@
     "title": "Office of the Historian — Начало Корейской войны, международное участие и перемирие",
     "kind": "дипломатический или исторический источник",
     "url": "https://history.state.gov/milestones/1945-1952/korean-war/1000",
-    "coverage": {
-      "H-34": "Начало Корейской войны, международное участие и перемирие."
-    }
+    "coverage": {}
   },
   {
     "id": "H34-SRC-05",
     "title": "Office of the Historian — Разрядка, подписание ОСВ-2 без ратификации и возобновление соперничества",
     "kind": "дипломатический или исторический источник",
     "url": "https://history.state.gov/milestones/1969-1976/detente",
-    "coverage": {
-      "H-34": "Разрядка, подписание ОСВ-2 без ратификации и возобновление соперничества."
-    }
+    "coverage": {}
   },
   {
     "id": "H34-SRC-06",
     "title": "Office of the Historian — Различие между договором по ПРО и временным соглашением ОСВ",
     "kind": "дипломатический или исторический источник",
     "url": "https://history.state.gov/milestones/1969-1976/salt?module=inline&pgtype=article",
-    "coverage": {
-      "H-34": "Различие между договором по ПРО и временным соглашением ОСВ."
-    }
+    "coverage": {}
   },
   {
     "id": "H34-SRC-11",
     "title": "ОБСЕ — Принципы Хельсинкского акта, права человека и сотрудничество",
     "kind": "дипломатический или исторический источник",
     "url": "https://www.osce.org/node/650180",
-    "coverage": {
-      "H-34": "Принципы Хельсинкского акта, права человека и сотрудничество."
-    }
+    "coverage": {}
   },
   {
     "id": "H35-SRC-02",
@@ -9856,7 +9846,8 @@
     "kind": "библиографическая справка ООН",
     "url": "https://ask.un.org/faq/378083",
     "coverage": {
-      "X-04": "Продолжение членства в ООН и письмо от 24 декабря."
+      "X-04": "Продолжение членства в ООН и письмо от 24 декабря.",
+      "H-34": "Ссылка в H-34: Архив ООН, письмо о членстве"
     }
   },
   {
@@ -15031,6 +15022,312 @@
     "url": "https://documents1.worldbank.org/curated/en/847071468037529517/pdf/multi0page.pdf#page=31",
     "coverage": {
       "H-33": "Всемирный банк, таблица 1 по записям Ghana Cocoa Marketing Board"
+    }
+  },
+  {
+    "id": "H34-REV-01",
+    "title": "Федеральный архив Германии",
+    "kind": "источник главы H-34",
+    "url": "https://www.bundesarchiv.de/themen-entdecken/online-entdecken/storys/die-stasi-im-jahr-1989/november-1989/",
+    "coverage": {
+      "H-34": "Ссылка в H-34: Федеральный архив Германии"
+    }
+  },
+  {
+    "id": "H34-REV-02",
+    "title": "Декларация 1991 года",
+    "kind": "источник главы H-34",
+    "url": "https://base.garant.ru/74619820/",
+    "coverage": {
+      "H-34": "Ссылка в H-34: Декларация 1991 года"
+    }
+  },
+  {
+    "id": "H34-REV-05",
+    "title": "Национальный архив США, послание Трумэна",
+    "kind": "источник главы H-34",
+    "url": "https://www.archives.gov/milestone-documents/truman-doctrine",
+    "coverage": {
+      "H-34": "Ссылка в H-34: Национальный архив США, послание Трумэна"
+    }
+  },
+  {
+    "id": "H34-REV-06",
+    "title": "Национальный архив США, закон о восстановлении Европы",
+    "kind": "источник главы H-34",
+    "url": "https://www.archives.gov/milestone-documents/marshall-plan",
+    "coverage": {
+      "H-34": "Ссылка в H-34: Национальный архив США, закон о восстановлении Европы"
+    }
+  },
+  {
+    "id": "H34-REV-08",
+    "title": "МИД Польши, подлинник Варшавского договора",
+    "kind": "источник главы H-34",
+    "url": "https://www.gov.pl/web/diplomacy/the-original-of-the-so-called-warsaw-pact-is-handed-over-to-the-polish-central-archives-of-modern-records",
+    "coverage": {
+      "H-34": "Ссылка в H-34: МИД Польши, подлинник Варшавского договора"
+    }
+  },
+  {
+    "id": "H34-REV-09",
+    "title": "Национальный архив США, история и документы перемирия",
+    "kind": "источник главы H-34",
+    "url": "https://www.archives.gov/milestone-documents/armistice-agreement-restoration-south-korean-state",
+    "coverage": {
+      "H-34": "Ссылка в H-34: Национальный архив США, история и документы перемирия"
+    }
+  },
+  {
+    "id": "H34-REV-10",
+    "title": "DocsTeach, документ и транскрипция",
+    "kind": "источник главы H-34",
+    "url": "https://docsteach.org/document/korean-war-armistice/",
+    "coverage": {
+      "H-34": "Ссылка в H-34: DocsTeach, документ и транскрипция"
+    }
+  },
+  {
+    "id": "H34-REV-11",
+    "title": "УВКПЧ ООН, доклад о разделённых семьях",
+    "kind": "источник главы H-34",
+    "url": "https://seoul.ohchr.org/sites/default/files/2022-01/Report_TORN_APART_1.pdf#page=8",
+    "coverage": {
+      "H-34": "Ссылка в H-34: УВКПЧ ООН, доклад о разделённых семьях"
+    }
+  },
+  {
+    "id": "H34-REV-12",
+    "title": "Архив ООН, программа восстановления Кореи",
+    "kind": "источник главы H-34",
+    "url": "https://archives.un.org/en/content/united-nations-korean-reconstruction-agency-unkra",
+    "coverage": {
+      "H-34": "Ссылка в H-34: Архив ООН, программа восстановления Кореи"
+    }
+  },
+  {
+    "id": "H34-REV-13",
+    "title": "МИД Индонезии, опись речей и коммюнике",
+    "kind": "источник главы H-34",
+    "url": "https://perpustakaan.kemlu.go.id/index.php?id=9425&keywords=&p=show_detail",
+    "coverage": {
+      "H-34": "Ссылка в H-34: МИД Индонезии, опись речей и коммюнике"
+    }
+  },
+  {
+    "id": "H34-REV-14",
+    "title": "Коммюнике, список делегаций и раздел A",
+    "kind": "источник главы H-34",
+    "url": "https://www.geschichte-menschenrechte.de/assets/Download/Bandung-Erklaerung.pdf#page=1",
+    "coverage": {
+      "H-34": "Ссылка в H-34: Коммюнике, список делегаций и раздел A"
+    }
+  },
+  {
+    "id": "H34-REV-15",
+    "title": "Коммюнике, раздел о мире и сотрудничестве",
+    "kind": "источник главы H-34",
+    "url": "https://www.geschichte-menschenrechte.de/assets/Download/Bandung-Erklaerung.pdf#page=5",
+    "coverage": {
+      "H-34": "Ссылка в H-34: Коммюнике, раздел о мире и сотрудничестве"
+    }
+  },
+  {
+    "id": "H34-REV-16",
+    "title": "МИД Сербии, история движения",
+    "kind": "источник главы H-34",
+    "url": "https://mfa.rs/en/foreign-policy/serbia-international-organizations/non-aligned-movement",
+    "coverage": {
+      "H-34": "Ссылка в H-34: МИД Сербии, история движения"
+    }
+  },
+  {
+    "id": "H34-REV-17",
+    "title": "История движения, авторы саммита в Уганде",
+    "kind": "источник главы H-34",
+    "url": "https://www.nam.go.ug/history",
+    "coverage": {
+      "H-34": "Ссылка в H-34: История движения, авторы саммита в Уганде"
+    }
+  },
+  {
+    "id": "H34-REV-19",
+    "title": "Переписка в FRUS, письмо 27 октября",
+    "kind": "источник главы H-34",
+    "url": "https://history.state.gov/historicaldocuments/frus1961-63v06/d67",
+    "coverage": {
+      "H-34": "Ссылка в H-34: Переписка в FRUS, письмо 27 октября"
+    }
+  },
+  {
+    "id": "H34-REV-20",
+    "title": "FRUS, ответ 28 октября",
+    "kind": "источник главы H-34",
+    "url": "https://history.state.gov/historicaldocuments/frus1961-63v06/d68",
+    "coverage": {
+      "H-34": "Ссылка в H-34: FRUS, ответ 28 октября"
+    }
+  },
+  {
+    "id": "H34-REV-21",
+    "title": "Внутреннее обсуждение ответа в Вашингтоне",
+    "kind": "источник главы H-34",
+    "url": "https://history.state.gov/historicaldocuments/frus1961-63v11/d103",
+    "coverage": {
+      "H-34": "Ссылка в H-34: Внутреннее обсуждение ответа в Вашингтоне"
+    }
+  },
+  {
+    "id": "H34-REV-22",
+    "title": "Телеграмма Добрынина",
+    "kind": "источник главы H-34",
+    "url": "https://nsarchive.gwu.edu/document/29362-document-1-soviet-embassy-telegram-soviet-foreign-ministry-ambassador-dobrynin",
+    "coverage": {
+      "H-34": "Ссылка в H-34: Телеграмма Добрынина"
+    }
+  },
+  {
+    "id": "H34-REV-23",
+    "title": "Меморандум Роберта Кеннеди",
+    "kind": "источник главы H-34",
+    "url": "https://history.state.gov/historicaldocuments/frus1961-63v11/d96",
+    "coverage": {
+      "H-34": "Ссылка в H-34: Меморандум Роберта Кеннеди"
+    }
+  },
+  {
+    "id": "H34-REV-24",
+    "title": "Документы Совета Безопасности ООН, материалы Кубы",
+    "kind": "источник главы H-34",
+    "url": "https://digitallibrary.un.org/record/604616/files/S_SUPP_1963_1--%5EOR_SC_1963_I%5E-EN.pdf#page=88",
+    "coverage": {
+      "H-34": "Ссылка в H-34: Документы Совета Безопасности ООН, материалы Кубы"
+    }
+  },
+  {
+    "id": "H34-REV-25",
+    "title": "Переговоры в ООН после обмена письмами",
+    "kind": "источник главы H-34",
+    "url": "https://history.state.gov/historicaldocuments/frus1961-63v11/d259",
+    "coverage": {
+      "H-34": "Ссылка в H-34: Переговоры в ООН после обмена письмами"
+    }
+  },
+  {
+    "id": "H34-REV-26",
+    "title": "FRUS, временное соглашение 1972 года",
+    "kind": "источник главы H-34",
+    "url": "https://history.state.gov/historicaldocuments/frus1969-76v32/d317",
+    "coverage": {
+      "H-34": "Ссылка в H-34: FRUS, временное соглашение 1972 года"
+    }
+  },
+  {
+    "id": "H34-REV-28",
+    "title": "ОБСЕ, статус документа и принципы",
+    "kind": "источник главы H-34",
+    "url": "https://www.osce.org/secretariat/52566",
+    "coverage": {
+      "H-34": "Ссылка в H-34: ОБСЕ, статус документа и принципы"
+    }
+  },
+  {
+    "id": "H34-REV-29",
+    "title": "Текст акта, раздел о принципах",
+    "kind": "источник главы H-34",
+    "url": "https://hrlibrary.umn.edu/osce/new/FINALACT.htm",
+    "coverage": {
+      "H-34": "Ссылка в H-34: Текст акта, раздел о принципах"
+    }
+  },
+  {
+    "id": "H34-REV-30",
+    "title": "Материалы Московской Хельсинкской группы, тематический обзор",
+    "kind": "источник главы H-34",
+    "url": "https://www.csce.gov/publications/thematic-survey-documents-moscow-helsinki-group/",
+    "coverage": {
+      "H-34": "Ссылка в H-34: Материалы Московской Хельсинкской группы, тематический обзор"
+    }
+  },
+  {
+    "id": "H34-REV-31",
+    "title": "Подборка отчётов о соблюдении",
+    "kind": "источник главы H-34",
+    "url": "https://www.csce.gov/publications/reports-helsinki-accords-monitors-soviet-union/",
+    "coverage": {
+      "H-34": "Ссылка в H-34: Подборка отчётов о соблюдении"
+    }
+  },
+  {
+    "id": "H34-REV-32",
+    "title": "Архивная карточка фотографии",
+    "kind": "источник главы H-34",
+    "url": "https://www.bild.bundesarchiv.de/dba/en/search/?query=Bild+183-1989-1109-030",
+    "coverage": {
+      "H-34": "Ссылка в H-34: Архивная карточка фотографии"
+    }
+  },
+  {
+    "id": "H34-REV-33",
+    "title": "Источник изображения",
+    "kind": "источник главы H-34",
+    "url": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1989-1109-030,_Berlin,_Schabowski_auf_Pressekonferenz.jpg",
+    "coverage": {
+      "H-34": "Ссылка в H-34: Источник изображения"
+    }
+  },
+  {
+    "id": "H34-REV-34",
+    "title": "CC BY-SA 3.0 DE",
+    "kind": "источник главы H-34",
+    "url": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+    "coverage": {
+      "H-34": "Ссылка в H-34: CC BY-SA 3.0 DE"
+    }
+  },
+  {
+    "id": "H34-REV-35",
+    "title": "МИД Германии, договор «Два плюс четыре»",
+    "kind": "источник главы H-34",
+    "url": "https://www.auswaertiges-amt.de/en/newsroom/news/110525-2-4-weltdokumenterbe-243674",
+    "coverage": {
+      "H-34": "Ссылка в H-34: МИД Германии, договор «Два плюс четыре»"
+    }
+  },
+  {
+    "id": "H34-REV-36",
+    "title": "Сенат Польши, выборы 1989 года",
+    "kind": "источник главы H-34",
+    "url": "https://www.senat.gov.pl/aktualnoscilista/art%2C16240%2C35-rocznica-pierwszych-wolnych-i-demokratycznych-wyborow-do-senatu-w-1989-r-.html",
+    "coverage": {
+      "H-34": "Ссылка в H-34: Сенат Польши, выборы 1989 года"
+    }
+  },
+  {
+    "id": "H34-REV-37",
+    "title": "Обзор Сейма, институциональные условия",
+    "kind": "источник главы H-34",
+    "url": "https://orka.sejm.gov.pl/przeglad.nsf/0/9E67EA0BC947E78FC12579370043F900/%24File/ps92.pdf#page=59",
+    "coverage": {
+      "H-34": "Ссылка в H-34: Обзор Сейма, институциональные условия"
+    }
+  },
+  {
+    "id": "H34-REV-38",
+    "title": "Германское правительство, хронология объединения",
+    "kind": "источник главы H-34",
+    "url": "https://www.bundeswirtschaftsministerium.de/Redaktion/EN/Dossier/neue-laender.html",
+    "coverage": {
+      "H-34": "Ссылка в H-34: Германское правительство, хронология объединения"
+    }
+  },
+  {
+    "id": "H34-REV-39",
+    "title": "Ежегодник ООН по разоружению, события 1991 года",
+    "kind": "источник главы H-34",
+    "url": "https://digitallibrary.un.org/nanna/record/151375/files/EN-YB-VOL-16-1991.pdf?registerDownload=1&version=1&withMetadata=0&withWatermark=0#page=33",
+    "coverage": {
+      "H-34": "Ссылка в H-34: Ежегодник ООН по разоружению, события 1991 года"
     }
   }
 ]

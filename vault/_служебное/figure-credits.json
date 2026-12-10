@@ -983,5 +983,41 @@
     "credit": "Авторская схема проверки конкурирующих объяснений.",
     "url": "https://history.state.gov/milestones/1945-1952/asia-and-africa",
     "license": "Как у главы."
+  },
+  "H-34.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема пяти хронологических рубежей, без временного масштаба.",
+    "url": "https://history.state.gov/milestones/1953-1960/bandung-conf",
+    "license": "Как у главы."
+  },
+  "H-34-armistice.png": {
+    "kind": "illustrative",
+    "credit": "Национальный архив США, Record Group 11, NAID 5730903. Преамбула перемирия.",
+    "url": "https://docsteach.org/document/korean-war-armistice/",
+    "license": "Общественное достояние, по архивной карточке."
+  },
+  "H-34-schabowski.png": {
+    "kind": "illustrative",
+    "credit": "Bundesarchiv, Bild 183-1989-1109-030 / Thomas Lehmann. Пресс-конференция 9 ноября 1989 года. Перекодировано без кадрирования.",
+    "url": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1989-1109-030,_Berlin,_Schabowski_auf_Pressekonferenz.jpg",
+    "license": "CC BY-SA 3.0 DE."
+  },
+  "H-34-mmd1.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема разных вопросов о холодной войне.",
+    "url": "https://history.state.gov/milestones/1989-1992/fall-of-communism",
+    "license": "Как у главы."
+  },
+  "H-34-mmd2.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема проверки влияния международного обязательства.",
+    "url": "https://resources.osce.org/helsinki-final-act",
+    "license": "Как у главы."
+  },
+  "H-34-mmd3.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема конкурирующих объяснений завершения конфликта.",
+    "url": "https://history.state.gov/milestones/1989-1992/fall-of-communism",
+    "license": "Как у главы."
   }
 }
