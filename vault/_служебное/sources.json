@@ -1252,7 +1252,7 @@
     "url": "https://www.russellsage.org/publications/book/street-level-bureaucracy",
     "kind": "исследование и рекомендации",
     "coverage": {
-      "P-17": "Усмотрение сотрудников на переднем крае государственных услуг."
+      "P-17": "Ограниченные ресурсы и усмотрение сотрудников на переднем крае государственных услуг."
     }
   },
   {
@@ -1261,7 +1261,7 @@
     "url": "https://legalinstruments.oecd.org/en/instruments/OECD-LEGAL-0445/",
     "kind": "исследование и рекомендации",
     "coverage": {
-      "P-17": "Открытый набор по компетенциям и подотчётность госслужбы."
+      "P-17": "Отбор на основе компетенций, прозрачность, качество управления и подотчётность."
     }
   },
   {
@@ -19787,6 +19787,51 @@
     "url": "https://curia.europa.eu/site/upload/docs/application/pdf/2019-06/cp190081en.pdf",
     "coverage": {
       "P-16": "Охват реформы и правовое обоснование результата от 24 июня 2019 года."
+    }
+  },
+  {
+    "id": "P17-REV-REF-02",
+    "title": "Мойнихэн, Хёрд и Харви. Administrative Burden",
+    "kind": "Исследование",
+    "url": "https://doi.org/10.1093/jopart/muu009",
+    "coverage": {
+      "P-17": "Издержки узнавания, психологические издержки и исполнение требований."
+    }
+  },
+  {
+    "id": "P17-REV-REF-03",
+    "title": "Венди Уильямс. Windrush Lessons Learned Review",
+    "kind": "Первичный источник",
+    "url": "https://www.gov.uk/government/publications/windrush-lessons-learned-review",
+    "coverage": {
+      "P-17": "Официальная публикация независимого обзора 19 марта 2020 года."
+    }
+  },
+  {
+    "id": "P17-REV-REF-04",
+    "title": "Венди Уильямс. Windrush Lessons Learned Review: progress update",
+    "kind": "Первичный источник",
+    "url": "https://www.gov.uk/government/publications/windrush-lessons-learned-review-progress-update/windrush-lessons-learned-review-progress-update-accessible",
+    "coverage": {
+      "P-17": "Повторная оценка исполнения рекомендаций и отличие подтверждения статуса от компенсации."
+    }
+  },
+  {
+    "id": "P17-REV-REF-05",
+    "title": "National Audit Office. Handling of the Windrush situation",
+    "kind": "Первичный источник",
+    "url": "https://www.nao.org.uk/reports/handling-of-the-windrush-situation/",
+    "coverage": {
+      "P-17": "Проверка роли ведения дел и информационных систем."
+    }
+  },
+  {
+    "id": "P17-REV-REF-06",
+    "title": "Венди Уильямс. Windrush Lessons Learned Review, полный отчёт",
+    "kind": "Первичный источник",
+    "url": "https://assets.publishing.service.gov.uk/media/5e7dd650e90e0706f7d69cc1/6.5577_HO_Windrush_Lessons_Learned_Review_LoResFinal.pdf",
+    "coverage": {
+      "P-17": "Охват 164 исторических дел, полный доступ к бумажным материалам в 102 случаях и описанные барьеры."
     }
   }
 ]

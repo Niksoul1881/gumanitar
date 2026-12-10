@@ -2275,5 +2275,17 @@
     "credit": "Суд ЕС, Комиссия против Польши, C-619/18, два элемента нарушения судебных гарантий.",
     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=ecli%3AECLI%3AEU%3AC%3A2019%3A531",
     "license": "CC BY 4.0"
+  },
+  "P-17.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема пути от заявления до пересмотра.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
+  },
+  "P-17-fig3-windrush-files.svg": {
+    "kind": "data-figure",
+    "credit": "Отчёт Windrush 2020 года, описание материалов и охвата рассмотренных дел.",
+    "url": "https://assets.publishing.service.gov.uk/media/5e7dd650e90e0706f7d69cc1/6.5577_HO_Windrush_Lessons_Learned_Review_LoResFinal.pdf",
+    "license": "CC BY 4.0"
   }
 }
