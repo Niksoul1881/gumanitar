@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="810" height="430" viewBox="0 0 810 430" role="img" aria-labelledby="t d">
+<title id="t">Пересмотр базы: одна дата, две версии</title><desc id="d">Домохозяйства минус 477807, места коллективного размещения плюс 478046. Чистая сумма плюс 239.</desc>
+<rect width="810" height="430" rx="14" fill="#f3f6f1"/>
+<g font-family="system-ui, sans-serif" fill="#203936">
+<text x="32" y="46" font-weight="700" font-size="29">Пересмотр базы: одна дата, две версии</text>
+<text x="32" y="80" font-size="19">Выпуск 2022 минус выпуск 2021 · жители на 1 апреля 2020 года</text>
+<path d="M119.0 111V302" stroke="#a9bcb7"/>
+<text x="119.0" y="327" font-size="16" text-anchor="middle">−500</text>
+<path d="M261.5 111V302" stroke="#a9bcb7"/>
+<text x="261.5" y="327" font-size="16" text-anchor="middle">−250</text>
+<path d="M404.0 111V302" stroke="#3f6360"/>
+<text x="404.0" y="327" font-size="16" text-anchor="middle">0</text>
+<path d="M546.5 111V302" stroke="#a9bcb7"/>
+<text x="546.5" y="327" font-size="16" text-anchor="middle">250</text>
+<path d="M689.0 111V302" stroke="#a9bcb7"/>
+<text x="689.0" y="327" font-size="16" text-anchor="middle">500</text>
+<text x="34" y="125" font-size="17">Частные домохозяйства</text>
+<rect x="131.7" y="130" width="272.350" height="22" fill="#8b5026"/>
+<text x="121.7" y="147" text-anchor="end" font-size="17" font-weight="700">−477 807</text>
+<text x="34" y="182" font-size="17">Коллективное размещение</text>
+<rect x="404.0" y="187" width="272.486" height="22" fill="#226b74"/>
+<text x="686.5" y="204" text-anchor="start" font-size="17" font-weight="700">+478 046</text>
+<text x="34" y="239" font-size="17">Национальный итог</text>
+<rect x="404.0" y="244" width="0.136" height="22" fill="#226b74"/>
+<text x="414.1" y="261" text-anchor="start" font-size="17" font-weight="700">+239</text>
+<text x="32" y="360" font-size="17">Длина — тыс. человек по горизонтальной оси, подписи — человек.</text>
+<text x="32" y="395" font-size="16">Данные: Бюро переписи США, пересчёт из двух строк таблицы 2.</text>
+</g></svg>
