@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="500" viewBox="0 0 840 500" role="img" aria-labelledby="t d">
+<title id="t">Два исхода эксперимента Trip.com с гибридной работой</title>
+<desc id="d">Доля ушедших: 7,2 процента в контроле и 4,8 процента в гибридной группе. Оценка удовлетворённости работой: 7,84 и 8,19 из 10.</desc>
+<rect width="840" height="500" rx="20" fill="#eef4f3"/><g font-family="system-ui, sans-serif">
+<text x="31" y="43" font-size="25" fill="#243f45" font-weight="760">Гибридная работа: удержание и удовлетворённость</text>
+<text x="31" y="76" font-size="16" fill="#243f45" font-weight="500">Эксперимент Trip.com. Показаны разные метрики на отдельных шкалах.</text>
+<text x="31" y="132" font-size="20" fill="#243f45" font-weight="740">А. Доля ушедших, %</text>
+<text x="31" y="174" font-size="17" fill="#243f45" font-weight="670">Контроль</text>
+<rect x="223" y="154" width="403.20" height="25" rx="4" fill="#6e87a1"/>
+<text x="635.2" y="173" font-size="16" fill="#243f45" font-weight="730">7,2 %</text>
+<text x="31" y="212" font-size="17" fill="#243f45" font-weight="670">Гибридная группа</text>
+<rect x="223" y="192" width="268.80" height="25" rx="4" fill="#28776e"/>
+<text x="500.8" y="211" font-size="16" fill="#243f45" font-weight="730">4,8 %</text>
+<text x="31" y="288" font-size="20" fill="#243f45" font-weight="740">Б. Удовлетворённость работой, баллы из 10</text>
+<text x="31" y="330" font-size="17" fill="#243f45" font-weight="670">Контроль</text>
+<rect x="223" y="310" width="439.04" height="25" rx="4" fill="#6e87a1"/>
+<text x="671.04" y="329" font-size="16" fill="#243f45" font-weight="730">7,84</text>
+<text x="31" y="368" font-size="17" fill="#243f45" font-weight="670">Гибридная группа</text>
+<rect x="223" y="348" width="458.64" height="25" rx="4" fill="#28776e"/>
+<text x="690.64" y="367" font-size="16" fill="#243f45" font-weight="730">8,19</text>
+<text x="31" y="459" font-size="16" fill="#243f45" font-weight="500">Источник: Bloom, Han и Liang, Nature, 2024. Гибрид — два дня дома.</text>
+</g></svg>
