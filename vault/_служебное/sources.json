@@ -1852,9 +1852,7 @@
     "title": "UN DESA. International Migrant Stock 2024: Key facts and figures",
     "url": "https://www.un.org/development/desa/pd/sites/www.un.org.development.desa.pd/files/undesa_pd_2025_intlmigstock_2024_key_facts_and_figures_advance-unedited.pdf",
     "kind": "статистический источник",
-    "coverage": {
-      "D-05": "Оценки численности и доли мигрантов в населении мира, 1990 и 2024."
-    }
+    "coverage": {}
   },
   {
     "id": "UNDESA-MIG-STOCK",
@@ -1862,7 +1860,7 @@
     "url": "https://www.un.org/development/desa/pd/content/international-migrant-stock/",
     "kind": "статистический источник",
     "coverage": {
-      "D-05": "Охват набора и методология оценки."
+      "D-05": "Охват выпуска ряда запаса международных мигрантов."
     }
   },
   {
@@ -21705,6 +21703,42 @@
     "url": "https://ecuip.lib.uchicago.edu/diglib/social/cityofneighborhoods/southlakefront/con_southlakefront-history-08.html",
     "coverage": {
       "D-04": "Перестройка территории, голосования и включение Гайд-Парка в Чикаго в 1889 году."
+    }
+  },
+  {
+    "id": "D05-REV-REF-02",
+    "title": "United Nations Statistics Division — UNData technical notes",
+    "kind": "справка",
+    "url": "https://data.un.org/legacy/en/more/technicalnotes.html",
+    "coverage": {
+      "D-05": "Середина года, страна рождения и использование гражданства при отсутствии данных о рождении."
+    }
+  },
+  {
+    "id": "D05-REV-REF-03",
+    "title": "UN DESA — International Migrant Stock 2024: Key facts and figures",
+    "kind": "данные",
+    "url": "https://www.un.org/development/desa/pd/sites/www.un.org.development.desa.pd/files/undesa_pd_2025_intlmigstock_2024_key_facts_and_figures_advance-unedited.pdf#page=6",
+    "coverage": {
+      "D-05": "Сопоставление численности и доли ООН в 1990 и 2024 годах, рисунок 1."
+    }
+  },
+  {
+    "id": "D05-REV-REF-04",
+    "title": "ONS — Long-term international migration, provisional: year ending June 2025",
+    "kind": "данные",
+    "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/internationalmigration/bulletins/longterminternationalmigrationprovisional/yearendingjune2025",
+    "coverage": {
+      "D-05": "Сводка и разделы 4, 9 и 10: два периода до июня, правило 12 месяцев и округление."
+    }
+  },
+  {
+    "id": "D05-REV-REF-05",
+    "title": "World Bank — World Development Report 2023: Migrants, Refugees, and Societies",
+    "kind": "исследовательский и аналитический обзор",
+    "url": "https://www.worldbank.org/en/publication/wdr2023",
+    "coverage": {
+      "D-05": "Глава 1: аналитическое различие между мотивом и соответствием навыков потребностям места назначения."
     }
   }
 ]
