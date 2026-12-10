@@ -1848,5 +1848,11 @@
     "credit": "Авторский график по Brenner, LaPlante & Reed, таблица 2.",
     "url": "https://research-portal.uu.nl/ws/portalfiles/portal/248171682/srad048.pdf#page=9",
     "license": "Как у главы."
+  },
+  "A-08-fig4-composition.svg": {
+    "kind": "data-figure",
+    "credit": "Авторская карта по оценкам Pew (приложение B). Подложка Natural Earth 1:110 млн.",
+    "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2025/06/PR_2025.06.09_global-religious-change_appendix-b.pdf#page=1",
+    "license": "Авторская карта — как у главы. Подложка — общественное достояние."
   }
 }

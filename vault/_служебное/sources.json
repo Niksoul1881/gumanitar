@@ -3043,7 +3043,8 @@
     "kind": "источник или справочный материал",
     "url": "https://www.naturalearthdata.com/downloads/110m-physical-vectors/110m-land/",
     "coverage": {
-      "L-16": "Источник береговых линий обзорной карты."
+      "L-16": "Источник береговых линий обзорной карты.",
+      "A-08": "Общедоступные контуры суши на авторской карте."
     }
   },
   {
@@ -7376,15 +7377,6 @@
     "title": "openstax.org 15-2-world-religions",
     "kind": "Источник",
     "url": "https://openstax.org/books/introduction-to-sociology-2e/pages/15-2-world-religions",
-    "coverage": {
-      "A-08": "Институты мировых религий и карта религиозной принадлежности."
-    }
-  },
-  {
-    "id": "A08-REF-02",
-    "title": "ourworldindata.org religious-composition?tab=map&time=2020",
-    "kind": "Источник",
-    "url": "https://ourworldindata.org/grapher/religious-composition?tab=map&time=2020",
     "coverage": {
       "A-08": "Институты мировых религий и карта религиозной принадлежности."
     }
@@ -17295,6 +17287,69 @@
     "kind": "опрос Pew Research Center",
     "coverage": {
       "A-07": "Отдельный показатель религиозной принадлежности среди группы."
+    }
+  },
+  {
+    "id": "A08-REV-03",
+    "title": "Pew Research Center. Religious Composition by Country",
+    "url": "https://www.pewresearch.org/religion/feature/religious-composition-by-country-2010-2070/",
+    "kind": "интерактивная таблица",
+    "coverage": {
+      "A-08": "Страновые доли и численности, оценка 2020 года."
+    }
+  },
+  {
+    "id": "A08-REV-04",
+    "title": "Pew Research Center. Appendix B: Religious Composition",
+    "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2025/06/PR_2025.06.09_global-religious-change_appendix-b.pdf#page=1",
+    "kind": "таблица оценок",
+    "coverage": {
+      "A-08": "Оценки населения и долей по странам на 2020 год."
+    }
+  },
+  {
+    "id": "A08-REV-06",
+    "title": "Pew Research Center. Geographic Distribution of Religious Groups",
+    "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2025/06/PR_2025.06.09_global-religious-change_report.pdf#page=27",
+    "kind": "исследовательский отчёт",
+    "coverage": {
+      "A-08": "Распределение мировых религиозных категорий по регионам, с. 26."
+    }
+  },
+  {
+    "id": "A08-REV-07",
+    "title": "Pew Research Center. Religious Affiliation in Latin America",
+    "url": "https://www.pewresearch.org/global/2026/01/21/religious-affiliation-in-latin-america/",
+    "kind": "опрос",
+    "coverage": {
+      "A-08": "Опрос взрослых в 2024 году и классификация христианских подгрупп в Бразилии."
+    }
+  },
+  {
+    "id": "A08-REV-08",
+    "title": "Muhammadiyah. History of Muhammadiyah",
+    "url": "https://en.muhammadiyah.or.id/the-history-of-muhammadiyah/",
+    "kind": "источник организации",
+    "coverage": {
+      "A-08": "История организации и образовательное направление по её собственному описанию."
+    }
+  },
+  {
+    "id": "A08-REV-09",
+    "title": "National Office of Buddhism. Sangha Act, перевод",
+    "url": "https://www.onab.go.th/th/file/get/file/20210609d41d8cd98f00b204e9800998ecf8427e091317.pdf#page=4",
+    "kind": "опубликованный документ",
+    "coverage": {
+      "A-08": "Раздел 13, административная связь ведомства и Высшего совета сангхи."
+    }
+  },
+  {
+    "id": "A08-REV-10",
+    "title": "India Code. Tamil Nadu Hindu Religious and Charitable Endowments Act",
+    "url": "https://www.indiacode.nic.in/bitstream/123456789/13275/1/TNHR%26CE%20ACT%2C%201959%20-%20revised%20and%20updated.pdf#page=35",
+    "kind": "опубликованный документ",
+    "coverage": {
+      "A-08": "Раздел 28, обязанности попечителя учреждения."
     }
   }
 ]
