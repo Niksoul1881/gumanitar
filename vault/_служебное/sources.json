@@ -2347,9 +2347,7 @@
     "title": "Tversky and Kahneman. The Framing of Decisions and the Psychology of Choice",
     "url": "https://pubmed.ncbi.nlm.nih.gov/7455683/",
     "kind": "исследование",
-    "coverage": {
-      "R-16": "Эксперименты с зависимостью выбора от рамки."
-    }
+    "coverage": {}
   },
   {
     "id": "UK-AF-COMMUNICATING-CHANGE",
@@ -2357,7 +2355,7 @@
     "url": "https://analysisfunction.civilservice.gov.uk/policy-store/communicating-quality-uncertainty-and-change/",
     "kind": "методический источник",
     "coverage": {
-      "R-16": "Относительный и абсолютный масштаб изменения, прозрачность ограничений.",
+      "R-16": "Как объяснять относительные и абсолютные изменения и ограничения данных.",
       "R-10": "Адаптация терминов к аудитории без маскировки неопределённости показателя."
     }
   },
@@ -22476,6 +22474,42 @@
     "url": "https://humanorigins.si.edu/education/frequently-asked-questions",
     "coverage": {
       "R-15": "Современное пояснение о родстве людей и ныне живущих приматов."
+    }
+  },
+  {
+    "id": "R16-REV-REF-01",
+    "title": "Stanford Encyclopedia of Philosophy — Pragmatics",
+    "kind": "Академический обзор",
+    "url": "https://plato.stanford.edu/entries/pragmatics/",
+    "coverage": {
+      "R-16": "Связь сказанного, подразумеваемого и контекста в подходе Грайса."
+    }
+  },
+  {
+    "id": "R16-REV-REF-03",
+    "title": "Лиза Фацио и соавторы — Knowledge Does Not Protect Against Illusory Truth, 2015",
+    "kind": "Научная работа",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26301795/",
+    "coverage": {
+      "R-16": "Оценка истинности повторённых и новых утверждений."
+    }
+  },
+  {
+    "id": "R16-REV-REF-04",
+    "title": "Амос Тверски и Даниэль Канеман — The Framing of Decisions and the Psychology of Choice, 1981",
+    "kind": "Научная работа",
+    "url": "https://worthylab.org/wp-content/uploads/2020/12/tverskykahneman_1981_science_framing.pdf",
+    "coverage": {
+      "R-16": "Задачи 1 и 2, размеры двух групп и доли выбора."
+    }
+  },
+  {
+    "id": "R16-REV-REF-05",
+    "title": "UK Statistics Authority — заявление от 27 мая 2016 года о взносах в бюджет ЕС",
+    "kind": "Первичный документ",
+    "url": "https://uksa.statisticsauthority.gov.uk/news/uk-statistics-authority-statement-on-the-use-of-official-statistics-on-contributions-to-the-european-union/",
+    "coverage": {
+      "R-16": "Валовой показатель, скидка и связанные поступления; предел вывода о доступных средствах."
     }
   }
 ]

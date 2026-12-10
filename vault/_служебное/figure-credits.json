@@ -2971,5 +2971,17 @@
     "credit": "Учебные данные. Авторская графика.",
     "url": "https://creativecommons.org/licenses/by/4.0/",
     "license": "CC BY 4.0"
+  },
+  "R-16.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема чтения вводящей в заблуждение рамки.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
+  },
+  "R-16-fig5-framing-choice.svg": {
+    "kind": "data-figure",
+    "credit": "Данные Тверски и Канемана, задачи 1 и 2. Авторская графика.",
+    "url": "https://worthylab.org/wp-content/uploads/2020/12/tverskykahneman_1981_science_framing.pdf",
+    "license": "CC BY 4.0"
   }
 }
