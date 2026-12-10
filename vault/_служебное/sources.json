@@ -16548,5 +16548,59 @@
     "coverage": {
       "S-06": "Ссылка в S-06: Полный текст, таблица 5, столбец 4"
     }
+  },
+  {
+    "id": "S07-REV-03",
+    "title": "Автор, Леви и Мёрнейн, 2003",
+    "kind": "источник главы S-07",
+    "url": "https://www.frbsf.org/economic-research/wp-content/uploads/sites/4/alm-skillcontent-qje.pdf",
+    "coverage": {
+      "S-07": "Ссылка в S-07: Автор, Леви и Мёрнейн, 2003"
+    }
+  },
+  {
+    "id": "S07-REV-05",
+    "title": "Дюркгейм, «О разделении общественного труда», книга I, глава III",
+    "kind": "источник главы S-07",
+    "url": "https://fr.wikisource.org/wiki/De_la_division_du_travail_social/Livre_I/Chapitre_III",
+    "coverage": {
+      "S-07": "Ссылка в S-07: Дюркгейм, «О разделении общественного труда», книга I, глава III"
+    }
+  },
+  {
+    "id": "S07-REV-06",
+    "title": "Дюркгейм об аномическом разделении труда",
+    "kind": "источник главы S-07",
+    "url": "https://fr.wikisource.org/wiki/De_la_division_du_travail_social/Livre_III/Chapitre_I",
+    "coverage": {
+      "S-07": "Ссылка в S-07: Дюркгейм об аномическом разделении труда"
+    }
+  },
+  {
+    "id": "S07-REV-07",
+    "title": "Бриньолфссон, Ли и Реймонд, QJE, 2025",
+    "kind": "источник главы S-07",
+    "url": "https://academic.oup.com/qje/article/140/2/889/7990658",
+    "coverage": {
+      "S-07": "Ссылка в S-07: Бриньолфссон, Ли и Реймонд, QJE, 2025"
+    }
+  },
+  {
+    "id": "S07-REV-09",
+    "title": "МОТ и NASK, методика",
+    "kind": "источник главы S-07",
+    "url": "https://www.ilo.org/sites/default/files/2025-05/WP140_web.pdf#page=4",
+    "coverage": {
+      "S-07": "Ссылка в S-07: МОТ и NASK, методика"
+    }
+  },
+  {
+    "id": "S07-REV-10",
+    "title": "Профиль BI-аналитика",
+    "kind": "источник главы S-07",
+    "url": "https://www.onetonline.org/link/details/15-2051.01",
+    "coverage": {
+      "S-07": "Ссылка в S-07: Профиль BI-аналитика"
+    }
   }
 ]

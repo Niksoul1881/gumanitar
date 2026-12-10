@@ -1,0 +1,7 @@
+kind,series,estimate,standard_error
+raw,never_access,1.7,
+raw,before_access,2.0,
+raw,after_access,2.5,
+adjusted,time_and_location,0.469,0.0325
+adjusted,add_agent,0.371,0.0318
+adjusted,add_tenure,0.301,0.0329
