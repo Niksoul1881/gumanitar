@@ -1914,5 +1914,17 @@
     "credit": "Авторский график по Pew Research Center: оценки долей трёх выбранных категорий в населении мира, 2010 и 2020.",
     "url": "https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/",
     "license": "Авторский график — как у главы."
+  },
+  "F-01-fig5-intention.svg": {
+    "kind": "data-figure",
+    "credit": "Авторский график по Knobe, Analysis, 2003. Первый эксперимент, округлённые доли двух условий.",
+    "url": "https://doi.org/10.1093/analys/63.3.190",
+    "license": "Авторский график — как у главы."
+  },
+  "F-01.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема о трёх типах вопросов на вымышленном проекте библиотеки.",
+    "license": "Как у главы.",
+    "url": "https://niksoul1881.github.io/gumanitar/assets/F-01.svg"
   }
 }

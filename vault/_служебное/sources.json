@@ -17674,5 +17674,32 @@
     "coverage": {
       "A-16": "Различие между личным присутствием и получением степени в отсутствие."
     }
+  },
+  {
+    "id": "F01-ARG-01",
+    "title": "Дэвид Юм. Трактат о человеческой природе, 3.1.1.27",
+    "kind": "Первичный источник",
+    "url": "https://davidhume.org/texts/t/3/1/1#27",
+    "coverage": {
+      "F-01": "Замечание о переходе от описательных к нормативным утверждениям."
+    }
+  },
+  {
+    "id": "F01-ARG-02",
+    "title": "Джошуа Ноб. Intentional Action and Side Effects in Ordinary Language",
+    "kind": "Исследование",
+    "url": "https://doi.org/10.1093/analys/63.3.190",
+    "coverage": {
+      "F-01": "Первый опыт, различия ответа о намерении и предел нормативной интерпретации."
+    }
+  },
+  {
+    "id": "F01-ARG-03",
+    "title": "Yale Experimental Philosophy. Intentional Action and Side-Effects",
+    "kind": "Исследование",
+    "url": "https://experimental-philosophy.yale.edu/side-effects.html",
+    "coverage": {
+      "F-01": "Открытая справка и ссылка на публикацию."
+    }
   }
 ]
