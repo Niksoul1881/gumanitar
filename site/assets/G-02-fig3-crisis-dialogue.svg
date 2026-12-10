@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="360" viewBox="0 0 720 360" role="img" aria-labelledby="title description">
+<title id="title">От кризиса к двум разным соглашениям</title>
+<desc id="description">Карибский кризис, затем меморандум о связи, затем соглашение об инцидентах.</desc>
+<rect width="720" height="360" rx="16" fill="#fbfaf6"/>
+<g fill="#202c39" font-family="system-ui, sans-serif">
+<text x="30" y="46" font-size="26" font-weight="700">От кризиса к двум разным соглашениям</text>
+<rect x="30" y="65" width="660" height="75" rx="8" fill="#e7f2ef"/>
+<text x="48" y="90" font-size="17" font-weight="700" fill="#286e68">Октябрь 1962</text>
+<text x="239" y="90" font-size="19" font-weight="700">Карибский кризис</text>
+<text x="48" y="119" font-size="18">Трудность подтвердить смысл сообщений во время кризиса.</text>
+<rect x="30" y="150" width="660" height="75" rx="8" fill="#edf0f7"/>
+<text x="48" y="175" font-size="17" font-weight="700" fill="#286e68">20 июня 1963</text>
+<text x="239" y="175" font-size="19" font-weight="700">Меморандум, Женева</text>
+<text x="48" y="204" font-size="18">Договорённость о прямой связи между правительствами.</text>
+<rect x="30" y="235" width="660" height="75" rx="8" fill="#e7f2ef"/>
+<text x="48" y="260" font-size="17" font-weight="700" fill="#286e68">25 мая 1972</text>
+<text x="239" y="260" font-size="19" font-weight="700">Соглашение, Москва</text>
+<text x="48" y="289" font-size="18">Обмен информацией об инцидентах и консультации.</text>
+<text x="30" y="342" font-size="16">Схема показывает порядок, а не длительность промежутков.</text></g></svg>

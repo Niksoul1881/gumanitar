@@ -1,1 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 245" role="img" aria-labelledby="t"><title id="t">Петля дилеммы безопасности: наблюдение, тревога, ответ и новая тревога</title><rect width="640" height="245" rx="14" fill="#faf6ec"/><defs><marker id="a" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#17645d"/></marker></defs><g stroke="#17645d" stroke-width="2" fill="none" marker-end="url(#a)"><path d="M292 74H342"/><path d="M477 101V135"/><path d="M342 160H292"/><path d="M163 135V101"/></g><g fill="#282722" font-family="system-ui,sans-serif" text-anchor="middle"><text x="320" y="30" font-size="18">Взаимная тревога может усиливать сама себя</text><rect x="32" y="48" width="260" height="53" rx="8" fill="#dcebe3"/><text x="162" y="80" font-size="14">А принимает меру защиты</text><rect x="342" y="48" width="260" height="53" rx="8" fill="#f1e8d5"/><text x="472" y="80" font-size="14">Б видит возможную угрозу</text><rect x="342" y="135" width="260" height="53" rx="8" fill="#dcebe3"/><text x="472" y="167" font-size="14">Б принимает ответную меру</text><rect x="32" y="135" width="260" height="53" rx="8" fill="#f1e8d5"/><text x="162" y="167" font-size="14">А опасается реакции Б</text><text x="320" y="218" font-size="13">Наблюдаемое действие и приписываемое намерение различаются</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="360" viewBox="0 0 720 360" role="img" aria-labelledby="title description">
+<title id="title">Как возникает петля тревоги</title>
+<desc id="description">Сторона А действует, Б интерпретирует и отвечает, А воспринимает новый сигнал.</desc>
+<rect width="720" height="360" rx="16" fill="#fbfaf6"/>
+<g fill="#202c39" font-family="system-ui, sans-serif">
+<text x="30" y="46" font-size="26" font-weight="700">Как возникает петля тревоги</text>
+<rect x="30" y="65" width="660" height="75" rx="8" fill="#e7f2ef"/>
+<text x="48" y="90" font-size="17" font-weight="700" fill="#286e68">Шаг 1</text>
+<text x="239" y="90" font-size="19" font-weight="700">А меняет меру</text>
+<text x="48" y="119" font-size="18">Своё действие она видит как защиту.</text>
+<rect x="30" y="150" width="660" height="75" rx="8" fill="#edf0f7"/>
+<text x="48" y="175" font-size="17" font-weight="700" fill="#286e68">Шаг 2</text>
+<text x="239" y="175" font-size="19" font-weight="700">Б узнаёт и толкует</text>
+<text x="48" y="204" font-size="18">Намерение А для неё не установлено.</text>
+<rect x="30" y="235" width="660" height="75" rx="8" fill="#e7f2ef"/>
+<text x="48" y="260" font-size="17" font-weight="700" fill="#286e68">Шаг 3</text>
+<text x="239" y="260" font-size="19" font-weight="700">Б отвечает</text>
+<text x="48" y="289" font-size="18">А получает новый сигнал и может снова изменить решение.</text>
+<text x="30" y="342" font-size="16">Обратная связь: новый ответ Б может снова изменить решение А.</text></g></svg>

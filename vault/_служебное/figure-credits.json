@@ -2372,5 +2372,17 @@
     "credit": "Документы по суверенитету Финляндии, самоуправлению островов и Аландской конвенции.",
     "url": "https://um.fi/the-special-status-of-the-aland-islands",
     "license": "CC BY 4.0"
+  },
+  "G-02.svg": {
+    "kind": "scheme",
+    "credit": "Авторская учебная схема о восприятии действий и взаимной тревоге.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
+  },
+  "G-02-fig3-crisis-dialogue.svg": {
+    "kind": "data-figure",
+    "credit": "Даты кризиса, Женевского меморандума и Московского соглашения по официальным документам.",
+    "url": "https://treaties.un.org/doc/Publication/UNTS/Volume%20472/v472.pdf#page=175",
+    "license": "CC BY 4.0"
   }
 }
