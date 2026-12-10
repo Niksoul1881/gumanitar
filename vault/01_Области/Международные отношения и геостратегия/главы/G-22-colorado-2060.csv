@@ -1,0 +1,4 @@
+supply_percentile,demand_percentile,imbalance_maf
+90,10,0
+50,50,3.2
+10,90,6.8

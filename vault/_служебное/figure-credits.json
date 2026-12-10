@@ -2589,5 +2589,17 @@
     "credit": "Бюро мелиорации США, историческое объявление об операциях в 2023 году. Авторская графика.",
     "url": "https://www.usbr.gov/newsroom/news-release/4294?filterBy=year&year=2022",
     "license": "CC BY 4.0"
+  },
+  "G-22.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема двух осей сценарной работы.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
+  },
+  "G-22-fig3-colorado-2060.svg": {
+    "kind": "data-figure",
+    "credit": "Бюро мелиорации США, историческое сравнение процентилей на 2060 год. Авторская графика.",
+    "url": "https://www.usbr.gov/climate/secure/docs/2016secure/2016SECUREReport-chapter3.pdf#page=14",
+    "license": "CC BY 4.0"
   }
 }

@@ -1775,7 +1775,6 @@
     "url": "https://www.oecd.org/en/about/programmes/strategic-foresight.html",
     "kind": "методическое руководство",
     "coverage": {
-      "G-22": "Различие предвидения, сценариев и точечного прогноза.",
       "G-24": "Сценарная проверка долгосрочных решений."
     }
   },
@@ -1784,9 +1783,7 @@
     "title": "OECD OPSI. A Foresight Toolkit for Decision Makers",
     "url": "https://oecd-opsi.org/wp-content/uploads/2023/04/Toolkit-Strategic-Foresight-Decision-Makers.pdf",
     "kind": "методическое руководство",
-    "coverage": {
-      "G-22": "Выбор критических неопределённостей и сценарная рамка."
-    }
+    "coverage": {}
   },
   {
     "id": "EU-HYBRID-THREATS",
@@ -21393,6 +21390,69 @@
     "url": "https://www.usbr.gov/lc/region/programs/crbstudy/tribalwaterstudy.html",
     "coverage": {
       "G-21": "Десять участвующих коренных народов и их раздельные позиции в исследовании 2018 года."
+    }
+  },
+  {
+    "id": "G22-REV-REF-01",
+    "title": "ОЭСР, Strategic Foresight Toolkit for Resilient Public Policy",
+    "kind": "источниковая справка",
+    "url": "https://www.oecd.org/en/publications/foresight-toolkit-for-resilient-public-policy_bcdd9304-en.html",
+    "coverage": {
+      "G-22": "Проверка предпосылок, сценарии, стресс-тесты и превращение результатов в действия."
+    }
+  },
+  {
+    "id": "G22-REV-REF-02",
+    "title": "Хаснот и соавторы, Dynamic Adaptive Policy Pathways",
+    "kind": "первоисточник",
+    "url": "https://www.sciencedirect.com/science/article/pii/S095937801200146X",
+    "coverage": {
+      "G-22": "Адаптивные планы, порядок действий и переключение при изменении условий."
+    }
+  },
+  {
+    "id": "G22-REV-REF-03",
+    "title": "Гленн Брайер, Verification of Forecasts Expressed in Terms of Probability",
+    "kind": "первоисточник",
+    "url": "https://journals.ametsoc.org/view/journals/mwre/78/1/1520-0493_1950_078_0001_vofeit_2_0_co_2.xml",
+    "coverage": {
+      "G-22": "Исходная работа о проверке вероятностных прогнозов. В главе используется нормированная бинарная форма."
+    }
+  },
+  {
+    "id": "G22-REV-REF-04",
+    "title": "American Meteorological Society, Sampling Uncertainty for the Brier Score",
+    "kind": "исследовательский и архивный обзор",
+    "url": "https://journals.ametsoc.org/doi/10.1175/2007WAF2007049.1",
+    "coverage": {
+      "G-22": "Сопоставление качества бинарных прогнозов и неопределённость выборочной оценки."
+    }
+  },
+  {
+    "id": "G22-REV-REF-05",
+    "title": "Бюро мелиорации США, Colorado River Basin Water Supply and Demand Study",
+    "kind": "первоисточник",
+    "url": "https://www.usbr.gov/lc/region/programs/crbstudy/finalreport/Executive%20Summary/Executive_Summary_FINAL_Dec2012.pdf#page=8",
+    "coverage": {
+      "G-22": "Историческое исследование 2012 года: четыре сценария предложения и шесть сценариев спроса на горизонте до 2060 года."
+    }
+  },
+  {
+    "id": "G22-REV-REF-06",
+    "title": "Бюро мелиорации США, SECURE Water Act, глава о Колорадо",
+    "kind": "данные",
+    "url": "https://www.usbr.gov/climate/secure/docs/2016secure/2016SECUREReport-chapter3.pdf#page=14",
+    "coverage": {
+      "G-22": "Историческое сравнение 0, 3,2 и 6,8 млн акр-футов при трёх сопоставлениях отдельных процентилей; примечания 8 и 9."
+    }
+  },
+  {
+    "id": "G22-REV-REF-07",
+    "title": "Бюро мелиорации США, справка об исследовании спроса и предложения 2013 года",
+    "kind": "источниковая справка",
+    "url": "https://www.usbr.gov/lc/region/programs/crbstudy/FactSheet_June2013.pdf#page=2",
+    "coverage": {
+      "G-22": "Сравнение медианных проекций и различие между сценарными результатами и единственным прогнозом."
     }
   }
 ]
