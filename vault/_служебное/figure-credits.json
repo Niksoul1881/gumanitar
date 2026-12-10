@@ -1854,5 +1854,17 @@
     "credit": "Авторская карта по оценкам Pew (приложение B). Подложка Natural Earth 1:110 млн.",
     "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2025/06/PR_2025.06.09_global-religious-change_appendix-b.pdf#page=1",
     "license": "Авторская карта — как у главы. Подложка — общественное достояние."
+  },
+  "A-09-fig5-state-regimes.svg": {
+    "kind": "data-figure",
+    "credit": "Авторский график по классификации Pew, 199 стран и территорий, 2015 год.",
+    "url": "https://www.pewresearch.org/religion/2017/10/03/many-countries-favor-specific-religions-officially-or-unofficially/",
+    "license": "Как у главы."
+  },
+  "A-09-fig6-religious-identity.svg": {
+    "kind": "data-figure",
+    "credit": "Авторский график по Pew Religious Landscape Study, три волны.",
+    "url": "https://www.pewresearch.org/2025/02/26/religious-landscape-study-religious-identity/",
+    "license": "Как у главы."
   }
 }
