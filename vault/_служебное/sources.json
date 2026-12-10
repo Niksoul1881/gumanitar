@@ -18143,5 +18143,50 @@
     "coverage": {
       "F-11": "Параграфы 78–79: эффекты после введения платы и изменения пропускной способности."
     }
+  },
+  {
+    "id": "F12-REF-03",
+    "title": "Кант. О мнимом праве лгать из человеколюбия",
+    "kind": "Первичный источник",
+    "url": "https://oll-resources.s3.us-east-2.amazonaws.com/oll3/store/titles/360/Kant_0212_EBk_v6.0.pdf#page=232",
+    "coverage": {
+      "F-12": "Ответ Констану о правдивости высказываний и последствиях исключения."
+    }
+  },
+  {
+    "id": "F12-REF-04",
+    "title": "Kramer, Guillory & Hancock. Experimental evidence of massive-scale emotional contagion",
+    "kind": "Исследование",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4066473/",
+    "coverage": {
+      "F-12": "Объём эксперимента, четыре коэффициента по доле слов и позиция авторов о политике данных."
+    }
+  },
+  {
+    "id": "F12-REF-05",
+    "title": "PNAS. Editorial Expression of Concern, 2014",
+    "kind": "Редакционная заметка",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24994898/",
+    "coverage": {
+      "F-12": "Редакционная обеспокоенность в связи с информированием и отказом."
+    }
+  },
+  {
+    "id": "F12-REF-06",
+    "title": "Stanford Social Media Lab. Копия редакционного заявления PNAS",
+    "kind": "Редакционная заметка",
+    "url": "https://socialmedialab.sites.stanford.edu/sites/g/files/sbiybj22976/files/media/file/kramer-pnas-experimental-evidence.pdf",
+    "coverage": {
+      "F-12": "Полный текст обеспокоенности и отдельного исправления сведений о финансировании."
+    }
+  },
+  {
+    "id": "F12-REF-07",
+    "title": "Cambridge. Введение к On a Supposed Right to Lie from Philanthropy",
+    "kind": "Обзор",
+    "url": "https://www.cambridge.org/core/books/abs/practical-philosophy/on-a-supposed-right-to-lie-from-philanthropy-1797/D16F283E22DE7203B7E8ACCAA007DBE6",
+    "coverage": {
+      "F-12": "Исторический контекст ответа Канта и спора с Констаном."
+    }
   }
 ]
