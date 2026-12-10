@@ -6171,7 +6171,7 @@
     "kind": "исторический, музейный или географический источник",
     "url": "https://whc.unesco.org/en/decisions/6907/",
     "coverage": {
-      "H-21": "Контекст охраны и археологической атрибуции."
+      "H-21": "Стратиграфия пристани, перестройка и датировка раскопок; оценка описана как оценка."
     }
   },
   {
@@ -6198,7 +6198,7 @@
     "kind": "исторический, музейный или географический источник",
     "url": "https://www.legislation.gov.uk/ukpga/Geo3Sess1/47/36/pdfs/ukpga_18070036_en.pdf#page=1",
     "coverage": {
-      "H-21": "Текст закона 1807 года."
+      "H-21": "Предмет запрета и формула начала действия с 1 мая."
     }
   },
   {
@@ -13157,6 +13157,69 @@
     "kind": "историческое издание, каталог или исследование",
     "coverage": {
       "H-20": "Джама и хасил: различие начисленной и фактически собранной суммы."
+    }
+  },
+  {
+    "id": "LOC-EQUIANO-1794-TITLE",
+    "title": "Library of Congress. The Interesting Narrative, Norwich, 1794, title page",
+    "url": "https://tile.loc.gov/storage-services/service/rbc/rbc0001/2019/2019gen15764/2019gen15764.pdf#page=3",
+    "kind": "историческое издание, каталог или исследование",
+    "coverage": {
+      "H-21": "Номер издания, имена автора, место, год и две цены на титуле."
+    }
+  },
+  {
+    "id": "UVA-EQUIANO-1789",
+    "title": "University of Virginia. The Interesting Narrative, edition of 1789",
+    "url": "https://anthologydev.lib.virginia.edu/work/Equiano/equiano-interesting-narrative?n=1&section=volume",
+    "kind": "историческое издание, каталог или исследование",
+    "coverage": {
+      "H-21": "Первая публикация, редакция цифрового текста и рассказ во второй главе."
+    }
+  },
+  {
+    "id": "LIMA-VALONGO-ARCHAEOLOGY",
+    "title": "Tania Andrade Lima et al. Weaving the Second Skin",
+    "url": "https://whc.unesco.org/document/159614#page=6",
+    "kind": "историческое издание, каталог или исследование",
+    "coverage": {
+      "H-21": "Археологические зоны, различия слоёв и границы атрибуции находок."
+    }
+  },
+  {
+    "id": "UK-PARLIAMENT-MANCHESTER-1806-FOR",
+    "title": "UK Parliament. Petition from Manchester in support of the abolition bill",
+    "url": "https://www.parliament.uk/about/living-heritage/transformingsociety/tradeindustry/slavetrade/from-the-parliamentary-collections/the-british-slave-trade/petition-in-support-of-the-foreign-slave-trade-abolition-bill-page/",
+    "kind": "историческое издание, каталог или исследование",
+    "coverage": {
+      "H-21": "Текст и состав публичной петиции в поддержку законопроекта."
+    }
+  },
+  {
+    "id": "UK-PARLIAMENT-MANCHESTER-1806-AGAINST",
+    "title": "UK Parliament. Petition from Manchester against the abolition bill",
+    "url": "https://www.parliament.uk/about/living-heritage/transformingsociety/tradeindustry/slavetrade/from-the-parliamentary-collections/the-british-slave-trade/petition-against-the-foreign-slave-trade-abolition-bill-page-1/",
+    "kind": "историческое издание, каталог или исследование",
+    "coverage": {
+      "H-21": "Оппонирующая петиция производителей и купцов Манчестера."
+    }
+  },
+  {
+    "id": "EISB-SLAVERY-ABOLITION-1833-ENACTED",
+    "title": "Slavery Abolition Act 1833, original wording",
+    "url": "https://www.irishstatutebook.ie/eli/1833/act/73/enacted/en/print.html",
+    "kind": "историческое издание, каталог или исследование",
+    "coverage": {
+      "H-21": "Возрасты и переходные правила с 1834 года; территориальные исключения."
+    }
+  },
+  {
+    "id": "UKNA-1833-COMPENSATION-CLAIMS",
+    "title": "The National Archives. 1833 Abolition of Slavery Act and compensation claims",
+    "url": "https://www.nationalarchives.gov.uk/explore-the-collection/explore-by-time-period/georgians/1833-abolition-of-slavery-act-and-compensation-claims/",
+    "kind": "историческое издание, каталог или исследование",
+    "coverage": {
+      "H-21": "Компенсационные документы и окончание режима ученичества."
     }
   }
 ]

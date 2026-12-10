@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="420" viewBox="0 0 640 420" role="img" aria-labelledby="t d">
+<title id="t">Британские законы: четыре разные даты</title><desc id="d">В 1807 году запретили британскую работорговлю в пределах закона. В 1833 году приняли акт об отмене рабства. В 1834 году началось его основное действие с переходными условиями. В 1838 году закончилось ученичество.</desc>
+<rect width="640" height="420" fill="#f9f2e7" rx="18"/>
+<g fill="#28211c" font-family="system-ui, sans-serif">
+<text x="27" y="46" font-size="30" font-weight="700">Британские законы: четыре даты</text>
+<path d="M56 96V335" stroke="#95816c" stroke-width="2"/>
+<g fill="#2b665d"><circle cx="56" cy="112" r="7"/><circle cx="56" cy="187" r="7"/><circle cx="56" cy="262" r="7"/><circle cx="56" cy="337" r="7"/></g>
+<g font-size="24" font-weight="700"><text x="80" y="119">1807</text><text x="80" y="194">1833</text><text x="80" y="269">1834</text><text x="80" y="344">1838</text></g>
+<g font-size="21"><text x="169" y="118">Запрет работорговли в пределах акта</text><text x="169" y="193">Принят акт об отмене рабства</text><text x="169" y="265">Основное вступление акта в силу</text><text x="169" y="289" font-size="18">С переходными условиями и исключениями</text><text x="169" y="344">Окончание режима ученичества</text></g>
+<text x="28" y="394" font-size="18">Схема стадий, не шкала времени · The National Archives</text>
+</g></svg>

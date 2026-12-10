@@ -513,5 +513,20 @@
         "sha256": "ecb8400254dca19f88b1550de0da9bc3c96fdbbded71708555ef428aeae67f70"
       }
     ]
+  },
+  "H-21-equianotitle.png": {
+    "original": "6a924ab94cd6241f29cfdf8d2d415b589c9c70584e826f1a60b4be815d83dfa5",
+    "variants": [
+      {
+        "file": "H-21-equianotitle-31c85e565c72-480.webp",
+        "width": 480,
+        "sha256": "bae045678be5b48f0230638dd10db4ae3aaecfb28644884f5421cff579ba034d"
+      },
+      {
+        "file": "H-21-equianotitle-31c85e565c72-845.webp",
+        "width": 845,
+        "sha256": "d7d2924f99ceb79d05d08988fa66d2871c3ae1086ca449f0113f8f6efa3f6e61"
+      }
+    ]
   }
 }

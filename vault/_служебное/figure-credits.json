@@ -671,5 +671,29 @@
     "credit": "Картосхема автора проекта: географические ориентиры, не одновременные границы держав.",
     "url": "https://afe.easia.columbia.edu/qing/index.html",
     "license": "Как у главы"
+  },
+  "H-21.svg": {
+    "kind": "data-figure",
+    "credit": "Картосхема автора, две округлённые оценки NEH. Стрелки не представляют индивидуальные рейсы.",
+    "url": "https://www.slavevoyages.org/assessment/estimates",
+    "license": "Как у главы"
+  },
+  "H-21-equianotitle.png": {
+    "kind": "illustrative",
+    "credit": "Олауда Эквиано, Норидж, 1794. Титульная страница из скана Библиотеки Конгресса.",
+    "url": "https://tile.loc.gov/storage-services/service/rbc/rbc0001/2019/2019gen15764/2019gen15764.pdf#page=3",
+    "license": "Общественное достояние"
+  },
+  "H-21-fig4-valongolayers.svg": {
+    "kind": "scheme",
+    "credit": "Схема автора проекта по описанию слоёв памятника ЮНЕСКО. Без масштаба.",
+    "url": "https://whc.unesco.org/en/decisions/6907/",
+    "license": "Как у главы"
+  },
+  "H-21-fig5-abolition.svg": {
+    "kind": "scheme",
+    "credit": "Схема автора проекта по текстам двух актов и материалу The National Archives. Интервалы не в масштабе.",
+    "url": "https://www.nationalarchives.gov.uk/explore-the-collection/explore-by-time-period/georgians/1833-abolition-of-slavery-act-and-compensation-claims/",
+    "license": "Как у главы"
   }
 }
