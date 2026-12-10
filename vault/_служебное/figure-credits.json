@@ -2421,5 +2421,17 @@
     "credit": "SIPRI Military Expenditure Database, апрель 2026, таблица 2. Авторское оформление.",
     "url": "https://www.sipri.org/sites/default/files/2026-04/2604_milex_2025.pdf#page=6",
     "license": "CC BY 4.0"
+  },
+  "G-07.svg": {
+    "kind": "scheme",
+    "credit": "Авторская учебная схема исхода, объяснения и риска.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
+  },
+  "G-07-fig3-cuba-timeline.svg": {
+    "kind": "data-figure",
+    "credit": "FRUS, Управление историка Госдепартамента США и UN Treaty Series. Авторское оформление хронологии.",
+    "url": "https://history.state.gov/milestones/1961-1968/cuban-missile-crisis",
+    "license": "CC BY 4.0"
   }
 }
