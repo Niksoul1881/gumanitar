@@ -2565,5 +2565,17 @@
     "credit": "ЮНКТАД, The State of Commodity Dependence 2023, профиль Замбии. Авторская графика.",
     "url": "https://unctad.org/system/files/official-document/ditccom2023d3_en.pdf#page=261",
     "license": "CC BY 4.0"
+  },
+  "G-20-fig2-tests.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема веса свидетельств.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
+  },
+  "G-20-fig3-montreal-timeline.svg": {
+    "kind": "data-figure",
+    "credit": "ООН, Озоновый секретариат и Многосторонний фонд, хронология. Авторская графика.",
+    "url": "https://www.multilateralfund.org/about/history",
+    "license": "CC BY 4.0"
   }
 }
