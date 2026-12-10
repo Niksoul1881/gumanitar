@@ -808,5 +808,35 @@
         "sha256": "641c10c9e15714d56a714919ed1f9f3f4a535df7574c45f86e63aa2fe45e4760"
       }
     ]
+  },
+  "H-33-ghana.png": {
+    "original": "70636405c22ab8d75711729e004a6387cdb2acd181f4f14c13f3b38af3a4610b",
+    "variants": [
+      {
+        "file": "H-33-ghana-feb90f2fb6ed-480.webp",
+        "width": 480,
+        "sha256": "cbc1c04097bb992c1bbcf1937ff45ba5fbee39e2fb7418c5bd7d37b695cf3fa7"
+      },
+      {
+        "file": "H-33-ghana-feb90f2fb6ed-951.webp",
+        "width": 951,
+        "sha256": "6bee50d91cdf6eab3d8e4a0661f00124120ed922bc82fb76f401985966b3e710"
+      }
+    ]
+  },
+  "H-33-radcliffe.png": {
+    "original": "f42ae6e08f5aa74395c0eb63fa0720b2ae81f798bec513ad9ec3cf90fa5312f9",
+    "variants": [
+      {
+        "file": "H-33-radcliffe-e0b86da3e7de-480.webp",
+        "width": 480,
+        "sha256": "918655ad3d9da9ef79d48d07f429b65f8a432fd6646e838963475348b4ed34a2"
+      },
+      {
+        "file": "H-33-radcliffe-e0b86da3e7de-950.webp",
+        "width": 950,
+        "sha256": "cb4b7d917f474409225dd3929f74f52a5c602fe0a027e715df185591da22101d"
+      }
+    ]
   }
 }

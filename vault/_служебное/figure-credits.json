@@ -947,5 +947,41 @@
     "credit": "Авторская схема разных вопросов о приходе нацистов к власти.",
     "url": "https://encyclopedia.ushmm.org/content/en/article/the-enabling-act",
     "license": "Как у главы."
+  },
+  "H-33.svg": {
+    "kind": "scheme",
+    "credit": "Авторская картосхема городов, без исторических границ.",
+    "url": "https://www.nationalarchives.gov.uk/education/teaching-resources/partition-of-british-india/",
+    "license": "Как у главы."
+  },
+  "H-33-radcliffe.png": {
+    "kind": "illustrative",
+    "credit": "Gazette of India, чрезвычайный выпуск 17 августа 1947. Публикация отчётов комиссий.",
+    "url": "https://egazette.gov.in/WriteReadData/1947/E-2372-1947-0000-110389.pdf#page=1",
+    "license": "Общественное достояние. Срок для официальной публикации 1947 года истёк."
+  },
+  "H-33-ghana.png": {
+    "kind": "illustrative",
+    "credit": "Ghana Independence Act, печатная с. 1. Фрагмент официального текста, без герба.",
+    "url": "https://www.legislation.gov.uk/ukpga/1957/6/pdfs/ukpga_19570006_en.pdf#page=2",
+    "license": "Crown copyright, Open Government Licence 3.0."
+  },
+  "H-33-mmd1.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема трёх линий изучения деколонизации.",
+    "url": "https://mandates.un.org/mandate/A/RES/1514%28XV%29",
+    "license": "Как у главы."
+  },
+  "H-33-mmd2.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема проверки даты события по документу.",
+    "url": "https://treaties.un.org/doc/Publication/UNTS/Volume%20507/v507.pdf#page=37",
+    "license": "Как у главы."
+  },
+  "H-33-mmd3.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема проверки конкурирующих объяснений.",
+    "url": "https://history.state.gov/milestones/1945-1952/asia-and-africa",
+    "license": "Как у главы."
   }
 }

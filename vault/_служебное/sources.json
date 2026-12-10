@@ -4716,8 +4716,7 @@
     "kind": "первичный, библиотечный или исследовательский источник",
     "url": "https://history.state.gov/milestones/1953-1960/bandung-conf",
     "coverage": {
-      "H-34": "Самостоятельная повестка азиатских и африканских стран.",
-      "H-33": "Бандунгская конференция и участие Индии и Пакистана."
+      "H-34": "Самостоятельная повестка азиатских и африканских стран."
     }
   },
   {
@@ -6797,9 +6796,7 @@
     "title": "Предшествующее устройство Золотого Берега",
     "kind": "правовой, архивный или исторический источник",
     "url": "https://judicial.gov.gh/jsweb/index.php/before-independence",
-    "coverage": {
-      "H-33": "Предшествующее устройство Золотого Берега."
-    }
+    "coverage": {}
   },
   {
     "id": "H33-SRC-04",
@@ -6815,9 +6812,7 @@
     "title": "Различие между Эвианскими декларациями, обменом письмами и регистрацией",
     "kind": "правовой, архивный или исторический источник",
     "url": "https://treaties.un.org/doc/Publication/UNTS/Volume%20507/volume-507-I-7395-English.pdf#page=1",
-    "coverage": {
-      "H-33": "Различие между Эвианскими декларациями, обменом письмами и регистрацией."
-    }
+    "coverage": {}
   },
   {
     "id": "H33-SRC-08",
@@ -6843,9 +6838,7 @@
     "title": "Сводка пересечений на основных постах и её охват",
     "kind": "правовой, архивный или исторический источник",
     "url": "https://www.nationalarchives.gov.uk/education/teaching-resources/indian-independence-part-two/",
-    "coverage": {
-      "H-33": "Сводка пересечений на основных постах и её охват."
-    }
+    "coverage": {}
   },
   {
     "id": "H34-SRC-01",
@@ -11656,7 +11649,8 @@
     "kind": "официальный исторический обзор",
     "url": "https://www.parliament.uk/about/living-heritage/evolutionofparliament/legislativescrutiny/parliament-and-empire/parliament-and-the-american-colonies-before-1765/the-raj-and-independence-1914-47/",
     "coverage": {
-      "X-23": "Парламентский контекст акта 1935 года и независимости."
+      "X-23": "Парламентский контекст акта 1935 года и независимости.",
+      "H-33": "Ссылка в H-33: Британский парламент, прохождение закона"
     }
   },
   {
@@ -14000,7 +13994,8 @@
     "url": "https://legislation.github.io/data-documentation/reuse-licence.html",
     "coverage": {
       "H-28": "Open Government Licence v3.0 и формат атрибуции изображения.",
-      "H-31": "Ссылка в H-31: Open Government Licence 3.0"
+      "H-31": "Ссылка в H-31: Open Government Licence 3.0",
+      "H-33": "Ссылка в H-33: Open Government Licence 3.0"
     }
   },
   {
@@ -14802,6 +14797,240 @@
     "url": "https://encyclopedia.ushmm.org/content/en/article/rescue?parent=en%2F11778",
     "coverage": {
       "H-32": "USHMM, обзор спасения"
+    }
+  },
+  {
+    "id": "H33-REV-06",
+    "title": "Hansard, план 16 мая 1946 года",
+    "kind": "источник главы H-33",
+    "url": "https://hansard.parliament.uk/Lords/1946-05-16/debates/1c3973b1-ab17-44c5-9e82-16322708241a/IndiaStatementByTheCabinetMission",
+    "coverage": {
+      "H-33": "Ссылка в H-33: Hansard, план 16 мая 1946 года"
+    }
+  },
+  {
+    "id": "H33-REV-07",
+    "title": "Hansard, спор о процедуре",
+    "kind": "источник главы H-33",
+    "url": "https://hansard.parliament.uk/Commons/1946-12-11/debates/ca00ab2a-da3d-42a5-b4f2-4caae90e7591/CommonsChamber",
+    "coverage": {
+      "H-33": "Ссылка в H-33: Hansard, спор о процедуре"
+    }
+  },
+  {
+    "id": "H33-REV-10",
+    "title": "Британская библиотека, материалы о церемониях в Карачи и Дели",
+    "kind": "источник главы H-33",
+    "url": "https://searcharchives.bl.uk/catalog/041-000810206",
+    "coverage": {
+      "H-33": "Ссылка в H-33: Британская библиотека, материалы о церемониях в Карачи и Дели"
+    }
+  },
+  {
+    "id": "H33-REV-11",
+    "title": "Indian Independence Act, ст. 7–8",
+    "kind": "источник главы H-33",
+    "url": "https://www.legislation.gov.uk/ukpga/Geo6/10-11/30/data.xht?wrap=true",
+    "coverage": {
+      "H-33": "Ссылка в H-33: Indian Independence Act, ст. 7–8"
+    }
+  },
+  {
+    "id": "H33-REV-12",
+    "title": "Gazette of India, 17 августа",
+    "kind": "источник главы H-33",
+    "url": "https://egazette.gov.in/WriteReadData/1947/E-2372-1947-0000-110389.pdf#page=1",
+    "coverage": {
+      "H-33": "Ссылка в H-33: Gazette of India, 17 августа"
+    }
+  },
+  {
+    "id": "H33-REV-13",
+    "title": "срок охраны государственных работ в индийском праве",
+    "kind": "источник главы H-33",
+    "url": "https://ipindia.gov.in/acts/copyright-act-1957/section-28-4",
+    "coverage": {
+      "H-33": "Ссылка в H-33: срок охраны государственных работ в индийском праве"
+    }
+  },
+  {
+    "id": "H33-REV-14",
+    "title": "Архив устной истории раздела",
+    "kind": "источник главы H-33",
+    "url": "https://www.1947partitionarchive.org/archive_access/",
+    "coverage": {
+      "H-33": "Ссылка в H-33: Архив устной истории раздела"
+    }
+  },
+  {
+    "id": "H33-REV-15",
+    "title": "Бхарадвадж, Хваджа и Миан, исследование и оценки",
+    "kind": "источник главы H-33",
+    "url": "https://www.hks.harvard.edu/publications/big-march-migratory-flows-after-partition-india",
+    "coverage": {
+      "H-33": "Ссылка в H-33: Бхарадвадж, Хваджа и Миан, исследование и оценки"
+    }
+  },
+  {
+    "id": "H33-REV-16",
+    "title": "Рабочая версия, данные и метод",
+    "kind": "источник главы H-33",
+    "url": "https://atif.scholar.princeton.edu/sites/g/files/toruqf3691/files/SSRN-id1124093_0.pdf#page=5",
+    "coverage": {
+      "H-33": "Ссылка в H-33: Рабочая версия, данные и метод"
+    }
+  },
+  {
+    "id": "H33-REV-17",
+    "title": "Рабочая версия, раздел 3.1 и оговорки по Бенгалии",
+    "kind": "источник главы H-33",
+    "url": "https://atif.scholar.princeton.edu/sites/g/files/toruqf3691/files/SSRN-id1124093_0.pdf#page=10",
+    "coverage": {
+      "H-33": "Ссылка в H-33: Рабочая версия, раздел 3.1 и оговорки по Бенгалии"
+    }
+  },
+  {
+    "id": "H33-REV-18",
+    "title": "Государственный доклад Ганы, опубликованный ООН",
+    "kind": "источник главы H-33",
+    "url": "https://digitallibrary.un.org/record/688617/files/CAT_C_GHA_1-EN.pdf#page=3",
+    "coverage": {
+      "H-33": "Ссылка в H-33: Государственный доклад Ганы, опубликованный ООН"
+    }
+  },
+  {
+    "id": "H33-REV-19",
+    "title": "Комиссия по планированию развития Ганы",
+    "kind": "источник главы H-33",
+    "url": "https://www.ndpc.gov.gh/media/Ghana_100_Final.pdf#page=20",
+    "coverage": {
+      "H-33": "Ссылка в H-33: Комиссия по планированию развития Ганы"
+    }
+  },
+  {
+    "id": "H33-REV-20",
+    "title": "Ghana Independence Act, ст. 1",
+    "kind": "источник главы H-33",
+    "url": "https://www.legislation.gov.uk/ukpga/1957/6/pdfs/ukpga_19570006_en.pdf#page=2",
+    "coverage": {
+      "H-33": "Ссылка в H-33: Ghana Independence Act, ст. 1"
+    }
+  },
+  {
+    "id": "H33-REV-21",
+    "title": "Ст. 5, назначенный день",
+    "kind": "источник главы H-33",
+    "url": "https://www.legislation.gov.uk/ukpga/1957/6/pdfs/ukpga_19570006_en.pdf#page=4",
+    "coverage": {
+      "H-33": "Ссылка в H-33: Ст. 5, назначенный день"
+    }
+  },
+  {
+    "id": "H33-REV-23",
+    "title": "Hansard, обсуждение проекта",
+    "kind": "источник главы H-33",
+    "url": "https://api.parliament.uk/historic-hansard/commons/1956/dec/11/ghana-independence-bill",
+    "coverage": {
+      "H-33": "Ссылка в H-33: Hansard, обсуждение проекта"
+    }
+  },
+  {
+    "id": "H33-REV-24",
+    "title": "Ежегодник ООН, вопрос Британского Того",
+    "kind": "источник главы H-33",
+    "url": "https://cdn.un.org/unyearbook/yun/pdf/1956/1956_380.pdf#page=1",
+    "coverage": {
+      "H-33": "Ссылка в H-33: Ежегодник ООН, вопрос Британского Того"
+    }
+  },
+  {
+    "id": "H33-REV-25",
+    "title": "Резолюция 1044 (XI)",
+    "kind": "источник главы H-33",
+    "url": "https://digitallibrary.un.org/record/667225",
+    "coverage": {
+      "H-33": "Ссылка в H-33: Резолюция 1044 (XI)"
+    }
+  },
+  {
+    "id": "H33-REV-26",
+    "title": "ООН, расчёты и результаты по районам",
+    "kind": "источник главы H-33",
+    "url": "https://legal.un.org/repertory/art76/english/rep_supp1_vol2_art76.pdf#page=31",
+    "coverage": {
+      "H-33": "Ссылка в H-33: ООН, расчёты и результаты по районам"
+    }
+  },
+  {
+    "id": "H33-REV-28",
+    "title": "Официальная публикация соглашений, копия ООН",
+    "kind": "источник главы H-33",
+    "url": "https://peacemaker.un.org/sites/default/files/document/files/2024/05/dz-fr620319accordsevian.pdf#page=1",
+    "coverage": {
+      "H-33": "Ссылка в H-33: Официальная публикация соглашений, копия ООН"
+    }
+  },
+  {
+    "id": "H33-REV-29",
+    "title": "Journal officiel de l’État algérien, № 1, с. 3",
+    "kind": "источник главы H-33",
+    "url": "https://www.joradp.dz/FTP/JO-FRANCAIS/1962/F1962001.pdf?znjo=001#page=3",
+    "coverage": {
+      "H-33": "Ссылка в H-33: Journal officiel de l’État algérien, № 1, с. 3"
+    }
+  },
+  {
+    "id": "H33-REV-30",
+    "title": "Университет Перпиньяна, сводка референдума",
+    "kind": "источник главы H-33",
+    "url": "https://mjp.univ-perp.fr/france/reft1962algerie.htm",
+    "coverage": {
+      "H-33": "Ссылка в H-33: Университет Перпиньяна, сводка референдума"
+    }
+  },
+  {
+    "id": "H33-REV-31",
+    "title": "Обмен письмами, договорная серия ООН",
+    "kind": "источник главы H-33",
+    "url": "https://treaties.un.org/doc/Publication/UNTS/Volume%20507/v507.pdf#page=37",
+    "coverage": {
+      "H-33": "Ссылка в H-33: Обмен письмами, договорная серия ООН"
+    }
+  },
+  {
+    "id": "H33-REV-32",
+    "title": "Хронология Архивов Ло и Гаронны",
+    "kind": "источник главы H-33",
+    "url": "https://archivesdepartementales.lotetgaronne.fr/fileadmin/cru-1769607006/user_upload/lotetgaronne-guerre-Algerie-accords-evian.pdf#page=85",
+    "coverage": {
+      "H-33": "Ссылка в H-33: Хронология Архивов Ло и Гаронны"
+    }
+  },
+  {
+    "id": "H33-REV-33",
+    "title": "Библиотека ООН, документ и дата",
+    "kind": "источник главы H-33",
+    "url": "https://digitallibrary.un.org/record/662085?ln=en",
+    "coverage": {
+      "H-33": "Ссылка в H-33: Библиотека ООН, документ и дата"
+    }
+  },
+  {
+    "id": "H33-COCOA-27",
+    "title": "Ник Бернардс, о колониальных финансовых структурах",
+    "kind": "source archive",
+    "url": "https://wrap.warwick.ac.uk/id/eprint/170152/1/WRAP-states-money-persistence-colonial-financial-hierarchies-British-West-Africa-Bernards-2022.pdf#page=20",
+    "coverage": {
+      "H-33": "Ник Бернардс, о колониальных финансовых структурах"
+    }
+  },
+  {
+    "id": "H33-COCOA-28",
+    "title": "Всемирный банк, таблица 1 по записям Ghana Cocoa Marketing Board",
+    "kind": "source archive",
+    "url": "https://documents1.worldbank.org/curated/en/847071468037529517/pdf/multi0page.pdf#page=31",
+    "coverage": {
+      "H-33": "Всемирный банк, таблица 1 по записям Ghana Cocoa Marketing Board"
     }
   }
 ]
