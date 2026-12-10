@@ -2923,5 +2923,17 @@
     "credit": "Учебные данные, авторская графика.",
     "url": "https://creativecommons.org/licenses/by/4.0/",
     "license": "CC BY 4.0"
+  },
+  "R-12.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема слышимой структуры.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
+  },
+  "R-12-fig5-articulation-and-pauses.svg": {
+    "kind": "data-figure",
+    "credit": "Данные Сугая и соавторов, таблица 1. Авторская графика.",
+    "url": "https://www.jstage.jst.go.jp/article/arele/27/0/27_97/_article/-char/en",
+    "license": "CC BY 4.0"
   }
 }

@@ -1,0 +1,3 @@
+condition,pause_ms,articulation_s,total_pause_s,total_s,speech_rate_wpm
+faster,450,93,43.2,136.2,175.3
+slower,200,117,19.2,136.2,175.3
