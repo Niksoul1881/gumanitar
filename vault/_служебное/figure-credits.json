@@ -2899,5 +2899,17 @@
     "credit": "Учебные данные. Авторская графика.",
     "url": "https://creativecommons.org/licenses/by/4.0/",
     "license": "CC BY 4.0"
+  },
+  "R-10.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема адаптации абзаца.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
+  },
+  "R-10-fig5-gdp-vintages.svg": {
+    "kind": "data-figure",
+    "credit": "Данные ONS, OGL v3.0. Авторская графика.",
+    "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/quarterlynationalaccounts/januarytomarch2024",
+    "license": "CC BY 4.0"
   }
 }

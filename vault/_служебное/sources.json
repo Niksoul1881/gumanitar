@@ -2265,9 +2265,7 @@
     "title": "Digital.gov. Write for the reader",
     "url": "https://digital.gov/guides/plain-language/principles/write-for-reader",
     "kind": "учебный источник",
-    "coverage": {
-      "R-10": "Выявление потребностей читателей и адаптация текста к разным аудиториям."
-    }
+    "coverage": {}
   },
   {
     "id": "ARISTOTLE-RHETORIC-III",
@@ -2367,7 +2365,8 @@
     "url": "https://analysisfunction.civilservice.gov.uk/policy-store/communicating-quality-uncertainty-and-change/",
     "kind": "методический источник",
     "coverage": {
-      "R-16": "Относительный и абсолютный масштаб изменения, прозрачность ограничений."
+      "R-16": "Относительный и абсолютный масштаб изменения, прозрачность ограничений.",
+      "R-10": "Адаптация терминов к аудитории без маскировки неопределённости показателя."
     }
   },
   {
@@ -22323,6 +22322,33 @@
     "url": "https://www.presidency.ucsb.edu/documents/what-the-slave-the-fourth-july",
     "coverage": {
       "R-09": "Отрывок авторской публикации в My Bondage and My Freedom, 1855. Контраст праздника и несвободы."
+    }
+  },
+  {
+    "id": "R10-REV-REF-01",
+    "title": "Аллан Белл — Language style as audience design, 1984",
+    "kind": "Научная работа",
+    "url": "https://www.cambridge.org/core/journals/language-in-society/article/abs/language-style-as-audience-design/35677FBB8C9B7602DC20FDD354DB2ADD",
+    "coverage": {
+      "R-10": "Различие ролей слушателей и зависимость стиля от аудитории."
+    }
+  },
+  {
+    "id": "R10-REV-REF-03",
+    "title": "ONS — GDP first quarterly estimate, 10 мая 2024",
+    "kind": "Первичный документ",
+    "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/gdpfirstquarterlyestimateuk/januarytomarch2024",
+    "coverage": {
+      "R-10": "Первая оценка квартального роста реального ВВП, 0,6 %."
+    }
+  },
+  {
+    "id": "R10-REV-REF-04",
+    "title": "ONS — GDP quarterly national accounts, 28 июня 2024",
+    "kind": "Первичный документ",
+    "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/quarterlynationalaccounts/januarytomarch2024",
+    "coverage": {
+      "R-10": "Пересмотр той же оценки до 0,7 %. Данные двух выпусков использованы в рисунке."
     }
   }
 ]
