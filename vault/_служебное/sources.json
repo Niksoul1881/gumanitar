@@ -17845,5 +17845,59 @@
     "coverage": {
       "F-05": "Книги I–II: аргумент о врождённых принципах, ощущение, рефлексия и сочетание идей."
     }
+  },
+  {
+    "id": "F06-REF-04",
+    "title": "NASA. Mars Climate Orbiter Mishap Investigation, Phase I, § 3",
+    "kind": "Отчёт",
+    "url": "https://discovery.larc.nasa.gov/PDF_FILES/MCO_report_2.pdf#page=13",
+    "coverage": {
+      "F-06": "Оценка минимальной высоты после потери связи и условия её реконструкции."
+    }
+  },
+  {
+    "id": "F06-REF-05",
+    "title": "NASA. Mars Climate Orbiter Mishap Investigation, Phase I, § 4",
+    "kind": "Отчёт",
+    "url": "https://discovery.larc.nasa.gov/PDF_FILES/MCO_report_2.pdf#page=16",
+    "coverage": {
+      "F-06": "Что спецификация требовала от файла AMD и что записывалось фактически."
+    }
+  },
+  {
+    "id": "F06-REF-06",
+    "title": "Stanford Encyclopedia of Philosophy. Pragmatic Theory of Truth: Peirce",
+    "kind": "Обзор",
+    "url": "https://plato.stanford.edu/entries/truth-pragmatic/#Pei",
+    "coverage": {
+      "F-06": "§ 1.1 о Пирсе и ходе долгосрочного исследования."
+    }
+  },
+  {
+    "id": "F06-REF-07",
+    "title": "Уильям Джеймс. Прагматизм",
+    "kind": "Первичный источник",
+    "url": "https://www.gutenberg.org/cache/epub/5116/pg5116-images.html",
+    "coverage": {
+      "F-06": "Лекция VI об истине, её подтверждении и практических последствиях."
+    }
+  },
+  {
+    "id": "F06-REF-08",
+    "title": "Чарльз Пирс. Как сделать наши идеи ясными",
+    "kind": "Первичный источник",
+    "url": "https://www.peirce.org/writings/p119.html",
+    "coverage": {
+      "F-06": "Значение практических последствий и идеал исследования."
+    }
+  },
+  {
+    "id": "F06-REF-09",
+    "title": "Stanford Encyclopedia of Philosophy. Tarski's Truth Definitions",
+    "kind": "Обзор",
+    "url": "https://plato.stanford.edu/entries/tarski-truth/",
+    "coverage": {
+      "F-06": "Объектный язык, метаязык и конвенция T в определениях истины."
+    }
   }
 ]
