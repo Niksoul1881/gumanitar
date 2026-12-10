@@ -1,0 +1,5 @@
+model,period,delivered,returned
+A,before,500,40
+A,after,600,72
+B,before,250,25
+B,after,500,40

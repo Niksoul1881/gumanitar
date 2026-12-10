@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="482" viewBox="0 0 840 482" role="img" aria-labelledby="t d">
+<title id="t">Два товара, число и доля возвратов</title>
+<desc id="d">У А число возвратов с 40 до 72, доля с 8 до 12 процентов. У Б число с 25 до 40, доля с 10 до 8. Данные учебные.</desc>
+<rect width="840" height="482" rx="20" fill="#eef4f3"/><g font-family="system-ui, sans-serif">
+<text x="31" y="43" font-size="26" fill="#243f45" font-weight="760">Число возвратов и доля — разные выводы</text>
+<text x="31" y="76" font-size="17" fill="#243f45" font-weight="500">Учебные заказы, окно учёта после доставки одинаковое.</text>
+<rect x="31" y="96" width="20.00" height="10" rx="3" fill="#6e87a1"/>
+<text x="58" y="107" font-size="15" fill="#243f45" font-weight="500">До</text>
+<rect x="141" y="96" width="20.00" height="10" rx="3" fill="#28776e"/>
+<text x="168" y="107" font-size="15" fill="#243f45" font-weight="500">После</text>
+<text x="192" y="148" font-size="18" fill="#243f45" font-weight="720">Возвраты, шт.</text>
+<text x="519" y="148" font-size="18" fill="#243f45" font-weight="720">Доля доставленных, %</text>
+<text x="31" y="202" font-size="17" fill="#243f45" font-weight="710">Модель А</text>
+<rect x="192" y="179" width="124.00" height="22" rx="3" fill="#6e87a1"/>
+<text x="327.0" y="196" font-size="16" fill="#243f45" font-weight="710">40</text>
+<rect x="519" y="179" width="136.00" height="22" rx="3" fill="#6e87a1"/>
+<text x="666.0" y="196" font-size="16" fill="#243f45" font-weight="710">8 %</text>
+<rect x="192" y="210" width="223.20" height="22" rx="3" fill="#28776e"/>
+<text x="426.20000000000005" y="227" font-size="16" fill="#243f45" font-weight="710">72</text>
+<rect x="519" y="210" width="204.00" height="22" rx="3" fill="#28776e"/>
+<text x="734.0" y="227" font-size="16" fill="#243f45" font-weight="710">12 %</text>
+<text x="31" y="307" font-size="17" fill="#243f45" font-weight="710">Модель Б</text>
+<rect x="192" y="284" width="77.50" height="22" rx="3" fill="#6e87a1"/>
+<text x="280.5" y="301" font-size="16" fill="#243f45" font-weight="710">25</text>
+<rect x="519" y="284" width="170.00" height="22" rx="3" fill="#6e87a1"/>
+<text x="700.0" y="301" font-size="16" fill="#243f45" font-weight="710">10 %</text>
+<rect x="192" y="315" width="124.00" height="22" rx="3" fill="#28776e"/>
+<text x="327.0" y="332" font-size="16" fill="#243f45" font-weight="710">40</text>
+<rect x="519" y="315" width="136.00" height="22" rx="3" fill="#28776e"/>
+<text x="666.0" y="332" font-size="16" fill="#243f45" font-weight="710">8 %</text>
+<text x="31" y="408" font-size="17" fill="#243f45" font-weight="650">У модели Б возвратов больше в штуках, но ниже доля.</text>
+<text x="31" y="445" font-size="16" fill="#243f45" font-weight="500">Учебный пример, не данные магазина и не результат теста новой таблицы.</text>
+</g></svg>

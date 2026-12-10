@@ -2180,7 +2180,7 @@
     "url": "https://owl.purdue.edu/owl/general_writing/the_writing_process/reverse_outlining.html",
     "kind": "учебный источник",
     "coverage": {
-      "R-05": "Тема и функция абзаца в обратном плане."
+      "R-05": "Два вопроса к каждому абзацу после черновика: тема и функция."
     }
   },
   {
@@ -2188,9 +2188,7 @@
     "title": "Purdue OWL. Transitions",
     "url": "https://owl.purdue.edu/owl/general_writing/mechanics/transitions_and_transitional_devices/",
     "kind": "учебный источник",
-    "coverage": {
-      "R-05": "Переходы, отражающие конкретную логическую связь."
-    }
+    "coverage": {}
   },
   {
     "id": "AD-HERENNIUM-I",
@@ -22227,6 +22225,33 @@
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11208135/",
     "coverage": {
       "R-04": "Рандомизированный эксперимент Trip.com: режим, охват, уход, удовлетворённость и проверки оценок работы."
+    }
+  },
+  {
+    "id": "R05-REV-REF-01",
+    "title": "Digital.gov — Organize the information",
+    "kind": "Учебный источник",
+    "url": "https://digital-gov-static-prod.app.cloud.gov/guides/plain-language/principles/organize",
+    "coverage": {
+      "R-05": "Порядок материала по задачам аудитории и уместность хронологии."
+    }
+  },
+  {
+    "id": "R05-REV-REF-04",
+    "title": "ESA — Webb confirms its first exoplanet",
+    "kind": "Публикация ведомства",
+    "url": "https://www.esa.int/articles/about-us/directorates/science/webb/webb-confirms-its-first-exoplanet",
+    "coverage": {
+      "R-05": "Композиция сообщения о подтверждении LHS 475 b и отдельном вопросе об атмосфере."
+    }
+  },
+  {
+    "id": "R05-REV-REF-05",
+    "title": "NASA — Exoplanet LHS 475 b (Transmission Spectrum)",
+    "kind": "Публикация ведомства",
+    "url": "https://science.nasa.gov/asset/webb/exoplanet-lhs-475-b-transmission-spectrum/",
+    "coverage": {
+      "R-05": "Ограничения интерпретации спектра и роль дополнительных наблюдений."
     }
   }
 ]
