@@ -2263,5 +2263,17 @@
     "credit": "Палата депутатов Мексики, распределение мест в нижней палате по итогам выборов 1997 года.",
     "url": "https://www.diputados.gob.mx/sedia/sia/redipal/CRV-XI-18/t1/CRV-XI-28-18_AlfredoSainez.pdf#page=8",
     "license": "CC BY 4.0"
+  },
+  "P-16.svg": {
+    "kind": "data-figure",
+    "credit": "V-Dem, центральные оценки через Our World in Data. Локальная выборка P-16-vdem.csv.",
+    "url": "https://ourworldindata.org/grapher/electoral-democracy-index",
+    "license": "CC BY 4.0"
+  },
+  "P-16-fig3-poland-c619.svg": {
+    "kind": "data-figure",
+    "credit": "Суд ЕС, Комиссия против Польши, C-619/18, два элемента нарушения судебных гарантий.",
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=ecli%3AECLI%3AEU%3AC%3A2019%3A531",
+    "license": "CC BY 4.0"
   }
 }

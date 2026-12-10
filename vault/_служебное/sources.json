@@ -1179,7 +1179,7 @@
     "kind": "данные и методика",
     "coverage": {
       "P-11": "Центральные оценки V-Dem; в уроке 12 значений из двух стран.",
-      "P-16": "Исторические значения электорального индекса Польши и Венгрии."
+      "P-16": "Центральные значения V-Dem для Польши и Венгрии в 1985–2020 годах."
     }
   },
   {
@@ -1243,7 +1243,7 @@
     "url": "https://www.journalofdemocracy.org/articles/on-democratic-backsliding/",
     "kind": "исследование",
     "coverage": {
-      "P-16": "Различение резких и постепенных форм демократического отката."
+      "P-16": "Резкие и постепенные формы ослабления демократических институтов."
     }
   },
   {
@@ -19760,6 +19760,33 @@
     "url": "https://central-estatico.ine.mx/2019/06/27/el-sistema-electoral-actual-garantiza-la-certeza-de-las-elecciones-conoces-como-se-ha-construido/",
     "coverage": {
       "P-15": "Реформа IFE и президентская смена по итогам 2000 года."
+    }
+  },
+  {
+    "id": "P16-REV-REF-01",
+    "title": "Сенат Польши. Начало работы восстановленного Сената",
+    "kind": "Первичный источник",
+    "url": "https://www.senat.gov.pl/lat-30-odrodzonego-senatu/poczatki-pracy-odrodzonego-senatu/",
+    "coverage": {
+      "P-16": "Различия выборов в Сенат и Сейм в 1989 году."
+    }
+  },
+  {
+    "id": "P16-REV-REF-04",
+    "title": "Суд ЕС. Комиссия против Польши, C-619/18",
+    "kind": "Первичный источник",
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=ecli%3AECLI%3AEU%3AC%3A2019%3A531",
+    "coverage": {
+      "P-16": "Нарушение статьи 19(1) ДЕС, затронутые судьи, разрешение на продление и дата оценки."
+    }
+  },
+  {
+    "id": "P16-REV-REF-05",
+    "title": "Суд ЕС. Официальное резюме решения C-619/18",
+    "kind": "Первичный источник",
+    "url": "https://curia.europa.eu/site/upload/docs/application/pdf/2019-06/cp190081en.pdf",
+    "coverage": {
+      "P-16": "Охват реформы и правовое обоснование результата от 24 июня 2019 года."
     }
   }
 ]
