@@ -1631,5 +1631,23 @@
     "credit": "Авторская схема измеряемого этапа найма.",
     "url": "https://jenni.uchicago.edu/econ341/readings/Bertrand_Mullainathan_2004_AER_v94_n4.pdf",
     "license": "Как у главы."
+  },
+  "S-13.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема формального правила и проверки результата.",
+    "url": "https://openstax.org/books/introduction-sociology-3e/pages/6-3-formal-organizations",
+    "license": "Как у главы."
+  },
+  "S-13-mmd1.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема проверяемого пересмотра решения.",
+    "url": "https://academic.oup.com/sf/article-abstract/18/4/560/1990520",
+    "license": "Как у главы."
+  },
+  "S-13-fig2-letters.svg": {
+    "kind": "data-figure",
+    "credit": "Авторский график по Бхаргаве и Маноли, таблица 5, колонка 1.",
+    "url": "https://www.cmu.edu/dietrich/sds/docs/bhargava/bhargava-aer-2015.pdf#page=19",
+    "license": "Как у главы."
   }
 }

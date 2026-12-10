@@ -5147,7 +5147,9 @@
     "title": "Robert K. Merton. Bureaucratic Structure and Personality",
     "kind": "учебный или исследовательский источник",
     "url": "https://www.csun.edu/~snk1966/Robert%20K%20Merton%20-%20Bureaucratic%20Structure%20and%20Personality.pdf",
-    "coverage": {}
+    "coverage": {
+      "S-13": "Факсимиле оригинала 1940 года"
+    }
   },
   {
     "id": "MIT-SCHEIN-CULTURE",
@@ -16775,6 +16777,24 @@
     "url": "https://eprints.lse.ac.uk/123685/3/rdae104.pdf#page=1",
     "coverage": {
       "S-11": "Ссылка в S-11: Клевен, Ландаис и Лейте-Марианте. The Child Penalty Atlas"
+    }
+  },
+  {
+    "id": "S13-REV-02",
+    "title": "Мертон, Bureaucratic Structure and Personality",
+    "url": "https://academic.oup.com/sf/article-abstract/18/4/560/1990520",
+    "kind": "источник главы S-13",
+    "coverage": {
+      "S-13": "Мертон, Bureaucratic Structure and Personality"
+    }
+  },
+  {
+    "id": "S13-REV-04",
+    "title": "Бхаргава и Маноли, статья, таблица 5",
+    "url": "https://www.cmu.edu/dietrich/sds/docs/bhargava/bhargava-aer-2015.pdf#page=19",
+    "kind": "источник главы S-13",
+    "coverage": {
+      "S-13": "Бхаргава и Маноли, статья, таблица 5"
     }
   }
 ]
