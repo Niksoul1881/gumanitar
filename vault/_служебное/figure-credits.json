@@ -3001,5 +3001,17 @@
     "credit": "Library of Congress, Prints & Photographs Division, LC-DIG-ppmsca-55869.",
     "url": "https://www.loc.gov/item/2002722585/",
     "license": "Общественное достояние в США"
+  },
+  "R-18.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема пяти этапов производства новости.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
+  },
+  "R-18-fig4-library-visibility.svg": {
+    "kind": "data-figure",
+    "credit": "Учебные данные. Авторская графика.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
   }
 }
