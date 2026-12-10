@@ -16287,5 +16287,95 @@
     "coverage": {
       "E-30": "Ссылка в E-30: ОПЕК, решение от 12 апреля 2020 года"
     }
+  },
+  {
+    "id": "E31-REV-01",
+    "title": "Смит, книга I, глава I",
+    "kind": "источник главы E-31",
+    "url": "https://www.gutenberg.org/cache/epub/3300/pg3300-images.html",
+    "coverage": {
+      "E-31": "Ссылка в E-31: Смит, книга I, глава I"
+    }
+  },
+  {
+    "id": "E31-REV-02",
+    "title": "Смит, книга I, глава III",
+    "kind": "источник главы E-31",
+    "url": "https://www.gutenberg.org/files/3300/3300-h/3300-h.htm",
+    "coverage": {
+      "E-31": "Ссылка в E-31: Смит, книга I, глава III"
+    }
+  },
+  {
+    "id": "E31-REV-03",
+    "title": "Маркс, том I, глава 6",
+    "kind": "источник главы E-31",
+    "url": "https://www.marxists.org/archive/marx/works/1867-c1/ch06.htm",
+    "coverage": {
+      "E-31": "Ссылка в E-31: Маркс, том I, глава 6"
+    }
+  },
+  {
+    "id": "E31-REV-05",
+    "title": "Кейнс, глава 3",
+    "kind": "источник главы E-31",
+    "url": "https://www.hetwebsite.net/het/texts/keynes/gt/chap03.htm",
+    "coverage": {
+      "E-31": "Ссылка в E-31: Кейнс, глава 3"
+    }
+  },
+  {
+    "id": "E31-REV-06",
+    "title": "Хайек, «Использование знания в обществе»",
+    "kind": "источник главы E-31",
+    "url": "https://www.econlib.org/library/Essays/hykKnw.html?chapter_num=1",
+    "coverage": {
+      "E-31": "Ссылка в E-31: Хайек, «Использование знания в обществе»"
+    }
+  },
+  {
+    "id": "E31-REV-07",
+    "title": "Фридман, «Роль денежной политики», раздел II",
+    "kind": "источник главы E-31",
+    "url": "https://fraser.stlouisfed.org/title/american-economic-review-1161/role-monetary-policy-2352/fulltext",
+    "coverage": {
+      "E-31": "Ссылка в E-31: Фридман, «Роль денежной политики», раздел II"
+    }
+  },
+  {
+    "id": "E31-REV-08",
+    "title": "Фридман, оригинальная публикация",
+    "kind": "источник главы E-31",
+    "url": "https://fraser.stlouisfed.org/files/docs/publications/aer/aer_1968_friedman_role_monetary_policy.pdf#page=1",
+    "coverage": {
+      "E-31": "Ссылка в E-31: Фридман, оригинальная публикация"
+    }
+  },
+  {
+    "id": "E31-REV-09",
+    "title": "Всемирный банк / FRED, годовая инфляция",
+    "kind": "источник главы E-31",
+    "url": "https://fred.stlouisfed.org/data/FPCPITOTLZGUSA",
+    "coverage": {
+      "E-31": "Ссылка в E-31: Всемирный банк / FRED, годовая инфляция"
+    }
+  },
+  {
+    "id": "E31-REV-10",
+    "title": "BLS, годовая безработица",
+    "kind": "источник главы E-31",
+    "url": "https://www.bls.gov/cps/cpsaat01.htm",
+    "coverage": {
+      "E-31": "Ссылка в E-31: BLS, годовая безработица"
+    }
+  },
+  {
+    "id": "E31-REV-11",
+    "title": "Federal Reserve History, Великая инфляция",
+    "kind": "источник главы E-31",
+    "url": "https://www.federalreservehistory.org/essays/great-inflation",
+    "coverage": {
+      "E-31": "Ссылка в E-31: Federal Reserve History, Великая инфляция"
+    }
   }
 ]

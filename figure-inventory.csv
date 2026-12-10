@@ -64,6 +64,12 @@ E-30-fig4-gas.svg,E-30,data-figure,Авторский график трёх га
 E-30-mmd1.svg,E-30,scheme,Авторская схема последовательности поставки СПГ.,https://www.eia.gov/energyexplained/natural-gas/liquefied-natural-gas.php,Как у главы.
 E-30-mmd2.svg,E-30,scheme,Авторская схема проверки цены и причин её изменения.,https://www.iea.org/reports/gas-market-lessons-from-the-2022-2023-energy-crisis/anatomy-of-a-natural-gas-crisis,Как у главы.
 E-30.svg,E-30,data-figure,Авторский график годового Brent по EIA.,https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?f=a&n=pet&s=rbrte,Как у главы.
+E-31-fig2-keynes.svg,E-31,scheme,Авторская диаграмма эффективного спроса с условной выручкой.,https://www.marxists.org/reference/subject/economics/keynes/general-theory/ch03.htm,Как у главы.
+E-31-fig3-macro.svg,E-31,data-figure,Авторский график инфляции Всемирного банка через FRED и безработицы BLS.,https://fred.stlouisfed.org/data/FPCPITOTLZGUSA,Как у главы.
+E-31-mmd1.svg,E-31,scheme,Авторская хронология пяти публикаций.,https://www.econlib.org/library/Smith/smWN.html?chapter_num=2,Как у главы.
+E-31-mmd2.svg,E-31,scheme,Авторская схема состава стоимости в учебной задаче.,https://www.marxists.org/archive/marx/works/1867-c1/ch07.htm,Как у главы.
+E-31-mmd3.svg,E-31,scheme,Авторская схема разных причин роста цены.,https://www.econlib.org/library/Essays/hykKnw.html,Как у главы.
+E-31.svg,E-31,scheme,Авторская диаграмма с учебными показателями склада.,https://www.econlib.org/library/Smith/smWN.html?chapter_num=2,Как у главы.
 F-01.svg,F-01,needs-review,,,
 F-02.svg,F-02,needs-review,,,
 F-30-mmd1.svg,F-30,mermaid,,,

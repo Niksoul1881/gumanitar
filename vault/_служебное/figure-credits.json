@@ -1307,5 +1307,41 @@
     "credit": "Авторская схема проверки цены и причин её изменения.",
     "url": "https://www.iea.org/reports/gas-market-lessons-from-the-2022-2023-energy-crisis/anatomy-of-a-natural-gas-crisis",
     "license": "Как у главы."
+  },
+  "E-31.svg": {
+    "kind": "scheme",
+    "credit": "Авторская диаграмма с учебными показателями склада.",
+    "license": "Как у главы.",
+    "url": "https://www.econlib.org/library/Smith/smWN.html?chapter_num=2"
+  },
+  "E-31-fig2-keynes.svg": {
+    "kind": "scheme",
+    "credit": "Авторская диаграмма эффективного спроса с условной выручкой.",
+    "license": "Как у главы.",
+    "url": "https://www.marxists.org/reference/subject/economics/keynes/general-theory/ch03.htm"
+  },
+  "E-31-fig3-macro.svg": {
+    "kind": "data-figure",
+    "credit": "Авторский график инфляции Всемирного банка через FRED и безработицы BLS.",
+    "license": "Как у главы.",
+    "url": "https://fred.stlouisfed.org/data/FPCPITOTLZGUSA"
+  },
+  "E-31-mmd1.svg": {
+    "kind": "scheme",
+    "credit": "Авторская хронология пяти публикаций.",
+    "license": "Как у главы.",
+    "url": "https://www.econlib.org/library/Smith/smWN.html?chapter_num=2"
+  },
+  "E-31-mmd2.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема состава стоимости в учебной задаче.",
+    "license": "Как у главы.",
+    "url": "https://www.marxists.org/archive/marx/works/1867-c1/ch07.htm"
+  },
+  "E-31-mmd3.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема разных причин роста цены.",
+    "license": "Как у главы.",
+    "url": "https://www.econlib.org/library/Essays/hykKnw.html"
   }
 }
