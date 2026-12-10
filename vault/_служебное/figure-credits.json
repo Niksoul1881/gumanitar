@@ -1019,5 +1019,41 @@
     "credit": "Авторская схема конкурирующих объяснений завершения конфликта.",
     "url": "https://history.state.gov/milestones/1989-1992/fall-of-communism",
     "license": "Как у главы."
+  },
+  "H-35.svg": {
+    "kind": "data-figure",
+    "credit": "Авторский график. Ханин, семь интервалов по таблице 2 Майкла Эллмана.",
+    "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/2BE4B2C257D034D55DE23522E4B29B0D/S1744137422000388a.pdf/russia-as-a-great-power-from-1815-to-the-present-day-part-ii.pdf#page=8",
+    "license": "График как у главы."
+  },
+  "H-35-fig2-power.svg": {
+    "kind": "data-figure",
+    "credit": "Авторский график двух индексов. Государственный статистический ежегодник «Народное хозяйство СССР в 1960 году», с. 269.",
+    "url": "https://www.istmat.org/node/391",
+    "license": "График как у главы."
+  },
+  "H-35-fig3-growth.svg": {
+    "kind": "data-figure",
+    "credit": "Авторский график, официальные данные ЧМП в совместном исследовании и оценка ВНП из Table 1 исторического отчёта. Обе ссылки в подписи.",
+    "url": "https://www.elibrary.imf.org/display/book/9789264134683/ch002.xml",
+    "license": "График как у главы."
+  },
+  "H-35-mmd1.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема трёх раздельных выводов о промышленной статистике.",
+    "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/2BE4B2C257D034D55DE23522E4B29B0D/S1744137422000388a.pdf/russia-as-a-great-power-from-1815-to-the-present-day-part-ii.pdf#page=8",
+    "license": "Как у главы."
+  },
+  "H-35-mmd2.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема проверки показателей промышленного отчёта.",
+    "url": "https://www.kontur-extern.ru/info/normativ/document/1/105331-postanovlenie-tsk-kpss-sovmina-sssr-ot-04-10-65-n-729",
+    "license": "Как у главы."
+  },
+  "H-35-mmd3.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема конкурирующих объяснений замедления.",
+    "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/2BE4B2C257D034D55DE23522E4B29B0D/S1744137422000388a.pdf/russia-as-a-great-power-from-1815-to-the-present-day-part-ii.pdf#page=8",
+    "license": "Как у главы."
   }
 }
