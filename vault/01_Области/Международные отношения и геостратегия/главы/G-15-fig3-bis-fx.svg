@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="670" height="543" viewBox="0 0 670 543" role="img" aria-labelledby="heading description">
+<title id="heading">Участие валют в обороте внебиржевого валютного рынка в апреле 2025 года</title>
+<desc id="description">Доллар США в 89,1 процента оборота, евро в 28,5, иена в 16,9, фунт в 10,2 и юань в 8,6. В каждой сделке есть две валюты, поэтому доли пересекаются.</desc>
+<rect width="670" height="543" rx="16" fill="#fbf8ee"/>
+<g font-family="system-ui,sans-serif">
+<text x="30" y="46" font-size="25" font-weight="750" fill="#223b33">Одна сделка учитывает две валюты</text>
+<text x="30" y="79" font-size="16" fill="#485c52">Апрель 2025 года, доля участия валют в обороте</text>
+<path d="M204 134V428 M302 134V428 M400 134V428 M498 134V428 M596 134V428" stroke="#d3dad3"/>
+<text x="34" y="168" fill="#243f35" font-size="18">Доллар США</text><rect x="204" y="151" width="349.2" height="22" rx="3" fill="#2e665c"/><text x="563.2" y="168" fill="#29463c" font-weight="730" font-size="17">89,1 %</text><text x="34" y="228" fill="#243f35" font-size="18">Евро</text><rect x="204" y="211" width="111.9" height="22" rx="3" fill="#617d88"/><text x="325.9" y="228" fill="#29463c" font-weight="730" font-size="17">28,5 %</text><text x="34" y="288" fill="#243f35" font-size="18">Японская иена</text><rect x="204" y="271" width="66.3" height="22" rx="3" fill="#617d88"/><text x="280.3" y="288" fill="#29463c" font-weight="730" font-size="17">16,9 %</text><text x="34" y="348" fill="#243f35" font-size="18">Фунт стерлингов</text><rect x="204" y="331" width="39.8" height="22" rx="3" fill="#617d88"/><text x="253.8" y="348" fill="#29463c" font-weight="730" font-size="17">10,2 %</text><text x="34" y="408" fill="#243f35" font-size="18">Китайский юань</text><rect x="204" y="391" width="33.7" height="22" rx="3" fill="#617d88"/><text x="247.7" y="408" fill="#29463c" font-weight="730" font-size="17">8,6 %</text>
+<path d="M204 436H596" stroke="#95a49a"/>
+<g font-size="14" fill="#485c52" text-anchor="middle">
+<text x="204" y="460">0</text><text x="302" y="460">25</text><text x="400" y="460">50</text><text x="498" y="460">75</text><text x="596" y="460">100 %</text>
+</g>
+<text x="30" y="496" font-size="15" fill="#485c52">Показаны отдельные валюты. Сумма всех валютных долей близка к 200 %.</text>
+<text x="30" y="522" font-size="14" fill="#485c52">Источник: итоговый обзор БМР, приложение, таблица 1, база net-net.</text>
+</g></svg>

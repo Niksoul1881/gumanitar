@@ -1683,7 +1683,7 @@
     "url": "https://www.federalreserve.gov/econres/notes/feds-notes/the-international-role-of-the-u-s-dollar-2025-edition-accessible-20250718.htm",
     "kind": "данные и исследования",
     "coverage": {
-      "G-15": "Числовые значения долей доллара и евро в раскрытых резервах."
+      "G-15": "Рисунок 2, исторический ряд долей в раскрытых валютных резервах."
     }
   },
   {
@@ -1692,7 +1692,7 @@
     "url": "https://www.federalreserve.gov/econres/notes/feds-notes/the-international-role-of-the-u-s-dollar-2025-edition-20250718.html",
     "kind": "данные и исследования",
     "coverage": {
-      "G-15": "Различение резервов, платежей, банковских и долговых функций."
+      "G-15": "Отличия резервной, торговой, банковской и долговой ролей."
     }
   },
   {
@@ -20898,6 +20898,42 @@
     "url": "https://www.iea.org/reports/gas-reserve-mechanisms-and-flexibility-options/executive-summary",
     "coverage": {
       "G-14": "Различие резервов и доступной гибкости, территориальные, инфраструктурные и коммерческие ограничения."
+    }
+  },
+  {
+    "id": "G15-REV-REF-03",
+    "title": "МВФ, методика COFER",
+    "kind": "источниковая справка",
+    "url": "https://data.imf.org/en/Datasets/COFER/Frequently-Asked-Questions",
+    "coverage": {
+      "G-15": "Импутация валютного состава, пересмотр с 2000Q1 и исключение монетарного золота из валютных резервов."
+    }
+  },
+  {
+    "id": "G15-REV-REF-04",
+    "title": "МВФ, выпуск COFER от 27 марта 2026 года",
+    "kind": "данные",
+    "url": "https://data.imf.org/news/imf%20data%20brief%20march%2027",
+    "coverage": {
+      "G-15": "Общие объёмы и долларовые доли за 2025Q3 и 2025Q4 в одном выпуске, доля оценённого состава."
+    }
+  },
+  {
+    "id": "G15-REV-REF-05",
+    "title": "БМР, итоговые таблицы оборота валютного рынка за апрель 2025",
+    "kind": "данные",
+    "url": "https://www.bis.org/publications/triennial-survey/rpfx25-fx-annex-2606.pdf#page=4",
+    "coverage": {
+      "G-15": "Таблица 1, общий оборот на базе net-net и оборот с участием указанных валют."
+    }
+  },
+  {
+    "id": "G15-REV-REF-06",
+    "title": "Federal Reserve History, прекращение золотой конвертируемости",
+    "kind": "исследовательский и архивный обзор",
+    "url": "https://www.federalreservehistory.org/essays/gold-convertibility-ends",
+    "coverage": {
+      "G-15": "Решение августа 1971 года как этап завершения Бреттон-Вудской системы."
     }
   }
 ]
