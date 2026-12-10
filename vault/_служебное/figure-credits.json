@@ -1926,5 +1926,11 @@
     "credit": "Авторская схема о трёх типах вопросов на вымышленном проекте библиотеки.",
     "license": "Как у главы.",
     "url": "https://niksoul1881.github.io/gumanitar/assets/F-01.svg"
+  },
+  "F-02.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема трёх видов вывода на вымышленном примере.",
+    "url": "https://niksoul1881.github.io/gumanitar/assets/F-02.svg",
+    "license": "Как у главы."
   }
 }

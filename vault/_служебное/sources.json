@@ -17701,5 +17701,32 @@
     "coverage": {
       "F-01": "Открытая справка и ссылка на публикацию."
     }
+  },
+  {
+    "id": "F02-HIST-01",
+    "title": "UCLA. John Snow: The Grand Experiment",
+    "kind": "Историческая справка",
+    "url": "https://epi-snow.ph.ucla.edu/Stream3_GrandExperiment_d.html",
+    "coverage": {
+      "F-02": "Перемешанное обслуживание районов и устройство сравнения."
+    }
+  },
+  {
+    "id": "F02-HIST-02",
+    "title": "Джон Сноу. On the Mode of Communication of Cholera, 1855",
+    "kind": "Первичный источник",
+    "url": "https://www.gutenberg.org/cache/epub/72894/pg72894-images.html",
+    "coverage": {
+      "F-02": "Таблица IX: дома и смерти в группах поставщиков."
+    }
+  },
+  {
+    "id": "F02-HIST-03",
+    "title": "John Snow and Cholera: Revisiting Difference-in-Differences",
+    "kind": "Исследование",
+    "url": "https://www.hilerun.org/econ/papers/snow/SSM_DiD.pdf#page=14",
+    "coverage": {
+      "F-02": "Перепроверка знаменателей, округления и исторических границ сравнения."
+    }
   }
 ]
