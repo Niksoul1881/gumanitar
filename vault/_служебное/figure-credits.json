@@ -2094,5 +2094,11 @@
     "credit": "DWP, Universal Credit Full Service Claimant Survey, первая волна, рисунок 4.1.",
     "url": "https://assets.publishing.service.gov.uk/media/5b1a4f9eed915d2cc380163f/universal-credit-full-service-claimant-survey.pdf#page=31",
     "license": "CC BY 4.0"
+  },
+  "F-30-fig6-library-blocks.svg": {
+    "kind": "data-figure",
+    "credit": "San Francisco Public Library и Financial Justice Project, отчёт Long Overdue, с. 17.",
+    "url": "https://sfpl.org/sites/default/files/2020-02/Fine-Free-Report011719.pdf#page=18",
+    "license": "CC BY 4.0"
   }
 }

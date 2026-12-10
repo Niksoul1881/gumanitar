@@ -18847,5 +18847,23 @@
     "coverage": {
       "F-29": "Этическая взаимозависимость и свобода другого."
     }
+  },
+  {
+    "id": "F30-REV-REF-01",
+    "title": "SFPL и Financial Justice Project. Long Overdue, 2019",
+    "kind": "Первичный источник",
+    "url": "https://sfpl.org/sites/default/files/2020-02/Fine-Free-Report011719.pdf#page=18",
+    "coverage": {
+      "F-30": "Административные данные на ноябрь 2018 года: блокировки взрослых карт только из-за штрафов за просрочку."
+    }
+  },
+  {
+    "id": "F30-REV-REF-02",
+    "title": "San Francisco Public Library. Fine Free Library",
+    "kind": "Первичный источник",
+    "url": "https://sfpl.org/about-us/fine-free-library",
+    "coverage": {
+      "F-30": "Дата прекращения штрафов за просрочку и отличие от условий возврата материалов."
+    }
   }
 ]
