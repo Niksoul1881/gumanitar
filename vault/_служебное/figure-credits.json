@@ -1938,5 +1938,11 @@
     "credit": "Авторский график по R datasets::UCBAdmissions, 4526 заявок. Отдельно наблюдавшиеся и стандартизованные доли.",
     "url": "https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/UCBAdmissions.html",
     "license": "Авторский график — как у главы."
+  },
+  "F-04-descartes.png": {
+    "kind": "capture",
+    "credit": "Рене Декарт. Meditationes de prima philosophia, Париж, 1641. Титульный лист. Цифровая копия BnF через Wikimedia Commons.",
+    "url": "https://commons.wikimedia.org/wiki/File%3AMeditationes_de_prima_philosophia_1641.jpg",
+    "license": "Общественное достояние."
   }
 }

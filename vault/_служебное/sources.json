@@ -17746,5 +17746,50 @@
     "coverage": {
       "F-03": "Частоты для шести подразделений, Беркли, 1973."
     }
+  },
+  {
+    "id": "F04-REF-04",
+    "title": "BnF. Первое издание Meditationes de prima philosophia",
+    "kind": "Каталог",
+    "url": "https://catalogue.bnf.fr/ark:/12148/cb30328465x",
+    "coverage": {
+      "F-04": "Датировка, издатель и заглавие 1641 года."
+    }
+  },
+  {
+    "id": "F04-REF-05",
+    "title": "Декарт. Титульный лист «Размышлений» 1641 года",
+    "kind": "Первичный источник",
+    "url": "https://commons.wikimedia.org/wiki/File%3AMeditationes_de_prima_philosophia_1641.jpg",
+    "coverage": {
+      "F-04": "Открытая цифровая копия титульного листа."
+    }
+  },
+  {
+    "id": "F04-REF-06",
+    "title": "Stanford Encyclopedia of Philosophy. René Descartes",
+    "kind": "Обзор",
+    "url": "https://plato.stanford.edu/archives/fall2025/entries/descartes/",
+    "coverage": {
+      "F-04": "Библиографическое сравнение изданий 1641 и 1642 годов."
+    }
+  },
+  {
+    "id": "F04-REF-07",
+    "title": "Декарт. Ответ к Второму размышлению",
+    "kind": "Первичный источник",
+    "url": "https://www.cambridge.org/core/books/abs/descartes-meditations-on-first-philosophy/on-meditation-two/EF7061C670805929C6E886F360FBC969",
+    "coverage": {
+      "F-04": "Различие между движением тела и мыслью о ходьбе."
+    }
+  },
+  {
+    "id": "F04-REF-08",
+    "title": "Гассенди. Пятые возражения к «Размышлениям»",
+    "kind": "Первичный источник",
+    "url": "https://www.earlymoderntexts.com/assets/pdfs/descartes1642_3.pdf#page=6",
+    "coverage": {
+      "F-04": "Возражение к Второму размышлению и ход о других действиях."
+    }
   }
 ]
