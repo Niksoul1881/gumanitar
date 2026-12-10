@@ -478,7 +478,7 @@
     "kind": "справочная статья",
     "url": "https://plato.stanford.edu/archives/spr2024/entries/hobbes-moral/",
     "coverage": {
-      "F-15": "Политическая легитимность, договор и пределы власти."
+      "F-15": "Контекст аргумента об учреждении общей власти и защите."
     }
   },
   {
@@ -487,7 +487,7 @@
     "kind": "справочная статья",
     "url": "https://plato.stanford.edu/entries/locke-political/",
     "coverage": {
-      "F-15": "Политическая легитимность, договор и пределы власти."
+      "F-15": "Трудность молчаливого согласия и пределы власти."
     }
   },
   {
@@ -496,7 +496,7 @@
     "kind": "справочная статья",
     "url": "https://plato.stanford.edu/entries/rousseau/",
     "coverage": {
-      "F-15": "Политическая легитимность, договор и пределы власти."
+      "F-15": "Общая воля, политическая свобода и различие суверена и правительства."
     }
   },
   {
@@ -8055,27 +8055,21 @@
     "title": "www.gutenberg.org 3207",
     "kind": "Источник",
     "url": "https://www.gutenberg.org/ebooks/3207",
-    "coverage": {
-      "F-15": "Политическая легитимность, договор и пределы власти."
-    }
+    "coverage": {}
   },
   {
     "id": "F15-REF-05",
     "title": "www.gutenberg.org 46333",
     "kind": "Источник",
     "url": "https://www.gutenberg.org/ebooks/46333",
-    "coverage": {
-      "F-15": "Политическая легитимность, договор и пределы власти."
-    }
+    "coverage": {}
   },
   {
     "id": "F15-REF-06",
     "title": "www.gutenberg.org 7370-h",
     "kind": "Источник",
     "url": "https://www.gutenberg.org/files/7370/7370-h/7370-h",
-    "coverage": {
-      "F-15": "Политическая легитимность, договор и пределы власти."
-    }
+    "coverage": {}
   },
   {
     "id": "F16-REF-01",
@@ -18250,6 +18244,51 @@
     "url": "https://jfbonnefon.github.io/publication/nature18/nature18.pdf",
     "coverage": {
       "F-14": "Рис. 1 и 3, 39,61 млн решений, 233 локации и самоотбор в отчёте о дизайне."
+    }
+  },
+  {
+    "id": "F15-REV-REF-01",
+    "title": "Томас Гоббс. Левиафан",
+    "kind": "Первичный источник",
+    "url": "https://www.gutenberg.org/cache/epub/3207/pg3207-images.html",
+    "coverage": {
+      "F-15": "Главы XIII, XIV, XVII, XVIII, XXI: ненадёжность мира, соглашение, суверен и пределы повиновения."
+    }
+  },
+  {
+    "id": "F15-REV-REF-02",
+    "title": "Джон Локк. Второй трактат о правлении",
+    "kind": "Первичный источник",
+    "url": "https://www.gutenberg.org/cache/epub/7370/pg7370-images.html",
+    "coverage": {
+      "F-15": "§§95–99, 119–131, 149, 222: согласие, гарантии, доверенная власть."
+    }
+  },
+  {
+    "id": "F15-REV-REF-03",
+    "title": "Жан-Жак Руссо. Об общественном договоре",
+    "kind": "Первичный источник",
+    "url": "https://www.gutenberg.org/files/46333/46333-h/46333-h.htm",
+    "coverage": {
+      "F-15": "I.6, II.1–3, II.6, III.1: общественный договор, общая воля, закон и исполнение."
+    }
+  },
+  {
+    "id": "F15-REV-REF-07",
+    "title": "Федеральный совет Швейцарии. Результаты референдума 1999",
+    "kind": "Отчёт",
+    "url": "https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/fga/1999/1_5986_5306_4968/de/pdf-a/fedlex-data-admin-ch-eli-fga-1999-1_5986_5306_4968-de-pdf-a.pdf",
+    "coverage": {
+      "F-15": "Голоса за и против, число зарегистрированных и счёт кантонов."
+    }
+  },
+  {
+    "id": "F15-REV-REF-08",
+    "title": "Парламент Швейцарии. Реформа федеральной конституции",
+    "kind": "Отчёт",
+    "url": "https://www.parlament.ch/de/wie-funktioniert-das-parlament/parlamentsrecht/bundesverfassung/bundesverfassung-reform-zusammenfassung",
+    "coverage": {
+      "F-15": "Процедура принятия реформы и нормативная роль двух большинств."
     }
   }
 ]

@@ -1998,5 +1998,11 @@
     "credit": "График автора по Awad и соавторам, Nature 563 (2018), рисунки 1а и 3а.",
     "url": "https://dspace.mit.edu/entities/publication/c5779012-d165-4644-b276-76ab3365ca26",
     "license": "CC BY 4.0"
+  },
+  "F-15-fig6-swiss-vote.svg": {
+    "kind": "data-figure",
+    "credit": "График автора по официальному решению Федерального совета Швейцарии от 11 августа 1999 г., приложение.",
+    "url": "https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/fga/1999/1_5986_5306_4968/de/pdf-a/fedlex-data-admin-ch-eli-fga-1999-1_5986_5306_4968-de-pdf-a.pdf",
+    "license": "CC BY 4.0"
   }
 }
