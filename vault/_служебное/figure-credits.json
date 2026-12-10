@@ -172,9 +172,10 @@
     "license": "CC BY 4.0"
   },
   "P-20.svg": {
-    "kind": "illustrative",
-    "credit": "Учебная схема бюджетов условной федерации.",
-    "url": "https://github.com/Niksoul1881/gumanitar/commit/48d9cdd4fce3c69823bc8d3fb50f2fa40e375120"
+    "kind": "scheme",
+    "credit": "Учебная схема автора проекта: вымышленные региональные бюджеты и структура поступлений.",
+    "license": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
   },
   "S-19.svg": {
     "kind": "scheme",

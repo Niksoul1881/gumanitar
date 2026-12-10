@@ -1066,7 +1066,7 @@
     "kind": "справочник",
     "coverage": {
       "P-04": "Собственное и совместное управление как признаки федерализма.",
-      "P-20": "Гарантированная автономия субъектов и участие в общем управлении."
+      "P-20": "Самоуправление, общие институты и конституционное разделение полномочий."
     }
   },
   {
@@ -1306,7 +1306,7 @@
     "url": "https://www.canada.ca/en/department-finance/programs/federal-transfers/equalization.html",
     "kind": "официальный источник",
     "coverage": {
-      "P-20": "Назначение и источник финансирования канадской программы выравнивания."
+      "P-20": "Финансирование, нецелевой характер, способность по общей ставке и отдельная программа территорий."
     }
   },
   {
@@ -19913,6 +19913,60 @@
     "url": "https://www.journals.uchicago.edu/doi/10.1086/699209",
     "coverage": {
       "P-19": "Результаты последующих проверок и правовые действия, относительные изменения."
+    }
+  },
+  {
+    "id": "P20-REV-REF-03",
+    "title": "Палата представителей Бельгии. Конституция, статья 167",
+    "kind": "Первичный источник",
+    "url": "https://www.dekamer.be/kvvcr/pdf_sections/publications/constitution/constitution_sjd_fr_20240704_webversie_drukversie.pdf#page=71",
+    "coverage": {
+      "P-20": "Договорная компетенция по предметам ведения."
+    }
+  },
+  {
+    "id": "P20-REV-REF-04",
+    "title": "Государственный портал Бельгии. Belgian partners",
+    "kind": "Первичный источник",
+    "url": "https://bdf.belgium.be/en/about-us/partners-en/belgian-partners-en",
+    "coverage": {
+      "P-20": "Регионы и сообщества как разные составные единицы."
+    }
+  },
+  {
+    "id": "P20-REV-REF-05",
+    "title": "EPRS. Outcome of the European Council of 20–21 October 2016",
+    "kind": "Обзор",
+    "url": "https://www.europarl.europa.eu/RegData/etudes/BRIE/2016/593785/EPRS_BRI%282016%29593785_EN.pdf#page=2",
+    "coverage": {
+      "P-20": "Бельгийские региональные возражения, договорённость 27 октября и решение Совета 28 октября."
+    }
+  },
+  {
+    "id": "P20-REV-REF-06",
+    "title": "Совет ЕС. CETA, реестр договоров",
+    "kind": "Первичный источник",
+    "url": "https://www.consilium.europa.eu/en/documents/treaties-agreements/agreement/?DocLanguage=&id=2016017",
+    "coverage": {
+      "P-20": "30.10.2016 подписание, 21.09.2017 начало временного применения."
+    }
+  },
+  {
+    "id": "P20-REV-REF-07",
+    "title": "Официальный журнал ЕС. Заявления к CETA, № 37",
+    "kind": "Первичный источник",
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A22017X0114%2802%29",
+    "coverage": {
+      "P-20": "Внутреннее согласование ратификации и процедура уведомления."
+    }
+  },
+  {
+    "id": "P20-REV-REF-08",
+    "title": "Суд ЕС. Заключение 1/17",
+    "kind": "Первичный источник",
+    "url": "https://curia.europa.eu/jcms/upload/docs/application/pdf/2019-04/cp190052en.pdf",
+    "coverage": {
+      "P-20": "Мнение о совместимости механизма разрешения инвестиционных споров."
     }
   }
 ]
