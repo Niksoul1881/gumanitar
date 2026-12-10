@@ -1315,7 +1315,7 @@
     "url": "https://www.cambridge.org/core/journals/american-political-science-review/article/abs/comparative-politics-and-the-comparative-method/A326138E114805EF7E1B72F60EBD4295",
     "kind": "исследование",
     "coverage": {
-      "P-21": "Логика сравнительного метода и выбор сопоставимых случаев.",
+      "P-21": "Много переменных при малом числе случаев и подбор сопоставимых случаев.",
       "M-07": "Сравнимость случаев и проблема множества объяснений при малом числе наблюдений."
     }
   },
@@ -1324,9 +1324,7 @@
     "title": "John Gerring. Case Selection for Case-Study Analysis",
     "url": "https://academic.oup.com/edited-volume/28340/chapter-abstract/215170571",
     "kind": "исследование",
-    "coverage": {
-      "P-21": "Выбор похожих, разных и отклоняющихся случаев."
-    }
+    "coverage": {}
   },
   {
     "id": "USA-CONSTITUTION",
@@ -19967,6 +19965,42 @@
     "url": "https://curia.europa.eu/jcms/upload/docs/application/pdf/2019-04/cp190052en.pdf",
     "coverage": {
       "P-20": "Мнение о совместимости механизма разрешения инвестиционных споров."
+    }
+  },
+  {
+    "id": "P21-REV-REF-02",
+    "title": "Дэвид Кард и Алан Крюгер. Minimum Wages and Employment, 1994",
+    "kind": "Первичный источник",
+    "url": "https://webdoc.agsci.colostate.edu/koontz/arec-econ535/papers/Card%20Krueger%20%28AER%201994%29.pdf",
+    "coverage": {
+      "P-21": "Опрос 410 заведений, изменения ставок, таблица 3 и правила включения выборки."
+    }
+  },
+  {
+    "id": "P21-REV-REF-03",
+    "title": "Дэвид Ньюмарк и Уильям Уошер. Comment, 2000",
+    "kind": "Исследование",
+    "url": "https://www.aeaweb.org/articles?id=10.1257%2Faer.90.5.1362",
+    "coverage": {
+      "P-21": "Сравнение по платёжным ведомостям и оценка с противоположным знаком."
+    }
+  },
+  {
+    "id": "P21-REV-REF-04",
+    "title": "Дэвид Кард и Алан Крюгер. Reply, 2000",
+    "kind": "Исследование",
+    "url": "https://inequality.stanford.edu/sites/default/files/media/_media/pdf/Reference%20Media/Card%20and%20Krueger_2000_Policy.pdf",
+    "coverage": {
+      "P-21": "Проверка по BLS и повторный анализ бухгалтерской выборки."
+    }
+  },
+  {
+    "id": "P21-REV-REF-05",
+    "title": "Аниндья Дюб, Уильям Лестер и Майкл Райх. Minimum Wage Effects Across State Borders",
+    "kind": "Исследование",
+    "url": "https://users.ssc.wisc.edu/~gwallace/Papers/Dube%20et%20al.%20%282010%29.pdf",
+    "coverage": {
+      "P-21": "Смежные округа, период 1990–2006 и статистика QCEW."
     }
   }
 ]

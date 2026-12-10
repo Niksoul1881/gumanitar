@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="307" viewBox="0 0 760 307" role="img" aria-labelledby="title description">
+<title id="title">Средний FTE на ресторан, изменение до и после</title>
+<desc id="description">Нью-Джерси: плюс 0,59. Пенсильвания: минус 2,16. Опубликованная разность плюс 2,76.</desc>
+<rect width="760" height="307" rx="18" fill="#fbfaf6"/>
+<g font-family="system-ui, sans-serif" fill="#202c39">
+<text x="30" y="46" font-size="26" font-weight="700">Как изменилась занятость на точку</text>
+<text x="30" y="76" font-size="19">FTE на ресторан, 1992 год</text>
+<path d="M326 102V229" stroke="#dde2df"/><text x="326" y="251" text-anchor="middle" font-size="17">−2</text>
+<path d="M452 102V229" stroke="#dde2df"/><text x="452" y="251" text-anchor="middle" font-size="17">−1</text>
+<path d="M578 102V229" stroke="#6c7477"/><text x="578" y="251" text-anchor="middle" font-size="17">0</text>
+<path d="M704 102V229" stroke="#dde2df"/><text x="704" y="251" text-anchor="middle" font-size="17">1</text>
+<text x="30" y="137" font-size="21">Нью-Джерси</text><rect x="578" y="115" width="74.33999999999999" height="30" rx="5" fill="#0e766a"/><text x="660.34" y="137" text-anchor="start" font-size="20" font-weight="650">+0,59</text>
+<text x="30" y="201" font-size="21">Пенсильвания</text><rect x="305.84" y="179" width="272.16" height="30" rx="5" fill="#ae4c37"/><text x="297.84" y="201" text-anchor="end" font-size="20" font-weight="650">−2,16</text>
+<text x="30" y="280" font-size="18">Опубликованная разность изменений: +2,76 FTE</text></g></svg>

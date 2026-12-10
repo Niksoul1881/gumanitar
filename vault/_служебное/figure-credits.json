@@ -2312,5 +2312,11 @@
     "credit": "Ферраз и Финан, полный текст статьи, рисунок I: 168 муниципалитетов до и 205 после выборов.",
     "url": "https://berkeley-econ.github.io/ffinan-site/papers/published/Finan_Audit.pdf",
     "license": "CC BY 4.0"
+  },
+  "P-21-fig4-fte.svg": {
+    "kind": "data-figure",
+    "credit": "Кард и Крюгер, табл. 3, строка 3. Изменение среднего FTE на ресторан.",
+    "url": "https://webdoc.agsci.colostate.edu/koontz/arec-econ535/papers/Card%20Krueger%20%28AER%201994%29.pdf",
+    "license": "CC BY 4.0"
   }
 }
