@@ -7634,9 +7634,7 @@
     "title": "pubmed.ncbi.nlm.nih.gov 32276236",
     "kind": "Источник",
     "url": "https://pubmed.ncbi.nlm.nih.gov/32276236/",
-    "coverage": {
-      "A-12": "Лингвистическая относительность и экспериментальные проверки."
-    }
+    "coverage": {}
   },
   {
     "id": "A12-REF-06",
@@ -17531,6 +17529,24 @@
     "url": "https://www.metmuseum.org/art/collection/search/327384",
     "coverage": {
       "A-11": "Фотография, атрибуция, дата и осторожная интерпретация учёта."
+    }
+  },
+  {
+    "id": "A12-EMP-01",
+    "title": "Фрэнк и коллеги. Verbal interference suppresses exact numerical representation",
+    "kind": "Исследование",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22112644/",
+    "coverage": {
+      "A-12": "Речевая помеха и перенос точного количества."
+    }
+  },
+  {
+    "id": "A12-EMP-02",
+    "title": "Мартинович, Парамей и Макиннес. Russian blues reveal the limits of language influencing colour discrimination",
+    "kind": "Исследование",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0010027720301001",
+    "coverage": {
+      "A-12": "Повторная проверка границы и методические ограничения."
     }
   }
 ]

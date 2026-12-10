@@ -1,0 +1,13 @@
+group,distance,interference,between_ms,within_ms
+ru,near,none,1164,1288
+ru,near,spatial,1162,1270
+ru,near,verbal,1325,1260
+en,near,none,900,914
+en,near,spatial,911,922
+en,near,verbal,952,955
+ru,far,none,998,999
+ru,far,spatial,1096,1096
+ru,far,verbal,1146,1132
+en,far,none,758,735
+en,far,spatial,819,835
+en,far,verbal,831,821

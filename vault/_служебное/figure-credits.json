@@ -1878,5 +1878,11 @@
     "credit": "Метрополитен-музей. Глиняная табличка, вероятно из Урука, около 3100–2900 гг. до н. э. Инв. № 1988.433.2.",
     "url": "https://www.metmuseum.org/art/collection/search/327384",
     "license": "Общественное достояние, The Met Open Access."
+  },
+  "A-12-fig2-colours.svg": {
+    "kind": "data-figure",
+    "credit": "Авторский график по таблице 1 Винавера и коллег, PNAS, 2007. Разности опубликованных средних, не данные участников.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1876524/",
+    "license": "Авторский график — как у главы."
   }
 }
