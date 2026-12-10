@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="776" height="553" viewBox="0 0 776 553" role="img" aria-labelledby="h d">
+<title id="h">Военные расходы в 2025 году: размер и темп по регионам</title>
+<desc id="d">В Америках самый крупный объём, 1065 млрд долларов, и снижение на 6,6 процента в реальном выражении. В Европе объём 864 млрд и реальный прирост 14 процентов. Объём и темп показаны разными шкалами.</desc>
+<defs><pattern id="estimate" width="7" height="7" patternUnits="userSpaceOnUse"><rect width="7" height="7" fill="#e1edf0"/><path d="M1 7L7 1" stroke="#7195a1"/></pattern></defs>
+<rect width="776" height="553" rx="16" fill="#fbf8ee"/>
+<g font-family="system-ui, sans-serif" fill="#203932">
+<text x="30" y="46" font-size="25" font-weight="700">Где тратят больше и где расходы росли</text>
+<text x="30" y="80" font-size="17">Военные расходы, данные SIPRI за 2025 год</text>
+<text x="217" y="120" font-size="17" font-weight="700">Объём</text>
+<text x="217" y="145" font-size="14">млрд текущих долл. США</text>
+<text x="523" y="120" font-size="17" font-weight="700">Изменение с 2024 г.</text>
+<text x="523" y="145" font-size="14">%, с поправкой на цены</text>
+<path d="M217 158V441 M571 158V441" stroke="#a3aca4"/>
+<text x="30" y="185" font-size="17">Америки</text>
+<rect x="217" y="168" width="202.3" height="22" rx="3" fill="#497289"/><text x="427.4" y="185" font-size="17" font-weight="700">1065</text>
+<rect x="518.2" y="168" width="52.8" height="22" rx="3" fill="#8a3545"/><text x="512.2" y="185" text-anchor="end" font-size="17" font-weight="700" fill="#8a3545">−6,6</text>
+<text x="30" y="243" font-size="17">Европа</text>
+<rect x="217" y="226" width="164.2" height="22" rx="3" fill="#497289"/><text x="389.2" y="243" font-size="17" font-weight="700">864</text>
+<rect x="571.0" y="226" width="112.0" height="22" rx="3" fill="#30624e"/><text x="689.0" y="243" text-anchor="start" font-size="17" font-weight="700" fill="#30624e">+14</text>
+<text x="30" y="301" font-size="17">Азия и Океания</text>
+<rect x="217" y="284" width="129.4" height="22" rx="3" fill="#497289"/><text x="354.4" y="301" font-size="17" font-weight="700">681</text>
+<rect x="571.0" y="284" width="64.8" height="22" rx="3" fill="#30624e"/><text x="641.8" y="301" text-anchor="start" font-size="17" font-weight="700" fill="#30624e">+8,1</text>
+<text x="30" y="359" font-size="17">Ближний Восток</text>
+<rect x="217" y="342" width="41.4" height="22" rx="3" fill="url(#estimate)" stroke="#497289"/><text x="266.4" y="359" font-size="17" font-weight="700">218*</text>
+<rect x="571.0" y="342" width="1.0" height="22" rx="3" fill="#30624e"/><text x="577.8" y="359" text-anchor="start" font-size="17" font-weight="700" fill="#30624e">+0,1</text>
+<text x="30" y="417" font-size="17">Африка</text>
+<rect x="217" y="400" width="11.1" height="22" rx="3" fill="#497289"/><text x="236.1" y="417" font-size="17" font-weight="700">58,2</text>
+<rect x="571.0" y="400" width="68.0" height="22" rx="3" fill="#30624e"/><text x="645.0" y="417" text-anchor="start" font-size="17" font-weight="700" fill="#30624e">+8,5</text>
+<text x="217" y="466" font-size="15" text-anchor="middle">0</text>
+<text x="571" y="466" font-size="15" text-anchor="middle">0</text>
+<text x="30" y="510" font-size="15">* Неопределённая оценка SIPRI. Охват регионов различается.</text>
+<text x="30" y="532" font-size="14">Источник: SIPRI Military Expenditure Database, апрель 2026, таблица 2.</text>
+</g></svg>
