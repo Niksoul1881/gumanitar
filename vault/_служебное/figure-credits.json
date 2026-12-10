@@ -2040,5 +2040,11 @@
     "credit": "График автора по Blake, Nosko и Tadelis, NBER Working Paper 20171, таблица 1, столбцы 1–2.",
     "url": "https://www.nber.org/system/files/working_papers/w20171/w20171.pdf",
     "license": "CC BY 4.0"
+  },
+  "F-22-fig6-product-identity.svg": {
+    "kind": "data-figure",
+    "credit": "Учебная схема автора, правило для торговой единицы сверено по GS1 GTIN Management Standard, §2.3.",
+    "url": "https://ref.gs1.org/standards/gtin-management/#page=12",
+    "license": "CC BY 4.0"
   }
 }
