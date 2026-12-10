@@ -4826,9 +4826,7 @@
     "title": "Francis Fukuyama. The End of History?",
     "kind": "первичный, библиотечный или исследовательский источник",
     "url": "https://www.jstor.org/stable/24027184?seq=1",
-    "coverage": {
-      "H-38": "Фукуяма: постановка тезиса об идеологической эволюции."
-    }
+    "coverage": {}
   },
   {
     "id": "WTO-CHINA-2001",
@@ -6969,18 +6967,14 @@
     "title": "ООН: рассмотрение вопроса о Руанде Советом Безопасности",
     "kind": "исторический или исследовательский источник",
     "url": "https://main.un.org/securitycouncil/sites/default/files/en/sc/repertoire/2000-2003/Chapter%208/Africa/00-03_8_Rwanda.pdf#page=1",
-    "coverage": {
-      "H-38": "ООН: рассмотрение вопроса о Руанде Советом Безопасности."
-    }
+    "coverage": {}
   },
   {
     "id": "H38-SRC-06",
     "title": "Фукуяма: постановка тезиса об идеологической эволюции",
     "kind": "исторический или исследовательский источник",
     "url": "https://www.jstor.org/stable/24027184",
-    "coverage": {
-      "H-38": "Фукуяма: постановка тезиса об идеологической эволюции."
-    }
+    "coverage": {}
   },
   {
     "id": "H39-SRC-05",
@@ -15805,6 +15799,123 @@
     "url": "https://thedocs.worldbank.org/en/doc/934911517472447837-0070022018/original/Reflectionson40yearsofreformsfinal.pdf#page=11",
     "coverage": {
       "H-37": "Ссылка в H-37: Хронология реформ Всемирного банка"
+    }
+  },
+  {
+    "id": "H38-REV-03",
+    "title": "Фукуяма, «The End of History?», начало эссе",
+    "kind": "источник главы H-38",
+    "url": "https://tr.uow.edu.au/uow/file/c1e8a018-b551-452a-94c1-f681ed92a4c5/1/fukuyama-1989-1-18.pdf#page=1",
+    "coverage": {
+      "H-38": "Ссылка в H-38: Фукуяма, «The End of History?», начало эссе"
+    }
+  },
+  {
+    "id": "H38-REV-04",
+    "title": "Финал оригинальной журнальной версии",
+    "kind": "источник главы H-38",
+    "url": "https://gwern.net/doc/politics/1989-fukuyama.pdf#page=16",
+    "coverage": {
+      "H-38": "Ссылка в H-38: Финал оригинальной журнальной версии"
+    }
+  },
+  {
+    "id": "H38-REV-05",
+    "title": "Протокол о присоединении",
+    "kind": "источник главы H-38",
+    "url": "https://docs.wto.org/dol2fe/Pages/SS/directdoc.aspx?filename=q%3A%2FWT%2FL%2F432.pdf#page=1",
+    "coverage": {
+      "H-38": "Ссылка в H-38: Протокол о присоединении"
+    }
+  },
+  {
+    "id": "H38-REV-06",
+    "title": "Договор и акт об условиях присоединения, статьи 1–3",
+    "kind": "источник главы H-38",
+    "url": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX%3A12003T%2FTXT",
+    "coverage": {
+      "H-38": "Ссылка в H-38: Договор и акт об условиях присоединения, статьи 1–3"
+    }
+  },
+  {
+    "id": "H38-REV-09",
+    "title": "Совет Безопасности, резолюция 912",
+    "kind": "источник главы H-38",
+    "url": "https://digitallibrary.un.org/record/197526/?ln=en",
+    "coverage": {
+      "H-38": "Ссылка в H-38: Совет Безопасности, резолюция 912"
+    }
+  },
+  {
+    "id": "H38-REV-10",
+    "title": "Резолюция 918",
+    "kind": "источник главы H-38",
+    "url": "https://digitallibrary.un.org/record/197563?ln=en",
+    "coverage": {
+      "H-38": "Ссылка в H-38: Резолюция 918"
+    }
+  },
+  {
+    "id": "H38-REV-11",
+    "title": "Доклад S/1994/728, пп. 2–5",
+    "kind": "источник главы H-38",
+    "url": "https://digitallibrary.un.org/nanna/record/197594/files/S_1994_728-EN.pdf?registerDownload=1&version=1&withMetadata=0&withWatermark=0#page=1",
+    "coverage": {
+      "H-38": "Ссылка в H-38: Доклад S/1994/728, пп. 2–5"
+    }
+  },
+  {
+    "id": "H38-REV-13",
+    "title": "Ежегодник ООН, выводы расследования",
+    "kind": "источник главы H-38",
+    "url": "https://digitallibrary.un.org/record/460783/files/671236-EN.pdf#page=112",
+    "coverage": {
+      "H-38": "Ссылка в H-38: Ежегодник ООН, выводы расследования"
+    }
+  },
+  {
+    "id": "H38-REV-15",
+    "title": "ФРС и FRED, описание ряда",
+    "kind": "источник главы H-38",
+    "url": "https://fred.stlouisfed.org/series/FINCP",
+    "coverage": {
+      "H-38": "Ссылка в H-38: ФРС и FRED, описание ряда"
+    }
+  },
+  {
+    "id": "H38-REV-16",
+    "title": "Недельная таблица",
+    "kind": "источник главы H-38",
+    "url": "https://fred.stlouisfed.org/data/FINCP",
+    "coverage": {
+      "H-38": "Ссылка в H-38: Недельная таблица"
+    }
+  },
+  {
+    "id": "H38-REV-17",
+    "title": "Дата запуска CPFF",
+    "kind": "источник главы H-38",
+    "url": "https://www.federalreserve.gov/newsevents/reform_cpff.htm",
+    "coverage": {
+      "H-38": "Ссылка в H-38: Дата запуска CPFF"
+    }
+  },
+  {
+    "id": "H38-REV-18",
+    "title": "Миршаймер, 1994–1995",
+    "kind": "источник главы H-38",
+    "url": "https://www.columbia.edu/itc/sipa/U6800/readings-sm/Mearsheimer_False_Promise.pdf#page=4",
+    "coverage": {
+      "H-38": "Ссылка в H-38: Миршаймер, 1994–1995"
+    }
+  },
+  {
+    "id": "H38-REV-19",
+    "title": "Кеохейн и Мартин, 1995",
+    "kind": "источник главы H-38",
+    "url": "https://iilj.org/wp-content/uploads/2016/08/Keohane-etal-The-Promise-of-Institutionalist-Theory-1995.pdf#page=1",
+    "coverage": {
+      "H-38": "Ссылка в H-38: Кеохейн и Мартин, 1995"
     }
   }
 ]
