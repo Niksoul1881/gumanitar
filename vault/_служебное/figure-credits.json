@@ -2058,5 +2058,11 @@
     "credit": "Схема автора по Freeth и соавторам, Nature (2006) и Scientific Reports (2021).",
     "url": "https://doi.org/10.1038/s41598-021-84310-w",
     "license": "CC BY 4.0"
+  },
+  "F-25-fig6-seneca-practice.svg": {
+    "kind": "data-figure",
+    "credit": "Авторское сравнение на основе Сенеки, письмо 18, Эпикура и Секста Эмпирика.",
+    "url": "https://www.yorku.ca/pswarney/Texts/seneca/epist-selectae.htm",
+    "license": "CC BY 4.0"
   }
 }
