@@ -1969,7 +1969,7 @@
     "url": "https://ember-energy.org/latest-insights/global-electricity-review-2024/electricity-transition-in-2023/",
     "kind": "статистический источник",
     "coverage": {
-      "D-11": "Угольная электрогенерация и её доля за 2022–2023 годы."
+      "D-11": "Два исторических значения мировой угольной выработки и две доли; контекст 2023 года."
     }
   },
   {
@@ -1977,9 +1977,7 @@
     "title": "IEA. Global Energy Review 2026: Electricity supply",
     "url": "https://www.iea.org/reports/global-energy-review-2026/electricity-supply",
     "kind": "статистический источник",
-    "coverage": {
-      "D-11": "Группировка возобновляемых источников и атомной генерации как низкоэмиссионных."
-    }
+    "coverage": {}
   },
   {
     "id": "IMF-PORTWATCH-RED-SEA-2024",
@@ -21956,6 +21954,51 @@
     "url": "https://unstats.un.org/sdgs/metadata/files/metadata-06-04-02.pdf#page=2",
     "coverage": {
       "D-10": "Пределы измерения на национальном уровне и допустимость значения выше 100 %."
+    }
+  },
+  {
+    "id": "D11-REV-REF-01",
+    "title": "IEA — World Energy Balances",
+    "kind": "справка",
+    "url": "https://www.iea.org/data-and-statistics/data-product/world-energy-balances",
+    "coverage": {
+      "D-11": "Энергетические продукты и потоки; отличие электрогенерации от общего энергетического баланса."
+    }
+  },
+  {
+    "id": "D11-REV-REF-02",
+    "title": "US EIA — Electric generation capacity and electricity generation",
+    "kind": "справка",
+    "url": "https://www.eia.gov/tools/FAQs/faq.php?id=101&t=3",
+    "coverage": {
+      "D-11": "Мощность, выработка и коэффициент использования за сопоставимый период."
+    }
+  },
+  {
+    "id": "D11-REV-REF-04",
+    "title": "Fraunhofer ISE — Public Electricity Generation 2024 in Germany",
+    "kind": "данные",
+    "url": "https://www.ise.fraunhofer.de/en/press-media/press-releases/2025/public-electricity-generation-2024-renewable-energies-cover-more-than-60-percent-of-german-electricity-consumption-for-the-first-time.html",
+    "coverage": {
+      "D-11": "62,7 % публичной нетто-генерации и около 58,6 % общего нетто-выпуска."
+    }
+  },
+  {
+    "id": "D11-REV-REF-05",
+    "title": "Bundesnetzagentur — 2024 electricity market data",
+    "kind": "данные",
+    "url": "https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/EN/2025/20250103_SMARD.html?nn=694186",
+    "coverage": {
+      "D-11": "59,0 % по серии ведомства и предварительный ориентир около 54 % валового потребления по AGEE-Stat."
+    }
+  },
+  {
+    "id": "D11-REV-REF-06",
+    "title": "IEA — Global Energy Review 2026: Electricity supply",
+    "kind": "справка",
+    "url": "https://www.iea.org/reports/global-energy-review-2026/electricity-supply/",
+    "coverage": {
+      "D-11": "Разграничение возобновляемой и низкоэмиссионной генерации."
     }
   }
 ]

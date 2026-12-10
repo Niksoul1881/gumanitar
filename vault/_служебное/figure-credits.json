@@ -63,8 +63,9 @@
   },
   "D-11.svg": {
     "kind": "data-figure",
-    "credit": "Ember · Global Electricity Review 2024, глава 1",
-    "url": "https://ember-energy.org/latest-insights/global-electricity-review-2024/electricity-transition-in-2023/"
+    "credit": "Данные Ember, Global Electricity Review 2024. Авторская графика.",
+    "url": "https://ember-energy.org/latest-insights/global-electricity-review-2024/electricity-transition-in-2023/",
+    "license": "CC BY 4.0"
   },
   "D-18.svg": {
     "kind": "data-figure",
@@ -2721,6 +2722,12 @@
     "kind": "data-figure",
     "credit": "Данные Всемирного банка / FAO AQUASTAT. Авторская графика.",
     "url": "https://databank.worldbank.org/metadataglossary/world-development-indicators/series/ER.H2O.FWST.ZS",
+    "license": "CC BY 4.0"
+  },
+  "D-11-fig4-germany-scopes.svg": {
+    "kind": "data-figure",
+    "credit": "Данные Fraunhofer ISE и Федерального сетевого агентства Германии. Авторская графика.",
+    "url": "https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/EN/2025/20250103_SMARD.html?nn=694186",
     "license": "CC BY 4.0"
   }
 }
