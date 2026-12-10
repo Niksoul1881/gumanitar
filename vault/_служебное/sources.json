@@ -461,7 +461,7 @@
     "kind": "первичный теоретический текст",
     "url": "https://fbaum.unc.edu/teaching/articles/Dahl_Power_1957.pdf",
     "coverage": {
-      "P-01": "Отношение власти и сравнение с тем, как участник действовал бы без влияния."
+      "P-01": "Определение влияния как отношения и вопрос о действии без вмешательства."
     }
   },
   {
@@ -469,9 +469,7 @@
     "title": "Обзор подходов к анализу власти",
     "kind": "методический обзор",
     "url": "https://documents1.worldbank.org/curated/en/802351468320660303/pdf/32597a.pdf",
-    "coverage": {
-      "P-01": "Сравнение моделей Даля и Бахраха с Барацем и внимание к отбору повестки."
-    }
+    "coverage": {}
   },
   {
     "id": "SEP-HOBBES-POLITICS",
@@ -18864,6 +18862,69 @@
     "url": "https://sfpl.org/about-us/fine-free-library",
     "coverage": {
       "F-30": "Дата прекращения штрафов за просрочку и отличие от условий возврата материалов."
+    }
+  },
+  {
+    "id": "P01-REV-REF-01",
+    "title": "Комиссия Paris Centre, сводка от 29 мая 2024 года",
+    "kind": "Первичный источник",
+    "url": "https://cdn.paris.fr/paris/2024/06/12/compte-rendu-comission-budget-participatif-29-mai-2024-qgXD.pdf#page=3",
+    "coverage": {
+      "P-01": "1 389 предложений, 742 допущенных и 647 не допущенных до экспертизы по всему городу."
+    }
+  },
+  {
+    "id": "P01-REV-REF-02",
+    "title": "Ville de Paris. Итоги партисипаторного бюджета 2024 года",
+    "kind": "Первичный источник",
+    "url": "https://www.paris.fr/pages/budget-participatif-2024-decouvrez-les-121-projets-laureats-28844",
+    "coverage": {
+      "P-01": "235 проектов в бюллетене, 121 победитель, 142 938 участников и заявленный объём выбранных проектов."
+    }
+  },
+  {
+    "id": "P01-REV-REF-03",
+    "title": "Протокол заседания комиссии Paris Centre по бюджету 2024",
+    "kind": "Первичный источник",
+    "url": "https://cdn.paris.fr/paris/2024/06/12/compte-rendu-comission-budget-participatif-29-mai-2024-qgXD.pdf",
+    "coverage": {
+      "P-01": "Карточка J-INST 000122, условия допустимости, объяснение отделения финансирования от голосования."
+    }
+  },
+  {
+    "id": "P01-REV-REF-04",
+    "title": "Ville de Paris. 10 лет партисипаторного бюджета",
+    "kind": "Первичный источник",
+    "url": "https://www.paris.fr/dossiers/10-ans-de-budget-participatif-178",
+    "coverage": {
+      "P-01": "Стадии процесса, изучение осуществимости и роль округов."
+    }
+  },
+  {
+    "id": "P01-REV-REF-06",
+    "title": "Питер Бахрах и Мортон Барац. Two Faces of Power, 1962",
+    "kind": "Первичный источник",
+    "url": "https://www.cambridge.org/core/journals/american-political-science-review/article/abs/two-faces-of-power1/0642CFB6AFD6EBF4312DF34CF1556671",
+    "coverage": {
+      "P-01": "Открытое решение и процедуры, ограничивающие круг обсуждаемых вопросов."
+    }
+  },
+  {
+    "id": "P01-REV-REF-07",
+    "title": "Макс Вебер. Politik als Beruf, 1919",
+    "kind": "Первичный источник",
+    "url": "https://de.wikisource.org/wiki/Politik_als_Beruf",
+    "coverage": {
+      "P-01": "Различение широкого употребления слова «политика» и предмета политического союза в лекции."
+    }
+  },
+  {
+    "id": "P01-REV-REF-08",
+    "title": "Элинор Остром. Beyond Markets and States, 2009",
+    "kind": "Первичный источник",
+    "url": "https://www.nobelprize.org/uploads/2018/06/ostrom_lecture.pdf#page=28",
+    "coverage": {
+      "P-01": "Несколько центров принятия решений и эмпирическое исследование общих ресурсов."
     }
   }
 ]

@@ -1,0 +1,7 @@
+stage,indicator,value,unit
+may,submitted,1389,proposal
+may,eligible,742,proposal
+may,ineligible,647,proposal
+september,on_ballot,235,project
+september,selected,121,project
+september,voters,142938,person
