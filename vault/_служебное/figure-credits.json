@@ -2947,5 +2947,17 @@
     "credit": "Данные Матиаса, раздел Results. Авторская графика.",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6525516/",
     "license": "CC BY 4.0"
+  },
+  "R-14.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема поиска и оценки пакета.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
+  },
+  "R-14-fig5-batna-packages.svg": {
+    "kind": "data-figure",
+    "credit": "Учебные данные. Авторская графика.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
   }
 }

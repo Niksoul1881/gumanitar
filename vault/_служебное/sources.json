@@ -1582,7 +1582,8 @@
     "kind": "методическое руководство",
     "coverage": {
       "G-09": "Интересы, критерии, варианты и реализуемая альтернатива соглашению.",
-      "G-21": "Различение заявленной позиции и интереса, который может быть удовлетворён несколькими способами."
+      "G-21": "Различение заявленной позиции и интереса, который может быть удовлетворён несколькими способами.",
+      "R-14": "Позиции, интересы, варианты, объективные критерии и BATNA."
     }
   },
   {
@@ -2322,18 +2323,14 @@
     "title": "Harvard PON. How to Create Value at the Negotiation Table",
     "url": "https://www.pon.harvard.edu/daily/negotiation-skills-daily/crafting-joint-gains-in-negotiation/",
     "kind": "учебный источник",
-    "coverage": {
-      "R-14": "Интересы, варианты и критерии оценки."
-    }
+    "coverage": {}
   },
   {
     "id": "HARVARD-PON-BATNA-UNCERTAINTY",
     "title": "Harvard PON. Learning from BATNA Examples in Negotiation",
     "url": "https://www.pon.harvard.edu/daily/batna/is-your-batna-really-a-sure-thing-nb/",
     "kind": "учебный источник",
-    "coverage": {
-      "R-14": "Проверка доступности альтернативы соглашению."
-    }
+    "coverage": {}
   },
   {
     "id": "SEP-FALLACIES",
@@ -22416,6 +22413,42 @@
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6525516/",
     "coverage": {
       "R-13": "Полевой эксперимент в r/science, изменения сохранения комментариев и участия новичков."
+    }
+  },
+  {
+    "id": "R14-REV-REF-02",
+    "title": "Ли Томпсон и Рид Хасти — Social Perception in Negotiation, 1990",
+    "kind": "Научная работа",
+    "url": "https://www.sciencedirect.com/science/article/pii/074959789090048E/pdf",
+    "coverage": {
+      "R-14": "Экспериментальные задачи и ошибки восприятия совместимых интересов."
+    }
+  },
+  {
+    "id": "R14-REV-REF-03",
+    "title": "Ozone Secretariat — Монреальский протокол, статья 5",
+    "kind": "Первичный документ",
+    "url": "https://ozone.unep.org/treaties/montreal-protocol/articles/article-5-special-situation-developing-countries",
+    "coverage": {
+      "R-14": "Специальные условия для отвечающих указанным критериям развивающихся стран."
+    }
+  },
+  {
+    "id": "R14-REV-REF-04",
+    "title": "Ozone Secretariat — Монреальский протокол, статья 10",
+    "kind": "Первичный документ",
+    "url": "https://ozone.unep.org/treaties/montreal-protocol/articles/article-10-financial-mechanism",
+    "coverage": {
+      "R-14": "Финансовый механизм, техническое содействие и согласованные дополнительные расходы."
+    }
+  },
+  {
+    "id": "R14-REV-REF-05",
+    "title": "UNEP — About the Montreal Protocol",
+    "kind": "Официальная справка",
+    "url": "https://www.unep.org/ozonaction/index.php/who-we-are/about-montreal-protocol",
+    "coverage": {
+      "R-14": "Создание Многостороннего фонда в 1991 году и формы поддержки выполнения."
     }
   }
 ]
