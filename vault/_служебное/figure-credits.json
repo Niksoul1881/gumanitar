@@ -2493,5 +2493,17 @@
     "credit": "Global Sanctions Data Base, история выпусков. Авторское оформление.",
     "url": "https://globalsanctionsdatabase.com/publications/",
     "license": "CC BY 4.0"
+  },
+  "G-14.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема трубопровода и поставок СПГ.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
+  },
+  "G-14-fig3-storage-and-scenario.svg": {
+    "kind": "data-figure",
+    "credit": "Еврокомиссия COM(2023) 182 и МЭА, сценарий декабря 2022 года. Авторская графика.",
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A52023DC0182",
+    "license": "CC BY 4.0"
   }
 }

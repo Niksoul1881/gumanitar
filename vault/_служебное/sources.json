@@ -1664,7 +1664,7 @@
     "url": "https://www.eia.gov/energyexplained/natural-gas/liquefied-natural-gas.php",
     "kind": "официальный источник",
     "coverage": {
-      "G-14": "Физические звенья поставки СПГ и регазификация.",
+      "G-14": "Производство, морская транспортировка, регазификация и дальнейшая подача.",
       "E-30": "Ссылка в E-30: EIA, сжиженный газ"
     }
   },
@@ -1674,7 +1674,7 @@
     "url": "https://www.iea.org/reports/how-to-avoid-gas-shortages-in-the-european-union-in-2023/executive-summary",
     "kind": "официальный источник",
     "coverage": {
-      "G-14": "Спрос, запасы и импорт СПГ в исторической оценке конца 2022 года."
+      "G-14": "Условия сценария 2023 года, величины 57, около 30 и 27, отдельные оценки мощности и предложения СПГ."
     }
   },
   {
@@ -20880,6 +20880,24 @@
     "url": "https://main.un.org/securitycouncil/en/content/sres2664-2022",
     "coverage": {
       "G-13": "Охват исключения и решение 2761 (2024)."
+    }
+  },
+  {
+    "id": "G14-REV-REF-03",
+    "title": "Еврокомиссия, отчёт COM(2023) 182 о хранилищах газа",
+    "kind": "данные",
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A52023DC0182",
+    "coverage": {
+      "G-14": "Цель 80 % и наблюдение 94,9 % на 1 ноября 2022 года."
+    }
+  },
+  {
+    "id": "G14-REV-REF-04",
+    "title": "МЭА, резервирование газа и гибкость системы",
+    "kind": "исследовательский и архивный обзор",
+    "url": "https://www.iea.org/reports/gas-reserve-mechanisms-and-flexibility-options/executive-summary",
+    "coverage": {
+      "G-14": "Различие резервов и доступной гибкости, территориальные, инфраструктурные и коммерческие ограничения."
     }
   }
 ]

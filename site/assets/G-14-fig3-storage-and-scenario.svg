@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="695" height="624" viewBox="0 0 695 624" role="img" aria-labelledby="heading description">
+<title id="heading">Хранилища ЕС в ноябре 2022 года и отдельный сценарий МЭА</title>
+<desc id="description">Цель 80 процентов заполнения хранилищ, наблюдение 94,9 процента. В отдельном сценарии на 2023 год возможный разрыв 57 млрд кубометров, примерно 30 покрываются намеченными изменениями, остаток 27.</desc>
+<rect width="695" height="624" rx="16" fill="#fbf8ee"/>
+<g font-family="system-ui,sans-serif">
+<text x="31" y="46" font-size="25" font-weight="750" fill="#223b33">Факт хранения и сценарий дефицита</text>
+<text x="31" y="81" font-size="16" fill="#485c52">Две разные шкалы, не один газовый баланс</text>
+<rect x="24" y="102" width="646" height="152" rx="8" fill="#eef0e5"/>
+<text x="34" y="128" font-size="17" font-weight="730" fill="#485c52">Заполненность хранилищ, доля ёмкости</text>
+<rect x="24" y="275" width="646" height="234" rx="8" fill="#f3ece0"/>
+<text x="34" y="303" font-size="17" font-weight="730" fill="#674c3d">Условный стресс-тест на 2023 год, млрд м³</text>
+<text x="34" y="169" fill="#243f35" font-size="16">Историческая цель</text><rect x="280" y="152" width="260.0" height="22" rx="3" fill="#879b88"/><text x="549.0" y="169" fill="#879b88" font-weight="730" font-size="16">80 %</text><text x="34" y="230" fill="#243f35" font-size="16">Заполненность на 1 ноября 2022</text><rect x="280" y="213" width="308.4" height="22" rx="3" fill="#387163"/><text x="597.4" y="230" fill="#387163" font-weight="730" font-size="16">94,9 %</text><text x="34" y="372" fill="#243f35" font-size="16">Полный возможный разрыв</text><rect x="280" y="355" width="299.2" height="22" rx="3" fill="#7f5744"/><text x="588.2" y="372" fill="#7f5744" font-weight="730" font-size="16">57</text><text x="34" y="433" fill="#243f35" font-size="16">Объём намеченных изменений</text><rect x="280" y="416" width="157.5" height="22" rx="3" fill="#63876d"/><text x="446.5" y="433" fill="#63876d" font-weight="730" font-size="16">30</text><text x="34" y="494" fill="#243f35" font-size="16">Остаток в сценарии</text><rect x="280" y="477" width="141.8" height="22" rx="3" fill="#a64f42"/><text x="430.8" y="494" fill="#a64f42" font-weight="730" font-size="16">27</text>
+<text x="31" y="548" font-size="15" fill="#485c52">Сценарные 57, 30 и 27 нельзя выдавать за фактические итоги 2023 года.</text>
+<text x="31" y="579" font-size="14" fill="#485c52">Источники: Еврокомиссия COM(2023) 182, отчёт МЭА декабря 2022 года.</text>
+</g></svg>
