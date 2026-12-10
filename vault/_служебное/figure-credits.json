@@ -2173,5 +2173,17 @@
     "credit": "Согласное мнение Роберта Джексона, 343 U.S. 579, с. 635–638.",
     "url": "https://www.govinfo.gov/content/pkg/USREPORTS-343/pdf/USREPORTS-343-579.pdf",
     "license": "CC BY 4.0"
+  },
+  "P-08.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема вопросов конституционного контроля.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
+  },
+  "P-08-fig3-hartz-timeline.svg": {
+    "kind": "data-figure",
+    "credit": "Федеральный конституционный суд Германии, решение от 9 февраля 2010 года, резолютивная часть.",
+    "url": "https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/EN/2010/02/ls20100209_1bvl000109en.html",
+    "license": "CC BY 4.0"
   }
 }

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="650" height="542" viewBox="0 0 650 542" role="img" aria-labelledby="tit desc">
+<title id="tit">Хронология решения о Hartz IV</title>
+<desc id="desc">Решение от 9 февраля 2010 года. Переходное применение. Срок для новых положений — 31 декабря 2010 года.</desc>
+<rect width="650" height="542" rx="20" fill="#faf7ed"/>
+<g font-family="Arial, sans-serif">
+<text x="34" y="46" font-size="29" font-weight="700" fill="#231933">Дефект нормы не остановил выплаты</text>
+<text x="35" y="78" font-size="21" fill="#4a4155">Конституционный суд Германии · Hartz IV</text>
+<line x1="55" x2="55" y1="134" y2="429" stroke="#84718b" stroke-width="2"/>
+<circle cx="55" cy="133" r="8" fill="#523b60"/>
+<rect x="76" y="103" width="540" height="112" rx="12" fill="#f5e1dc"/>
+<text x="93" y="127" font-size="15" font-weight="700" fill="#543b5b">9 ФЕВРАЛЯ 2010</text>
+<text x="93" y="157" font-size="24" font-weight="700" fill="#231933">Суд установил несовместимость</text>
+<text x="93" y="181" font-size="19" fill="#39313e">Расчёт стандартного пособия не отвечает</text>
+<text x="93" y="204" font-size="19" fill="#39313e">конституционному требованию.</text>
+<circle cx="55" cy="255" r="8" fill="#523b60"/>
+<rect x="76" y="225" width="540" height="112" rx="12" fill="#f1e9d5"/>
+<text x="93" y="249" font-size="15" font-weight="700" fill="#543b5b">ПЕРЕХОДНЫЙ ПЕРИОД</text>
+<text x="93" y="279" font-size="24" font-weight="700" fill="#231933">Выплаты не остановлены</text>
+<text x="93" y="303" font-size="19" fill="#39313e">Прежние нормы остаются применимы.</text>
+<text x="93" y="326" font-size="19" fill="#39313e">Особая неизбежная нужда — отдельный вопрос.</text>
+<circle cx="55" cy="377" r="8" fill="#523b60"/>
+<rect x="76" y="347" width="540" height="112" rx="12" fill="#e3eee4"/>
+<text x="93" y="371" font-size="15" font-weight="700" fill="#543b5b">ДО 31 ДЕКАБРЯ 2010</text>
+<text x="93" y="401" font-size="24" font-weight="700" fill="#231933">Срок для законодателя</text>
+<text x="93" y="425" font-size="19" fill="#39313e">Нужно принять исправленные положения.</text>
+<text x="93" y="448" font-size="19" fill="#39313e">Суд не установил общую ставку пособия.</text>
+<line x1="35" x2="614" y1="477" y2="477" stroke="#ad9eac"/>
+<text x="35" y="508" font-size="19" fill="#4a4155">Источник · 1 BvL 1/09 и др., резолютивная часть</text>
+</g></svg>

@@ -1133,9 +1133,7 @@
     "title": "International IDEA. The Fundamentals of Constitutional Courts",
     "url": "https://peacemaker.un.org/sites/default/files/document/files/2023/02/fundamentals-constitutional-courts.pdf",
     "kind": "справочник",
-    "coverage": {
-      "P-08": "Сравнение моделей, способов запуска проверки и роли специализированных судов."
-    }
+    "coverage": {}
   },
   {
     "id": "OUP-PUBLIC-PRIVATE",
@@ -1374,7 +1372,8 @@
     "url": "https://www.gesetze-im-internet.de/englisch_gg/englisch_gg.html",
     "kind": "официальный источник",
     "coverage": {
-      "P-22": "Избрание канцлера и конструктивный вотум по статьям 63 и 67."
+      "P-22": "Избрание канцлера и конструктивный вотум по статьям 63 и 67.",
+      "P-08": "Статьи 1, 20, 94, 100: достоинство, социальное государство, полномочия и конкретный контроль."
     }
   },
   {
@@ -19290,6 +19289,42 @@
     "url": "https://www.oyez.org/cases/1940-1955/343us579",
     "coverage": {
       "P-07": "Дата и итог шесть против трёх."
+    }
+  },
+  {
+    "id": "P08-REV-REF-01",
+    "title": "International IDEA. The Fundamentals of Constitutional Courts",
+    "kind": "Справочник",
+    "url": "https://www.idea.int/sites/default/files/publications/the-fundamentals-of-constitutional-courts.pdf",
+    "coverage": {
+      "P-08": "Централизация контроля, специализированные суды и несколько способов постановки вопроса."
+    }
+  },
+  {
+    "id": "P08-REV-REF-03",
+    "title": "ФРГ. Закон о Федеральном конституционном суде",
+    "kind": "Первичный источник",
+    "url": "https://www.gesetze-im-internet.de/englisch_bverfgg/englisch_bverfgg.html",
+    "coverage": {
+      "P-08": "Условия и последствия конституционных жалоб и судебных обращений."
+    }
+  },
+  {
+    "id": "P08-REV-REF-04",
+    "title": "Федеральный конституционный суд Германии. Решение от 9 февраля 2010 года, 1 BvL 1/09 и др.",
+    "kind": "Первичный источник",
+    "url": "https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/EN/2010/02/ls20100209_1bvl000109en.html",
+    "coverage": {
+      "P-08": "Расчёт стандартного пособия, требование к методу, переходный режим и особая нужда."
+    }
+  },
+  {
+    "id": "P08-REV-REF-05",
+    "title": "Федеральный конституционный суд Германии. Официальное резюме решения о Hartz IV",
+    "kind": "Первичный источник",
+    "url": "https://www.bundesverfassungsgericht.de/SharedDocs/Pressemitteilungen/EN/2010/bvg10-005.html",
+    "coverage": {
+      "P-08": "Несовместимость правил, сохранение выплат и срок 31 декабря 2010 года."
     }
   }
 ]
