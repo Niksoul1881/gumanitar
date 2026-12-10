@@ -2028,5 +2028,11 @@
     "credit": "График автора по фабричным законам в изложении UK Parliament и главы о рабочем дне в «Капитале», раздел 6.",
     "url": "https://www.marxists.org/archive/marx/works/1867-c1/ch10.htm",
     "license": "CC BY 4.0"
+  },
+  "F-20-fig6-eclipse.svg": {
+    "kind": "data-figure",
+    "credit": "График автора по Dyson, Eddington, Davidson (1920), страницы 292 и 331.",
+    "url": "https://w.astro.berkeley.edu/~kalas/labs/documents/dyson1920.pdf",
+    "license": "CC BY 4.0"
   }
 }

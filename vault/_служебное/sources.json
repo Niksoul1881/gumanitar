@@ -8190,7 +8190,7 @@
     "kind": "Источник",
     "url": "https://plato.stanford.edu/entries/lakatos/",
     "coverage": {
-      "F-20": "Фальсифицируемость, нормальная наука и исследовательские программы."
+      "F-20": "Защитный пояс, ядро, прогрессивные и вырождающиеся изменения."
     }
   },
   {
@@ -8199,7 +8199,7 @@
     "kind": "Источник",
     "url": "https://plato.stanford.edu/entries/popper/",
     "coverage": {
-      "F-20": "Фальсифицируемость, нормальная наука и исследовательские программы."
+      "F-20": "Демаркация, проверяемость и базисные высказывания."
     }
   },
   {
@@ -8208,7 +8208,7 @@
     "kind": "Источник",
     "url": "https://plato.stanford.edu/entries/thomas-kuhn/",
     "coverage": {
-      "F-20": "Фальсифицируемость, нормальная наука и исследовательские программы."
+      "F-20": "Нормальная наука, парадигмы, кризисы и сравнение."
     }
   },
   {
@@ -18421,6 +18421,51 @@
     "url": "https://www.parliament.uk/about/living-heritage/transformingsociety/livinglearning/19thcentury/overview/laterfactoryleg/",
     "coverage": {
       "F-19": "Правовые пределы 1844 и 1847 годов и устранение двусмысленностей."
+    }
+  },
+  {
+    "id": "F20-REV-REF-04",
+    "title": "Карл Поппер. Science: Conjectures and Refutations",
+    "kind": "Первичный источник",
+    "url": "https://tildesites.bowdoin.edu/~j.knockel/falsification/",
+    "coverage": {
+      "F-20": "Опровержимость и различение демаркации и истинности."
+    }
+  },
+  {
+    "id": "F20-REV-REF-05",
+    "title": "Томас Кун. Структура научных революций",
+    "kind": "Библиографическая карточка",
+    "url": "https://press.uchicago.edu/ucp/books/book/chicago/S/bo13179781.html",
+    "coverage": {
+      "F-20": "Издания первичного текста о нормальной науке и смене парадигм."
+    }
+  },
+  {
+    "id": "F20-REV-REF-06",
+    "title": "Имре Лакатос. Фальсификация и методология научно-исследовательских программ",
+    "kind": "Библиографическая карточка",
+    "url": "https://www.cambridge.org/core/books/abs/criticism-and-the-growth-of-knowledge/falsification-and-the-methodology-of-scientific-research-programmes/B1AAD974814D6E7BF35E6449691AA58F",
+    "coverage": {
+      "F-20": "История первичного текста о сравнении программ."
+    }
+  },
+  {
+    "id": "F20-REV-REF-07",
+    "title": "Дайсон, Эддингтон, Дэвидсон. Отчёт о наблюдениях затмения 1919 года",
+    "kind": "Первичный источник",
+    "url": "https://w.astro.berkeley.edu/~kalas/labs/documents/dyson1920.pdf",
+    "coverage": {
+      "F-20": "С. 292, 330–332: конкурирующие величины, три оценки и вес серий."
+    }
+  },
+  {
+    "id": "F20-REV-REF-08",
+    "title": "Гилмор и Тауш-Пебоди. Реконструкция анализа затмения 1919 года",
+    "kind": "Исследование",
+    "url": "https://api.repository.cam.ac.uk/server/api/core/bitstreams/811bf8da-3210-48e0-b58f-12084f0fe798/content",
+    "coverage": {
+      "F-20": "Перепроверка обработки исходных измерений и обсуждение возможной предвзятости."
     }
   }
 ]
