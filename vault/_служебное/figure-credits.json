@@ -1661,5 +1661,17 @@
     "credit": "Авторский график по Эдмондсон, таблица 2.",
     "url": "https://web.mit.edu/curhan/www/docs/Articles/15341_Readings/Organizational_Learning_and_Change/Edmondson_1999_Psychological_safety.pdf#page=14",
     "license": "Как у главы."
+  },
+  "S-15.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема двух разных способов измерения социального влияния.",
+    "url": "https://web.mit.edu/curhan/www/docs/Articles/15341_Readings/Influence_Compliance/Asch_1955_Opinions_and_social_pressure.pdf",
+    "license": "Как у главы."
+  },
+  "S-15-fig2-continuation.svg": {
+    "kind": "data-figure",
+    "credit": "Авторский график по Бёргеру, таблица 2.",
+    "url": "https://www.apa.org/pubs/journals/releases/amp-64-1-1.pdf#page=8",
+    "license": "Как у главы."
   }
 }

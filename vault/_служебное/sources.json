@@ -16823,5 +16823,32 @@
     "coverage": {
       "S-14": "глава 6"
     }
+  },
+  {
+    "id": "S15-REV-04",
+    "title": "Аш, глава о числе оппонентов и нарушении единодушия",
+    "url": "https://web.mit.edu/curhan/www/docs/Articles/15341_Readings/Influence_Compliance/Asch_1955_Opinions_and_social_pressure.pdf#page=5",
+    "kind": "источник главы S-15",
+    "coverage": {
+      "S-15": "Аш, глава о числе оппонентов и нарушении единодушия"
+    }
+  },
+  {
+    "id": "S15-REV-05",
+    "title": "Бёргер, таблица 2",
+    "url": "https://www.apa.org/pubs/journals/releases/amp-64-1-1.pdf#page=8",
+    "kind": "источник главы S-15",
+    "coverage": {
+      "S-15": "Бёргер, таблица 2"
+    }
+  },
+  {
+    "id": "S15-REV-06",
+    "title": "Бонд и Смит, метаанализ задач типа Аша",
+    "url": "https://doi.org/10.1037/0033-2909.119.1.111",
+    "kind": "источник главы S-15",
+    "coverage": {
+      "S-15": "Бонд и Смит, метаанализ задач типа Аша"
+    }
   }
 ]
