@@ -1,0 +1,5 @@
+outcome,long_run_penalty_pct,conditional_on_participation
+earnings,19.4,false
+hours,9.7,true
+participation,13.0,false
+wage_rate,9.1,true

@@ -16757,5 +16757,23 @@
     "coverage": {
       "S-10": "Ссылка в S-10: Четти и коллеги, раздел о различии между почтовыми зонами"
     }
+  },
+  {
+    "id": "S11-REV-02",
+    "title": "Опубликованная версия, рисунок 1",
+    "kind": "источник главы S-11",
+    "url": "https://jenni.uchicago.edu/Fertility/Kleven_Landais_Sogaaard_2019_AEJAE_v11_n4.pdf#page=10",
+    "coverage": {
+      "S-11": "Ссылка в S-11: Опубликованная версия, рисунок 1"
+    }
+  },
+  {
+    "id": "S11-REV-03",
+    "title": "Клевен, Ландаис и Лейте-Марианте. The Child Penalty Atlas",
+    "kind": "источник главы S-11",
+    "url": "https://eprints.lse.ac.uk/123685/3/rdae104.pdf#page=1",
+    "coverage": {
+      "S-11": "Ссылка в S-11: Клевен, Ландаис и Лейте-Марианте. The Child Penalty Atlas"
+    }
   }
 ]

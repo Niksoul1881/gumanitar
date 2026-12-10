@@ -1583,5 +1583,35 @@
     "credit": "Авторский график разложения разрыва между зонами, Nature, рисунок 3b.",
     "url": "https://economics.mit.edu/sites/default/files/2023-07/Social%20Capital%20II%20Determinants%20of%20Economic%20Connectedness.pdf#page=6",
     "license": "Как у главы."
+  },
+  "S-11-mmd1.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема трёх вопросов к разрыву.",
+    "license": "Как у главы.",
+    "url": "https://www.bls.gov/opub/reports/womens-earnings/2023/home.htm"
+  },
+  "S-11-mmd2.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема событийного времени.",
+    "license": "Как у главы.",
+    "url": "https://jenni.uchicago.edu/Fertility/Kleven_Landais_Sogaaard_2019_AEJAE_v11_n4.pdf#page=10"
+  },
+  "S-11-mmd3.svg": {
+    "kind": "scheme",
+    "credit": "Авторская учебная схема воронки продвижения.",
+    "license": "Как у главы.",
+    "url": "https://niksoul1881.github.io/gumanitar/read/S-11.html"
+  },
+  "S-11.svg": {
+    "kind": "data-figure",
+    "credit": "Авторский график американского ряда BLS, Chart 1.",
+    "license": "Как у главы.",
+    "url": "https://www.bls.gov/opub/reports/womens-earnings/2023/home.htm"
+  },
+  "S-11-fig2-denmark.svg": {
+    "kind": "data-figure",
+    "credit": "Авторский график датских оценок, Kleven et al., рисунок 1.",
+    "license": "Как у главы.",
+    "url": "https://jenni.uchicago.edu/Fertility/Kleven_Landais_Sogaaard_2019_AEJAE_v11_n4.pdf#page=10"
   }
 }

@@ -653,9 +653,11 @@ S-10-mmd1.svg,S-10,scheme,Авторская схема ресурсов в уч
 S-10-mmd2.svg,S-10,scheme,Авторская схема переходов между формами капитала.,https://web.stanford.edu/~eckert/Courses/ParisPapers/Bourdieu1986.pdf,Как у главы.
 S-10-mmd3.svg,S-10,scheme,Авторская схема от совместного присутствия к помощи.,https://economics.mit.edu/sites/default/files/2023-07/Social%20Capital%20II%20Determinants%20of%20Economic%20Connectedness.pdf#page=5,Как у главы.
 S-10.svg,S-10,data-figure,"Авторский график индекса связанности, Nature, рисунок 3a.",https://economics.mit.edu/sites/default/files/2023-07/Social%20Capital%20II%20Determinants%20of%20Economic%20Connectedness.pdf#page=5,Как у главы.
-S-11-mmd1.svg,S-11,mermaid,,,
-S-11-mmd2.svg,S-11,mermaid,,,
-S-11.svg,S-11,needs-review,,,
+S-11-fig2-denmark.svg,S-11,data-figure,"Авторский график датских оценок, Kleven et al., рисунок 1.",https://jenni.uchicago.edu/Fertility/Kleven_Landais_Sogaaard_2019_AEJAE_v11_n4.pdf#page=10,Как у главы.
+S-11-mmd1.svg,S-11,scheme,Авторская схема трёх вопросов к разрыву.,https://www.bls.gov/opub/reports/womens-earnings/2023/home.htm,Как у главы.
+S-11-mmd2.svg,S-11,scheme,Авторская схема событийного времени.,https://jenni.uchicago.edu/Fertility/Kleven_Landais_Sogaaard_2019_AEJAE_v11_n4.pdf#page=10,Как у главы.
+S-11-mmd3.svg,S-11,scheme,Авторская учебная схема воронки продвижения.,https://niksoul1881.github.io/gumanitar/read/S-11.html,Как у главы.
+S-11.svg,S-11,data-figure,"Авторский график американского ряда BLS, Chart 1.",https://www.bls.gov/opub/reports/womens-earnings/2023/home.htm,Как у главы.
 S-12-mmd1.svg,S-12,mermaid,,,
 S-12-mmd2.svg,S-12,mermaid,,,
 S-12.svg,S-12,needs-review,,,
