@@ -1493,5 +1493,35 @@
     "credit": "Авторский график оценок по таблице II исследования поддержки.",
     "url": "https://academic.oup.com/qje/article/140/2/889/7990658",
     "license": "Как у главы."
+  },
+  "S-08-mmd1.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема двух источников дохода и прав в учебном случае.",
+    "url": "https://www.marxists.org/archive/marx/works/1894-c3/ch52.htm",
+    "license": "Как у главы."
+  },
+  "S-08-mmd2.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема трёх осей социального положения у Вебера.",
+    "url": "https://www.mwg-digital.badw.de/de/klassen/",
+    "license": "Как у главы."
+  },
+  "S-08-mmd3.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема проверки фактического влияния.",
+    "url": "https://www.mwg-digital.badw.de/de/klassen/",
+    "license": "Как у главы."
+  },
+  "S-08.svg": {
+    "kind": "data-figure",
+    "credit": "Авторский график изменений по таблице 2 SCF, Федеральный резерв.",
+    "url": "https://www.federalreserve.gov/publications/files/scf26.pdf#page=18",
+    "license": "Как у главы."
+  },
+  "S-08-fig2-wealth.svg": {
+    "kind": "data-figure",
+    "credit": "Авторский график медиан и средних по таблице 2 SCF, Федеральный резерв.",
+    "url": "https://www.federalreserve.gov/publications/files/scf26.pdf#page=18",
+    "license": "Как у главы."
   }
 }
