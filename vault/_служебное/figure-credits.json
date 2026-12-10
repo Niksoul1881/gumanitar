@@ -2517,5 +2517,17 @@
     "credit": "БМР, итоговое приложение к обзору апреля 2025 года, таблица 1. Авторская графика.",
     "url": "https://www.bis.org/publications/triennial-survey/rpfx25-fx-annex-2606.pdf#page=4",
     "license": "CC BY 4.0"
+  },
+  "G-16-fig2-claims.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема трёх звеньев проверки объяснения.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
+  },
+  "G-16-fig3-treaties.svg": {
+    "kind": "data-figure",
+    "credit": "Совет ЕС и Европарламент, хронология первых договоров. Авторская графика.",
+    "url": "https://www.consilium.europa.eu/en/schuman-declaration/",
+    "license": "CC BY 4.0"
   }
 }
