@@ -2250,7 +2250,7 @@
     "url": "https://classics.mit.edu/Aristotle/rhetoric.1.i.html",
     "kind": "первичный источник",
     "coverage": {
-      "R-09": "Три средства убеждения, создаваемые речью."
+      "R-09": "Средства убеждения, роль довода и отличие от родов речи."
     }
   },
   {
@@ -2258,9 +2258,7 @@
     "title": "Stanford Encyclopedia of Philosophy. Aristotle’s Rhetoric",
     "url": "https://plato.stanford.edu/archives/spr2018/entries/aristotle-rhetoric/",
     "kind": "справочный источник",
-    "coverage": {
-      "R-09": "Разбор этоса, логоса и патоса в структуре трактата."
-    }
+    "coverage": {}
   },
   {
     "id": "DIGITAL-GOV-WRITE-FOR-READER",
@@ -22116,7 +22114,8 @@
     "kind": "Справочник",
     "url": "https://plato.stanford.edu/entries/aristotle-rhetoric/",
     "coverage": {
-      "R-01": "Границы толкования энтимемы как аргумента с пропущенной посылкой."
+      "R-01": "Границы толкования энтимемы как аргумента с пропущенной посылкой.",
+      "R-09": "Разделы 5–6 о средствах убеждения, интерпретациях эмоций и энтимеме."
     }
   },
   {
@@ -22297,6 +22296,33 @@
     "url": "https://www.govinfo.gov/content/pkg/FR-2010-08-13/pdf/2010-19153.pdf#page=22",
     "coverage": {
       "R-08": "Документирование ошибки с датой 2035 и границ исправления."
+    }
+  },
+  {
+    "id": "R09-REV-REF-02",
+    "title": "Аристотель — Риторика, книга II, главы 1–2",
+    "kind": "Первичный документ",
+    "url": "https://classics.mit.edu/Aristotle/rhetoric.2.ii.html",
+    "coverage": {
+      "R-09": "Три основания доверия и зависимость суждения от эмоционального состояния."
+    }
+  },
+  {
+    "id": "R09-REV-REF-04",
+    "title": "Library of Congress — речь Дугласа и газетная публикация 1852 года",
+    "kind": "Контекст",
+    "url": "https://blogs.loc.gov/teachers/2021/06/what-to-the-american-slave-is-your-4th-of-july/",
+    "coverage": {
+      "R-09": "Рочестер, 5 июля, контекст произнесения и публикации."
+    }
+  },
+  {
+    "id": "R09-REV-REF-05",
+    "title": "Фредерик Дуглас — отрывок речи от 5 июля 1852 года",
+    "kind": "Первичный документ",
+    "url": "https://www.presidency.ucsb.edu/documents/what-the-slave-the-fourth-july",
+    "coverage": {
+      "R-09": "Отрывок авторской публикации в My Bondage and My Freedom, 1855. Контраст праздника и несвободы."
     }
   }
 ]
