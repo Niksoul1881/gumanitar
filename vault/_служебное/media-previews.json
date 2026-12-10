@@ -14,6 +14,21 @@
       }
     ]
   },
+  "A-11-tablet.png": {
+    "original": "4249ad9f2afebd590b57b5f321de857de4dc34aaeb24c1e29efe86abfab33c67",
+    "variants": [
+      {
+        "file": "A-11-tablet-fe07d5a222fc-480.webp",
+        "width": 480,
+        "sha256": "e059f1cd94dc1d7928d6cb78326da010a090fabc893e895b4910b60e1ebf70bf"
+      },
+      {
+        "file": "A-11-tablet-fe07d5a222fc-780.webp",
+        "width": 780,
+        "sha256": "040224c2bf322610ee8566e18345cfe708cd9bec8d0c903578f7dca66ee31e98"
+      }
+    ]
+  },
   "X-01-map.png": {
     "original": "28cebf92746d2d63419ba30e993f6d11efbf1e2f07ba4d806d57dfafa0ff9594",
     "variants": [

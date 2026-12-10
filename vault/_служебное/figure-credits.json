@@ -1872,5 +1872,11 @@
     "credit": "Луи-Жан Алле по картине Шарля-Луи-Флёри Панкука. Цветной лист второго издания «Описания Египта», 1825. Исторический источник.",
     "url": "https://commons.wikimedia.org/wiki/File%3ADescription_de_l%27%C3%89gypte_Frontispiece.png",
     "license": "Общественное достояние. Цифровая копия Wikimedia Commons."
+  },
+  "A-11-tablet.png": {
+    "kind": "capture",
+    "credit": "Метрополитен-музей. Глиняная табличка, вероятно из Урука, около 3100–2900 гг. до н. э. Инв. № 1988.433.2.",
+    "url": "https://www.metmuseum.org/art/collection/search/327384",
+    "license": "Общественное достояние, The Met Open Access."
   }
 }
