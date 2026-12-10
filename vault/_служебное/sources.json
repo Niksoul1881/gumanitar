@@ -17791,5 +17791,59 @@
     "coverage": {
       "F-04": "Возражение к Второму размышлению и ход о других действиях."
     }
+  },
+  {
+    "id": "F05-REF-05",
+    "title": "D. K. Yeomans. The Dynamical History of Comet Halley",
+    "kind": "Исследование",
+    "url": "https://doi.org/10.1017/S0252921100084074",
+    "coverage": {
+      "F-05": "Обоснование прогноза, оговорка о точности и дата перигелия."
+    }
+  },
+  {
+    "id": "F05-REF-06",
+    "title": "Halley’s Comet, Part I. Ground-Based Observations",
+    "kind": "Исследование",
+    "url": "https://doi.org/10.1017/S1539299600007474",
+    "coverage": {
+      "F-05": "Дата повторного обнаружения кометы; отличный от неё прогнозируемый перигелий."
+    }
+  },
+  {
+    "id": "F05-REF-07",
+    "title": "University of Oklahoma Libraries. A Synopsis of Cometary Astronomy",
+    "kind": "Экспозиция",
+    "url": "https://galileo.ou.edu/exhibits/synopsis-cometary-astronomy-philosophical-transactions-royal-society-london.html",
+    "coverage": {
+      "F-05": "Описание издания 1705 года и первоначальной гипотезы Галлея."
+    }
+  },
+  {
+    "id": "F05-REF-08",
+    "title": "J.-P. Luminet. Clairaut, Alexis-Claude",
+    "kind": "Справочник",
+    "url": "https://mathshistory.st-andrews.ac.uk/BEA/clairaut_bea.pdf#page=2",
+    "coverage": {
+      "F-05": "Работа Клеро, Лаланда и Лепот; дата перигелия, независимая датировка."
+    }
+  },
+  {
+    "id": "F05-REF-09",
+    "title": "Кант. Критика чистого разума",
+    "kind": "Первичный источник",
+    "url": "https://www.gutenberg.org/cache/epub/4280/pg4280-images.html",
+    "coverage": {
+      "F-05": "Введение B1 и Вторая аналогия опыта."
+    }
+  },
+  {
+    "id": "F05-REF-10",
+    "title": "Локк. Опыт о человеческом разумении",
+    "kind": "Первичный источник",
+    "url": "https://www.gutenberg.org/ebooks/10615",
+    "coverage": {
+      "F-05": "Книги I–II: аргумент о врождённых принципах, ощущение, рефлексия и сочетание идей."
+    }
   }
 ]

@@ -1944,5 +1944,11 @@
     "credit": "Рене Декарт. Meditationes de prima philosophia, Париж, 1641. Титульный лист. Цифровая копия BnF через Wikimedia Commons.",
     "url": "https://commons.wikimedia.org/wiki/File%3AMeditationes_de_prima_philosophia_1641.jpg",
     "license": "Общественное достояние."
+  },
+  "F-05-fig4-halley.svg": {
+    "kind": "data-figure",
+    "credit": "График автора проекта по датам Yeomans (1985) и Ground-Based Observations, IAU (1989).",
+    "url": "https://doi.org/10.1017/S1539299600007474",
+    "license": "Авторский график — как у главы."
   }
 }
