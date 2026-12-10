@@ -2052,5 +2052,11 @@
     "credit": "График автора по Jones и Bergen, PNAS (2026), таблица 1.",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13214042/pdf/",
     "license": "CC BY 4.0"
+  },
+  "F-24-fig6-antikythera.svg": {
+    "kind": "data-figure",
+    "credit": "Схема автора по Freeth и соавторам, Nature (2006) и Scientific Reports (2021).",
+    "url": "https://doi.org/10.1038/s41598-021-84310-w",
+    "license": "CC BY 4.0"
   }
 }

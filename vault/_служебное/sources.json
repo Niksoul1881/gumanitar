@@ -8290,7 +8290,7 @@
     "kind": "Источник",
     "url": "https://plato.stanford.edu/entries/aristotle/",
     "coverage": {
-      "F-24": "Античные объяснения изменения, знания и причин."
+      "F-24": "Материя, форма, объяснение, возможность и осуществление."
     }
   },
   {
@@ -8299,7 +8299,7 @@
     "kind": "Источник",
     "url": "https://plato.stanford.edu/entries/plato/",
     "coverage": {
-      "F-24": "Античные объяснения изменения, знания и причин."
+      "F-24": "Роль диалога, формы и различие знания и мнения."
     }
   },
   {
@@ -8308,7 +8308,7 @@
     "kind": "Источник",
     "url": "https://plato.stanford.edu/entries/presocratics/",
     "coverage": {
-      "F-24": "Античные объяснения изменения, знания и причин."
+      "F-24": "Свидетельства, фрагменты, Гераклит, Парменид и изменение."
     }
   },
   {
@@ -18575,6 +18575,51 @@
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13214042/pdf/",
     "coverage": {
       "F-23": "Таблица 1: числа игр с GPT‑4.5 в двух условиях."
+    }
+  },
+  {
+    "id": "F24-REV-REF-04",
+    "title": "Ad Fontes. Досократики: фрагменты и свидетельства",
+    "kind": "Первичный источник",
+    "url": "https://adfonteslibrary.org/presocratics",
+    "coverage": {
+      "F-24": "Гераклит и Парменид в древних передачах."
+    }
+  },
+  {
+    "id": "F24-REV-REF-05",
+    "title": "Платон. Государство, книга VII",
+    "kind": "Первичный источник",
+    "url": "https://pressbooks.ulib.csuohio.edu/republic/chapter/book-7/",
+    "coverage": {
+      "F-24": "Пещера и образование, 514a–521b."
+    }
+  },
+  {
+    "id": "F24-REV-REF-06",
+    "title": "Аристотель. Физика, книга II",
+    "kind": "Первичный источник",
+    "url": "https://classics.mit.edu/Aristotle/physics.2.ii.html",
+    "coverage": {
+      "F-24": "Глава 3: материал, форма, источник изменения и цель."
+    }
+  },
+  {
+    "id": "F24-REV-REF-07",
+    "title": "Freeth и соавторы. Decoding the Antikythera Mechanism",
+    "kind": "Исследование",
+    "url": "https://www.nature.com/articles/nature05357",
+    "coverage": {
+      "F-24": "Задняя шкала сароса и 223 лунных месяца."
+    }
+  },
+  {
+    "id": "F24-REV-REF-08",
+    "title": "Freeth и соавторы. A Model of the Cosmos in the Antikythera Mechanism",
+    "kind": "Исследование",
+    "url": "https://doi.org/10.1038/s41598-021-84310-w",
+    "coverage": {
+      "F-24": "Сохранившиеся части и предложенная модель передней части."
     }
   }
 ]
