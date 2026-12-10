@@ -569,5 +569,23 @@
     "credit": "График автора по интервалам сравнения из методики Издебского и соавторов. Не график смертности.",
     "url": "https://www.nature.com/articles/s41559-021-01652-4.pdf#page=7",
     "license": "Как у главы"
+  },
+  "H-16.svg": {
+    "kind": "scheme",
+    "credit": "Карта автора проекта по Natural Earth и отдельная шкала дат. Не средневековые границы.",
+    "url": "https://www.naturalearthdata.com/downloads/50m-physical-vectors/50m-land/",
+    "license": "Основа Natural Earth — public domain; оформление — как у главы"
+  },
+  "H-16-srebrenik.png": {
+    "kind": "illustrative",
+    "credit": "Лутц-Юрген Любке · Берлинский Мюнцкабинет, предмет 18216120, обе стороны. Снимки сведены в пару.",
+    "url": "https://ikmk.smb.museum/object_print.php?id=18216120&lang=de",
+    "license": "Public Domain Mark 1.0"
+  },
+  "H-16-chronicle.png": {
+    "kind": "illustrative",
+    "credit": "ПСРЛ, т. III, 1841, с. 57. Печатное издание. Оцифровка «Руниверс», копия Костромской областной библиотеки.",
+    "url": "https://bibl-kostroma.ru/wp-content/uploads/2024/09/Polnoe-sobranie-rus-letopisey-3.pdf#page=71",
+    "license": "Общественное достояние"
   }
 }

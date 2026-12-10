@@ -383,5 +383,35 @@
         "sha256": "cd0c60c0d49cd9d253a7a1ddef795129c450640456e0523b2d03f38839548eb7"
       }
     ]
+  },
+  "H-16-chronicle.png": {
+    "original": "c113ac512b42a36a7a7f3749363c067218e5947ae1dcb6d9483b1427a783cf8e",
+    "variants": [
+      {
+        "file": "H-16-chronicle-504ee6dd1cf9-480.webp",
+        "width": 480,
+        "sha256": "c0aeb756710b91ab2cd3e7aab55373f2cfb6bb66c15ac4a636198b2903fc0047"
+      },
+      {
+        "file": "H-16-chronicle-504ee6dd1cf9-890.webp",
+        "width": 890,
+        "sha256": "0b5d4db0364b28d33d6c9990763ac750e89f55eb7aa1c6f9c11009fc925ead36"
+      }
+    ]
+  },
+  "H-16-srebrenik.png": {
+    "original": "b657f9e8168a4d79197239b6b5f767fa44c81df5f0aebf82f8d325e8800c5c1a",
+    "variants": [
+      {
+        "file": "H-16-srebrenik-7f96f067a577-480.webp",
+        "width": 480,
+        "sha256": "5293653a54a3fa0790185487913124059e71b0d9d85ab0acbc2f2ab09a67c5b2"
+      },
+      {
+        "file": "H-16-srebrenik-7f96f067a577-1732.webp",
+        "width": 1732,
+        "sha256": "98980e1de13653d4303587c2d222f39977eb04a6b37586bfac03aedcf7de52ab"
+      }
+    ]
   }
 }
