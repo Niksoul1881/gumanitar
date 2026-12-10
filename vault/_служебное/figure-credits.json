@@ -2772,5 +2772,17 @@
     "credit": "Данные PAME Arctic Ship Traffic Data. Авторская графика.",
     "url": "https://pame.is/ourwork/arctic-shipping/astd/",
     "license": "CC BY 4.0"
+  },
+  "D-16.svg": {
+    "kind": "scheme",
+    "credit": "Авторская условная схема опорных узлов России.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
+  },
+  "D-16-fig5-wb-transport-obstacle.svg": {
+    "kind": "data-figure",
+    "credit": "Данные Всемирного банка, Enterprise Survey, 2012. Авторская графика.",
+    "url": "https://documents1.worldbank.org/curated/en/339481528903196232/pdf/RU-Connectivity-Study-June-12-2017.pdf#page=40",
+    "license": "CC BY 4.0"
   }
 }

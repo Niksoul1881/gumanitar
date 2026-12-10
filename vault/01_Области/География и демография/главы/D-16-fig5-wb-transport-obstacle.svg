@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="532" viewBox="0 0 840 532" role="img" aria-labelledby="t d">
+<title id="t">Транспорт как серьёзное ограничение по ответам фирм, 2012</title>
+<desc id="d">Шесть выбранных регионов. От 42,6 процента в Ростовской области до 2,5 процента в Белгородской области. Доля по выборке России в отчёте 19 процентов.</desc>
+<rect width="840" height="532" rx="20" fill="#eef4f3"/><g font-family="system-ui, sans-serif">
+<text x="31" y="43" font-size="27" fill="#243f45" font-weight="760">Транспорт как серьёзное ограничение</text>
+<text x="31" y="74" font-size="17" fill="#243f45" font-weight="500">Доля фирм по ответам, 2012. Шесть выбранных регионов.</text>
+<line x1="477.7" x2="477.7" y1="122" y2="410" stroke="#a54732" stroke-width="2" stroke-dasharray="4 4"/>
+<text x="483.70000000000005" y="117" font-size="14" fill="#243f45" font-weight="700">19,0 % по выборке России</text>
+<text x="31" y="157" font-size="17" fill="#243f45" font-weight="630">Ростовская область</text>
+<rect x="301" y="137" width="396.18" height="25" rx="4" fill="#23746e"/>
+<text x="706.1800000000001" y="156" font-size="17" fill="#243f45" font-weight="750">42,6</text>
+<text x="31" y="202" font-size="17" fill="#243f45" font-weight="630">Республика Саха (Якутия)</text>
+<rect x="301" y="182" width="367.35" height="25" rx="4" fill="#23746e"/>
+<text x="677.35" y="201" font-size="17" fill="#243f45" font-weight="750">39,5</text>
+<text x="31" y="247" font-size="17" fill="#243f45" font-weight="630">Москва</text>
+<rect x="301" y="227" width="182.28" height="25" rx="4" fill="#23746e"/>
+<text x="492.28000000000003" y="246" font-size="17" fill="#243f45" font-weight="750">19,6</text>
+<text x="31" y="292" font-size="17" fill="#243f45" font-weight="630">Приморский край</text>
+<rect x="301" y="272" width="124.62" height="25" rx="4" fill="#23746e"/>
+<text x="434.62" y="291" font-size="17" fill="#243f45" font-weight="750">13,4</text>
+<text x="31" y="337" font-size="17" fill="#243f45" font-weight="630">Новосибирская область</text>
+<rect x="301" y="317" width="76.26" height="25" rx="4" fill="#23746e"/>
+<text x="386.26" y="336" font-size="17" fill="#243f45" font-weight="750">8,2</text>
+<text x="31" y="382" font-size="17" fill="#243f45" font-weight="630">Белгородская область</text>
+<rect x="301" y="362" width="23.25" height="25" rx="4" fill="#23746e"/>
+<text x="333.25" y="381" font-size="17" fill="#243f45" font-weight="750">2,5</text>
+<text x="31" y="458" font-size="16" fill="#243f45" font-weight="500">Ответы фирм, не измерение качества дорог. Не все регионы опрошены.</text>
+<text x="31" y="501" font-size="16" fill="#243f45" font-weight="500">Источник: Всемирный банк, Enterprise Survey, рисунок 18 и таблица 4.</text>
+</g></svg>
