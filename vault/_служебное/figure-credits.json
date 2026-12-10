@@ -2209,5 +2209,17 @@
     "credit": "UNEP. Гражданский кодекс Египта, статья 1, порядок восполнения пробела.",
     "url": "https://leap.unep.org/en/countries/eg/national-legislation/law-no-131-1948-promulgating-civil-code",
     "license": "CC BY 4.0"
+  },
+  "P-11.svg": {
+    "kind": "data-figure",
+    "credit": "Центральные оценки индекса V-Dem из открытого ряда Our World in Data, сохранённые в P-11-vdem.csv.",
+    "url": "https://ourworldindata.org/grapher/electoral-democracy-index",
+    "license": "CC BY 4.0"
+  },
+  "P-11-fig3-swiss-votes.svg": {
+    "kind": "data-figure",
+    "credit": "Федеральное статистическое ведомство Швейцарии, таблицы 3.2.1 и 3.2.2: результаты и явка.",
+    "url": "https://www.swissstats.bfs.admin.ch/data/webviewer/appId/ch.admin.bfs.swissstat/article/issue211721022100-05/package",
+    "license": "CC BY 4.0"
   }
 }

@@ -639,7 +639,8 @@ P-09-fig3-horizon-paths.svg,P-09,data-figure,"Судебные решения Ba
 P-09.svg,P-09,scheme,Авторская схема видов правовой проверки.,https://creativecommons.org/licenses/by/4.0/,CC BY 4.0
 P-10-fig3-sources-egypt.svg,P-10,data-figure,"UNEP. Гражданский кодекс Египта, статья 1, порядок восполнения пробела.",https://leap.unep.org/en/countries/eg/national-legislation/law-no-131-1948-promulgating-civil-code,CC BY 4.0
 P-10.svg,P-10,scheme,Авторский схематический географический ориентир без границ и масштаба.,https://creativecommons.org/licenses/by/4.0/,CC BY 4.0
-P-11.svg,P-11,data-chart,,OWID-VDEM-EDI,
+P-11-fig3-swiss-votes.svg,P-11,data-figure,"Федеральное статистическое ведомство Швейцарии, таблицы 3.2.1 и 3.2.2: результаты и явка.",https://www.swissstats.bfs.admin.ch/data/webviewer/appId/ch.admin.bfs.swissstat/article/issue211721022100-05/package,CC BY 4.0
+P-11.svg,P-11,data-figure,"Центральные оценки индекса V-Dem из открытого ряда Our World in Data, сохранённые в P-11-vdem.csv.",https://ourworldindata.org/grapher/electoral-democracy-index,CC BY 4.0
 P-12.svg,P-12,needs-review,,,
 P-16.svg,P-16,data-chart,,OWID-VDEM-EDI,
 P-17.svg,P-17,needs-review,,,

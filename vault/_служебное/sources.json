@@ -1178,7 +1178,7 @@
     "url": "https://ourworldindata.org/grapher/electoral-democracy-index",
     "kind": "данные и методика",
     "coverage": {
-      "P-11": "Числовой ряд Испании и Португалии для графика.",
+      "P-11": "Центральные оценки V-Dem; в уроке 12 значений из двух стран.",
       "P-16": "Исторические значения электорального индекса Польши и Венгрии."
     }
   },
@@ -1188,7 +1188,7 @@
     "url": "https://ourworldindata.org/vdem-electoral-democracy-data",
     "kind": "данные и методика",
     "coverage": {
-      "P-11": "Состав электорального индекса и способ измерения."
+      "P-11": "Пять компонент электорального индекса и их агрегация."
     }
   },
   {
@@ -19470,6 +19470,60 @@
     "url": "https://canada.justice.gc.ca/eng/csj-sjc/harmonization/services_information/fundamentals-fondements.html",
     "coverage": {
       "P-10": "Взаимодействие двух традиций в канадском федеральном контексте."
+    }
+  },
+  {
+    "id": "P11-REV-REF-01",
+    "title": "International IDEA. Методика GSoD, версия 10",
+    "kind": "Справочник",
+    "url": "https://www.idea.int/publications/catalogue/html/global-state-democracy-indices-methodology-version-10-2026",
+    "coverage": {
+      "P-11": "Представительство, права, верховенство права и участие измеряются отдельно."
+    }
+  },
+  {
+    "id": "P11-REV-REF-03",
+    "title": "V-Dem. Methodology",
+    "kind": "Первичный источник",
+    "url": "https://www.v-dem.net/about/v-dem-project/methodology/",
+    "coverage": {
+      "P-11": "Экспертное кодирование и неопределённость модельных оценок."
+    }
+  },
+  {
+    "id": "P11-REV-REF-04",
+    "title": "Федеральный архив Швейцарии. Women’s suffrage in Switzerland",
+    "kind": "Первичный источник",
+    "url": "https://www.bar.admin.ch/en/womens-suffrage-in-switzerland",
+    "coverage": {
+      "P-11": "Даты двух референдумов и состав электората."
+    }
+  },
+  {
+    "id": "P11-REV-REF-05",
+    "title": "Федеральное статистическое ведомство Швейцарии. Референдумы 1959 и 1971 годов",
+    "kind": "Первичный источник",
+    "url": "https://www.swissstats.bfs.admin.ch/data/webviewer/appId/ch.admin.bfs.swissstat/article/issue211721022100-05/package",
+    "coverage": {
+      "P-11": "Числа голосов, доли голосов за и явка в обоих референдумах."
+    }
+  },
+  {
+    "id": "P11-REV-REF-07",
+    "title": "Парламент Португалии. Estado democrático",
+    "kind": "Первичный источник",
+    "url": "https://www.parlamento.pt/parlamento/paginas/democracia.aspx",
+    "coverage": {
+      "P-11": "Выборы в Учредительное собрание и конституционная хронология."
+    }
+  },
+  {
+    "id": "P11-REV-REF-08",
+    "title": "Конгресс депутатов Испании. Las Cortes Constituyentes",
+    "kind": "Первичный источник",
+    "url": "https://constitucion.congreso.es/constitucion-1978/elaboracion/cortesconstituyentes",
+    "coverage": {
+      "P-11": "Выборы 1977 года и конституционный референдум 1978 года."
     }
   }
 ]
