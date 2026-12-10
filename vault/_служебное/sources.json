@@ -4920,7 +4920,8 @@
     "kind": "учебный или исследовательский источник",
     "url": "https://cpi.stanford.edu/_media/pdf/Reference%20Media/Granovetter_1973_Social%20Networks.pdf",
     "coverage": {
-      "S-04": "Грановеттер: слабые связи и доступ к непересекающимся кругам."
+      "S-04": "Грановеттер: слабые связи и доступ к непересекающимся кругам.",
+      "S-18": "Грановеттер, «Сила слабых связей»"
     }
   },
   {
@@ -4929,7 +4930,8 @@
     "kind": "учебный или исследовательский источник",
     "url": "https://pubmed.ncbi.nlm.nih.gov/36107999/",
     "coverage": {
-      "S-04": "Раджкумар и коллеги: эксперимент с рекомендациями контактов и рабочими переходами."
+      "S-04": "Раджкумар и коллеги: эксперимент с рекомендациями контактов и рабочими переходами.",
+      "S-18": "Раджкумар и соавторы, Science, 2022"
     }
   },
   {
@@ -16930,6 +16932,24 @@
     "kind": "источник главы S-17",
     "coverage": {
       "S-17": "Скочпол, вводный раздел States and Social Revolutions"
+    }
+  },
+  {
+    "id": "S18-REV-05",
+    "title": "ОЭСР, описание охвата третьей волны",
+    "url": "https://www.oecd.org/en/publications/oecd-survey-on-drivers-of-trust-in-public-institutions-2026-results_9eb63fec-en.html",
+    "kind": "источник главы S-18",
+    "coverage": {
+      "S-18": "ОЭСР, описание охвата третьей волны"
+    }
+  },
+  {
+    "id": "S18-REV-06",
+    "title": "ОЭСР, глава 1 отчёта 2026 года",
+    "url": "https://www.oecd.org/en/publications/oecd-survey-on-drivers-of-trust-in-public-institutions-2026-results_9eb63fec-en/full-report/drivers-of-trust-over-time-lessons-from-the-third-wave-of-the-oecd-trust-survey_440749ab.html",
+    "kind": "источник главы S-18",
+    "coverage": {
+      "S-18": "ОЭСР, глава 1 отчёта 2026 года"
     }
   }
 ]

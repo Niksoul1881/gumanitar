@@ -1697,5 +1697,17 @@
     "credit": "Авторский график состава двух палат по отчёту Сената Польши.",
     "url": "https://www.senat.gov.pl/en/archives-of-the-breakthrough-1989---1991/",
     "license": "Как у главы."
+  },
+  "S-18.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема разных направлений связи.",
+    "url": "https://documents1.worldbank.org/curated/en/209111468778786421/pdf/30088.pdf#page=48",
+    "license": "Как у главы."
+  },
+  "S-18-fig2-trust.svg": {
+    "kind": "data-figure",
+    "credit": "Авторский график по опросу ОЭСР 2025 года, глава 1 отчёта.",
+    "url": "https://www.oecd.org/en/publications/oecd-survey-on-drivers-of-trust-in-public-institutions-2026-results_9eb63fec-en/full-report/drivers-of-trust-over-time-lessons-from-the-third-wave-of-the-oecd-trust-survey_440749ab.html",
+    "license": "Как у главы."
   }
 }
