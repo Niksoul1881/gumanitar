@@ -8039,9 +8039,7 @@
     "title": "openyls.law.yale.edu 56_94YaleLJ1395_1984_1985_.pdf",
     "kind": "Источник",
     "url": "https://openyls.law.yale.edu/bitstream/handle/20.500.13051/16338/56_94YaleLJ1395_1984_1985_.pdf",
-    "coverage": {
-      "F-14": "Мысленные эксперименты, вагонетка и двойной эффект."
-    }
+    "coverage": {}
   },
   {
     "id": "F14-REF-02",
@@ -8049,7 +8047,7 @@
     "kind": "Источник",
     "url": "https://plato.stanford.edu/entries/double-effect/",
     "coverage": {
-      "F-14": "Мысленные эксперименты, вагонетка и двойной эффект."
+      "F-14": "Формулировки двойного эффекта, роль соразмерности и основные возражения."
     }
   },
   {
@@ -18216,6 +18214,42 @@
     "url": "https://www.nasa.gov/history/rogersrep/v1ch6.htm",
     "coverage": {
       "F-13": "Раздел Temperature Effects: сравнение данных только с признаками и всех учтённых полётов."
+    }
+  },
+  {
+    "id": "F14-REV-REF-01",
+    "title": "Филиппа Фут. Проблема аборта и доктрина двойного эффекта",
+    "kind": "Первичный источник",
+    "url": "https://sites.pitt.edu/~mthompso/readings/foot.pdf",
+    "coverage": {
+      "F-14": "Водитель, предвидение и различение обязанностей."
+    }
+  },
+  {
+    "id": "F14-REV-REF-02",
+    "title": "Джудит Джарвис Томсон. Проблема вагонетки",
+    "kind": "Первичный источник",
+    "url": "https://rintintin.colorado.edu/~vancecd/phil403/thomson.pdf",
+    "coverage": {
+      "F-14": "Дилеммы водителя, врача, наблюдателя и вариант с петлёй."
+    }
+  },
+  {
+    "id": "F14-REV-REF-04",
+    "title": "Awad и соавторы. The Moral Machine Experiment",
+    "kind": "Исследование",
+    "url": "https://dspace.mit.edu/entities/publication/c5779012-d165-4644-b276-76ab3365ca26",
+    "coverage": {
+      "F-14": "Первичное онлайн-исследование: метод и пределы географического сравнения."
+    }
+  },
+  {
+    "id": "F14-REV-REF-05",
+    "title": "Awad и соавторы. The Moral Machine Experiment с приложением",
+    "kind": "Исследование",
+    "url": "https://jfbonnefon.github.io/publication/nature18/nature18.pdf",
+    "coverage": {
+      "F-14": "Рис. 1 и 3, 39,61 млн решений, 233 локации и самоотбор в отчёте о дизайне."
     }
   }
 ]
