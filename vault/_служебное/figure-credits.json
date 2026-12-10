@@ -2729,5 +2729,17 @@
     "credit": "Данные Fraunhofer ISE и Федерального сетевого агентства Германии. Авторская графика.",
     "url": "https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/EN/2025/20250103_SMARD.html?nn=694186",
     "license": "CC BY 4.0"
+  },
+  "D-12.svg": {
+    "kind": "scheme",
+    "credit": "Авторская условная географическая схема.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
+  },
+  "D-12-fig5-panama-transits.svg": {
+    "kind": "data-figure",
+    "credit": "Данные годового отчёта Панамского канала за 2025 год. Авторская графика.",
+    "url": "https://pancanal.com/wp-content/uploads/2026/02/Informe-2025Eng.pdf#page=48",
+    "license": "CC BY 4.0"
   }
 }

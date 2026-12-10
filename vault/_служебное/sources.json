@@ -1985,7 +1985,7 @@
     "url": "https://www.imf.org/en/Blogs/Articles/2024/03/07/Red-Sea-Attacks-Disrupt-Global-Trade",
     "kind": "аналитический источник",
     "coverage": {
-      "D-12": "Оценка потока Суэца за январь–февраль 2024 года."
+      "D-12": "Сопоставление оценок PortWatch по Суэцу и маршруту вокруг Африки и пример календарного сдвига."
     }
   },
   {
@@ -1994,7 +1994,7 @@
     "url": "https://unctad.org/system/files/official-document/rmt2024overview_en.pdf",
     "kind": "аналитический источник",
     "coverage": {
-      "D-12": "Перенаправление перевозок и водные ограничения Панамского канала."
+      "D-12": "Разделение грузопотоков, инфраструктуры, фрахта и эффективности портов."
     }
   },
   {
@@ -21999,6 +21999,24 @@
     "url": "https://www.iea.org/reports/global-energy-review-2026/electricity-supply/",
     "coverage": {
       "D-11": "Разграничение возобновляемой и низкоэмиссионной генерации."
+    }
+  },
+  {
+    "id": "D12-REV-REF-03",
+    "title": "Panama Canal — Annual Report 2025, Variation in the Number of Transits by Market Segment",
+    "kind": "Отчёт",
+    "url": "https://pancanal.com/wp-content/uploads/2026/02/Informe-2025Eng.pdf#page=48",
+    "coverage": {
+      "D-12": "Итоги 11 240 и 13 404, определение сравнения по финансовым годам и вклад десяти сегментов."
+    }
+  },
+  {
+    "id": "D12-REV-REF-04",
+    "title": "Panama Canal — Financial Results for FY24",
+    "kind": "Публикация ведомства",
+    "url": "https://pancanal.com/en/presents-financial-results-for-fy24-with-a-focus-on-sustainability-and-the-future/",
+    "coverage": {
+      "D-12": "Охват категории глубокосидящих судов и роль мер экономии воды во время засухи."
     }
   }
 ]

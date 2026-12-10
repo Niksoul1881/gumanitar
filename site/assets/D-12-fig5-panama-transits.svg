@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="830" height="672" viewBox="0 0 830 672" role="img" aria-labelledby="t d">
+<title id="t">Панамский канал: число транзитов и изменение по сегментам</title>
+<desc id="d">В финансовом 2024 году 11240, в 2025 году 13404 прохода. Самая крупная прибавка у сухогрузов: 952. Для судов со СПГ число сократилось на 54.</desc>
+<rect width="830" height="672" rx="20" fill="#f3f5ef"/>
+<g font-family="system-ui, sans-serif">
+<text x="32" y="44" text-anchor="start" font-size="27" fill="#233e40" font-weight="750">Панамский канал: проходы, не тонны</text>
+<text x="32" y="76" text-anchor="start" font-size="17" fill="#233e40" font-weight="500">Финансовые годы, все категории сопоставимого ряда</text>
+<text x="32" y="132" text-anchor="start" font-size="18" fill="#233e40" font-weight="650">ФГ 2024</text>
+<rect x="151" y="116" width="378" height="22" rx="4" fill="#277c75"/>
+<text x="543" y="133" text-anchor="start" font-size="18" fill="#233e40" font-weight="700">11 240</text>
+<text x="32" y="177" text-anchor="start" font-size="18" fill="#233e40" font-weight="650">ФГ 2025</text>
+<rect x="151" y="161" width="451" height="22" rx="4" fill="#277c75"/>
+<text x="616" y="178" text-anchor="start" font-size="18" fill="#233e40" font-weight="700">13 404</text>
+<text x="32" y="223" text-anchor="start" font-size="22" fill="#233e40" font-weight="760">Изменение числа проходов по сегментам</text>
+<text x="32" y="248" text-anchor="start" font-size="16" fill="#233e40" font-weight="500">ФГ 2025 минус ФГ 2024, знак определяет направление</text>
+<line x1="322" y1="264" x2="322" y2="610" stroke="#688680" stroke-width="1.5"/>
+<text x="32" y="287" text-anchor="start" font-size="17" fill="#233e40" font-weight="500">Танкеры и химовозы</text>
+<rect x="322.00" y="273" width="185.76" height="18" rx="3" fill="#277c75"/>
+<text x="516.76" y="287" text-anchor="start" font-size="16" fill="#277c75" font-weight="750">+432</text>
+<text x="32" y="320" text-anchor="start" font-size="17" fill="#233e40" font-weight="500">Сухогрузы навалочных грузов</text>
+<rect x="322.00" y="306" width="409.36" height="18" rx="3" fill="#277c75"/>
+<text x="740.36" y="320" text-anchor="start" font-size="16" fill="#277c75" font-weight="750">+952</text>
+<text x="32" y="353" text-anchor="start" font-size="17" fill="#233e40" font-weight="500">Контейнеровозы</text>
+<rect x="322.00" y="339" width="51.60" height="18" rx="3" fill="#277c75"/>
+<text x="382.6" y="353" text-anchor="start" font-size="16" fill="#277c75" font-weight="750">+120</text>
+<text x="32" y="386" text-anchor="start" font-size="17" fill="#233e40" font-weight="500">Газовозы СУГ</text>
+<rect x="322.00" y="372" width="104.92" height="18" rx="3" fill="#277c75"/>
+<text x="435.92" y="386" text-anchor="start" font-size="16" fill="#277c75" font-weight="750">+244</text>
+<text x="32" y="419" text-anchor="start" font-size="17" fill="#233e40" font-weight="500">Автовозы и Ro-Ro</text>
+<rect x="322.00" y="405" width="37.84" height="18" rx="3" fill="#277c75"/>
+<text x="368.84" y="419" text-anchor="start" font-size="16" fill="#277c75" font-weight="750">+88</text>
+<text x="32" y="452" text-anchor="start" font-size="17" fill="#233e40" font-weight="500">Рефрижераторы</text>
+<rect x="322.00" y="438" width="34.40" height="18" rx="3" fill="#277c75"/>
+<text x="365.4" y="452" text-anchor="start" font-size="16" fill="#277c75" font-weight="750">+80</text>
+<text x="32" y="485" text-anchor="start" font-size="17" fill="#233e40" font-weight="500">Генеральные грузы</text>
+<rect x="322.00" y="471" width="75.68" height="18" rx="3" fill="#277c75"/>
+<text x="406.68" y="485" text-anchor="start" font-size="16" fill="#277c75" font-weight="750">+176</text>
+<text x="32" y="518" text-anchor="start" font-size="17" fill="#233e40" font-weight="500">Суда со СПГ</text>
+<rect x="298.78" y="504" width="23.22" height="18" rx="3" fill="#a54732"/>
+<text x="290.78" y="518" text-anchor="end" font-size="16" fill="#a54732" font-weight="750">−54</text>
+<text x="32" y="551" text-anchor="start" font-size="17" fill="#233e40" font-weight="500">Пассажирские суда</text>
+<rect x="322.00" y="537" width="3.87" height="18" rx="3" fill="#277c75"/>
+<text x="334.87" y="551" text-anchor="start" font-size="16" fill="#277c75" font-weight="750">+9</text>
+<text x="32" y="584" text-anchor="start" font-size="17" fill="#233e40" font-weight="500">Прочие</text>
+<rect x="322.00" y="570" width="50.31" height="18" rx="3" fill="#277c75"/>
+<text x="381.31" y="584" text-anchor="start" font-size="16" fill="#277c75" font-weight="750">+117</text>
+<text x="32" y="644" text-anchor="start" font-size="16" fill="#233e40" font-weight="500">Источник: Администрация Панамского канала, годовой отчёт 2025.</text>
+</g></svg>
