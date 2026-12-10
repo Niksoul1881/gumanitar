@@ -2324,5 +2324,11 @@
     "credit": "Палата представителей, голосование 253 (322–87) и Сенат США, голосование 292 (81–13).",
     "url": "https://clerk.house.gov/evs/2020/roll253",
     "license": "CC BY 4.0"
+  },
+  "P-23-fig3-iran-runoff.svg": {
+    "kind": "data-figure",
+    "credit": "IFES ElectionGuide, 5 июля 2024 года. Доли среди двух опубликованных кандидатских итогов.",
+    "url": "https://electionguide.org/elections/id/4488/",
+    "license": "CC BY 4.0"
   }
 }

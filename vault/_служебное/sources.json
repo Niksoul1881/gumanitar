@@ -1367,7 +1367,7 @@
     "url": "https://english.www.gov.cn/archive/lawsregulations/201911/20/content_WS5ed8856ec6d0b3f0e9499913.html",
     "kind": "документ или отчёт",
     "coverage": {
-      "P-23": "Руководящая роль КПК в статье 1."
+      "P-23": "Статьи 1, 62 и 79, партийное руководство и избрание председателя КНР."
     }
   },
   {
@@ -1376,7 +1376,7 @@
     "url": "https://minjust.gov.ru/ru/documents/8011/",
     "kind": "документ или отчёт",
     "coverage": {
-      "P-23": "Полномочия и статус президента, в том числе статьи 80–83."
+      "P-23": "Статьи 80–81 о формальном статусе, сроке и выборе президента."
     }
   },
   {
@@ -1385,7 +1385,7 @@
     "url": "https://iranhrdc.org/the-constitution-of-the-islamic-republic-of-iran/",
     "kind": "документ или отчёт",
     "coverage": {
-      "P-23": "Компетенция верховного руководителя и надзор Совета стражей."
+      "P-23": "Статьи 99, 110, 113, 115, 118, избираемый президент, верховный руководитель и Совет стражей."
     }
   },
   {
@@ -1394,7 +1394,7 @@
     "url": "https://www.anayasa.gov.tr/media/7258/anayasa_eng.pdf",
     "kind": "документ или отчёт",
     "coverage": {
-      "P-23": "Исполнительные полномочия президента и выборные институты."
+      "P-23": "Статьи 104 и 127, президент и местные администрации."
     }
   },
   {
@@ -1402,9 +1402,7 @@
     "title": "V-Dem. Democracy Report 2026",
     "url": "https://v-dem.net/documents/75/V-Dem_Institute_Democracy_Report_2026_lowres.pdf",
     "kind": "документ или отчёт",
-    "coverage": {
-      "P-23": "Классификация Regimes of the World за 2025 год."
-    }
+    "coverage": {}
   },
   {
     "id": "IMF-TAX-CAPACITY",
@@ -20086,6 +20084,60 @@
     "url": "https://dserver.bundestag.de/btp/09/09118.pdf",
     "coverage": {
       "P-22": "Голосование по кандидатуре Гельмута Коля и объявление результата."
+    }
+  },
+  {
+    "id": "P23-REV-REF-01",
+    "title": "V-Dem Institute. Democracy Report 2026, таблица 1",
+    "kind": "Исследование",
+    "url": "https://v-dem.net/documents/75/V-Dem_Institute_Democracy_Report_2026_lowres.pdf#page=15",
+    "coverage": {
+      "P-23": "Срез RoW за 2025 год, China CA, Russia EA, Türkiye EA, Iran EA−; легенда о неопределённости."
+    }
+  },
+  {
+    "id": "P23-REV-REF-04",
+    "title": "БДИПЧ ОБСЕ. Сообщение от 29 января 2024 года",
+    "kind": "Первичный источник",
+    "url": "https://odihr.osce.org/odihr/elections/russia/562065",
+    "coverage": {
+      "P-23": "Отсутствие приглашения на миссию по президентской кампании в марте 2024."
+    }
+  },
+  {
+    "id": "P23-REV-REF-06",
+    "title": "Associated Press. Допуск шести кандидатов в июне 2024",
+    "kind": "Репортаж",
+    "url": "https://apnews.com/article/557dd8e41a9abf78e0ad02e0e21d4e00",
+    "coverage": {
+      "P-23": "Датировка, список утверждённых кандидатов и контекст допуска."
+    }
+  },
+  {
+    "id": "P23-REV-REF-07",
+    "title": "IFES ElectionGuide. Iran, второй тур 5 июля 2024",
+    "kind": "Набор данных",
+    "url": "https://electionguide.org/elections/id/4488/",
+    "coverage": {
+      "P-23": "Голоса Пезешкиана и Джалили, по которым пересчитаны доля и разница."
+    }
+  },
+  {
+    "id": "P23-REV-REF-09",
+    "title": "Совет Европы. Отчёт о наблюдении за местными выборами в Турции 31 марта 2024",
+    "kind": "Первичный источник",
+    "url": "https://rm.coe.int/local-elections-in-turkiye-31-march-2024-co-rapporteurs-david-eray-swi/1680b1c01c",
+    "coverage": {
+      "P-23": "Оценка кампании и дня голосования, охват и ограничения."
+    }
+  },
+  {
+    "id": "P23-REV-REF-10",
+    "title": "Европейская комиссия. Türkiye Report 2024",
+    "kind": "Первичный источник",
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A52024SC0696",
+    "coverage": {
+      "P-23": "Итоги муниципальных выборов и контекст местных и общенациональных институтов."
     }
   }
 ]
