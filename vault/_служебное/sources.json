@@ -13005,5 +13005,59 @@
     "coverage": {
       "H-17": "Методика заполнения полей, определения этапов и способы работы с неполным учётом."
     }
+  },
+  {
+    "id": "ARIZONA-LUTHER-THESES-1517",
+    "title": "University of Arizona Libraries. 95 Theses Against Indulgences",
+    "url": "https://exhibits.lib.arizona.edu/items/show/1372",
+    "kind": "историческое издание, каталог или исследование",
+    "coverage": {
+      "H-18": "Факсимиле нюрнбергского листа, атрибуция, дата и права."
+    }
+  },
+  {
+    "id": "BERLIN-LUTHER-THREE-PRINTINGS",
+    "title": "Michaela Scheibe. 95 oder 87?",
+    "url": "https://blog.staatsbibliothek-berlin.de/de/95-oder-87-martin-luthers-disputationsthesen-zur-klaerung-der-kraft-der-ablaesse",
+    "kind": "историческое издание, каталог или исследование",
+    "coverage": {
+      "H-18": "Размер, нумерация и сохранность трёх ранних изданий тезисов."
+    }
+  },
+  {
+    "id": "PITTS-CRANACH-P044",
+    "title": "Pitts Theology Library. The Woman and the Beast in the Wilderness",
+    "url": "https://digital.pitts.emory.edu/s/digital-collections/item/6353",
+    "kind": "историческое издание, каталог или исследование",
+    "coverage": {
+      "H-18": "Факсимиле, атрибуция и права отдельной гравюры."
+    }
+  },
+  {
+    "id": "PITTS-SEPTEMBER-TESTAMENT-1522",
+    "title": "Pitts Theology Library. Das Newe Testament Deůtzsch",
+    "url": "https://digital.pitts.emory.edu/s/digital-collections/item/5549",
+    "kind": "историческое издание, каталог или исследование",
+    "coverage": {
+      "H-18": "Сведения об издании и об экземпляре: пометы, подпись, переплёт."
+    }
+  },
+  {
+    "id": "THOMAS-WITTENBERG-PRINT",
+    "title": "Drew B. Thomas. The industry of evangelism",
+    "url": "https://research-repository.st-andrews.ac.uk/handle/10023/14589",
+    "kind": "историческое издание, каталог или исследование",
+    "coverage": {
+      "H-18": "Развитие печати в Виттенберге, ложные выходные сведения и роль библейских изданий."
+    }
+  },
+  {
+    "id": "PETTEGREE-HALL-REFORMATION-BOOK",
+    "title": "Andrew Pettegree and Matthew Hall. The Reformation and the Book: A Reconsideration",
+    "url": "https://www.cambridge.org/core/journals/historical-journal/article/abs/reformation-and-the-book-a-reconsideration/73A865EF655059CF9ACDBB7CE4BC06DB",
+    "kind": "историческое издание, каталог или исследование",
+    "coverage": {
+      "H-18": "Предел обобщения раннего успеха немецкой евангелической печати."
+    }
   }
 ]

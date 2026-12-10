@@ -423,5 +423,35 @@
         "sha256": "c6bbaad80dc42df921c8a7bb6ab3429b802568e98649ab9d1d00feb4ac67511c"
       }
     ]
+  },
+  "H-18-theses.png": {
+    "original": "9937f4b05b87a4d02fb31a8b6e58db733091390cb41b126862dbe312ef9d0f8d",
+    "variants": [
+      {
+        "file": "H-18-theses-9779e131d284-480.webp",
+        "width": 480,
+        "sha256": "6b770eea42a7b01bc4ea3b324943d7f769d6e947f3b37a9ca47ba070c3617f94"
+      },
+      {
+        "file": "H-18-theses-9779e131d284-571.webp",
+        "width": 571,
+        "sha256": "06de7df1c678649b53d2cd9338ca401d0edb0fed9a591e2ceec43e4c4fa06849"
+      }
+    ]
+  },
+  "H-18-woodcut.png": {
+    "original": "2b578933f34c2a49df60c52ca08927d0a6f88b50094631d717edb37ea198f7c0",
+    "variants": [
+      {
+        "file": "H-18-woodcut-dc1fe4291b63-480.webp",
+        "width": 480,
+        "sha256": "52494fe27c1704ee7f28aecdd71047d3eebcd40267aa5aa85c9eea37f15b8596"
+      },
+      {
+        "file": "H-18-woodcut-dc1fe4291b63-1100.webp",
+        "width": 1100,
+        "sha256": "bfa8476586e69db4519ffc5ee160fc3888656f00587ea32b7d3bd9d25e0a586d"
+      }
+    ]
   }
 }

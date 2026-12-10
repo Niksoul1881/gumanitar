@@ -605,5 +605,23 @@
     "credit": "Схема автора по записи судового помощника Fredensborg в публикации KUBEN. Апрель 1768, один учёт при отправлении.",
     "url": "https://www.kubenarendal.no/publikasjoner/fredensborgs-siste-reise/23-april-1768-farvel-gullkysten/",
     "license": "Как у главы"
+  },
+  "H-18-theses.png": {
+    "kind": "illustrative",
+    "credit": "Иероним Хёльцель, Нюрнберг, 1517. Экземпляр Берлинской государственной библиотеки, цифровая копия University of Arizona Libraries.",
+    "url": "https://exhibits.lib.arizona.edu/items/show/1372",
+    "license": "Общественное достояние"
+  },
+  "H-18-woodcut.png": {
+    "kind": "illustrative",
+    "credit": "Лукас Кранах, гравюра из сентябрьского издания Нового Завета, 1522. Pitts Theology Library, 1522 BIBL:1, P_300000468989_P044.",
+    "url": "https://digital.pitts.emory.edu/s/digital-collections/item/6353",
+    "license": "No Copyright – United States"
+  },
+  "H-18.svg": {
+    "kind": "scheme",
+    "credit": "Хронологическая шкала автора проекта по источникам главы. Положение на шкале не доказывает передачу технологии.",
+    "url": "https://www.bnf.fr/en/jikji-treasure-world-printing",
+    "license": "Как у главы"
   }
 }
