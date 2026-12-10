@@ -18116,5 +18116,32 @@
     "coverage": {
       "F-10": "Давление планов, стимулы, организационная структура и объявленные изменения."
     }
+  },
+  {
+    "id": "F11-REF-04",
+    "title": "Transport for London. Central London Congestion Charging: Sixth Annual Impacts Monitoring Report",
+    "kind": "Отчёт",
+    "url": "https://content.tfl.gov.uk/central-london-congestion-charging-impacts-monitoring-sixth-annual-report.pdf",
+    "coverage": {
+      "F-11": "Таблица 4.1 — задержка относительно свободного движения, наблюдавшееся и репрезентативное значения 2002 г."
+    }
+  },
+  {
+    "id": "F11-REF-05",
+    "title": "Иеремия Бентам. Введение в основания нравственности и законодательства",
+    "kind": "Первичный источник",
+    "url": "https://dev.oll.libertyfund.org/titles/bentham-an-introduction-to-the-principles-of-morals-and-legislation/read",
+    "coverage": {
+      "F-11": "Глава IV: характеристики удовольствия, охват, плодотворность и чистота."
+    }
+  },
+  {
+    "id": "F11-REF-06",
+    "title": "House of Commons Transport Committee. Taxes and charges on road users",
+    "kind": "Отчёт",
+    "url": "https://publications.parliament.uk/pa/cm200809/cmselect/cmtran/103/10306.htm",
+    "coverage": {
+      "F-11": "Параграфы 78–79: эффекты после введения платы и изменения пропускной способности."
+    }
   }
 ]

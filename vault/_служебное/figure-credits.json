@@ -1974,5 +1974,11 @@
     "credit": "График автора по предписанию CFPB от 8.09.2016, пункты 16 и 23. Анализ Wells Fargo, май 2011 — июль 2015; две категории записей, а не уникальные клиенты.",
     "url": "https://files.consumerfinance.gov/f/documents/092016_cfpb_WFBconsentorder.pdf",
     "license": "Авторский график — как у главы."
+  },
+  "F-11-fig4-london.svg": {
+    "kind": "data-figure",
+    "credit": "График автора по Transport for London, Sixth Annual Impacts Monitoring Report, 2008, таблица 4.1. Исходная зона и часы действия сбора.",
+    "url": "https://content.tfl.gov.uk/central-london-congestion-charging-impacts-monitoring-sixth-annual-report.pdf",
+    "license": "Авторский график — как у главы."
   }
 }
