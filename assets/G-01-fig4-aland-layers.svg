@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="398" viewBox="0 0 760 398" role="img" aria-labelledby="title description">
+<title id="title">Три слоя статуса Аландских островов</title>
+<desc id="description">Финский суверенитет, внутреннее самоуправление и международное обязательство закреплены разными актами.</desc>
+<rect width="760" height="398" rx="18" fill="#fbfaf6"/>
+<g fill="#202c39" font-family="system-ui, sans-serif">
+<text x="30" y="46" font-size="26" font-weight="700">Как устроен статус Аландских островов</text>
+<rect x="30" y="67" width="700" height="91" rx="9" fill="#e7f2ef"/>
+<text x="48" y="92" font-size="20" font-weight="700" fill="#286e68">Территориальный статус</text>
+<text x="48" y="119" font-size="20">Июнь 1921: суверенитет Финляндии</text>
+<text x="48" y="143" font-size="16">Лига Наций</text>
+<rect x="30" y="171" width="700" height="91" rx="9" fill="#edf0f7"/>
+<text x="48" y="196" font-size="20" font-weight="700" fill="#425c83">Внутреннее самоуправление</text>
+<text x="48" y="223" font-size="20">Гарантии 1921 и акт об автономии 1144/1991</text>
+<text x="48" y="247" font-size="16">МИД Финляндии · Finlex</text>
+<rect x="30" y="275" width="700" height="91" rx="9" fill="#f7eee2"/>
+<text x="48" y="300" font-size="20" font-weight="700" fill="#97603c">Международное обязательство</text>
+<text x="48" y="327" font-size="20">20 октября 1921: неукрепление и нейтрализация</text>
+<text x="48" y="351" font-size="16">Женевская конвенция</text>
+</g></svg>
