@@ -17143,5 +17143,32 @@
     "coverage": {
       "A-02": "Наблюдения о связях между ставками и принадлежностью, с. 73–75."
     }
+  },
+  {
+    "id": "A03-REV-04",
+    "title": "Gender disparities in material and educational resources differ by kinship system",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10291433/",
+    "kind": "рецензируемая статья",
+    "coverage": {
+      "A-03": "Опрос 505 домохозяйств мосо, правила происхождения, проживания и наследования в разных поселениях."
+    }
+  },
+  {
+    "id": "A03-REV-05",
+    "title": "Office for National Statistics. Multiple generations in household variable",
+    "url": "https://www.ons.gov.uk/census/census2021dictionary/variablesbytopic/demographyvariablescensus2021/multiplegenerationsinhousehold",
+    "kind": "методология переписи",
+    "coverage": {
+      "A-03": "Определение многопоколенного домохозяйства в переписи."
+    }
+  },
+  {
+    "id": "A03-REV-06",
+    "title": "Office for National Statistics. Families in England and Wales: Census 2021",
+    "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/families/articles/familiesinenglandandwales/census2021",
+    "kind": "официальная статистика",
+    "coverage": {
+      "A-03": "Многопоколенные домохозяйства, наличие ухаживающего, второй родительский адрес. Разделы 4 и 6."
+    }
   }
 ]

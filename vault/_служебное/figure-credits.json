@@ -1818,5 +1818,11 @@
     "credit": "Авторский график по наблюдениям Geertz. Deep Play, с. 69 в переиздании 2005 года.",
     "url": "https://www.sas.rochester.edu/psc/clarke/214/Geertz72.pdf#page=14",
     "license": "CC BY 4.0 для авторского графика."
+  },
+  "A-03-fig4-census-households.svg": {
+    "kind": "data-figure",
+    "credit": "Авторский график по ONS, Families in England and Wales, раздел 6.",
+    "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/families/articles/familiesinenglandandwales/census2021",
+    "license": "Как у главы."
   }
 }
