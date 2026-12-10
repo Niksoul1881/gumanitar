@@ -2064,5 +2064,11 @@
     "credit": "Авторское сравнение на основе Сенеки, письмо 18, Эпикура и Секста Эмпирика.",
     "url": "https://www.yorku.ca/pswarney/Texts/seneca/epist-selectae.htm",
     "license": "CC BY 4.0"
+  },
+  "F-26-fig6-time-creation.svg": {
+    "kind": "data-figure",
+    "credit": "Авторская схема по «Исповеди» XI и «Сумме теологии» I, вопрос 46.",
+    "url": "https://www.newadvent.org/summa/1046.htm",
+    "license": "CC BY 4.0"
   }
 }
