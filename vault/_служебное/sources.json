@@ -1075,7 +1075,7 @@
     "url": "https://www.idea.int/sites/default/files/publications/what-is-a-constitution-primer.pdf",
     "kind": "справочник",
     "coverage": {
-      "P-05": "Основные функции конституции и её отличие от обычного закона."
+      "P-05": "Назначение основных правил и институциональная рамка власти."
     }
   },
   {
@@ -19087,6 +19087,78 @@
     "url": "https://www.swisstopo.admin.ch/en/terms-of-use-free-geodata-and-geoservices",
     "coverage": {
       "P-04": "Условия атрибуции официальных открытых геоданных на карте."
+    }
+  },
+  {
+    "id": "P05-REV-REF-01",
+    "title": "UK Parliament. Parliament’s authority",
+    "kind": "Официальный обзор",
+    "url": "https://www.parliament.uk/about/how/role/sovereignty/",
+    "coverage": {
+      "P-05": "Некодифицированная конституция и источники основных правил."
+    }
+  },
+  {
+    "id": "P05-REV-REF-02",
+    "title": "International IDEA. Constitutional Amendment Procedures",
+    "kind": "Справочник",
+    "url": "https://www.idea.int/publications/catalogue/constitutional-amendment-procedures?lang=en",
+    "coverage": {
+      "P-05": "Устойчивость и гибкость, пороги и другие этапы поправок."
+    }
+  },
+  {
+    "id": "P05-REV-REF-03",
+    "title": "Конституционный суд ЮАР. The Certification Process",
+    "kind": "Официальный обзор",
+    "url": "https://www.concourt.org.za/index.php/about-us/the-constitution/the-certification-process",
+    "coverage": {
+      "P-05": "Переходные условия, принятие первого и исправленного текстов, сертификация."
+    }
+  },
+  {
+    "id": "P05-REV-REF-04",
+    "title": "Конституционный суд ЮАР. Первое решение о сертификации, [1996] ZACC 26",
+    "kind": "Первичный источник",
+    "url": "https://www.justice.gov.za/legislation/constitution/history/CERTIF/COC06096.PDF",
+    "coverage": {
+      "P-05": "Отказ в подтверждении и §§ 102–107 о гарантиях независимости."
+    }
+  },
+  {
+    "id": "P05-REV-REF-05",
+    "title": "Конституционный суд ЮАР. Сертификация исправленного текста, [1996] ZACC 24",
+    "kind": "Первичный источник",
+    "url": "https://www.justice.gov.za/legislation/constitution/history/CERTIF/COC04126.PDF",
+    "coverage": {
+      "P-05": "Повторная проверка и подтверждение соответствия."
+    }
+  },
+  {
+    "id": "P05-REV-REF-06",
+    "title": "Конституция ЮАР, глава 9",
+    "kind": "Первичный источник",
+    "url": "https://www.justice.gov.za/constitution/chp09.html",
+    "coverage": {
+      "P-05": "Статьи об независимых учреждениях, назначении и отстранении, в том числе ст. 194."
+    }
+  },
+  {
+    "id": "P05-REV-REF-07",
+    "title": "Правительство ЮАР. The Constitution",
+    "kind": "Официальный обзор",
+    "url": "https://www.gov.za/constitution",
+    "coverage": {
+      "P-05": "Дата сертификации и вступления в силу."
+    }
+  },
+  {
+    "id": "P05-AMEND-RULE",
+    "title": "Конституция ЮАР, глава 4, ст. 74",
+    "kind": "Первичный источник",
+    "url": "https://justice.gov.za/constitution/chp04.html",
+    "coverage": {
+      "P-05": "Разные парламентские пороги в зависимости от предмета поправки и участие провинций."
     }
   }
 ]

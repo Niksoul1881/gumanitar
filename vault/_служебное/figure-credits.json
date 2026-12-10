@@ -2143,5 +2143,17 @@
     "credit": "Границы © swisstopo, swissBOUNDARIES3D, январь 2024; языковой статус — Федеральная канцелярия Швейцарии.",
     "url": "https://www.swisstopo.admin.ch/en/terms-of-use-free-geodata-and-geoservices",
     "license": "OGD swisstopo · с указанием источника"
+  },
+  "P-05.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема четырёх функций конституции.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
+  },
+  "P-05-fig3-za-certification.svg": {
+    "kind": "data-figure",
+    "credit": "Конституционный суд и правительство ЮАР: хронология сертификации.",
+    "url": "https://www.concourt.org.za/index.php/about-us/the-constitution/the-certification-process",
+    "license": "CC BY 4.0"
   }
 }
