@@ -1774,9 +1774,7 @@
     "title": "OECD. Strategic Foresight",
     "url": "https://www.oecd.org/en/about/programmes/strategic-foresight.html",
     "kind": "методическое руководство",
-    "coverage": {
-      "G-24": "Сценарная проверка долгосрочных решений."
-    }
+    "coverage": {}
   },
   {
     "id": "OECD-FORESIGHT-TOOLKIT",
@@ -1799,9 +1797,7 @@
     "title": "Nina Silove. Beyond the Buzzword: The Three Meanings of Grand Strategy",
     "url": "https://doi.org/10.1080/09636412.2017.1360073",
     "kind": "исследование",
-    "coverage": {
-      "G-24": "Различение стратегии как плана, принципа и паттерна."
-    }
+    "coverage": {}
   },
   {
     "id": "ESRI-CHOROPLETH",
@@ -21398,7 +21394,8 @@
     "kind": "источниковая справка",
     "url": "https://www.oecd.org/en/publications/foresight-toolkit-for-resilient-public-policy_bcdd9304-en.html",
     "coverage": {
-      "G-22": "Проверка предпосылок, сценарии, стресс-тесты и превращение результатов в действия."
+      "G-22": "Проверка предпосылок, сценарии, стресс-тесты и превращение результатов в действия.",
+      "G-24": "Проверка предпосылок, сценарии и корректировка средств при изменении условий."
     }
   },
   {
@@ -21498,6 +21495,78 @@
     "url": "https://www.gov.uk/government/news/foreign-office-minister-condemns-north-korean-actor-for-wannacry-attacks",
     "coverage": {
       "G-23": "Заявление от 19 декабря 2017 года, название группы и публичная степень уверенности."
+    }
+  },
+  {
+    "id": "G24-REV-REF-01",
+    "title": "Нина Сайлов, Beyond the Buzzword",
+    "kind": "первоисточник",
+    "url": "https://www.tandfonline.com/doi/pdf/10.1080/09636412.2017.1360073#page=2",
+    "coverage": {
+      "G-24": "Три смысла большой стратегии: план, принцип и рисунок поведения; взаимосвязь целей и средств."
+    }
+  },
+  {
+    "id": "G24-REV-REF-02",
+    "title": "Агентство природных ресурсов и энергетики Японии, энергетическая брошюра",
+    "kind": "данные",
+    "url": "https://www.enecho.meti.go.jp/en/category/brochures/pdf/japan_energy_2023.pdf#page=2",
+    "coverage": {
+      "G-24": "Согласованный ряд долей нефти и всех ископаемых видов топлива за 1973, 2010 и 2022 финансовые годы."
+    }
+  },
+  {
+    "id": "G24-REV-REF-03",
+    "title": "Энергетическая белая книга Японии, исторический обзор",
+    "kind": "источниковая справка",
+    "url": "https://www.enecho.meti.go.jp/about/whitepaper/2018html/1-1-4.html",
+    "coverage": {
+      "G-24": "Закон о нефтяных запасах 1975 года и развитие инструментов после первого нефтяного кризиса."
+    }
+  },
+  {
+    "id": "G24-REV-REF-04",
+    "title": "JOGMEC, Petroleum and LP Gas Stockpiling in Japan",
+    "kind": "источниковая справка",
+    "url": "https://www.jogmec.go.jp/content/300320107.pdf#page=5",
+    "coverage": {
+      "G-24": "Начало действия закона в 1976 году и начало государственных нефтяных запасов в 1978 году."
+    }
+  },
+  {
+    "id": "G24-REV-REF-05",
+    "title": "METI, историческая хронология",
+    "kind": "источниковая справка",
+    "url": "https://www.meti.go.jp/english/aboutmeti/data/ahistory.html",
+    "coverage": {
+      "G-24": "Закон о рациональном использовании энергии 1979 года."
+    }
+  },
+  {
+    "id": "G24-REV-REF-06",
+    "title": "Статистическое ведомство Японии, Statistical Handbook 2024",
+    "kind": "источниковая справка",
+    "url": "https://www.stat.go.jp/english/data/handbook/pdf/2024all.pdf#page=90",
+    "coverage": {
+      "G-24": "Разные направления энергетической политики и промежуточный рост доли нефти после 2011 года. Не источник трёх точек диаграммы."
+    }
+  },
+  {
+    "id": "G24-REV-REF-07",
+    "title": "METI, решение кабинета по седьмому энергетическому плану",
+    "kind": "первоисточник",
+    "url": "https://www.meti.go.jp/english/press/2025/0218_001.html",
+    "coverage": {
+      "G-24": "Датированное утверждение отраслевого плана 18 февраля 2025 года."
+    }
+  },
+  {
+    "id": "G24-REV-REF-08",
+    "title": "ANRE, обзор седьмого энергетического плана",
+    "kind": "источниковая справка",
+    "url": "https://www.enecho.meti.go.jp/en/category/special/article/detail_209.html",
+    "coverage": {
+      "G-24": "Четыре компонента принципа S+3E, не проверка фактического исполнения."
     }
   }
 ]

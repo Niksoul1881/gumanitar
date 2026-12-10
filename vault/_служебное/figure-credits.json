@@ -2613,5 +2613,17 @@
     "credit": "PDF-аудит WannaCry и NHS, пункт 5 и рисунок 1. Авторская графика.",
     "url": "https://www.nao.org.uk/wp-content/uploads/2017/10/Investigation-WannaCry-cyber-attack-and-the-NHS.pdf#page=7",
     "license": "CC BY 4.0"
+  },
+  "G-24.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема трёх смыслов стратегии.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
+  },
+  "G-24-fig3-japan-energy-mix.svg": {
+    "kind": "data-figure",
+    "credit": "ANRE, структура первичного предложения энергии Японии. Авторская графика.",
+    "url": "https://www.enecho.meti.go.jp/en/category/brochures/pdf/japan_energy_2023.pdf#page=2",
+    "license": "CC BY 4.0"
   }
 }
