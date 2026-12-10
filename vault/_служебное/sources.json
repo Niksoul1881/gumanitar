@@ -1754,9 +1754,7 @@
     "title": "Robert W. Cox. Social Forces, States and World Orders",
     "url": "https://doi.org/10.1177/03058298810100020501",
     "kind": "исследование",
-    "coverage": {
-      "G-19": "Различение теории решения проблем и критического анализа исторического порядка."
-    }
+    "coverage": {}
   },
   {
     "id": "CARDOso-FALETTO",
@@ -1764,7 +1762,7 @@
     "url": "https://www.ucpress.edu/books/dependency-and-development-in-latin-america",
     "kind": "исследование",
     "coverage": {
-      "G-19": "Связь внешней зависимости и внутренних политических коалиций."
+      "G-19": "Библиографическое описание историко-социологического исследования зависимости и развития."
     }
   },
   {
@@ -1773,7 +1771,7 @@
     "url": "https://www.dukeupress.edu/world-systems-analysis",
     "kind": "исследование",
     "coverage": {
-      "G-19": "Мир-экономика как единица анализа и неравномерное разделение труда."
+      "G-19": "Описание книги, мир-экономика как единица анализа и исторический масштаб."
     }
   },
   {
@@ -21184,6 +21182,60 @@
     "url": "https://treaties.un.org/doc/Publication/UNTS/Volume%201500/v1500.pdf#page=187",
     "coverage": {
       "G-18": "Преамбула и содержание международных обязательств, отличных от решений МОК."
+    }
+  },
+  {
+    "id": "G19-REV-REF-01",
+    "title": "Роберт Кокс, Social Forces, States and World Orders",
+    "kind": "первоисточник",
+    "url": "https://journals.sagepub.com/doi/10.1177/03058298810100020501",
+    "coverage": {
+      "G-19": "Статья 1981 года: две цели теории, историческая структура и гегемония."
+    }
+  },
+  {
+    "id": "G19-REV-REF-02",
+    "title": "Cambridge University Press, введение в Approaches to World Order",
+    "kind": "исследовательский и архивный обзор",
+    "url": "https://assets.cambridge.org/97805214/66516/excerpt/9780521466516_excerpt.pdf#page=10",
+    "coverage": {
+      "G-19": "Две рамки анализа Кокса: состав исторических структур и три сферы их применения."
+    }
+  },
+  {
+    "id": "G19-REV-REF-05",
+    "title": "Oxford Handbook, Dependency and World-Systems Perspectives on Development",
+    "kind": "исследовательский и архивный обзор",
+    "url": "https://academic.oup.com/edited-volume/61835/chapter-abstract/546990418",
+    "coverage": {
+      "G-19": "История и различия исследовательских традиций зависимости и мир-системного анализа."
+    }
+  },
+  {
+    "id": "G19-REV-REF-06",
+    "title": "ЮНКТАД, The State of Commodity Dependence 2023, профиль Замбии",
+    "kind": "данные",
+    "url": "https://unctad.org/system/files/official-document/ditccom2023d3_en.pdf#page=261",
+    "coverage": {
+      "G-19": "Два исторических окна: стоимость товарного экспорта, доли меди и всех сырьевых товаров, доля трёх ведущих направлений."
+    }
+  },
+  {
+    "id": "G19-REV-REF-07",
+    "title": "ЮНКТАД, оценка производственного потенциала Замбии",
+    "kind": "исследовательский и архивный обзор",
+    "url": "https://unctad.org/publication/national-productive-capacities-gap-assessment-zambia",
+    "coverage": {
+      "G-19": "Долговременная уязвимость к колебаниям медных цен и контекст производственного потенциала."
+    }
+  },
+  {
+    "id": "G19-REV-REF-08",
+    "title": "Инициатива прозрачности добывающих отраслей, отчёт Замбии за 2022 год",
+    "kind": "источниковая справка",
+    "url": "https://eiti.org/documents/zambia-2022-eiti-report",
+    "coverage": {
+      "G-19": "Источники по платежам, доходам государства, производству и участникам отрасли."
     }
   }
 ]

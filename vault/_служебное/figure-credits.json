@@ -2553,5 +2553,17 @@
     "credit": "Олимпийский исследовательский центр; Содружество; документы ООН. Авторская графика.",
     "url": "https://library.olympics.com/default/basicfilesdownload.ashx?itemGuid=305A8223-3923-4927-892B-63BE9C4B18AB#page=4",
     "license": "CC BY 4.0"
+  },
+  "G-19-fig2-cox.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема состава исторической структуры у Кокса.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
+  },
+  "G-19-fig3-zambia-trade.svg": {
+    "kind": "data-figure",
+    "credit": "ЮНКТАД, The State of Commodity Dependence 2023, профиль Замбии. Авторская графика.",
+    "url": "https://unctad.org/system/files/official-document/ditccom2023d3_en.pdf#page=261",
+    "license": "CC BY 4.0"
   }
 }
