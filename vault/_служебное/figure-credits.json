@@ -2577,5 +2577,17 @@
     "credit": "ООН, Озоновый секретариат и Многосторонний фонд, хронология. Авторская графика.",
     "url": "https://www.multilateralfund.org/about/history",
     "license": "CC BY 4.0"
+  },
+  "G-21.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема четырёх опор анализа.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
+  },
+  "G-21-fig3-colorado-2023.svg": {
+    "kind": "data-figure",
+    "credit": "Бюро мелиорации США, историческое объявление об операциях в 2023 году. Авторская графика.",
+    "url": "https://www.usbr.gov/newsroom/news-release/4294?filterBy=year&year=2022",
+    "license": "CC BY 4.0"
   }
 }
