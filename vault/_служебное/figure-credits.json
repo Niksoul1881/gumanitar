@@ -2197,5 +2197,17 @@
     "credit": "Судебные решения Bates и Hamilton, документы Horizon IT Inquiry и Post Office (Horizon System) Offences Act 2024.",
     "url": "https://www.judiciary.uk/wp-content/uploads/2019/12/bates-v-post-office-judgment.pdf",
     "license": "CC BY 4.0"
+  },
+  "P-10.svg": {
+    "kind": "scheme",
+    "credit": "Авторский схематический географический ориентир без границ и масштаба.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
+  },
+  "P-10-fig3-sources-egypt.svg": {
+    "kind": "data-figure",
+    "credit": "UNEP. Гражданский кодекс Египта, статья 1, порядок восполнения пробела.",
+    "url": "https://leap.unep.org/en/countries/eg/national-legislation/law-no-131-1948-promulgating-civil-code",
+    "license": "CC BY 4.0"
   }
 }

@@ -1156,27 +1156,21 @@
     "title": "Berkeley Law. The Common Law and Civil Law Traditions",
     "url": "https://www.law.berkeley.edu/research/the-robbins-collection/resources-for-educators/",
     "kind": "справочник",
-    "coverage": {
-      "P-10": "Исторические различия и роль кодексов и судебной практики."
-    }
+    "coverage": {}
   },
   {
     "id": "JURIGLOBE-INDEX",
     "title": "JuriGlobe. World Legal Systems",
     "url": "https://www.juriglobe.ca/eng/syst-onu/index-alpha.php",
     "kind": "справочник",
-    "coverage": {
-      "P-10": "Примеры Франции, Квебека и Египта."
-    }
+    "coverage": {}
   },
   {
     "id": "JURIGLOBE-MUSLIM",
     "title": "JuriGlobe. Muslim Law",
     "url": "https://www.juriglobe.ca/eng/sys-juri/class-poli/droit-musulman.php",
     "kind": "справочник",
-    "coverage": {
-      "P-10": "Исламская традиция и формы её сосуществования с другими системами."
-    }
+    "coverage": {}
   },
   {
     "id": "OWID-VDEM-EDI",
@@ -19386,6 +19380,96 @@
     "url": "https://www.ohchr.org/sites/default/files/ccpr.pdf",
     "coverage": {
       "P-09": "Равенство перед судом, презумпция невиновности и минимальные гарантии защиты."
+    }
+  },
+  {
+    "id": "P10-REV-REF-01",
+    "title": "UC Berkeley Law. The Common Law and Civil Law Traditions",
+    "kind": "Справочник",
+    "url": "https://www.law.berkeley.edu/research/the-robbins-collection/exhibitions/common-law-civil-law-traditions/",
+    "coverage": {
+      "P-10": "Исторические различия и роль судебной практики и кодификации."
+    }
+  },
+  {
+    "id": "P10-REV-REF-02",
+    "title": "UC Berkeley Law. Robbins Collection. Collection Description",
+    "kind": "Справочник",
+    "url": "https://www.law.berkeley.edu/research/the-robbins-collection/robbins-collection-library/collection-description/",
+    "coverage": {
+      "P-10": "Римское право, труды о Corpus iuris civilis и традиция ius commune."
+    }
+  },
+  {
+    "id": "P10-REV-REF-03",
+    "title": "Французский Гражданский кодекс. Неисполнение договора",
+    "kind": "Первичный источник",
+    "url": "https://www.legifrance.gouv.fr/affichCode.do?cidTexte=LEGITEXT000006070721&idSectionTA=LEGISCTA000032041441",
+    "coverage": {
+      "P-10": "Статьи 1217 и 1224–1226: средства защиты и правила прекращения договора."
+    }
+  },
+  {
+    "id": "P10-REV-REF-04",
+    "title": "Верховный суд Великобритании. Arnold v Britton, [2015] UKSC 36",
+    "kind": "Первичный источник",
+    "url": "https://supremecourt.uk/cases/uksc-2013-0193",
+    "coverage": {
+      "P-10": "Толкование условия о плате по арендным договорам, а не решение о поставке."
+    }
+  },
+  {
+    "id": "P10-REV-REF-05",
+    "title": "МККК. Введение в исламское и международное гуманитарное право",
+    "kind": "Справочник",
+    "url": "https://www.icrc.org/sites/default/files/2025-05/Islamic%20Law%20and%20International%20Humanitarian%20Law.pdf",
+    "coverage": {
+      "P-10": "Различие нормативного ориентира и юридического толкования."
+    }
+  },
+  {
+    "id": "P10-REV-REF-06",
+    "title": "Oxford University Press. The Ottoman Rationale for Codification: The Mecelle",
+    "kind": "Исследование",
+    "url": "https://academic.oup.com/book/35131/chapter-abstract/299304725",
+    "coverage": {
+      "P-10": "Меджелле как исторический пример официальной кодификации исламского правового материала."
+    }
+  },
+  {
+    "id": "P10-REV-REF-07",
+    "title": "WIPO Lex. Гражданский кодекс Египта",
+    "kind": "Первичный источник",
+    "url": "https://www.wipo.int/wipolex/en/legislation/details/8362",
+    "coverage": {
+      "P-10": "Историческая редакция кодекса, изданного законом № 131 1948 года."
+    }
+  },
+  {
+    "id": "P10-REV-REF-08",
+    "title": "UNEP. Гражданский кодекс Египта, статья 1",
+    "kind": "Справочник",
+    "url": "https://leap.unep.org/en/countries/eg/national-legislation/law-no-131-1948-promulgating-civil-code",
+    "coverage": {
+      "P-10": "Последовательность источников для восполнения пробела."
+    }
+  },
+  {
+    "id": "P10-REV-REF-09",
+    "title": "Канада. Interpretation Act, раздел 8.1",
+    "kind": "Первичный источник",
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-21/section-8.1.html",
+    "coverage": {
+      "P-10": "Условная отсылка при толковании федерального акта к провинциальному частному праву."
+    }
+  },
+  {
+    "id": "P10-REV-REF-10",
+    "title": "Минюст Канады. The Fundamentals of Bijuralism",
+    "kind": "Справочник",
+    "url": "https://canada.justice.gc.ca/eng/csj-sjc/harmonization/services_information/fundamentals-fondements.html",
+    "coverage": {
+      "P-10": "Взаимодействие двух традиций в канадском федеральном контексте."
     }
   }
 ]
