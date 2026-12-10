@@ -2475,5 +2475,17 @@
     "credit": "МВФ, три сообщения Исполнительного совета по Шри-Ланке. Авторское оформление.",
     "url": "https://www.imf.org/en/news/articles/2023/03/20/pr2379-imf-executive-board-approves-under-the-new-eff-arrangement-for-sri-lanka",
     "license": "CC BY 4.0"
+  },
+  "G-12.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема двустороннего торгового потока и знаменателей.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
+  },
+  "G-12-fig3-gas-imports.svg": {
+    "kind": "data-figure",
+    "credit": "Еврокомиссия, отчёт за IV квартал 2024 года. Авторское оформление.",
+    "url": "https://energy.ec.europa.eu/document/download/4aebee79-01e9-4a06-927e-8dd42fc4f9a8_en?filename=New+Quarterly+Report+on+European+gas+markets+Q4+2024.pdf&prefLang=el#page=7",
+    "license": "CC BY 4.0"
   }
 }
