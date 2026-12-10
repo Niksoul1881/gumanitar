@@ -2601,5 +2601,17 @@
     "credit": "Бюро мелиорации США, историческое сравнение процентилей на 2060 год. Авторская графика.",
     "url": "https://www.usbr.gov/climate/secure/docs/2016secure/2016SECUREReport-chapter3.pdf#page=14",
     "license": "CC BY 4.0"
+  },
+  "G-23.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема проверки событий, ответственности и последствий.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
+  },
+  "G-23-fig3-nao-2017.svg": {
+    "kind": "data-figure",
+    "credit": "PDF-аудит WannaCry и NHS, пункт 5 и рисунок 1. Авторская графика.",
+    "url": "https://www.nao.org.uk/wp-content/uploads/2017/10/Investigation-WannaCry-cyber-attack-and-the-NHS.pdf#page=7",
+    "license": "CC BY 4.0"
   }
 }
