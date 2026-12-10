@@ -1,0 +1,4 @@
+sample,pairs,mean_offer_pct,rejections,offers_at_or_below_20pct,rejections_at_or_below_20pct
+small,29,27,8,16,5
+large,26,40,5,5,4
+all,55,33,13,21,9

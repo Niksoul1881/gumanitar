@@ -1890,5 +1890,11 @@
     "credit": "Авторская карта по ONS TS027, версия 3. Contains OS data © Crown copyright and database right 2021. Contains National Statistics data © Crown copyright and database right 2021.",
     "url": "https://www.ons.gov.uk/datasets/TS027/editions/2021/versions/3?showAll=national_identity_all",
     "license": "Геоданные и статистика — Open Government Licence. Авторская карта — как у главы."
+  },
+  "A-14-fig4-offers.svg": {
+    "kind": "data-figure",
+    "credit": "Авторский график по Хенриху и соавторам, 2005, таблица 2. Отказы среди всех предложений и среди предложений не выше 20% выплаты.",
+    "url": "https://doi.org/10.1017/S0140525X05000142",
+    "license": "Авторский график — как у главы."
   }
 }
