@@ -1,1 +1,68 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="414" viewBox="0 0 900 414" role="img" aria-labelledby="t"><title id="t">Из локального кризиса в европейскую войну</title><rect width="900" height="414" rx="18" fill="#192b39"/><defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4 0 8Z" fill="#e9b564"/></marker></defs><g fill="#243f50"><rect x="30" y="115" width="250" height="109" rx="12"/><rect x="325" y="115" width="250" height="109" rx="12"/><rect x="620" y="115" width="250" height="109" rx="12"/><rect x="325" y="260" width="545" height="74" rx="12"/></g><g stroke="#e9b564" stroke-width="2.5" marker-end="url(#a)"><path d="M286 171H317"/><path d="M581 171H612"/><path d="M746 230V252"/></g><g fill="#f3f0e5" font-family="system-ui,sans-serif"><text x="35" y="52" font-size="27">Июльский кризис: выборы и последствия</text><g font-size="18"><text x="53" y="147">28 июня</text><text x="53" y="187">Сараевское убийство</text><text x="348" y="147">Июль</text><text x="348" y="187">Поддержка и ультиматум</text><text x="643" y="147">28 июля</text><text x="643" y="187">Война Вены с Сербией</text><text x="347" y="292">Конец июля — начало августа</text><text x="347" y="319">Мобилизация и вступление новых участников</text></g><text x="35" y="379" font-size="16" fill="#b5d6e5">Стрелки показывают порядок и связь событий, а не неизбежность.</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="676" viewBox="0 0 960 676" role="img" aria-labelledby="tg dg">
+<title id="tg">Июльский кризис на календарной шкале</title>
+<desc id="dg">Даты выбранных событий с 28 июня по 4 августа 1914 года. Точки показывают календарную последовательность, а не причинные связи.</desc>
+<rect width="960" height="676" rx="20" fill="#faf4e9"/>
+<g font-family="system-ui, Segoe UI, sans-serif">
+<text x="35" y="51" font-size="30" fill="#192c30" font-weight="bold">Июльский кризис на календарной шкале</text>
+<text x="35" y="80" font-size="18" fill="#425b5f" font-weight="normal">1914 · одна и та же шкала для всех событий</text>
+<path d="M545.0 131V569" stroke="#cec8ba" stroke-dasharray="4 4"/>
+<text x="524.0" y="122" font-size="13" fill="#425b5f" font-weight="normal">28 июня</text>
+<path d="M616.4 131V569" stroke="#cec8ba" stroke-dasharray="4 4"/>
+<text x="595.4" y="122" font-size="13" fill="#425b5f" font-weight="normal">5 июля</text>
+<path d="M687.8 131V569" stroke="#cec8ba" stroke-dasharray="4 4"/>
+<text x="666.8" y="122" font-size="13" fill="#425b5f" font-weight="normal">12 июля</text>
+<path d="M759.2 131V569" stroke="#cec8ba" stroke-dasharray="4 4"/>
+<text x="738.2" y="122" font-size="13" fill="#425b5f" font-weight="normal">19 июля</text>
+<path d="M830.6 131V569" stroke="#cec8ba" stroke-dasharray="4 4"/>
+<text x="809.6" y="122" font-size="13" fill="#425b5f" font-weight="normal">26 июля</text>
+<path d="M922.4 131V569" stroke="#cec8ba" stroke-dasharray="4 4"/>
+<text x="901.4" y="122" font-size="13" fill="#425b5f" font-weight="normal">4 авг.</text>
+<path d="M31 172H930" stroke="#e8e0d1"/>
+<circle cx="545.0" cy="153" r="6.8" fill="#997128" stroke="#faf4e9" stroke-width="2"/>
+<text x="35" y="158" font-size="17" fill="#997128" font-weight="bold">28.06</text>
+<text x="108" y="158" font-size="17" fill="#192c30" font-weight="normal">Убийство в Сараеве</text>
+<circle cx="616.4" cy="192" r="6.8" fill="#17685b" stroke="#faf4e9" stroke-width="2"/>
+<text x="35" y="197" font-size="17" fill="#17685b" font-weight="bold">05.07</text>
+<text x="108" y="197" font-size="17" fill="#192c30" font-weight="normal">Донесение посла о поддержке Берлина</text>
+<path d="M31 250H930" stroke="#e8e0d1"/>
+<circle cx="636.8" cy="231" r="6.8" fill="#17685b" stroke="#faf4e9" stroke-width="2"/>
+<text x="35" y="236" font-size="17" fill="#17685b" font-weight="bold">07.07</text>
+<text x="108" y="236" font-size="17" fill="#192c30" font-weight="normal">Совет министров Австро-Венгрии</text>
+<circle cx="800.0" cy="270" r="6.8" fill="#17685b" stroke="#faf4e9" stroke-width="2"/>
+<text x="35" y="275" font-size="17" fill="#17685b" font-weight="bold">23.07</text>
+<text x="108" y="275" font-size="17" fill="#192c30" font-weight="normal">Ультиматум Сербии</text>
+<path d="M31 328H930" stroke="#e8e0d1"/>
+<circle cx="820.4" cy="309" r="6.8" fill="#17685b" stroke="#faf4e9" stroke-width="2"/>
+<text x="35" y="314" font-size="17" fill="#17685b" font-weight="bold">25.07</text>
+<text x="108" y="314" font-size="17" fill="#192c30" font-weight="normal">Ответ Сербии</text>
+<circle cx="830.6" cy="348" r="6.8" fill="#17685b" stroke="#faf4e9" stroke-width="2"/>
+<text x="35" y="353" font-size="17" fill="#17685b" font-weight="bold">26.07</text>
+<text x="108" y="353" font-size="17" fill="#192c30" font-weight="normal">Британское предложение о конференции</text>
+<path d="M31 406H930" stroke="#e8e0d1"/>
+<circle cx="851.0" cy="387" r="6.8" fill="#a04035" stroke="#faf4e9" stroke-width="2"/>
+<text x="35" y="392" font-size="17" fill="#a04035" font-weight="bold">28.07</text>
+<text x="108" y="392" font-size="17" fill="#192c30" font-weight="normal">Австро-Венгрия объявляет войну Сербии</text>
+<circle cx="871.4" cy="426" r="6.8" fill="#565da5" stroke="#faf4e9" stroke-width="2"/>
+<text x="35" y="431" font-size="17" fill="#565da5" font-weight="bold">30.07</text>
+<text x="108" y="431" font-size="17" fill="#192c30" font-weight="normal">Санкция на общую мобилизацию в России</text>
+<path d="M31 484H930" stroke="#e8e0d1"/>
+<circle cx="891.8" cy="465" r="6.8" fill="#a04035" stroke="#faf4e9" stroke-width="2"/>
+<text x="35" y="470" font-size="17" fill="#a04035" font-weight="bold">01.08</text>
+<text x="108" y="470" font-size="17" fill="#192c30" font-weight="normal">Германия объявляет войну России</text>
+<circle cx="912.2" cy="504" r="6.8" fill="#a04035" stroke="#faf4e9" stroke-width="2"/>
+<text x="35" y="509" font-size="17" fill="#a04035" font-weight="bold">03.08</text>
+<text x="108" y="509" font-size="17" fill="#192c30" font-weight="normal">Германия объявляет войну Франции</text>
+<path d="M31 562H930" stroke="#e8e0d1"/>
+<circle cx="922.4" cy="543" r="6.8" fill="#a04035" stroke="#faf4e9" stroke-width="2"/>
+<text x="35" y="548" font-size="17" fill="#a04035" font-weight="bold">04.08</text>
+<text x="108" y="548" font-size="17" fill="#192c30" font-weight="normal">Британия объявляет войну Германии</text>
+<circle cx="42" cy="600" r="6" fill="#997128"/>
+<text x="55" y="606" font-size="16" fill="#192c30" font-weight="normal">Повод</text>
+<circle cx="167" cy="600" r="6" fill="#17685b"/>
+<text x="180" y="606" font-size="16" fill="#192c30" font-weight="normal">Дипломатия</text>
+<circle cx="321" cy="600" r="6" fill="#565da5"/>
+<text x="334" y="606" font-size="16" fill="#192c30" font-weight="normal">Мобилизация</text>
+<circle cx="494" cy="600" r="6" fill="#a04035"/>
+<text x="507" y="606" font-size="16" fill="#192c30" font-weight="normal">Объявление войны</text>
+<text x="35" y="647" font-size="16" fill="#425b5f" font-weight="normal">Выбранные события, а не полный список и не причинные связи.</text>
+</g></svg>

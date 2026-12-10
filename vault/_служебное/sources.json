@@ -4558,15 +4558,6 @@
     }
   },
   {
-    "id": "IWM-AUGUST-1914",
-    "title": "Imperial War Museums. 4 August 1914",
-    "kind": "библиотечный или исследовательский источник",
-    "url": "https://www.iwm.org.uk/sites/default/files/press-release/4_August_1914_Factsheet.pdf#page=1",
-    "coverage": {
-      "H-29": "Бельгийский нейтралитет, британский спор и вступление в войну."
-    }
-  },
-  {
     "id": "OUP-ITALY-NEUTRAL",
     "title": "Oxford Academic. From Neutrality to Intervention, 1914–15",
     "kind": "библиотечный или исследовательский источник",
@@ -14031,6 +14022,168 @@
     "url": "https://www.legislation.gov.uk/ukpga/Vict/21-22/106/pdfs/ukpga_18580106_en.pdf#page=3",
     "coverage": {
       "H-28": "Статья VII, отдельное существование двух советов."
+    }
+  },
+  {
+    "id": "h29-grey-speech",
+    "title": "Hansard. Выступление Эдварда Грея 3 августа",
+    "kind": "первичный, библиотечный или исследовательский источник",
+    "url": "https://api.parliament.uk/historic-hansard/commons/1914/aug/03/statement-by-sir-edward-grey",
+    "coverage": {
+      "H-29": "Письмо 1912 года, заверение 2 августа, публичная аргументация о Бельгии и Италии."
+    }
+  },
+  {
+    "id": "h29-hansard-neutrality",
+    "title": "Hansard. Нейтралитет Бельгии, ответ и договорные отрывки",
+    "kind": "первичный, библиотечный или исследовательский источник",
+    "url": "https://api.parliament.uk/historic-hansard/written-answers/1914/aug/05/neutrality-of-belgium-treaty",
+    "coverage": {
+      "H-29": "Статья I о гарантии и статья VII приложения о статусе Бельгии."
+    }
+  },
+  {
+    "id": "h29-telegram-facsimile",
+    "title": "Телеграмма 28 июля 1914 года. Репродукция Commons",
+    "kind": "первичный, библиотечный или исследовательский источник",
+    "url": "https://commons.wikimedia.org/wiki/File%3ATelegramWW1.jpg",
+    "coverage": {
+      "H-29": "Вид бланка, текст объявления и правовой статус изображения."
+    }
+  },
+  {
+    "id": "h29-encyclopedia-austria",
+    "title": "1914–1918 Online. Австро-Венгрия, с. 5",
+    "kind": "первичный, библиотечный или исследовательский источник",
+    "url": "https://encyclopedia.1914-1918-online.net/article/austria-hungary/?format=pdf#page=5",
+    "coverage": {
+      "H-29": "Балканский фон, Босния и оценки сербского влияния."
+    }
+  },
+  {
+    "id": "h29-encyclopedia-balkans",
+    "title": "1914–1918 Online. Война на Балканах",
+    "kind": "первичный, библиотечный или исследовательский источник",
+    "url": "https://encyclopedia.1914-1918-online.net/wp-content/uploads/2023/01/ams/959254/pdf/1914-1918-Online-war_in_the_balkans-2014-10-08.pdf#page=4",
+    "coverage": {
+      "H-29": "Итоги Балканских войн, Албания и территориальные изменения."
+    }
+  },
+  {
+    "id": "h29-triple-alliance-1882",
+    "title": "Тройственный союз, текст 1882 года",
+    "kind": "первичный, библиотечный или исследовательский источник",
+    "url": "https://germanhistorydocs.org/en/forging-an-empire-bismarckian-germany-1866-1890/triple-alliance-with-austria-and-italy-may-20-1882",
+    "coverage": {
+      "H-29": "Ранняя редакция, условия статей II–IV и различие помощи и нейтралитета."
+    }
+  },
+  {
+    "id": "h29-tschirschky-july10",
+    "title": "Донесение германского посла в Вене, 10 июля",
+    "kind": "первичный, библиотечный или исследовательский источник",
+    "url": "https://germanhistorydocs.org/en/wilhelmine-germany-and-the-first-world-war-1890-1918/germany-and-the-ultimatum-heinrich-von-tschirschky-and-boegendorff-vienna-to-gottlieb-von-jagow-july-10-1914",
+    "coverage": {
+      "H-29": "Как Берлину передавали оценку разногласий внутри руководства Австро-Венгрии."
+    }
+  },
+  {
+    "id": "h29-szogyeny-july5",
+    "title": "Донесение австро-венгерского посла, 5 июля",
+    "kind": "первичный, библиотечный или исследовательский источник",
+    "url": "https://germanhistorydocs.org/en/wilhelmine-germany-and-the-first-world-war-1890-1918/the-blank-check-ladislaus-count-von-szoegyeny-marich-berlin-to-leopold-count-von-berchtold-july-5-1914",
+    "coverage": {
+      "H-29": "Поддержка Германии, ожидаемая консультация с канцлером и характер источника."
+    }
+  },
+  {
+    "id": "h29-protocol-july7",
+    "title": "Протокол совместного совета министров, Вена, 7 июля",
+    "kind": "первичный, библиотечный или исследовательский источник",
+    "url": "https://real-eod.mtak.hu/16897/1/MolDigiLib_MOLkiadv2_10.pdf#page=155",
+    "coverage": {
+      "H-29": "Позиция Тисы, спор о процедуре и дипломатический контекст."
+    }
+  },
+  {
+    "id": "h29-mombauer-responsibility",
+    "title": "Анника Момбауэр. Guilt or Responsibility?",
+    "kind": "первичный, библиотечный или исследовательский источник",
+    "url": "https://www.cambridge.org/core/journals/central-european-history/article/guilt-or-responsibility-the-hundredyear-debate-on-the-origins-of-world-war-i/35B5E58FD27F872B9B2AF3D5DB552661",
+    "coverage": {
+      "H-29": "Сравнение историографических подходов и вопрос об ответственности."
+    }
+  },
+  {
+    "id": "h29-loc-1914",
+    "title": "Library of Congress. Хронология 1914 года",
+    "kind": "первичный, библиотечный или исследовательский источник",
+    "url": "https://www.loc.gov/collections/world-war-i-rotogravures/articles-and-essays/timeline/1914/",
+    "coverage": {
+      "H-29": "Даты европейских объявлений войны."
+    }
+  },
+  {
+    "id": "h29-clark-interview",
+    "title": "Open University. Разговор Момбауэр и Кларка",
+    "kind": "первичный, библиотечный или исследовательский источник",
+    "url": "https://www.open.edu/openlearn/history-the-arts/history/world-history/expert-opinion-origins-the-first-world-war",
+    "coverage": {
+      "H-29": "Чтение довоенных документов и ранних целей войны."
+    }
+  },
+  {
+    "id": "h29-mombauer-fischer",
+    "title": "Анника Момбауэр. Спор о происхождении войны",
+    "kind": "первичный, библиотечный или исследовательский источник",
+    "url": "https://www.open.edu/openlearn/history-the-arts/history/world-history/the-debate-on-the-origins-the-first-world-war",
+    "coverage": {
+      "H-29": "Что поставил на повестку Фишер и какие тезисы оспаривались."
+    }
+  },
+  {
+    "id": "h29-openlearn-chronology",
+    "title": "Open University. Хронология Июльского кризиса",
+    "kind": "первичный, библиотечный или исследовательский источник",
+    "url": "https://www.open.edu/openlearn/history-the-arts/history/world-history/the-july-crisis-chronology",
+    "coverage": {
+      "H-29": "Избранные события и календарные интервалы до 4 августа."
+    }
+  },
+  {
+    "id": "h29-serbian-blue-book",
+    "title": "Сербская «Синяя книга». Дипломатические документы",
+    "kind": "первичный, библиотечный или исследовательский источник",
+    "url": "https://www.rastko.rs/istorija/diplomatija/sbb_e.html",
+    "coverage": {
+      "H-29": "Нота, ответ, время вручения и двойная календарная дата."
+    }
+  },
+  {
+    "id": "h29-note-ultimatum",
+    "title": "Текст австро-венгерской ноты к Сербии",
+    "kind": "первичный, библиотечный или исследовательский источник",
+    "url": "https://www.rastko.rs/rastko/delo/the-austro-hungarian-ultimatum-to-serbia-english-translation",
+    "coverage": {
+      "H-29": "Пункты 5 и 6 и срок ответа."
+    }
+  },
+  {
+    "id": "h29-precedent-study",
+    "title": "Why 1914 but Not Before?",
+    "kind": "первичный, библиотечный или исследовательский источник",
+    "url": "https://www.tandfonline.com/doi/full/10.1080/09636412.2021.1915584",
+    "coverage": {
+      "H-29": "Сопоставление кризисов 1912–1913 годов и июля 1914-го."
+    }
+  },
+  {
+    "id": "h29-telegram-unesco",
+    "title": "ЮНЕСКО. Телеграмма от 28 июля 1914 года",
+    "kind": "первичный, библиотечный или исследовательский источник",
+    "url": "https://www.unesco.org/en/memory-world/telegram-austria-hungarys-declaration-war-serbia-28th-july-1914",
+    "coverage": {
+      "H-29": "Дата, хранение и регистрация документа."
     }
   }
 ]

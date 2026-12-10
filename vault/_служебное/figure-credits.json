@@ -839,5 +839,17 @@
     "credit": "Авторский график по Annuaire statistique de la Belgique et du Congo belge, 1912, с. XC. Строки по товарам и итог специального экспорта за 1911 год.",
     "url": "https://doc.statbel.fgov.be/publications/S000.A4/S000.A4F_Ann_stat_1912_043.pdf#page=88",
     "license": "График как у главы. Источник чисел указан."
+  },
+  "H-29.svg": {
+    "kind": "data-figure",
+    "credit": "Авторская шкала дат по хронологиям и дипломатическим документам. В CSV рядом с главой указан источник каждой даты.",
+    "url": "https://www.open.edu/openlearn/history-the-arts/history/world-history/the-july-crisis-chronology",
+    "license": "График как у главы."
+  },
+  "H-29-telegram.png": {
+    "kind": "illustrative",
+    "credit": "Телеграмма правительства Австро-Венгрии, 28 июля 1914. Оригинал в Архиве Сербии. Использован снимок Commons.",
+    "url": "https://commons.wikimedia.org/wiki/File%3ATelegramWW1.jpg",
+    "license": "Public Domain Mark 1.0"
   }
 }

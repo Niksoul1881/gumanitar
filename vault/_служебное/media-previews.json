@@ -738,5 +738,20 @@
         "sha256": "fde6ce6c082c5f750f77c06935341c71707c67beaaf9efd82662661f2c7c2c6a"
       }
     ]
+  },
+  "H-29-telegram.png": {
+    "original": "e68f6be56d66aea17133633761f8cdefcb3bad23a4e2d762662aff383933562d",
+    "variants": [
+      {
+        "file": "H-29-telegram-defe9e350f49-480.webp",
+        "width": 480,
+        "sha256": "f1b1b2ed95c1471fc69a1fd5ccf4923506524e601e6e80d1db706b2303439a52"
+      },
+      {
+        "file": "H-29-telegram-defe9e350f49-1309.webp",
+        "width": 1309,
+        "sha256": "7779263505869b1d55cdb80e557c83b1a16a444e1f80e13b82379ba1a97f0fe6"
+      }
+    ]
   }
 }
