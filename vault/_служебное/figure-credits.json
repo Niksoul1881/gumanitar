@@ -1055,5 +1055,41 @@
     "credit": "Авторская схема конкурирующих объяснений замедления.",
     "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/2BE4B2C257D034D55DE23522E4B29B0D/S1744137422000388a.pdf/russia-as-a-great-power-from-1815-to-the-present-day-part-ii.pdf#page=8",
     "license": "Как у главы."
+  },
+  "H-36.svg": {
+    "kind": "data-figure",
+    "credit": "Авторский график мирового ценового ориентира, номинальный годовой ряд Всемирного банка.",
+    "url": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/world-bank-commodities-price-data-the-pink-sheet",
+    "license": "График как у главы."
+  },
+  "H-36-march.png": {
+    "kind": "capture",
+    "credit": "Центральная комиссия референдума СССР. Скан архива Президентского центра Б. Н. Ельцина.",
+    "url": "https://yeltsin.ru/uploads/upload/2019/11/28/izv_03_27_91_osr.pdf#page=3",
+    "license": "Официальный документ, не объект авторских прав по ст. 1259(6) ГК РФ."
+  },
+  "H-36-fig3-places.svg": {
+    "kind": "scheme",
+    "credit": "Авторская картосхема встреч. Документы и координаты обеих точек указаны под рисунком.",
+    "url": "https://www.prlib.ru/node/619792",
+    "license": "Как у главы."
+  },
+  "H-36-mmd1.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема звеньев от мировой цены до политического решения.",
+    "url": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/world-bank-commodities-price-data-the-pink-sheet",
+    "license": "Как у главы."
+  },
+  "H-36-mmd2.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема проверки источников причинного объяснения.",
+    "url": "https://documents1.worldbank.org/curated/en/308201468147582494/pdf/777730PUB0v10Box377312B00OUO060.pdf#page=128",
+    "license": "Как у главы."
+  },
+  "H-36-mmd3.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема различения финансового, институционального и переговорного механизмов.",
+    "url": "https://warwick.ac.uk/fac/soc/economics/staff/mharrison/papers/command.pdf#page=1",
+    "license": "Как у главы."
   }
 }

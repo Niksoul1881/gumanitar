@@ -4769,9 +4769,7 @@
     "title": "World Bank. IBRD Financial Statements, June 1987",
     "kind": "первичный, статистический или исследовательский источник",
     "url": "https://thedocs.worldbank.org/en/doc/667171586872181728-0040012020/original/IBRDFinancialStatementsJune1987.pdf#page=48",
-    "coverage": {
-      "H-36": "Средние мировые спотовые цены нефти 1985 и 1986 годов."
-    }
+    "coverage": {}
   },
   {
     "id": "CARNEGIE-SOVIET-OIL",
@@ -4787,9 +4785,7 @@
     "title": "Commission on Security and Cooperation in Europe. Referendums, 1991–1992",
     "kind": "первичный, статистический или исследовательский источник",
     "url": "https://www.csce.gov/wp-content/uploads/2017/01/Presidential-Elections-and-Independence-Referendums-in-the-Baltic-states-the-Soviet-Union-and-Successor-States-1991-2_0.pdf#page=107",
-    "coverage": {
-      "H-36": "Референдум о независимости Украины и политический контекст декабря."
-    }
+    "coverage": {}
   },
   {
     "id": "US-USSR-COLLAPSE",
@@ -6907,18 +6903,14 @@
     "title": "Всемирный банк. Средние мировые спотовые ориентиры за 1985–1986 годы",
     "kind": "исторический справочный источник",
     "url": "https://documents1.worldbank.org/curated/en/937681468762618064/pdf/multi0page.pdf#page=11",
-    "coverage": {
-      "H-36": "Всемирный банк. Средние мировые спотовые ориентиры за 1985–1986 годы."
-    }
+    "coverage": {}
   },
   {
     "id": "H36-SRC-05",
     "title": "CSCE. Формулировки общесоюзного и дополнительного республиканского вопросов марта 1991 года",
     "kind": "исторический справочный источник",
     "url": "https://www.csce.gov/wp-content/uploads/2016/07/Referendum-in-the-Soviet-Union.pdf#page=29",
-    "coverage": {
-      "H-36": "CSCE. Формулировки общесоюзного и дополнительного республиканского вопросов марта 1991 года."
-    }
+    "coverage": {}
   },
   {
     "id": "H37-SRC-02",
@@ -9847,7 +9839,8 @@
     "url": "https://ask.un.org/faq/378083",
     "coverage": {
       "X-04": "Продолжение членства в ООН и письмо от 24 декабря.",
-      "H-34": "Ссылка в H-34: Архив ООН, письмо о членстве"
+      "H-34": "Ссылка в H-34: Архив ООН, письмо о членстве",
+      "H-36": "Ссылка в H-36: Архив ООН, письмо от 24 декабря"
     }
   },
   {
@@ -15472,6 +15465,231 @@
     "url": "https://economics.yale.edu/research/industrialization-and-economic-development-russia-through-lens-neoclassical-growth-model",
     "coverage": {
       "H-35": "Ссылка в H-35: Черемухин и соавторы, опубликованная работа"
+    }
+  },
+  {
+    "id": "H36-REV-01",
+    "title": "Всемирный банк, годовой ряд",
+    "kind": "источник главы H-36",
+    "url": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/world-bank-commodities-price-data-the-pink-sheet",
+    "coverage": {
+      "H-36": "Ссылка в H-36: Всемирный банк, годовой ряд"
+    }
+  },
+  {
+    "id": "H36-REV-02",
+    "title": "Таблица H.7, с. 115",
+    "kind": "источник главы H-36",
+    "url": "https://documents1.worldbank.org/curated/en/308201468147582494/pdf/777730PUB0v10Box377312B00OUO060.pdf#page=128",
+    "coverage": {
+      "H-36": "Ссылка в H-36: Таблица H.7, с. 115"
+    }
+  },
+  {
+    "id": "H36-REV-03",
+    "title": "Совместное исследование, внешняя торговля после 1985 года",
+    "kind": "источник главы H-36",
+    "url": "https://www.elibrary.imf.org/abstract/book/9789264134683/ch003.xml",
+    "coverage": {
+      "H-36": "Ссылка в H-36: Совместное исследование, внешняя торговля после 1985 года"
+    }
+  },
+  {
+    "id": "H36-REV-04",
+    "title": "МВФ, обзор реформ и внешнего баланса",
+    "kind": "источник главы H-36",
+    "url": "https://www.elibrary.imf.org/abstract/journals/022/0028/002/article-A006-en.xml",
+    "coverage": {
+      "H-36": "Ссылка в H-36: МВФ, обзор реформ и внешнего баланса"
+    }
+  },
+  {
+    "id": "H36-REV-05",
+    "title": "Совместное исследование, таблица H.2, с. 110",
+    "kind": "источник главы H-36",
+    "url": "https://documents1.worldbank.org/curated/en/308201468147582494/pdf/777730PUB0v10Box377312B00OUO060.pdf#page=123",
+    "coverage": {
+      "H-36": "Ссылка в H-36: Совместное исследование, таблица H.2, с. 110"
+    }
+  },
+  {
+    "id": "H36-REV-06",
+    "title": "Закон СССР № 7284-XI",
+    "kind": "источник главы H-36",
+    "url": "https://base.garant.ru/3962016/",
+    "coverage": {
+      "H-36": "Ссылка в H-36: Закон СССР № 7284-XI"
+    }
+  },
+  {
+    "id": "H36-REV-07",
+    "title": "Декларация от 12 июня 1990 года",
+    "kind": "источник главы H-36",
+    "url": "https://base.garant.ru/10200087/",
+    "coverage": {
+      "H-36": "Ссылка в H-36: Декларация от 12 июня 1990 года"
+    }
+  },
+  {
+    "id": "H36-REV-08",
+    "title": "Президентская библиотека, исторический контекст",
+    "kind": "источник главы H-36",
+    "url": "https://www.prlib.ru/node/619308",
+    "coverage": {
+      "H-36": "Ссылка в H-36: Президентская библиотека, исторический контекст"
+    }
+  },
+  {
+    "id": "H36-REV-09",
+    "title": "Официальное сообщение Центральной комиссии, «Известия», 27 марта, с. 3",
+    "kind": "источник главы H-36",
+    "url": "https://yeltsin.ru/uploads/upload/2019/11/28/izv_03_27_91_osr.pdf#page=3",
+    "coverage": {
+      "H-36": "Ссылка в H-36: Официальное сообщение Центральной комиссии, «Известия», 27 марта, с. 3"
+    }
+  },
+  {
+    "id": "H36-REV-10",
+    "title": "Государственный архив Одесской области, постановление и формулировка дополнительного опроса",
+    "kind": "источник главы H-36",
+    "url": "https://archive.od.gov.ua/wp-content/uploads/2022/06/konstytucziya-2021r.pdf#page=12",
+    "coverage": {
+      "H-36": "Ссылка в H-36: Государственный архив Одесской области, постановление и формулировка дополнительного опроса"
+    }
+  },
+  {
+    "id": "H36-REV-11",
+    "title": "Украинский институт национальной памяти, формулировка и итоги",
+    "kind": "источник главы H-36",
+    "url": "https://uinp.gov.ua/informaciyni-materialy/muzeynykam/informaciyni-materialy/informaciyni-materialy-ukrayinskogo-instytutu-nacionalnoyi-pamyati-do-30-richchya-vseukrainskogo-referendumu-1-grudnya-1991-roku",
+    "coverage": {
+      "H-36": "Ссылка в H-36: Украинский институт национальной памяти, формулировка и итоги"
+    }
+  },
+  {
+    "id": "H36-REV-12",
+    "title": "Материалы наблюдателей, декабрьский референдум",
+    "kind": "источник главы H-36",
+    "url": "https://www.csce.gov/publications/report-ukraines-referendum-independence-and-presidential-election/",
+    "coverage": {
+      "H-36": "Ссылка в H-36: Материалы наблюдателей, декабрьский референдум"
+    }
+  },
+  {
+    "id": "H36-REV-13",
+    "title": "Акт Верховной Рады от 24 августа",
+    "kind": "источник главы H-36",
+    "url": "https://zakon.rada.gov.ua/laws/show/1427-12#Text",
+    "coverage": {
+      "H-36": "Ссылка в H-36: Акт Верховной Рады от 24 августа"
+    }
+  },
+  {
+    "id": "H36-REV-14",
+    "title": "Архив об украинском переходе к независимости",
+    "kind": "источник главы H-36",
+    "url": "https://ukraine.89-91.archivum.org/",
+    "coverage": {
+      "H-36": "Ссылка в H-36: Архив об украинском переходе к независимости"
+    }
+  },
+  {
+    "id": "H36-REV-15",
+    "title": "Постановления Государственного совета, «Ведомости СССР» № 37",
+    "kind": "источник главы H-36",
+    "url": "https://vedomosti.sssr.su/1991/37/",
+    "coverage": {
+      "H-36": "Ссылка в H-36: Постановления Государственного совета, «Ведомости СССР» № 37"
+    }
+  },
+  {
+    "id": "H36-REV-16",
+    "title": "ООН, даты приёма государств",
+    "kind": "источник главы H-36",
+    "url": "https://legal.un.org/unjuridicalyearbook/pdfs/english/by_volume/1991/chpIII.pdf#page=21",
+    "coverage": {
+      "H-36": "Ссылка в H-36: ООН, даты приёма государств"
+    }
+  },
+  {
+    "id": "H36-REV-17",
+    "title": "Соглашение, протокол и постановление о ратификации, правовая база Казахстана",
+    "kind": "источник главы H-36",
+    "url": "https://adilet.zan.kz/rus/docs/B910005500_",
+    "coverage": {
+      "H-36": "Ссылка в H-36: Соглашение, протокол и постановление о ратификации, правовая база Казахстана"
+    }
+  },
+  {
+    "id": "H36-REV-18",
+    "title": "Алма-Атинская декларация",
+    "kind": "источник главы H-36",
+    "url": "https://adilet.zan.kz/rus/docs/H910000003_",
+    "coverage": {
+      "H-36": "Ссылка в H-36: Алма-Атинская декларация"
+    }
+  },
+  {
+    "id": "H36-REV-19",
+    "title": "Президентская библиотека",
+    "kind": "источник главы H-36",
+    "url": "https://www.prlib.ru/node/619792",
+    "coverage": {
+      "H-36": "Ссылка в H-36: Президентская библиотека"
+    }
+  },
+  {
+    "id": "H36-REV-20",
+    "title": "Указатель координат Вискулей",
+    "kind": "источник главы H-36",
+    "url": "https://moodle.znu.edu.ua/pluginfile.php/1295740/mod_resource/content/1/Wykaz_polskich_nazw_geograficznych_2019.pdf#page=118",
+    "coverage": {
+      "H-36": "Ссылка в H-36: Указатель координат Вискулей"
+    }
+  },
+  {
+    "id": "H36-REV-21",
+    "title": "Координаты Алма-Аты",
+    "kind": "источник главы H-36",
+    "url": "https://www.geonames.org/1526384",
+    "coverage": {
+      "H-36": "Ссылка в H-36: Координаты Алма-Аты"
+    }
+  },
+  {
+    "id": "H36-REV-24",
+    "title": "Декларация № 142‑Н",
+    "kind": "источник главы H-36",
+    "url": "https://vedomosti.sssr.su/1991/52/",
+    "coverage": {
+      "H-36": "Ссылка в H-36: Декларация № 142‑Н"
+    }
+  },
+  {
+    "id": "H36-REV-25",
+    "title": "Егор Гайдар, доклад о зерне и нефти",
+    "kind": "источник главы H-36",
+    "url": "https://ciaotest.cc.columbia.edu/pbei/aei/oti/aei068/aei068.pdf",
+    "coverage": {
+      "H-36": "Ссылка в H-36: Егор Гайдар, доклад о зерне и нефти"
+    }
+  },
+  {
+    "id": "H36-REV-27",
+    "title": "Марк Харрисон, модель командной экономики",
+    "kind": "источник главы H-36",
+    "url": "https://warwick.ac.uk/fac/soc/economics/staff/mharrison/papers/command.pdf#page=1",
+    "coverage": {
+      "H-36": "Ссылка в H-36: Марк Харрисон, модель командной экономики"
+    }
+  },
+  {
+    "id": "H36-REV-28",
+    "title": "Статья 1259 ГК РФ, п. 6",
+    "kind": "источник главы H-36",
+    "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/be05678dc42ddc67aae5be9ba9beebd367fb9a3f/",
+    "coverage": {
+      "H-36": "Ссылка в H-36: Статья 1259 ГК РФ, п. 6"
     }
   }
 ]

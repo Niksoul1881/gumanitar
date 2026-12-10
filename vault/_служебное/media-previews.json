@@ -863,5 +863,20 @@
         "sha256": "92e2b33b43c2cd84967a2cd13f7512091efaf33ae6811b01528e04a503faee64"
       }
     ]
+  },
+  "H-36-march.png": {
+    "original": "40ce35e68729e8231d210abe605fd03f2874dc408f104d01c6ee405024e5d486",
+    "variants": [
+      {
+        "file": "H-36-march-a00f3bc971e9-480.webp",
+        "width": 480,
+        "sha256": "b361f4a7445f4dcbc53b8c25733952b1150708b452e3cf303902cae571d0ea29"
+      },
+      {
+        "file": "H-36-march-a00f3bc971e9-954.webp",
+        "width": 954,
+        "sha256": "8c249b0d8f527bb9c3a4f23c54917bec54f22d7a10bfaeaf54eb6f083d340d05"
+      }
+    ]
   }
 }
