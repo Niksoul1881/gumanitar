@@ -2803,5 +2803,17 @@
     "credit": "Учебные числа, авторская графика.",
     "url": "https://creativecommons.org/licenses/by/4.0/",
     "license": "CC BY 4.0"
+  },
+  "R-02.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема четырёх видов доводов.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
+  },
+  "R-02-fig5-orr-measures.svg": {
+    "kind": "data-figure",
+    "credit": "Данные ORR. Авторская графика.",
+    "url": "https://www.orr.gov.uk/annual-assessment-network-rail-2025-2026/train-service-performance",
+    "license": "CC BY 4.0"
   }
 }

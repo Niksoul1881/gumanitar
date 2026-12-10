@@ -453,9 +453,7 @@
     "title": "Introduction to Argumentation Theory",
     "kind": "учебный текст",
     "url": "https://intrologic.stanford.edu/complaw/readings/introduction_to_argumentation_theory.pdf",
-    "coverage": {
-      "R-02": "Схемы доводов от свидетельства, мнения специалиста, примера и аналогии, их критические вопросы."
-    }
+    "coverage": {}
   },
   {
     "id": "DAHL-CONCEPT-POWER",
@@ -22139,6 +22137,42 @@
     "url": "https://link.springer.com/article/10.1007/s10618-008-0114-1",
     "coverage": {
       "R-01": "Ограничения и постановка контрольного онлайн-эксперимента."
+    }
+  },
+  {
+    "id": "R02-REV-REF-01",
+    "title": "Douglas Walton — схема довода от экспертного мнения, Cambridge University Press",
+    "kind": "Первоисточник",
+    "url": "https://assets.cambridge.org/97811070/39308/excerpt/9781107039308_excerpt.pdf#page=6",
+    "coverage": {
+      "R-02": "Критические вопросы о релевантности компетенции, точности мнения, доверии и основаниях."
+    }
+  },
+  {
+    "id": "R02-REV-REF-02",
+    "title": "Stanford Encyclopedia of Philosophy — Analogy and Analogical Reasoning",
+    "kind": "Справочник",
+    "url": "https://plato.stanford.edu/entries/reasoning-analogy/",
+    "coverage": {
+      "R-02": "Оценка сходств и различий, которые относятся к переносу вывода."
+    }
+  },
+  {
+    "id": "R02-REV-REF-03",
+    "title": "ORR — Annual assessment of Network Rail 2025 to 2026, Train service performance",
+    "kind": "Данные",
+    "url": "https://www.orr.gov.uk/annual-assessment-network-rail-2025-2026/train-service-performance",
+    "coverage": {
+      "R-02": "Сопоставимые годовые значения On Time, Time to 3 и отмен пассажирских рейсов."
+    }
+  },
+  {
+    "id": "R02-REV-REF-04",
+    "title": "ORR — Passenger rail performance quality report",
+    "kind": "Методика",
+    "url": "https://dataportal.orr.gov.uk/media/lvqlsyh3/passenger-performance-quality-report.pdf#page=5",
+    "coverage": {
+      "R-02": "Зарегистрированные остановки и различие между статистикой пунктуальности и показателем отмен."
     }
   }
 ]

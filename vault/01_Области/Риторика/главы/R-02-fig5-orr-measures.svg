@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="500" viewBox="0 0 840 500" role="img" aria-labelledby="t d">
+<title id="t">Пунктуальность и отмены, инфраструктура Network Rail</title>
+<desc id="d">В двух периодах метрика On Time 66,4 и 65,9 процента, Time to 3 — 84,3 и 84,1 процента, показатель отмен — 4,1 и 3,5 процента.</desc>
+<rect width="840" height="500" rx="20" fill="#eef4f3"/><g font-family="system-ui, sans-serif">
+<text x="31" y="43" font-size="26" fill="#243f45" font-weight="760">Пунктуальность и отмены: разные показатели</text>
+<text x="31" y="75" font-size="17" fill="#243f45" font-weight="500">Великобритания, пассажирские перевозки, сеть Network Rail.</text>
+<rect x="31" y="96" width="20.00" height="10" rx="3" fill="#6e87a1"/>
+<text x="58" y="107" font-size="15" fill="#243f45" font-weight="500">Апрель 2024 — март 2025</text>
+<rect x="286" y="96" width="20.00" height="10" rx="3" fill="#28776e"/>
+<text x="313" y="107" font-size="15" fill="#243f45" font-weight="500">Апрель 2025 — март 2026</text>
+<text x="31" y="166" font-size="17" fill="#243f45" font-weight="700">On Time</text>
+<rect x="232" y="143" width="395.74" height="21" rx="3" fill="#6e87a1"/>
+<text x="636.744" y="160" font-size="16" fill="#243f45" font-weight="720">66,4 %</text>
+<rect x="232" y="168" width="392.76" height="21" rx="3" fill="#28776e"/>
+<text x="633.764" y="185" font-size="16" fill="#243f45" font-weight="720">65,9 %</text>
+<text x="31" y="250" font-size="17" fill="#243f45" font-weight="700">Time to 3</text>
+<rect x="232" y="227" width="502.43" height="21" rx="3" fill="#6e87a1"/>
+<text x="743.428" y="244" font-size="16" fill="#243f45" font-weight="720">84,3 %</text>
+<rect x="232" y="252" width="501.24" height="21" rx="3" fill="#28776e"/>
+<text x="742.236" y="269" font-size="16" fill="#243f45" font-weight="720">84,1 %</text>
+<text x="31" y="334" font-size="17" fill="#243f45" font-weight="700">Показатель отмен</text>
+<rect x="232" y="311" width="24.44" height="21" rx="3" fill="#6e87a1"/>
+<text x="265.436" y="328" font-size="16" fill="#243f45" font-weight="720">4,1 %</text>
+<rect x="232" y="336" width="20.86" height="21" rx="3" fill="#28776e"/>
+<text x="261.86" y="353" font-size="16" fill="#243f45" font-weight="720">3,5 %</text>
+<text x="31" y="422" font-size="16" fill="#243f45" font-weight="500">Пунктуальность — учтённые остановки. Отмены — взвешенный показатель рейсов.</text>
+<text x="31" y="462" font-size="16" fill="#243f45" font-weight="500">Источник: ORR, Annual assessment of Network Rail 2025 to 2026.</text>
+</g></svg>
