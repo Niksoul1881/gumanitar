@@ -2004,5 +2004,11 @@
     "credit": "График автора по официальному решению Федерального совета Швейцарии от 11 августа 1999 г., приложение.",
     "url": "https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/fga/1999/1_5986_5306_4968/de/pdf-a/fedlex-data-admin-ch-eli-fga-1999-1_5986_5306_4968-de-pdf-a.pdf",
     "license": "CC BY 4.0"
+  },
+  "F-16-fig6-pisa-math.svg": {
+    "kind": "data-figure",
+    "credit": "График автора по OECD, PISA 2022 Results, том I, глава 4, рисунок I.4.4.",
+    "url": "https://www.oecd.org/en/publications/pisa-2022-results-volume-i_53f23881-en/full-report/equity-in-education-in-pisa-2022_4008c06e.html",
+    "license": "CC BY 4.0"
   }
 }

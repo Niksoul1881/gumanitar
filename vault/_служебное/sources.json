@@ -8077,7 +8077,7 @@
     "kind": "Источник",
     "url": "https://plato.stanford.edu/entries/capability-approach/",
     "coverage": {
-      "F-16": "Исходное положение, основные свободы и принцип различия у Ролза."
+      "F-16": "Различие между средствами и реальной возможностью ими воспользоваться."
     }
   },
   {
@@ -8086,7 +8086,7 @@
     "kind": "Источник",
     "url": "https://plato.stanford.edu/entries/nozick-political/",
     "coverage": {
-      "F-16": "Исходное положение, основные свободы и принцип различия у Ролза."
+      "F-16": "Исторические права на владение и критика заданных распределительных схем."
     }
   },
   {
@@ -8095,7 +8095,7 @@
     "kind": "Источник",
     "url": "https://plato.stanford.edu/entries/rawls/",
     "coverage": {
-      "F-16": "Исходное положение, основные свободы и принцип различия у Ролза."
+      "F-16": "Основные свободы, честное равенство возможностей, принцип различия и возражения."
     }
   },
   {
@@ -8103,9 +8103,7 @@
     "title": "www.hup.harvard.edu 9780674000780",
     "kind": "Источник",
     "url": "https://www.hup.harvard.edu/books/9780674000780",
-    "coverage": {
-      "F-16": "Исходное положение, основные свободы и принцип различия у Ролза."
-    }
+    "coverage": {}
   },
   {
     "id": "F17-REF-01",
@@ -9465,7 +9463,8 @@
     "kind": "монография",
     "url": "https://www.jstor.org/stable/j.ctvjf9z6v",
     "coverage": {
-      "F-30": "Исходное положение, приоритет свобод и принципы для базовой структуры."
+      "F-30": "Исходное положение, приоритет свобод и принципы для базовой структуры.",
+      "F-16": "Основные институты, текст двух принципов и аргумент исходного положения."
     }
   },
   {
@@ -18289,6 +18288,24 @@
     "url": "https://www.parlament.ch/de/wie-funktioniert-das-parlament/parlamentsrecht/bundesverfassung/bundesverfassung-reform-zusammenfassung",
     "coverage": {
       "F-15": "Процедура принятия реформы и нормативная роль двух большинств."
+    }
+  },
+  {
+    "id": "F16-REV-REF-05",
+    "title": "Джон Ролз. Теория справедливости, глава III",
+    "kind": "Первичный источник",
+    "url": "https://liberalarts.tamu.edu/pols/wp-content/uploads/sites/20/2020/09/Rawls-A-Theory-of-Justice-136-161.pdf",
+    "coverage": {
+      "F-16": "§§24–26: завеса неведения, общие факты и роль максимина в аргументе."
+    }
+  },
+  {
+    "id": "F16-REV-REF-06",
+    "title": "OECD. PISA 2022 Results, том I, глава 4",
+    "kind": "Отчёт",
+    "url": "https://www.oecd.org/en/publications/pisa-2022-results-volume-i_53f23881-en/full-report/equity-in-education-in-pisa-2022_4008c06e.html",
+    "coverage": {
+      "F-16": "Рис. I.4.3 и I.4.4: сравнение верхней и нижней социально-экономических четвертей."
     }
   }
 ]
