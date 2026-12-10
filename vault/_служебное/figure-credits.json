@@ -2703,5 +2703,17 @@
     "credit": "Данные ОЭСР, таблица 8.2. Авторская графика.",
     "url": "https://www.oecd.org/en/publications/pensions-at-a-glance-2025_e40274c1-en/full-report/public-expenditure-on-pensions_ddc9a2dd.html",
     "license": "CC BY 4.0"
+  },
+  "D-17.svg": {
+    "kind": "data-figure",
+    "credit": "Данные Бюро переписи США, таблица 2. Авторская графика.",
+    "url": "https://www.census.gov/content/dam/Census/newsroom/press-kits/2024/paa/paa2024-paper-modernizing-popestimates-base.pdf#page=11",
+    "license": "CC BY 4.0"
+  },
+  "D-17-fig4-projections.svg": {
+    "kind": "data-figure",
+    "credit": "Данные ООН, глава IV сводки WPP 2024. Авторская графика.",
+    "url": "https://www.un.org/development/desa/pd/sites/www.un.org.development.desa.pd/files/wpp2024_summary_of_results_final_web.pdf",
+    "license": "CC BY 4.0"
   }
 }

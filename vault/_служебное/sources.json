@@ -2114,7 +2114,7 @@
     "url": "https://www.census.gov/content/dam/Census/newsroom/press-kits/2024/paa/paa2024-paper-modernizing-popestimates-base.pdf#page=11",
     "kind": "методический источник",
     "coverage": {
-      "D-17": "Таблица 2, версии базы на одну дату."
+      "D-17": "Две версии базы на 1 апреля 2020 года. Разность по домохозяйствам пересчитана из исходных строк."
     }
   },
   {
@@ -2123,7 +2123,7 @@
     "url": "https://www.census.gov/programs-surveys/popest/guidance.html",
     "kind": "методический источник",
     "coverage": {
-      "D-17": "Оценки, версии и межпереписной пересчёт."
+      "D-17": "Выпуски после переписи, межпереписные и оценочные продукты, выбор ряда."
     }
   },
   {
@@ -2132,7 +2132,7 @@
     "url": "https://population.un.org/wpp/assets/Files/WPP2024_Methodology.pdf",
     "kind": "методический источник",
     "coverage": {
-      "D-17": "Когортно-компонентный метод и граница оценок и проекций."
+      "D-17": "Когортно-компонентный метод и граница периода проекции."
     }
   },
   {
@@ -21893,6 +21893,33 @@
     "url": "https://www.oecd.org/en/publications/pensions-at-a-glance-2025_e40274c1-en/full-report/gross-pension-replacement-rates_95e3eed6.html",
     "coverage": {
       "D-08": "Валовой коэффициент замещения по модельной карьере и его отличие от фактических средних выплат."
+    }
+  },
+  {
+    "id": "D17-REV-REF-02",
+    "title": "U.S. Census Bureau seminar at AAPOR — A More Accurate Denominator, slide 37",
+    "kind": "первоисточник",
+    "url": "https://aapor.org/wp-content/uploads/2024/07/A-More-Accurate-Denominator.Final-7.22.24.pdf#page=37",
+    "coverage": {
+      "D-17": "Оригинальная визуальная проверка напечатанной ячейки −447 807."
+    }
+  },
+  {
+    "id": "D17-REV-REF-04",
+    "title": "U.S. Census Bureau — 2020 Census Estimates of Undercount and Overcount",
+    "kind": "данные",
+    "url": "https://www.census.gov/newsroom/press-releases/2022/2020-census-estimates-of-undercount-and-overcount.html",
+    "coverage": {
+      "D-17": "Оценка PES, стандартная ошибка, отсутствие значимости и граница охвата."
+    }
+  },
+  {
+    "id": "D17-REV-REF-06",
+    "title": "UN DESA — World Population Prospects 2024 Summary of Results",
+    "kind": "данные",
+    "url": "https://www.un.org/development/desa/pd/sites/www.un.org.development.desa.pd/files/wpp2024_summary_of_results_final_web.pdf",
+    "coverage": {
+      "D-17": "Глава IV, сравнение центральных значений и 95%-х интервалов на 2100 год."
     }
   }
 ]

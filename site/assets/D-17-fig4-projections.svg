@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="810" height="398" viewBox="0 0 810 398" role="img" aria-labelledby="t d">
+<title id="t">Мир в 2100 году: две модельные оценки</title><desc id="d">WPP 2024: центральное 10,2, от 9,0 до 11,4. IHME 2020: 8,8, от 6,8 до 11,8.</desc>
+<rect width="810" height="398" rx="14" fill="#f3f6f1"/>
+<g font-family="system-ui, sans-serif" fill="#203936">
+<text x="32" y="46" font-weight="700" font-size="29">Мир в 2100 году: две модельные оценки</text>
+<text x="32" y="80" font-size="19">95%-е интервалы проекций в рамках разных моделей · млрд человек</text>
+<path d="M183 117V290" stroke="#a9bcb7"/><text x="183" y="315" text-anchor="middle" font-size="17">6</text>
+<path d="M277 117V290" stroke="#a9bcb7"/><text x="277" y="315" text-anchor="middle" font-size="17">7</text>
+<path d="M371 117V290" stroke="#a9bcb7"/><text x="371" y="315" text-anchor="middle" font-size="17">8</text>
+<path d="M465 117V290" stroke="#a9bcb7"/><text x="465" y="315" text-anchor="middle" font-size="17">9</text>
+<path d="M559 117V290" stroke="#a9bcb7"/><text x="559" y="315" text-anchor="middle" font-size="17">10</text>
+<path d="M653 117V290" stroke="#a9bcb7"/><text x="653" y="315" text-anchor="middle" font-size="17">11</text>
+<path d="M747 117V290" stroke="#a9bcb7"/><text x="747" y="315" text-anchor="middle" font-size="17">12</text>
+<text x="32" y="171" font-size="20" font-weight="650">WPP 2024</text>
+<path d="M465.0 164H690.6M465.0 156v16M690.6 156v16" fill="none" stroke="#226b74" stroke-width="4"/>
+<circle cx="577.8" cy="164" r="7" fill="#226b74"/>
+<text x="465.0" y="147" text-anchor="middle" font-size="17">9,0</text>
+<text x="577.8" y="147" text-anchor="middle" font-size="17">10,2</text>
+<text x="690.6" y="147" text-anchor="middle" font-size="17">11,4</text>
+<text x="32" y="245" font-size="20" font-weight="650">IHME 2020</text>
+<path d="M258.2 238H728.2M258.2 230v16M728.2 230v16" fill="none" stroke="#8b5026" stroke-width="4"/>
+<circle cx="446.2" cy="238" r="7" fill="#8b5026"/>
+<text x="258.2" y="221" text-anchor="middle" font-size="17">6,8</text>
+<text x="446.2" y="221" text-anchor="middle" font-size="17">8,8</text>
+<text x="728.2" y="221" text-anchor="middle" font-size="17">11,8</text>
+<text x="32" y="350" font-size="17">Точка — центральное значение, отрезок — интервал модели.</text>
+<text x="32" y="378" font-size="16">Данные: ООН, World Population Prospects 2024, глава IV.</text>
+</g></svg>
