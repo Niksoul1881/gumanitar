@@ -1439,7 +1439,7 @@
     "url": "https://web.stanford.edu/class/ips198/docs/Walt.pdf",
     "kind": "учебный источник",
     "coverage": {
-      "G-03": "Различение баланса возможностей и оценки угрозы."
+      "G-03": "Совокупная мощь, близость, наступательные возможности и воспринимаемые намерения."
     }
   },
   {
@@ -11422,7 +11422,8 @@
     "kind": "международный договор",
     "url": "https://nato.int/en/about-us/official-texts-and-resources/official-texts/1949/04/04/the-north-atlantic-treaty",
     "coverage": {
-      "X-21": "Статьи 4–6 о консультациях и коллективной обороне."
+      "X-21": "Статьи 4–6 о консультациях и коллективной обороне.",
+      "G-03": "Статья 5 о взаимной помощи и определении необходимого действия каждой стороной."
     }
   },
   {
@@ -20348,6 +20349,51 @@
     "url": "https://treaties.un.org/doc/Publication/UNTS/Volume%20852/volume-852-I-12214-English.pdf#page=4",
     "coverage": {
       "G-02": "Статьи VII и IX, обмен информацией и консультации о выполнении."
+    }
+  },
+  {
+    "id": "G03-REV-REF-02",
+    "title": "Кеннет Уолтц. The Stability of a Bipolar World, 1964",
+    "kind": "Первичный источник",
+    "url": "https://faculty.washington.edu/caporaso/courses/203/readings/waltz__Stabillity_of_a_Bipol.pdf#page=2",
+    "coverage": {
+      "G-03": "Историческая аргументация о предполагаемой устойчивости биполярной структуры."
+    }
+  },
+  {
+    "id": "G03-REV-REF-03",
+    "title": "Всемирный банк. GDP 2024, тек. долл. США",
+    "kind": "Набор данных",
+    "url": "https://datacatalogfiles.worldbank.org/ddh-published/0038130/DR0046441/GDP.pdf#page=1",
+    "coverage": {
+      "G-03": "Данные и места, срез World Development Indicators от 15 декабря 2025 года."
+    }
+  },
+  {
+    "id": "G03-REV-REF-04",
+    "title": "Всемирный банк. GDP 2024, PPP",
+    "kind": "Набор данных",
+    "url": "https://datacatalogfiles.worldbank.org/ddh-published/0038129/DR0046438/GDP_PPP.pdf#page=1",
+    "coverage": {
+      "G-03": "Текущие международные доллары, места и определение ППС того же среза."
+    }
+  },
+  {
+    "id": "G03-REV-REF-05",
+    "title": "SIPRI. Trends in World Military Expenditure, 2024",
+    "kind": "Набор данных",
+    "url": "https://www.sipri.org/sites/default/files/2025-04/2504_fs_milex_2024.pdf",
+    "coverage": {
+      "G-03": "Таблица 1 и блок 1. Мировой итог, пять стран и совокупные расходы членов НАТО."
+    }
+  },
+  {
+    "id": "G03-REV-REF-07",
+    "title": "Договор о функционировании ЕС, статья 3",
+    "kind": "Первичный источник",
+    "url": "https://eur-lex.europa.eu/eli/treaty/tfeu_2016/art_3/oj/eng",
+    "coverage": {
+      "G-03": "Общая торговая политика среди областей исключительной компетенции ЕС."
     }
   }
 ]

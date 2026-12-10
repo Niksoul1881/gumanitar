@@ -1,1 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="250" viewBox="0 0 760 250" role="img" aria-labelledby="t"><title id="t">Ресурсы, структура и поведение в анализе баланса сил</title><rect width="760" height="250" rx="18" fill="#f3f0e8"/><g fill="#dbe8df"><rect x="28" y="80" width="210" height="95" rx="13"/><rect x="275" y="80" width="210" height="95" rx="13"/><rect x="522" y="80" width="210" height="95" rx="13"/></g><g fill="#223f36" text-anchor="middle" font-family="system-ui,sans-serif"><text x="380" y="46" font-size="26" font-weight="700">Три вопроса о балансе сил</text><text x="133" y="119" font-size="22" font-weight="700">Ресурсы</text><text x="133" y="148" font-size="16">Чем располагают страны?</text><text x="380" y="119" font-size="22" font-weight="700">Структура</text><text x="380" y="148" font-size="16">Сколько центров силы?</text><text x="627" y="119" font-size="22" font-weight="700">Поведение</text><text x="627" y="148" font-size="16">Как меняются союзы?</text><text x="380" y="218" font-size="17">Распределение ресурсов не предсказывает поведение автоматически</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="360" viewBox="0 0 700 360" role="img" aria-labelledby="title description">
+<title id="title">Три уровня сравнения силы</title>
+<desc id="description">Отдельно проверяй доступные ресурсы, структуру центров и наблюдаемое поведение.</desc>
+<rect width="700" height="360" rx="16" fill="#fbfaf6"/>
+<g fill="#202c39" font-family="system-ui, sans-serif">
+<text x="30" y="45" font-size="26" font-weight="700">Что именно мы сравниваем?</text>
+<rect x="30" y="69" width="640" height="77" rx="8" fill="#e7f2ef"/>
+<rect x="30" y="160" width="640" height="77" rx="8" fill="#edf0f7"/>
+<rect x="30" y="251" width="640" height="77" rx="8" fill="#f7eee2"/>
+<g font-size="21" font-weight="700"><text x="48" y="98">Ресурсы</text><text x="48" y="189">Структура</text><text x="48" y="280">Поведение</text></g>
+<g font-size="18"><text x="48" y="126">Что доступно каждому участнику?</text><text x="48" y="217">Какие центры способны действовать самостоятельно?</text><text x="48" y="308">Что участники реально сделали и почему это важно?</text></g>
+</g></svg>

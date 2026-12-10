@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="405" viewBox="0 0 740 405" role="img" aria-labelledby="title description">
+<title id="title">Военные расходы в 2024 году</title>
+<desc id="description">США 997, Китай 314, Россия 149, Германия 88,5, Индия 86,1 миллиарда текущих долларов США.</desc>
+<rect width="740" height="405" rx="18" fill="#fbfaf6"/>
+<g fill="#202c39" font-family="system-ui, sans-serif">
+<text x="30" y="46" font-size="26" font-weight="700">Пять крупнейших сумм в выпуске SIPRI</text>
+<text x="30" y="79" font-size="19">2024 год, млрд текущих долларов США</text>
+<path d="M172.0 100V328" stroke="#d7dddb"/><text x="172.0" y="352" text-anchor="middle" font-size="17">0</text>
+<path d="M288.2 100V328" stroke="#d7dddb"/><text x="288.2" y="352" text-anchor="middle" font-size="17">250</text>
+<path d="M404.5 100V328" stroke="#d7dddb"/><text x="404.5" y="352" text-anchor="middle" font-size="17">500</text>
+<path d="M520.8 100V328" stroke="#d7dddb"/><text x="520.8" y="352" text-anchor="middle" font-size="17">750</text>
+<path d="M637.0 100V328" stroke="#d7dddb"/><text x="637.0" y="352" text-anchor="middle" font-size="17">1000</text>
+<text x="30" y="135" font-size="19">США</text>
+<rect x="172" y="115" width="463.6" height="26" rx="4" fill="#24776a"/>
+<text x="643.6" y="135" font-size="19" font-weight="700">997</text>
+<text x="30" y="179" font-size="19">Китай</text>
+<rect x="172" y="159" width="146.0" height="26" rx="4" fill="#536e94"/>
+<text x="326.0" y="179" font-size="19" font-weight="700">314*</text>
+<text x="30" y="223" font-size="19">Россия</text>
+<rect x="172" y="203" width="69.3" height="26" rx="4" fill="#536e94"/>
+<text x="249.3" y="223" font-size="19" font-weight="700">149*</text>
+<text x="30" y="267" font-size="19">Германия</text>
+<rect x="172" y="247" width="41.2" height="26" rx="4" fill="#24776a"/>
+<text x="221.2" y="267" font-size="19" font-weight="700">88,5</text>
+<text x="30" y="311" font-size="19">Индия</text>
+<rect x="172" y="291" width="40.0" height="26" rx="4" fill="#24776a"/>
+<text x="220.0" y="311" font-size="19" font-weight="700">86,1</text>
+<text x="30" y="383" font-size="17">* Оценка SIPRI. Расходы не измеряют все возможности страны.</text></g></svg>

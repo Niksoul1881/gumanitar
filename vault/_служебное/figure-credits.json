@@ -2384,5 +2384,17 @@
     "credit": "Даты кризиса, Женевского меморандума и Московского соглашения по официальным документам.",
     "url": "https://treaties.un.org/doc/Publication/UNTS/Volume%20472/v472.pdf#page=175",
     "license": "CC BY 4.0"
+  },
+  "G-03.svg": {
+    "kind": "scheme",
+    "credit": "Авторская учебная схема уровней сравнения силы.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
+  },
+  "G-03-fig4-spending.svg": {
+    "kind": "data-figure",
+    "credit": "SIPRI, выпуск за апрель 2025 года, табл. 1, пять верхних строк за 2024 год.",
+    "url": "https://www.sipri.org/sites/default/files/2025-04/2504_fs_milex_2024.pdf",
+    "license": "CC BY 4.0"
   }
 }
