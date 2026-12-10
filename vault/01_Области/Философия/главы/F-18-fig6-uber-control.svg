@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="519" viewBox="0 0 640 519" role="img" aria-labelledby="title desc">
+<title id="title">Uber v Aslam: пять наблюдений о контроле</title>
+<desc id="desc">Тариф, условия, принятие заказов, рейтинг и связь с пассажиром в решении Верховного суда Великобритании.</desc>
+<rect width="640" height="519" fill="#fffdfa"/>
+<g font-family="system-ui,Segoe UI,Arial,sans-serif" fill="#203243">
+<text x="30" y="46" font-size="26" font-weight="700">Как суд описал контроль платформы</text>
+<text x="30" y="75" font-size="17" fill="#465a68">Uber v Aslam • Верховный суд Великобритании, 2021</text>
+<rect x="30" y="99" width="580" height="61" rx="8" fill="#eef2f4"/>
+<rect x="38" y="110" width="39" height="39" rx="7" fill="#214d68"/>
+<text x="57.5" y="137" fill="#ffffff" text-anchor="middle" font-size="19" font-weight="700">1</text>
+<text x="94" y="122" font-size="18" font-weight="700">Цена поездки</text>
+<text x="94" y="145" font-size="16">Приложение назначает тариф</text>
+<text x="592" y="134" text-anchor="end" fill="#74401b" font-size="15" font-weight="700">§ 94</text>
+<rect x="30" y="171" width="580" height="61" rx="8" fill="#eef2f4"/>
+<rect x="38" y="182" width="39" height="39" rx="7" fill="#214d68"/>
+<text x="57.5" y="209" fill="#ffffff" text-anchor="middle" font-size="19" font-weight="700">2</text>
+<text x="94" y="194" font-size="18" font-weight="700">Условия сотрудничества</text>
+<text x="94" y="217" font-size="16">Платформа задаёт условия</text>
+<text x="592" y="206" text-anchor="end" fill="#74401b" font-size="15" font-weight="700">§ 95</text>
+<rect x="30" y="243" width="580" height="61" rx="8" fill="#eef2f4"/>
+<rect x="38" y="254" width="39" height="39" rx="7" fill="#214d68"/>
+<text x="57.5" y="281" fill="#ffffff" text-anchor="middle" font-size="19" font-weight="700">3</text>
+<text x="94" y="266" font-size="18" font-weight="700">Принятие заказов</text>
+<text x="94" y="289" font-size="16">Отказы могли ограничить доступ</text>
+<text x="592" y="278" text-anchor="end" fill="#74401b" font-size="15" font-weight="700">§§ 96–97</text>
+<rect x="30" y="315" width="580" height="61" rx="8" fill="#eef2f4"/>
+<rect x="38" y="326" width="39" height="39" rx="7" fill="#214d68"/>
+<text x="57.5" y="353" fill="#ffffff" text-anchor="middle" font-size="19" font-weight="700">4</text>
+<text x="94" y="338" font-size="18" font-weight="700">Рейтинг</text>
+<text x="94" y="361" font-size="16">Оценки могли повлиять на допуск</text>
+<text x="592" y="350" text-anchor="end" fill="#74401b" font-size="15" font-weight="700">§§ 98–99</text>
+<rect x="30" y="387" width="580" height="61" rx="8" fill="#eef2f4"/>
+<rect x="38" y="398" width="39" height="39" rx="7" fill="#214d68"/>
+<text x="57.5" y="425" fill="#ffffff" text-anchor="middle" font-size="19" font-weight="700">5</text>
+<text x="94" y="410" font-size="18" font-weight="700">Связь с пассажиром</text>
+<text x="94" y="433" font-size="16">Ограничена рамками поездки</text>
+<text x="592" y="422" text-anchor="end" fill="#74401b" font-size="15" font-weight="700">§ 100</text>
+<text x="30" y="477" font-size="16" font-weight="650">Суд оценивал признаки вместе, не по балльной шкале.</text>
+<text x="30" y="500" font-size="14" fill="#465a68">Источник: [2021] UKSC 5, пп. 93–101.</text>
+</g></svg>

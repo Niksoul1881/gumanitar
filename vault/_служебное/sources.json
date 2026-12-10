@@ -8136,7 +8136,7 @@
     "kind": "Источник",
     "url": "https://plato.stanford.edu/entries/communitarianism/",
     "coverage": {
-      "F-18": "Либертарианство, коммунитаризм и республиканское недоминирование."
+      "F-18": "Критика атомизма, общие блага и сообщество."
     }
   },
   {
@@ -8145,7 +8145,7 @@
     "kind": "Источник",
     "url": "https://plato.stanford.edu/entries/libertarianism/",
     "coverage": {
-      "F-18": "Либертарианство, коммунитаризм и республиканское недоминирование."
+      "F-18": "Свобода договора, правомочия и разные позиции по ресурсам."
     }
   },
   {
@@ -8154,7 +8154,7 @@
     "kind": "Источник",
     "url": "https://plato.stanford.edu/entries/republicanism/",
     "coverage": {
-      "F-18": "Либертарианство, коммунитаризм и республиканское недоминирование."
+      "F-18": "Свобода как недоминирование в современной республиканской традиции."
     }
   },
   {
@@ -18340,6 +18340,60 @@
     "url": "https://www.transport.gov.scot/publication/year-1-evaluation-young-persons-free-bus-travel-scheme/impact-on-young-people-and-families/",
     "coverage": {
       "F-17": "Сообщения опрошенных о доступности маршрутов, расписании и новых возможностях."
+    }
+  },
+  {
+    "id": "F18-REV-REF-04",
+    "title": "Роберт Нозик. Анархия, государство и утопия, глава VII",
+    "kind": "Первичный источник",
+    "url": "https://www.laits.utexas.edu/poltheory/sidgwick/shortrefs/asu.c07.html",
+    "coverage": {
+      "F-18": "Приобретение, передача и исправление исторической несправедливости."
+    }
+  },
+  {
+    "id": "F18-REV-REF-05",
+    "title": "Роберт Нозик. Пример Уилта Чемберлена",
+    "kind": "Первичный источник",
+    "url": "https://www.philosophyandlaw.org/Philosophers/Nozick/NozickExcerptFromAnarchyStateAndUtopia.pdf",
+    "coverage": {
+      "F-18": "Добровольные передачи и расхождение с заданным распределением."
+    }
+  },
+  {
+    "id": "F18-REV-REF-06",
+    "title": "Майкл Сэндел. The Procedural Republic and the Unencumbered Self",
+    "kind": "Первичный источник",
+    "url": "https://web.ics.purdue.edu/~drkelly/SandelProceduralRepublicUnencumberedSelf1984.pdf",
+    "coverage": {
+      "F-18": "Возражение к абстрактному представлению о личности и роли её привязанностей."
+    }
+  },
+  {
+    "id": "F18-REV-REF-07",
+    "title": "Филип Петтит. A Dialogue on Republicanism",
+    "kind": "Первичный источник",
+    "url": "https://ppettit.scholar.princeton.edu/sites/g/files/toruqf7426/files/documents/01%20Dialogues%20Pettit%20corrected.pdf",
+    "coverage": {
+      "F-18": "Контроль над возможностью произвольного вмешательства."
+    }
+  },
+  {
+    "id": "F18-REV-REF-08",
+    "title": "Верховный суд Великобритании. Uber BV v Aslam",
+    "kind": "Решение суда",
+    "url": "https://supremecourt.uk/uploads/uksc_2019_0029_judgment_19c9de2253.pdf",
+    "coverage": {
+      "F-18": "Пункты 93–101 и 119: контроль трудовых условий на платформе."
+    }
+  },
+  {
+    "id": "F18-REV-REF-09",
+    "title": "Верховный суд Великобритании. Карточка дела Uber BV v Aslam",
+    "kind": "Архив",
+    "url": "https://www.supremecourt.uk/cases/uksc-2019-0029",
+    "coverage": {
+      "F-18": "Дата, предмет спора и официальные материалы."
     }
   }
 ]

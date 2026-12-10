@@ -2016,5 +2016,11 @@
     "credit": "График автора по Transport Scotland, оценка первого года, раздел Awareness, uptake and use.",
     "url": "https://www.transport.gov.scot/publication/year-1-evaluation-young-persons-free-bus-travel-scheme/awareness-uptake-and-use-of-the-scheme/",
     "license": "CC BY 4.0"
+  },
+  "F-18-fig6-uber-control.svg": {
+    "kind": "data-figure",
+    "credit": "Схема автора по решению Верховного суда Великобритании [2021] UKSC 5, пункты 93–101.",
+    "url": "https://supremecourt.uk/uploads/uksc_2019_0029_judgment_19c9de2253.pdf",
+    "license": "CC BY 4.0"
   }
 }
