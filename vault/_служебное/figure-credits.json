@@ -2691,5 +2691,17 @@
     "credit": "Данные Всемирного банка, WDI. Авторская графика.",
     "url": "https://databank.worldbank.org/metadataglossary/population-estimates-and-projections/series/SP.POP.DPND",
     "license": "CC BY 4.0"
+  },
+  "D-08.svg": {
+    "kind": "data-figure",
+    "credit": "Данные Всемирного банка, WDI. Авторская графика.",
+    "url": "https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS?locations=JP-IT",
+    "license": "CC BY 4.0"
+  },
+  "D-08-fig4-pension-outlays.svg": {
+    "kind": "data-figure",
+    "credit": "Данные ОЭСР, таблица 8.2. Авторская графика.",
+    "url": "https://www.oecd.org/en/publications/pensions-at-a-glance-2025_e40274c1-en/full-report/public-expenditure-on-pensions_ddc9a2dd.html",
+    "license": "CC BY 4.0"
   }
 }

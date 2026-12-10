@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="810" height="390" viewBox="0 0 810 390" role="img" aria-labelledby="t d">
+<title id="t">Государственные выплаты, 2020 год</title><desc id="d">Италия 17,4 процента ВВП, Япония 9,6, Нидерланды 6,8. Валовые государственные расходы.</desc>
+<rect width="810" height="390" rx="14" fill="#f3f6f1"/>
+<g font-family="system-ui, sans-serif" fill="#203936">
+<text x="32" y="46" font-weight="700" font-size="29">Государственные выплаты, 2020 год</text>
+<text x="32" y="80" font-size="19">Денежные выплаты по старости и потере кормильца, % ВВП</text>
+<path d="M182 109V302" stroke="#a9bcb7"/><text x="182" y="327" font-size="16" text-anchor="middle">0</text>
+<path d="M317 109V302" stroke="#a9bcb7"/><text x="317" y="327" font-size="16" text-anchor="middle">5</text>
+<path d="M452 109V302" stroke="#a9bcb7"/><text x="452" y="327" font-size="16" text-anchor="middle">10</text>
+<path d="M587 109V302" stroke="#a9bcb7"/><text x="587" y="327" font-size="16" text-anchor="middle">15</text>
+<path d="M722 109V302" stroke="#a9bcb7"/><text x="722" y="327" font-size="16" text-anchor="middle">20</text>
+<text x="32" y="153" font-size="20" font-weight="650">Италия</text>
+<rect x="182" y="128" width="469.8" height="34" rx="3" fill="#216d76"/>
+<text x="662.8" y="153" font-size="19">17,4</text>
+<text x="32" y="209" font-size="20" font-weight="650">Япония</text>
+<rect x="182" y="184" width="259.2" height="34" rx="3" fill="#216d76"/>
+<text x="452.2" y="209" font-size="19">9,6</text>
+<text x="32" y="265" font-size="20" font-weight="650">Нидерланды</text>
+<rect x="182" y="240" width="183.6" height="34" rx="3" fill="#216d76"/>
+<text x="376.6" y="265" font-size="19">6,8</text>
+<text x="32" y="359" font-size="16">Данные: ОЭСР, Pensions at a Glance 2025, таблица 8.2.</text>
+</g></svg>

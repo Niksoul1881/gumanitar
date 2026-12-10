@@ -1910,7 +1910,7 @@
     "url": "https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS?locations=JP-IT",
     "kind": "статистический источник",
     "coverage": {
-      "D-08": "Исторические значения доли 65+ для Японии и Италии."
+      "D-08": "Пять дат за 1990–2023 годы по двум странам."
     }
   },
   {
@@ -1919,7 +1919,7 @@
     "url": "https://www.oecd.org/en/data/indicators/old-age-dependency-ratio.html",
     "kind": "статистический источник",
     "coverage": {
-      "D-08": "Возрастной коэффициент 65+ к численности 20–64."
+      "D-08": "Архивное определение отношения 65+ к численности 20–64."
     }
   },
   {
@@ -21875,6 +21875,24 @@
     "url": "https://academic.oup.com/wber/article-abstract/12/3/419/1632238",
     "coverage": {
       "D-07": "Возрастной состав как одна из переменных модели экономического роста Восточной Азии в 1965–1990 годах."
+    }
+  },
+  {
+    "id": "D08-REV-REF-03",
+    "title": "OECD — Public expenditure on pensions, Pensions at a Glance 2025",
+    "kind": "данные",
+    "url": "https://www.oecd.org/en/publications/pensions-at-a-glance-2025_e40274c1-en/full-report/public-expenditure-on-pensions_ddc9a2dd.html",
+    "coverage": {
+      "D-08": "Таблица 8.2, общий год 2020, Италия, Япония и Нидерланды. Отдельно проверены знаменатель ВВП и охват валовых государственных денежных выплат."
+    }
+  },
+  {
+    "id": "D08-REV-REF-04",
+    "title": "OECD — Gross pension replacement rates, Pensions at a Glance 2025",
+    "kind": "справка",
+    "url": "https://www.oecd.org/en/publications/pensions-at-a-glance-2025_e40274c1-en/full-report/gross-pension-replacement-rates_95e3eed6.html",
+    "coverage": {
+      "D-08": "Валовой коэффициент замещения по модельной карьере и его отличие от фактических средних выплат."
     }
   }
 ]

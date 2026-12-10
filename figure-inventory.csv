@@ -32,7 +32,8 @@ D-06-fig4-natural-change.svg,D-06,data-figure,Данные статистиче�
 D-06.svg,D-06,data-figure,"Данные Всемирного банка, WDI. Авторская графика.",https://data.worldbank.org/indicator/SP.DYN.CBRT.IN?locations=KR,CC BY 4.0
 D-07-fig4-age-ratios.svg,D-07,data-figure,"Данные Всемирного банка, WDI. Авторская графика.",https://databank.worldbank.org/metadataglossary/population-estimates-and-projections/series/SP.POP.DPND,CC BY 4.0
 D-07.svg,D-07,data-figure,"Данные Всемирного банка, WDI. Авторская графика.",https://data.worldbank.org/indicator/SP.POP.1564.MA.IN?locations=JP-NE,CC BY 4.0
-D-08.svg,D-08,data-chart,,WB-AGE-65-JPN-ITA,
+D-08-fig4-pension-outlays.svg,D-08,data-figure,"Данные ОЭСР, таблица 8.2. Авторская графика.",https://www.oecd.org/en/publications/pensions-at-a-glance-2025_e40274c1-en/full-report/public-expenditure-on-pensions_ddc9a2dd.html,CC BY 4.0
+D-08.svg,D-08,data-figure,"Данные Всемирного банка, WDI. Авторская графика.",https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS?locations=JP-IT,CC BY 4.0
 D-09-fig4-city-definitions.svg,D-09,data-figure,"Данные ООН, таблица 2.2. Авторская графика.",https://population.un.org/wup/assets/Publications/undesa_pd_2025_wup2025_summary_of_results_final.pdf#page=45,CC BY 4.0
 D-09.svg,D-09,data-figure,"Данные Всемирного банка, WDI. Авторская графика.",https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=BR-IN,CC BY 4.0
 D-10.svg,D-10,illustrative,"Схема вымышленного водосбора, не карта реального места.",https://github.com/Niksoul1881/gumanitar/commit/7b27a84666ee969148dd12c0c17410cb499e4f7a,
