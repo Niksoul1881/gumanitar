@@ -3013,5 +3013,17 @@
     "credit": "Учебные данные. Авторская графика.",
     "url": "https://creativecommons.org/licenses/by/4.0/",
     "license": "CC BY 4.0"
+  },
+  "R-19.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема проверки сообщения.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
+  },
+  "R-19-fig5-japan-population.svg": {
+    "kind": "data-figure",
+    "credit": "Statistics Bureau of Japan, оценка населения на 1 октября 2024 года. Авторская графика.",
+    "url": "https://www.stat.go.jp/data/jinsui/2024np/pdf/2024gaiyou.pdf#page=2",
+    "license": "CC BY 4.0"
   }
 }
