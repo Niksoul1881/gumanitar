@@ -26,9 +26,10 @@
     "url": "https://rosstat.gov.ru/labour_force"
   },
   "D-01.svg": {
-    "kind": "illustrative",
-    "credit": "Учебная карта вымышленных районов. Числа условные.",
-    "url": "https://github.com/Niksoul1881/gumanitar/commit/80cc562890c589aa55545ba3d8e2d264b7b40a21"
+    "kind": "scheme",
+    "credit": "Авторская схема сравнения числа и частоты.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
   },
   "D-02.svg": {
     "kind": "illustrative",
@@ -2624,6 +2625,12 @@
     "kind": "data-figure",
     "credit": "ANRE, структура первичного предложения энергии Японии. Авторская графика.",
     "url": "https://www.enecho.meti.go.jp/en/category/brochures/pdf/japan_energy_2023.pdf#page=2",
+    "license": "CC BY 4.0"
+  },
+  "D-01-fig3-census-maps.svg": {
+    "kind": "data-figure",
+    "credit": "Данные и геометрия переписи США 2020 года. Авторская графика. Авторская графика.",
+    "url": "https://www2.census.gov/programs-surveys/decennial/2020/data/apportionment/population-density-data-table.pdf#page=1",
     "license": "CC BY 4.0"
   }
 }

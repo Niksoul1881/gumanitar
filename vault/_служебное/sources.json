@@ -89,7 +89,7 @@
     "url": "https://www.usgs.gov/faqs/how-are-different-map-projections-used",
     "coverage": {
       "O-02": "Назначение разных проекций и компромисс между сохранением площади и локальной формы.",
-      "D-01": "Компромиссы картографических проекций."
+      "D-01": "Что сохраняют равновеликие проекции и какие другие свойства могут искажаться."
     }
   },
   {
@@ -1804,9 +1804,7 @@
     "title": "Esri. Create and use a choropleth map",
     "url": "https://doc.arcgis.com/en/insights/2022.1/create/choropleth-maps.htm",
     "kind": "методический источник",
-    "coverage": {
-      "D-01": "Нормализация значений для заливки территорий."
-    }
+    "coverage": {}
   },
   {
     "id": "USGS-WATERSHEDS",
@@ -21567,6 +21565,51 @@
     "url": "https://www.enecho.meti.go.jp/en/category/special/article/detail_209.html",
     "coverage": {
       "G-24": "Четыре компонента принципа S+3E, не проверка фактического исполнения."
+    }
+  },
+  {
+    "id": "D01-REV-REF-01",
+    "title": "Esri, построение и чтение картограмм",
+    "kind": "источниковая справка",
+    "url": "https://doc.arcgis.com/en/insights/2024.1/create/choropleth-maps.htm",
+    "coverage": {
+      "D-01": "Нормализация и визуальное различие между заливкой и символами для числа."
+    }
+  },
+  {
+    "id": "D01-REV-REF-03",
+    "title": "Бюро переписи США, численность и плотность 2020",
+    "kind": "данные",
+    "url": "https://www2.census.gov/programs-surveys/decennial/2020/data/apportionment/population-density-data-table.pdf#page=1",
+    "coverage": {
+      "D-01": "Первая колонка переписи по штатам: численность и средняя плотность на квадратную милю суши."
+    }
+  },
+  {
+    "id": "D01-REV-REF-04",
+    "title": "Бюро переписи США, генерализованные границы штатов",
+    "kind": "данные",
+    "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/Generalized_TAB2020/State_County/MapServer/9",
+    "coverage": {
+      "D-01": "Геометрия 2020 года; для учебного рисунка взяты только 48 смежных штатов и результат выгрузки в EPSG:5070."
+    }
+  },
+  {
+    "id": "D01-REV-REF-05",
+    "title": "Бюро переписи США, текстовая версия таблицы плотности",
+    "kind": "источниковая справка",
+    "url": "https://www.census.gov/data/tables/time-series/dec/density-data-text.html",
+    "coverage": {
+      "D-01": "Доступная текстовая сверка чисел и определений плотности."
+    }
+  },
+  {
+    "id": "D01-REV-REF-06",
+    "title": "Бюро переписи США, картографические границы переписи",
+    "kind": "источниковая справка",
+    "url": "https://www.census.gov/geographies/mapping-files/2020/geo/carto-boundary-file.html",
+    "coverage": {
+      "D-01": "Описание генерализации картографических границ и использования разного масштаба."
     }
   }
 ]
