@@ -49,7 +49,8 @@
     "kind": "учебник · используется глава 1",
     "url": "https://miguelhernan.org/whatifbook",
     "coverage": {
-      "O-13": "Контрфактическое сравнение. Кейс библиотеки придумали для главы."
+      "O-13": "Контрфактическое сравнение. Кейс библиотеки придумали для главы.",
+      "F-21": "Контрфактические исходы, рандомизация, условия наблюдательного анализа и схемы."
     }
   },
   {
@@ -8217,7 +8218,7 @@
     "kind": "Источник",
     "url": "https://plato.stanford.edu/entries/causation-mani/",
     "coverage": {
-      "F-21": "Научное объяснение, вмешательство и причинность."
+      "F-21": "Логика изменения причины, вспомогательные условия и контрфактический контраст."
     }
   },
   {
@@ -8226,7 +8227,7 @@
     "kind": "Источник",
     "url": "https://plato.stanford.edu/entries/scientific-explanation-20th/",
     "coverage": {
-      "F-21": "Научное объяснение, вмешательство и причинность."
+      "F-21": "Дедуктивно-номологическая модель, причинное направление и конкурирующие подходы."
     }
   },
   {
@@ -18466,6 +18467,42 @@
     "url": "https://api.repository.cam.ac.uk/server/api/core/bitstreams/811bf8da-3210-48e0-b58f-12084f0fe798/content",
     "coverage": {
       "F-20": "Перепроверка обработки исходных измерений и обсуждение возможной предвзятости."
+    }
+  },
+  {
+    "id": "F21-REV-REF-03",
+    "title": "Гемпель и Оппенгейм. Studies in the Logic of Explanation",
+    "kind": "Первичный источник",
+    "url": "https://joelvelasco.net/teaching/5330/HempelandOppenheim48-studiesexplanation.pdf",
+    "coverage": {
+      "F-21": "Объясняющее и объясняемое, общие законы и начальные условия."
+    }
+  },
+  {
+    "id": "F21-REV-REF-04",
+    "title": "Джеймс Вудворд. Making Things Happen",
+    "kind": "Библиографическая карточка",
+    "url": "https://academic.oup.com/book/4324",
+    "coverage": {
+      "F-21": "Монография о манипуляции, причинности и объяснении."
+    }
+  },
+  {
+    "id": "F21-REV-REF-06",
+    "title": "Blake, Nosko, Tadelis. Consumer Heterogeneity and Paid Search Effectiveness, рабочая статья",
+    "kind": "Исследование",
+    "url": "https://www.nber.org/system/files/working_papers/w20171/w20171.pdf",
+    "coverage": {
+      "F-21": "Таблица 1: оценка кликов до и после и с поправкой на другие поисковые площадки."
+    }
+  },
+  {
+    "id": "F21-REV-REF-07",
+    "title": "Blake, Nosko, Tadelis. Consumer Heterogeneity and Paid Search Effectiveness, Econometrica",
+    "kind": "Исследование",
+    "url": "https://doi.org/10.3982/ECTA12423",
+    "coverage": {
+      "F-21": "Опубликованное исследование брендового и небрендового поиска и неоднородности эффекта."
     }
   }
 ]
