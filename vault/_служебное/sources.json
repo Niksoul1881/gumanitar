@@ -17899,5 +17899,59 @@
     "coverage": {
       "F-06": "Объектный язык, метаязык и конвенция T в определениях истины."
     }
+  },
+  {
+    "id": "F07-REF-04",
+    "title": "Maoz et al. Neural precursors of decisions that matter",
+    "kind": "Исследование",
+    "url": "https://elifesciences.org/articles/39787",
+    "coverage": {
+      "F-07": "Сопоставление произвольного и обдуманного выбора в одной выборке."
+    }
+  },
+  {
+    "id": "F07-REF-05",
+    "title": "Maoz et al. Раздел EEG results (PDF)",
+    "kind": "Исследование",
+    "url": "https://people.socsci.tau.ac.il/mu/mudriklab/files/2020/09/elife_2019.pdf#page=6",
+    "coverage": {
+      "F-07": "Числа 14/18 и 5/18, индивидуальные регрессии, поправка на множественные сравнения."
+    }
+  },
+  {
+    "id": "F07-REF-06",
+    "title": "Гарри Франкфурт. Alternate Possibilities and Moral Responsibility",
+    "kind": "Первичный источник",
+    "url": "https://personal.lse.ac.uk/ROBERT49/teaching/ph103/pdf/Frankfurt1969.pdf",
+    "coverage": {
+      "F-07": "Принцип альтернативных возможностей и мысленный случай с резервным вмешательством."
+    }
+  },
+  {
+    "id": "F07-REF-07",
+    "title": "Stanford Encyclopedia of Philosophy. Moral Responsibility and Alternative Possibilities",
+    "kind": "Обзор",
+    "url": "https://plato.stanford.edu/archives/fall2024/entries/alternative-possibilities/",
+    "coverage": {
+      "F-07": "Возражение о том, что может сохраняться релевантная альтернатива."
+    }
+  },
+  {
+    "id": "F07-REF-08",
+    "title": "Schurger et al. An accumulator model for spontaneous neural activity",
+    "kind": "Исследование",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3479453/",
+    "coverage": {
+      "F-07": "Пороговая модель и сопоставление с формой сигнала и задержками движения."
+    }
+  },
+  {
+    "id": "F07-REF-09",
+    "title": "Libet et al. Time of conscious intention to act",
+    "kind": "Исследование",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/6640273/",
+    "coverage": {
+      "F-07": "Задача самопроизвольного движения, потенциал готовности, оценка времени намерения."
+    }
   }
 ]

@@ -1950,5 +1950,11 @@
     "credit": "График автора проекта по датам Yeomans (1985) и Ground-Based Observations, IAU (1989).",
     "url": "https://doi.org/10.1017/S1539299600007474",
     "license": "Авторский график — как у главы."
+  },
+  "F-07-fig7-maoz.svg": {
+    "kind": "data-figure",
+    "credit": "График автора по Maoz, Yaffe, Koch, Mudrik, eLife 2019, раздел EEG results. Те же 18 участников в двух условиях.",
+    "url": "https://elifesciences.org/articles/39787",
+    "license": "Авторский график — как у главы."
   }
 }
