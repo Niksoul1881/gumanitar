@@ -1718,7 +1718,6 @@
     "url": "https://doi.org/10.2307/j.ctt7sq9s.4",
     "kind": "исследование",
     "coverage": {
-      "G-17": "Институты, информационные и трансакционные издержки и устойчивость сотрудничества.",
       "G-20": "Институциональная версия о совместной информации и издержках координации."
     }
   },
@@ -1728,7 +1727,7 @@
     "url": "https://amoravcs.scholar.princeton.edu/sites/g/files/toruqf2776/files/documents/preferences.pdf",
     "kind": "исследование",
     "coverage": {
-      "G-17": "Формирование государственных предпочтений в либеральной теории."
+      "G-17": "Формирование предпочтений и различие между предпочтениями, стратегиями и возможностями."
     }
   },
   {
@@ -21014,6 +21013,114 @@
     "url": "https://www.consilium.europa.eu/media/30388/qc3111407enc.pdf#page=8",
     "coverage": {
       "G-16": "Договор ЕОС подписан шестью странами 27 мая 1952 года; обсуждение прекращено 30 августа 1954 года."
+    }
+  },
+  {
+    "id": "G17-REV-REF-01",
+    "title": "Роберт Кеохейн, After Hegemony",
+    "kind": "источниковая справка",
+    "url": "https://press.princeton.edu/books/ebook/9781400820269/after-hegemony",
+    "coverage": {
+      "G-17": "Библиографическое описание и вопрос о сотрудничестве при ослаблении гегемонии. Первое издание — 1984."
+    }
+  },
+  {
+    "id": "G17-REV-REF-02",
+    "title": "Роберт Кеохейн, A Functional Theory of International Regimes",
+    "kind": "первоисточник",
+    "url": "https://www.degruyterbrill.com/document/doi/10.1515/9781400820269-007/html",
+    "coverage": {
+      "G-17": "Глава 6, функции режимов и условия их сохранения."
+    }
+  },
+  {
+    "id": "G17-REV-REF-03",
+    "title": "Роберт Кеохейн, After Hegemony, текст книги",
+    "kind": "первоисточник",
+    "url": "https://ir101.co.uk/wp-content/uploads/2019/02/Keohane-1984-After-Hegemony.pdf",
+    "coverage": {
+      "G-17": "Глава 4 об отличии гармонии и сотрудничества; главы 5–6 о функциях режимов."
+    }
+  },
+  {
+    "id": "G17-REV-REF-04",
+    "title": "Кеннет Ой, Explaining Cooperation under Anarchy",
+    "kind": "первоисточник",
+    "url": "https://www.sfu.ca/~kawasaki/Oye%20Cooperation.pdf#page=2",
+    "coverage": {
+      "G-17": "Повторяемость контактов и условия кооперации при анархии."
+    }
+  },
+  {
+    "id": "G17-REV-REF-06",
+    "title": "EUR-Lex, решение 1/2017 и отраслевое приложение",
+    "kind": "первоисточник",
+    "url": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX%3A22017D0382",
+    "coverage": {
+      "G-17": "Статьи 7–8, признание компетенции и инспекций, границы соглашения и собственная проверка."
+    }
+  },
+  {
+    "id": "G17-REV-REF-07",
+    "title": "EMA, историческая хронология применения соглашения",
+    "kind": "данные",
+    "url": "https://www.ema.europa.eu/en/documents/other/questions-answers-impact-mutual-recognition-agreement-mra-between-european-union-united-states-9-june-2026_en.pdf#page=1",
+    "coverage": {
+      "G-17": "Даты расширения признания FDA для инспекций по лекарствам для людей в 2017–2019 годах."
+    }
+  },
+  {
+    "id": "G17-REV-REF-08",
+    "title": "EMA, сообщение о четырёх дополнительных участниках",
+    "kind": "первоисточник",
+    "url": "https://www.ema.europa.eu/en/news/four-more-eu-member-states-benefit-eu-us-mutual-recognition-agreement-inspections",
+    "coverage": {
+      "G-17": "Подтверждение восьми первоначальных стран, включая тогдашнего члена ЕС Великобританию, и даты начала совместных оценок."
+    }
+  },
+  {
+    "id": "G17-REV-REF-09",
+    "title": "EMA, сообщение о признании пяти ведомств в ноябре 2018 года",
+    "kind": "первоисточник",
+    "url": "https://www.ema.europa.eu/en/news/five-additional-countries-benefit-eu-us-mutual-recognition-agreement-inspections",
+    "coverage": {
+      "G-17": "Эстония — 28 ноября 2018 года; общий охват — 20 стран."
+    }
+  },
+  {
+    "id": "G17-REV-REF-10",
+    "title": "EMA, обзор соглашений о взаимном признании",
+    "kind": "источниковая справка",
+    "url": "https://www.ema.europa.eu/en/human-regulatory-overview/research-development/compliance-research-development/good-manufacturing-practice/mutual-recognition-agreements-mra",
+    "coverage": {
+      "G-17": "Возможность обмена полными отчётами по договорённости о конфиденциальности."
+    }
+  },
+  {
+    "id": "G17-REV-REF-11",
+    "title": "Еврокомиссия, сообщение о завершении расширения",
+    "kind": "первоисточник",
+    "url": "https://health.ec.europa.eu/latest-updates/eu-us-trade-talks-milestone-reached-mutual-recognition-pharmaceuticals-2019-07-12_en",
+    "coverage": {
+      "G-17": "Признание Словакии как последнего участника в июле 2019 года."
+    }
+  },
+  {
+    "id": "G17-REV-REF-12",
+    "title": "Еврокомиссия, сообщение о Германии",
+    "kind": "первоисточник",
+    "url": "https://ec.europa.eu/newsroom/sante/items/654152/en",
+    "coverage": {
+      "G-17": "Германия стала двадцать седьмым участником 26 июня 2019 года."
+    }
+  },
+  {
+    "id": "G17-REV-REF-13",
+    "title": "FDA, таблица признанных ведомств",
+    "kind": "источниковая справка",
+    "url": "https://www.fda.gov/international-programs/international-arrangements/european-union-eu-mutual-recognition-agreement",
+    "coverage": {
+      "G-17": "Сфера соглашения и разночтение с исторической датой признания Эстонии."
     }
   }
 ]

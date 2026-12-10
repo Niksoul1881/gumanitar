@@ -2529,5 +2529,17 @@
     "credit": "Совет ЕС и Европарламент, хронология первых договоров. Авторская графика.",
     "url": "https://www.consilium.europa.eu/en/schuman-declaration/",
     "license": "CC BY 4.0"
+  },
+  "G-17-fig2-mechanism.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема механизма признания.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
+  },
+  "G-17-fig3-mra-recognition.svg": {
+    "kind": "data-figure",
+    "credit": "EMA, исторический ряд расширения признания FDA. Авторская графика.",
+    "url": "https://www.ema.europa.eu/en/documents/other/questions-answers-impact-mutual-recognition-agreement-mra-between-european-union-united-states-9-june-2026_en.pdf#page=1",
+    "license": "CC BY 4.0"
   }
 }
