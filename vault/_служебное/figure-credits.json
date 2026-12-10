@@ -2445,5 +2445,17 @@
     "credit": "Даты по документам НАТО, МИД Польши и цифровой библиотеке ООН. Авторская графика.",
     "url": "https://www.gov.pl/web/diplomacy/the-original-of-the-so-called-warsaw-pact-is-handed-over-to-the-polish-central-archives-of-modern-records",
     "license": "CC BY 4.0"
+  },
+  "G-09.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема интересов, альтернативы и исполнения.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
+  },
+  "G-09-fig3-seasonal-flow.svg": {
+    "kind": "scheme",
+    "credit": "Учебный расчёт водного баланса, авторский набор данных.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
   }
 }

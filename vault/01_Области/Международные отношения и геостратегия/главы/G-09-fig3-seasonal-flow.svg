@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="461" viewBox="0 0 660 461" role="img" aria-labelledby="heading description">
+<title id="heading">Недельное ограничение в учебном примере с рекой</title>
+<desc id="description">Приток равен 20, 12 и 16 единицам. Недельный минимум внизу реки 8. Во второй неделе дополнительная потребность 10, поэтому без хранения не хватает 6.</desc>
+<defs><pattern id="gap" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#f3dfd7"/><path d="M1 7L7 1" stroke="#ba8478"/></pattern></defs>
+<rect width="660" height="461" rx="16" fill="#fbf8ee"/>
+<g font-family="system-ui, sans-serif">
+<text x="30" y="46" font-size="25" font-weight="750" fill="#223b33">Где возникает дефицит</text>
+<text x="30" y="80" font-size="17" fill="#485c52">Учебные значения, условные единицы воды за неделю</text>
+<rect x="30" y="115" width="20" height="15" rx="2" fill="#336c85"/><text x="58" y="128" font-size="15" fill="#344c42">Минимум для нижней стороны</text>
+<rect x="325" y="115" width="20" height="15" rx="2" fill="#759b77"/><text x="353" y="128" font-size="15" fill="#344c42">Приток сверх минимума</text>
+<rect x="30" y="149" width="20" height="15" fill="url(#gap)" stroke="#97483e"/><text x="58" y="162" font-size="15" fill="#344c42">Недостающий объём во вторую неделю</text>
+<text x="30" y="235" fill="#243f35" font-size="17">Неделя 1</text><rect x="122" y="218" width="152" height="22" rx="3" fill="#336c85"/><rect x="274" y="218" width="228" height="22" fill="#759b77"/><text x="511" y="234" fill="#354430" font-size="16">20</text><text x="30" y="299" fill="#243f35" font-size="17">Неделя 2</text><rect x="122" y="282" width="152" height="22" rx="3" fill="#336c85"/><rect x="274" y="282" width="76" height="22" fill="#759b77"/><rect x="350" y="282" width="114" height="22" fill="url(#gap)" stroke="#97483e" stroke-dasharray="4 3"/><text x="475" y="298" fill="#8a3c30" font-size="16" font-weight="700">дефицит 6</text><text x="345" text-anchor="end" y="275" fill="#354430" font-size="15">12</text><text x="30" y="363" fill="#243f35" font-size="17">Неделя 3</text><rect x="122" y="346" width="152" height="22" rx="3" fill="#336c85"/><rect x="274" y="346" width="152" height="22" fill="#759b77"/><text x="435" y="362" fill="#354430" font-size="16">16</text>
+<path d="M122 380H502" stroke="#81908a" stroke-width="1"/>
+<g fill="#4a6055" font-size="14" text-anchor="middle">
+<text x="122" y="403">0</text><text x="217" y="403">5</text><text x="312" y="403">10</text><text x="407" y="403">15</text><text x="502" y="403">20</text>
+</g>
+<text x="30" y="437" font-size="14" fill="#485c52">Штриховка показывает нехватку, а не доступную воду.</text></g></svg>

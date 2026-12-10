@@ -1583,7 +1583,7 @@
     "url": "https://www.pon.harvard.edu/daily/negotiation-skills-daily/principled-negotiation-focus-interests-create-value/",
     "kind": "методическое руководство",
     "coverage": {
-      "G-09": "Интересы, критерии, варианты и альтернатива соглашению.",
+      "G-09": "Интересы, критерии, варианты и реализуемая альтернатива соглашению.",
       "G-21": "Различение позиций, интересов и вариантов."
     }
   },
@@ -1593,7 +1593,7 @@
     "url": "https://peacemaker.un.org/sites/default/files/document/files/2022/10/guidanceeffectivemediationundpa2012english0.pdf",
     "kind": "методическое руководство",
     "coverage": {
-      "G-09": "Согласие, беспристрастность, включённость и качество соглашений.",
+      "G-09": "Согласие, беспристрастность, включённость и качество соглашения.",
       "G-21": "Учёт затронутых сторон и процедуры переговоров."
     }
   },
@@ -20612,6 +20612,51 @@
     "url": "https://www.gao.gov/assets/ggd-95-60.pdf#page=27",
     "coverage": {
       "G-08": "Декабрь 1991 года как формальное завершение СССР."
+    }
+  },
+  {
+    "id": "G09-REV-REF-03",
+    "title": "Международная совместная комиссия, договор о пограничных водах",
+    "kind": "первоисточник",
+    "url": "https://www.ijc.org/en/who/mission/bwt",
+    "coverage": {
+      "G-09": "Сфера комиссии, режим одобрения и порядок изучения вопросов по статье IX."
+    }
+  },
+  {
+    "id": "G09-REV-REF-04",
+    "title": "Международная совместная комиссия, приказ 4 октября 1921 года",
+    "kind": "первоисточник",
+    "url": "https://www.ijc.org/en/aosmmr/order-and-recommendations-matter-measurement-and-apportionment-waters-st-mary-and-milk",
+    "coverage": {
+      "G-09": "Измерение и распределение вод рек Сент-Мэри и Милк."
+    }
+  },
+  {
+    "id": "G09-REV-REF-05",
+    "title": "Международная совместная комиссия, указание представителям",
+    "kind": "первоисточник",
+    "url": "https://www.ijc.org/en/smmr/directive",
+    "coverage": {
+      "G-09": "Мандат на совместные измерение и применение распределения."
+    }
+  },
+  {
+    "id": "G09-REV-REF-06",
+    "title": "Британская Колумбия, история договора о реке Колумбия",
+    "kind": "источниковая справка",
+    "url": "https://engage.gov.bc.ca/columbiarivertreaty/about/",
+    "coverage": {
+      "G-09": "Подписание, ратификация и исторический пакет выгод."
+    }
+  },
+  {
+    "id": "G09-REV-REF-07",
+    "title": "Правительство Канады, историческая договорённость по реке Колумбия",
+    "kind": "источниковая справка",
+    "url": "https://www.canada.ca/en/environment-climate-change/corporate/international-affairs/partnerships-countries-regions/north-america/canada-united-states-columbia-river.html",
+    "coverage": {
+      "G-09": "Резервуары, доля прироста выработки и платёж за выгоды от контроля наводнений."
     }
   }
 ]
