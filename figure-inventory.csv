@@ -46,7 +46,12 @@ E-24.svg,E-24,illustrative,Учебный пример пересчёта дол
 E-25.svg,E-25,needs-review,,,
 E-26.svg,E-26,illustrative,"Учебный пример экспортного контракта, не статистика отрасли.",https://github.com/Niksoul1881/gumanitar/commit/ebf46d63e918332f54d5182b40fd40bc539bfef4,
 E-27.svg,E-27,illustrative,Учебные распределения доходов с одинаковым средним.,https://github.com/Niksoul1881/gumanitar/commit/803e92b12a1c3efb4e10ac6f9ffbc4aa18b056e4,
-E-28.svg,E-28,needs-review,,,
+E-28-fig2-asia.svg,E-28,data-figure,"Авторский график по исторической таблице 3.1 МВФ, 2003.",https://www.elibrary.imf.org/display/book/9781589062085/C3.xml,Как у главы.
+E-28-fig3-covid.svg,E-28,data-figure,"Авторский график квартального индекса BEA / FRED, GDPC1.",https://fred.stlouisfed.org/data/GDPC1,Как у главы.
+E-28-mmd1.svg,E-28,scheme,Авторская хронология по источникам четырёх случаев.,https://www.federalreservehistory.org/essays/great-depression,Как у главы.
+E-28-mmd2.svg,E-28,scheme,Авторская схема двух каналов кассового разрыва.,https://www.federalreservehistory.org/essays/great-recession-and-its-aftermath,Как у главы.
+E-28-mmd3.svg,E-28,scheme,Авторская схема критериев восстановления.,https://www.nber.org/news/business-cycle-dating-committee-announcement-july-19-2021,Как у главы.
+E-28.svg,E-28,data-figure,"Авторский график реального ВВП США по BEA / FRED, GDPCA.",https://fred.stlouisfed.org/data/GDPCA,Как у главы.
 E-29.svg,E-29,data-chart,,WB-RUS-REAL-GDP-GROWTH,
 E-30.svg,E-30,data-chart,,EIA-BRENT-ANNUAL,
 F-01.svg,F-01,needs-review,,,

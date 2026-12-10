@@ -1199,5 +1199,41 @@
     "credit": "Авторская схема раздельной проверки экстренной поддержки и надзора.",
     "url": "https://www.govinfo.gov/content/pkg/PLAW-111publ203/pdf/PLAW-111publ203.pdf#page=2",
     "license": "Как у главы."
+  },
+  "E-28.svg": {
+    "kind": "data-figure",
+    "credit": "Авторский график реального ВВП США по BEA / FRED, GDPCA.",
+    "url": "https://fred.stlouisfed.org/data/GDPCA",
+    "license": "Как у главы."
+  },
+  "E-28-fig2-asia.svg": {
+    "kind": "data-figure",
+    "credit": "Авторский график по исторической таблице 3.1 МВФ, 2003.",
+    "url": "https://www.elibrary.imf.org/display/book/9781589062085/C3.xml",
+    "license": "Как у главы."
+  },
+  "E-28-fig3-covid.svg": {
+    "kind": "data-figure",
+    "credit": "Авторский график квартального индекса BEA / FRED, GDPC1.",
+    "url": "https://fred.stlouisfed.org/data/GDPC1",
+    "license": "Как у главы."
+  },
+  "E-28-mmd1.svg": {
+    "kind": "scheme",
+    "credit": "Авторская хронология по источникам четырёх случаев.",
+    "url": "https://www.federalreservehistory.org/essays/great-depression",
+    "license": "Как у главы."
+  },
+  "E-28-mmd2.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема двух каналов кассового разрыва.",
+    "url": "https://www.federalreservehistory.org/essays/great-recession-and-its-aftermath",
+    "license": "Как у главы."
+  },
+  "E-28-mmd3.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема критериев восстановления.",
+    "url": "https://www.nber.org/news/business-cycle-dating-committee-announcement-july-19-2021",
+    "license": "Как у главы."
   }
 }

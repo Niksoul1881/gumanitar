@@ -920,9 +920,7 @@
     "title": "Financial Sector Crisis and Restructuring: Lessons from Asia",
     "kind": "исторический доклад",
     "url": "https://www.imf.org/external/pubs/ft/op/opfinsec/op188.pdf",
-    "coverage": {
-      "E-28": "Таиланд, изменение валютного режима и краткосрочный долг."
-    }
+    "coverage": {}
   },
   {
     "id": "FED-GREAT-RECESSION",
@@ -940,9 +938,7 @@
     "title": "World Economic Outlook, April 2020: The Great Lockdown",
     "kind": "историческое или аналитическое разъяснение",
     "url": "https://www.imf.org/en/publications/weo/issues/2020/04/14/world-economic-outlook-april-2020-the-great-lockdown-49306",
-    "coverage": {
-      "E-28": "Пандемия и ограничения как первоначальные шоки, прогнозный статус апрельской оценки."
-    }
+    "coverage": {}
   },
   {
     "id": "WB-RUS-REAL-GDP-GROWTH",
@@ -14355,7 +14351,8 @@
     "kind": "источник главы H-31",
     "url": "https://fred.stlouisfed.org/data/GDPCA",
     "coverage": {
-      "H-31": "Ссылка в H-31: таблицу уровней BEA"
+      "H-31": "Ссылка в H-31: таблицу уровней BEA",
+      "E-28": "Ссылка в E-28: BEA / FRED, GDPCA"
     }
   },
   {
@@ -15895,7 +15892,8 @@
     "url": "https://www.federalreserve.gov/newsevents/reform_cpff.htm",
     "coverage": {
       "H-38": "Ссылка в H-38: Дата запуска CPFF",
-      "H-39": "Ссылка в H-39: ФРС, CPFF"
+      "H-39": "Ссылка в H-39: ФРС, CPFF",
+      "E-28": "Ссылка в E-28: ФРС, CPFF"
     }
   },
   {
@@ -15922,7 +15920,8 @@
     "kind": "источник главы H-39",
     "url": "https://www.nber.org/news/business-cycle-dating-committee-announcement-september-20-2010",
     "coverage": {
-      "H-39": "Ссылка в H-39: Комитет NBER"
+      "H-39": "Ссылка в H-39: Комитет NBER",
+      "E-28": "Ссылка в E-28: NBER, датировка 2009 года"
     }
   },
   {
@@ -15931,7 +15930,8 @@
     "kind": "источник главы H-39",
     "url": "https://fred.stlouisfed.org/series/PAYEMS",
     "coverage": {
-      "H-39": "Ссылка в H-39: BLS / FRED, PAYEMS"
+      "H-39": "Ссылка в H-39: BLS / FRED, PAYEMS",
+      "E-28": "Ссылка в E-28: BLS / FRED, PAYEMS"
     }
   },
   {
@@ -15986,6 +15986,60 @@
     "url": "https://www.govinfo.gov/content/pkg/GPO-FCIC/pdf/GPO-FCIC.pdf#page=443",
     "coverage": {
       "H-39": "Ссылка в H-39: FCIC, особое мнение"
+    }
+  },
+  {
+    "id": "E28-REV-01",
+    "title": "МВФ, Таиланд",
+    "kind": "источник главы E-28",
+    "url": "https://www.imf.org/en/News/Articles/2015/09/28/04/53/pn0005",
+    "coverage": {
+      "E-28": "Ссылка в E-28: МВФ, Таиланд"
+    }
+  },
+  {
+    "id": "E28-REV-06",
+    "title": "МВФ, Managing Financial Crises, табл. 3.1",
+    "kind": "источник главы E-28",
+    "url": "https://www.elibrary.imf.org/display/book/9781589062085/C3.xml",
+    "coverage": {
+      "E-28": "Ссылка в E-28: МВФ, Managing Financial Crises, табл. 3.1"
+    }
+  },
+  {
+    "id": "E28-REV-09",
+    "title": "BLS, последствия пандемии для обследований рынка труда",
+    "kind": "источник главы E-28",
+    "url": "https://www.bls.gov/covid19/employment-situation-covid19-faq-april-2020.htm",
+    "coverage": {
+      "E-28": "Ссылка в E-28: BLS, последствия пандемии для обследований рынка труда"
+    }
+  },
+  {
+    "id": "E28-REV-10",
+    "title": "NBER, датировка апреля 2020",
+    "kind": "источник главы E-28",
+    "url": "https://www.nber.org/news/business-cycle-dating-committee-announcement-july-19-2021",
+    "coverage": {
+      "E-28": "Ссылка в E-28: NBER, датировка апреля 2020"
+    }
+  },
+  {
+    "id": "E28-REV-11",
+    "title": "Архив BLS, выпуск от 8 мая 2020",
+    "kind": "источник главы E-28",
+    "url": "https://www.bls.gov/news.release/archives/empsit_05082020.htm",
+    "coverage": {
+      "E-28": "Ссылка в E-28: Архив BLS, выпуск от 8 мая 2020"
+    }
+  },
+  {
+    "id": "E28-REV-12",
+    "title": "BEA / FRED, таблица GDPC1",
+    "kind": "источник главы E-28",
+    "url": "https://fred.stlouisfed.org/data/GDPC1",
+    "coverage": {
+      "E-28": "Ссылка в E-28: BEA / FRED, таблица GDPC1"
     }
   }
 ]
