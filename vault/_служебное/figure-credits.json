@@ -1673,5 +1673,17 @@
     "credit": "Авторский график по Бёргеру, таблица 2.",
     "url": "https://www.apa.org/pubs/journals/releases/amp-64-1-1.pdf#page=8",
     "license": "Как у главы."
+  },
+  "S-16.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема общей выгоды и индивидуального вклада.",
+    "url": "https://books.google.com/books/about/The_logic_of_collective_action.html?id=jzTeOLtf7_wC",
+    "license": "Как у главы."
+  },
+  "S-16-fig2-commons.svg": {
+    "kind": "data-figure",
+    "credit": "Авторский график по Янссену и соавторам, таблица 1.",
+    "url": "https://www.cognitionandculture.net/wp-content/uploads/Lab_experiments_for_the_study_of_social.pdf#page=5",
+    "license": "Как у главы."
   }
 }

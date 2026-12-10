@@ -16850,5 +16850,23 @@
     "coverage": {
       "S-15": "Бонд и Смит, метаанализ задач типа Аша"
     }
+  },
+  {
+    "id": "S16-REV-03",
+    "title": "Остром, глава 4 книги Governing the Commons",
+    "url": "https://www.lowimpact.org/wp-content/uploads/ostrom_1990.pdf#page=129",
+    "kind": "источник главы S-16",
+    "coverage": {
+      "S-16": "Остром, глава 4 книги Governing the Commons"
+    }
+  },
+  {
+    "id": "S16-REV-04",
+    "title": "Янссен и соавторы, статья и таблица 1",
+    "url": "https://www.cognitionandculture.net/wp-content/uploads/Lab_experiments_for_the_study_of_social.pdf#page=5",
+    "kind": "источник главы S-16",
+    "coverage": {
+      "S-16": "Янссен и соавторы, статья и таблица 1"
+    }
   }
 ]
