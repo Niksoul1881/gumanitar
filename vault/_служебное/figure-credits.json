@@ -1235,5 +1235,41 @@
     "credit": "Авторская схема критериев восстановления.",
     "url": "https://www.nber.org/news/business-cycle-dating-committee-announcement-july-19-2021",
     "license": "Как у главы."
+  },
+  "E-29.svg": {
+    "kind": "data-figure",
+    "credit": "Авторский график годового темпа реального ВВП по WDI.",
+    "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=RU",
+    "license": "Как у главы."
+  },
+  "E-29-fig2-cpi.svg": {
+    "kind": "data-figure",
+    "credit": "Авторский график годовой инфляции по WDI, логарифмическая шкала.",
+    "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=RU",
+    "license": "Как у главы."
+  },
+  "E-29-voucher.png": {
+    "kind": "capture",
+    "credit": "Официальный указ № 914, фрагмент страницы 1, скан архива Президентского центра Б. Н. Ельцина.",
+    "url": "https://yeltsin.ru/uploads/upload/2015/06/12/up-1992_0914.pdf#page=1",
+    "license": "Официальный документ, не объект авторских прав по ст. 1259(6) ГК РФ."
+  },
+  "E-29-fig4-level.svg": {
+    "kind": "data-figure",
+    "credit": "Авторский график индекса уровня реального выпуска по WDI.",
+    "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD?locations=RU",
+    "license": "Как у главы."
+  },
+  "E-29-mmd1.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема предметов изменения правил.",
+    "url": "https://yeltsin.ru/uploads/upload/2019/11/28/rs12_25_91.pdf#page=3",
+    "license": "Как у главы."
+  },
+  "E-29-mmd2.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема трёх мер августа 1998 года.",
+    "url": "https://www.consultant.ru/document/cons_doc_LAW_19840/",
+    "license": "Как у главы."
   }
 }

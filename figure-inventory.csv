@@ -52,7 +52,12 @@ E-28-mmd1.svg,E-28,scheme,Авторская хронология по исто�
 E-28-mmd2.svg,E-28,scheme,Авторская схема двух каналов кассового разрыва.,https://www.federalreservehistory.org/essays/great-recession-and-its-aftermath,Как у главы.
 E-28-mmd3.svg,E-28,scheme,Авторская схема критериев восстановления.,https://www.nber.org/news/business-cycle-dating-committee-announcement-july-19-2021,Как у главы.
 E-28.svg,E-28,data-figure,"Авторский график реального ВВП США по BEA / FRED, GDPCA.",https://fred.stlouisfed.org/data/GDPCA,Как у главы.
-E-29.svg,E-29,data-chart,,WB-RUS-REAL-GDP-GROWTH,
+E-29-fig2-cpi.svg,E-29,data-figure,"Авторский график годовой инфляции по WDI, логарифмическая шкала.",https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=RU,Как у главы.
+E-29-fig4-level.svg,E-29,data-figure,Авторский график индекса уровня реального выпуска по WDI.,https://data.worldbank.org/indicator/NY.GDP.MKTP.KD?locations=RU,Как у главы.
+E-29-mmd1.svg,E-29,scheme,Авторская схема предметов изменения правил.,https://yeltsin.ru/uploads/upload/2019/11/28/rs12_25_91.pdf#page=3,Как у главы.
+E-29-mmd2.svg,E-29,scheme,Авторская схема трёх мер августа 1998 года.,https://www.consultant.ru/document/cons_doc_LAW_19840/,Как у главы.
+E-29-voucher.png,E-29,capture,"Официальный указ № 914, фрагмент страницы 1, скан архива Президентского центра Б. Н. Ельцина.",https://yeltsin.ru/uploads/upload/2015/06/12/up-1992_0914.pdf#page=1,"Официальный документ, не объект авторских прав по ст. 1259(6) ГК РФ."
+E-29.svg,E-29,data-figure,Авторский график годового темпа реального ВВП по WDI.,https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=RU,Как у главы.
 E-30.svg,E-30,data-chart,,EIA-BRENT-ANNUAL,
 F-01.svg,F-01,needs-review,,,
 F-02.svg,F-02,needs-review,,,

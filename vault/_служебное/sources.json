@@ -15675,7 +15675,8 @@
     "kind": "источник главы H-36",
     "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/be05678dc42ddc67aae5be9ba9beebd367fb9a3f/",
     "coverage": {
-      "H-36": "Ссылка в H-36: Статья 1259 ГК РФ, п. 6"
+      "H-36": "Ссылка в H-36: Статья 1259 ГК РФ, п. 6",
+      "E-29": "Ссылка в E-29: ГК РФ, ст. 1259, п. 6"
     }
   },
   {
@@ -16040,6 +16041,132 @@
     "url": "https://fred.stlouisfed.org/data/GDPC1",
     "coverage": {
       "E-28": "Ссылка в E-28: BEA / FRED, таблица GDPC1"
+    }
+  },
+  {
+    "id": "E29-REV-01",
+    "title": "Постановление о ценах",
+    "kind": "источник главы E-29",
+    "url": "https://yeltsin.ru/uploads/upload/2019/11/28/rs12_25_91.pdf#page=3",
+    "coverage": {
+      "E-29": "Ссылка в E-29: Постановление о ценах"
+    }
+  },
+  {
+    "id": "E29-REV-02",
+    "title": "Указ о чеках",
+    "kind": "источник главы E-29",
+    "url": "https://yeltsin.ru/uploads/upload/2015/06/12/up-1992_0914.pdf#page=1",
+    "coverage": {
+      "E-29": "Ссылка в E-29: Указ о чеках"
+    }
+  },
+  {
+    "id": "E29-REV-04",
+    "title": "Указ № 297, архив",
+    "kind": "источник главы E-29",
+    "url": "https://yeltsin.ru/archive/act/33830/",
+    "coverage": {
+      "E-29": "Ссылка в E-29: Указ № 297, архив"
+    }
+  },
+  {
+    "id": "E29-REV-05",
+    "title": "Коэн и Филлипс, ранний анализ либерализации",
+    "kind": "источник главы E-29",
+    "url": "https://www.elibrary.imf.org/view/journals/001/1992/092/article-A001-en.xml",
+    "coverage": {
+      "E-29": "Ссылка в E-29: Коэн и Филлипс, ранний анализ либерализации"
+    }
+  },
+  {
+    "id": "E29-REV-06",
+    "title": "Всемирный банк, годовой индикатор",
+    "kind": "источник главы E-29",
+    "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=RU",
+    "coverage": {
+      "E-29": "Ссылка в E-29: Всемирный банк, годовой индикатор"
+    }
+  },
+  {
+    "id": "E29-REV-07",
+    "title": "Метаданные ИПЦ",
+    "kind": "источник главы E-29",
+    "url": "https://databank.worldbank.org/metadataglossary/world-development-indicators/series/FP.CPI.TOTL.ZG",
+    "coverage": {
+      "E-29": "Ссылка в E-29: Метаданные ИПЦ"
+    }
+  },
+  {
+    "id": "E29-REV-08",
+    "title": "Положение, статья 4",
+    "kind": "источник главы E-29",
+    "url": "https://www.consultant.ru/document/cons_doc_LAW_725/5a8d9136f3b4bbad6c304ba6964120a593b1388d/",
+    "coverage": {
+      "E-29": "Ссылка в E-29: Положение, статья 4"
+    }
+  },
+  {
+    "id": "E29-REV-09",
+    "title": "ОЭСР, обзор приватизации",
+    "kind": "источник главы E-29",
+    "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2001/05/the-investment-environment-in-the-russian-federation_g1ghg973/9789264192577-en.pdf#page=141",
+    "coverage": {
+      "E-29": "Ссылка в E-29: ОЭСР, обзор приватизации"
+    }
+  },
+  {
+    "id": "E29-REV-11",
+    "title": "Заявление от 17 августа",
+    "kind": "источник главы E-29",
+    "url": "https://www.consultant.ru/document/cons_doc_LAW_19840/",
+    "coverage": {
+      "E-29": "Ссылка в E-29: Заявление от 17 августа"
+    }
+  },
+  {
+    "id": "E29-REV-12",
+    "title": "Решение Банка России с перечнем и исключениями",
+    "kind": "источник главы E-29",
+    "url": "https://www.consultant.ru/document/cons_doc_LAW_20140/",
+    "coverage": {
+      "E-29": "Ссылка в E-29: Решение Банка России с перечнем и исключениями"
+    }
+  },
+  {
+    "id": "E29-REV-13",
+    "title": "МВФ, исследование финансирования и кризиса",
+    "kind": "источник главы E-29",
+    "url": "https://www.elibrary.imf.org/display/book/9781589060821/ch03.xml",
+    "coverage": {
+      "E-29": "Ссылка в E-29: МВФ, исследование финансирования и кризиса"
+    }
+  },
+  {
+    "id": "E29-REV-14",
+    "title": "Ряд реального ВВП в постоянных долларах 2015 года",
+    "kind": "источник главы E-29",
+    "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD?locations=RU",
+    "coverage": {
+      "E-29": "Ссылка в E-29: Ряд реального ВВП в постоянных долларах 2015 года"
+    }
+  },
+  {
+    "id": "E29-REV-15",
+    "title": "МВФ, консультация 2000 года",
+    "kind": "источник главы E-29",
+    "url": "https://www.elibrary.imf.org/view/journals/002/2000/145/article-A001-en.xml",
+    "coverage": {
+      "E-29": "Ссылка в E-29: МВФ, консультация 2000 года"
+    }
+  },
+  {
+    "id": "E29-REV-16",
+    "title": "МВФ, нефтяные фонды и бюджетный механизм",
+    "kind": "источник главы E-29",
+    "url": "https://www.elibrary.imf.org/view/journals/002/2011/295/article-A004-en.xml",
+    "coverage": {
+      "E-29": "Ссылка в E-29: МВФ, нефтяные фонды и бюджетный механизм"
     }
   }
 ]
