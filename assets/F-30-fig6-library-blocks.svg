@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="650" height="422" viewBox="0 0 650 422" role="img" aria-labelledby="title description">
+<title id="title">Блокировки карт за просрочку до отмены штрафов</title>
+<desc id="description">Chinatown 3,2 процента, вся сеть 5 процентов, Bayview 11,2 процента. Только блокировки из-за штрафов за просрочку. Взрослые держатели карт, Сан-Франциско, ноябрь 2018 года.</desc>
+<rect width="650" height="422" fill="#faf7ed" rx="22"/>
+<g font-family="Arial, sans-serif">
+<text x="34" y="46" font-size="29" font-weight="700" fill="#231933">Где блокировали карты за просрочку</text>
+<text x="35" y="78" font-size="21" fill="#4a4155">Сан-Франциско · ноябрь 2018 года</text>
+<text x="35" y="129" fill="#231933" font-size="24">Chinatown</text>
+<rect x="35" y="138" width="131.2" height="22" fill="#2f594d" rx="4"/>
+<text x="177.2" y="158" fill="#231933" font-weight="700" font-size="23">3,2%</text>
+<text x="35" y="205" fill="#231933" font-size="24">Вся сеть</text>
+<rect x="35" y="214" width="205.0" height="22" fill="#594772" rx="4"/>
+<text x="251.0" y="234" fill="#231933" font-weight="700" font-size="23">5,0%</text>
+<text x="35" y="281" fill="#231933" font-size="24">Bayview</text>
+<rect x="35" y="290" width="459.2" height="22" fill="#2f594d" rx="4"/>
+<text x="505.2" y="310" fill="#231933" font-weight="700" font-size="23">11,2%</text>
+<line x1="35" x2="610" y1="339" y2="339" stroke="#afa5aa"/>
+<text x="35" y="367" font-size="20" fill="#4a4155">Доля взрослых держателей карт · SFPL, Long Overdue</text>
+<text x="35" y="395" font-size="19" fill="#4a4155">Два крайних филиала и показатель всей сети</text>
+</g></svg>
