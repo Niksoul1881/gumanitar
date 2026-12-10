@@ -1740,5 +1740,11 @@
     "credit": "Авторский график по отчёту GAO-18-258, государственные школы 2013/14.",
     "url": "https://www.gao.gov/products/gao-18-258",
     "license": "Как у главы."
+  },
+  "S-22.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема пяти вопросов о действии и отдельной проверки полномочия.",
+    "url": "https://plato.stanford.edu/entries/authority/",
+    "license": "Как у главы."
   }
 }
