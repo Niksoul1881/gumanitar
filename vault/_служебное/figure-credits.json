@@ -2983,5 +2983,23 @@
     "credit": "Данные Тверски и Канемана, задачи 1 и 2. Авторская графика.",
     "url": "https://worthylab.org/wp-content/uploads/2020/12/tverskykahneman_1981_science_framing.pdf",
     "license": "CC BY 4.0"
+  },
+  "R-17.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема анализа архивного плаката.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
+  },
+  "R-17-eatless.png": {
+    "kind": "illustrative",
+    "credit": "Library of Congress, Prints & Photographs Division, LC-USZC4-7841.",
+    "url": "https://www.loc.gov/pictures/item/00653190/",
+    "license": "Общественное достояние в США"
+  },
+  "R-17-foodwillwin.png": {
+    "kind": "illustrative",
+    "credit": "Library of Congress, Prints & Photographs Division, LC-DIG-ppmsca-55869.",
+    "url": "https://www.loc.gov/item/2002722585/",
+    "license": "Общественное достояние в США"
   }
 }

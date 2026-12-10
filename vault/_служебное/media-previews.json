@@ -924,6 +924,36 @@
       }
     ]
   },
+  "R-17-eatless.png": {
+    "original": "e9c27bf64801137db1b08e0d66d309cd317e60d020e5d211b188a96e322082a6",
+    "variants": [
+      {
+        "file": "R-17-eatless-4e2988afc55e-480.webp",
+        "width": 480,
+        "sha256": "eeb3ddb0c5854c0c78aeb7b09f0fa281c4f9352c332251347e296b5895eca6cd"
+      },
+      {
+        "file": "R-17-eatless-4e2988afc55e-824.webp",
+        "width": 824,
+        "sha256": "a975cb76cbf11d6c899a5be6683359c894b0507e1324b4c539f7af972d5a163d"
+      }
+    ]
+  },
+  "R-17-foodwillwin.png": {
+    "original": "ad9521f8d424a0a5a16926dd4d4020f2b85a768982bbccf8fa0a22c231f59a2d",
+    "variants": [
+      {
+        "file": "R-17-foodwillwin-83f0f06576a0-480.webp",
+        "width": 480,
+        "sha256": "e1573f71ebcff9c95079f34fa1a1c0196fcaff0ac96d97e81a963240ee45f8e4"
+      },
+      {
+        "file": "R-17-foodwillwin-83f0f06576a0-1024.webp",
+        "width": 1024,
+        "sha256": "7e9a386ea0223ffc79afdac2119e98595732fa3ae24b9120d1797dbcfc107413"
+      }
+    ]
+  },
   "F-04-descartes.png": {
     "original": "be93e7433414a8e637909f811d5c01ea90c360a63931746d2a15ad5832f12297",
     "variants": [

@@ -2365,7 +2365,7 @@
     "url": "https://www.loc.gov/pictures/item/00653190/",
     "kind": "первичный источник",
     "coverage": {
-      "R-17": "Архивная карточка и оригинальный плакат с развёрнутым объяснением."
+      "R-17": "Первая литография, LC-USZC4-7841. Плакат датирован каталогом 1917 годом."
     }
   },
   {
@@ -2373,9 +2373,7 @@
     "title": "Library of Congress. Food will win the war",
     "url": "https://www.loc.gov/pictures/item/2002722585/",
     "kind": "первичный источник",
-    "coverage": {
-      "R-17": "Плакат о днях без отдельных продуктов."
-    }
+    "coverage": {}
   },
   {
     "id": "NARA-ANALYZE-POSTER",
@@ -2383,7 +2381,7 @@
     "url": "https://www.archives.gov/education/lessons/worksheets/analyze-a-poster-intermediate",
     "kind": "методический источник",
     "coverage": {
-      "R-17": "Описание, контекст и сопоставление исторических плакатов."
+      "R-17": "От наблюдения предмета и деталей к гипотезе об аудитории и проверке по другим документам."
     }
   },
   {
@@ -22510,6 +22508,51 @@
     "url": "https://uksa.statisticsauthority.gov.uk/news/uk-statistics-authority-statement-on-the-use-of-official-statistics-on-contributions-to-the-european-union/",
     "coverage": {
       "R-16": "Валовой показатель, скидка и связанные поступления; предел вывода о доступных средствах."
+    }
+  },
+  {
+    "id": "R17-REV-REF-02",
+    "title": "Библиотека Конгресса — Food will win the war, витринная вывеска",
+    "kind": "Первичный документ",
+    "url": "https://www.loc.gov/item/2002722585/",
+    "coverage": {
+      "R-17": "Вторая литография, LC-DIG-ppmsca-55869, цифровая копия с оригинального отпечатка."
+    }
+  },
+  {
+    "id": "R17-REV-REF-03",
+    "title": "Библиотека Конгресса — права коллекции плакатов Первой мировой войны",
+    "kind": "Официальная справка",
+    "url": "https://wwws.loc.gov/rr/print/res/243_wwipos.html",
+    "coverage": {
+      "R-17": "Статус общественного достояния в США и способ указания номера репродукции."
+    }
+  },
+  {
+    "id": "R17-REV-REF-05",
+    "title": "Национальный архив США — Posters from the Food Administration During World War I",
+    "kind": "Официальная справка",
+    "url": "https://www.archives.gov/education/lessons/sow-seeds",
+    "coverage": {
+      "R-17": "Контекст продовольственной политики, добровольных кампаний и регулирования."
+    }
+  },
+  {
+    "id": "R17-REV-REF-06",
+    "title": "DocsTeach — Food will win the war, отдельный плакат о свободе",
+    "kind": "Первичный документ",
+    "url": "https://docsteach.org/document/food-will-win-the-war-english/",
+    "coverage": {
+      "R-17": "Сопоставительное чтение иной формулировки обращения той же администрации."
+    }
+  },
+  {
+    "id": "R17-REV-REF-07",
+    "title": "Smithsonian Institution — We Can Do It!, карточка предмета",
+    "kind": "Первичный документ",
+    "url": "https://collections.si.edu/search/detail/edanmdm%3Anmah_538122",
+    "coverage": {
+      "R-17": "Исходное назначение плаката для Westinghouse и его поздняя известность."
     }
   }
 ]
