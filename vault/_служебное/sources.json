@@ -1037,7 +1037,7 @@
     "kind": "исследование",
     "url": "https://www.bmartin.cc/pubs/19sd/refs/Tilly1985.pdf",
     "coverage": {
-      "P-03": "Мобилизация ресурсов и ограничения применимости европейского опыта."
+      "P-03": "Извлечение ресурсов, переговоры и формирование институтов в ограниченной исторической области."
     }
   },
   {
@@ -1046,7 +1046,7 @@
     "kind": "исследование",
     "url": "https://www.nber.org/papers/w13028",
     "coverage": {
-      "P-03": "Правовая и фискальная способность как результат инвестиций.",
+      "P-03": "Модель вложений в правовые и фискальные возможности.",
       "P-24": "Различение правовой и фискальной способности."
     }
   },
@@ -18970,6 +18970,69 @@
     "url": "https://www.frontiersin.org/journals/political-science/articles/10.3389/fpos.2022.867756/full",
     "coverage": {
       "P-02": "Изложение трёх уровней Битэма: правила, оправдание общими убеждениями, проявленное согласие."
+    }
+  },
+  {
+    "id": "P03-REV-REF-01",
+    "title": "Hansard. Income Tax, 18 ноября 1941",
+    "kind": "Первичный источник",
+    "url": "https://hansard.parliament.uk/Commons/1941-11-18/debates/a98c86f7-da97-4b32-8df7-0bea88f7ccd9/IncomeTax",
+    "coverage": {
+      "P-03": "Оценки числа лиц выше порога и облагаемых подоходным налогом."
+    }
+  },
+  {
+    "id": "P03-REV-REF-02",
+    "title": "Income Tax (Employments) Act 1943",
+    "kind": "Первичный источник",
+    "url": "https://www.legislation.gov.uk/ukpga/Geo6/6-7/45/pdfs/ukpga_19430045_en.pdf#page=1",
+    "coverage": {
+      "P-03": "Удержание и возврат через лицо, осуществляющее выплаты."
+    }
+  },
+  {
+    "id": "P03-REV-REF-03",
+    "title": "UK Parliament. The Cost of War",
+    "kind": "Исторический обзор",
+    "url": "https://www.parliament.uk/about/living-heritage/transformingsociety/private-lives/taxation/overview/costofwar/",
+    "coverage": {
+      "P-03": "Внедрение PAYE в 1944 году и роль работодателей."
+    }
+  },
+  {
+    "id": "P03-REV-REF-04",
+    "title": "Hansard. Sources of Finance in 1944, 24 апреля 1945",
+    "kind": "Первичный источник",
+    "url": "https://hansard.parliament.uk/commons/1945-04-24/debates/8c956241-5dad-4340-8716-432e42d64526/SourcesOfFinanceIn1944",
+    "coverage": {
+      "P-03": "Округлённые оценки охвата PAYE и числа участвовавших работодателей."
+    }
+  },
+  {
+    "id": "P03-REV-REF-05",
+    "title": "National Audit Office. HMRC 2009–10 Accounts",
+    "kind": "Аудиторский отчёт",
+    "url": "https://www.nao.org.uk/wp-content/uploads/2010/07/hmrc_accounts_0910.pdf#page=22",
+    "coverage": {
+      "P-03": "Поэтапный запуск и временные ограничения обработки накопленных случаев."
+    }
+  },
+  {
+    "id": "P03-REV-REF-06",
+    "title": "National Audit Office. HMRC 2010–11 Accounts",
+    "kind": "Аудиторский отчёт",
+    "url": "https://www.nao.org.uk/wp-content/uploads/2011/07/HMRC_account_2010_11-Report.pdf#page=36",
+    "coverage": {
+      "P-03": "§ 3.22: переплаты, выявленные сверкой двух налоговых лет."
+    }
+  },
+  {
+    "id": "P03-REV-REF-08",
+    "title": "Майкл Манн. The Autonomous Power of the State",
+    "kind": "Первичный источник",
+    "url": "https://www.cambridge.org/core/journals/european-journal-of-sociology-archives-europeennes-de-sociologie/article/abs/the-autonomous-power-of-the-state-its-origins-mechanisms-and-results/338F971178F06BCD3ABC9C573E67B2D8",
+    "coverage": {
+      "P-03": "Различение деспотической и инфраструктурной власти как аналитических измерений."
     }
   }
 ]

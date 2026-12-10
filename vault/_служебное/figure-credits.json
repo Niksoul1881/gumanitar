@@ -2124,5 +2124,17 @@
     "credit": "Избирательная комиссия Великобритании, результаты и явка на референдуме 23 июня 2016 года.",
     "url": "https://www.electoralcommission.org.uk/research-reports-and-data/our-reports-and-data-past-elections-and-referendums/results-and-turnout-eu-referendum",
     "license": "CC BY 4.0"
+  },
+  "P-03.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема пяти звеньев исполнения.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
+  },
+  "P-03-fig4-paye-before.svg": {
+    "kind": "data-figure",
+    "credit": "Парламентский архив Hansard: ответ Казначейства 18 ноября 1941 года.",
+    "url": "https://hansard.parliament.uk/Commons/1941-11-18/debates/a98c86f7-da97-4b32-8df7-0bea88f7ccd9/IncomeTax",
+    "license": "CC BY 4.0"
   }
 }
