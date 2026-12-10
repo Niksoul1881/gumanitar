@@ -2112,5 +2112,17 @@
     "credit": "Ville de Paris: сводка комиссии от 29 мая и итоги сентябрьского голосования 2024 года.",
     "url": "https://www.paris.fr/pages/budget-participatif-2024-decouvrez-les-121-projets-laureats-28844",
     "license": "CC BY 4.0"
+  },
+  "P-02.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема трёх проверок легитимности.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
+  },
+  "P-02-fig4-referendum.svg": {
+    "kind": "data-figure",
+    "credit": "Избирательная комиссия Великобритании, результаты и явка на референдуме 23 июня 2016 года.",
+    "url": "https://www.electoralcommission.org.uk/research-reports-and-data/our-reports-and-data-past-elections-and-referendums/results-and-turnout-eu-referendum",
+    "license": "CC BY 4.0"
   }
 }

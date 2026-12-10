@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="650" height="465" viewBox="0 0 650 465" role="img" aria-labelledby="title description">
+<title id="title">Референдум Великобритании 2016 года: два знаменателя</title>
+<desc id="description">51,9% за выход и 48,1% за сохранение членства среди действительных голосов. Явка 72,2% среди зарегистрированных, включая отклонённые бюллетени.</desc>
+<rect width="650" height="465" rx="22" fill="#faf7ed"/>
+<g font-family="Arial, sans-serif">
+<text x="34" y="46" font-size="29" font-weight="700" fill="#231933">Результат и явка — разные доли</text>
+<text x="35" y="78" font-size="21" fill="#4a4155">Референдум о членстве в ЕС · 23 июня 2016 года</text>
+<text x="40" y="134" font-size="22" font-weight="700" fill="#231933">Действительные голоса: 33 551 983</text>
+<rect x="40" y="154" width="568" height="52" rx="10" fill="#8a493e"/>
+<rect x="40" y="154" width="294.7" height="52" rx="10" fill="#275b50"/>
+<text x="56" y="188" font-size="22" font-weight="700" fill="#fff">Выход 51,9%</text>
+<text x="348.7" y="188" font-size="21" font-weight="700" fill="#fff">Остаться 48,1%</text>
+<text x="40" y="264" font-size="22" font-weight="700" fill="#231933">Зарегистрированы: 46 500 001</text>
+<rect x="40" y="285" width="568" height="52" rx="10" fill="#e1d8dd"/>
+<rect x="40" y="285" width="410.1" height="52" rx="10" fill="#51456b"/>
+<text x="56" y="319" font-size="22" font-weight="700" fill="#fff">Явка 72,2%</text>
+<text x="40" y="376" font-size="20" fill="#4a4155">В явке учтены 25 359 отклонённых бюллетеней.</text>
+<text x="40" y="424" font-size="18" fill="#4a4155">Источник: Избирательная комиссия Великобритании</text>
+</g></svg>

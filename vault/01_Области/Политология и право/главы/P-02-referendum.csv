@@ -1,0 +1,6 @@
+indicator,value,unit
+registered,46500001,person
+cast,33577342,ballot
+leave,17410742,valid_vote
+remain,16141241,valid_vote
+rejected,25359,ballot

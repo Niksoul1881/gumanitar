@@ -107,9 +107,9 @@
     "kind": "первичный теоретический текст",
     "url": "https://archive.blogs.harvard.edu/guorui/files/2007/11/weber.pdf",
     "coverage": {
-      "P-02": "Три типа признания легитимного господства и их использование для анализа.",
       "O-11": "Три идеальных типа легитимного господства.",
-      "O-07": "Определение государства через территорию и претензию на монополию легитимного физического принуждения."
+      "O-07": "Определение государства через территорию и претензию на монополию легитимного физического принуждения.",
+      "P-02": "Вводное различение оснований повиновения и претензии на легитимность."
     }
   },
   {
@@ -128,7 +128,7 @@
     "url": "https://plato.stanford.edu/archives/fall2025/entries/legitimacy/",
     "coverage": {
       "O-11": "Различие между описательным признанием и нормативным оправданием политической власти.",
-      "P-02": "Описательная легитимность и нормативные проверки согласия, публичного оправдания и результатов."
+      "P-02": "Эмпирический и нормативный смысл легитимности, согласие и оправдание."
     }
   },
   {
@@ -18925,6 +18925,51 @@
     "url": "https://www.nobelprize.org/uploads/2018/06/ostrom_lecture.pdf#page=28",
     "coverage": {
       "P-01": "Несколько центров принятия решений и эмпирическое исследование общих ресурсов."
+    }
+  },
+  {
+    "id": "P02-REV-REF-01",
+    "title": "Electoral Commission. Results and turnout at the EU referendum",
+    "kind": "Первичный источник",
+    "url": "https://www.electoralcommission.org.uk/research-reports-and-data/our-reports-and-data-past-elections-and-referendums/results-and-turnout-eu-referendum",
+    "coverage": {
+      "P-02": "Действительные голоса за оба варианта, зарегистрированные избиратели, явка и отклонённые бюллетени."
+    }
+  },
+  {
+    "id": "P02-REV-REF-02",
+    "title": "Верховный суд Великобритании. Miller, [2017] UKSC 5",
+    "kind": "Первичный источник",
+    "url": "https://www.supremecourt.uk/cases/uksc-2016-0196",
+    "coverage": {
+      "P-02": "Решение по вопросу полномочия министров уведомить о выходе и краткое изложение доводов."
+    }
+  },
+  {
+    "id": "P02-REV-REF-03",
+    "title": "European Union (Notification of Withdrawal) Act 2017, ст. 1",
+    "kind": "Первичный источник",
+    "url": "https://www.legislation.gov.uk/ukpga/2017/9/section/1/enacted",
+    "coverage": {
+      "P-02": "Парламентский закон, наделивший премьер-министра полномочием уведомить ЕС."
+    }
+  },
+  {
+    "id": "P02-REV-REF-04",
+    "title": "Макс Вебер. Три чистых типа легитимного господства",
+    "kind": "Первичный источник",
+    "url": "https://www.mwg-digital.badw.de/de/dreitypen/",
+    "coverage": {
+      "P-02": "Критическое издание. Легальный, традиционный и харизматический типы господства."
+    }
+  },
+  {
+    "id": "P02-REV-REF-06",
+    "title": "Conceptualizing legitimacy: What to learn from the controversies related to an essentially contested concept",
+    "kind": "Научный обзор",
+    "url": "https://www.frontiersin.org/journals/political-science/articles/10.3389/fpos.2022.867756/full",
+    "coverage": {
+      "P-02": "Изложение трёх уровней Битэма: правила, оправдание общими убеждениями, проявленное согласие."
     }
   }
 ]
