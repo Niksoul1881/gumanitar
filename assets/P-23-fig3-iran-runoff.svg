@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="310" viewBox="0 0 740 310" role="img" aria-labelledby="title description">
+<title id="title">Иран: второй тур, 5 июля 2024</title>
+<desc id="description">Из голосов за двух кандидатов Пезешкиан получил 54,76 процента, Джалили 45,24 процента.</desc>
+<rect width="740" height="310" rx="18" fill="#fbfaf6"/>
+<g font-family="system-ui, sans-serif" fill="#202c39">
+<text x="30" y="46" font-size="26" font-weight="700">Как разделились голоса двух кандидатов</text>
+<text x="30" y="77" font-size="19">Иран, президентские выборы, 5 июля 2024 года</text>
+<text x="30" y="118" font-size="20">Масуд Пезешкиан</text>
+<text x="710" y="118" font-size="20" text-anchor="end" font-weight="700">16 384 403 · 54,76 %</text>
+<rect x="30" y="130" width="680" height="24" rx="6" fill="#e1e7e8"/>
+<rect x="30" y="130" width="372.3" height="24" rx="6" fill="#24776a"/>
+<text x="30" y="194" font-size="20">Саид Джалили</text>
+<text x="710" y="194" font-size="20" text-anchor="end" font-weight="700">13 538 179 · 45,24 %</text>
+<rect x="30" y="206" width="680" height="24" rx="6" fill="#e1e7e8"/>
+<rect x="30" y="206" width="307.7" height="24" rx="6" fill="#536e94"/>
+<text x="30" y="274" font-size="17">Доли среди голосов за двоих, не среди всех бюллетеней</text>
+</g></svg>
