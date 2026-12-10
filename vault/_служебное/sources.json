@@ -13663,5 +13663,140 @@
     "coverage": {
       "H-25": "Официальное факсимиле первой страницы закона о принятии титула."
     }
+  },
+  {
+    "id": "HANSARD-INDIA-COTTON-1896",
+    "title": "Hansard. Indian Cotton Duties, 18 May 1896",
+    "url": "https://api.parliament.uk/historic-hansard/commons/1896/may/18/indian-cotton-duties-1",
+    "kind": "первичный документ, архивный каталог или исследование",
+    "coverage": {
+      "H-26": "Парламентское обсуждение и оглашение возражения Бомбейского президентства."
+    }
+  },
+  {
+    "id": "NARA-CHINESE-EXCLUSION-FACSIMILE",
+    "title": "Chinese Exclusion Act, first sheet, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File%3AChineseexclusionact.JPG",
+    "kind": "первичный документ, архивный каталог или исследование",
+    "coverage": {
+      "H-26": "Факсимиле первого листа, общедоступная репродукция."
+    }
+  },
+  {
+    "id": "GIPE-INDIA-PROGRESS-1902-03",
+    "title": "Statement of the Progress and Condition of India, 1902–03",
+    "url": "https://dspace.gipe.ac.in/xmlui/bitstream/handle/10973/17768/GIPE-014397-1.pdf?isAllowed=y&sequence=3#page=92",
+    "kind": "первичный документ, архивный каталог или исследование",
+    "coverage": {
+      "H-26": "Пошлина на хлопчатобумажные ткани и отличие от режима пряжи."
+    }
+  },
+  {
+    "id": "HANSARD-INDIA-COTTON-1903",
+    "title": "Hansard, Lords Chamber, 10 July 1903",
+    "url": "https://hansard.parliament.uk/Lords/1903-07-10/debates/2a85ef14-ec53-4726-824e-98f766b4f928/LordsChamber",
+    "kind": "первичный документ, архивный каталог или исследование",
+    "coverage": {
+      "H-26": "Ввозная ставка и соответствующий акциз."
+    }
+  },
+  {
+    "id": "NARA-WONG-KIM-ARK-CASE",
+    "title": "National Archives. AAPI Exclusion and the Case of Wong Kim Ark",
+    "url": "https://prologue.blogs.archives.gov/2024/05/22/aapi-exclusion-and-the-case-of-wong-kim-ark/",
+    "kind": "первичный документ, архивный каталог или исследование",
+    "coverage": {
+      "H-26": "Отказ во въезде 1895 года и решение Верховного суда."
+    }
+  },
+  {
+    "id": "NARA-CHINESE-EXCLUSION-ACT-1882",
+    "title": "National Archives. Chinese Exclusion Act, 1882",
+    "url": "https://www.archives.gov/milestone-documents/chinese-exclusion-act",
+    "kind": "первичный документ, архивный каталог или исследование",
+    "coverage": {
+      "H-26": "Текст закона, сроки и категории допуска."
+    }
+  },
+  {
+    "id": "NARA-WONG-KIM-ARK-FILE",
+    "title": "National Archives. Departure Statement of Wong Kim Ark, 1894",
+    "url": "https://www.archives.gov/san-francisco/highlights/wong-kim-ark",
+    "kind": "первичный документ, архивный каталог или исследование",
+    "coverage": {
+      "H-26": "Документы и различие между правилом и его применением."
+    }
+  },
+  {
+    "id": "BOE-EXCHANGE-HISTORY",
+    "title": "Bank of England. The Exchange Equalisation Account",
+    "url": "https://www.bankofengland.co.uk/quarterly-bulletin/1968/q4/the-exchange-equalisation-account---its-origins-and-development",
+    "kind": "первичный документ, архивный каталог или исследование",
+    "coverage": {
+      "H-26": "Первая мировая война, британские переходы 1925 и 1931 годов."
+    }
+  },
+  {
+    "id": "NLA-FIJI-INDENTURE-PASSES",
+    "title": "National Library of Australia. Indian emigration passes to Fiji 1879–1916",
+    "url": "https://www.library.gov.au/research/family-history/family-history-research-guide/indian-emigration-passes-fiji-1879-1916",
+    "kind": "первичный документ, архивный каталог или исследование",
+    "coverage": {
+      "H-26": "Номера пропусков, категории реестров, продолжительность найма и правила возвращения."
+    }
+  },
+  {
+    "id": "LOC-ELLIS-1912-DS14861",
+    "title": "Underwood & Underwood. Immigrants waiting to be transferred, Ellis Island",
+    "url": "https://www.loc.gov/item/97501083/",
+    "kind": "первичный документ, архивный каталог или исследование",
+    "coverage": {
+      "H-26": "Фото и дата, привязка к месту, права на публикацию."
+    }
+  },
+  {
+    "id": "CLEMENS-WILLIAMSON-W8028",
+    "title": "Clemens and Williamson. Where did British Foreign Capital Go?",
+    "url": "https://www.nber.org/papers/w8028",
+    "kind": "первичный документ, архивный каталог или исследование",
+    "coverage": {
+      "H-26": "Неравномерное распределение британских вложений."
+    }
+  },
+  {
+    "id": "MORGENSTERN-GOLD-POINTS",
+    "title": "Morgenstern. The International Solidarity of Money Markets, tables 32 and 33",
+    "url": "https://www.nber.org/system/files/chapters/c9465/c9465.pdf#page=13",
+    "kind": "первичный документ, архивный каталог или исследование",
+    "coverage": {
+      "H-26": "Золотые точки The Economist и монетный паритет, ограничения источника."
+    }
+  },
+  {
+    "id": "BORDO-CAPITAL-MOBILITY-W11383",
+    "title": "Michael D. Bordo. Historical Perspective on Global Imbalances",
+    "url": "https://www.nber.org/system/files/working_papers/w11383/w11383.pdf#page=8",
+    "kind": "первичный документ, архивный каталог или исследование",
+    "coverage": {
+      "H-26": "Финансирование инфраструктуры и накопленные зарубежные активы."
+    }
+  },
+  {
+    "id": "OROURKE-WILLIAMSON-2000-T1",
+    "title": "O’Rourke and Williamson, When Did Globalization Begin?, table 1",
+    "url": "https://www.nber.org/system/files/working_papers/w7632/w7632.pdf#page=36",
+    "kind": "первичный документ, архивный каталог или исследование",
+    "coverage": {
+      "H-26": "Ценовые разрывы и стоимость перевозки на отдельных маршрутах, годы и единицы."
+    }
+  },
+  {
+    "id": "UNESCO-INDENTURED-LABOURERS",
+    "title": "UNESCO. Records of the Indian Indentured Labourers",
+    "url": "https://www.unesco.org/en/memory-world/lac/records-indian-indentured-labourers-1845-1917",
+    "kind": "первичный документ, архивный каталог или исследование",
+    "coverage": {
+      "H-26": "Охват архивного корпуса и места хранения."
+    }
   }
 ]

@@ -779,5 +779,29 @@
     "credit": "Картосхема автора проекта: места, а не реконструкция государственных границ.",
     "url": "https://maps.lib.utexas.edu/maps/historical/shepherd_1911/shepherd-c-161.jpg",
     "license": "Как у главы"
+  },
+  "H-26.svg": {
+    "kind": "data-figure",
+    "credit": "График автора проекта по рис. 2.1A ЭКЛАК на основе оценок Ангуса Мэддисона, Globalization and Development.",
+    "url": "https://documents1.worldbank.org/curated/en/754431468753017344/pdf/271600PAPER0Gl1tion0and0Development.pdf#page=35",
+    "license": "График как у главы. Источник чисел указан."
+  },
+  "H-26-fig2-price-gaps.svg": {
+    "kind": "data-figure",
+    "credit": "График автора проекта по опубликованным оценкам О’Рурка и Уильямсона, NBER WP 7632, таблица 1.",
+    "url": "https://www.nber.org/system/files/working_papers/w7632/w7632.pdf#page=36",
+    "license": "График как у главы. Источник чисел указан."
+  },
+  "H-26-ellis.png": {
+    "kind": "illustrative",
+    "credit": "Underwood & Underwood, 30 октября 1912 года. Library of Congress, LC-DIG-ds-14861.",
+    "url": "https://www.loc.gov/item/97501083/",
+    "license": "No known restrictions on publication"
+  },
+  "H-26-exclusion.png": {
+    "kind": "illustrative",
+    "credit": "Первый лист акта Конгресса от 6 мая 1882 года, National Archives, RG 11, NAID 5752153. Цифровая копия, кадрирование и коррекция контраста по карточке Commons.",
+    "url": "https://commons.wikimedia.org/wiki/File%3AChineseexclusionact.JPG",
+    "license": "Public Domain Mark 1.0"
   }
 }

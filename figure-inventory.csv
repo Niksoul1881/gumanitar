@@ -231,10 +231,13 @@ H-25-mmd3.svg,H-25,mermaid,,,
 H-25-shepherd.png,H-25,illustrative,"Уильям Р. Шеперд, Historical Atlas, 1911, лист 161. Perry-Castañeda Library Map Collection, University of Texas at Austin.",https://maps.lib.utexas.edu/maps/historical/shepherd_1911/shepherd-c-161.jpg,Public domain
 H-25-werner.png,H-25,illustrative,"Антон фон Вернер, третья версия «Провозглашения Германской империи», 1885. Bismarck-Museum Friedrichsruh.",https://commons.wikimedia.org/wiki/File%3AWernerprokla.jpg,Public Domain Mark 1.0
 H-25.svg,H-25,scheme,"Картосхема автора проекта: места, а не реконструкция государственных границ.",https://maps.lib.utexas.edu/maps/historical/shepherd_1911/shepherd-c-161.jpg,Как у главы
+H-26-ellis.png,H-26,illustrative,"Underwood & Underwood, 30 октября 1912 года. Library of Congress, LC-DIG-ds-14861.",https://www.loc.gov/item/97501083/,No known restrictions on publication
+H-26-exclusion.png,H-26,illustrative,"Первый лист акта Конгресса от 6 мая 1882 года, National Archives, RG 11, NAID 5752153. Цифровая копия, кадрирование и коррекция контраста по карточке Commons.",https://commons.wikimedia.org/wiki/File%3AChineseexclusionact.JPG,Public Domain Mark 1.0
+H-26-fig2-price-gaps.svg,H-26,data-figure,"График автора проекта по опубликованным оценкам О’Рурка и Уильямсона, NBER WP 7632, таблица 1.",https://www.nber.org/system/files/working_papers/w7632/w7632.pdf#page=36,График как у главы. Источник чисел указан.
 H-26-mmd1.svg,H-26,mermaid,,,
 H-26-mmd2.svg,H-26,mermaid,,,
 H-26-mmd3.svg,H-26,mermaid,,,
-H-26.svg,H-26,needs-review,,,
+H-26.svg,H-26,data-figure,"График автора проекта по рис. 2.1A ЭКЛАК на основе оценок Ангуса Мэддисона, Globalization and Development.",https://documents1.worldbank.org/curated/en/754431468753017344/pdf/271600PAPER0Gl1tion0and0Development.pdf#page=35,График как у главы. Источник чисел указан.
 H-27-mmd1.svg,H-27,mermaid,,,
 H-27-mmd2.svg,H-27,mermaid,,,
 H-27-mmd3.svg,H-27,mermaid,,,
