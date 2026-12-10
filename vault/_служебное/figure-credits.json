@@ -2299,5 +2299,17 @@
     "credit": "Оценка пилота Route 28 в Бостоне: наблюдаемые изменения будних посадок.",
     "url": "https://content.boston.gov/sites/default/files/file/2022/03/Route28_Report_FINAL_0.pdf#page=11",
     "license": "CC BY 4.0"
+  },
+  "P-19.svg": {
+    "kind": "data-figure",
+    "credit": "V-Dem через Our World in Data, сохранённая выборка P-19-vdem.csv.",
+    "url": "https://ourworldindata.org/grapher/political-corruption-index",
+    "license": "CC BY 4.0"
+  },
+  "P-19-fig3-brazil-audits.svg": {
+    "kind": "data-figure",
+    "credit": "Ферраз и Финан, полный текст статьи, рисунок I: 168 муниципалитетов до и 205 после выборов.",
+    "url": "https://berkeley-econ.github.io/ffinan-site/papers/published/Finan_Audit.pdf",
+    "license": "CC BY 4.0"
   }
 }

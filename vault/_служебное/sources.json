@@ -1288,7 +1288,7 @@
     "url": "https://ourworldindata.org/grapher/political-corruption-index",
     "kind": "данные и исследования",
     "coverage": {
-      "P-19": "Сравнительный ряд политической коррупции Эстонии и Грузии."
+      "P-19": "Центральные оценки политической коррупции V-Dem для Эстонии и Грузии."
     }
   },
   {
@@ -1297,7 +1297,7 @@
     "url": "https://www.cambridge.org/core/books/brokers-voters-and-clientelism/theory-of-brokermediated-distribution/566E9C417004308A8ED42FA33F569A03",
     "kind": "данные и исследования",
     "coverage": {
-      "P-19": "Условный обмен политической поддержки на адресные выгоды и роль посредников."
+      "P-19": "Адресное распределение через посредников и условность политического обмена."
     }
   },
   {
@@ -19868,6 +19868,51 @@
     "url": "https://content.boston.gov/departments/transportation/free-route-23-28-and-29-bus-program",
     "coverage": {
       "P-18": "История программы и ссылка на оценку исходного маршрута."
+    }
+  },
+  {
+    "id": "P19-REV-REF-01",
+    "title": "УНП ООН. Коррупция и Конвенция ООН",
+    "kind": "Справочник",
+    "url": "https://www.unodc.org/e4j/en/anti-corruption/module-3/key-issues/intro.html",
+    "coverage": {
+      "P-19": "Различение определений и конкретных коррупционных правонарушений."
+    }
+  },
+  {
+    "id": "P19-REV-REF-03",
+    "title": "CGU. Жеребьёвки для публичного контроля",
+    "kind": "Первичный источник",
+    "url": "https://www.gov.br/cgu/pt-br/assuntos/auditoria-e-fiscalizacao/programa-de-fiscalizacao-em-entes-federativos/3-ciclo/sorteios-publicos",
+    "coverage": {
+      "P-19": "Начало программы в 2003 году и организация отбора муниципалитетов."
+    }
+  },
+  {
+    "id": "P19-REV-REF-04",
+    "title": "Ферраз и Финан. Exposing Corrupt Politicians",
+    "kind": "Исследование",
+    "url": "https://academic.oup.com/qje/article/123/2/703/1930865",
+    "coverage": {
+      "P-19": "Публикация результатов до или после местных выборов 2004 года."
+    }
+  },
+  {
+    "id": "P19-REV-REF-05",
+    "title": "Ферраз и Финан. Exposing Corrupt Politicians, полный текст",
+    "kind": "Первичный источник",
+    "url": "https://berkeley-econ.github.io/ffinan-site/papers/published/Finan_Audit.pdf",
+    "coverage": {
+      "P-19": "Выборка 168 и 205, заключение о переизбрании в группе с сообщёнными нарушениями."
+    }
+  },
+  {
+    "id": "P19-REV-REF-06",
+    "title": "Авис, Ферраз и Финан. Do Government Audits Reduce Corruption?",
+    "kind": "Исследование",
+    "url": "https://www.journals.uchicago.edu/doi/10.1086/699209",
+    "coverage": {
+      "P-19": "Результаты последующих проверок и правовые действия, относительные изменения."
     }
   }
 ]
