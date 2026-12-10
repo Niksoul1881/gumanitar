@@ -7696,7 +7696,7 @@
     "kind": "Источник",
     "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/culturalidentity/ethnicity/bulletins/nationalidentityenglandandwales/census2021",
     "coverage": {
-      "A-13": "Этничность, национальная идентичность и карта переписи."
+      "A-13": "Сопоставление переписей и ограничения эффекта порядка."
     }
   },
   {
@@ -17547,6 +17547,51 @@
     "url": "https://www.sciencedirect.com/science/article/pii/S0010027720301001",
     "coverage": {
       "A-12": "Повторная проверка границы и методические ограничения."
+    }
+  },
+  {
+    "id": "A13-CENSUS-01",
+    "title": "ONS. Regions December 2021 Boundaries EN BGC",
+    "kind": "Геоданные",
+    "url": "https://www.data.gov.uk/dataset/76acf2b4-e761-4cff-b51e-3a767233ccb2/regions-december-2021-boundaries-en-bgc",
+    "coverage": {
+      "A-13": "Границы девяти английских регионов для карты."
+    }
+  },
+  {
+    "id": "A13-CENSUS-02",
+    "title": "ONS. Local Authority District to Region (April 2021) Lookup in EN",
+    "kind": "Данные",
+    "url": "https://www.data.gov.uk/dataset/d2f01e9c-a288-40d5-b614-ef96aa169eaa/local-authority-district-to-region-april-2021-lookup-in-en",
+    "coverage": {
+      "A-13": "Воспроизводимая агрегация из 309 местных единиц."
+    }
+  },
+  {
+    "id": "A13-CENSUS-03",
+    "title": "ONS. Разработка анкеты переписи 2021",
+    "kind": "Методика",
+    "url": "https://www.ons.gov.uk/census/censustransformationprogramme/questiondevelopment/nationalidentityethnicgrouplanguageandreligionquestiondevelopmentforcensus2021",
+    "coverage": {
+      "A-13": "Порядок вариантов национальной идентичности в Англии и Уэльсе."
+    }
+  },
+  {
+    "id": "A13-CENSUS-04",
+    "title": "ONS TS027. National identity, 2021, версия 3",
+    "kind": "Данные",
+    "url": "https://www.ons.gov.uk/datasets/TS027/editions/2021/versions/3?showAll=national_identity_all",
+    "coverage": {
+      "A-13": "Числа по местным единицам и описания категорий."
+    }
+  },
+  {
+    "id": "A13-CENSUS-05",
+    "title": "ONS. Географические лицензии",
+    "kind": "Методика",
+    "url": "https://www.ons.gov.uk/methodology/geography/licences",
+    "coverage": {
+      "A-13": "Условия переиспользования границ и строки атрибуции."
     }
   }
 ]

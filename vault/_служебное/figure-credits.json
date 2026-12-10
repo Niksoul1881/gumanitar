@@ -1884,5 +1884,11 @@
     "credit": "Авторский график по таблице 1 Винавера и коллег, PNAS, 2007. Разности опубликованных средних, не данные участников.",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1876524/",
     "license": "Авторский график — как у главы."
+  },
+  "A-13-fig4-english-identity.svg": {
+    "kind": "data-figure",
+    "credit": "Авторская карта по ONS TS027, версия 3. Contains OS data © Crown copyright and database right 2021. Contains National Statistics data © Crown copyright and database right 2021.",
+    "url": "https://www.ons.gov.uk/datasets/TS027/editions/2021/versions/3?showAll=national_identity_all",
+    "license": "Геоданные и статистика — Open Government Licence. Авторская карта — как у главы."
   }
 }
