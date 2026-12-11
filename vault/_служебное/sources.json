@@ -25435,5 +25435,14 @@
     "coverage": {
       "P-06": "Пункты 2, 4 и 5: причины ареста, судебный контроль и компенсация."
     }
+  },
+  {
+    "id": "F21-SEP-SIMPLICITY",
+    "title": "Stanford Encyclopedia of Philosophy. Simplicity",
+    "kind": "Философский справочник",
+    "url": "https://plato.stanford.edu/entries/simplicity/",
+    "coverage": {
+      "F-21": "Принцип простоты при прочих равных, синтаксическая простота и онтологическая экономия."
+    }
   }
 ]
