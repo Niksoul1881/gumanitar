@@ -25597,5 +25597,14 @@
     "coverage": {
       "O-08": "Балансирующая обратная связь, цель, наблюдение, ответ и роль задержек, с. 152–153."
     }
+  },
+  {
+    "id": "K04-KAHNEMAN-NOBEL-SYSTEMS",
+    "title": "Daniel Kahneman. Maps of Bounded Rationality, Nobel Lecture",
+    "kind": "Нобелевская лекция",
+    "url": "https://www.nobelprize.org/uploads/2018/06/kahnemann-lecture.pdf#page=2",
+    "coverage": {
+      "K-04": "§ 1 и рис. 1 о режимах мышления, употребление обозначений Становича и Уэста."
+    }
   }
 ]
