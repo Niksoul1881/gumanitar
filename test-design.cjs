@@ -16,6 +16,8 @@ const screens=[
  ['atlas','/#atlas','document.querySelectorAll("#atlas-indicator option").length===4'],
  ['graph','/#graph','!document.querySelector("#graph").hidden'],
  ['route','/#week-12','document.querySelectorAll(".route-week").length===12'],
+ ['weekly-practice','/#week-8','!!document.querySelector("#week-8 > details > summary")'],
+ ['thinker','/#person-locke','!!document.querySelector("#people-list .person-card")'],
  ['search','/','!!document.querySelector("#topics article")']
 ];
 
@@ -122,6 +124,12 @@ async function main(){
      await send('Input.dispatchKeyEvent',{type:'keyDown',...key});
      await send('Input.dispatchKeyEvent',{type:'keyUp',...key});
      await until('document.querySelector("#command-search").open');
+    }
+    if(name==='weekly-practice'){
+     await evaluate('document.querySelector("#week-8 > details > summary").click()');
+     await until('!!document.querySelector("#week-8 > details[open] .callout summary")');
+     await evaluate('document.querySelector("#week-8 .callout .callout summary").click()');
+     await until('!!document.querySelector("#week-8 .callout details[open] p")');
     }
     assert(await evaluate('document.documentElement.scrollWidth<=innerWidth'),name+' overflows at '+width+'px');
     if(width!==360)continue;
