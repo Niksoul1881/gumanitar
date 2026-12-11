@@ -98,9 +98,10 @@
     "license": "CC BY 4.0"
   },
   "E-10.svg": {
-    "kind": "illustrative",
-    "credit": "Учебное сравнение трёх схем выплат при заданном денежном потоке.",
-    "url": "https://github.com/Niksoul1881/gumanitar/commit/e951597a1f0ddf125b0ff3227369e15f323a4f29"
+    "kind": "data-figure",
+    "credit": "Графики учебных выплат. Авторская графика.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
   },
   "E-11.svg": {
     "kind": "illustrative",
@@ -3242,6 +3243,18 @@
     "kind": "data-figure",
     "credit": "Учебная модель. Авторская графика.",
     "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
+  },
+  "E-10-fig3-collateral-loop.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема обратных связей цены, кредита и сделок.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
+  },
+  "E-10-fig5-bls-unemployment.svg": {
+    "kind": "data-figure",
+    "credit": "BLS, месячный ряд UNRATE через FRED. Авторская графика.",
+    "url": "https://fred.stlouisfed.org/data/UNRATE",
     "license": "CC BY 4.0"
   }
 }

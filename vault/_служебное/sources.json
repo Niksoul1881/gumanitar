@@ -632,9 +632,7 @@
     "title": "The Financial Instability Hypothesis",
     "kind": "первичная исследовательская работа",
     "url": "https://www.levyinstitute.org/pubs/wp74.pdf",
-    "coverage": {
-      "E-10": "Режимы финансирования по покрытию выплат и возможный переход к хрупкости."
-    }
+    "coverage": {}
   },
   {
     "id": "MEHRLING-KINDLEBERGER-MINSKY",
@@ -642,7 +640,7 @@
     "kind": "исследовательский обзор",
     "url": "https://www.bu.edu/gdp/files/2023/03/GEGI_WP_059_FIN.pdf",
     "coverage": {
-      "E-10": "Роль кредита и исторический подход к маниям, паникам и кризисам."
+      "E-10": "Различия подходов к исходному сдвигу и накоплению хрупких обязательств, с. 2–5."
     }
   },
   {
@@ -4755,7 +4753,9 @@
     "title": "BLS / FRED. Unemployment Rate, UNRATE",
     "kind": "статистический или исследовательский источник",
     "url": "https://fred.stlouisfed.org/data/UNRATE",
-    "coverage": {}
+    "coverage": {
+      "E-10": "Сезонно скорректированный месячный ряд для рисунка 5."
+    }
   },
   {
     "id": "BLS-RECESSION-2007",
@@ -22929,6 +22929,51 @@
     "url": "https://www.newyorkfed.org/newsevents/news/research/2024/20240206",
     "coverage": {
       "E-09": "Общий остаток 17,50 трлн, прирост остатка 212 млрд и размеры категорий."
+    }
+  },
+  {
+    "id": "E10-REV-REF-01",
+    "title": "Хайман Мински. The Financial Instability Hypothesis, Working Paper 74",
+    "kind": "Первоисточник",
+    "url": "https://www.levyinstitute.org/wp-content/uploads/2024/02/wp74.pdf",
+    "coverage": {
+      "E-10": "Определения трёх режимов и гипотеза накопления хрупкости."
+    }
+  },
+  {
+    "id": "E10-REV-REF-03",
+    "title": "FDIC. Crisis and Response, глава 1",
+    "kind": "Официальная история",
+    "url": "https://www.fdic.gov/sites/default/files/2024-03/chap1_0.pdf",
+    "coverage": {
+      "E-10": "Факторы бума, ухудшение стандартов выдачи и цепочка ипотечного риска."
+    }
+  },
+  {
+    "id": "E10-REV-REF-04",
+    "title": "Federal Reserve History. Subprime Mortgage Crisis",
+    "kind": "Официальная история",
+    "url": "https://www.federalreservehistory.org/essays/subprime-mortgage-crisis",
+    "coverage": {
+      "E-10": "Расширение кредита, секьюритизация и реакция на ипотечный кризис."
+    }
+  },
+  {
+    "id": "E10-REV-REF-05",
+    "title": "BLS. The Recession of 2007–2009, Spotlight on Statistics",
+    "kind": "Официальный обзор",
+    "url": "https://www.bls.gov/spotlight/2012/recession/pdf/recession_bls_spotlight.pdf",
+    "coverage": {
+      "E-10": "Декабрь 2007 — июнь 2009 и последствия для рынка труда."
+    }
+  },
+  {
+    "id": "E10-REV-REF-07",
+    "title": "S&P Dow Jones Indices через FRED. CSUSHPISA, таблица",
+    "kind": "Исторические данные",
+    "url": "https://fred.stlouisfed.org/data/CSUSHPISA",
+    "coverage": {
+      "E-10": "Округлённые точки национального индекса жилья в феврале и декабре 2007 и феврале 2012."
     }
   }
 ]
