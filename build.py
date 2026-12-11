@@ -537,6 +537,9 @@ for id, text in sorted(chapters.items()):
     excerpt = opening[:420].strip()
     if len(opening) > 420:
         excerpt = excerpt.rsplit(" ", 1)[0] + "…"
+    # Keep the actual first paragraph in the initial reader HTML when reasonably sized.
+    # The SEO excerpt remains short and independent of the visible opening.
+    static_opening = opening.strip() if len(opening) <= 1200 else excerpt
     description = excerpt[:155].rsplit(" ", 1)[0] + "…" if len(excerpt) > 155 else excerpt
     description = description or f'{records[id]["title"]}. Глава энциклопедии.'
     link = f"{public_base}read/{id}.html"
@@ -573,7 +576,7 @@ for id, text in sorted(chapters.items()):
     html = html.replace('id="back">← К каталогу</button>', 'id="back">← Назад</button>', 1)
     if len(re.findall(r"^## ", text, re.M)) >= 2:
         html = html.replace('aria-controls="reader-outline-sheet" aria-expanded="false" hidden>', 'aria-controls="reader-outline-sheet" aria-expanded="false" disabled>', 1)
-    html = html.replace('<div id="reading">', f'<div id="reading"><p>{preview_inline(excerpt)}</p>{preview_summary(text)}<noscript><p>Для чтения полной главы включи JavaScript.</p></noscript>', 1)
+    html = html.replace('<div id="reading">', f'<div id="reading"><p>{preview_inline(static_opening)}</p>{preview_summary(text)}<noscript><p>Для чтения полной главы включи JavaScript.</p></noscript>', 1)
     entry_script = '<script defer src="../catalogue.js">'
     preload = f'<link rel="preload" href="../{lesson_index[id]}" as="script" fetchpriority="low">'
     if entry_script not in html:

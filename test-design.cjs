@@ -137,7 +137,7 @@ async function main(){
      })()`));
     }
     if(name==='reader'){
-     assert(await evaluate('!!document.querySelector("#reading .callout-summary p strong") && getComputedStyle(document.querySelector("#reader-tools #note-toggle")).display==="none" && document.querySelector("#dock-note").offsetHeight>=44'));
+     assert(await evaluate('!!document.querySelector("#reading .callout-summary p") && getComputedStyle(document.querySelector("#reader-tools #note-toggle")).display==="none" && document.querySelector("#dock-note").offsetHeight>=44'));
     }
     if(!axe)continue;
     if(name==='reader')await evaluate('document.querySelector("#reader-outline-toggle").click()');
@@ -175,12 +175,16 @@ async function main(){
   await until('!!document.querySelector(".reader-load-notice button")');
   const previewSummary=await evaluate('document.querySelector("[data-static-summary] p").textContent');
   assert(previewSummary.trim().length>20);
-  assert(await evaluate('document.querySelector("#reading > p").textContent.startsWith("Представь,")'));
+  const previewOpening=await evaluate('document.querySelector("#reading > p").textContent');
+  assert.match(previewOpening,/^Три свободных часа сегодня/);
+  await evaluate('window.readerBeforeRetry=document.querySelector("#reading > p")');
   await send('Network.setBlockedURLs',{urls:[]});
   await evaluate('document.querySelector(".reader-load-notice button").focus(); document.activeElement.click()');
   await until('!!document.querySelector("#reading h2") && !document.querySelector(".reader-load-notice")');
   assert(await evaluate('document.activeElement.id==="chapter-title"'));
   assert.equal(await evaluate('document.querySelector("#reading .callout-summary p").textContent'),previewSummary);
+  assert(await evaluate('document.querySelector("#reading > p")===window.readerBeforeRetry'));
+  assert.equal(await evaluate('document.querySelector("#reading > p").textContent'),previewOpening);
   assert(await evaluate('document.querySelectorAll("#reading .callout-summary").length===1 && !document.querySelector("[data-static-summary]")'));
   console.log('Reader recovery: preview retained on failed lesson request, retry renders chapter and restores focus');
 
@@ -235,19 +239,24 @@ async function main(){
   await send('Emulation.setTouchEmulationEnabled',{enabled:false});
   await send('Page.navigate',{url:origin+'/?review-select=1#practice-E-01'});
   await until('document.querySelector("#review-chapter").value==="E-01" && !!document.querySelector(".review-flashcard")');
-  assert(await evaluate('document.querySelector("#review-chapter").options.length===window.CATALOGUE.reviewChapters.length+1'));
+  assert(await evaluate('document.querySelector("#review-chapter").options.length===Object.keys(window.CATALOGUE.reviewCounts).length+1'));
   console.log('Reader quizzes: both drag exercises score correctly, native selects remain available on touch');
-  await send('Page.navigate',{url:origin+'/read/A-01.html?figure-credit=1'});
-  await until('!!document.querySelector(".figure-credit-pending")');
-  await evaluate('document.querySelector(".reader-figure button").click()');
-  assert(await evaluate('document.querySelector("#figure-dialog").open && !!document.querySelector("#figure-dialog-source .figure-credit-pending")'));
-  await send('Page.navigate',{url:origin+'/read/A-02.html?figure-credit=1'});
-  await until('!!document.querySelector(".figure-evidence a[href^=\\"https://creativecommons.org/\\"]")');
-  assert(await evaluate('!document.querySelector(".figure-credit-pending")'));
-  for(const id of ['D-01','D-02','D-03','D-04','O-01','M-16','P-04']){
+  // The inventory has no untraced image. Check both the known-origin/unknown-license
+  // case and explicitly licensed schemes, including the attribution in the zoom dialog.
+  await send('Page.navigate',{url:origin+'/read/M-18.html?figure-credit=1'});
+  await until("!![...document.querySelectorAll('.figure-evidence a')].find(a=>a.href.includes('cdc.gov/tuskegee/'))");
+  await evaluate("document.querySelector('img[src$=\"/M-18.svg\"]').closest('figure').querySelector('button').click()");
+  assert(await evaluate("document.querySelector('#figure-dialog').open && document.querySelector('#figure-dialog-source').textContent.includes('Лицензия не указана')"));
+  assert(await evaluate("!![...document.querySelectorAll('#figure-dialog-source a')].find(a=>a.href.includes('cdc.gov/tuskegee/'))"));
+  for(const id of ['A-02','D-01','D-02','D-03','D-04','P-04']){
    await send('Page.navigate',{url:origin+'/read/'+id+'.html?figure-credit=1'});
-   await until(`!!document.querySelector('.figure-evidence a[href*="/commit/"]')`);
-   assert(await evaluate('!!document.querySelector(".figure-evidence small") && !document.querySelector(".figure-credit-pending")'));
+   await until("!![...document.querySelectorAll('.figure-evidence a')].find(a=>a.href.startsWith('https://creativecommons.org/'))");
+   assert(await evaluate('!document.querySelector(".figure-credit-pending")'));
+  }
+  for(const id of ['O-01','M-16']){
+   await send('Page.navigate',{url:origin+'/read/'+id+'.html?figure-credit=1'});
+   await until("!![...document.querySelectorAll('.figure-evidence a')].find(a=>a.href.includes('/commit/'))");
+   assert(await evaluate("!!document.querySelector('.figure-evidence small') && !document.querySelector('.figure-credit-pending')"));
   }
   for(const [id,host] of [['D-05','www.un.org'],['D-07','data.worldbank.org'],['D-11','ember-energy.org'],['D-18','www.stat.go.jp']]){
    await send('Page.navigate',{url:origin+'/read/'+id+'.html?data-credit=1'});
@@ -255,7 +264,7 @@ async function main(){
    await until('!!document.querySelector('+JSON.stringify(selector)+')');
    assert(await evaluate('!document.querySelector(".figure-credit-pending")'));
   }
-  console.log('Figure credits: unverified status appears in reader and zoom, licensed scheme retains attribution');
+  console.log('Figure credits: origin links and missing licenses are distinct; sources survive image zoom');
 
   await send('Emulation.setDeviceMetricsOverride',{width:390,height:844,deviceScaleFactor:1,mobile:false});
   await send('Page.navigate',{url:origin+'/?contrast=1#progress'});

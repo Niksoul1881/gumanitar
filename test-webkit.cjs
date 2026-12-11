@@ -45,9 +45,8 @@ const mime={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=u
   await visit('/area/E.html','#area-steps li');
   assert.equal(await page.locator('#area-start').getAttribute('href'),'#O-09');
   await visit('/read/D-14.html','#reading h2');
-  const sourceItem=page.locator('#reading li').filter({hasText:'Опыт передаётся через общие проекты'});
-  await sourceItem.locator('a').waitFor();
-  assert.equal(await sourceItem.locator('strong').innerText(),'Обучение.');
+  const sourceItem=page.locator('#reading li').filter({hasText:'Три механизма агломерации: совместное использование, подбор и обучение.'});
+  await sourceItem.getByRole('link',{name:/Duranton и Puga/}).waitFor();
   assert.equal(await sourceItem.locator('a').getAttribute('href'),'https://www.nber.org/papers/w9931');
   const blocks=await page.evaluate(()=>{
    const fragment=document.createElement('div');
@@ -76,6 +75,23 @@ const mime={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=u
   assert.equal(blocks.hasUnsafe,false);
   assert.match(blocks.literal,/<b>текст<\/b>/);
   console.log('WebKit reader: list, table and callout inline formatting');
+
+  await page.addInitScript(()=>{
+   if(!/\/read\/(E-01|A-02)\.html$/.test(location.pathname))return;
+   const watch=new MutationObserver(()=>{
+    const opening=document.querySelector('#reading > p');
+    if(opening){window.initialReaderParagraph=opening;watch.disconnect();}
+   });
+   watch.observe(document,{subtree:true,childList:true});
+  });
+  for(const id of ['E-01','A-02']){
+   await visit('/read/'+id+'.html','#reading .exercise-editor');
+   assert(await page.evaluate(()=>!!window.initialReaderParagraph&&
+    window.initialReaderParagraph===document.querySelector('#reading > p')),
+    'The initial paragraph was replaced during reader setup: '+id);
+   assert.equal(await page.locator('#reading .exercise-editor').count(),20);
+  }
+  console.log('WebKit direct reader: original first paragraph survives full lesson setup');
 
   await visit('/read/A-02.html','#reading h2');
   await page.locator('.sidenote-marker').first().tap();
