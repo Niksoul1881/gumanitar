@@ -363,5 +363,126 @@
       "BLS-WOMENS-EARNINGS-2023"
     ],
     "scope": "lesson"
+  },
+  "E-03-fig5-henry-hub": {
+    "chapter": "E-03",
+    "file": "E-03-henry-hub-2021-02.csv",
+    "period": "day",
+    "axis": "date",
+    "columns": [
+      "usd_per_mmbtu"
+    ],
+    "unit": "долл. США за млн БТЕ",
+    "labels": [
+      "Спотовая цена Henry Hub"
+    ],
+    "sources": [
+      "E03-REV-REF-02"
+    ],
+    "scope": "lesson"
+  },
+  "E-10-fig5-bls-unemployment": {
+    "chapter": "E-10",
+    "file": "E-10-bls-unrate-2007-2010.csv",
+    "period": "month",
+    "axis": "date",
+    "columns": [
+      "unemployment_pct"
+    ],
+    "unit": "% рабочей силы",
+    "labels": [
+      "Безработица в США"
+    ],
+    "sources": [
+      "BLS-FRED-UNRATE"
+    ],
+    "scope": "lesson"
+  },
+  "E-13-fig4-bls-u3-u6": {
+    "chapter": "E-13",
+    "file": "E-13-bls-cps-apr2020-vintage.csv",
+    "period": "month",
+    "columns": [
+      "u3_pct",
+      "u6_pct"
+    ],
+    "unit": "%",
+    "labels": [
+      "Безработица U-3",
+      "Расширенная недоиспользованность рабочей силы U-6"
+    ],
+    "sources": [
+      "E28-REV-11"
+    ],
+    "scope": "lesson"
+  },
+  "E-13-fig5-bls-participation": {
+    "chapter": "E-13",
+    "file": "E-13-bls-cps-apr2020-vintage.csv",
+    "period": "month",
+    "columns": [
+      "participation_pct",
+      "employment_population_pct"
+    ],
+    "unit": "% населения по определению BLS",
+    "labels": [
+      "Участие в рабочей силе",
+      "Доля занятых"
+    ],
+    "sources": [
+      "E28-REV-11"
+    ],
+    "scope": "lesson"
+  },
+  "E-22-fig5-fred-sterling": {
+    "chapter": "E-22",
+    "file": "E-22-sterling-fred-exusuk.csv",
+    "period": "month",
+    "axis": "observation_date",
+    "columns": [
+      "EXUSUK"
+    ],
+    "unit": "долл. США за фунт",
+    "labels": [
+      "Цена фунта"
+    ],
+    "sources": [
+      "E22-REV-REF-09"
+    ],
+    "scope": "lesson"
+  },
+  "E-30-fig3-wti": {
+    "chapter": "E-30",
+    "file": "E-30-wti.csv",
+    "period": "day",
+    "axis": "date",
+    "columns": [
+      "wti_front_month_close_usd_per_bbl"
+    ],
+    "unit": "долл. США за баррель",
+    "labels": [
+      "Закрытие ближайшего фьючерса WTI"
+    ],
+    "sources": [
+      "E30-REV-01"
+    ],
+    "scope": "lesson"
+  },
+  "H-39": {
+    "chapter": "H-39",
+    "file": "H-39-UNRATE.csv",
+    "period": "month",
+    "axis": "observation_date",
+    "columns": [
+      "UNRATE"
+    ],
+    "unit": "% рабочей силы",
+    "labels": [
+      "Безработица в США"
+    ],
+    "sources": [
+      "FRED-UNRATE"
+    ],
+    "scope": "lesson"
   }
 }

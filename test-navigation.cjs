@@ -48,15 +48,22 @@ for(const [id,chart] of [...Object.entries(env.window.CATALOGUE.charts),...chapt
  if(chart.series){
   const years=Array.from(new Set(csv.map(row=>Number(row[1])))).sort((a,b)=>a-b);
   assert.deepEqual(rows,years.map(year=>[year,...chart.series.map(country=>Number(csv.find(row=>row[0]===country&&Number(row[1])===year)[2]))]),chart.file);
- }else if(chart.period==='month'){
-  assert.equal(chart.chapter,'O-10');
+ }else if(chart.period==='month'||chart.period==='day'){
+  assert(chart.chapter);
   assert.deepEqual(rows,csv.map(row=>{
    const [year,month]=row[0].split('-').map(Number);
-   return [year*12+month-1,...chart.columnIndices.map(i=>row[i].trim()===''?null:Number(row[i]))];
+   const period=chart.period==='month'?year*12+month-1:Date.parse(row[0]+'T00:00:00Z')/864e5;
+   return [period,...chart.columnIndices.map(i=>row[i].trim()===''?null:Number(row[i]))];
   }),chart.file);
  }else assert.deepEqual(rows,csv.map(row=>row.map(cell=>cell.trim()===''?null:Number(cell))),chart.file);
 }
 assert.equal(vm.runInContext("chartRows({rows:[[2000,1],[2001,2]]})[1][1]",env),2);
+const rawDateCase=(chapter,figure)=>JSON.parse(vm.runInContext('JSON.stringify(chartRows(fullChart('+
+ JSON.stringify(figure)+',window.LESSON_FIGURES['+JSON.stringify(chapter)+']['+JSON.stringify(figure+'.svg')+'].chart)))',env));
+const hh=rawDateCase('E-03','E-03-fig5-henry-hub');
+const wti=rawDateCase('E-30','E-30-fig3-wti');
+assert.deepEqual(hh.find(([date])=>date===Date.UTC(2021,1,15)/864e5),[Date.UTC(2021,1,15)/864e5,null]);
+assert.deepEqual(wti.find(([date])=>date===Date.UTC(2020,3,20)/864e5),[Date.UTC(2020,3,20)/864e5,-37.63]);
 const testBreaks={labels:['Срез'],bounds:[0,6],breaks:[2002],sources:[],unit:'доля',raw:'year,value\n2000,1\n2001,2\n2002,4\n2003,5\n'};
 const brokenChart=vm.runInContext("chartExplorer('T-00','Разрыв',"+JSON.stringify(testBreaks)+")",env);
 brokenChart.open=true;brokenChart.ontoggle();

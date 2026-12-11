@@ -1,5 +1,6 @@
 from collections import Counter
 from pathlib import Path
+from datetime import date
 from math import ceil, isfinite, pi, sin, cos
 from html import escape
 from struct import unpack
@@ -173,21 +174,25 @@ for id, chart in charts.items():
     if chart.get("scope") is not None:
         assert chart["scope"] == "lesson" and chart.get("chapter") in chapters
 
-    assert period in {"year", "month"}
+    assert period in {"year", "month", "day"}
     dataset, = (vault / "01_Области").rglob(chart["file"])
     raw = dataset.read_text(encoding="utf-8")
     fields, *values = list(csv.reader(raw.splitlines()))
-    if period == "month":
-        assert fields[0] == "month" and len(fields) == len(set(fields))
+    if period in {"month", "day"}:
+        assert fields[0] == chart.pop("axis",period) and len(fields) == len(set(fields))
         assert not chart.get("series") and not chart.get("breaks")
         cols = [fields.index(name) for name in chart.pop("columns")]
         assert cols and len(cols) == len(set(cols)) == len(chart["labels"]) and 0 not in cols
         assert len(values) >= 2 and all(len(row) == len(fields) for row in values)
-        assert all(re.fullmatch(r"[1-9][0-9]{3}-(?:0[1-9]|1[0-2])", row[0]) for row in values)
+        axis_format = (r"[1-9][0-9]{3}-(?:0[1-9]|1[0-2])(?:-01)?" if period == "month"
+                       else r"[1-9][0-9]{3}-(?:0[1-9]|1[0-2])-[0-9]{2}")
+        assert all(re.fullmatch(axis_format, row[0]) for row in values), chart["file"]
+        axis_days = (date.fromisoformat(row[0] if len(row[0])==10 else row[0]+"-01") for row in values)
+        axis = [day.year*12+day.month-1 if period=="month" else (day-date(1970,1,1)).days for day in axis_days]
         chart["columnIndices"] = cols
-        chart["rows"] = [[int(row[0][:4])*12 + int(row[0][-2:])-1,
-                          *(float(row[i]) if row[i].strip() else None for i in cols)] for row in values]
-        assert all(any(value is not None for value in row[1:]) for row in chart["rows"])
+        chart["rows"] = [[key, *(float(row[i]) if row[i].strip() else None for i in cols)]
+                         for key,row in zip(axis,values)]
+        assert sum(any(value is not None for value in row[1:]) for row in chart["rows"]) >= 2
         assert all(any(row[i] is not None for row in chart["rows"]) for i in range(1,len(cols)+1))
     elif series := chart.get("series"):
         assert fields[:2] == ["country", "year"] and len(fields) == 3

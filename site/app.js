@@ -1389,10 +1389,11 @@ function chartRows(chart){
    grid.get(y).set(country,Number(value));
   }
   rows=[...grid].sort(([a],[b])=>a-b).map(([y,points])=>[y,...chart.series.map(country=>points.get(country))]);
- }else if(chart.period==='month'){
+ }else if(chart.period==='month'||chart.period==='day'){
   rows=values.map(row=>{
    const [y,m]=row[0].split('-').map(Number);
-   return [y*12+m-1,...chart.columnIndices.map(i=>row[i].trim()===''?null:Number(row[i]))];
+   const period=chart.period==='month'?y*12+m-1:Date.parse(row[0]+'T00:00:00Z')/864e5;
+   return [period,...chart.columnIndices.map(i=>row[i].trim()===''?null:Number(row[i]))];
   });
  }else rows=values.map(row=>row.map(cell=>cell.trim()===''?null:Number(cell)));
  parsedChartRows.set(chart,rows);
@@ -1417,8 +1418,10 @@ function chartExplorer(id,title,chart){
 }
 function mountChart(group,id,title,chart){
  const {labels}=chart, rows=chartRows(chart), first=rows[0][0], last=rows.at(-1)[0], all=rows.flatMap(row=>row.slice(1)).filter(Number.isFinite);
- const monthly=chart.period==='month', monthFmt=monthly?new Intl.DateTimeFormat('ru-RU',{year:'numeric',month:'short',timeZone:'UTC'}):null;
- const dateText=n=>monthFmt?monthFmt.format(new Date(Date.UTC(Math.floor(n/12),n%12,1))):String(n);
+ const monthly=chart.period==='month', daily=chart.period==='day';
+ const dateFmt=monthly||daily?new Intl.DateTimeFormat('ru-RU',{year:'numeric',month:'short',...(daily?{day:'numeric'}:{}),timeZone:'UTC'}):null;
+ const dateText=n=>dateFmt?dateFmt.format(new Date(daily?n*864e5:Date.UTC(Math.floor(n/12),n%12,1))):String(n);
+ const periodLabel=daily?'Дата':monthly?'Месяц':'Год';
  const [min,max]=chart.bounds||[Math.min(0,...all),Math.max(0,...all)], span=max-min||1;
  const x=year=>70+(year-first)/(last-first)*510, y=v=>207-(v-min)/span*166;
  const fmt=new Intl.NumberFormat('ru-RU',{maximumFractionDigits:3});
@@ -1461,7 +1464,7 @@ function mountChart(group,id,title,chart){
  }
  chartSvg.append(...dots);
  if(labels.length>1)group.append(legends);
- const label=el('label',monthly?'Месяц наблюдения':'Год наблюдения'), range=el('input',''), year=el('output',''), values=el('ul','');
+ const label=el('label',(daily?'Дата':periodLabel)+' наблюдения'), range=el('input',''), year=el('output',''), values=el('ul','');
  range.type='range';range.min='0';range.max=String(rows.length-1);range.step='1';range.value=range.max;
  label.append(range); values.className='data-values';
  values.setAttribute('aria-live','polite');
@@ -1496,7 +1499,7 @@ function mountChart(group,id,title,chart){
  const details=el('details',''), wrap=el('div',''), table=el('table',''), header=el('tr','');
  details.append(el('summary','Таблица всех значений'));configureTableRegion(wrap,'Числа для графика: '+title);
  table.append(el('caption',chart.unit));
- for(const name of [monthly?'Месяц':'Год',...labels]){const cell=el('th',name);cell.setAttribute('scope','col');header.append(cell);}
+ for(const name of [periodLabel,...labels]){const cell=el('th',name);cell.setAttribute('scope','col');header.append(cell);}
  table.append(header);
  for(const values of rows){
   const row=el('tr','');
