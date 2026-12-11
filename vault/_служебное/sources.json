@@ -25606,5 +25606,23 @@
     "coverage": {
       "K-04": "§ 1 и рис. 1 о режимах мышления, употребление обозначений Становича и Уэста."
     }
+  },
+  {
+    "id": "H24-SCHUMPETER-CREATIVE-DESTRUCTION",
+    "title": "Joseph Schumpeter. Capitalism, Socialism and Democracy, ch. VII",
+    "kind": "Первичный текст",
+    "url": "https://richard-langlois.uconn.edu/home/teaching/econ-5463-the-economics-of-organization/capitalism-socialism-and-democracy/",
+    "coverage": {
+      "H-24": "Определение созидательного разрушения и динамической перестройки отраслей."
+    }
+  },
+  {
+    "id": "H24-ACEMOGLU-JOHNSON-HANDLOOM",
+    "title": "Acemoglu and Johnson. Learning from Ricardo and Thompson",
+    "kind": "Научный обзор",
+    "url": "https://economics.mit.edu/sites/default/files/2024-10/Learning%20from%20Ricardo%20and%20Thompson%20-%20Machinery%20and%20Labor%20in%20the%20Early%20Industrial%20Revolution%20-%20and%20in%20the%20Age%20of%20AI.pdf",
+    "coverage": {
+      "H-24": "С. 599, 609–611. Механизация прядения и ткачества, оценки численности ручных ткачей и их реальных заработков."
+    }
   }
 ]
