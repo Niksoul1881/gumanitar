@@ -286,6 +286,8 @@ for name, credit in figure_credits.items():
     if rights_url is not None and (not isinstance(rights_url, str) or not rights_url.startswith("https://")
                                    or not credit.get("license")):
         raise ValueError(f"Invalid rights evidence: {name}")
+    if "rightsScope" in credit and (credit["rightsScope"] != "source-only" or not rights_url):
+        raise ValueError(f"Invalid rights scope: {name}")
     references = credit.get("references", [])
     if not isinstance(references, list) or any(
         not isinstance(ref, dict) or not isinstance(ref.get("label"), str) or not ref["label"].strip()
@@ -305,7 +307,8 @@ with (root / "figure-inventory.csv").open("w", encoding="utf-8", newline="") as 
         inherited = "как у главы" in license_text.casefold()
         specific_part = bool(re.search(r"natural earth|public domain|общественное достояние|open government licence",
                                        license_text, re.I))
-        partial = (inherited and specific_part) or "условия для цифровой копии не указаны" in license_text
+        source_only = credit.get("rightsScope") == "source-only"
+        partial = source_only or (inherited and specific_part) or "условия для цифровой копии не указаны" in license_text
         rights_status = "partial" if partial else "specified" if license_text and not inherited else "not-recorded"
         writer.writerow([name, " ".join(sorted(figure_chapters[name])), kind, credit.get("credit", ""), source,
                          license_text if rights_status != "not-recorded" else "", credit.get("rightsUrl", ""), rights_status])

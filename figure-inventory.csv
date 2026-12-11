@@ -2,7 +2,7 @@ asset,chapters,provenance,credit,source,license,rights_url,rights_status
 A-01.svg,A-01,scheme,"Авторская схема видимого действия, контекста и интерпретации.",https://openstax.org/books/introduction-anthropology/pages/3-2-the-winkiness-of-culture,,,not-recorded
 A-02-fig4-observed.svg,A-02,data-figure,"Авторский график по наблюдениям Geertz. Deep Play, с. 69 в переиздании 2005 года.",https://www.sas.rochester.edu/psc/clarke/214/Geertz72.pdf#page=14,CC BY 4.0 для авторского графика.,,specified
 A-02.svg,A-02,scheme,Авторская схема по подходам Малиновского и Гирца,https://creativecommons.org/licenses/by/4.0/,CC BY 4.0,,specified
-A-03-fig4-census-households.svg,A-03,data-figure,"Авторский график по ONS, Families in England and Wales, раздел 6.",https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/families/articles/familiesinenglandandwales/census2021,,,not-recorded
+A-03-fig4-census-households.svg,A-03,data-figure,"Авторский график по ONS, Families in England and Wales, раздел 6. Contains public sector information licensed under the Open Government Licence v3.0.",https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/families/articles/familiesinenglandandwales/census2021,Данные переписи ONS — Open Government Licence v3.0. Лицензия на оформление проекта не указана.,https://www.ons.gov.uk/methodology/geography/licences,partial
 A-04-fig3-mailing.svg,A-04,data-figure,"Авторский график по Falk, 2007, Gift-Exchange in the Field, таблица I.",https://www.iza.org/files/ectra_falk_gift-exchange.pdf#page=5,,,not-recorded
 A-05-fig4-synchrony.svg,A-05,data-figure,"Авторский график по Wiltermuth & Heath (2009), Study 1.",https://www2.psych.ubc.ca/~schaller/Psyc591Readings/WiltermuthHeath2009.pdf#page=2,,,not-recorded
 A-06-mmd1.svg,A-06,scheme,"Авторская схема по двум текстам Гесиода (Теогония, 535–616; Труды и дни, 42–105).",https://chs.harvard.edu/primary-source/hesiod-theogony-sb/,,,not-recorded
@@ -295,14 +295,14 @@ H-10-mmd2.svg,H-10,mermaid,,,,,not-recorded
 H-10-mmd3.svg,H-10,mermaid,,,,,not-recorded
 H-10-mmd4.svg,H-10,mermaid,,,,,not-recorded
 H-10-sanvitale.png,H-10,illustrative,Шэрон Моллерус (Sharon Mollerus) · мозаика с Юстинианом и сопровождающими в Сан-Витале. Конвертация в PNG без кадрирования.,"https://commons.wikimedia.org/wiki/File:Mosaic_of_Emperor_Justinian,_Basilica_of_San_Vitale,_Ravenna_(6098678686).jpg",CC BY 2.0,,specified
-H-10.svg,H-10,scheme,Карта автора проекта по современной береговой основе Natural Earth. Исторические границы не показаны.,https://www.naturalearthdata.com/downloads/50m-physical-vectors/50m-land/,Основа Natural Earth — public domain; оформление — как у главы,,partial
+H-10.svg,H-10,scheme,Карта автора проекта по современной береговой основе Natural Earth. Исторические границы не показаны.,https://www.naturalearthdata.com/downloads/50m-physical-vectors/50m-land/,Подложка Natural Earth — общественное достояние. Лицензия на оформление проекта не указана.,https://www.naturalearthdata.com/about/terms-of-use/,partial
 H-11-abbasid.png,H-11,illustrative,The Metropolitan Museum of Art · объект 457626. Преобразование в PNG без кадрирования.,https://www.metmuseum.org/art/collection/search/457626,Public Domain,,specified
 H-11-fig3-clocks.svg,H-11,data-figure,"График автора проекта по PERF 558, музейным обзорам The Met и двум каталогам монет. Ссылки есть в главе.",https://www.islamic-awareness.org/history/islam/papyri/perf558,,,not-recorded
 H-11-mmd1.svg,H-11,mermaid,,,,,not-recorded
 H-11-mmd2.svg,H-11,mermaid,,,,,not-recorded
 H-11-mmd3.svg,H-11,mermaid,,,,,not-recorded
 H-11-umayyad.png,H-11,illustrative,"Лутц-Юрген Любке · Берлинский Мюнцкабинет, предмет 18205131, обе стороны. Снимки сведены в пару.",https://ikmk.smb.museum/object?id=18205131&lang=en,Public Domain Mark 1.0,,specified
-H-11.svg,H-11,scheme,Карта автора проекта по современной береговой основе Natural Earth. Без исторических границ.,https://www.naturalearthdata.com/downloads/50m-physical-vectors/50m-land/,Основа Natural Earth — public domain; оформление — как у главы,,partial
+H-11.svg,H-11,scheme,Карта автора проекта по современной береговой основе Natural Earth. Без исторических границ.,https://www.naturalearthdata.com/downloads/50m-physical-vectors/50m-land/,Подложка Natural Earth — общественное достояние. Лицензия на оформление проекта не указана.,https://www.naturalearthdata.com/about/terms-of-use/,partial
 H-12-mmd1.svg,H-12,mermaid,,,,,not-recorded
 H-12-mmd2.svg,H-12,mermaid,,,,,not-recorded
 H-12-mmd3.svg,H-12,mermaid,,,,,not-recorded
@@ -316,14 +316,14 @@ H-13-mmd2.svg,H-13,mermaid,,,,,not-recorded
 H-13-mmd3.svg,H-13,mermaid,,,,,not-recorded
 H-13-paiza.png,H-13,illustrative,"The Metropolitan Museum of Art · 1993.256, пайцза Юань. Перевод в PNG без кадрирования.",https://www.metmuseum.org/art/collection/search/39624,Public Domain,,specified
 H-13-shahnama.png,H-13,illustrative,"The Metropolitan Museum of Art · 33.70, лист «Похороны Исфандияра». Перевод в PNG без кадрирования.",https://www.metmuseum.org/art/collection/search/448938,Public Domain,,specified
-H-13.svg,H-13,scheme,"Карта автора проекта по Natural Earth. Показывает ориентиры, не маршруты или границы.",https://www.naturalearthdata.com/downloads/50m-physical-vectors/50m-land/,Основа Natural Earth — public domain; оформление — как у главы,,partial
+H-13.svg,H-13,scheme,"Карта автора проекта по Natural Earth. Показывает ориентиры, не маршруты или границы.",https://www.naturalearthdata.com/downloads/50m-physical-vectors/50m-land/,Подложка Natural Earth — общественное достояние. Лицензия на оформление проекта не указана.,https://www.naturalearthdata.com/about/terms-of-use/,partial
 H-14-changsha.png,H-14,illustrative,"The Metropolitan Museum of Art · 1986.97.3, чаша с птицей. Образец для сравнения, не Белитунг. Перевод в PNG без кадрирования.",https://www.metmuseum.org/art/collection/search/42399,Public Domain,,specified
 H-14-fig3-belitungsurvey.svg,H-14,data-figure,"График автора по двум опубликованным группам поднятого груза, каталог Smithsonian.",https://asia.si.edu/wp-content/uploads/2023/06/shipwrecked-01-intro.pdf#page=21,,,not-recorded
 H-14-mmd1.svg,H-14,mermaid,,,,,not-recorded
 H-14-mmd2.svg,H-14,mermaid,,,,,not-recorded
 H-14-mmd3.svg,H-14,mermaid,,,,,not-recorded
 H-14-nishapur.png,H-14,illustrative,"The Metropolitan Museum of Art · 40.170.455a, b, фрагмент китайского кувшина из Нишапура. Перевод в PNG без кадрирования.",https://www.metmuseum.org/art/collection/search/450127,Public Domain,,specified
-H-14.svg,H-14,scheme,"Карта автора проекта по Natural Earth. Места разных этапов, не маршруты одной партии.",https://www.naturalearthdata.com/downloads/50m-physical-vectors/50m-land/,Основа Natural Earth — public domain; оформление — как у главы,,partial
+H-14.svg,H-14,scheme,"Карта автора проекта по Natural Earth. Места разных этапов, не маршруты одной партии.",https://www.naturalearthdata.com/downloads/50m-physical-vectors/50m-land/,Подложка Natural Earth — общественное достояние. Лицензия на оформление проекта не указана.,https://www.naturalearthdata.com/about/terms-of-use/,partial
 H-15-fig4-pollen-windows.svg,H-15,data-figure,График автора по интервалам сравнения из методики Издебского и соавторов. Не график смертности.,https://www.nature.com/articles/s41559-021-01652-4.pdf#page=7,,,not-recorded
 H-15-mmd1.svg,H-15,mermaid,,,,,not-recorded
 H-15-mmd2.svg,H-15,mermaid,,,,,not-recorded
@@ -335,13 +335,13 @@ H-16-mmd1.svg,H-16,mermaid,,,,,not-recorded
 H-16-mmd2.svg,H-16,mermaid,,,,,not-recorded
 H-16-mmd3.svg,H-16,mermaid,,,,,not-recorded
 H-16-srebrenik.png,H-16,illustrative,"Лутц-Юрген Любке · Берлинский Мюнцкабинет, предмет 18216120, обе стороны. Снимки сведены в пару.",https://ikmk.smb.museum/object_print.php?id=18216120&lang=de,Public Domain Mark 1.0,,specified
-H-16.svg,H-16,scheme,Карта автора проекта по Natural Earth и отдельная шкала дат. Не средневековые границы.,https://www.naturalearthdata.com/downloads/50m-physical-vectors/50m-land/,Основа Natural Earth — public domain; оформление — как у главы,,partial
+H-16.svg,H-16,scheme,Карта автора проекта по Natural Earth и отдельная шкала дат. Не средневековые границы.,https://www.naturalearthdata.com/downloads/50m-physical-vectors/50m-land/,Подложка Natural Earth — общественное достояние. Лицензия на оформление проекта не указана.,https://www.naturalearthdata.com/about/terms-of-use/,partial
 H-17-fig5-fredensborg.svg,H-17,data-figure,"Схема автора по записи судового помощника Fredensborg в публикации KUBEN. Апрель 1768, один учёт при отправлении.",https://www.kubenarendal.no/publikasjoner/fredensborgs-siste-reise/23-april-1768-farvel-gullkysten/,,,not-recorded
 H-17-mill.png,H-17,illustrative,"Ричард Лигон, 1657, вклейка напротив с. 84, лист 2. Цифровая копия Newberry Library.",https://collections.newberry.org/archive/A-true---exact-history-of-the-island-of-Barbados---illustrated-with-a-mapp-of-the-island--as-also-the-principall-trees-and-plants-there--set-forth-in----2KXJ8ZSIR70LQ.html,No Copyright – United States,,specified
 H-17-mmd1.svg,H-17,mermaid,,,,,not-recorded
 H-17-mmd2.svg,H-17,mermaid,,,,,not-recorded
 H-17-mmd3.svg,H-17,mermaid,,,,,not-recorded
-H-17.svg,H-17,scheme,"Карта автора проекта по современной береговой основе Natural Earth. Обобщённые направления, не маршруты или объёмы.",https://www.naturalearthdata.com/downloads/50m-physical-vectors/50m-land/,Основа Natural Earth — public domain; оформление — как у главы,,partial
+H-17.svg,H-17,scheme,"Карта автора проекта по современной береговой основе Natural Earth. Обобщённые направления, не маршруты или объёмы.",https://www.naturalearthdata.com/downloads/50m-physical-vectors/50m-land/,Подложка Natural Earth — общественное достояние. Лицензия на оформление проекта не указана.,https://www.naturalearthdata.com/about/terms-of-use/,partial
 H-18-mmd1.svg,H-18,mermaid,,,,,not-recorded
 H-18-mmd2.svg,H-18,mermaid,,,,,not-recorded
 H-18-mmd3.svg,H-18,mermaid,,,,,not-recorded
@@ -912,10 +912,10 @@ S-20.svg,S-20,scheme,Авторская схема разности долей �
 S-21-fig2-school.svg,S-21,data-figure,"Авторский график по отчёту GAO-18-258, государственные школы 2013/14.",https://www.gao.gov/products/gao-18-258,,,not-recorded
 S-21.svg,S-21,scheme,Авторская схема трёх объяснительных перспектив.,https://openstax.org/books/introduction-sociology-3e/pages/1-3-theoretical-perspectives-in-sociology,,,not-recorded
 S-22.svg,S-22,scheme,Авторская схема пяти вопросов о действии и отдельной проверки полномочия.,https://plato.stanford.edu/entries/authority/,,,not-recorded
-X-01-map.png,X-01,data-figure,"Natural Earth, физические векторы 1:50 млн · карта проекта",https://www.naturalearthdata.com/downloads/50m-physical-vectors/,Данные Natural Earth — общественное достояние.,,specified
+X-01-map.png,X-01,data-figure,"Natural Earth, физические векторы 1:50 млн · карта проекта",https://www.naturalearthdata.com/downloads/50m-physical-vectors/,Подложка Natural Earth — общественное достояние. Лицензия на оформление проекта не указана.,https://www.naturalearthdata.com/about/terms-of-use/,partial
 X-01-mmd1.svg,X-01,mermaid,,,,,not-recorded
 X-01-mmd2.svg,X-01,mermaid,,,,,not-recorded
-X-02-map.png,X-02,data-figure,"Natural Earth, физическая подложка и координаты городов · карта проекта",https://www.naturalearthdata.com/about/terms-of-use/,Данные Natural Earth — общественное достояние.,,specified
+X-02-map.png,X-02,data-figure,"Natural Earth, физическая подложка и координаты городов · карта проекта",https://www.naturalearthdata.com/about/terms-of-use/,Подложка Natural Earth — общественное достояние. Лицензия на оформление проекта не указана.,https://www.naturalearthdata.com/about/terms-of-use/,partial
 X-02-mmd1.svg,X-02,mermaid,,,,,not-recorded
 X-02-mmd2.svg,X-02,mermaid,,,,,not-recorded
 X-03-mmd1.svg,X-03,mermaid,,,,,not-recorded
@@ -937,7 +937,7 @@ X-09-mmd1.svg,X-09,mermaid,,,,,not-recorded
 X-10-mmd1.svg,X-10,mermaid,,,,,not-recorded
 X-10.svg,X-10,data-chart,,WDI-CHN-HOUSEHOLD-CONSUMPTION WDI-CHN-CAPITAL-FORMATION WDI-CHN-EXPORTS,,,not-recorded
 X-11-mmd1.svg,X-11,mermaid,,,,,not-recorded
-X-11.svg,X-11,illustrative,"Карта автора проекта по геометрии Natural Earth, 1:50m",https://www.naturalearthdata.com/about/terms-of-use/,Геометрия Natural Earth — общественное достояние,,specified
+X-11.svg,X-11,illustrative,"Карта автора проекта по геометрии Natural Earth, 1:50m",https://www.naturalearthdata.com/about/terms-of-use/,Подложка Natural Earth — общественное достояние. Лицензия на оформление проекта не указана.,https://www.naturalearthdata.com/about/terms-of-use/,partial
 X-12-mmd1.svg,X-12,mermaid,,,,,not-recorded
 X-13-mmd1.svg,X-13,mermaid,,,,,not-recorded
 X-13.svg,X-13,data-chart,,ECB-IRS-CONVERGENCE,,,not-recorded
@@ -951,7 +951,7 @@ X-17.svg,X-17,data-chart,,WB-OIL-RENTS-WDI,,,not-recorded
 X-18-mmd1.svg,X-18,mermaid,,,,,not-recorded
 X-18-mmd2.svg,X-18,mermaid,,,,,not-recorded
 X-19-mmd1.svg,X-19,mermaid,,,,,not-recorded
-X-19.svg,X-19,scheme,Физическая геометрия Natural Earth · карта и подписи проекта,https://www.naturalearthdata.com/about/terms-of-use/,Геоданные в общественном достоянии,,specified
+X-19.svg,X-19,scheme,Физическая геометрия Natural Earth · карта и подписи проекта,https://www.naturalearthdata.com/about/terms-of-use/,Подложка Natural Earth — общественное достояние. Лицензия на оформление проекта не указана.,https://www.naturalearthdata.com/about/terms-of-use/,partial
 X-20-mmd1.svg,X-20,mermaid,,,,,not-recorded
 X-20-mmd2.svg,X-20,mermaid,,,,,not-recorded
 X-21-mmd1.svg,X-21,mermaid,,,,,not-recorded
@@ -959,10 +959,10 @@ X-21-mmd2.svg,X-21,mermaid,,,,,not-recorded
 X-22-mmd1.svg,X-22,mermaid,,,,,not-recorded
 X-22.svg,X-22,data-chart,,FRED-GINIALLRH-TABLE,,,not-recorded
 X-23-mmd1.svg,X-23,mermaid,,,,,not-recorded
-X-23.svg,X-23,scheme,Физическая геометрия Natural Earth · карта и подписи проекта,https://www.naturalearthdata.com/about/terms-of-use/,Геоданные в общественном достоянии,,specified
+X-23.svg,X-23,scheme,Физическая геометрия Natural Earth · карта и подписи проекта,https://www.naturalearthdata.com/about/terms-of-use/,Подложка Natural Earth — общественное достояние. Лицензия на оформление проекта не указана.,https://www.naturalearthdata.com/about/terms-of-use/,partial
 X-24-mmd1.svg,X-24,mermaid,,,,,not-recorded
-X-24.svg,X-24,scheme,Физическая геометрия Natural Earth · карта и подписи проекта,https://www.naturalearthdata.com/about/terms-of-use/,Геоданные в общественном достоянии,,specified
+X-24.svg,X-24,scheme,Физическая геометрия Natural Earth · карта и подписи проекта,https://www.naturalearthdata.com/about/terms-of-use/,Подложка Natural Earth — общественное достояние. Лицензия на оформление проекта не указана.,https://www.naturalearthdata.com/about/terms-of-use/,partial
 X-25-mmd1.svg,X-25,mermaid,,,,,not-recorded
-X-25.svg,X-25,scheme,Физическая геометрия Natural Earth · карта и подписи проекта,https://www.naturalearthdata.com/about/terms-of-use/,Геоданные в общественном достоянии,,specified
+X-25.svg,X-25,scheme,Физическая геометрия Natural Earth · карта и подписи проекта,https://www.naturalearthdata.com/about/terms-of-use/,Подложка Natural Earth — общественное достояние. Лицензия на оформление проекта не указана.,https://www.naturalearthdata.com/about/terms-of-use/,partial
 X-26-mmd1.svg,X-26,mermaid,,,,,not-recorded
-X-26.svg,X-26,scheme,Физическая геометрия Natural Earth · карта и подписи проекта,https://www.naturalearthdata.com/about/terms-of-use/,Геоданные в общественном достоянии,,specified
+X-26.svg,X-26,scheme,Физическая геометрия Natural Earth · карта и подписи проекта,https://www.naturalearthdata.com/about/terms-of-use/,Подложка Natural Earth — общественное достояние. Лицензия на оформление проекта не указана.,https://www.naturalearthdata.com/about/terms-of-use/,partial

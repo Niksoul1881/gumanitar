@@ -325,13 +325,17 @@
     "kind": "data-figure",
     "credit": "Natural Earth, физические векторы 1:50 млн · карта проекта",
     "url": "https://www.naturalearthdata.com/downloads/50m-physical-vectors/",
-    "license": "Данные Natural Earth — общественное достояние."
+    "license": "Подложка Natural Earth — общественное достояние. Лицензия на оформление проекта не указана.",
+    "rightsUrl": "https://www.naturalearthdata.com/about/terms-of-use/",
+    "rightsScope": "source-only"
   },
   "X-02-map.png": {
     "kind": "data-figure",
     "credit": "Natural Earth, физическая подложка и координаты городов · карта проекта",
     "url": "https://www.naturalearthdata.com/about/terms-of-use/",
-    "license": "Данные Natural Earth — общественное достояние."
+    "license": "Подложка Natural Earth — общественное достояние. Лицензия на оформление проекта не указана.",
+    "rightsUrl": "https://www.naturalearthdata.com/about/terms-of-use/",
+    "rightsScope": "source-only"
   },
   "X-04.svg": {
     "kind": "scheme",
@@ -354,7 +358,9 @@
     "kind": "illustrative",
     "credit": "Карта автора проекта по геометрии Natural Earth, 1:50m",
     "url": "https://www.naturalearthdata.com/about/terms-of-use/",
-    "license": "Геометрия Natural Earth — общественное достояние"
+    "license": "Подложка Natural Earth — общественное достояние. Лицензия на оформление проекта не указана.",
+    "rightsUrl": "https://www.naturalearthdata.com/about/terms-of-use/",
+    "rightsScope": "source-only"
   },
   "X-16-mpk1426.png": {
     "kind": "illustrative",
@@ -366,31 +372,41 @@
     "kind": "scheme",
     "credit": "Физическая геометрия Natural Earth · карта и подписи проекта",
     "url": "https://www.naturalearthdata.com/about/terms-of-use/",
-    "license": "Геоданные в общественном достоянии"
+    "license": "Подложка Natural Earth — общественное достояние. Лицензия на оформление проекта не указана.",
+    "rightsUrl": "https://www.naturalearthdata.com/about/terms-of-use/",
+    "rightsScope": "source-only"
   },
   "X-23.svg": {
     "kind": "scheme",
     "credit": "Физическая геометрия Natural Earth · карта и подписи проекта",
     "url": "https://www.naturalearthdata.com/about/terms-of-use/",
-    "license": "Геоданные в общественном достоянии"
+    "license": "Подложка Natural Earth — общественное достояние. Лицензия на оформление проекта не указана.",
+    "rightsUrl": "https://www.naturalearthdata.com/about/terms-of-use/",
+    "rightsScope": "source-only"
   },
   "X-24.svg": {
     "kind": "scheme",
     "credit": "Физическая геометрия Natural Earth · карта и подписи проекта",
     "url": "https://www.naturalearthdata.com/about/terms-of-use/",
-    "license": "Геоданные в общественном достоянии"
+    "license": "Подложка Natural Earth — общественное достояние. Лицензия на оформление проекта не указана.",
+    "rightsUrl": "https://www.naturalearthdata.com/about/terms-of-use/",
+    "rightsScope": "source-only"
   },
   "X-25.svg": {
     "kind": "scheme",
     "credit": "Физическая геометрия Natural Earth · карта и подписи проекта",
     "url": "https://www.naturalearthdata.com/about/terms-of-use/",
-    "license": "Геоданные в общественном достоянии"
+    "license": "Подложка Natural Earth — общественное достояние. Лицензия на оформление проекта не указана.",
+    "rightsUrl": "https://www.naturalearthdata.com/about/terms-of-use/",
+    "rightsScope": "source-only"
   },
   "X-26.svg": {
     "kind": "scheme",
     "credit": "Физическая геометрия Natural Earth · карта и подписи проекта",
     "url": "https://www.naturalearthdata.com/about/terms-of-use/",
-    "license": "Геоданные в общественном достоянии"
+    "license": "Подложка Natural Earth — общественное достояние. Лицензия на оформление проекта не указана.",
+    "rightsUrl": "https://www.naturalearthdata.com/about/terms-of-use/",
+    "rightsScope": "source-only"
   },
   "H-02.svg": {
     "kind": "data-figure",
@@ -510,13 +526,17 @@
     "kind": "scheme",
     "credit": "Карта автора проекта по современной береговой основе Natural Earth. Исторические границы не показаны.",
     "url": "https://www.naturalearthdata.com/downloads/50m-physical-vectors/50m-land/",
-    "license": "Основа Natural Earth — public domain; оформление — как у главы"
+    "license": "Подложка Natural Earth — общественное достояние. Лицензия на оформление проекта не указана.",
+    "rightsUrl": "https://www.naturalearthdata.com/about/terms-of-use/",
+    "rightsScope": "source-only"
   },
   "H-11.svg": {
     "kind": "scheme",
     "credit": "Карта автора проекта по современной береговой основе Natural Earth. Без исторических границ.",
     "url": "https://www.naturalearthdata.com/downloads/50m-physical-vectors/50m-land/",
-    "license": "Основа Natural Earth — public domain; оформление — как у главы"
+    "license": "Подложка Natural Earth — общественное достояние. Лицензия на оформление проекта не указана.",
+    "rightsUrl": "https://www.naturalearthdata.com/about/terms-of-use/",
+    "rightsScope": "source-only"
   },
   "H-11-fig3-clocks.svg": {
     "kind": "data-figure",
@@ -558,7 +578,9 @@
     "kind": "scheme",
     "credit": "Карта автора проекта по Natural Earth. Показывает ориентиры, не маршруты или границы.",
     "url": "https://www.naturalearthdata.com/downloads/50m-physical-vectors/50m-land/",
-    "license": "Основа Natural Earth — public domain; оформление — как у главы"
+    "license": "Подложка Natural Earth — общественное достояние. Лицензия на оформление проекта не указана.",
+    "rightsUrl": "https://www.naturalearthdata.com/about/terms-of-use/",
+    "rightsScope": "source-only"
   },
   "H-13-fig3-karakorum-data.svg": {
     "kind": "data-figure",
@@ -582,7 +604,9 @@
     "kind": "scheme",
     "credit": "Карта автора проекта по Natural Earth. Места разных этапов, не маршруты одной партии.",
     "url": "https://www.naturalearthdata.com/downloads/50m-physical-vectors/50m-land/",
-    "license": "Основа Natural Earth — public domain; оформление — как у главы"
+    "license": "Подложка Natural Earth — общественное достояние. Лицензия на оформление проекта не указана.",
+    "rightsUrl": "https://www.naturalearthdata.com/about/terms-of-use/",
+    "rightsScope": "source-only"
   },
   "H-14-fig3-belitungsurvey.svg": {
     "kind": "data-figure",
@@ -624,7 +648,9 @@
     "kind": "scheme",
     "credit": "Карта автора проекта по Natural Earth и отдельная шкала дат. Не средневековые границы.",
     "url": "https://www.naturalearthdata.com/downloads/50m-physical-vectors/50m-land/",
-    "license": "Основа Natural Earth — public domain; оформление — как у главы"
+    "license": "Подложка Natural Earth — общественное достояние. Лицензия на оформление проекта не указана.",
+    "rightsUrl": "https://www.naturalearthdata.com/about/terms-of-use/",
+    "rightsScope": "source-only"
   },
   "H-16-srebrenik.png": {
     "kind": "illustrative",
@@ -642,7 +668,9 @@
     "kind": "scheme",
     "credit": "Карта автора проекта по современной береговой основе Natural Earth. Обобщённые направления, не маршруты или объёмы.",
     "url": "https://www.naturalearthdata.com/downloads/50m-physical-vectors/50m-land/",
-    "license": "Основа Natural Earth — public domain; оформление — как у главы"
+    "license": "Подложка Natural Earth — общественное достояние. Лицензия на оформление проекта не указана.",
+    "rightsUrl": "https://www.naturalearthdata.com/about/terms-of-use/",
+    "rightsScope": "source-only"
   },
   "H-17-mill.png": {
     "kind": "illustrative",
@@ -1872,9 +1900,11 @@
   },
   "A-03-fig4-census-households.svg": {
     "kind": "data-figure",
-    "credit": "Авторский график по ONS, Families in England and Wales, раздел 6.",
+    "credit": "Авторский график по ONS, Families in England and Wales, раздел 6. Contains public sector information licensed under the Open Government Licence v3.0.",
     "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/families/articles/familiesinenglandandwales/census2021",
-    "license": "Как у главы."
+    "license": "Данные переписи ONS — Open Government Licence v3.0. Лицензия на оформление проекта не указана.",
+    "rightsUrl": "https://www.ons.gov.uk/methodology/geography/licences",
+    "rightsScope": "source-only"
   },
   "A-04-fig3-mailing.svg": {
     "kind": "data-figure",
