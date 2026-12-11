@@ -355,8 +355,25 @@ function commandResult(item){
  a.onfocus=()=>selectSearch(searchItems.indexOf(a));
  searchItems.push(a);return a;
 }
+async function startTextSearch(path){
+ const index=await import(sitePath(path));
+ await index.init();
+ return index;
+}
+async function recoverTextSearch(error){
+ const response=await fetch(sitePath('pagefind-current.txt'),{cache:'no-store'});
+ if(!response.ok)throw error;
+ const revision=(await response.text()).trim();
+ if(!/^[a-f0-9]{12}$/.test(revision))throw error;
+ const path='pagefind/'+revision+'/pagefind.js';
+ if(path===d.fullText)throw error;
+ return startTextSearch(path);
+}
 function loadTextSearch(){
- pagefindPromise||=import(sitePath(d.fullText)).catch(error=>{pagefindPromise=null;throw error;});
+ pagefindPromise||=startTextSearch(d.fullText).catch(recoverTextSearch).catch(error=>{
+  pagefindPromise=null;
+  throw error;
+ });
  return pagefindPromise;
 }
 function fullTextResults(query, filterOptions, eligible, headline, token){
@@ -477,7 +494,7 @@ function jumpSearch(){
  if(!searchDialog.open){
   searchOrigin=document.activeElement;
   searchDialog.showModal();
-  if(siteRoot&&d.fullText)loadTextSearch().then(index=>index.init()).catch(()=>{});
+  if(siteRoot&&d.fullText)loadTextSearch().catch(()=>{});
   if(siteRoot){
    if(searchPaintTimer)clearTimeout(searchPaintTimer);
    searchPaintTimer=setTimeout(flushSearchInput,60);
