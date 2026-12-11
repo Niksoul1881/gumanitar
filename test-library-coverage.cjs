@@ -31,6 +31,22 @@ const mime={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=u
     await p.locator('#library-list').getByRole('link',{name:'Risk, Uncertainty, and Profit',exact:true}).click();
     await p.locator('#library-list a[href="#K-13"]').waitFor();
     await p.locator('#library-list a[href="#source-KNIGHT-RISK-UNCERTAINTY"]').waitFor();
+    const atus='https://www.bls.gov/news.release/archives/atus_06262025.htm';
+    for(const [chapter,expected,wrong] of [['E-01','таблица 4','Таблица 1'],['S-05','Таблица 1','таблица 4']]){
+     await p.goto(base+'read/'+chapter+'.html?bibliography-check='+Date.now());
+     await p.locator('#lesson-evidence-summary').click();
+     const entry=p.locator('#lesson-evidence-list li').filter({has:p.locator('a[href="#source-S05-REV-08"]')});
+     await entry.locator('.lesson-source-use').waitFor();
+     assert((await entry.locator('.lesson-source-use').innerText()).includes(expected));
+     assert(!(await entry.locator('.lesson-source-use').innerText()).includes(wrong));
+     assert.equal(await entry.locator('a').first().getAttribute('href'),atus);
+     assert(!(await entry.locator('a').first().innerText()).includes('таблица 1'));
+     await entry.locator('a[href="#source-S05-REV-08"]').click();
+     const references=p.locator('#source-S05-REV-08');
+     await references.getByRole('heading',{name:/результаты 2024 года/}).waitFor();
+     assert((await references.innerText()).includes('таблица 4'));
+     assert((await references.innerText()).includes('Таблица 1'));
+    }
     const response=await p.request.get(base+'sitemap.xml?library-check='+Date.now());
     assert(response.ok());
     const publicRoot='https://niksoul1881.github.io/gumanitar/';
