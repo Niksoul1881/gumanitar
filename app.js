@@ -689,7 +689,7 @@ function figureFor(filename, alt, number){
  const caption=el('figcaption','Рис. '+number+'. '+alt);
 
  const evidence=el('div','');evidence.className='figure-evidence';
- const chart=d.charts[filename.replace(/\.svg$/,'')];
+ const chart=readerChart(filename.replace(/\.svg$/,''));
  if(chart){
   evidence.append(el('span','График энциклопедии по данным из источника.'));
   for(const [i,src] of chart.sources.entries()){
@@ -998,7 +998,8 @@ function renderReading(markdown, out=$('reading'), outline=null){
   if(im){
    pendingFigure=figureFor(im[2],im[1],++figureCount);out.append(pendingFigure.figure);
    const id=im[2].replace(/\.svg$/,'');
-   if(d.charts[id])out.append(chartExplorer(id,im[1],d.charts[id]));
+   const chart=readerChart(id);
+   if(chart)out.append(chartExplorer(id,im[1],chart));
    continue;
   }
   if(line.startsWith('### ')){
@@ -1092,7 +1093,8 @@ async function prepareOffline(){
  if(active!==lesson||$('chapter').hidden)return;
  const files=[sitePath(d.chapters[lesson]),...images.map(img=>useWebp&&img.getAttribute('data-webp-full')||img.src)];
  if(debateByChapter.has(lesson)&&d.payloads.debates)files.push(sitePath(d.payloads.debates));
- if(d.payloads.chartData&&(d.charts[lesson]||Object.values(d.charts).some(chart=>chart.chapter===lesson)))files.push(sitePath(d.payloads.chartData));
+ const localCharts=Object.values(window.LESSON_FIGURES?.[lesson]||{}).some(figure=>figure.chart);
+ if(d.payloads.chartData&&(localCharts||d.charts[lesson]||Object.values(d.charts).some(chart=>chart.chapter===lesson)))files.push(sitePath(d.payloads.chartData));
  const urls=[...new Set(files)];
  const current=()=>attempt===offlineAttempt&&!$('chapter').hidden&&active===lesson;
  let channel,finished=false;
@@ -1360,6 +1362,9 @@ function svgNode(tag,attrs,value){
  for(const [k,v] of Object.entries(attrs))e.setAttribute(k,String(v));
  if(value)e.textContent=value;
  return e;
+}
+function readerChart(id){
+ return window.LESSON_FIGURES?.[active]?.[id+'.svg']?.chart||d.charts[id];
 }
 const parsedChartRows=new WeakMap(), chartsWithData=new WeakMap();
 function fullChart(id,chart=d.charts[id]){
