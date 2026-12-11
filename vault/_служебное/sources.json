@@ -25381,5 +25381,14 @@
     "coverage": {
       "H-02": "Три масштаба исторического времени и понимание длительных структур, Annales, 1958, с. 727–732."
     }
+  },
+  {
+    "id": "E09-BIS-FX-FORWARDS",
+    "title": "BIS Data Portal — Outright forwards",
+    "kind": "Официальный глоссарий",
+    "url": "https://data.bis.org/help/glossary?item=Outright+forwards",
+    "coverage": {
+      "E-09": "Определение валютного форварда, заранее согласованный курс и исполнение в будущем."
+    }
   }
 ]
