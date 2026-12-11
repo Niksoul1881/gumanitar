@@ -3109,5 +3109,23 @@
     "credit": "Авторская схема выбора и упущенной возможности.",
     "url": "https://creativecommons.org/licenses/by/4.0/",
     "license": "CC BY 4.0"
+  },
+  "E-02.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема учтённого обмена и внешнего шума.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
+  },
+  "E-02-fig5-epa-so2.svg": {
+    "kind": "data-figure",
+    "credit": "US EPA, Power Sector Programs, раздел SO₂ Emission Trends. Авторская графика.",
+    "url": "https://www.epa.gov/power-sector/progress-report-emissions-reductions",
+    "license": "CC BY 4.0"
+  },
+  "E-02-fig3-delivery-model.svg": {
+    "kind": "data-figure",
+    "credit": "Учебная модель. Авторская графика.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
   }
 }

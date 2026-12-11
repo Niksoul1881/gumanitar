@@ -539,9 +539,7 @@
     "title": "Environmental Protection and Negative Externalities",
     "kind": "учебник",
     "url": "https://openstax.org/books/principles-economics-3e/pages/12-key-concepts-and-summary",
-    "coverage": {
-      "E-02": "Различие между частными и общественными издержками, инструменты учёта ущерба."
-    }
+    "coverage": {}
   },
   {
     "id": "OPENSTAX-PUBLIC-GOODS",
@@ -549,7 +547,7 @@
     "kind": "учебник",
     "url": "https://openstax.org/books/principles-economics-3e/pages/13-3-public-goods",
     "coverage": {
-      "E-02": "Неисключаемость, несоперничество и проблема безбилетника."
+      "E-02": "Исключаемость, соперничество и безбилетничество."
     }
   },
   {
@@ -22673,6 +22671,51 @@
     "url": "https://www.econlib.org/library/Buchanan/buchCv6.html?chapter_num=4",
     "coverage": {
       "E-01": "Различие между оценкой отвергнутой возможности и наблюдаемыми расходами."
+    }
+  },
+  {
+    "id": "E02-REV-REF-01",
+    "title": "Артур Пигу — The Economics of Welfare, часть II, гл. IX",
+    "kind": "Первичное теоретическое издание",
+    "url": "https://www.econlib.org/library/NPDBooks/Pigou/pgEW.html?chapter_num=22",
+    "coverage": {
+      "E-02": "Разрыв предельного частного и общественного результата."
+    }
+  },
+  {
+    "id": "E02-REV-REF-02",
+    "title": "Рональд Коуз — The Problem of Social Cost",
+    "kind": "Первичное теоретическое издание",
+    "url": "https://www.journals.uchicago.edu/doi/10.1086/466560",
+    "coverage": {
+      "E-02": "Альтернативные возможности и роль издержек сделки."
+    }
+  },
+  {
+    "id": "E02-REV-REF-03",
+    "title": "OpenStax — The Economics of Pollution",
+    "kind": "Учебный источник",
+    "url": "https://openstax.org/books/principles-economics-3e/pages/12-1-the-economics-of-pollution",
+    "coverage": {
+      "E-02": "Внешний ущерб, частные и общественные издержки."
+    }
+  },
+  {
+    "id": "E02-REV-REF-05",
+    "title": "US EPA — Progress Report: Emissions Reductions",
+    "kind": "Первичные данные",
+    "url": "https://www.epa.gov/power-sector/progress-report-emissions-reductions",
+    "coverage": {
+      "E-02": "Охват SO₂, снижение относительно 1990 года, значение за 2023 год."
+    }
+  },
+  {
+    "id": "E02-REV-REF-06",
+    "title": "US EPA — Progress Report: Program Basics",
+    "kind": "Первичный документ",
+    "url": "https://www.epa.gov/power-sector/progress-report-program-basics",
+    "coverage": {
+      "E-02": "Перекрытие источников, отраслевые изменения и устройство программ."
     }
   }
 ]
