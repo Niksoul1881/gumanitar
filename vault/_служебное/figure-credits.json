@@ -3171,5 +3171,23 @@
     "credit": "Учебная модель. Авторская графика.",
     "url": "https://creativecommons.org/licenses/by/4.0/",
     "license": "CC BY 4.0"
+  },
+  "E-06.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема различия между рамкой, якорем и умолчанием.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
+  },
+  "E-06-fig6-default-participation.svg": {
+    "kind": "data-figure",
+    "credit": "NBER, авторский обзор исследования Мадриан и Ши. Авторская графика.",
+    "url": "https://www.nber.org/reporter/2024number3/influencing-retirement-savings-decisions-automatic-enrollment-and-related-tools",
+    "license": "CC BY 4.0"
+  },
+  "E-06-fig3-framing-results.svg": {
+    "kind": "data-figure",
+    "credit": "Tversky & Kahneman, Science (1981), задачи 1 и 2. Авторская графика.",
+    "url": "https://worthylab.org/wp-content/uploads/2020/12/tverskykahneman_1981_science_framing.pdf",
+    "license": "CC BY 4.0"
   }
 }

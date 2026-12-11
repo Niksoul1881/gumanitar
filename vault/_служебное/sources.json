@@ -591,9 +591,7 @@
     "title": "The Framing of Decisions and the Psychology of Choice",
     "kind": "исследовательская статья",
     "url": "https://web.stanford.edu/class/psych205/papers/Tversky-Kahneman-1981.pdf",
-    "coverage": {
-      "E-06": "Зависимость выбора от формулировки задачи при эквивалентных исходах."
-    }
+    "coverage": {}
   },
   {
     "id": "MADRIAN-SHEA-DEFAULTS",
@@ -601,7 +599,7 @@
     "kind": "исследовательская работа",
     "url": "https://www.nber.org/papers/w7682",
     "coverage": {
-      "E-06": "Автоматическое зачисление, участие и сохранение настроек пенсионного плана."
+      "E-06": "Участие в плане и устойчивость предложенных по умолчанию параметров."
     }
   },
   {
@@ -22490,7 +22488,8 @@
     "kind": "Научная работа",
     "url": "https://worthylab.org/wp-content/uploads/2020/12/tverskykahneman_1981_science_framing.pdf",
     "coverage": {
-      "R-16": "Задачи 1 и 2, размеры двух групп и доли выбора."
+      "R-16": "Задачи 1 и 2, размеры двух групп и доли выбора.",
+      "E-06": "Задачи 1 и 2, эквивалентные исходы, выбор гарантии в разных группах."
     }
   },
   {
@@ -22797,6 +22796,33 @@
     "url": "https://www.ftc.gov/legal-library/browse/cases-proceedings/kroger-companyalbertsons-companies-inc-matter",
     "coverage": {
       "E-05": "Хронология, включая прекращение административной жалобы."
+    }
+  },
+  {
+    "id": "E06-REV-REF-02",
+    "title": "Амос Тверски и Даниэль Канеман — Judgment under Uncertainty",
+    "kind": "Научная работа",
+    "url": "https://www.csc2.ncsu.edu/faculty/mpsingh/local/Social/f16/wrap/readings/Tversky%2BKahneman-heuristics-biases-1974.pdf#page=6",
+    "coverage": {
+      "E-06": "Якорение, демонстрация двух порядков множителей и медианы оценок."
+    }
+  },
+  {
+    "id": "E06-REV-REF-04",
+    "title": "NBER — Influencing Retirement Savings Decisions with Automatic Enrollment and Related Tools",
+    "kind": "Авторский обзор исследования",
+    "url": "https://www.nber.org/reporter/2024number3/influencing-retirement-savings-decisions-automatic-enrollment-and-related-tools",
+    "coverage": {
+      "E-06": "37% и 86% участия на 3–15-м месяце стажа в рассмотренных когортах."
+    }
+  },
+  {
+    "id": "E06-REV-REF-05",
+    "title": "U.S. Department of Labor — оценка исследования Мадриан и Ши",
+    "kind": "Официальная оценка доказательств",
+    "url": "https://beta.dol.gov/research-data/clear/studies/power-suggestion-inertia-in-401k-participation-and-savings-behavior-madrian-shea-2001",
+    "coverage": {
+      "E-06": "Одновременное изменение порядка регистрации и допуска по стажу, ограничение причинного вывода."
     }
   }
 ]
