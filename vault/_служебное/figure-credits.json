@@ -3393,5 +3393,23 @@
     "credit": "ОЭСР, Pensions at a Glance 2025, демографическое отношение. Авторская графика.",
     "url": "https://www.oecd.org/en/publications/pensions-at-a-glance-2025_e40274c1-en/full-report/demographic-old-age-to-working-age-ratio_25476b96.html",
     "license": "CC BY 4.0"
+  },
+  "E-20.svg": {
+    "kind": "data-figure",
+    "credit": "Учебные альтернативные издержки. Авторская графика.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
+  },
+  "E-20-fig3-ppf.svg": {
+    "kind": "scheme",
+    "credit": "Учебная граница производственных возможностей Севера. Авторская графика.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
+  },
+  "E-20-fig5-world-trade.svg": {
+    "kind": "data-figure",
+    "credit": "Всемирный банк, World Development Indicators, NE.TRD.GNFS.ZS. Авторская графика.",
+    "url": "https://data.worldbank.org/indicator/NE.TRD.GNFS.ZS?locations=1W",
+    "license": "CC BY 4.0"
   }
 }

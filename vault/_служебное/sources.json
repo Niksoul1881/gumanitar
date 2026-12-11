@@ -752,7 +752,7 @@
     "kind": "учебник",
     "url": "https://openstax.org/books/principles-economics-3e/pages/33-1-absolute-and-comparative-advantage",
     "coverage": {
-      "E-20": "Альтернативные издержки и условия взаимной выгоды специализации."
+      "E-20": "Определения, график производственных возможностей и пределы торговли."
     }
   },
   {
@@ -23513,6 +23513,51 @@
     "url": "https://www.oecd.org/en/publications/pensions-at-a-glance-2025_e40274c1-en/full-report/funding-ratios-of-defined-benefit-plans_f60ef645.html",
     "coverage": {
       "E-19": "Отношение активов к оценке обязательств и различия в методиках."
+    }
+  },
+  {
+    "id": "E20-REV-REF-01",
+    "title": "Давид Рикардо. Начала политической экономии и налогового обложения, глава VII",
+    "kind": "Первичный текст",
+    "url": "https://www.marxists.org/reference/subject/economics/ricardo/tax/ch07.htm",
+    "coverage": {
+      "E-20": "Иллюстрация четырёх затрат труда и обмена сукна на вино."
+    }
+  },
+  {
+    "id": "E20-REV-REF-03",
+    "title": "Всемирный банк. Trade (% of GDP), World",
+    "kind": "Первичные данные",
+    "url": "https://data.worldbank.org/indicator/NE.TRD.GNFS.ZS?locations=1W",
+    "coverage": {
+      "E-20": "Мировой годовой ряд 1990–2024, индикатор NE.TRD.GNFS.ZS."
+    }
+  },
+  {
+    "id": "E20-REV-REF-04",
+    "title": "Всемирный банк. Метаданные NE.TRD.GNFS.ZS",
+    "kind": "Официальная методика",
+    "url": "https://databank.worldbank.org/metadataglossary/world-development-indicators/series/NE.TRD.GNFS.ZS",
+    "coverage": {
+      "E-20": "Определение показателя, агрегация и лицензия ряда."
+    }
+  },
+  {
+    "id": "E20-REV-REF-05",
+    "title": "Autor, Dorn, Hanson. The China Syndrome (2013)",
+    "kind": "Эмпирическое исследование",
+    "url": "https://doi.org/10.1257/aer.103.6.2121",
+    "coverage": {
+      "E-20": "Метод и результаты по локальным рынкам труда США, 1990–2007."
+    }
+  },
+  {
+    "id": "E20-REV-REF-06",
+    "title": "ВТО. World Trade Report 2024",
+    "kind": "Исследовательский отчёт",
+    "url": "https://www.wto.org/english/res_e/publications_e/wtr24_e.htm",
+    "coverage": {
+      "E-20": "Возможность общего выигрыша и условия включения людей и территорий."
     }
   }
 ]
