@@ -176,16 +176,31 @@ assert timeline == sorted(timeline, key=lambda event: event["year"])
 for event in timeline:
     assert event["chapter"] in chapters
     assert event["chapter"] in source_by_id[event["source"]]["coverage"]
-glossary_text = (vault / "08_Словарь/Словарь.md").read_text(encoding="utf-8")
-terms = [{"id": id, "title": title, "en": en, "area": area, "definition": definition, "example": example, "chapters": []}
-         for id, title, en, area, definition, example in re.findall(
-             r"^## (T-\d+) · (.+)\n\n- EN: (.+)\n- Область: (.+)\n- Определение: (.+)\n- Пример: (.+)$", glossary_text, re.M)]
+glossary_path = vault / "08_Словарь/Словарь.md"
+glossary_text = glossary_path.read_text(encoding="utf-8")
+terms = []
+for id, title, en, area, definition, example, links in re.findall(
+        r"^## (T-\d+) · (.+)\n\n- EN: (.+)\n- Область: (.+)\n- Определение: (.+)\n- Пример: (.+)$"
+        r"(?:\n- Главы: (.*))?", glossary_text, re.M):
+    references = []
+    for link in links.split(", ") if links else ():
+        match = re.fullmatch(r"\[([A-Z]-\d+)\]\(<([^>]+)>\)", link)
+        if not match:
+            raise ValueError(f"{id}: invalid glossary chapter link {link!r}")
+        chapter, relative = match.groups()
+        if (chapter not in chapters or chapter in references
+                or (glossary_path.parent / relative).resolve() != chapter_paths[chapter].resolve()):
+            raise ValueError(f"{id}: glossary chapter link does not resolve to {chapter}")
+        references.append(chapter)
+    terms.append({"id": id, "title": title, "en": en, "area": area, "definition": definition,
+                  "example": example, "chapters": references})
 term_ids = {t["id"]: t for t in terms}
 assert len(terms) == len(term_ids) == 361
 for id, content in chapters.items():
     for key, title in set(re.findall(r"\[\[Словарь#(T-\d+) · ([^|\]]+)\|[^\]]+\]\]", content)):
         assert term_ids[key]["title"] == title, (id, key, title)
-        term_ids[key]["chapters"].append(id)
+        if id not in term_ids[key]["chapters"]:
+            term_ids[key]["chapters"].append(id)
 charts = json.loads((vault / "_служебное/charts.json").read_text(encoding="utf-8"))
 chart_snapshots = json.loads((vault / "_служебное/chart-snapshots.json").read_text(encoding="utf-8"))
 chart_lineage = {}

@@ -2066,7 +2066,7 @@ function glossaryCard(t){
  const link=el('a','Ссылка на термин');link.href='#term-'+t.id;
  card.id='term-'+t.id;card.className='glossary-card';heading.tabIndex=-1;
  card.append(el('small',t.id+' · '+t.area+' · Черновик'),heading,el('p',t.en),el('p',t.definition),el('strong','Пример употребления'),el('p',t.example),link);
- for(const id of t.chapters)card.append(topicLink(id,'В главе '+id+' →'));
+ for(const id of t.chapters)card.append(topicLink(id));
  return {card,heading};
 }
 function renderGlossary(id){
