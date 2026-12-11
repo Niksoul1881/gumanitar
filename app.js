@@ -716,6 +716,9 @@ function figureFor(filename, alt, number){
  if(credit?.kind==='illustrative'){
   const origin=el('a',credit.license?'Источник иллюстрации':'История рисунка в репозитории');origin.href=credit.url;
   evidence.append(el('span',credit.credit),origin,el('small',credit.license||'Лицензия не указана в материалах главы.'));
+  for(const reference of credit.references||[]){
+   const link=el('a',reference.label);link.href=reference.url;evidence.append(link);
+  }
  }
  if(!credit&&!chart&&!mermaid){
   const pending=el('small','Происхождение и лицензия рисунка пока не проверены.');pending.className='figure-credit-pending';evidence.append(pending);
