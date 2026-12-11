@@ -3436,5 +3436,17 @@
     "credit": "ФРС США, EXUSUK через FRED. Авторская графика.",
     "url": "https://fred.stlouisfed.org/series/EXUSUK",
     "license": "CC BY 4.0"
+  },
+  "E-23.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема последовательности оценки меры.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
+  },
+  "E-23-fig5-usitc-tariff-effects.svg": {
+    "kind": "data-figure",
+    "credit": "USITC, таблица ES.1, оценки к сценарию без тарифов, авторская графика.",
+    "url": "https://www.usitc.gov/publications/332/pub5405.pdf#page=22",
+    "license": "CC BY 4.0"
   }
 }

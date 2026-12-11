@@ -118,7 +118,8 @@ E-21.svg,E-21,data-figure,Учебный пересчёт валютного с�
 E-22-fig2-peg-balance.svg,E-22,scheme,Авторский учебный пример валютной интервенции.,https://creativecommons.org/licenses/by/4.0/,CC BY 4.0
 E-22-fig5-fred-sterling.svg,E-22,data-figure,"ФРС США, EXUSUK через FRED. Авторская графика.",https://fred.stlouisfed.org/series/EXUSUK,CC BY 4.0
 E-22.svg,E-22,scheme,Источники: Банк Англии и Federal Reserve History. Авторская хронология.,https://www.federalreservehistory.org/essays/smithsonian-agreement,CC BY 4.0
-E-23.svg,E-23,needs-review,,,
+E-23-fig5-usitc-tariff-effects.svg,E-23,data-figure,"USITC, таблица ES.1, оценки к сценарию без тарифов, авторская графика.",https://www.usitc.gov/publications/332/pub5405.pdf#page=22,CC BY 4.0
+E-23.svg,E-23,scheme,Авторская схема последовательности оценки меры.,https://creativecommons.org/licenses/by/4.0/,CC BY 4.0
 E-24.svg,E-24,illustrative,Учебный пример пересчёта долларового платежа в местную валюту.,https://github.com/Niksoul1881/gumanitar/commit/a3cb69e3bf0c22bd5dab588ee1f8592aa747ac9c,
 E-25.svg,E-25,needs-review,,,
 E-26.svg,E-26,illustrative,"Учебный пример экспортного контракта, не статистика отрасли.",https://github.com/Niksoul1881/gumanitar/commit/ebf46d63e918332f54d5182b40fd40bc539bfef4,
