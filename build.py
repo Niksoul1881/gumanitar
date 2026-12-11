@@ -644,9 +644,16 @@ for issue in issues:
     print("Unresolved prerequisite:", issue)
 
 with (root / "site/review.tsv").open("w", encoding="utf-8", newline="") as stream:
+    stream.write("#separator:Tab\n#html:false\n#columns:Front\tBack\tTags\n#tags column:3\n")
     writer = csv.writer(stream, delimiter="\t", lineterminator="\n")
+    exported_fronts = set()
     for card in sorted(cards, key=lambda x: (x["chapter"], x["question"])):
-        writer.writerow((card["question"], card["answer"], card["chapter"]))
+        chapter = card["chapter"]
+        front = f"[{chapter}] {card['question']}"
+        if front in exported_fronts:
+            raise ValueError(f"{chapter}: repeated Anki question {card['question']}")
+        exported_fronts.add(front)
+        writer.writerow((front, card["answer"], f"Элитный-гуманитарий::{chapter}"))
 
 # Fingerprint the offline core so updated chapters install as one new edition.
 offline = hashlib.sha256()

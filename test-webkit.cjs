@@ -211,8 +211,17 @@ const mime={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=u
   await visit('/?webkit-offline-reload=1#practice-E-01','.review-flashcard');
   assert.notEqual(await page.locator('.review-flashcard h2').textContent(),graded);
   assert(await page.evaluate(()=>Object.values(JSON.parse(localStorage.getItem('eg-review-v1'))).some(v=>v.days===1)));
+  const pendingExport=page.waitForEvent('download');
+  await page.locator('#review-export').tap();
+  const exported=await pendingExport;
+  assert.equal(exported.suggestedFilename(),'review.tsv');
+  const deck=await fs.readFile(await exported.path(),'utf8');
+  assert.match(deck,/^#separator:Tab\n#html:false\n#columns:Front\tBack\tTags\n#tags column:3\n/);
+  assert(deck.includes('[E-13] Что входит в рабочую силу?\t'));
+  assert(deck.includes('[H-39] Что входит в рабочую силу?\t'));
+  assert.equal(deck.trimEnd().split('\n').length,4+await page.evaluate(()=>window.ENCYCLOPEDIA_DATA.review.length));
   cutNetwork=false;
-  console.log('WebKit offline: cached lesson reopens and review grade persists');
+  console.log('WebKit offline: cached lesson, review grade and chapter-qualified Anki export');
   assert.deepEqual(errors,[]);
   await context.close();
   const desktop=await browser.newContext({viewport:{width:1440,height:900}});
