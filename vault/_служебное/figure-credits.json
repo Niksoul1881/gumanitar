@@ -3577,5 +3577,17 @@
     "credit": "А. П. Чехов, «Студент», авторская разметка эпизодов.",
     "url": "https://feb-web.ru/feb/chekhov/texts/sp0/sp8/sp8-306-.htm?cmd=p",
     "license": "CC BY 4.0"
+  },
+  "L-08.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема сравнения интерпретаций.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
+  },
+  "L-08-fig3-editions.svg": {
+    "kind": "scheme",
+    "credit": "А. П. Чехов, «Толстый и тонкий», авторское сравнение редакций.",
+    "url": "https://feb-web.ru/feb/chekhov/texts/sp0/sp2/sp2-250-.htm?cmd=p",
+    "license": "CC BY 4.0"
   }
 }

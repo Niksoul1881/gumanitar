@@ -2527,9 +2527,7 @@
     "title": "А. П. Чехов. Студент",
     "url": "https://ilibrary.ru/text/979/p.1/index.html",
     "kind": "первичный источник",
-    "coverage": {
-      "L-08": "Проверка двух интерпретаций финала по первичному тексту."
-    }
+    "coverage": {}
   },
   {
     "id": "HARVARD-CLOSE-READING-ENGLISH",
@@ -2544,7 +2542,7 @@
     "url": "https://a-chehov.ru/publikacii/hudozhestvennaya-antropologiya-chehova-ekzistencialniy-aspekt-chehov-i-kirkegor/p21",
     "kind": "исследование",
     "coverage": {
-      "L-08": "Переживание исторической связи и ограничения финального вывода."
+      "L-08": "§ 4.6, экзистенциальное сопоставление и опыт причастности прошлому."
     }
   },
   {
@@ -2553,7 +2551,7 @@
     "url": "https://sciup.org/raznye-vidy-podteksta-v-rasskaze-a-p-chehova-student-14749791",
     "kind": "исследование",
     "coverage": {
-      "L-08": "Финальные формулировки и дистанция между героем и повествователем."
+      "L-08": "Маркировка точки зрения, переклички мотивов, сострадание и изменение отношений героя с людьми."
     }
   },
   {
@@ -24077,7 +24075,8 @@
     "kind": "Первичный текст",
     "url": "https://feb-web.ru/feb/chekhov/texts/sp0/sp8/sp8-306-.htm?cmd=p",
     "coverage": {
-      "L-07": "С. 306–309. Холод в начале, два костра, реакции женщин и перспектива финала."
+      "L-07": "С. 306–309. Холод в начале, два костра, реакции женщин и перспектива финала.",
+      "L-08": "Холод, два костра, реакции женщин и перспектива финала."
     }
   },
   {
@@ -24096,6 +24095,33 @@
     "url": "https://classicswrites.hsites.harvard.edu/close-reading",
     "coverage": {
       "L-07": "Язык и структура фрагмента, текстовые опоры, переход от части к целому."
+    }
+  },
+  {
+    "id": "L08-REV-REF-04",
+    "title": "Умберто Эко. Interpretation and Overinterpretation",
+    "kind": "Теоретическая работа",
+    "url": "https://tannerlectures.org/documents/eco_91/",
+    "coverage": {
+      "L-08": "Лекция Overinterpreting Texts, контроль частного прочтения целым текстом."
+    }
+  },
+  {
+    "id": "L08-REV-REF-05",
+    "title": "А. П. Чехов. Толстый и тонкий, первоначальная редакция, ФЭБ",
+    "kind": "Первичный текст",
+    "url": "https://feb-web.ru/feb/chekhov/texts/sp0/sp2/sp2-383-.htm?cmd=p",
+    "coverage": {
+      "L-08": "Реплики о служебном назначении и опоздании."
+    }
+  },
+  {
+    "id": "L08-REV-REF-06",
+    "title": "А. П. Чехов. Толстый и тонкий, основной текст, ФЭБ",
+    "kind": "Первичный текст",
+    "url": "https://feb-web.ru/feb/chekhov/texts/sp0/sp2/sp2-250-.htm?cmd=p",
+    "coverage": {
+      "L-08": "Объявление чина, перемена обращения и возражение толстого против чинопочитания."
     }
   }
 ]
