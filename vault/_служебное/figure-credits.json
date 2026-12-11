@@ -3189,5 +3189,23 @@
     "credit": "Tversky & Kahneman, Science (1981), задачи 1 и 2. Авторская графика.",
     "url": "https://worthylab.org/wp-content/uploads/2020/12/tverskykahneman_1981_science_framing.pdf",
     "license": "CC BY 4.0"
+  },
+  "E-07.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема разграничения депозита и резерва.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
+  },
+  "E-07-fig5-fed-money-vintage.svg": {
+    "kind": "data-figure",
+    "credit": "Federal Reserve Board, архивная таблица 1 H.6. Авторская графика.",
+    "url": "https://www.federalreserve.gov/releases/h6/20210223/",
+    "license": "CC BY 4.0"
+  },
+  "E-07-fig3-bank-balances.svg": {
+    "kind": "data-figure",
+    "credit": "Учебная модель. Авторская графика.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
   }
 }

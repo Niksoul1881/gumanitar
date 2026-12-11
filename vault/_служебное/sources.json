@@ -504,7 +504,7 @@
     "kind": "исследовательский бюллетень",
     "url": "https://www.bankofengland.co.uk/quarterly-bulletin/2014/q1/money-creation-in-the-modern-economy",
     "coverage": {
-      "E-07": "Выдача кредитов и создание депозитов, погашение, межбанковские расчёты и ограничения."
+      "E-07": "Выдача и погашение банковских кредитов, расчёт между банками и ограничения создания депозитов."
     }
   },
   {
@@ -22823,6 +22823,33 @@
     "url": "https://beta.dol.gov/research-data/clear/studies/power-suggestion-inertia-in-401k-participation-and-savings-behavior-madrian-shea-2001",
     "coverage": {
       "E-06": "Одновременное изменение порядка регистрации и допуска по стажу, ограничение причинного вывода."
+    }
+  },
+  {
+    "id": "E07-REV-REF-02",
+    "title": "ФРС — архивный H.6 от 4 февраля 2021 года",
+    "kind": "Первичные данные",
+    "url": "https://www.federalreserve.gov/releases/h6/20210204/",
+    "coverage": {
+      "E-07": "Таблица 1: M1 и M2 за май 2020 года перед изменением методики."
+    }
+  },
+  {
+    "id": "E07-REV-REF-03",
+    "title": "ФРС — архивный H.6 от 23 февраля 2021 года",
+    "kind": "Первичные данные",
+    "url": "https://www.federalreserve.gov/releases/h6/20210223/",
+    "coverage": {
+      "E-07": "Новая методика, пересчёт с мая и значения M1 и M2 за тот же месяц."
+    }
+  },
+  {
+    "id": "E07-REV-REF-04",
+    "title": "ФРС — An Update to Measuring the U.S. Monetary Aggregates",
+    "kind": "Официальное исследование",
+    "url": "https://www.federalreserve.gov/econres/notes/feds-notes/an-update-to-measuring-the-u-s-monetary-aggregates-20241112.html",
+    "coverage": {
+      "E-07": "Причина переноса сберегательных депозитов и различия в составе агрегатов."
     }
   }
 ]
