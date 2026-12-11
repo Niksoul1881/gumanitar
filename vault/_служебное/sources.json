@@ -24814,5 +24814,14 @@
     "coverage": {
       "K-05": "Исследование 2. Сравнение инструкции о выборе времени и места старта с контролем. Знаменатели среди вернувших отчёт."
     }
+  },
+  {
+    "id": "BUTLER-TRANSFER-2010",
+    "title": "Andrew C. Butler. Repeated Testing Produces Superior Transfer of Learning Relative to Repeated Studying, 2010",
+    "kind": "экспериментальная статья",
+    "url": "https://andymatuschak.org/files/papers/Butler%20-%202010%20-%20Repeated%20Testing%20Produces%20Superior%20Transfer%20of%20Learning%20Relative%20to%20Repeated.pdf#page=11",
+    "coverage": {
+      "K-06": "Эксперимент 3. Сравнение перечитывания и практики извлечения при проверке переноса через неделю."
+    }
   }
 ]
