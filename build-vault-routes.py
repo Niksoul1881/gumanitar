@@ -1,0 +1,127 @@
+"""Generate linked Obsidian routes from the approved chapter catalogue."""
+import argparse
+from collections import defaultdict
+import json
+from os.path import relpath
+from pathlib import Path
+import re
+from urllib.parse import quote, unquote
+
+from chapter_catalogue import TOPIC_ID, load_catalogue
+
+VAULT = Path(__file__).resolve().parent / "vault"
+START = Path("00_Старт/Старт.md")
+WEEKLY = Path("00_Старт/Маршрут на 12 недель.md")
+
+
+def link(label, target):
+    label = label.replace("[", r"\[").replace("]", r"\]")
+    return f"[{label}](<{quote(target.as_posix(), safe='/')}>)"
+
+
+def render(vault):
+    records, areas, weeks, chapters = load_catalogue(vault)
+    guides = json.loads((vault / "_служебное/area-guides.json").read_text(encoding="utf-8"))
+    folders = {}
+    routes = defaultdict(lambda: defaultdict(list))
+    for id, record in records.items():
+        area = record["area"]
+        if id in chapters:
+            folder = chapters[id].parent.parent.relative_to(vault)
+            if folders.setdefault(area, folder) != folder:
+                raise ValueError(f"Mixed folders for {area}")
+        routes[area][record["step"]].append(record)
+    if set(folders) != set(areas) or set(guides) != set(areas):
+        raise ValueError("An area route or guide is missing")
+
+    def chapter_link(id):
+        if id not in chapters:
+            return f"`{id}` · в плане"
+        return link(id, chapters[id].relative_to(vault))
+
+    def chapter_links(text):
+        return re.sub(TOPIC_ID, lambda match: chapter_link(match[0]), text)
+
+    area_routes = {code: folders[code] / f"Маршрут {code}.md" for code in areas}
+    start = [
+        "# Элитный гуманитарий", "",
+        "Начни с " + link("O-01 «Как учиться, чтобы помнить»", chapters["O-01"].relative_to(vault)) +
+        " и открой " + link("маршрут на 12 недель", WEEKLY) + ". "
+        "Он связывает первые главы, чтение из соседних областей и задания на неделю.", "",
+        "После чтения сформулируй главную мысль по памяти, реши задачу без подсказки и вернись к вопросу через несколько дней. "
+        "Если понятие не удаётся применить, открой нужную ступень ещё раз или проверь свои знания на новом примере.", "",
+        "## Области", "",
+    ]
+    for code, title in areas.items():
+        start.append(f"- {link(title, area_routes[code])}. {guides[code]['why']}")
+    start += [
+        "", "## Справочники и практика", "",
+        f"- {link('Словарь', Path('08_Словарь/Словарь.md'))}",
+        f"- {link('Контрольная записка', Path('06_Практика/Неделя-12.md'))}",
+        f"- {link('Полное утверждённое оглавление', Path('_служебное/01-OGLAVLENIE-v1.md'))}",
+        "- [Карточки Anki](https://niksoul1881.github.io/gumanitar/review.tsv)",
+    ]
+    weekly = ["# Маршрут на 12 недель", "", link("К стартовой странице", START), "",
+              "| Неделя | Основной трек | Параллельно | Практика |", "|---|---|---|---|"]
+    for row in weeks:
+        weekly.append(f"| {row['week']} | {chapter_links(row['main'])} | "
+                      f"{chapter_links(row['parallel'])} | {row['practice']} |")
+    weekly += ["", f"На последней неделе выполни {link('контрольную записку', Path('06_Практика/Неделя-12.md'))}.",
+               "Потом выбери следующую область на стартовой странице и начни с её первой ступени "
+               "или с главы, для которой уже знаешь нужные понятия."]
+    files = {START: start, WEEKLY: weekly}
+    for code, title in areas.items():
+        guide = guides[code]
+        if len(guide["checks"]) != len(routes[code]):
+            raise ValueError(f"{code}: the number of stage checks does not match the approved route")
+        body = [f"# {title}", "", guide["why"], "", link("К стартовой странице", START), ""]
+        for (stage, items), check in zip(routes[code].items(), guide["checks"], strict=True):
+            body += [f"## {stage}", "", f"Самопроверка. {check[0].upper() + check[1:]}.", ""]
+            for record in items:
+                id = record["id"]
+                title = f"{id} {record['title']}"
+                if id in chapters:
+                    entry = link(title, chapters[id].relative_to(vault))
+                else:
+                    entry = f"{title} · в плане"
+                if record["needs"]:
+                    entry += " · нужно до " + ", ".join(map(chapter_link, record["needs"]))
+                body.append(f"- {entry}")
+            body.append("")
+        files[area_routes[code]] = body
+    rendered = {path: "\n".join(lines).rstrip() + "\n" for path, lines in files.items()}
+    # Relative Markdown destinations support Obsidian backlinks and local links on GitHub.
+    references = re.compile(r"\]\(<([^>]+)>\)")
+    for path, page in rendered.items():
+        def relative(match):
+            target = Path(unquote(match[1]))
+            if target not in rendered and not (vault / target).is_file():
+                raise ValueError(f"{path}: missing target {target}")
+            destination = Path(relpath(target, path.parent)).as_posix()
+            return f"](<{quote(destination, safe='/')}>)"
+        rendered[path] = references.sub(relative, page)
+    return rendered
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--check", action="store_true", help="check the generated routes without writing")
+    options = parser.parse_args()
+    pages = render(VAULT)
+    stale = []
+    for path, content in pages.items():
+        target = VAULT / path
+        if target.is_file() and target.read_text(encoding="utf-8") == content:
+            continue
+        if options.check:
+            stale.append(path.as_posix())
+        else:
+            target.parent.mkdir(parents=True, exist_ok=True)
+            target.write_text(content, encoding="utf-8", newline="\n")
+    if stale:
+        parser.exit(1, "Stale routes: " + ", ".join(stale) + "\n")
+    print(f"{len(pages)} Obsidian route pages; all linked files exist.")
+
+
+if __name__ == "__main__":
+    main()
