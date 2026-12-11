@@ -2456,7 +2456,7 @@
     "url": "https://writingcenter.fas.harvard.edu/counterargument",
     "kind": "учебный источник",
     "coverage": {
-      "R-22": "Работа с сильным возражением и пересмотр тезиса."
+      "R-22": "Строить аргументацию вокруг возможных разумных возражений, пересматривать тезис."
     }
   },
   {
@@ -22618,6 +22618,24 @@
     "url": "https://shorensteincenter.org/wp-content/uploads/2013/07/MEMO-WRITING-HO-ALL-Danziger.pdf",
     "coverage": {
       "R-21": "Проблема, критерии, сравнение вариантов, допущения и реализация."
+    }
+  },
+  {
+    "id": "R22-REV-REF-03",
+    "title": "Department for Culture, Media and Sport — What works to engage library non-users",
+    "kind": "Первичное исследование",
+    "url": "https://www.gov.uk/government/publications/what-works-to-engage-library-non-users/what-works-to-engage-library-non-users",
+    "coverage": {
+      "R-22": "Раздел 7: расширенные часы среди потенциальных услуг, 45% и 25% в подгруппах занятости."
+    }
+  },
+  {
+    "id": "R22-REV-REF-04",
+    "title": "San Francisco Public Library — Patron Use Analysis",
+    "kind": "Первичный документ",
+    "url": "https://sfpl.org/pdf/about/commission/Open-Hours-Patron-Use-Analysis020118.pdf",
+    "coverage": {
+      "R-22": "Ограничения счётчиков и наблюдений за существующими часами, мониторинг пилотов."
     }
   }
 ]

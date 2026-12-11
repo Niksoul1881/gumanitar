@@ -3049,5 +3049,17 @@
     "credit": "Учебные данные. Авторская графика.",
     "url": "https://creativecommons.org/licenses/by/4.0/",
     "license": "CC BY 4.0"
+  },
+  "R-22.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема ответа на сильное возражение.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
+  },
+  "R-22-fig5-library-hours-survey.svg": {
+    "kind": "data-figure",
+    "credit": "DCMS, What works to engage library non-users, раздел 7. Авторская графика.",
+    "url": "https://www.gov.uk/government/publications/what-works-to-engage-library-non-users/what-works-to-engage-library-non-users",
+    "license": "CC BY 4.0"
   }
 }
