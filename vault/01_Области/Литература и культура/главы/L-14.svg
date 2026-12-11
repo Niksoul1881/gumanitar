@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="420" viewBox="0 0 720 420" role="img" aria-labelledby="title desc">
+<title id="title">Ритм Скрижали и Личные Часы</title>
+<desc id="desc">Четыре условных участника следуют одинаковому порядку действий, а во время разрешённого исключения идут разными путями. Схема по третьей записи романа «Мы», не измерение длительности.</desc>
+<rect width="720" height="420" rx="22" fill="#faf6eb"/>
+<g font-family="system-ui,sans-serif" fill="#302c23">
+<text x="35" y="52" font-size="32" font-weight="700">Скрижаль и Личные Часы</text>
+<text x="36" y="88" font-size="21">Два режима времени в рассказе Д-503</text>
+<text x="140" y="142" font-size="22" font-weight="700">Общий ритм</text>
+<text x="431" y="142" font-size="22" font-weight="700">Личные Часы</text>
+<text x="37" y="195" font-size="20">А</text><text x="37" y="238" font-size="20">Б</text><text x="37" y="281" font-size="20">В</text><text x="37" y="324" font-size="20">Г</text>
+<rect x="76" y="164" width="278" height="177" rx="12" fill="#e1e9e3"/>
+<rect x="381" y="164" width="302" height="177" rx="12" fill="#f3e4ce"/>
+<g stroke="#3b665f" stroke-width="4" fill="none">
+<path d="M92 188H337M92 231H337M92 274H337M92 317H337"/>
+</g>
+<g fill="#3b665f">
+<circle cx="130" cy="188" r="7"/><circle cx="207" cy="188" r="7"/><circle cx="284" cy="188" r="7"/>
+<circle cx="130" cy="231" r="7"/><circle cx="207" cy="231" r="7"/><circle cx="284" cy="231" r="7"/>
+<circle cx="130" cy="274" r="7"/><circle cx="207" cy="274" r="7"/><circle cx="284" cy="274" r="7"/>
+<circle cx="130" cy="317" r="7"/><circle cx="207" cy="317" r="7"/><circle cx="284" cy="317" r="7"/>
+</g>
+<g stroke="#90543b" stroke-width="4" fill="none" stroke-linecap="round">
+<path d="M403 188H635M403 231Q490 202 578 222T657 219M403 274Q480 300 560 271T654 259M403 317Q466 301 514 318T631 315"/>
+</g>
+<text x="35" y="386" font-size="20">Схема, не шкала времени · CC BY 4.0</text>
+</g></svg>
