@@ -3625,5 +3625,17 @@
     "credit": "О. де Бальзак, «Отец Горио», авторское сравнение ставок за пансион.",
     "url": "https://fr.wikisource.org/wiki/%C5%92uvres_compl%C3%A8tes_de_H._de_Balzac/9/Le_P%C3%A8re_Goriot",
     "license": "CC BY 4.0"
+  },
+  "L-12.svg": {
+    "kind": "scheme",
+    "credit": "Авторская шкала публикаций по РВБ и ФЭБ.",
+    "url": "https://rvb.ru/turgenev/02comm/0187.htm",
+    "license": "CC BY 4.0"
+  },
+  "L-12-fig3-return.svg": {
+    "kind": "scheme",
+    "credit": "Ф. М. Достоевский, «Преступление и наказание», авторская разметка действий.",
+    "url": "https://ilibrary.ru/text/69/p.39/index.html",
+    "license": "CC BY 4.0"
   }
 }
