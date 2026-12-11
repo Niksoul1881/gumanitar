@@ -17,7 +17,7 @@ catalogue = (SITE / "catalogue.js").read_text(encoding="utf-8")
 data = json.loads(catalogue.removeprefix("window.CATALOGUE = ").strip().removesuffix(";"))
 items = [r for r in data["records"] if r["id"] in data["chapters"]]
 digest = hashlib.sha256()
-digest.update(f"pagefind-{VERSION}-ru-v1\n".encode())
+digest.update(f"pagefind-{VERSION}-ru-v2\n".encode())
 
 def lesson_body(markdown):
     blocks = []
@@ -46,10 +46,11 @@ with tempfile.TemporaryDirectory(prefix="gumanitar-pagefind-") as target:
         id = r["id"]
         chunk = (SITE / data["chapters"][id]).read_text(encoding="utf-8")
         markdown = json.loads(chunk.splitlines()[1].partition(" = ")[2].removesuffix(";"))
-        title, section = escape(r["title"]), escape(data["areas"][r["area"]], quote=True)
+        title, area = escape(r["title"]), escape(r["area"], quote=True)
         status = escape(r["editorial"], quote=True)
         page = (f'<!doctype html><html lang="ru"><head><meta charset="utf-8"><title>{title}</title></head>'
-                f'<body><main data-pagefind-body data-pagefind-filter="area:{section},status:{status}">'
+                f'<body><main data-pagefind-body data-area="{area}" data-status="{status}" '
+                'data-pagefind-filter="area[data-area], status[data-status]">'
                 f'<h1 data-pagefind-meta="title">{title}</h1>{lesson_body(markdown)}</main></body></html>')
         digest.update(id.encode()+b"\0"+page.encode()+b"\0")
         (scratch / "read" / f"{id}.html").write_text(page, encoding="utf-8")

@@ -52,9 +52,21 @@ const mime={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=u
   await trigger.tap();
   await query.fill('\u0434\u0430\u0442\u0430\u0441\u0435\u0442');
   await page.locator('#command-text-results a[href="#E-01"]').waitFor();
+  const indexed=await page.evaluate(async()=>{
+   const pagefind=await loadTextSearch();
+   const filters=await pagefind.filters();
+   return {areas:filters.area,status:filters.status};
+  });
+  assert.equal(Object.keys(indexed.areas).length,14);
+  assert.equal(Object.values(indexed.areas).reduce((a,b)=>a+b,0),Object.values(indexed.status).reduce((a,b)=>a+b,0));
+  const e01Status=await page.evaluate(()=>editorialLabel('E-01'));
+  await query.fill('область:экономика статус:"'+e01Status+'" датасетом');
+  await page.locator('#command-text-results a[href="#E-01"]').waitFor();
+  const filtered=await page.locator('#command-text-results a').evaluateAll(anchors=>anchors.map(a=>a.getAttribute('href').slice(1)));
+  assert(filtered.length>0&&filtered.every(id=>id.startsWith('E-')));
   assert(await search.evaluate(dialog=>{const box=dialog.getBoundingClientRect();return box.left>=0&&box.right<=innerWidth&&box.height<=innerHeight;}));
   await page.locator('#command-close').tap();
-  console.log('WebKit mobile: title and Russian full-text search');
+  console.log('WebKit mobile: title, Russian inflection and combined full-text filters');
   await visit('/area/E.html','#area-steps li');
   assert.equal(await page.locator('#area-start').getAttribute('href'),'#O-09');
   await visit('/read/D-14.html','#reading h2');
