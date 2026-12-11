@@ -122,9 +122,10 @@
     "license": "CC BY 4.0"
   },
   "E-18.svg": {
-    "kind": "illustrative",
-    "credit": "Учебное сравнение стоимости владения. Числа условные.",
-    "url": "https://github.com/Niksoul1881/gumanitar/commit/a540bbc84c4bc12abfa69ebd6d56b7a6ad09fdf4"
+    "kind": "data-figure",
+    "credit": "Учебные затраты за четыре года. Авторская графика.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
   },
   "E-19.svg": {
     "kind": "illustrative",
@@ -3366,6 +3367,18 @@
     "kind": "data-figure",
     "credit": "Казначейство США, финансовый отчёт FY 2024. Авторская графика.",
     "url": "https://fiscal.treasury.gov/accounting/us-financial-report/2024/statements-of-change-cash-balance",
+    "license": "CC BY 4.0"
+  },
+  "E-18-fig2-coordination.svg": {
+    "kind": "scheme",
+    "credit": "Учебная цепочка заказа, инвестиций и проверки. Авторская схема.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
+  },
+  "E-18-fig5-oecd-procurement.svg": {
+    "kind": "data-figure",
+    "credit": "ОЭСР, Government at a Glance 2025, размер закупок. Авторская графика.",
+    "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/06/government-at-a-glance-2025_70e14c6c/0efd0bcd-en.pdf#page=148",
     "license": "CC BY 4.0"
   }
 }
