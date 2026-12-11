@@ -249,7 +249,7 @@ async function main(){
 
   await send('Emulation.setTouchEmulationEnabled',{enabled:false});
   await send('Page.navigate',{url:origin+'/?review-select=1#practice-E-01'});
-  await until('document.querySelector("#review-chapter").value==="E-01" && !!document.querySelector(".review-flashcard")');
+  await until('document.querySelector("#review-chapter")?.value==="E-01" && !!document.querySelector(".review-flashcard")');
   assert(await evaluate('document.querySelector("#review-chapter").options.length===Object.keys(window.CATALOGUE.reviewCounts).length+1'));
   console.log('Reader quizzes: both drag exercises score correctly, native selects remain available on touch');
   // The inventory has no untraced image. Check both the known-origin/unknown-license
