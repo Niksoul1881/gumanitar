@@ -3,7 +3,7 @@ import re
 import tempfile
 import unittest
 
-from check_lesson import VAULT, O10_GRAPHS, catalogue, inspect
+from check_lesson import VAULT, O10_GRAPHS, catalogue, inspect, practice_errors
 
 
 class BenchmarkVisualExceptionTests(unittest.TestCase):
@@ -49,11 +49,44 @@ class BenchmarkVisualExceptionTests(unittest.TestCase):
         self.assertNotIn("invalid-field:теги", flags)
         self.assertNotIn("invalid-field:статус_источников", flags)
 
+    def test_hidden_comment_does_not_change_metrics(self):
+        base = self.inspect_sample("O-10", self.markdown)
+        modified = self.markdown + "\n<!-- " + "добавленное слово " * 120 + "\n**Задание 21.**\n-->\n"
+        checked = self.inspect_sample("O-10", modified)
+        for key in ("words", "tasks", "summary_points", "issues"):
+            self.assertEqual(checked[key], base[key])
+
+    def test_summary_is_scoped_to_its_own_section(self):
+        base = self.inspect_sample("O-10", self.markdown)
+        self.assertEqual(base["summary_points"], 10)
+        altered = re.sub(r"(?ms)(^## Главное запомнить\n\n).*?(?=^## )",
+                         r"\1Один слитный абзац.\n\n", self.markdown)
+        flagged = self.inspect_sample("O-10", altered)
+        self.assertEqual(flagged["summary_points"], 0)
+        self.assertIn("summary-outside-8-10-points", flagged["editorial_issues"])
+
     def test_exception_does_not_transfer_to_other_lessons(self):
         row = self.inspect_sample("O-09", self.markdown.replace("id: O-10", "id: O-09", 1))
         self.assertEqual(row["figures"], 8)
         self.assertEqual(row["visual_exception"], "")
         self.assertIn("check-visuals", row["issues"])
+
+
+class PracticePairTests(unittest.TestCase):
+    def exercise(self, number, solution="> 5."):
+        return f"**Задание {number}.** Условие задания.\n\n> [!success]- Разбор\n{solution}\n\n"
+
+    def test_duplicate_task_is_flagged_even_with_twenty_solutions(self):
+        body = "## Практика: 20 заданий\n\n" + "".join(self.exercise(n) for n in [*range(1,20),19])
+        self.assertEqual(practice_errors(body), ["practice-numbering"])
+
+    def test_each_task_has_its_own_nonempty_solution(self):
+        body = "## Практика\n\n" + "".join(
+            self.exercise(n, ">" if n==6 else "> 5.") for n in range(1,21))
+        self.assertEqual(practice_errors(body), ["practice-empty-solution:6"])
+        self.assertEqual(practice_errors(body.replace(">\n\n", "> 5.\n\n")), [])
+        self.assertEqual(practice_errors(body.replace(">\n\n", "> 5.\n\n").replace(
+            "**Задание 8.** Условие задания.", "**Задание 8.**", 1)), ["practice-empty-condition:8"])
 
 
 if __name__ == "__main__":

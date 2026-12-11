@@ -19,6 +19,34 @@ O10_GRAPHS = [
     "O-10-fig5-yaytsa-bls.svg",
 ]
 O10_VISUAL_REASON = "O-10: five benchmark graphs plus three supplemental diagrams"
+TASK = re.compile(r"(?m)^\*\*Задание (\d+)\.\*\*[ \t]*")
+SOLUTION = re.compile(r"(?m)^>[ \t]*\[!success\]- [^\n]*\n((?:>[^\n]*(?:\n|\Z))*)")
+EDITORIAL_LIST = re.compile(r"(?m)^(?:[-*+]|\d+[.)])[ \t]+\S")
+HTML_COMMENT = re.compile(r"<!--.*?(?:-->|\Z)", re.S)
+
+
+def section(body, name):
+    match = re.search(rf"(?ms)^## {name}(?=[\s:.]|$)[^\n]*\n(.*?)(?=^## |\Z)", body)
+    return match[1] if match else ""
+
+
+def practice_errors(body):
+    parts = TASK.split(section(body, "Практика"))
+    numbers = list(map(int, parts[1::2]))
+    if numbers != list(range(1, 21)):
+        return ["practice-numbering"]
+    issues = []
+    for number, content in zip(numbers, parts[2::2]):
+        matches = list(SOLUTION.finditer(content))
+        if len(matches) != 1:
+            issues.append(f"practice-solution-count:{number}")
+            continue
+        match = matches[0]
+        if not re.search(r'[^\W_]', content[:match.start()]):
+            issues.append(f"practice-empty-condition:{number}")
+        if not re.search(r'[^\W_]', match[1]):
+            issues.append(f"practice-empty-solution:{number}")
+    return issues
 
 
 def visual_exception(id, body, count):
@@ -42,7 +70,7 @@ def catalogue():
 
 def inspect(id, title, stage, path, topics, published):
     row = dict(id=id, title=title, words=0, theory_words=0, tasks=0, solutions=0,
-               cards=0, figures=0, visual_exception='', issues=[])
+               cards=0, figures=0, summary_points=0, visual_exception='', issues=[], editorial_issues=[])
     issues = row["issues"]
     if path is None:
         issues.append("missing-lesson")
@@ -57,7 +85,7 @@ def inspect(id, title, stage, path, topics, published):
             if key in meta:
                 issues.append("duplicate-key:" + key)
             meta[key] = value.strip()
-    body = raw[match.end():] if match else raw
+    body = HTML_COMMENT.sub('', raw[match.end():] if match else raw)
     for key in ("id", "длительность", "ступень", "проверен", "следующий_урок", "теги", "статус_источников"):
         if key not in meta:
             issues.append("missing-field:" + key)
@@ -102,6 +130,10 @@ def inspect(id, title, stage, path, topics, published):
     row["cards"]=len(re.findall(r"^- .+ :: .+",body,re.M))
     if row["tasks"] != 20 or row["solutions"] != 20:
         issues.append("check-practice")
+    issues.extend(practice_errors(body))
+    row["summary_points"] = len(EDITORIAL_LIST.findall(section(body, "Главное запомнить")))
+    if not 8 <= row["summary_points"] <= 10:
+        row["editorial_issues"].append("summary-outside-8-10-points")
     if not 8 <= row["cards"] <= 12:
         issues.append("check-cards")
     row["visual_exception"] = visual_exception(id, body, row["figures"])
@@ -130,7 +162,8 @@ def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument("ids",nargs="*")
     parser.add_argument("--csv",type=Path)
-    parser.add_argument("--strict",action="store_true",help="fail on flagged chapters; use for candidate releases")
+    parser.add_argument("--strict",action="store_true",help="fail on numeric or structural flags")
+    parser.add_argument("--editorial",action="store_true",help="also fail on separately reported editorial checklist flags")
     args=parser.parse_args()
     records, _, _, files = load_catalogue(VAULT)
     topics = _topics(records)
@@ -139,20 +172,24 @@ def main():
         parser.error("unknown ID: "+", ".join(sorted(unknown)))
     rows=[inspect(id,*topics[id],files.get(id),topics,files) for id in (args.ids or topics)]
     counts=collections.Counter(issue.split(":")[0] for r in rows for issue in r["issues"])
+    editorial_counts = collections.Counter(issue for r in rows for issue in r["editorial_issues"])
     if args.csv:
         with args.csv.open("w",encoding="utf-8-sig",newline="") as out:
             writer=csv.DictWriter(out,fieldnames=rows[0].keys())
             writer.writeheader()
-            writer.writerows(dict(r,issues="; ".join(r["issues"])) for r in rows)
+            writer.writerows(dict(r, issues="; ".join(r["issues"]),
+                                  editorial_issues="; ".join(r["editorial_issues"])) for r in rows)
     print(f"{len(rows)} topics, {sum(r['id'] in files for r in rows)} Markdown lessons")
     print(", ".join(f"{key}={value}" for key,value in counts.most_common()) or "No numeric or format flags")
+    if editorial_counts:
+        print("Editorial checklist:", ", ".join(f"{key}={value}" for key,value in editorial_counts.most_common()))
     for row in rows:
         if row['visual_exception']:
             print('Documented visual exception:', row['visual_exception'])
     if args.ids:
         for row in rows:
             print(row)
-    return int(args.strict and bool(counts))
+    return int((args.strict and bool(counts)) or (args.editorial and bool(counts or editorial_counts)))
 
 if __name__=="__main__":
     sys.exit(main())
