@@ -4,7 +4,7 @@ import collections
 import csv
 import re
 import sys
-from chapter_catalogue import load_catalogue, STAGE
+from chapter_catalogue import load_catalogue, STAGE, _list, _scalar
 
 ROOT = Path(__file__).resolve().parent
 VAULT = ROOT / "vault"
@@ -58,9 +58,20 @@ def inspect(id, title, stage, path, topics, published):
                 issues.append("duplicate-key:" + key)
             meta[key] = value.strip()
     body = raw[match.end():] if match else raw
-    for key in ("id", "длительность", "ступень", "проверен", "следующий_урок"):
+    for key in ("id", "длительность", "ступень", "проверен", "следующий_урок", "теги", "статус_источников"):
         if key not in meta:
             issues.append("missing-field:" + key)
+    for key, parse in (("теги", _list), ("статус_источников", _scalar)):
+        if key in meta:
+            try:
+                value = parse(meta[key])
+                if key == "статус_источников":
+                    if not isinstance(value, str) or not value.strip() or value in {">", ">-", "|", "|-", "null", "~"}:
+                        raise ValueError("expected a descriptive scalar")
+                elif not value:
+                    raise ValueError("at least one tag is required")
+            except (TypeError, ValueError):
+                issues.append("invalid-field:" + key)
     if "id" in meta and meta["id"].strip("'\"") != id:
         issues.append("wrong-id")
     if "след_урок" in meta:

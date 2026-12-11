@@ -1,4 +1,5 @@
 from pathlib import Path
+import re
 import tempfile
 import unittest
 
@@ -36,6 +37,17 @@ class BenchmarkVisualExceptionTests(unittest.TestCase):
             row = self.inspect_sample("O-10", changed)
             self.assertEqual(row["visual_exception"], "")
             self.assertIn("check-visuals", row["issues"])
+
+    def test_missing_or_empty_discovery_metadata(self):
+        for key, empty in (("теги", "[]"), ("статус_источников", '""')):
+            pattern = rf"(?m)^{key}:.*\n"
+            absent = re.sub(pattern, "", self.markdown, count=1)
+            self.assertIn("missing-field:" + key, self.inspect_sample("O-10", absent)["issues"])
+            removed = re.sub(pattern, key + ": " + empty + "\n", self.markdown, count=1)
+            self.assertIn("invalid-field:" + key, self.inspect_sample("O-10", removed)["issues"])
+        flags = self.inspect_sample("O-10", self.markdown)["issues"]
+        self.assertNotIn("invalid-field:теги", flags)
+        self.assertNotIn("invalid-field:статус_источников", flags)
 
     def test_exception_does_not_transfer_to_other_lessons(self):
         row = self.inspect_sample("O-09", self.markdown.replace("id: O-10", "id: O-09", 1))
