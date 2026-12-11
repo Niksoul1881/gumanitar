@@ -617,7 +617,7 @@
     "kind": "справочное определение",
     "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/primary-market",
     "coverage": {
-      "E-09": "Первичный выпуск и перечисление средств эмитенту."
+      "E-09": "Новый выпуск и то, кому достаются средства размещения."
     }
   },
   {
@@ -625,9 +625,7 @@
     "title": "Fixed Income Investments: Interest Rates and Bond Prices",
     "kind": "учебный бюллетень",
     "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-86",
-    "coverage": {
-      "E-09": "Отличие купона от доходности и обратная связь цены с рыночной доходностью."
-    }
+    "coverage": {}
   },
   {
     "id": "MINSKY-FINANCIAL-INSTABILITY",
@@ -22895,6 +22893,42 @@
     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20231213a.htm",
     "coverage": {
       "E-08": "Целевой диапазон 5,25–5,50%."
+    }
+  },
+  {
+    "id": "E09-REV-REF-02",
+    "title": "SEC — Interest Rate Risk: When Interest Rates Go Up, Prices of Fixed-Rate Bonds Fall",
+    "kind": "Официальное объяснение",
+    "url": "https://www.investor.gov/sites/default/files/ib_interestraterisk.pdf",
+    "coverage": {
+      "E-09": "Связь рыночной доходности, цены и срока фиксированных потоков."
+    }
+  },
+  {
+    "id": "E09-REV-REF-03",
+    "title": "TreasuryDirect — Understanding Pricing and Interest Rates",
+    "kind": "Официальное объяснение",
+    "url": "https://treasurydirect.gov/marketable-securities/understanding-pricing/",
+    "coverage": {
+      "E-09": "Номинал, купон, цена и доходность к погашению."
+    }
+  },
+  {
+    "id": "E09-REV-REF-04",
+    "title": "FRBNY — Quarterly Report on Household Debt and Credit, 2023 Q4",
+    "kind": "Первичные данные",
+    "url": "https://www.newyorkfed.org/medialibrary/Interactives/householdcredit/data/pdf/HHDC_2023Q4.pdf",
+    "coverage": {
+      "E-09": "Выбранные остатки долга по категориям на конец 2023 года."
+    }
+  },
+  {
+    "id": "E09-REV-REF-05",
+    "title": "FRBNY — сводка квартального отчёта, 6 февраля 2024 года",
+    "kind": "Первичные данные",
+    "url": "https://www.newyorkfed.org/newsevents/news/research/2024/20240206",
+    "coverage": {
+      "E-09": "Общий остаток 17,50 трлн, прирост остатка 212 млрд и размеры категорий."
     }
   }
 ]

@@ -3225,5 +3225,23 @@
     "credit": "Учебная модель. Авторская графика.",
     "url": "https://creativecommons.org/licenses/by/4.0/",
     "license": "CC BY 4.0"
+  },
+  "E-09.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема получателей при выпуске, перепродаже и погашении.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
+  },
+  "E-09-fig5-household-debt.svg": {
+    "kind": "data-figure",
+    "credit": "Federal Reserve Bank of New York, Household Debt and Credit, 2023 Q4. Авторская графика.",
+    "url": "https://www.newyorkfed.org/medialibrary/Interactives/householdcredit/data/pdf/HHDC_2023Q4.pdf",
+    "license": "CC BY 4.0"
+  },
+  "E-09-fig3-bond-pricing.svg": {
+    "kind": "data-figure",
+    "credit": "Учебная модель. Авторская графика.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
   }
 }

@@ -77,7 +77,9 @@ E-07.svg,E-07,scheme,Авторская схема разграничения д
 E-08-fig3-present-value.svg,E-08,data-figure,Учебная модель. Авторская графика.,https://creativecommons.org/licenses/by/4.0/,CC BY 4.0
 E-08-fig5-us-rates.svg,E-08,data-figure,"Federal Reserve Bank of St. Louis FRED, EFFR и DGS10. Авторская графика.",https://fred.stlouisfed.org/data/DGS10,CC BY 4.0
 E-08.svg,E-08,scheme,Авторская схема передачи денежной политики.,https://creativecommons.org/licenses/by/4.0/,CC BY 4.0
-E-09.svg,E-09,needs-review,,,
+E-09-fig3-bond-pricing.svg,E-09,data-figure,Учебная модель. Авторская графика.,https://creativecommons.org/licenses/by/4.0/,CC BY 4.0
+E-09-fig5-household-debt.svg,E-09,data-figure,"Federal Reserve Bank of New York, Household Debt and Credit, 2023 Q4. Авторская графика.",https://www.newyorkfed.org/medialibrary/Interactives/householdcredit/data/pdf/HHDC_2023Q4.pdf,CC BY 4.0
+E-09.svg,E-09,scheme,"Авторская схема получателей при выпуске, перепродаже и погашении.",https://creativecommons.org/licenses/by/4.0/,CC BY 4.0
 E-10.svg,E-10,illustrative,Учебное сравнение трёх схем выплат при заданном денежном потоке.,https://github.com/Niksoul1881/gumanitar/commit/e951597a1f0ddf125b0ff3227369e15f323a4f29,
 E-11.svg,E-11,illustrative,Учебный пример расчёта номинального и реального выпуска.,https://github.com/Niksoul1881/gumanitar/commit/804f6b020421e922b88c0bbcf89d58c440ac74e5,
 E-12.svg,E-12,illustrative,Учебный пример роста индекса. Числа условные.,https://github.com/Niksoul1881/gumanitar/commit/efc8cc2a667daad66c143730c671512a6f558402,
