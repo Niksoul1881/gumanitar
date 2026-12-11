@@ -25244,5 +25244,32 @@
     "coverage": {
       "S-02": "Культурно признанные цели, институционально допустимые средства и разные способы адаптации."
     }
+  },
+  {
+    "id": "H11-IBN-KHALDUN-ASABIYYA",
+    "title": "Ibn Khaldun. The Muqaddimah, chapter III, section 1",
+    "kind": "первичный текст в переводе",
+    "url": "https://traditionalhikma.com/wp-content/uploads/2015/08/The-Muqaddimah-by-Ibn-Khaldun-Translated-by-Franz-Rosenthal.pdf#page=205",
+    "coverage": {
+      "H-11": "Связь групповой солидарности с возникновением династической власти в переводе Франца Розенталя."
+    }
+  },
+  {
+    "id": "H11-IRANICA-ABBASID-COALITION",
+    "title": "Encyclopaedia Iranica. Abbasid Caliphate",
+    "kind": "научный обзор",
+    "url": "https://www.iranicaonline.org/articles/abbasid-caliphate/",
+    "coverage": {
+      "H-11": "Состав хорасанских сторонников, общая принадлежность и регистрация по местности."
+    }
+  },
+  {
+    "id": "H11-IRANICA-KHORASAN-ABBASIDS",
+    "title": "Encyclopaedia Iranica. Khorasan v. History in the Abbasid Period",
+    "kind": "научный обзор",
+    "url": "https://www.iranicaonline.org/articles/khorasan-v-history-in-the-%CA%BFabbasid-period/",
+    "coverage": {
+      "H-11": "Коалиции при подъёме Абу Муслима и последующие конфликты вокруг назначений."
+    }
   }
 ]
