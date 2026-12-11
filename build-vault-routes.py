@@ -12,11 +12,56 @@ from chapter_catalogue import TOPIC_ID, load_catalogue
 VAULT = Path(__file__).resolve().parent / "vault"
 START = Path("00_Старт/Старт.md")
 WEEKLY = Path("00_Старт/Маршрут на 12 недель.md")
+PEOPLE = Path("03_Люди/Люди.md")
+DEBATES = Path("04_Споры/Споры.md")
+TIMELINE = Path("00_Старт/Хронология.md")
 
 
 def link(label, target):
     label = label.replace("[", r"\[").replace("]", r"\]")
     return f"[{label}](<{quote(target.as_posix(), safe='/')}>)"
+
+
+def reference_pages(vault, chapter_link):
+    def registry(name):
+        return json.loads((vault / "_служебное" / f"{name}.json").read_text(encoding="utf-8"))
+
+    sources = {item["id"]: item for item in registry("sources")}
+
+    def source_link(id):
+        record = sources[id]
+        title = record["title"].replace("[", r"\[").replace("]", r"\]")
+        return f"[{title}](<{record['url']}>)"
+
+    back = link("К стартовой странице", START)
+    debates = registry("debates")
+    questions = {item["id"]: item["question"] for item in debates}
+    people = ["# Люди", "", back, ""]
+    for person in sorted(registry("people"), key=lambda item: item["name"]):
+        people += [f"## {person['name']}", "", f"**{person['area']}**", "",
+                   person["idea"], "", person["distinction"], "",
+                   "Главы · " + ", ".join(map(chapter_link, person["chapters"])), ""]
+        if person["debate"]:
+            people += [link(questions[person["debate"]], DEBATES), ""]
+        people += ["Источники · " + ", ".join(map(source_link, person["sources"])), ""]
+
+    disputes = ["# Споры", "", back, "",
+                "Сравни объяснения и предложи собственную проверку. Потом открой подсказку.", ""]
+    for debate in debates:
+        disputes += [f"## {debate['question']}", "", chapter_link(debate["chapter"]), ""]
+        for version in debate["versions"]:
+            disputes += [f"### {version['name']}", "", version["claim"], "",
+                         f"**Что поддерживает.** {version['helps']}", "",
+                         f"**Граница объяснения.** {version['limit']}", "",
+                         "Источники · " + ", ".join(map(source_link, version["sources"])), ""]
+        disputes += [debate["test"], "", "> [!hint]- Подсказка", f"> {debate['hint']}", ""]
+
+    timeline = ["# Хронология", "", back, "",
+                "Открой главу рядом с событием, чтобы прочитать контекст и разобрать источник.", ""]
+    for event in sorted(registry("timeline"), key=lambda item: item["year"]):
+        timeline.append(f"- **{event['date']}** · {event['event']}. "
+                        f"{chapter_link(event['chapter'])} · {source_link(event['source'])}")
+    return {PEOPLE: people, DEBATES: disputes, TIMELINE: timeline}
 
 
 def render(vault):
@@ -56,6 +101,9 @@ def render(vault):
         start.append(f"- {link(title, area_routes[code])}. {guides[code]['why']}")
     start += [
         "", "## Справочники и практика", "",
+        f"- {link('Хронология', TIMELINE)}",
+        f"- {link('Люди', PEOPLE)}",
+        f"- {link('Споры', DEBATES)}",
         f"- {link('Словарь', Path('08_Словарь/Словарь.md'))}",
         f"- {link('Контрольная записка', Path('06_Практика/Неделя-12.md'))}",
         f"- {link('Полное утверждённое оглавление', Path('_служебное/01-OGLAVLENIE-v1.md'))}",
@@ -69,7 +117,7 @@ def render(vault):
     weekly += ["", f"На последней неделе выполни {link('контрольную записку', Path('06_Практика/Неделя-12.md'))}.",
                "Потом выбери следующую область на стартовой странице и начни с её первой ступени "
                "или с главы, для которой уже знаешь нужные понятия."]
-    files = {START: start, WEEKLY: weekly}
+    files = {START: start, WEEKLY: weekly, **reference_pages(vault, chapter_link)}
     for code, title in areas.items():
         guide = guides[code]
         if len(guide["checks"]) != len(routes[code]):
@@ -91,7 +139,7 @@ def render(vault):
         files[area_routes[code]] = body
     rendered = {path: "\n".join(lines).rstrip() + "\n" for path, lines in files.items()}
     # Relative Markdown destinations support Obsidian backlinks and local links on GitHub.
-    references = re.compile(r"\]\(<([^>]+)>\)")
+    references = re.compile(r"\]\(<((?!https?://)[^>]+)>\)")
     for path, page in rendered.items():
         def relative(match):
             target = Path(unquote(match[1]))
@@ -120,7 +168,7 @@ def main():
             target.write_text(content, encoding="utf-8", newline="\n")
     if stale:
         parser.exit(1, "Stale routes: " + ", ".join(stale) + "\n")
-    print(f"{len(pages)} Obsidian route pages; all linked files exist.")
+    print(f"{len(pages)} Obsidian route and reference pages; all local links resolve.")
 
 
 if __name__ == "__main__":
