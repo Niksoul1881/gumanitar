@@ -3282,5 +3282,23 @@
     "credit": "BLS, публикация CPI за декабрь 2022. Авторская графика.",
     "url": "https://www.bls.gov/news.release/archives/cpi_01122023.htm",
     "license": "CC BY 4.0"
+  },
+  "E-13.svg": {
+    "kind": "data-figure",
+    "credit": "Учебные составы рабочей силы. Авторская графика.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
+  },
+  "E-13-fig4-bls-u3-u6.svg": {
+    "kind": "data-figure",
+    "credit": "BLS, архивный выпуск за апрель 2020, таблица A-15. Авторская графика.",
+    "url": "https://www.bls.gov/news.release/archives/empsit_05082020.htm",
+    "license": "CC BY 4.0"
+  },
+  "E-13-fig5-bls-participation.svg": {
+    "kind": "data-figure",
+    "credit": "BLS, архивный выпуск за апрель 2020, таблица A-1. Авторская графика.",
+    "url": "https://www.bls.gov/news.release/archives/empsit_05082020.htm",
+    "license": "CC BY 4.0"
   }
 }

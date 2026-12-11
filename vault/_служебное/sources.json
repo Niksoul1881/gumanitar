@@ -665,7 +665,7 @@
     "kind": "статистическая методика",
     "url": "https://ilostat.ilo.org/data/snapshots/unemployment-rate/",
     "coverage": {
-      "E-13": "Определения рабочей силы, безработных и уровня безработицы."
+      "E-13": "Международный ориентир для ставки безработицы."
     }
   },
   {
@@ -15917,7 +15917,8 @@
     "kind": "источник главы E-28",
     "url": "https://www.bls.gov/news.release/archives/empsit_05082020.htm",
     "coverage": {
-      "E-28": "Ссылка в E-28: Архив BLS, выпуск от 8 мая 2020"
+      "E-28": "Ссылка в E-28: Архив BLS, выпуск от 8 мая 2020",
+      "E-13": "Сезонно скорректированные таблицы A-1 и A-15, срез за февраль–апрель."
     }
   },
   {
@@ -23116,6 +23117,51 @@
     "url": "https://www.frbsf.org/research-and-insights/publications/working-papers/2022/10/decomposing-supply-and-demand-driven-inflation/",
     "coverage": {
       "E-12": "Модельная классификация неожиданной динамики цены и количества для PCE."
+    }
+  },
+  {
+    "id": "E13-REV-REF-02",
+    "title": "BLS. Concepts and Definitions, Current Population Survey",
+    "kind": "Официальная методика",
+    "url": "https://www.bls.gov/cps/definitions.htm",
+    "coverage": {
+      "E-13": "Категории рабочей силы, поиск, временное увольнение и формулы U-3—U-6."
+    }
+  },
+  {
+    "id": "E13-REV-REF-03",
+    "title": "BLS. Comparing employment from the household and payroll surveys",
+    "kind": "Официальная методика",
+    "url": "https://www.bls.gov/web/empsit/ces_cps_trends.htm",
+    "coverage": {
+      "E-13": "Занятые люди, зарплатные рабочие места и различия охвата."
+    }
+  },
+  {
+    "id": "E13-REV-REF-04",
+    "title": "BLS. Job Openings and Labor Turnover Survey, Data Definitions",
+    "kind": "Официальная методика",
+    "url": "https://www.bls.gov/jlt/jltdef.htm",
+    "coverage": {
+      "E-13": "Вакансии на дату и найм за период."
+    }
+  },
+  {
+    "id": "E13-REV-REF-06",
+    "title": "BLS. Impact of the pandemic on The Employment Situation for April 2020",
+    "kind": "Официальное пояснение",
+    "url": "https://www.bls.gov/bls/employment-situation-covid19-faq-april-2020.htm",
+    "coverage": {
+      "E-13": "Временные увольнения, возможная ошибка классификации и чувствительность оценки."
+    }
+  },
+  {
+    "id": "E13-REV-REF-07",
+    "title": "ФРБ Сан‑Франциско. Finding a Soft Landing along the Beveridge Curve, 2022",
+    "kind": "Исследование",
+    "url": "https://www.frbsf.org/research-and-insights/publications/economic-letter/2022/08/finding-soft-landing-along-beveridge-curve/",
+    "coverage": {
+      "E-13": "Зависимость условного сценария от формы связи вакансий и безработицы."
     }
   }
 ]
