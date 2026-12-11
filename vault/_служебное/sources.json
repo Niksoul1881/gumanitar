@@ -2584,7 +2584,7 @@
     "url": "https://danteworlds.laits.utexas.edu/prologue.html",
     "kind": "справочный источник",
     "coverage": {
-      "L-10": "Время действия, лес и историко-литературные параллели."
+      "L-10": "Условная дата путешествия и разные способы чтения леса и преград."
     }
   },
   {
@@ -2592,9 +2592,7 @@
     "title": "Folger Shakespeare Library. Hamlet editions",
     "url": "https://www.folger.edu/explore/shakespeares-works/hamlet/",
     "kind": "справочный источник",
-    "coverage": {
-      "L-10": "Печатные версии и дата второго кварто."
-    }
+    "coverage": {}
   },
   {
     "id": "PRINCETON-DANTE-INF-I",
@@ -2602,7 +2600,7 @@
     "url": "https://dante.princeton.edu/cgi-bin/dante/DispSummaryByTitOrId.pl?INP_TITLE=S+Inf+I",
     "kind": "справочный источник",
     "coverage": {
-      "L-10": "Композиция первой песни и роль Вергилия."
+      "L-10": "Порядок восхождения, отступления и встречи с Вергилием."
     }
   },
   {
@@ -2611,7 +2609,7 @@
     "url": "https://www.folger.edu/explore/shakespeares-works/hamlet/read/2/2/",
     "kind": "первичный источник",
     "coverage": {
-      "L-10": "Замысел проверить рассказ Призрака."
+      "L-10": "Гекуба, сомнение в словах Призрака и замысел представления."
     }
   },
   {
@@ -2620,7 +2618,7 @@
     "url": "https://www.folger.edu/explore/shakespeares-works/hamlet/read/3/2/",
     "kind": "первичный источник",
     "coverage": {
-      "L-10": "Спектакль, наблюдение Горацио и реакция Клавдия."
+      "L-10": "Пантомима, прерывание спектакля и разговор с Горацио."
     }
   },
   {
@@ -24164,6 +24162,33 @@
     "url": "https://onlinelibrary.wiley.com/doi/10.1002/bies.201200165/full",
     "coverage": {
       "L-09": "Введение с ориентиром на VIII и VII века до н. э. и обсуждением разных датировок."
+    }
+  },
+  {
+    "id": "L10-REV-REF-01",
+    "title": "Данте. Божественная комедия, «Ад», песни I–II",
+    "kind": "Первичный текст в переводе",
+    "url": "https://www.gutenberg.org/files/1004/1004-h/1004-h.htm",
+    "coverage": {
+      "L-10": "Перевод Лонгфеллоу. Лес, Вергилий и переданный им рассказ о просьбе Беатриче."
+    }
+  },
+  {
+    "id": "L10-REV-REF-06",
+    "title": "У. Шекспир. Гамлет, III.3, Folger",
+    "kind": "Первичный текст",
+    "url": "https://www.folger.edu/explore/shakespeares-works/hamlet/read/3/3/",
+    "coverage": {
+      "L-10": "Реплики Клавдия в молитвенной сцене как отдельный источник для зрителя."
+    }
+  },
+  {
+    "id": "L10-REV-REF-07",
+    "title": "Folger. An Introduction to This Text: Hamlet",
+    "kind": "Текстологический комментарий",
+    "url": "https://www.folger.edu/explore/shakespeares-works/hamlet/an-introduction-to-this-text/",
+    "coverage": {
+      "L-10": "Датировка первого кварто, экземпляров второго кварто и первого фолио."
     }
   }
 ]
