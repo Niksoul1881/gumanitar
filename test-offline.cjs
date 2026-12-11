@@ -74,6 +74,11 @@ const root=path.resolve(__dirname,'site');
  await c('Page.navigate',{url:origin+'/read/X-22.html'});
  await until("!!document.querySelector('.chart-explorer summary')");
  await until("document.querySelector('#offline-status').textContent==='Глава сохранена для офлайн-чтения'");
+ await c('Page.navigate',{url:origin+'/#library'});
+ await until("!!document.querySelector('#library-list .library-card')");
+ for(let i=0;i<80&&!(await cached('/data/books.'));i++)await new Promise(r=>setTimeout(r,75));
+ assert(await cached('/data/books.'),'opened library needs book data offline');
+
  cutNetwork=true;
  await c('Page.navigate',{url:origin+'/read/P-06.html?cold=offline'});
  await until("location.hash==='#P-06' && !!document.querySelector('.chart-explorer summary')");
@@ -113,6 +118,10 @@ const root=path.resolve(__dirname,'site');
   return r.result.value;
  };
  assert.equal(await request(owid[0].file),await request(owid.at(-1).file));
+ await c('Page.navigate',{url:origin+'/?cold=offline#library'});
+ await until("!!document.querySelector('#library-list .library-card')");
+ assert(await ev('window.ENCYCLOPEDIA_DATA.books.length > 0'));
+ console.log('Offline library: opened book catalogue survives a network cut');
  console.log('Offline images: an unopened mobile WebP size falls back to the full cached version');
  console.log('Offline: review, direct chapters, comparisons, bars and both chart time scales survive a network cut');
  }finally{ws?.close();chrome.kill();server.close();}
