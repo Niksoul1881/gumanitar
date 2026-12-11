@@ -67,6 +67,33 @@ const mime={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=u
   assert(await search.evaluate(dialog=>{const box=dialog.getBoundingClientRect();return box.left>=0&&box.right<=innerWidth&&box.height<=innerHeight;}));
   await page.locator('#command-close').tap();
   console.log('WebKit mobile: title, Russian inflection and combined full-text filters');
+  for(const [chapter,image,originHost,rightsHost] of [
+   ['A-11','A-11-tablet.png','www.metmuseum.org','www.metmuseum.org'],
+   ['A-15','A-15-fundamentals.png','commons.wikimedia.org','creativecommons.org'],
+   ['F-04','F-04-descartes.png','commons.wikimedia.org','creativecommons.org'],
+   ['E-29','E-29-voucher.png','yeltsin.ru','www.consultant.ru'],
+   ['H-36','H-36-march.png','yeltsin.ru','www.consultant.ru']
+  ]){
+   await visit('/read/'+chapter+'.html','#reading h2');
+   const figure=page.locator('figure').filter({has:page.locator('img[src$="/'+image+'"]')});
+   const evidence=figure.locator('.figure-evidence');
+   assert.match(await evidence.innerText(),/Цифровая репродукция/);
+   assert.doesNotMatch(await evidence.innerText(),/Снимок интерфейса|Лицензия не указана отдельно/);
+   assert.equal(new URL(await evidence.locator('a').first().getAttribute('href')).hostname,originHost);
+   assert.equal(new URL(await evidence.locator('a').last().getAttribute('href')).hostname,rightsHost);
+   await figure.getByRole('button',{name:/Увеличить рисунок/}).first().tap();
+   const zoom=page.locator('#figure-dialog[open] #figure-dialog-source');
+   assert.match(await zoom.innerText(),/Цифровая репродукция/);
+   assert.equal(await zoom.locator('a').count(),await evidence.locator('a').count());
+   await page.keyboard.press('Escape');
+   await page.locator('#figure-dialog').waitFor({state:'hidden'});
+  }
+  await visit('/read/M-10.html','#reading h2');
+  const screenshot=page.locator('figure').filter({has:page.locator('img[src$="/M-10-fred.png"]')}).locator('.figure-evidence');
+  assert.match(await screenshot.innerText(),/Снимок интерфейса/);
+  assert.match(await screenshot.innerText(),/Лицензия не указана/);
+  assert.equal(await screenshot.getByRole('link',{name:/Правила использования/}).getAttribute('href'),'https://fred.stlouisfed.org/legal/');
+  console.log('WebKit reader: reproduction rights, distinct origin and conditions, zoom, and unlicensed interface capture');
   await visit('/area/E.html','#area-steps li');
   assert.equal(await page.locator('#area-start').getAttribute('href'),'#O-09');
   await visit('/read/D-14.html','#reading h2');

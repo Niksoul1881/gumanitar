@@ -8,22 +8,46 @@
   "M-10-wb.png": {
     "kind": "capture",
     "credit": "World Bank DataBank · метаданные SP.POP.TOTL",
-    "url": "https://databank.worldbank.org/metadataglossary/world-development-indicators/series/SP.POP.TOTL"
+    "url": "https://databank.worldbank.org/metadataglossary/world-development-indicators/series/SP.POP.TOTL",
+    "references": [
+      {
+        "label": "Условия использования данных Всемирного банка",
+        "url": "https://data.worldbank.org/summary-terms-of-use"
+      }
+    ]
   },
   "M-10-owid.png": {
     "kind": "capture",
     "credit": "Our World in Data · Population",
-    "url": "https://ourworldindata.org/grapher/population"
+    "url": "https://ourworldindata.org/grapher/population",
+    "references": [
+      {
+        "label": "Как Our World in Data разрешает использовать графики",
+        "url": "https://ourworldindata.org/faqs#can-i-reuse-or-republish-your-charts"
+      }
+    ]
   },
   "M-10-fred.png": {
     "kind": "capture",
     "credit": "FRED · карточка UNRATE",
-    "url": "https://fred.stlouisfed.org/series/UNRATE"
+    "url": "https://fred.stlouisfed.org/series/UNRATE",
+    "references": [
+      {
+        "label": "Правила использования материалов FRED",
+        "url": "https://fred.stlouisfed.org/legal/"
+      }
+    ]
   },
   "M-10-rosstat.png": {
     "kind": "capture",
     "credit": "Росстат · трудовые ресурсы, занятость и безработица",
-    "url": "https://rosstat.gov.ru/labour_force"
+    "url": "https://rosstat.gov.ru/labour_force",
+    "references": [
+      {
+        "label": "Условия использования открытых данных Росстата",
+        "url": "https://rosstat.gov.ru/opendata"
+      }
+    ]
   },
   "D-01.svg": {
     "kind": "scheme",
@@ -1089,10 +1113,11 @@
     "license": "График как у главы."
   },
   "H-36-march.png": {
-    "kind": "capture",
+    "kind": "reproduction",
     "credit": "Центральная комиссия референдума СССР. Скан архива Президентского центра Б. Н. Ельцина.",
     "url": "https://yeltsin.ru/uploads/upload/2019/11/28/izv_03_27_91_osr.pdf#page=3",
-    "license": "Официальный документ, не объект авторских прав по ст. 1259(6) ГК РФ."
+    "license": "П. 6 ст. 1259 ГК РФ касается официального документа. Отдельные условия для цифровой копии не указаны.",
+    "rightsUrl": "https://www.consultant.ru/document/cons_doc_LAW_64629/be05678dc42ddc67aae5be9ba9beebd367fb9a3f/"
   },
   "H-36-fig3-places.svg": {
     "kind": "scheme",
@@ -1275,10 +1300,11 @@
     "license": "Как у главы."
   },
   "E-29-voucher.png": {
-    "kind": "capture",
+    "kind": "reproduction",
     "credit": "Официальный указ № 914, фрагмент страницы 1, скан архива Президентского центра Б. Н. Ельцина.",
     "url": "https://yeltsin.ru/uploads/upload/2015/06/12/up-1992_0914.pdf#page=1",
-    "license": "Официальный документ, не объект авторских прав по ст. 1259(6) ГК РФ."
+    "license": "П. 6 ст. 1259 ГК РФ касается официального документа. Отдельные условия для цифровой копии не указаны.",
+    "rightsUrl": "https://www.consultant.ru/document/cons_doc_LAW_64629/be05678dc42ddc67aae5be9ba9beebd367fb9a3f/"
   },
   "E-29-fig4-level.svg": {
     "kind": "data-figure",
@@ -1899,10 +1925,11 @@
     "license": "Общественное достояние. Цифровая копия Wikimedia Commons."
   },
   "A-11-tablet.png": {
-    "kind": "capture",
+    "kind": "reproduction",
     "credit": "Метрополитен-музей. Глиняная табличка, вероятно из Урука, около 3100–2900 гг. до н. э. Инв. № 1988.433.2.",
     "url": "https://www.metmuseum.org/art/collection/search/327384",
-    "license": "Общественное достояние, The Met Open Access."
+    "license": "Общественное достояние, The Met Open Access.",
+    "rightsUrl": "https://www.metmuseum.org/hubs/open-access"
   },
   "A-12-fig2-colours.svg": {
     "kind": "data-figure",
@@ -1929,10 +1956,11 @@
     "license": "Авторский график — как у главы."
   },
   "A-15-fundamentals.png": {
-    "kind": "capture",
+    "kind": "reproduction",
     "credit": "Testimony Publishing Company. The Fundamentals, vol. 1, 1910. Титульный лист. Цифровая копия Wikimedia Commons.",
     "url": "https://commons.wikimedia.org/wiki/File%3AThe_Fundamentals_v1_%28title_page%29.jpg",
-    "license": "Общественное достояние."
+    "license": "Общественное достояние.",
+    "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
   },
   "A-15.svg": {
     "kind": "data-figure",
@@ -1965,10 +1993,11 @@
     "license": "Авторский график — как у главы."
   },
   "F-04-descartes.png": {
-    "kind": "capture",
+    "kind": "reproduction",
     "credit": "Рене Декарт. Meditationes de prima philosophia, Париж, 1641. Титульный лист. Цифровая копия BnF через Wikimedia Commons.",
     "url": "https://commons.wikimedia.org/wiki/File%3AMeditationes_de_prima_philosophia_1641.jpg",
-    "license": "Общественное достояние."
+    "license": "Общественное достояние.",
+    "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
   },
   "F-05-fig4-halley.svg": {
     "kind": "data-figure",

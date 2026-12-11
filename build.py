@@ -243,10 +243,14 @@ for id, chart in charts.items():
 
 figure_credits = json.loads((vault / "_служебное/figure-credits.json").read_text(encoding="utf-8"))
 for name, credit in figure_credits.items():
-    if (name not in figure_chapters or credit["kind"] not in {"scheme", "capture", "illustrative", "data-figure"}
+    if (name not in figure_chapters or credit["kind"] not in {"scheme", "capture", "reproduction", "illustrative", "data-figure"}
             or not credit["credit"] or not credit["url"].startswith("https://")
-            or credit["kind"] == "scheme" and not credit.get("license")):
+            or credit["kind"] == "reproduction" and not credit.get("license")):
         raise ValueError(f"Unverified or unused figure credit: {name}")
+    rights_url = credit.get("rightsUrl")
+    if rights_url is not None and (not isinstance(rights_url, str) or not rights_url.startswith("https://")
+                                   or not credit.get("license")):
+        raise ValueError(f"Invalid rights evidence: {name}")
     references = credit.get("references", [])
     if not isinstance(references, list) or any(
         not isinstance(ref, dict) or not isinstance(ref.get("label"), str) or not ref["label"].strip()
@@ -256,13 +260,20 @@ for name, credit in figure_credits.items():
         raise ValueError(f"Invalid source references for figure: {name}")
 with (root / "figure-inventory.csv").open("w", encoding="utf-8", newline="") as stream:
     writer = csv.writer(stream, lineterminator="\n")
-    writer.writerow(["asset", "chapters", "provenance", "credit", "source", "license"])
+    writer.writerow(["asset", "chapters", "provenance", "credit", "source", "license", "rights_url", "rights_status"])
     for name in sorted(figure_chapters):
         credit = figure_credits.get(name, {})
         chart = charts.get(name.removesuffix(".svg"), {}) if name.endswith(".svg") else {}
         kind = credit.get("kind") or ("data-chart" if chart else "mermaid" if name in generated_figures else "needs-review")
         source = credit.get("url") or " ".join(chart.get("sources", []))
-        writer.writerow([name, " ".join(sorted(figure_chapters[name])), kind, credit.get("credit", ""), source, credit.get("license", "")])
+        license_text = credit.get("license", "")
+        inherited = "как у главы" in license_text.casefold()
+        specific_part = bool(re.search(r"natural earth|public domain|общественное достояние|open government licence",
+                                       license_text, re.I))
+        partial = (inherited and specific_part) or "условия для цифровой копии не указаны" in license_text
+        rights_status = "partial" if partial else "specified" if license_text and not inherited else "not-recorded"
+        writer.writerow([name, " ".join(sorted(figure_chapters[name])), kind, credit.get("credit", ""), source,
+                         license_text if rights_status != "not-recorded" else "", credit.get("rightsUrl", ""), rights_status])
 lesson_dir = root / "site/lessons"
 lesson_dir.mkdir(exist_ok=True)
 lesson_index = {}
