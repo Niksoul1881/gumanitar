@@ -74,6 +74,8 @@ button,input,.primary{min-height:44px;border-radius:12px}kbd{font-size:.72rem;co
 @media(max-width:480px){.area-step li{display:block}.area-step small{display:block;margin-bottom:.5rem}}
 
 #command-search{width:min(680px,calc(100% - 24px));max-height:calc(100dvh - 32px);margin:min(10vh,5rem) auto auto;padding:clamp(.85rem,3vw,1.5rem);border:1px solid var(--line);border-radius:24px;background:var(--surface);color:var(--ink);box-shadow:0 24px 80px #0005}
+/* Keep search-panel reflows local as suggestions arrive. */
+#command-search,#command-results,#command-text-results{contain:layout style}
 #command-search::backdrop{background:#12101565}
 @supports(backdrop-filter:blur(24px)){#command-search{background:var(--glass);backdrop-filter:blur(24px) saturate(115%)}}
 @media(prefers-reduced-transparency:reduce){#command-search{background:var(--surface);backdrop-filter:none}}
