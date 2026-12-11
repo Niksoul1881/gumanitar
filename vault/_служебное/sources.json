@@ -25134,5 +25134,14 @@
     "coverage": {
       "M-12": "Распределение выборочного среднего, условия центральной предельной теоремы и стандартная ошибка."
     }
+  },
+  {
+    "id": "M05-OPENINTRO-MULTIPLE-REGRESSION",
+    "title": "OpenIntro. Introduction to Modern Statistics, chapter 8",
+    "kind": "открытый учебник",
+    "url": "https://openintro-ims.netlify.app/model-mlr",
+    "coverage": {
+      "M-05": "Линейная регрессия с несколькими признаками и смысл коэффициента при фиксированных включённых признаках."
+    }
   }
 ]
