@@ -126,6 +126,22 @@ const mime={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=u
   assert.equal(blocks.paragraphs,2);
   assert.equal(blocks.hasUnsafe,false);
   assert.match(blocks.literal,/<b>текст<\/b>/);
+  const ordered=await page.evaluate(()=>{
+   const fragment=document.createElement('div');
+   renderReading('3. **Тезис**\n4. [Источник](https://example.com)\n7. Перескок номера\n\n- Другой список\n\n1) Новый ряд\n2) Второй пункт',fragment);
+   return [
+    ...[...fragment.querySelectorAll('ol')].map(list=>[list.getAttribute('start'),
+     [...list.children].map(item=>[item.textContent,item.getAttribute('value')])]),
+    fragment.querySelector('ol strong')?.textContent,
+    fragment.querySelector('ol a')?.getAttribute('href'),
+    fragment.querySelector('ul').textContent
+   ];
+  });
+  assert.deepEqual(ordered,[
+   ['3',[['Тезис',null],['Источник',null],['Перескок номера',null]]],
+   [null,[['Новый ряд',null],['Второй пункт',null]]],
+   'Тезис','https://example.com','Другой список'
+  ]);
   console.log('WebKit reader: list, table and callout inline formatting');
 
   await page.addInitScript(()=>{

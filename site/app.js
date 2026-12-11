@@ -982,6 +982,7 @@ function renderReading(markdown, out=$('reading'), outline=null){
   definition='';lines.push(raw);
  }
  let quote=null, list=null, table=null, tableCount=0;
+ let listKind='';
  let practice=false, question='', prose='', exerciseCount=0, figureCount=0, pendingFigure=null;
  for(const raw of lines){
   let line=raw.trim();
@@ -1020,9 +1021,17 @@ function renderReading(markdown, out=$('reading'), outline=null){
   if(quote && /^>\s*$/.test(line))continue;
   if(line.startsWith('> ') && quote){const p=el('p','');appendBlockReadingText(p,line.slice(2),outline);quote.append(p);continue;}
   quote=null;
-  if(line.startsWith('- ')){
-   if(!list){list=el('ul','');out.append(list);}
-   const item=el('li','');appendBlockReadingText(item,line.slice(2),outline);list.append(item);continue;
+  const ordered=line.match(/^(\d{1,9})([.)])\s+(.+)$/);
+  if(line.startsWith('- ')||ordered){
+   const kind=ordered?'ol':'ul';
+   const marker=ordered?ordered[2]:kind;
+   if(!list||listKind!==marker){
+    list=el(kind,'');listKind=marker;
+    if(ordered&&Number(ordered[1])!==1)list.setAttribute('start',String(Number(ordered[1])));
+    out.append(list);
+   }
+   const item=el('li','');appendBlockReadingText(item,ordered?ordered[3]:line.slice(2),outline);
+   list.append(item);continue;
   }
   list=null;
   const im=line.match(/^!\[([^\]]+)\]\(([A-Z]-\d+(?:(?:-mmd\d+|-fig\d+-[a-z0-9]+(?:-[a-z0-9]+)*(?:-[a-z0-9]+)*(?:-[a-z0-9]+)*(?:-[a-z0-9]+)*)?\.svg|-[a-z0-9]+\.png))\)$/);

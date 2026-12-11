@@ -101,7 +101,9 @@ for path in chapter_paths.values():
     for name in re.findall(r"!\[[^\]]+\]\(([A-Z]-\d+(?:(?:-mmd\d+|-fig\d+-[a-z0-9]+(?:-[a-z0-9]+)*(?:-[a-z0-9]+)*(?:-[a-z0-9]+)*(?:-[a-z0-9]+)*)?\.svg|-[a-z0-9]+\.png))\)", text):
         figure_chapters.setdefault(name, set()).add(path.stem)
         raw_image = (path.parent / name).read_bytes()
-        (assets / name).write_bytes(raw_image)
+        destination = assets / name
+        if not destination.is_file() or destination.read_bytes() != raw_image:
+            destination.write_bytes(raw_image)
         if name.endswith(".png"):
             assert raw_image[:8] == b"\x89PNG\r\n\x1a\n"
             asset_sizes[name] = unpack(">II", raw_image[16:24])
