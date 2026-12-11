@@ -958,7 +958,15 @@
     "kind": "data-figure",
     "credit": "График автора по уровням реального ВВП, BEA / FRED, GDPCA.",
     "url": "https://fred.stlouisfed.org/data/GDPCA",
-    "license": "График как у главы."
+    "license": "Данные ряда FRED — Public Domain: Citation Requested.",
+    "rightsUrl": "https://fred.stlouisfed.org/legal/#iii-use-of-data-with-copyright-restrictions",
+    "rightsScope": "source-only",
+    "references": [
+      {
+        "label": "Карточка ряда и отметка об условиях использования",
+        "url": "https://fred.stlouisfed.org/series/GDPCA"
+      }
+    ]
   },
   "H-31-fig2-bank-suspensions.svg": {
     "kind": "data-figure",
@@ -1247,19 +1255,43 @@
     "kind": "data-figure",
     "credit": "Авторский график. Данные доли безработных BLS / FRED, UNRATE.",
     "url": "https://fred.stlouisfed.org/series/UNRATE",
-    "license": "Как у главы."
+    "license": "Данные ряда FRED — Public Domain: Citation Requested.",
+    "rightsUrl": "https://fred.stlouisfed.org/legal/#iii-use-of-data-with-copyright-restrictions",
+    "rightsScope": "source-only",
+    "references": [
+      {
+        "label": "Карточка ряда и отметка об условиях использования",
+        "url": "https://fred.stlouisfed.org/series/UNRATE"
+      }
+    ]
   },
   "H-39-fig2-payroll.svg": {
     "kind": "data-figure",
     "credit": "Авторский график. Число рабочих мест BLS / FRED, PAYEMS.",
     "url": "https://fred.stlouisfed.org/series/PAYEMS",
-    "license": "Как у главы."
+    "license": "Данные ряда FRED — Public Domain: Citation Requested.",
+    "rightsUrl": "https://fred.stlouisfed.org/legal/#iii-use-of-data-with-copyright-restrictions",
+    "rightsScope": "source-only",
+    "references": [
+      {
+        "label": "Карточка ряда и отметка об условиях использования",
+        "url": "https://fred.stlouisfed.org/series/PAYEMS"
+      }
+    ]
   },
   "H-39-fig3-gdp.svg": {
     "kind": "data-figure",
     "credit": "Авторский график. Индекс квартального реального ВВП BEA / FRED, GDPC1.",
     "url": "https://fred.stlouisfed.org/series/GDPC1",
-    "license": "Как у главы."
+    "license": "Данные ряда FRED — Public Domain: Citation Requested.",
+    "rightsUrl": "https://fred.stlouisfed.org/legal/#iii-use-of-data-with-copyright-restrictions",
+    "rightsScope": "source-only",
+    "references": [
+      {
+        "label": "Карточка ряда и отметка об условиях использования",
+        "url": "https://fred.stlouisfed.org/series/GDPC1"
+      }
+    ]
   },
   "H-39-mmd1.svg": {
     "kind": "scheme",
@@ -1283,7 +1315,15 @@
     "kind": "data-figure",
     "credit": "Авторский график реального ВВП США по BEA / FRED, GDPCA.",
     "url": "https://fred.stlouisfed.org/data/GDPCA",
-    "license": "Как у главы."
+    "license": "Данные ряда FRED — Public Domain: Citation Requested.",
+    "rightsUrl": "https://fred.stlouisfed.org/legal/#iii-use-of-data-with-copyright-restrictions",
+    "rightsScope": "source-only",
+    "references": [
+      {
+        "label": "Карточка ряда и отметка об условиях использования",
+        "url": "https://fred.stlouisfed.org/series/GDPCA"
+      }
+    ]
   },
   "E-28-fig2-asia.svg": {
     "kind": "data-figure",
@@ -1295,7 +1335,15 @@
     "kind": "data-figure",
     "credit": "Авторский график квартального индекса BEA / FRED, GDPC1.",
     "url": "https://fred.stlouisfed.org/data/GDPC1",
-    "license": "Как у главы."
+    "license": "Данные ряда FRED — Public Domain: Citation Requested.",
+    "rightsUrl": "https://fred.stlouisfed.org/legal/#iii-use-of-data-with-copyright-restrictions",
+    "rightsScope": "source-only",
+    "references": [
+      {
+        "label": "Карточка ряда и отметка об условиях использования",
+        "url": "https://fred.stlouisfed.org/series/GDPC1"
+      }
+    ]
   },
   "E-28-mmd1.svg": {
     "kind": "scheme",
@@ -1319,13 +1367,29 @@
     "kind": "data-figure",
     "credit": "Авторский график годового темпа реального ВВП по WDI.",
     "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=RU",
-    "license": "Как у главы."
+    "license": "Данные ряда WDI — CC BY 4.0 с условиями Всемирного банка.",
+    "rightsUrl": "https://data.worldbank.org/summary-terms-of-use",
+    "rightsScope": "source-only",
+    "references": [
+      {
+        "label": "Условия для конкретного ряда WDI",
+        "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=RU"
+      }
+    ]
   },
   "E-29-fig2-cpi.svg": {
     "kind": "data-figure",
     "credit": "Авторский график годовой инфляции по WDI, логарифмическая шкала.",
     "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=RU",
-    "license": "Как у главы."
+    "license": "Данные ряда WDI — CC BY 4.0 с условиями Всемирного банка.",
+    "rightsUrl": "https://data.worldbank.org/summary-terms-of-use",
+    "rightsScope": "source-only",
+    "references": [
+      {
+        "label": "Условия для конкретного ряда WDI",
+        "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=RU"
+      }
+    ]
   },
   "E-29-voucher.png": {
     "kind": "reproduction",
@@ -1338,7 +1402,15 @@
     "kind": "data-figure",
     "credit": "Авторский график индекса уровня реального выпуска по WDI.",
     "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD?locations=RU",
-    "license": "Как у главы."
+    "license": "Данные ряда WDI — CC BY 4.0 с условиями Всемирного банка.",
+    "rightsUrl": "https://data.worldbank.org/summary-terms-of-use",
+    "rightsScope": "source-only",
+    "references": [
+      {
+        "label": "Условия для конкретного ряда WDI",
+        "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD?locations=RU"
+      }
+    ]
   },
   "E-29-mmd1.svg": {
     "kind": "scheme",
@@ -1512,7 +1584,9 @@
     "kind": "data-figure",
     "credit": "Авторский график по таблице 1 ATUS 2024, BLS.",
     "url": "https://www.bls.gov/news.release/archives/atus_06262025.htm",
-    "license": "Как у главы."
+    "license": "Данные BLS относятся к общественному достоянию. BLS просит указать источник.",
+    "rightsUrl": "https://www.bls.gov/bls/linksite.htm",
+    "rightsScope": "source-only"
   },
   "S-06-mmd1.svg": {
     "kind": "scheme",
@@ -1685,8 +1759,10 @@
   "S-11.svg": {
     "kind": "data-figure",
     "credit": "Авторский график американского ряда BLS, Chart 1.",
-    "license": "Как у главы.",
-    "url": "https://www.bls.gov/opub/reports/womens-earnings/2023/home.htm"
+    "license": "Данные BLS относятся к общественному достоянию. BLS просит указать источник.",
+    "url": "https://www.bls.gov/opub/reports/womens-earnings/2023/home.htm",
+    "rightsUrl": "https://www.bls.gov/bls/linksite.htm",
+    "rightsScope": "source-only"
   },
   "S-11-fig2-denmark.svg": {
     "kind": "data-figure",
