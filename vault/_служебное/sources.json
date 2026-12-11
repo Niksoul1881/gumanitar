@@ -24895,5 +24895,23 @@
     "coverage": {
       "K-13": "Разделы Expected Value of Sample Information и Expected Net Benefit of Sampling. Числа логистического примера учебные."
     }
+  },
+  {
+    "id": "BLS-EMPLOYMENT-2024-MAR-VINTAGE",
+    "title": "BLS. The Employment Situation, выпуск от 5 апреля 2024 года",
+    "kind": "статистический выпуск",
+    "url": "https://www.bls.gov/news.release/archives/empsit_04052024.htm",
+    "coverage": {
+      "O-14": "Первый мартовский результат, февральская оценка в апрельском выпуске и единица обследования работодателей."
+    }
+  },
+  {
+    "id": "BLS-EMPLOYMENT-2024-APR-VINTAGE",
+    "title": "BLS. The Employment Situation, выпуск от 3 мая 2024 года",
+    "kind": "статистический выпуск",
+    "url": "https://www.bls.gov/news.release/archives/empsit_05032024.htm",
+    "coverage": {
+      "O-14": "Пересмотр февральского и мартовского прироста, их суммарное изменение и пояснение о порядке пересмотра."
+    }
   }
 ]
