@@ -2461,9 +2461,7 @@
     "title": "Edgar Allan Poe. The Tell-Tale Heart",
     "url": "https://anthology.lib.virginia.edu/work/Poe/poe-tell-tale",
     "kind": "первичный источник",
-    "coverage": {
-      "L-03": "Первичный текст для анализа самоописания, слуха и финала."
-    }
+    "coverage": {}
   },
   {
     "id": "LHN-UNRELIABILITY",
@@ -2471,7 +2469,7 @@
     "url": "https://www-archiv.fdm.uni-hamburg.de/lhn/node/66.html",
     "kind": "справочный источник",
     "coverage": {
-      "L-03": "Текстовые признаки повествовательной ненадёжности."
+      "L-03": "Различение сообщений, интерпретаций и оценок, сигналы для проверки."
     }
   },
   {
@@ -23969,6 +23967,33 @@
     "url": "https://www.gutenberg.org/files/84/84-h/84-h",
     "coverage": {
       "L-02": "Письмо Уолтона, рассказ Виктора и начало воспоминаний существа."
+    }
+  },
+  {
+    "id": "L03-REV-REF-01",
+    "title": "Edgar Allan Poe. The Tell-Tale Heart, University of Virginia",
+    "kind": "Первичный текст",
+    "url": "https://anthology.lib.virginia.edu/work/Poe/poe-tell-tale.pdf",
+    "coverage": {
+      "L-03": "Издание на основе публикации 1843 года, начало и финал."
+    }
+  },
+  {
+    "id": "L03-REV-REF-02",
+    "title": "Edgar Allan Poe Society of Baltimore. The Tell-Tale Heart",
+    "kind": "Первичный текст",
+    "url": "https://www.eapoe.org/WORKS/reading/pt043r1.htm",
+    "coverage": {
+      "L-03": "Читательская транскрипция для сверки последовательности утверждений, отдельная от издания UVA."
+    }
+  },
+  {
+    "id": "L03-REV-REF-03",
+    "title": "Н. В. Гоголь. Записки сумасшедшего, запись с невозможной датой",
+    "kind": "Первичный текст",
+    "url": "https://ilibrary.ru/text/14/p.12/index.html",
+    "coverage": {
+      "L-03": "Датировка, рассказ о реакции Мавры и объяснение героя."
     }
   }
 ]

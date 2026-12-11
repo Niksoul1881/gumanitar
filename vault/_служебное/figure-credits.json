@@ -3517,5 +3517,17 @@
     "credit": "Л. Н. Толстой, «После бала». Авторская разметка последовательности сведений.",
     "url": "https://ilibrary.ru/text/1005/p.1/index.html",
     "license": "CC BY 4.0"
+  },
+  "L-03.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема трёх направлений проверки.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
+  },
+  "L-03-fig3-poe-evidence.svg": {
+    "kind": "scheme",
+    "credit": "Э. А. По, «Сердце-обличитель», авторская разметка утверждений.",
+    "url": "https://anthology.lib.virginia.edu/work/Poe/poe-tell-tale.pdf",
+    "license": "CC BY 4.0"
   }
 }
