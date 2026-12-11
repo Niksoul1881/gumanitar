@@ -25408,5 +25408,32 @@
     "coverage": {
       "K-11": "Исходное исследование: случайное назначение фотографий, запись голосов и результаты оценки разговора."
     }
+  },
+  {
+    "id": "P06-HABEAS-1679-PREAMBLE",
+    "title": "Habeas Corpus Act 1679, преамбула",
+    "kind": "Исторический правовой акт",
+    "url": "https://www.legislation.gov.uk/aep/Cha2/31/2/introduction",
+    "coverage": {
+      "P-06": "Задержка исполнения ранее существовавших судебных предписаний."
+    }
+  },
+  {
+    "id": "P06-LOC-HABEAS-WRIT",
+    "title": "Library of Congress. Writ of Habeas Corpus",
+    "kind": "Исторический справочник",
+    "url": "https://www.loc.gov/exhibits/magna-carta-muse-and-mentor/writ-of-habeas-corpus.html",
+    "coverage": {
+      "P-06": "Назначение предписания и исторический контекст."
+    }
+  },
+  {
+    "id": "P06-OHCHR-ICCPR-ART9",
+    "title": "УВКПЧ. Международный пакт о гражданских и политических правах, статья 9",
+    "kind": "Международный договор",
+    "url": "https://2covenants.ohchr.org/About-ICCPR.html",
+    "coverage": {
+      "P-06": "Пункты 2, 4 и 5: причины ареста, судебный контроль и компенсация."
+    }
   }
 ]
