@@ -2982,7 +2982,7 @@
     "kind": "исследование, интервью или архив",
     "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/jcc4.12013",
     "coverage": {
-      "L-20": "Содержание, форма и позиция, различие пересылки и переделки."
+      "L-20": "Содержание, форма и позиция как измерения цифровых мемов."
     }
   },
   {
@@ -2991,7 +2991,7 @@
     "kind": "исследование, интервью или архив",
     "url": "https://www.wired.com/story/distracted-boyfriend-meme-photographer-interview/",
     "coverage": {
-      "L-20": "Происхождение фотографии из фотостока и авторство снимка."
+      "L-20": "Происхождение стоковой фотографии и отделение съёмки от дальнейшего распространения."
     }
   },
   {
@@ -3000,7 +3000,7 @@
     "kind": "исследование, интервью или архив",
     "url": "https://knowyourmeme.com/memes/distracted-boyfriend",
     "coverage": {
-      "L-20": "Примеры вариантов и отдельно оговорённая неполнота ранней хронологии."
+      "L-20": "Варианты подписей и история найденных публикаций, а не исчерпывающий реестр."
     }
   },
   {
@@ -3009,7 +3009,7 @@
     "kind": "исследование, интервью или архив",
     "url": "https://nyupress.org/9781479856053/spreadable-media/",
     "coverage": {
-      "L-20": "Роль аудитории в движении, переработке и переосмыслении массовых сообщений."
+      "L-20": "Множественные участники обращения медиа и различие между отправкой и последующей циркуляцией."
     }
   },
   {
@@ -24580,6 +24580,42 @@
     "url": "https://commons.wikimedia.org/wiki/File%3AClaude_Monet%2C_Impression%2C_soleil_levant%2C_1872.jpg",
     "coverage": {
       "L-19": "Источник изображения «Впечатления», статус Public Domain Mark."
+    }
+  },
+  {
+    "id": "L20-REV-REF-05",
+    "title": "National Park Service. Kilroy Was Here",
+    "kind": "Историческая справка",
+    "url": "https://www.nps.gov/rori/learn/historyculture/kilroy-was-here.htm",
+    "coverage": {
+      "L-20": "Традиция граффити времён Второй мировой и версии его происхождения."
+    }
+  },
+  {
+    "id": "L20-REV-REF-06",
+    "title": "National Park Service. Гид по мемориалу Второй мировой",
+    "kind": "Музейная справка",
+    "url": "https://www.nps.gov/articles/ww2memorialguide.htm",
+    "coverage": {
+      "L-20": "Два позднейших изображения знака на мемориале."
+    }
+  },
+  {
+    "id": "L20-REV-REF-07",
+    "title": "Library of Congress. Web Cultures Web Archive",
+    "kind": "Описание фонда",
+    "url": "https://www.loc.gov/collections/web-cultures-web-archive/about-this-collection/",
+    "coverage": {
+      "L-20": "Критерии отбора и разнообразие материала цифрового фольклора."
+    }
+  },
+  {
+    "id": "L20-REV-REF-08",
+    "title": "Library of Congress. Internet Meme Database",
+    "kind": "Архивная карточка",
+    "url": "https://www.loc.gov/item/lcwaN0009692/",
+    "coverage": {
+      "L-20": "Know Your Meme как архивируемый сайт, а не исчерпывающий реестр мемов."
     }
   }
 ]

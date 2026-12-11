@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 325" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="325" viewBox="0 0 760 325" role="img" aria-labelledby="t d">
 <title id="t">Шаблон, переделки и распространение</title><desc id="d">Шаблон с тремя ролями переделывают для работы и учёбы. Каждую версию можно переслать или снова изменить.</desc>
-<rect width="760" height="325" rx="22" fill="#f3eddf"/>
+<rect rx="22" fill="#f3eddf"/>
 <g font-family="Georgia,serif" fill="#222922"><text x="34" y="46" font-size="26">Как изображение становится семейством вариантов</text>
 <rect x="34" y="117" width="207" height="89" rx="11" fill="#d2ded3"/>
 <text x="52" y="151" font-size="19">Узнаваемая форма</text><text x="52" y="180" font-size="15">Три роли и взгляд</text>

@@ -3715,5 +3715,11 @@
     "credit": "Клод Моне. «Впечатление. Восход солнца», около 1872. Musée Marmottan Monet, Париж. Цифровая репродукция: Wikimedia Commons.",
     "url": "https://commons.wikimedia.org/wiki/File%3AClaude_Monet%2C_Impression%2C_soleil_levant%2C_1872.jpg",
     "license": "Public Domain Mark"
+  },
+  "L-20.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема семейства вариантов и обращения цифровых мемов.",
+    "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/jcc4.12013",
+    "license": "CC BY 4.0"
   }
 }
