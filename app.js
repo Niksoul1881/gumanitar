@@ -151,9 +151,14 @@ function setupEvidence(r){
   for(const id of ids){
    const source=sourcesById().get(id), item=el('li','');
    if(!source)continue;
-   const link=el('a',source.title), coverage=el('a','Что именно использовано →');
+   const link=el('a',source.title), coverage=el('a','Карточка источника →');
    link.href=source.url;coverage.href='#source-'+id;
-   item.append(link,el('small',source.kind),coverage);refs.append(item);
+   item.append(link,el('small',source.kind));
+   const note=source.coverage[r.id]?.trim().replace('Ссылка в '+r.id+': ','');
+   if(note&&note!==source.title){
+    const used=el('small',note);used.className='lesson-source-use';item.append(used);
+   }
+   item.append(coverage);refs.append(item);
   }
   if(refs.children.length)list.append(refs);else list.append(el('p','Источники пока не связаны с указателем.'));
  };
