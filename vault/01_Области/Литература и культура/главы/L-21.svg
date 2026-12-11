@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 322" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="322" viewBox="0 0 760 322" role="img" aria-labelledby="t d">
 <title id="t">Как сохранённое может стать классикой</title><desc id="d">Сохранение делает возможным доступ. Отбор выделяет произведение. Повтор возвращает его аудитории. Из архива возможен новый отбор.</desc>
-<rect width="760" height="322" rx="22" fill="#f3eddf"/>
+<rect rx="22" fill="#f3eddf"/>
 <g font-family="Georgia,serif" fill="#222922"><text x="34" y="46" font-size="26">Как сохранённое может стать классикой</text>
 <rect x="34" y="106" width="200" height="89" rx="12" fill="#d2ded3"/><text x="51" y="141" font-size="21">Сохранение</text><text x="51" y="171" font-size="15">Есть экземпляр</text><rect x="280" y="106" width="200" height="89" rx="12" fill="#d2ded3"/><text x="297" y="141" font-size="21">Отбор</text><text x="297" y="171" font-size="15">Названы критерии</text><rect x="526" y="106" width="200" height="89" rx="12" fill="#d2ded3"/><text x="543" y="141" font-size="21">Повтор</text><text x="543" y="171" font-size="15">Есть новое чтение</text>
 <path d="M238 150h38m-7-5 7 5-7 5M484 150h38m-7-5 7 5-7 5M137 197V231H380V199m-5 7 5-7 5 7" fill="none" stroke="#66786a" stroke-width="2"/>

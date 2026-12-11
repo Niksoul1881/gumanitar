@@ -3721,5 +3721,17 @@
     "credit": "Авторская схема семейства вариантов и обращения цифровых мемов.",
     "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/jcc4.12013",
     "license": "CC BY 4.0"
+  },
+  "L-21.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема переходов от сохранённой к активной памяти по Алейде Ассман.",
+    "url": "https://www.degruyterbrill.com/document/doi/10.1515/9783110207262.2.97/html",
+    "license": "CC BY 4.0"
+  },
+  "L-21-macbeth.png": {
+    "kind": "illustrative",
+    "credit": "Цифровая репродукция первой страницы «Макбета» из Первого фолио, PastelKos, Wikimedia Commons. Размер уменьшен, формат PNG.",
+    "url": "https://commons.wikimedia.org/wiki/File%3AFirst-page-first-folio-macbeth.jpg",
+    "license": "CC BY-SA 4.0"
   }
 }

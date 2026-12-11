@@ -999,6 +999,21 @@
       }
     ]
   },
+  "L-21-macbeth.png": {
+    "original": "d5c6f508bdfebe2e951a73cec2936ba38db9865a3684829273363d5671dfc255",
+    "variants": [
+      {
+        "file": "L-21-macbeth-0d658ab2430c-480.webp",
+        "width": 480,
+        "sha256": "762e9459e85d67d0e59a0b4c7a110d42615c098857920fcdf0282e563cef6f67"
+      },
+      {
+        "file": "L-21-macbeth-0d658ab2430c-960.webp",
+        "width": 960,
+        "sha256": "251ad4cd9c445f93382a00e195b7960ba3bcd09a70cb871749d0730c54be7d49"
+      }
+    ]
+  },
   "R-17-eatless.png": {
     "original": "e9c27bf64801137db1b08e0d66d309cd317e60d020e5d211b188a96e322082a6",
     "variants": [

@@ -3018,7 +3018,7 @@
     "kind": "исследование или библиотечный источник",
     "url": "https://www.degruyterbrill.com/document/doi/10.1515/9783110207262.2.97/html",
     "coverage": {
-      "L-21": "Различение активно обращающейся памяти и сохранения в архиве."
+      "L-21": "Активно обращающаяся память и хранение на будущее; различие канона и архива."
     }
   },
   {
@@ -3027,7 +3027,7 @@
     "kind": "исследование или библиотечный источник",
     "url": "https://academic.oup.com/book/32700/chapter-abstract/271491087",
     "coverage": {
-      "L-21": "Культурная память, её опоры и различие между каноном и архивом."
+      "L-21": "Память на внешних носителях и различие между индивидуальной, коммуникативной и культурной памятью."
     }
   },
   {
@@ -3036,7 +3036,7 @@
     "kind": "исследование или библиотечный источник",
     "url": "https://www.folger.edu/explore/shakespeare-in-print/first-folio/",
     "coverage": {
-      "L-21": "Фолио 1623 года, 36 пьес и 18 ранее не печатавшихся текстов."
+      "L-21": "36 пьес, 18 впервые в печати, 35 строк в оглавлении и запоздалое включение «Троила и Крессиды»."
     }
   },
   {
@@ -3045,7 +3045,7 @@
     "kind": "исследование или библиотечный источник",
     "url": "https://www.loc.gov/programs/national-film-preservation-board/film-registry/frequently-asked-questions/",
     "coverage": {
-      "L-21": "Публичные номинации, экспертное обсуждение и цели реестра."
+      "L-21": "Публичные номинации, отбор по долговременной значимости и программа сохранения."
     }
   },
   {
@@ -24616,6 +24616,69 @@
     "url": "https://www.loc.gov/item/lcwaN0009692/",
     "coverage": {
       "L-20": "Know Your Meme как архивируемый сайт, а не исчерпывающий реестр мемов."
+    }
+  },
+  {
+    "id": "L21-REV-REF-04",
+    "title": "Folger Shakespeare Library. Цифровой просмотр Первого фолио",
+    "kind": "Первичный материал",
+    "url": "https://www.folger.edu/explore/shakespeare-in-print/first-folio/bookreader-68/",
+    "coverage": {
+      "L-21": "Цифровой просмотр экземпляра № 68; различие читательского интерфейса и полного постраничного фонда."
+    }
+  },
+  {
+    "id": "L21-REV-REF-05",
+    "title": "Folger Shakespeare Library. An Introduction to This Text: Macbeth",
+    "kind": "Примечание к изданию",
+    "url": "https://www.folger.edu/explore/shakespeares-works/macbeth/an-introduction-to-this-text/",
+    "coverage": {
+      "L-21": "Первый печатный выпуск «Макбета» и принципы современной редакции."
+    }
+  },
+  {
+    "id": "L21-REV-REF-07",
+    "title": "Library of Congress. National Film Registry: список 1989–2017",
+    "kind": "Первичный список",
+    "url": "https://www.loc.gov/static/programs/national-film-preservation-board/documents/Registry-Titles-by-release-date.pdf#page=1",
+    "coverage": {
+      "L-21": "«Большое ограбление поезда»: выпуск 1903, включение 1990."
+    }
+  },
+  {
+    "id": "L21-REV-REF-08",
+    "title": "Library of Congress. The Great Train Robbery",
+    "kind": "Первичный материал",
+    "url": "https://www.loc.gov/item/00694220",
+    "coverage": {
+      "L-21": "Архивная карточка, материалы коллекции и доступная копия."
+    }
+  },
+  {
+    "id": "L21-REV-REF-09",
+    "title": "PastelKos. Первая страница «Макбета»",
+    "kind": "Цифровая репродукция",
+    "url": "https://commons.wikimedia.org/wiki/File%3AFirst-page-first-folio-macbeth.jpg",
+    "coverage": {
+      "L-21": "Страница 131 Первого фолио. Автор репродукции PastelKos, CC BY-SA 4.0."
+    }
+  },
+  {
+    "id": "L21-REV-REF-10",
+    "title": "Creative Commons. CC BY-SA 4.0",
+    "kind": "Лицензия",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "coverage": {
+      "L-21": "Условия распространения репродукции."
+    }
+  },
+  {
+    "id": "L21-REV-REF-11",
+    "title": "Folger Shakespeare Library. First Folio 23",
+    "kind": "Описание экземпляра",
+    "url": "https://www.folger.edu/explore/collection-highlights/folger-first-folio-23/",
+    "coverage": {
+      "L-21": "Листы из других экземпляров и замена некоторых листов факсимиле."
     }
   }
 ]
