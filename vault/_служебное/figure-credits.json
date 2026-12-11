@@ -3529,5 +3529,17 @@
     "credit": "Э. А. По, «Сердце-обличитель», авторская разметка утверждений.",
     "url": "https://anthology.lib.virginia.edu/work/Poe/poe-tell-tale.pdf",
     "license": "CC BY 4.0"
+  },
+  "L-04.svg": {
+    "kind": "scheme",
+    "credit": "А. С. Пушкин, «Станционный смотритель», авторская разметка последовательностей.",
+    "url": "https://rvb.ru/pushkin/01text/06prose/01prose/0861.htm",
+    "license": "CC BY 4.0"
+  },
+  "L-04-fig3-conditional.svg": {
+    "kind": "scheme",
+    "credit": "Ч. Диккенс, «Рождественская песнь в прозе», авторская разметка сцены.",
+    "url": "https://www.gutenberg.org/files/46/46-h/46-h.htm",
+    "license": "CC BY 4.0"
   }
 }
