@@ -10524,7 +10524,7 @@
     "kind": "набор данных",
     "url": "https://data.ecb.europa.eu/data/data-categories/financial-markets-and-interest-rates/interest-rate-statistics-convergence-purposes/long-term-interest-rates?layerType=AL",
     "coverage": {
-      "X-13": "Серии IRS.M.{GR,ES,DE}.L.L40.CI.0000.EUR.N.Z, 2007–2016, годовое среднее доступных месяцев."
+      "X-13": "Месячные ряды IRS.M.{GR,ES,DE}.L.L40.CI.0000.EUR.N.Z за 2007–2016 годы и простые годовые средние из доступных месяцев."
     }
   },
   {

@@ -587,5 +587,25 @@
       "H38-REV-15",
       "H38-REV-16"
     ]
+  },
+  "X-13-fig3-monthly": {
+    "chapter": "X-13",
+    "scope": "lesson",
+    "file": "X-13-ecb-monthly.csv",
+    "period": "month",
+    "columns": [
+      "greece",
+      "spain",
+      "germany"
+    ],
+    "unit": "% годовых",
+    "labels": [
+      "Греция",
+      "Испания",
+      "Германия"
+    ],
+    "sources": [
+      "ECB-IRS-CONVERGENCE"
+    ]
   }
 }

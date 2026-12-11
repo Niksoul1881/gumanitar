@@ -220,5 +220,11 @@
     "path": "vault/01_Области/История/главы/H-38-paper.csv",
     "recorded": "2026-12-10",
     "sha256": "f3573cbc7c2af53e4c8853cfcf066336d56104e516b2ce1e6c18420f0ef24814"
+  },
+  "X-13-ecb-monthly.csv": {
+    "commit": "36062451d87dfd135354800c67429a5ce0a5f107",
+    "path": "vault/01_Области/Атлас регионов/главы/X-13-ecb-monthly.csv",
+    "recorded": "2026-12-09",
+    "sha256": "4bc0470b02870706ad304ed63f92474808432af855b073b5f949842e11772da9"
   }
 }
