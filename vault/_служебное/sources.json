@@ -24796,5 +24796,14 @@
     "coverage": {
       "K-02": "Раздел об ориентировании внимания, сравнение верной, неверной и нейтральной пространственных подсказок."
     }
+  },
+  {
+    "id": "TVERSKY-KAHNEMAN-CONJUNCTION-1983",
+    "title": "Amos Tversky, Daniel Kahneman. Extensional Versus Intuitive Reasoning, 1983",
+    "kind": "экспериментальная статья",
+    "url": "https://pages.ucsd.edu/~mckenzie/TverskyKahneman1983PsychRev.pdf#page=7",
+    "coverage": {
+      "K-04": "Раздел Transparent Tests, задача о Линде, сравнение простой и составной формулировок."
+    }
   }
 ]
