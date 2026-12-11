@@ -1158,7 +1158,15 @@
     "kind": "data-figure",
     "credit": "Авторский график мирового ценового ориентира, номинальный годовой ряд Всемирного банка.",
     "url": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/world-bank-commodities-price-data-the-pink-sheet",
-    "license": "График как у главы."
+    "license": "Всемирный банк указывает CC BY 4.0 для набора Commodity Prices – History and Projections. При повторном использовании указывают банк и названных поставщиков данных. Для сторонних рядов действуют оговорки в метаданных. Лицензия на оформление графика не указана.",
+    "rightsUrl": "https://datacatalog.worldbank.org/search/dataset/0038238/commodity-prices-history-and-projections",
+    "rightsScope": "source-only",
+    "references": [
+      {
+        "label": "Всемирный банк · условия использования наборов данных",
+        "url": "https://data.worldbank.org/summary-terms-of-use"
+      }
+    ]
   },
   "H-36-march.png": {
     "kind": "reproduction",
@@ -1446,7 +1454,15 @@
     "kind": "data-figure",
     "credit": "Авторский график трёх ориентиров нефти по Pink Sheet.",
     "url": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/world-bank-commodities-price-data-the-pink-sheet",
-    "license": "Как у главы."
+    "license": "Всемирный банк указывает CC BY 4.0 для набора Commodity Prices – History and Projections. При повторном использовании указывают банк и названных поставщиков данных. Для сторонних рядов действуют оговорки в метаданных. Лицензия на оформление графика не указана.",
+    "rightsUrl": "https://datacatalog.worldbank.org/search/dataset/0038238/commodity-prices-history-and-projections",
+    "rightsScope": "source-only",
+    "references": [
+      {
+        "label": "Всемирный банк · условия использования наборов данных",
+        "url": "https://data.worldbank.org/summary-terms-of-use"
+      }
+    ]
   },
   "E-30-fig3-wti.svg": {
     "kind": "data-figure",
@@ -1458,7 +1474,15 @@
     "kind": "data-figure",
     "credit": "Авторский график трёх газовых ориентиров по Pink Sheet.",
     "url": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/world-bank-commodities-price-data-the-pink-sheet",
-    "license": "Как у главы."
+    "license": "Всемирный банк указывает CC BY 4.0 для набора Commodity Prices – History and Projections. При повторном использовании указывают банк и названных поставщиков данных. Для сторонних рядов действуют оговорки в метаданных. Лицензия на оформление графика не указана.",
+    "rightsUrl": "https://datacatalog.worldbank.org/search/dataset/0038238/commodity-prices-history-and-projections",
+    "rightsScope": "source-only",
+    "references": [
+      {
+        "label": "Всемирный банк · условия использования наборов данных",
+        "url": "https://data.worldbank.org/summary-terms-of-use"
+      }
+    ]
   },
   "E-30-mmd1.svg": {
     "kind": "scheme",
