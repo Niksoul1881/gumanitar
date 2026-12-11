@@ -42,6 +42,20 @@ def _scalar(value):
     return re.split(r"\s+#", value, maxsplit=1)[0].strip()
 
 
+def chapter_description(frontmatter, id):
+    """Read the authored one-line SEO description, if provided."""
+    match = re.search(r"(?m)^description:[ \t]*(.*)$", frontmatter)
+    if not match or not match[1].strip():
+        return ""
+    try:
+        value = _scalar(match[1].strip())
+        if not value.strip() or "\n" in value or "\r" in value or value in {">", ">-", "|", "|-"}:
+            raise ValueError("expected one line")
+        return value.strip()
+    except (ValueError, TypeError) as err:
+        raise ValueError(f"{id}: description should be one line of text") from err
+
+
 def _list(value):
     if isinstance(value, list):
         values = [_scalar(part) for part in value]

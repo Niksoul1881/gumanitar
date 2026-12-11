@@ -2,7 +2,7 @@ from pathlib import Path
 import tempfile
 import unittest
 
-from chapter_catalogue import add_chapters
+from chapter_catalogue import add_chapters, chapter_description
 
 RECORD = {"id":"O-01", "title":"Старт", "area":"O", "step":"Ступень 1. Вводная", "needs":[], "visual":""}
 FIXTURE = """---
@@ -107,6 +107,21 @@ class Additions(unittest.TestCase):
         self.write(id="O-98")
         with self.assertRaisesRegex(ValueError,"filename"):
             self.load()
+
+
+class ReaderDescriptions(unittest.TestCase):
+    def test_authored_text_keeps_quotation_marks(self):
+        value = chapter_description('title: Другое\ndescription: "Как читать «Коротко» и различать тезис & пример?"', "O-01")
+        self.assertEqual(value, "Как читать «Коротко» и различать тезис & пример?")
+
+    def test_missing_and_empty_allow_fallback(self):
+        self.assertEqual(chapter_description('title: Другое', "O-01"), "")
+        self.assertEqual(chapter_description('description:', "O-01"), "")
+
+    def test_unclosed_and_nontext_values_are_not_silently_rendered(self):
+        for value in ('description: "не закрыто', 'description: >-'):
+            with self.assertRaisesRegex(ValueError, "O-01"):
+                chapter_description(value, "O-01")
 
 if __name__=="__main__":
     unittest.main()

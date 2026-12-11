@@ -9,7 +9,7 @@ import hashlib
 import json
 import re
 from diagram_pipeline import diagram_markdown
-from chapter_catalogue import load_catalogue
+from chapter_catalogue import load_catalogue, chapter_description
 
 root = Path(__file__).resolve().parent
 vault = root / "vault"
@@ -54,6 +54,7 @@ def extract_quiz(text, chapter):
 
 chapters = {}
 chapter_quizzes = {}
+lesson_descriptions = {}
 cards = []
 asset_sizes = {}
 media_previews = {}
@@ -67,6 +68,7 @@ for path in chapter_paths.values():
     frontmatter = ""
     if text.startswith("---\n"):
         frontmatter, text = text[4:].split("\n---\n", 1)
+    lesson_descriptions[path.stem] = chapter_description(frontmatter, path.stem)
     text, quiz = extract_quiz(text, path.stem)
     text, rendered_diagrams = diagram_markdown(path, text)
     generated_figures.update(rendered_diagrams)
@@ -522,7 +524,7 @@ for id, text in sorted(chapters.items()):
     # The SEO excerpt remains short and independent of the visible opening.
     static_opening = opening.strip() if len(opening) <= 1200 else excerpt
     description = excerpt[:155].rsplit(" ", 1)[0] + "…" if len(excerpt) > 155 else excerpt
-    description = description or f'{records[id]["title"]}. Глава энциклопедии.'
+    description = lesson_descriptions[id] or description or f'{title}. Глава энциклопедии.'
     link = f"{public_base}read/{id}.html"
     urls.append(link)
     code = records[id]["area"]
