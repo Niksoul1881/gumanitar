@@ -276,6 +276,8 @@ button[aria-pressed=true],button:hover{color:var(--paper)}
 #shortcut-dialog{width:min(540px,calc(100% - 24px));padding:1rem;border:1px solid var(--line);border-radius:20px;background:var(--surface);color:var(--ink)}
 #shortcut-dialog::backdrop{background:#12101565}
 .shortcut-list dt{font-weight:750;margin-top:.7rem}.shortcut-list dd{margin-inline-start:0}
+.shortcut-preference{display:flex;align-items:center;gap:.55rem;min-height:44px}
+.shortcut-preference input{min-height:0;width:1.15rem;height:1.15rem;flex:none}
 
 .reader-tools a{display:inline-flex;align-items:center;min-height:44px;padding:.45rem .8rem;border:1px solid var(--line);border-radius:12px}
 
