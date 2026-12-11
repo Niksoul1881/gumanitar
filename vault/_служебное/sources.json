@@ -706,7 +706,7 @@
     "kind": "учебник",
     "url": "https://openstax.org/books/principles-economics-3e/pages/5-3-elasticity-and-pricing",
     "coverage": {
-      "E-16": "Налоговый клин и распределение бремени в зависимости от эластичности."
+      "E-16": "Эластичность, налоговый клин и распределение бремени."
     }
   },
   {
@@ -23277,6 +23277,69 @@
     "url": "https://www.federalreserve.gov/monetarypolicy/historical-approaches-to-monetary-policy.htm",
     "coverage": {
       "E-15": "Нестабильная связь денежного агрегата с инфляцией."
+    }
+  },
+  {
+    "id": "E16-REV-REF-02",
+    "title": "OpenStax. Market-Oriented Environmental Tools, раздел 12.3",
+    "kind": "Учебник",
+    "url": "https://openstax.org/books/principles-economics-3e/pages/12-3-market-oriented-environmental-tools",
+    "coverage": {
+      "E-16": "Плата за внешний эффект и условия воздействия на поведение."
+    }
+  },
+  {
+    "id": "E16-REV-REF-03",
+    "title": "ОЭСР. Revenue Statistics 2026",
+    "kind": "Первичные данные",
+    "url": "https://www.oecd.org/en/publications/revenue-statistics-2026_a8a96038-en.html",
+    "coverage": {
+      "E-16": "Итоговый охват и структуры поступлений за 2024 год."
+    }
+  },
+  {
+    "id": "E16-REV-REF-04",
+    "title": "ОЭСР. Revenue Statistics 2026, налоговые поступления к ВВП",
+    "kind": "Первичные данные",
+    "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/12/revenue-statistics-2026_9232831c/a8a96038-en.pdf#page=21",
+    "coverage": {
+      "E-16": "Финальные данные 2024, Дания, Австрия, Франция и среднее ОЭСР."
+    }
+  },
+  {
+    "id": "E16-REV-REF-05",
+    "title": "ОЭСР. Revenue Statistics 2025",
+    "kind": "Первичные данные",
+    "url": "https://www.oecd.org/en/publications/revenue-statistics-2025_3a264267-en.html",
+    "coverage": {
+      "E-16": "Предварительная версия оценки 2024 года."
+    }
+  },
+  {
+    "id": "E16-REV-REF-06",
+    "title": "ОЭСР. Consumption Tax Trends 2026, глава 1",
+    "kind": "Официальная методика и данные",
+    "url": "https://www.oecd.org/en/publications/consumption-tax-trends-2026_1597a636-en/full-report/consumption-tax-revenue-main-figures-and-trends_1d96d588.html",
+    "coverage": {
+      "E-16": "Зачёт входного НДС и доли поступлений в 2024 году."
+    }
+  },
+  {
+    "id": "E16-REV-REF-07",
+    "title": "ОЭСР. Классификация налогов и интерпретационное руководство",
+    "kind": "Официальная методика",
+    "url": "https://www.oecd.org/en/publications/revenue-statistics-2025_3a264267-en/full-report/the-oecd-classification-of-taxes-and-interpretative-guide_c852c459.html",
+    "coverage": {
+      "E-16": "Обязательные платежи и правила охвата социальных взносов."
+    }
+  },
+  {
+    "id": "E16-REV-REF-21",
+    "title": "ОЭСР. Taxing Wages 2026: методика и ограничения",
+    "kind": "Официальная методика",
+    "url": "https://www.oecd.org/en/publications/taxing-wages-2026_3a5169ef-en/full-report/methodology-and-limitations_f25b8cbc.html",
+    "coverage": {
+      "E-16": "Стоимость труда, налоговый клин, денежные трансферты и пределы охвата."
     }
   }
 ]

@@ -3331,5 +3331,23 @@
     "credit": "Federal Reserve History, The Great Inflation. Авторская схема.",
     "url": "https://www.federalreservehistory.org/essays/great-inflation",
     "license": "CC BY 4.0"
+  },
+  "E-16.svg": {
+    "kind": "data-figure",
+    "credit": "Учебные функции спроса и предложения. Авторская графика.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
+  },
+  "E-16-fig3-vat-credit.svg": {
+    "kind": "scheme",
+    "credit": "Учебная цепочка с допустимым зачётом. Авторская схема.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
+  },
+  "E-16-fig5-oecd-tax-to-gdp.svg": {
+    "kind": "data-figure",
+    "credit": "ОЭСР, Revenue Statistics 2026, финальные данные 2024. Авторская графика.",
+    "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/12/revenue-statistics-2026_9232831c/a8a96038-en.pdf#page=21",
+    "license": "CC BY 4.0"
   }
 }
