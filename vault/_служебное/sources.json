@@ -391,7 +391,7 @@
     "kind": "учебник",
     "url": "https://openstax.org/books/principles-economics-2e/pages/2-1-how-individuals-make-choices-based-on-their-budget-constraint",
     "coverage": {
-      "E-01": "Ограниченность ресурсов, альтернативные издержки и различие между невозвратными и будущими расходами."
+      "E-01": "Граница возможностей, альтернативные и невозвратные издержки."
     }
   },
   {
@@ -16385,7 +16385,8 @@
     "kind": "источник главы S-05",
     "url": "https://www.bls.gov/news.release/archives/atus_06262025.htm",
     "coverage": {
-      "S-05": "Ссылка в S-05: BLS, ATUS 2024, таблица 1"
+      "S-05": "Ссылка в S-05: BLS, ATUS 2024, таблица 1",
+      "E-01": "Таблица 4 и округлённые средние часы на отработанные будни и выходные."
     }
   },
   {
@@ -22663,6 +22664,15 @@
     "url": "https://commons.wikimedia.org/wiki/File:Telegram_Orville_Wright_17_dec_1903.jpg",
     "coverage": {
       "H-01": "Общественное достояние оригинального документа и сведения о цветной копии."
+    }
+  },
+  {
+    "id": "E01-REV-REF-02",
+    "title": "Джеймс Бьюкенен — Cost and Choice, глава 3",
+    "kind": "Первичное теоретическое издание",
+    "url": "https://www.econlib.org/library/Buchanan/buchCv6.html?chapter_num=4",
+    "coverage": {
+      "E-01": "Различие между оценкой отвергнутой возможности и наблюдаемыми расходами."
     }
   }
 ]

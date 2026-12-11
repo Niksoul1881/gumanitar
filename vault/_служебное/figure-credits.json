@@ -3097,5 +3097,17 @@
     "credit": "Авторская схема. Четыре проверки источника до формулировки вывода.",
     "url": "https://creativecommons.org/licenses/by/4.0/",
     "license": "CC BY 4.0"
+  },
+  "E-01-fig5-atus-worked-days.svg": {
+    "kind": "data-figure",
+    "credit": "Bureau of Labor Statistics, ATUS за 2024 год, таблица 4. Авторская графика.",
+    "url": "https://www.bls.gov/news.release/archives/atus_06262025.htm",
+    "license": "CC BY 4.0"
+  },
+  "E-01-mmd1.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема выбора и упущенной возможности.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
   }
 }
