@@ -2528,7 +2528,6 @@
     "url": "https://ilibrary.ru/text/979/p.1/index.html",
     "kind": "первичный источник",
     "coverage": {
-      "L-07": "Первичный текст для анализа повтора, огня, холода и смены восприятия.",
       "L-08": "Проверка двух интерпретаций финала по первичному тексту."
     }
   },
@@ -2537,9 +2536,7 @@
     "title": "Harvard College Writing Center. A Brief Guide to Writing the English Paper",
     "url": "https://www.writingcenter.fas.harvard.edu/files/hwp/files/bg_writing_english.pdf",
     "kind": "учебный источник",
-    "coverage": {
-      "L-07": "Медленное чтение и опора на детали текста."
-    }
+    "coverage": {}
   },
   {
     "id": "ZAITSEVA-CHEKHOV-STUDENT",
@@ -23935,7 +23932,8 @@
     "kind": "Учебная методика",
     "url": "https://writing.wisc.edu/handbook/academicwriting/closereading/",
     "coverage": {
-      "L-01": "Переход от деталей языка к интерпретации и сопоставление мест текста."
+      "L-01": "Переход от деталей языка к интерпретации и сопоставление мест текста.",
+      "L-07": "Различие между наблюдениями, вопросами и письменным аргументом."
     }
   },
   {
@@ -24071,6 +24069,33 @@
     "url": "https://rvb.ru/gogol/01text/vol_03/05versions/0072.htm",
     "coverage": {
       "L-06": "Варианты первых слов о департаменте и различие между опубликованным началом и черновиками."
+    }
+  },
+  {
+    "id": "L07-REV-REF-01",
+    "title": "А. П. Чехов. Студент, ФЭБ",
+    "kind": "Первичный текст",
+    "url": "https://feb-web.ru/feb/chekhov/texts/sp0/sp8/sp8-306-.htm?cmd=p",
+    "coverage": {
+      "L-07": "С. 306–309. Холод в начале, два костра, реакции женщин и перспектива финала."
+    }
+  },
+  {
+    "id": "L07-REV-REF-02",
+    "title": "А. С. Пушкин. Жил на свете рыцарь бедный",
+    "kind": "Первичный текст",
+    "url": "https://ilibrary.ru/text/677/p.1/index.html",
+    "coverage": {
+      "L-07": "Первая строфа. Внешность и внутренние свойства в начальном портрете."
+    }
+  },
+  {
+    "id": "L07-REV-REF-04",
+    "title": "Harvard ClassicsWrites. Close Reading",
+    "kind": "Учебное руководство",
+    "url": "https://classicswrites.hsites.harvard.edu/close-reading",
+    "coverage": {
+      "L-07": "Язык и структура фрагмента, текстовые опоры, переход от части к целому."
     }
   }
 ]

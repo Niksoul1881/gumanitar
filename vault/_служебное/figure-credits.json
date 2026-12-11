@@ -3565,5 +3565,17 @@
     "credit": "А. П. Чехов, «Хамелеон», авторская разметка реплик.",
     "url": "https://ilibrary.ru/text/463/p.1/index.html",
     "license": "CC BY 4.0"
+  },
+  "L-07.svg": {
+    "kind": "scheme",
+    "credit": "Авторский маршрут близкого чтения от наблюдения к проверке.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
+  },
+  "L-07-fig3-student.svg": {
+    "kind": "scheme",
+    "credit": "А. П. Чехов, «Студент», авторская разметка эпизодов.",
+    "url": "https://feb-web.ru/feb/chekhov/texts/sp0/sp8/sp8-306-.htm?cmd=p",
+    "license": "CC BY 4.0"
   }
 }
