@@ -22365,7 +22365,8 @@
     "kind": "Первичный документ",
     "url": "https://ozone.unep.org/treaties/montreal-protocol/articles/article-10-financial-mechanism",
     "coverage": {
-      "R-14": "Финансовый механизм, техническое содействие и согласованные дополнительные расходы."
+      "R-14": "Финансовый механизм, техническое содействие и согласованные дополнительные расходы.",
+      "O-07": "Финансовая и техническая помощь сторонам, подпадающим под условия статьи 5."
     }
   },
   {
@@ -24925,6 +24926,24 @@
     "url": "https://dlc.dlib.indiana.edu/dlc/items/dfa16870-9eba-4417-ae7a-c2fe709bf63c/full",
     "coverage": {
       "O-08": "Предварительное сравнение 127 оросительных систем и перечень характеристик, включённых в сравнение."
+    }
+  },
+  {
+    "id": "UNEP-MONTREAL-ARTICLE-7",
+    "title": "Монреальский протокол. Статья 7, представление данных",
+    "kind": "первичный документ",
+    "url": "https://ozone.unep.org/treaties/montreal-protocol/articles/article-7-reporting-data",
+    "coverage": {
+      "O-07": "Представление статистических данных о производстве, ввозе и вывозе контролируемых веществ."
+    }
+  },
+  {
+    "id": "UNEP-MONTREAL-XXXV-17",
+    "title": "Монреальский протокол. Решение XXXV/17 о данных, представленных сторонами",
+    "kind": "первичный документ",
+    "url": "https://ozone.unep.org/treaties/montreal-protocol/meetings/thirty-fifth-meeting-parties/decisions/decision-xxxv17-data-and-information-provided-parties-accordance-article-7-montreal-protocol",
+    "coverage": {
+      "O-07": "Пункты 1, 3, 8. Срок и охват отчётности за 2022 год, передача вопроса Комитету по выполнению."
     }
   }
 ]
