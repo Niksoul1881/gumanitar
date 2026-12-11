@@ -116,9 +116,10 @@
     "license": "CC BY 4.0"
   },
   "E-14.svg": {
-    "kind": "illustrative",
-    "credit": "Теоретические кривые модели Солоу, не наблюдения по странам.",
-    "url": "https://github.com/Niksoul1881/gumanitar/commit/fe14823557b6d3e314092f60d49ff1d006e88f6f"
+    "kind": "data-figure",
+    "credit": "Учебные кривые капитала и выпуска. Авторская графика.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
   },
   "E-18.svg": {
     "kind": "illustrative",
@@ -3299,6 +3300,18 @@
     "kind": "data-figure",
     "credit": "BLS, архивный выпуск за апрель 2020, таблица A-1. Авторская графика.",
     "url": "https://www.bls.gov/news.release/archives/empsit_05082020.htm",
+    "license": "CC BY 4.0"
+  },
+  "E-14-fig3-idea-deployment.svg": {
+    "kind": "scheme",
+    "credit": "Учебный расчёт создания и внедрения общей идеи. Авторская схема.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
+  },
+  "E-14-fig5-bls-growth-accounting.svg": {
+    "kind": "data-figure",
+    "credit": "BLS, выпуск от 21 марта 2025 года, таблица B. Авторская графика.",
+    "url": "https://www.bls.gov/news.release/archives/prod3_03212025.htm",
     "license": "CC BY 4.0"
   }
 }

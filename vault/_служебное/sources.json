@@ -674,7 +674,7 @@
     "kind": "обзор научных вкладов",
     "url": "https://www.nobelprize.org/uploads/2018/10/popular-economicsciencesprize2018.pdf",
     "coverage": {
-      "E-14": "Убывающая отдача накопления и различие между моделями Солоу и Ромера."
+      "E-14": "Связь моделей Солоу и Ромера; разработка, копирование и распространение."
     }
   },
   {
@@ -683,7 +683,7 @@
     "kind": "первичная исследовательская работа",
     "url": "https://www.nber.org/papers/w3210",
     "coverage": {
-      "E-14": "Инвестиции в создание знаний, несоперничество и частичная исключаемость идей."
+      "E-14": "Инвестиции в идеи, несоперничество и частичная исключаемость. Журнальная версия 1990 года."
     }
   },
   {
@@ -23162,6 +23162,51 @@
     "url": "https://www.frbsf.org/research-and-insights/publications/economic-letter/2022/08/finding-soft-landing-along-beveridge-curve/",
     "coverage": {
       "E-13": "Зависимость условного сценария от формы связи вакансий и безработицы."
+    }
+  },
+  {
+    "id": "E14-REV-REF-01",
+    "title": "Роберт Солоу. A Contribution to the Theory of Economic Growth, 1956",
+    "kind": "Первоисточник",
+    "url": "https://academic.oup.com/qje/article-abstract/70/1/65/1903777",
+    "coverage": {
+      "E-14": "Базовая модель капитала, труда и долгосрочного перехода."
+    }
+  },
+  {
+    "id": "E14-REV-REF-04",
+    "title": "BLS. Total Factor Productivity, 2024, выпуск 21 марта 2025",
+    "kind": "Первичные данные",
+    "url": "https://www.bls.gov/news.release/archives/prod3_03212025.htm",
+    "coverage": {
+      "E-14": "Таблица B, пересмотренный 2023 и предварительный 2024, округление показателей."
+    }
+  },
+  {
+    "id": "E14-REV-REF-05",
+    "title": "BLS. Total Factor Productivity, 2023, выпуск 21 марта 2024",
+    "kind": "Первичные данные",
+    "url": "https://www.bls.gov/news.release/archives/prod3_03212024.htm",
+    "coverage": {
+      "E-14": "Предыдущая версия оценки роста выпуска на час за 2023 год."
+    }
+  },
+  {
+    "id": "E14-REV-REF-06",
+    "title": "BLS. Total Factor Productivity Release Technical Notes",
+    "kind": "Официальная методика",
+    "url": "https://www.bls.gov/productivity/technical-notes/release-total-factor-productivity-technical-notes.htm",
+    "coverage": {
+      "E-14": "Факторы, измеряемые услуги капитала, правила и ограничения TFP."
+    }
+  },
+  {
+    "id": "E14-REV-REF-07",
+    "title": "BLS. The importance of output choice: implications for productivity measurement, 2023",
+    "kind": "Методическое исследование",
+    "url": "https://www.bls.gov/opub/mlr/2023/article/the-importance-of-output-choice.htm",
+    "coverage": {
+      "E-14": "Почему граница и измерение выпуска меняют расчёт производительности."
     }
   }
 ]
