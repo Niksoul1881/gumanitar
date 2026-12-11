@@ -1,0 +1,37 @@
+'use strict';
+const assert=require('node:assert/strict');
+const fs=require('node:fs');
+const path=require('node:path');
+const vm=require('node:vm');
+const {createHash}=require('node:crypto');
+const root=__dirname;
+const read=p=>fs.readFileSync(path.join(root,p),'utf8').replaceAll('\r\n','\n');
+const config=JSON.parse(read('vault/_служебное/charts.json'));
+const ledger=JSON.parse(read('vault/_служебное/chart-snapshots.json'));
+const registry=JSON.parse(read('vault/_служебное/sources.json').replace(/^\uFEFF/,''));
+const sourceTitles=new Map(registry.map(row=>[row.id,row.title]));
+const env={window:{}};
+vm.runInNewContext(read('site/catalogue.js'),env);
+const resolver=env.window.CATALOGUE.payloads.chartData;
+vm.runInNewContext(read('site/'+resolver),env);
+const rows=env.window.ENCYCLOPEDIA_DATA.chartData;
+const counts=new Set();
+assert.equal(rows.length,Object.keys(config).length);
+for(const [id,raw,snapshot,titles] of rows){
+ const chart=config[id], item=ledger[chart?.file];
+ assert(chart&&item&&!counts.has(id),id);
+ assert(snapshot,id+' missing a matching source snapshot');
+ assert.equal(raw,read(item.path),id+' changes the downloaded file bytes');
+ assert.equal(item.sha256,createHash('sha256').update(raw).digest('hex'));
+ assert.match(item.commit,/^[a-f0-9]{40}$/);
+ assert.equal(snapshot.recorded,item.recorded);
+ assert.match(snapshot.recorded,/^\d{4}-\d{2}-\d{2}$/);
+ assert.equal(snapshot.retrieved,item.retrieved);
+ for(const [i,title] of Array.from(titles).entries())assert.equal(title,sourceTitles.get(chart.sources[i]));
+ assert.equal(titles.length,chart.sources.length);
+ const archive=new URL(snapshot.url);
+ assert.equal(archive.origin,'https://github.com');
+ assert.equal(decodeURIComponent(archive.pathname),'/Niksoul1881/gumanitar/blob/'+item.commit+'/'+item.path);
+ counts.add(id);
+}
+console.log(counts.size+' charts: exact CSV contents, permanent source URLs, dates and source titles match their records.');

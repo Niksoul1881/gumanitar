@@ -477,10 +477,14 @@ async function main(){
     range.value='0';range.dispatchEvent(new Event('input',{bubbles:true}));
     return {year:range.getAttribute('aria-valuetext'),values:explorer.querySelectorAll('.data-values li').length,
      source:explorer.querySelector('.data-links a').hash,table:explorer.querySelectorAll('table tr').length,
+     dataset:explorer.querySelector('.data-snapshot a')?.href,
+     datasetNote:explorer.querySelector('.data-snapshot')?.textContent,
      scale:[...explorer.querySelectorAll('.data-plot text')].slice(0,5).map(e=>e.textContent)};
    })()`);
    assert.equal(chartState.year,year);
    assert.equal(chartState.source,'#source-'+source);
+   assert.match(chartState.dataset,/^https:\/\/github\.com\/Niksoul1881\/gumanitar\/blob\/[a-f0-9]{40}\/.+\.csv$/);
+   assert.match(chartState.datasetNote,/\d{2}\.\d{2}\.\d{4}.*Дата выгрузки у поставщика не зафиксирована/u);
    assert.equal(chartState.values,2);
    assert(chartState.table>=6);
    assert.equal(chartState.scale[0],'0');assert.equal(chartState.scale[4],'1');

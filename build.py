@@ -4,6 +4,7 @@ from datetime import date
 from math import ceil, isfinite, pi, sin, cos
 from html import escape
 from struct import unpack
+from urllib.parse import quote
 import unicodedata
 import csv
 import hashlib
@@ -167,6 +168,8 @@ for id, content in chapters.items():
         assert term_ids[key]["title"] == title, (id, key, title)
         term_ids[key]["chapters"].append(id)
 charts = json.loads((vault / "_служебное/charts.json").read_text(encoding="utf-8"))
+chart_snapshots = json.loads((vault / "_служебное/chart-snapshots.json").read_text(encoding="utf-8"))
+chart_lineage = {}
 for id, chart in charts.items():
     chapter = chart.get("chapter", id)
     assert f"]({id}.svg)" in chapters[chapter]
@@ -177,6 +180,19 @@ for id, chart in charts.items():
     assert period in {"year", "month", "day", "category"}
     dataset, = (vault / "01_Области").rglob(chart["file"])
     raw = dataset.read_text(encoding="utf-8")
+    snapshot = chart_snapshots.get(chart["file"])
+    if (snapshot and snapshot["path"] == dataset.relative_to(root).as_posix()
+            and snapshot["sha256"] == hashlib.sha256(raw.encode("utf-8")).hexdigest()
+            and re.fullmatch(r"[a-f0-9]{40}", snapshot["commit"])):
+        # Record the checked-in bytes, not a purported provider download date.
+        recorded = date.fromisoformat(snapshot["recorded"]).isoformat()
+        chart_lineage[id] = {
+            "recorded": recorded,
+            "url": ("https://github.com/Niksoul1881/gumanitar/blob/"
+                    + snapshot["commit"] + "/" + quote(snapshot["path"])),
+        }
+        if snapshot.get("retrieved"):
+            chart_lineage[id]["retrieved"] = date.fromisoformat(snapshot["retrieved"]).isoformat()
     fields, *values = list(csv.reader(raw.splitlines()))
     if period in {"month", "day", "category"}:
         assert fields[0] == chart.pop("axis",period) and len(fields) == len(set(fields))
@@ -321,7 +337,9 @@ def write_payload(kind, value):
 
 payloads = {"review": write_payload("review", cards), "sources": write_payload("sources", sources),
             "glossary": write_payload("glossary", terms),
-            "chartData": write_payload("chartData", [[id, chart.pop("raw")] for id, chart in charts.items()])}
+            "chartData": write_payload("chartData", [[id, chart.pop("raw"), chart_lineage.get(id),
+                                                    [source_by_id[src]["title"] for src in chart["sources"]]]
+                                                   for id, chart in charts.items()])}
 term_index = [{k: t[k] for k in ("id", "title", "en", "area")} for t in terms]
 # Index works already cited in public lessons. Do not ingest a personal reading plan.
 coverage_refs = {

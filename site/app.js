@@ -1403,7 +1403,7 @@ function fullChart(id,chart=d.charts[id]){
  if(chartsWithData.has(chart))return chartsWithData.get(chart);
  const row=window.ENCYCLOPEDIA_DATA.chartData?.find(([key])=>key===id);
  if(!row)return;
- const complete={...chart,raw:row[1]};chartsWithData.set(chart,complete);return complete;
+ const complete={...chart,raw:row[1],snapshot:row[2],sourceTitles:row[3]};chartsWithData.set(chart,complete);return complete;
 }
 function chartRows(chart){
  if(chart.rows)return chart.rows; // reader cached with older catalogue
@@ -1537,7 +1537,9 @@ function mountChart(group,id,title,chart){
  range.addEventListener(categorical?'change':'input',update);update();group.append(label,year,values);
  const links=el('div','');links.className='data-links';
  for(const [i,src] of chart.sources.entries()){
-  const link=el('a',chart.sources.length===1?'Источник':'Источник '+(i+1));link.href='#source-'+src;links.append(link);
+  const label=chart.sourceTitles?.[i];
+  const link=el('a',label?'Источник · '+label:chart.sources.length===1?'Источник':'Источник '+(i+1));
+  link.href='#source-'+src;links.append(link);
  }
  const csv=el('button','Скачать CSV');
  csv.onclick=()=>{
@@ -1545,6 +1547,15 @@ function mountChart(group,id,title,chart){
   const link=el('a','');link.href=url;link.download=chart.file;link.click();setTimeout(()=>URL.revokeObjectURL(url),1000);
  };
  links.append(csv);group.append(links);
+ const snapshot=chart.snapshot;
+ const copied=el('p','');copied.className='data-snapshot';
+ if(snapshot){
+  const archive=el('a','Версия CSV в репозитории');archive.href=snapshot.url;
+  const localDate=s=>s.split('-').reverse().join('.');
+  copied.append(archive,document.createTextNode(' · '+localDate(snapshot.recorded)+'. '+
+   (snapshot.retrieved?'Выгружено у поставщика '+localDate(snapshot.retrieved)+'.':'Дата выгрузки у поставщика не зафиксирована.')));
+ }else copied.textContent='Дата сохранения этой версии CSV не подтверждена.';
+ group.append(copied);
  const details=el('details',''), wrap=el('div',''), table=el('table',''), header=el('tr','');
  details.append(el('summary','Таблица всех значений'));configureTableRegion(wrap,'Числа для графика: '+title);
  table.append(el('caption',chart.unit));

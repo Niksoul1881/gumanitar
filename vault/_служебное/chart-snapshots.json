@@ -1,0 +1,218 @@
+{
+  "D-04-chicago-census.csv": {
+    "commit": "a9d23206b9946e432370ade84b26de9b9232fa32",
+    "path": "vault/01_Области/География и демография/главы/D-04-chicago-census.csv",
+    "recorded": "2026-12-10",
+    "sha256": "7c0cf645f116dee8bda804c1ecdf5f718124964b98bcbaad46e8f1a04f254c5f"
+  },
+  "D-06-wdi.csv": {
+    "commit": "bcc1746c10ec82cbacc0f85c79b8ddc48df6a621",
+    "path": "vault/01_Области/География и демография/главы/D-06-wdi.csv",
+    "recorded": "2026-12-08",
+    "sha256": "35ceee4bcba68685273b2a07e104eca688028028adb80906d522a61ad14b2148"
+  },
+  "D-08-wdi.csv": {
+    "commit": "83b18ccaa18b6a3c0554184aeb917c4f774a3db6",
+    "path": "vault/01_Области/География и демография/главы/D-08-wdi.csv",
+    "recorded": "2026-12-08",
+    "sha256": "62728c0229cd584a5083dd2a3f8f478eb1ccc1e213b7056ddb3b14890c3ab43b"
+  },
+  "D-09-wdi.csv": {
+    "commit": "1bd32714c5172d4cbb6059375b8a2cc1e82e6d6a",
+    "path": "vault/01_Области/География и демография/главы/D-09-wdi.csv",
+    "recorded": "2026-12-10",
+    "sha256": "802667b91c60fdf9e4d20f0453acf4d2554942a9f49667ec0ec46ed14b604c94"
+  },
+  "D-13-gistemp.csv": {
+    "commit": "cfc717cb1c6f254739710ffc7b1e831f12a8c644",
+    "path": "vault/01_Области/География и демография/главы/D-13-gistemp.csv",
+    "recorded": "2026-12-11",
+    "sha256": "1fdd9a7784ad5c8e43d92ee543d3e59b270ffb2798b97c53bfd14591e94ce119"
+  },
+  "D-16-wb-transport-obstacle-2012.csv": {
+    "commit": "c9801e86880529c72af2e650ac07fab4af558b5c",
+    "path": "vault/01_Области/География и демография/главы/D-16-wb-transport-obstacle-2012.csv",
+    "recorded": "2026-12-11",
+    "sha256": "21aed9652a2c8cd6472553043964252e4017fbd90b24775785ba583a21940b2e"
+  },
+  "E-03-henry-hub-2021-02.csv": {
+    "commit": "bb12be642fadd7dd1686cba248f2b30712914480",
+    "path": "vault/01_Области/Экономика/главы/E-03-henry-hub-2021-02.csv",
+    "recorded": "2026-12-11",
+    "sha256": "92725c526e16d793c823bcfc89cc3bf0b7b3f24f9a07c100ed71121b3f6e3bcd"
+  },
+  "E-10-bls-unrate-2007-2010.csv": {
+    "commit": "da04ba95dbf2da79fc9a5d2bb959ee6b3c4c7fb8",
+    "path": "vault/01_Области/Экономика/главы/E-10-bls-unrate-2007-2010.csv",
+    "recorded": "2026-12-11",
+    "sha256": "107cab8b8324962a9271edab2b867d20f463647ccbc0bca771c268aedba1c7bc"
+  },
+  "E-13-bls-cps-apr2020-vintage.csv": {
+    "commit": "b05e5201e2953d06c7bbcc67d2db36f1ca450a2c",
+    "path": "vault/01_Области/Экономика/главы/E-13-bls-cps-apr2020-vintage.csv",
+    "recorded": "2026-12-11",
+    "sha256": "079a7ecedf332bbe6de7bcab6382fc586ea236e851ba64984da176e86483c002"
+  },
+  "E-20-world-trade-wdi.csv": {
+    "commit": "ce33987a20801968a2f299dc9541bb3098b72746",
+    "path": "vault/01_Области/Экономика/главы/E-20-world-trade-wdi.csv",
+    "recorded": "2026-12-11",
+    "sha256": "22616152d9df8a93eb6809b7a66d453d62ae1f7eaec700f45667d462b6665291"
+  },
+  "E-22-sterling-fred-exusuk.csv": {
+    "commit": "dafe2107f289b7f3a3bc8ae6b0fa95170469fa94",
+    "path": "vault/01_Области/Экономика/главы/E-22-sterling-fred-exusuk.csv",
+    "recorded": "2026-12-11",
+    "sha256": "42875c937be1b354b894627730ace555f71c60fbd0e95c07698c30c55f9ae419"
+  },
+  "E-24-mexico-debt-reserves-wdi.csv": {
+    "commit": "0041bd251403bb5e4ae54624a68845cb6e6fc6f8",
+    "path": "vault/01_Области/Экономика/главы/E-24-mexico-debt-reserves-wdi.csv",
+    "recorded": "2026-12-11",
+    "sha256": "8246fe9546162ad967eb2e3b6406c4b39c83504ffb3143f63223d961f0af403d"
+  },
+  "E-26-norway-oil-gas-rents-wdi.csv": {
+    "commit": "cdc4229b45664df1b2bbbbc7f2cca8f43f6434fc",
+    "path": "vault/01_Области/Экономика/главы/E-26-norway-oil-gas-rents-wdi.csv",
+    "recorded": "2026-12-11",
+    "sha256": "dcb40d36d3a0236c1bc06cd42562bd14193ac72378d6bf0f658c68e7565d07b8"
+  },
+  "E-29-wdi.csv": {
+    "commit": "2bc6afe399a738f7fcedc5186e710f675d3491fc",
+    "path": "vault/01_Области/Экономика/главы/E-29-wdi.csv",
+    "recorded": "2026-12-10",
+    "sha256": "8d66592785a7c3e726ae8f40d78b038d49506203bc3888476763ccaa9e30afe4"
+  },
+  "E-30-eia.csv": {
+    "commit": "60874d38d7e094c293833481e3eded31f3e6a723",
+    "path": "vault/01_Области/Экономика/главы/E-30-eia.csv",
+    "recorded": "2026-12-08",
+    "sha256": "c2a96b517a0fd1f507c088beb84002338475be9048b91d4aec5af57e6c1ba5e2"
+  },
+  "E-30-wti.csv": {
+    "commit": "4b8d4031956b698a30e9d50d39e73f28eca72087",
+    "path": "vault/01_Области/Экономика/главы/E-30-wti.csv",
+    "recorded": "2026-12-10",
+    "sha256": "8a8a201098c98141afb3ffbd65c21af2f9c725cda03c3258ca74d5146dd11699"
+  },
+  "E-31-us-macro.csv": {
+    "commit": "357832dabe7b1d36e86954cd2f6b67e7a371cdf2",
+    "path": "vault/01_Области/Экономика/главы/E-31-us-macro.csv",
+    "recorded": "2026-12-10",
+    "sha256": "20b70439126a9a7420835c1634cfdf628bf4c2fd3b257ffc86fbbc4d66abb8a4"
+  },
+  "G-12-eu-gas-imports-2024.csv": {
+    "commit": "7ecacba9b888a2d03ce23121f5847e862b484386",
+    "path": "vault/01_Области/Международные отношения и геостратегия/главы/G-12-eu-gas-imports-2024.csv",
+    "recorded": "2026-12-10",
+    "sha256": "46732c24422fa201f9e9f0d1b507790fdff342e427ca8f76d371342f5be7e858"
+  },
+  "G-15-cofer.csv": {
+    "commit": "3b869d8a30ae26b20058d1085377709a3ea62a90",
+    "path": "vault/01_Области/Международные отношения и геостратегия/главы/G-15-cofer.csv",
+    "recorded": "2026-12-08",
+    "sha256": "0c6dacf76c28c7ef0cb4602c44d9e6777e7823f475317da1bb1b7fbd764347a2"
+  },
+  "H-37-rollout.csv": {
+    "commit": "39affd7a73e144272715cae707acd211883ddecb",
+    "path": "vault/01_Области/История/главы/H-37-rollout.csv",
+    "recorded": "2026-12-10",
+    "sha256": "65fa3fe9cb95f807ab3d63ef2234d96f5b125bf3ce72856ad81888e45c97f36d"
+  },
+  "H-39-UNRATE.csv": {
+    "commit": "dcc1925b01e7d10bc6bff672121fd34ec113655c",
+    "path": "vault/01_Области/История/главы/H-39-UNRATE.csv",
+    "recorded": "2026-12-10",
+    "sha256": "12173472f8f018318f95d3d3229cd4f1eed98d6ee64e6d638fdd0d0830bf17fb"
+  },
+  "O-10-eggs-bls.csv": {
+    "commit": "ab761837bd949823f6aa08234cfaf0795ce5b2ae",
+    "path": "vault/01_Области/Ориентация/главы/data/O-10-eggs-bls.csv",
+    "recorded": "2026-12-11",
+    "sha256": "05dec65c1135cd240e9fa4cb1d0f6f4ffbabf7d4dd77e65ddb117b4aaaaf2a53"
+  },
+  "P-06-udhr-vote.csv": {
+    "commit": "bafb53475220adf70146916fd9aee4b05a7d5887",
+    "path": "vault/01_Области/Политология и право/главы/P-06-udhr-vote.csv",
+    "recorded": "2026-12-10",
+    "sha256": "2cb110392302a21466fecb75dc1ff2743f3e2b2bd5303673ebf856e893b8ec84"
+  },
+  "P-11-vdem.csv": {
+    "commit": "b389100786e447df7080aef7c5b3077a87236582",
+    "path": "vault/01_Области/Политология и право/главы/P-11-vdem.csv",
+    "recorded": "2026-12-08",
+    "sha256": "5ca4db16d867bd468e683ef37331c0807626e91690f3320e3f985f3a962d04ce"
+  },
+  "P-16-vdem.csv": {
+    "commit": "4cdb3154c9adf897600b02f93c9d9cbe4627d13d",
+    "path": "vault/01_Области/Политология и право/главы/P-16-vdem.csv",
+    "recorded": "2026-12-08",
+    "sha256": "eaf21ff3a1914867656923b90078e022387417dffb83f4aa3c6ee80344be1131"
+  },
+  "P-19-vdem.csv": {
+    "commit": "bac2869512d0032f3f92717a7160629119a2904b",
+    "path": "vault/01_Области/Политология и право/главы/P-19-vdem.csv",
+    "recorded": "2026-12-08",
+    "sha256": "f3c0b395e2d2656698e9f89ca964e670ba6d341b1642d6ae039f7dad34eb588d"
+  },
+  "R-02-orr-punctuality.csv": {
+    "commit": "45a901b5865019ee4497575a443ad7836a434b2b",
+    "path": "vault/01_Области/Риторика/главы/R-02-orr-punctuality.csv",
+    "recorded": "2026-12-11",
+    "sha256": "14222d08c9ae768cef65349fe2d5e46a9aa6755156bc36eb767ba3927fd73195"
+  },
+  "S-11-bls.csv": {
+    "commit": "38b96d2d078457ed54f548d97c83f0109a4eba25",
+    "path": "vault/01_Области/Социология/главы/S-11-bls.csv",
+    "recorded": "2026-12-10",
+    "sha256": "523451e385b0cf23ea66fe9f4274376e7641dce48d91dba9d458f9e26d0859bb"
+  },
+  "X-03-wdi.csv": {
+    "commit": "79f319976c0aca827ec197df660b1f2c14743309",
+    "path": "vault/01_Области/Атлас регионов/главы/X-03-wdi.csv",
+    "recorded": "2026-12-09",
+    "sha256": "13409bb4818d32bc2532a23714e33e1516007c1310e74df85b91a3f368807d01"
+  },
+  "X-05-age-wdi.csv": {
+    "commit": "176336aac8fc0033a8c40563e7314e60669d3c63",
+    "path": "vault/01_Области/Атлас регионов/главы/X-05-age-wdi.csv",
+    "recorded": "2026-12-09",
+    "sha256": "179c1835961b880da5f22d2305b4f3b8f659fc7b84853b4d08a30d4389dda357"
+  },
+  "X-08-gdp-wdi.csv": {
+    "commit": "63f4ade8800c2f42fc1d0caf5f01a34fa016aea5",
+    "path": "vault/01_Области/Атлас регионов/главы/X-08-gdp-wdi.csv",
+    "recorded": "2026-12-09",
+    "sha256": "8f70d3092d7128024e3efcfa14e62372cc6dce3ef2f7e02a340cde076b27d1b1"
+  },
+  "X-10-wdi.csv": {
+    "commit": "29e04dfc043d4d1ac62af7266c52c9f2c1c89fc8",
+    "path": "vault/01_Области/Атлас регионов/главы/X-10-wdi.csv",
+    "recorded": "2026-12-09",
+    "sha256": "9da8bd09b40c1663a039064bc8527a0e302530887d011405de3ff49d82fd1bc1"
+  },
+  "X-13-ecb.csv": {
+    "commit": "36062451d87dfd135354800c67429a5ce0a5f107",
+    "path": "vault/01_Области/Атлас регионов/главы/X-13-ecb.csv",
+    "recorded": "2026-12-09",
+    "sha256": "6698340d527b0f17472235a363c8209d95c7da3ab540ee6f359dd38a62209a7a"
+  },
+  "X-15-eurostat.csv": {
+    "commit": "f6609856d924f59a7db9d04f66859ca65a5777ec",
+    "path": "vault/01_Области/Атлас регионов/главы/X-15-eurostat.csv",
+    "recorded": "2026-12-09",
+    "sha256": "75ed94c1b0813540ab5254cef1b679eb72e5c24d5904365ec8a103dae87ce7ea"
+  },
+  "X-17-oil-wdi.csv": {
+    "commit": "f1dcdf82edfca4c0899869d95400f1406f534fc0",
+    "path": "vault/01_Области/Атлас регионов/главы/X-17-oil-wdi.csv",
+    "recorded": "2026-12-09",
+    "sha256": "60dc40179b440e79f9244f170d978c2e0934895add3871d50594d9b403a50384"
+  },
+  "X-22-gini-fred.csv": {
+    "commit": "cc13467ed9132a7ff4da53c12060710f1c04dcf6",
+    "path": "vault/01_Области/Атлас регионов/главы/X-22-gini-fred.csv",
+    "recorded": "2026-12-10",
+    "sha256": "57335becaa1d5c9094b0e87a7493a80464e108671443a9abbafa8d181063d0f2"
+  }
+}
