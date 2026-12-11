@@ -25489,5 +25489,23 @@
     "coverage": {
       "L-03": "Множественность подходов и метаповествования у Лиотара."
     }
+  },
+  {
+    "id": "R18-NYHAN-FACEBOOK-FEED",
+    "title": "Nyhan et al. Like-minded sources on Facebook are prevalent but not polarizing",
+    "kind": "Полевой эксперимент",
+    "url": "https://www.nature.com/articles/s41586-023-06297-w",
+    "coverage": {
+      "R-18": "Рис. 3a и результаты по заранее заданным показателям установок."
+    }
+  },
+  {
+    "id": "R18-NYHAN-FACEBOOK-CORRECTION",
+    "title": "Nyhan et al. Author Correction",
+    "kind": "Исправление научной статьи",
+    "url": "https://doi.org/10.1038/s41586-023-06795-x",
+    "coverage": {
+      "R-18": "Уточнение отдельного показателя модерации в дополнительной таблице 36."
+    }
   }
 ]
