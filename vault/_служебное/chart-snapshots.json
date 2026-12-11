@@ -214,5 +214,11 @@
     "path": "vault/01_Области/Атлас регионов/главы/X-22-gini-fred.csv",
     "recorded": "2026-12-10",
     "sha256": "57335becaa1d5c9094b0e87a7493a80464e108671443a9abbafa8d181063d0f2"
+  },
+  "H-38-paper.csv": {
+    "commit": "b2a9338a37fe8bb299a75072d8d48891cb0f4564",
+    "path": "vault/01_Области/История/главы/H-38-paper.csv",
+    "recorded": "2026-12-10",
+    "sha256": "f3573cbc7c2af53e4c8853cfcf066336d56104e516b2ce1e6c18420f0ef24814"
   }
 }

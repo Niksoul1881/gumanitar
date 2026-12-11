@@ -569,5 +569,23 @@
     ],
     "scope": "lesson",
     "period": "category"
+  },
+  "H-38-fig4-paper": {
+    "chapter": "H-38",
+    "scope": "lesson",
+    "file": "H-38-paper.csv",
+    "period": "day",
+    "axis": "date",
+    "columns": [
+      "financial_commercial_paper_outstanding_billions_usd_sa"
+    ],
+    "unit": "млрд долл. США с сезонной корректировкой",
+    "labels": [
+      "Финансовые коммерческие бумаги в обращении"
+    ],
+    "sources": [
+      "H38-REV-15",
+      "H38-REV-16"
+    ]
   }
 }
