@@ -25453,5 +25453,14 @@
     "coverage": {
       "D-07": "Доля занятых, знаменатель и пределы межстранового сравнения возрастного охвата."
     }
+  },
+  {
+    "id": "A06-JUNG-COLLECTIVE-UNCONSCIOUS",
+    "title": "C. G. Jung. The Concept of the Collective Unconscious",
+    "kind": "Первичный текст, оглавление издания",
+    "url": "https://press.princeton.edu/books/paperback/9780691018331/the-collected-works-of-c-g-jung-volume-9-part-1",
+    "coverage": {
+      "A-06": "Различие предполагаемой формы и её конкретных проявлений. Collected Works, т. 9, ч. 1, §§ 87–90."
+    }
   }
 ]
