@@ -691,18 +691,14 @@
     "title": "What Is Keynesian Economics?",
     "kind": "методическое разъяснение",
     "url": "https://www.elibrary.imf.org/view/journals/022/0051/003/article-A015-en.xml",
-    "coverage": {
-      "E-15": "Совокупный спрос, краткий период и отличие от монетаристской позиции."
-    }
+    "coverage": {}
   },
   {
     "id": "IMF-MONETARISM",
     "title": "What Is Monetarism?",
     "kind": "методическое разъяснение",
     "url": "https://www.elibrary.imf.org/view/journals/022/0051/001/article-A012-en.xml",
-    "coverage": {
-      "E-15": "Роль денег, правила денежной политики и ограничения денежных агрегатов."
-    }
+    "coverage": {}
   },
   {
     "id": "OPENSTAX-TAX-INCIDENCE",
@@ -16252,7 +16248,8 @@
     "kind": "источник главы E-31",
     "url": "https://www.bls.gov/cps/cpsaat01.htm",
     "coverage": {
-      "E-31": "Ссылка в E-31: BLS, годовая безработица"
+      "E-31": "Ссылка в E-31: BLS, годовая безработица",
+      "E-15": "Средняя годовая безработица США, 1979–1983."
     }
   },
   {
@@ -16261,7 +16258,8 @@
     "kind": "источник главы E-31",
     "url": "https://www.federalreservehistory.org/essays/great-inflation",
     "coverage": {
-      "E-31": "Ссылка в E-31: Federal Reserve History, Великая инфляция"
+      "E-31": "Ссылка в E-31: Federal Reserve History, Великая инфляция",
+      "E-15": "Календарь политики и двух рецессий."
     }
   },
   {
@@ -23207,6 +23205,78 @@
     "url": "https://www.bls.gov/opub/mlr/2023/article/the-importance-of-output-choice.htm",
     "coverage": {
       "E-14": "Почему граница и измерение выпуска меняют расчёт производительности."
+    }
+  },
+  {
+    "id": "E15-REV-REF-01",
+    "title": "Джон Мейнард Кейнс. Общая теория занятости, процента и денег, 1936",
+    "kind": "Первоисточник",
+    "url": "https://www.files.ethz.ch/isn/125515/1366_KeynesTheoryofEmployment.pdf",
+    "coverage": {
+      "E-15": "Глава 3 об эффективном спросе и глава 10 о мультипликаторе."
+    }
+  },
+  {
+    "id": "E15-REV-REF-02",
+    "title": "Милтон Фридман. The Role of Monetary Policy, 1968",
+    "kind": "Первоисточник",
+    "url": "https://bingweb.binghamton.edu/~chanes/teaching/econ501/Friedman1970.pdf",
+    "coverage": {
+      "E-15": "Краткосрочные эффекты, долгосрочное ограничение и естественная безработица."
+    }
+  },
+  {
+    "id": "E15-REV-REF-03",
+    "title": "МВФ. What Is Keynesian Economics?",
+    "kind": "Объяснение",
+    "url": "https://www.imf.org/external/pubs/ft/fandd/2014/09/basics.htm",
+    "coverage": {
+      "E-15": "Спрос, цены и бюджетные меры на разных горизонтах."
+    }
+  },
+  {
+    "id": "E15-REV-REF-04",
+    "title": "МВФ. What Is Monetarism?",
+    "kind": "Объяснение",
+    "url": "https://www.imf.org/external/pubs/ft/fandd/2014/03/basics.htm",
+    "coverage": {
+      "E-15": "Денежный агрегат, скорость обращения, предсказуемость и границы правила."
+    }
+  },
+  {
+    "id": "E15-REV-REF-05",
+    "title": "МВФ. Fiscal Multipliers: Size, Determinants, and Use in Macroeconomic Projections",
+    "kind": "Исследование",
+    "url": "https://www.imf.org/en/Publications/TNM/Issues/2016/12/31/Fiscal-Multipliers-Size-Determinants-and-Use-in-Macroeconomic-Projections-41784",
+    "coverage": {
+      "E-15": "Зависимость эмпирических оценок от структуры, цикла и денежной реакции."
+    }
+  },
+  {
+    "id": "E15-REV-REF-06",
+    "title": "Совет управляющих ФРС. Historical Approaches, данные к рисунку 1",
+    "kind": "Первичные данные",
+    "url": "https://www.federalreserve.gov/monetarypolicy/policy-rules-notes-accessible.htm",
+    "coverage": {
+      "E-15": "Годовое изменение CPI США, 1979–1983, источник исходного индекса BLS."
+    }
+  },
+  {
+    "id": "E15-REV-REF-08",
+    "title": "Federal Reserve History. Volcker’s Announcement of Anti-Inflation Measures",
+    "kind": "Официальная история",
+    "url": "https://www.federalreservehistory.org/essays/anti-inflation-measures",
+    "coverage": {
+      "E-15": "Изменение процедуры в октябре 1979 года и месячный пик безработицы."
+    }
+  },
+  {
+    "id": "E15-REV-REF-10",
+    "title": "Совет управляющих ФРС. Historical Approaches to Monetary Policy",
+    "kind": "Официальное объяснение",
+    "url": "https://www.federalreserve.gov/monetarypolicy/historical-approaches-to-monetary-policy.htm",
+    "coverage": {
+      "E-15": "Нестабильная связь денежного агрегата с инфляцией."
     }
   }
 ]

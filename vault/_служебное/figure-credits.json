@@ -3313,5 +3313,23 @@
     "credit": "BLS, выпуск от 21 марта 2025 года, таблица B. Авторская графика.",
     "url": "https://www.bls.gov/news.release/archives/prod3_03212025.htm",
     "license": "CC BY 4.0"
+  },
+  "E-15.svg": {
+    "kind": "data-figure",
+    "credit": "Учебные круги расходов. Авторская графика.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
+  },
+  "E-15-fig4-us-inflation-unemployment.svg": {
+    "kind": "data-figure",
+    "credit": "Совет управляющих ФРС и BLS, исторические годовые таблицы. Авторская графика.",
+    "url": "https://www.federalreserve.gov/monetarypolicy/policy-rules-notes-accessible.htm",
+    "license": "CC BY 4.0"
+  },
+  "E-15-fig5-volcker-timeline.svg": {
+    "kind": "scheme",
+    "credit": "Federal Reserve History, The Great Inflation. Авторская схема.",
+    "url": "https://www.federalreservehistory.org/essays/great-inflation",
+    "license": "CC BY 4.0"
   }
 }
