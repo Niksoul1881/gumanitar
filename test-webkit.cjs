@@ -269,5 +269,27 @@ const mime={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=u
   assert.equal(await wide.locator('.timeline-preview a[href="https://icr.ethz.ch/data/cshapes/"]').count(),1);
   console.log('WebKit desktop: timeline changes the attributed map only when a source frame exists');
   await desktop.close();
+  const staleContext=await browser.newContext({...devices['iPhone 13']});
+  const stalePage=await staleContext.newPage();
+  const retired='/pagefind/000000000000/pagefind.js';
+  const fallbackRequests=[];
+  stalePage.on('request',req=>{
+   const pathname=new URL(req.url()).pathname;
+   if(pathname===retired||pathname==='/pagefind-current.txt')fallbackRequests.push(pathname);
+  });
+  await stalePage.route('**/catalogue.js',async route=>{
+   const response=await route.fetch();
+   const current=await response.text();
+   assert.match(current,/"fullText":\s*"pagefind\/[0-9a-f]{12}\/pagefind\.js"/);
+   const body=current.replace(/"fullText":\s*"pagefind\/[0-9a-f]{12}\/pagefind\.js"/,'"fullText":"'+retired.slice(1)+'"');
+   await route.fulfill({response,body});
+  });
+  await stalePage.goto(origin+'/');
+  await stalePage.locator('#mobile-search').tap();
+  await stalePage.locator('#command-query').fill('датасет');
+  await stalePage.locator('#command-text-results a[href="#E-01"]').waitFor();
+  assert.deepEqual(fallbackRequests,[retired,'/pagefind-current.txt']);
+  console.log('WebKit search: an open tab with an expired index finds results from the current revision');
+  await staleContext.close();
  }finally{if(browser)await browser.close();server.close();}
 })().catch(err=>{console.error(err);process.exitCode=1;});
