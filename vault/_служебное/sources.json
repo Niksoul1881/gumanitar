@@ -2444,7 +2444,7 @@
     "url": "https://ilibrary.ru/text/1005/p.1/index.html",
     "kind": "первичный источник",
     "coverage": {
-      "L-02": "Текст для анализа рамки, узнавания и перспективы."
+      "L-02": "Внешняя беседа, взрослый и молодой Иван, детали бала и утреннего узнавания."
     }
   },
   {
@@ -2453,7 +2453,7 @@
     "url": "https://uni-tuebingen.de/en/233930",
     "kind": "справочный источник",
     "coverage": {
-      "L-02": "Различение вопросов о голосе и доступе к опыту."
+      "L-02": "Разделение голоса и точки восприятия, границы информации."
     }
   },
   {
@@ -23951,6 +23951,24 @@
     "url": "https://biblio.imli.ru/images/abook/russliteratura/Chudakov_A_P_Poetika_Chekhova_1971.pdf#page=25",
     "coverage": {
       "L-01": "Ранний Чехов и вмешательства рассказчика, в том числе в «Смерти чиновника»."
+    }
+  },
+  {
+    "id": "L02-REV-REF-02",
+    "title": "Burkhard Niederhoff. Focalization",
+    "kind": "Научная справка",
+    "url": "https://www-archiv.fdm.uni-hamburg.de/lhn/node/18.html",
+    "coverage": {
+      "L-02": "Определение фокализации и границы понятия в нарратологии."
+    }
+  },
+  {
+    "id": "L02-REV-REF-04",
+    "title": "Mary Shelley. Frankenstein, Letter 4 and Chapter 11",
+    "kind": "Первичный текст",
+    "url": "https://www.gutenberg.org/files/84/84-h/84-h",
+    "coverage": {
+      "L-02": "Письмо Уолтона, рассказ Виктора и начало воспоминаний существа."
     }
   }
 ]

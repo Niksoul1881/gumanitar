@@ -3505,5 +3505,17 @@
     "credit": "А. П. Чехов, «Смерть чиновника». Авторская разметка эпизодов.",
     "url": "https://ilibrary.ru/text/987/p.1/index.html",
     "license": "CC BY 4.0"
+  },
+  "L-02.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема рассказчиков и доступа к информации.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
+  },
+  "L-02-fig3-tolstoy-access.svg": {
+    "kind": "scheme",
+    "credit": "Л. Н. Толстой, «После бала». Авторская разметка последовательности сведений.",
+    "url": "https://ilibrary.ru/text/1005/p.1/index.html",
+    "license": "CC BY 4.0"
   }
 }
