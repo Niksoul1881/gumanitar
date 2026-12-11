@@ -24823,5 +24823,14 @@
     "coverage": {
       "K-06": "Эксперимент 3. Сравнение перечитывания и практики извлечения при проверке переноса через неделю."
     }
+  },
+  {
+    "id": "PUTNICK-BORNSTEIN-INVARIANCE-2016",
+    "title": "Diane L. Putnick, Marc H. Bornstein. Measurement Invariance Conventions and Reporting, 2016",
+    "kind": "методологическая статья",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5145197/",
+    "coverage": {
+      "K-07": "Структура, равенство факторных нагрузок, точки отсчёта и сравнение средних."
+    }
   }
 ]
