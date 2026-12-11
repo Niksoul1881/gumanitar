@@ -4434,7 +4434,8 @@
     "kind": "исследовательский или статистический источник",
     "url": "https://fred.stlouisfed.org/data/A191RL1A225NBEA",
     "coverage": {
-      "H-31": "Годовые темпы реального ВВП США для расчёта индекса."
+      "H-31": "Годовые темпы реального ВВП США для расчёта индекса.",
+      "E-12": "Годовые изменения реального ВВП США за 1972–1975 годы для сравнения с инфляцией и безработицей."
     }
   },
   {
@@ -25333,6 +25334,33 @@
     "url": "https://www.nature.com/articles/s41558-024-02011-4",
     "coverage": {
       "D-13": "Различие резких локальных переходов мерзлоты и суммарного отклика Арктики."
+    }
+  },
+  {
+    "id": "E12-BLS-HISTORICAL-CPI-1970S",
+    "title": "BLS. Historical Consumer Price Index for All Urban Consumers",
+    "kind": "официальная статистика",
+    "url": "https://www.bls.gov/cpi/tables/supplemental-files/historical-cpi-u-202403.pdf#page=4",
+    "coverage": {
+      "E-12": "Изменение среднего CPI-U к предыдущему годовому среднему за 1972–1975 годы."
+    }
+  },
+  {
+    "id": "E12-SSA-HISTORICAL-UNEMPLOYMENT",
+    "title": "SSA. Additional Economic Factors, Historical Period",
+    "kind": "официальная статистика",
+    "url": "https://www.ssa.gov/oact/TR/TR01/lr5B2-h.html",
+    "coverage": {
+      "E-12": "Среднегодовая безработица США за 1972–1975 годы."
+    }
+  },
+  {
+    "id": "E12-FED-1973-OIL-SHOCK",
+    "title": "Federal Reserve History. Oil Shock of 1973–74",
+    "kind": "исторический обзор",
+    "url": "https://www.federalreservehistory.org/essays/oil-shock-of-1973-74",
+    "coverage": {
+      "E-12": "Хронология эмбарго и нефтяного шока, предшествовавшее давление на цены и роль сопутствующих факторов."
     }
   }
 ]
