@@ -11,6 +11,26 @@ WORD = re.compile(r"[^\W\d_]+(?:[-–][^\W\d_]+)*")
 TOPIC = re.compile(r"^\| ([A-Z]+-\d+) \| ([^|]+)")
 STAGE = re.compile(r"^### Ступень (\d+)\b")
 
+# O-10 is the approved lesson benchmark: the five original graphs and three
+# supplemental diagrams all carry distinct teaching information. Do not waive
+# the general limit for another chapter or a changed set of illustrations.
+O10_GRAPHS = [
+    "O-10-fig1-ravnovesie.svg", "O-10-fig2-sdvigi.svg",
+    "O-10-fig3-potolok.svg", "O-10-fig4-elastichnost.svg",
+    "O-10-fig5-yaytsa-bls.svg",
+]
+O10_VISUAL_REASON = "O-10: five benchmark graphs plus three supplemental diagrams"
+
+
+def visual_exception(id, body, count):
+    if id != "O-10" or count != 8:
+        return ""
+    images = re.findall(r"^!\[[^\]]+\]\(([^)]+)\)", body, re.M)
+    diagrams = re.findall(r"^ *\x60{3}mermaid\b", body, re.M)
+    captions = re.findall(r"^\*Схема ([123])\.", body, re.M)
+    return O10_VISUAL_REASON if images == O10_GRAPHS and len(diagrams) == 3 and captions == ["1", "2", "3"] else ""
+
+
 def catalogue():
     topics, stage = {}, None
     toc = next(VAULT.rglob("01-OGLAVLENIE-v1.md"))
@@ -25,7 +45,7 @@ def catalogue():
 
 def inspect(id, title, stage, path, topics, published):
     row = dict(id=id, title=title, words=0, theory_words=0, tasks=0, solutions=0,
-               cards=0, figures=0, issues=[])
+               cards=0, figures=0, visual_exception='', issues=[])
     issues = row["issues"]
     if path is None:
         issues.append("missing-lesson")
@@ -76,7 +96,8 @@ def inspect(id, title, stage, path, topics, published):
         issues.append("check-practice")
     if not 8 <= row["cards"] <= 12:
         issues.append("check-cards")
-    if not 4 <= row["figures"] <= 7:
+    row["visual_exception"] = visual_exception(id, body, row["figures"])
+    if not 4 <= row["figures"] <= 7 and not row["visual_exception"]:
         issues.append("check-visuals")
     cleaned = re.sub(r"(?ms)^ *(\x60{3}|~{3})[^\n]*\n.*?^ *\1[ \t]*$", "", body)
     cleaned = re.sub(r"(?m)^\s*!?\[[^\n]*\]\([^)\n]+\)\s*$|^\s*\|.*$", "", cleaned)
@@ -117,6 +138,9 @@ def main():
             writer.writerows(dict(r,issues="; ".join(r["issues"])) for r in rows)
     print(f"{len(rows)} topics, {sum(r['id'] in files for r in rows)} Markdown lessons")
     print(", ".join(f"{key}={value}" for key,value in counts.most_common()) or "No numeric or format flags")
+    for row in rows:
+        if row['visual_exception']:
+            print('Documented visual exception:', row['visual_exception'])
     if args.ids:
         for row in rows:
             print(row)
