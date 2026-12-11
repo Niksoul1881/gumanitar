@@ -25080,5 +25080,23 @@
     "coverage": {
       "X-13": "Три исходных значения для таблицы, по которым рассчитаны спреды между сроками."
     }
+  },
+  {
+    "id": "E10-BCBS-LEV20",
+    "title": "Базельский комитет. Leverage ratio, LEV20",
+    "kind": "официальный стандарт",
+    "url": "https://www.bis.org/committees/bcbs/basel-framework/standard/lev?allChapters=true",
+    "coverage": {
+      "E-10": "Показатель капитала первого уровня к установленной мере экспозиции, отличие от простого рычага активы к капиталу."
+    }
+  },
+  {
+    "id": "E10-FED-DISCOUNT-WINDOW",
+    "title": "ФРС. The Discount Window: 1990 to the Present",
+    "kind": "официальное выступление",
+    "url": "https://www.federalreserve.gov/newsevents/speech/jefferson20241009a.htm",
+    "coverage": {
+      "E-10": "Условия резервного кредитования, залог и различия между программами, обсуждение морального риска."
+    }
   }
 ]
