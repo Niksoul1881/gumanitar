@@ -140,9 +140,10 @@
     "license": "CC BY 4.0"
   },
   "E-24.svg": {
-    "kind": "illustrative",
-    "credit": "Учебный пример пересчёта долларового платежа в местную валюту.",
-    "url": "https://github.com/Niksoul1881/gumanitar/commit/a3cb69e3bf0c22bd5dab588ee1f8592aa747ac9c"
+    "kind": "data-figure",
+    "credit": "Учебный пересчёт долларового платежа, авторская графика.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
   },
   "E-26.svg": {
     "kind": "illustrative",
@@ -3447,6 +3448,18 @@
     "kind": "data-figure",
     "credit": "USITC, таблица ES.1, оценки к сценарию без тарифов, авторская графика.",
     "url": "https://www.usitc.gov/publications/332/pub5405.pdf#page=22",
+    "license": "CC BY 4.0"
+  },
+  "E-24-fig3-payment-timing.svg": {
+    "kind": "scheme",
+    "credit": "Учебный календарь поступления и выплаты, авторская графика.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
+  },
+  "E-24-fig5-mexico-debt-reserves.svg": {
+    "kind": "data-figure",
+    "credit": "Всемирный банк, DT.DOD.DSTC.IR.ZS, авторская графика.",
+    "url": "https://data.worldbank.org/indicator/DT.DOD.DSTC.IR.ZS?locations=MX",
     "license": "CC BY 4.0"
   }
 }

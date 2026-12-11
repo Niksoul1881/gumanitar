@@ -809,18 +809,14 @@
     "title": "The Measurement of External Debt",
     "kind": "статистическая методика",
     "url": "https://www.elibrary.imf.org/display/book/9781589060609/ch002.xml",
-    "coverage": {
-      "E-24": "Определение внешнего долга по резидентности и видам обязательств."
-    }
+    "coverage": {}
   },
   {
     "id": "IMF-BALANCE-SHEET-CRISES",
     "title": "Balance Sheet Shocks and Their Transmission in Capital Account Crises",
     "kind": "методический обзор",
     "url": "https://www.elibrary.imf.org/view/book/9781589064256/ch02.xml",
-    "coverage": {
-      "E-24": "Несовпадение валют и сроков, перенос шока между фирмами и банками."
-    }
+    "coverage": {}
   },
   {
     "id": "NOBEL-INSTITUTIONS-POPULAR-2024",
@@ -23707,6 +23703,60 @@
     "url": "https://doi.org/10.1257/jep.33.4.187",
     "coverage": {
       "E-23": "Оценка переноса исследованных тарифов в цены импорта и границы расчёта."
+    }
+  },
+  {
+    "id": "E24-REV-REF-01",
+    "title": "МВФ и другие организации. External Debt Statistics: Guide for Compilers and Users, глава 2",
+    "kind": "Официальная методика",
+    "url": "https://www.elibrary.imf.org/abstract/book/9781484366622/ch002.xml",
+    "coverage": {
+      "E-24": "Определение обязательства, резидентство и сроки."
+    }
+  },
+  {
+    "id": "E24-REV-REF-02",
+    "title": "МВФ. Guidance Note on the Assessment of Reserve Adequacy",
+    "kind": "Официальная методика",
+    "url": "https://www.imf.org/external/np/pp/eng/2016/060316.pdf#page=24",
+    "coverage": {
+      "E-24": "Ориентир резерва к короткому долгу и ограничения показателя."
+    }
+  },
+  {
+    "id": "E24-REV-REF-03",
+    "title": "МВФ. Tequila Hangover: The Mexican Peso Crisis and Its Aftermath",
+    "kind": "Исторический обзор",
+    "url": "https://www.imf.org/external/pubs/ft/history/2012/pdf/c10.pdf#page=6",
+    "coverage": {
+      "E-24": "Переход к Tesobonos, динамика резервов и разные объяснения валютного стресса."
+    }
+  },
+  {
+    "id": "E24-REV-REF-04",
+    "title": "GAO. International Financial Crises, мексиканский эпизод",
+    "kind": "Официальный исторический анализ",
+    "url": "https://www.govinfo.gov/content/pkg/GAOREPORTS-GGD-NSIAD-97-168/pdf/GAOREPORTS-GGD-NSIAD-97-168.pdf#page=23",
+    "coverage": {
+      "E-24": "Резервы в двух точках 1994 года и погашения по Tesobonos в 1995 году."
+    }
+  },
+  {
+    "id": "E24-REV-REF-05",
+    "title": "Всемирный банк. Short-term debt (% of total reserves), Mexico",
+    "kind": "Первичные данные",
+    "url": "https://data.worldbank.org/indicator/DT.DOD.DSTC.IR.ZS?locations=MX",
+    "coverage": {
+      "E-24": "Ряд 1990–2000, DT.DOD.DSTC.IR.ZS, % совокупных резервов."
+    }
+  },
+  {
+    "id": "E24-REV-REF-06",
+    "title": "Всемирный банк. Метаданные DT.DOD.DSTC.IR.ZS",
+    "kind": "Официальная методика",
+    "url": "https://databank.worldbank.org/metadataglossary/world-development-indicators/series/DT.DOD.DSTC.IR.ZS",
+    "coverage": {
+      "E-24": "Определения исходного краткосрочного долга и резервов с золотом."
     }
   }
 ]
