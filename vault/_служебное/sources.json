@@ -2905,7 +2905,7 @@
     "kind": "архив или учебный источник",
     "url": "https://www.loc.gov/item/00694220/",
     "coverage": {
-      "L-18": "Архивная копия, выход в 1903 году, титры и сведения об экземплярах."
+      "L-18": "Архивная копия, выходные данные и транскрипция каталожного описания."
     }
   },
   {
@@ -2913,18 +2913,14 @@
     "title": "Library of Congress. National Film Registry",
     "kind": "архив или учебный источник",
     "url": "https://www.loc.gov/programs/national-film-preservation-board/film-registry/descriptions-and-essays/",
-    "coverage": {
-      "L-18": "Отдельный план с Барнсом мог демонстрироваться в конце или в начале."
-    }
+    "coverage": {}
   },
   {
     "id": "YALE-FRAMING",
     "title": "Yale National Initiative. Framing and Mise-en-scène",
     "kind": "архив или учебный источник",
     "url": "https://teachers.yale.edu/curriculum/units/2022/1/2",
-    "coverage": {
-      "L-18": "Рабочее различение постановки, границ изображения и монтажа."
-    }
+    "coverage": {}
   },
   {
     "id": "DEPAUW-FILM",
@@ -2932,7 +2928,7 @@
     "kind": "архив или учебный источник",
     "url": "https://libguides.depauw.edu/c.php?g=1302554&p=9691261",
     "coverage": {
-      "L-18": "Термины кинокритики: план, рамка изображения, звук и монтаж."
+      "L-18": "Композиция плана, монтаж и терминология анализа."
     }
   },
   {
@@ -24467,6 +24463,60 @@
     "url": "https://catdir.loc.gov/catdir/enhancements/fy0826/97103913-s.html",
     "coverage": {
       "L-16": "Образец от издателя в каталоге Библиотеки Конгресса: визит Окойе, разговор о долге и роль пословиц."
+    }
+  },
+  {
+    "id": "L18-REV-REF-02",
+    "title": "The Great Train Robbery. Зеркало карточки Библиотеки Конгресса",
+    "kind": "Архивная копия",
+    "url": "https://loc.getarchive.net/media/the-great-train-robbery",
+    "coverage": {
+      "L-18": "Каталожное описание отдельного плана и двух допустимых мест его показа."
+    }
+  },
+  {
+    "id": "L18-REV-REF-03",
+    "title": "ACMI. Workers Leaving the Lumière Factory",
+    "kind": "Музейная карточка",
+    "url": "https://www.acmi.net.au/works/5476--workers-leaving-the-lumiere-factory/",
+    "coverage": {
+      "L-18": "Общий вид фабричных ворот и различия нескольких версий."
+    }
+  },
+  {
+    "id": "L18-REV-REF-04",
+    "title": "BFI. Workers Leaving the Lumière Factory",
+    "kind": "Архивная карточка",
+    "url": "https://www.bfi.org.uk/film/a4584a9e-8c62-5d9b-bffe-89629e28606f/workers-leaving-the-lumiere-factory",
+    "coverage": {
+      "L-18": "Атрибуция и дата фильма Люмьера."
+    }
+  },
+  {
+    "id": "L18-REV-REF-05",
+    "title": "University of York. Ways of Reading a Film",
+    "kind": "Учебное руководство",
+    "url": "https://www.york.ac.uk/english/about/writing-at-york/writing-resources/ways-of-reading-film/",
+    "coverage": {
+      "L-18": "Кадр, длительность и источник звука внутри или вне мира фильма."
+    }
+  },
+  {
+    "id": "L18-REV-REF-07",
+    "title": "В. Донахью. September — back to work, back to school, back to books",
+    "kind": "Первичный материал",
+    "url": "https://www.loc.gov/pictures/item/98509757/",
+    "coverage": {
+      "L-18": "Плакат WPA, около 1940 года; библиотечный шифр LCCN 98509757 и сведения об ограничениях."
+    }
+  },
+  {
+    "id": "L18-REV-REF-08",
+    "title": "ADLAB. Audio Description Guidelines",
+    "kind": "Учебное руководство",
+    "url": "https://www.adlabproject.eu/Docs/adlab%20book/",
+    "coverage": {
+      "L-18": "Функция кинематографических приёмов при выборе информации для аудиоописания."
     }
   }
 ]

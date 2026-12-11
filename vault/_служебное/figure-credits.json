@@ -3679,5 +3679,17 @@
     "credit": "Авторская карта литературных ориентиров. Слой суши Natural Earth, общественное достояние.",
     "url": "https://www.naturalearthdata.com/downloads/110m-physical-vectors/110m-land/",
     "license": "CC BY 4.0"
+  },
+  "L-18.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема двух вариантов показа отдельного плана по фильму Э. Портера.",
+    "url": "https://www.loc.gov/item/00694220/",
+    "license": "CC BY 4.0"
+  },
+  "L-18-poster.png": {
+    "kind": "illustrative",
+    "credit": "В. Донахью, Библиотека Конгресса, LCCN 98509757.",
+    "url": "https://www.loc.gov/pictures/item/98509757/",
+    "license": "По карточке архива известных ограничений на публикацию нет"
   }
 }
