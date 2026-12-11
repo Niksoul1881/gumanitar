@@ -25642,5 +25642,23 @@
     "coverage": {
       "E-24": "Различие валюты, места учёта и страны банка, краткосрочное финансирование и риск продления."
     }
+  },
+  {
+    "id": "D10-CBD-ART2",
+    "title": "Convention on Biological Diversity. Article 2",
+    "kind": "Международная конвенция",
+    "url": "https://www.cbd.int/convention/articles/default.shtml?+a=cbd-02",
+    "coverage": {
+      "D-10": "Разнообразие внутри видов, между видами и на уровне экосистем."
+    }
+  },
+  {
+    "id": "D10-CHAO-JOST-SAMPLING",
+    "title": "Chao and Jost. Coverage-based rarefaction and extrapolation",
+    "kind": "Научная статья",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23431585/",
+    "coverage": {
+      "D-10": "Влияние полноты выборки на сравнение видового богатства."
+    }
   }
 ]
