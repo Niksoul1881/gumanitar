@@ -643,7 +643,8 @@ print(f"{len(records)} topics, {len(areas)} areas, {len(weeks)} weeks, {len(chap
 for issue in issues:
     print("Unresolved prerequisite:", issue)
 
-with (root / "site/review.tsv").open("w", encoding="utf-8", newline="") as stream:
+review_export = site_dir / "review.tsv"
+with review_export.open("w", encoding="utf-8", newline="") as stream:
     stream.write("#separator:Tab\n#html:false\n#columns:Front\tBack\tTags\n#tags column:3\n")
     writer = csv.writer(stream, delimiter="\t", lineterminator="\n")
     exported_fronts = set()
@@ -654,6 +655,10 @@ with (root / "site/review.tsv").open("w", encoding="utf-8", newline="") as strea
             raise ValueError(f"{chapter}: repeated Anki question {card['question']}")
         exported_fronts.add(front)
         writer.writerow((front, card["answer"], f"Элитный-гуманитарий::{chapter}"))
+
+vault_review = vault / "07_Повторение/Карточки Anki.tsv"
+vault_review.parent.mkdir(parents=True, exist_ok=True)
+vault_review.write_bytes(review_export.read_bytes())
 
 # Fingerprint the offline core so updated chapters install as one new edition.
 offline = hashlib.sha256()
