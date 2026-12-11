@@ -92,9 +92,10 @@
     "license": "CC BY 4.0"
   },
   "E-05.svg": {
-    "kind": "illustrative",
-    "credit": "Схема конкурентного и монопольного исходов. Числа условные.",
-    "url": "https://github.com/Niksoul1881/gumanitar/commit/7fd0abf5159cb4db6a9cd10f70f641526c1da1c9"
+    "kind": "scheme",
+    "credit": "Авторская схема проверки рыночной власти.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
   },
   "E-10.svg": {
     "kind": "illustrative",
@@ -3154,6 +3155,18 @@
     "license": "CC BY 4.0"
   },
   "E-04-fig3-make-or-buy.svg": {
+    "kind": "data-figure",
+    "credit": "Учебная модель. Авторская графика.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
+  },
+  "E-05-fig5-kroger-local-markets.svg": {
+    "kind": "data-figure",
+    "credit": "Судебное решение FTC v. Kroger, с. 28. Авторская графика.",
+    "url": "https://www.govinfo.gov/content/pkg/USCOURTS-ord-3_24-cv-00347/pdf/USCOURTS-ord-3_24-cv-00347-7.pdf#page=28",
+    "license": "CC BY 4.0"
+  },
+  "E-05-fig3-market-structures.svg": {
     "kind": "data-figure",
     "credit": "Учебная модель. Авторская графика.",
     "url": "https://creativecommons.org/licenses/by/4.0/",

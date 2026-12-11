@@ -565,7 +565,7 @@
     "kind": "учебник",
     "url": "https://openstax.org/books/principles-economics-3e/pages/8-1-perfect-competition-and-why-it-matters",
     "coverage": {
-      "E-05": "Условия конкурентной модели и принятие цены."
+      "E-05": "Условия, при которых отдельная фирма принимает цену как данную."
     }
   },
   {
@@ -574,7 +574,7 @@
     "kind": "учебник",
     "url": "https://openstax.org/books/principles-economics-3e/pages/9-2-how-a-profit-maximizing-monopoly-chooses-output-and-price",
     "coverage": {
-      "E-05": "Предельная выручка, выбор выпуска и цена по спросу."
+      "E-05": "Предельная выручка, выбор объёма и цена по кривой спроса."
     }
   },
   {
@@ -583,7 +583,7 @@
     "kind": "учебник",
     "url": "https://openstax.org/books/principles-economics-3e/pages/10-2-oligopoly",
     "coverage": {
-      "E-05": "Взаимозависимость решений нескольких значимых фирм."
+      "E-05": "Стратегическая взаимозависимость и различие возможных моделей поведения."
     }
   },
   {
@@ -22770,6 +22770,33 @@
     "url": "https://www.journals.uchicago.edu/doi/10.1086/467449",
     "coverage": {
       "E-04": "Интерпретация конфликта договора после неожиданного роста спроса."
+    }
+  },
+  {
+    "id": "E05-REV-REF-04",
+    "title": "Окружной суд Орегона — FTC v. Kroger, решение от 10 декабря 2024 года",
+    "kind": "Первичный документ",
+    "url": "https://www.govinfo.gov/content/pkg/USCOURTS-ord-3_24-cv-00347/pdf/USCOURTS-ord-3_24-cv-00347-7.pdf#page=28",
+    "coverage": {
+      "E-05": "С. 27–30, локальные границы и оценки эксперта истцов по критериям двух редакций."
+    }
+  },
+  {
+    "id": "E05-REV-REF-05",
+    "title": "Министерство юстиции США и FTC — Merger Guidelines 2023, § 2.1",
+    "kind": "Первичный документ",
+    "url": "https://www.justice.gov/atr/merger-guidelines/applying-merger-guidelines/guideline-1",
+    "coverage": {
+      "E-05": "Определение HHI, характер и границы структурных индикаторов."
+    }
+  },
+  {
+    "id": "E05-REV-REF-06",
+    "title": "FTC — дело Kroger / Albertsons",
+    "kind": "Первичный документ",
+    "url": "https://www.ftc.gov/legal-library/browse/cases-proceedings/kroger-companyalbertsons-companies-inc-matter",
+    "coverage": {
+      "E-05": "Хронология, включая прекращение административной жалобы."
     }
   }
 ]
