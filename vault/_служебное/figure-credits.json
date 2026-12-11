@@ -3553,5 +3553,17 @@
     "credit": "А. С. Пушкин, «Евгений Онегин», авторская разметка строф I–III.",
     "url": "https://rvb.ru/pushkin/01text/04onegin/01onegin/0836-01.htm",
     "license": "CC BY 4.0"
+  },
+  "L-06.svg": {
+    "kind": "scheme",
+    "credit": "Н. В. Гоголь, «Шинель», авторская разметка вступления.",
+    "url": "https://ilibrary.ru/text/980/p.1/index.html",
+    "license": "CC BY 4.0"
+  },
+  "L-06-fig3-changes.svg": {
+    "kind": "scheme",
+    "credit": "А. П. Чехов, «Хамелеон», авторская разметка реплик.",
+    "url": "https://ilibrary.ru/text/463/p.1/index.html",
+    "license": "CC BY 4.0"
   }
 }
