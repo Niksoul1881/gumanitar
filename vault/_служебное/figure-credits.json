@@ -3613,5 +3613,17 @@
     "credit": "У. Шекспир, «Гамлет», авторская разметка сцен.",
     "url": "https://www.folger.edu/explore/shakespeares-works/hamlet/read/3/2/",
     "license": "CC BY 4.0"
+  },
+  "L-11.svg": {
+    "kind": "scheme",
+    "credit": "Авторская шкала публикаций по Gallica, Morgan Library и текстологическому комментарию.",
+    "url": "https://gallica.bnf.fr/selections/fr/html/paris-dans-loeuvre-dhonore-de-balzac",
+    "license": "CC BY 4.0"
+  },
+  "L-11-fig2-goriot.svg": {
+    "kind": "data-figure",
+    "credit": "О. де Бальзак, «Отец Горио», авторское сравнение ставок за пансион.",
+    "url": "https://fr.wikisource.org/wiki/%C5%92uvres_compl%C3%A8tes_de_H._de_Balzac/9/Le_P%C3%A8re_Goriot",
+    "license": "CC BY 4.0"
   }
 }

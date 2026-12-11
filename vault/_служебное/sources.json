@@ -2627,7 +2627,7 @@
     "kind": "первичный текст",
     "url": "https://www.gutenberg.org/files/1237/1237-h/1237-h.htm",
     "coverage": {
-      "L-11": "Пансион Воке: описание комнат, проспект и цена жилья Горио."
+      "L-11": "Время начала действия и различие между платой Горио и деньгами Растиньяка."
     }
   },
   {
@@ -2636,7 +2636,7 @@
     "kind": "первичный текст",
     "url": "https://www.gutenberg.org/files/786/786-h/786-h.htm",
     "coverage": {
-      "L-11": "Книга I, главы 1–2: Грэдграйнд, Сисси и Битцер."
+      "L-11": "Сисси Джуп, школьное требование определения и принятый ответ Битцера и задача о национальном благополучии."
     }
   },
   {
@@ -2644,36 +2644,28 @@
     "title": "Толстой. Анна Каренина",
     "kind": "первичный текст",
     "url": "https://www.gutenberg.org/cache/epub/1399/pg1399-images.html",
-    "coverage": {
-      "L-11": "Часть I, главы 1–2: разлад у Облонских, пробуждение Стивы и его самооправдание."
-    }
+    "coverage": {}
   },
   {
     "id": "GUTENBERG-ANNA-DATES",
     "title": "Project Gutenberg. Анна Каренина, карточка издания",
     "kind": "библиографическая карточка",
     "url": "https://www.gutenberg.org/ebooks/1399",
-    "coverage": {
-      "L-11": "Различение журнальной публикации и первого книжного издания."
-    }
+    "coverage": {}
   },
   {
     "id": "GUTENBERG-DICKENS-DATES",
     "title": "Project Gutenberg. Тяжёлые времена, карточка издания",
     "kind": "библиографическая карточка",
     "url": "https://www.gutenberg.org/ebooks/786",
-    "coverage": {
-      "L-11": "Год первой публикации романа."
-    }
+    "coverage": {}
   },
   {
     "id": "GUTENBERG-BALZAC-DATES",
     "title": "Бальзак. Отец Горио, французское издание",
     "kind": "первичный текст",
     "url": "https://fr.wikisource.org/wiki/Œuvres_complètes_de_H._de_Balzac/9/Le_Père_Goriot",
-    "coverage": {
-      "L-11": "Французский текст для сравнения с переводом."
-    }
+    "coverage": {}
   },
   {
     "id": "BNF-GORIOT-DATES",
@@ -2681,7 +2673,7 @@
     "kind": "библиографическая справка",
     "url": "https://gallica.bnf.fr/selections/fr/html/paris-dans-loeuvre-dhonore-de-balzac",
     "coverage": {
-      "L-11": "Журнальная публикация и книжный выход в 1835 году."
+      "L-11": "Журнальные выпуски «Отца Горио» и книжное издание 1835 года."
     }
   },
   {
@@ -24189,6 +24181,42 @@
     "url": "https://www.folger.edu/explore/shakespeares-works/hamlet/an-introduction-to-this-text/",
     "coverage": {
       "L-10": "Датировка первого кварто, экземпляров второго кварто и первого фолио."
+    }
+  },
+  {
+    "id": "L11-REV-REF-01",
+    "title": "О. де Бальзак. Отец Горио, французский текст",
+    "kind": "Первичный текст",
+    "url": "https://fr.wikisource.org/wiki/%C5%92uvres_compl%C3%A8tes_de_H._de_Balzac/9/Le_P%C3%A8re_Goriot",
+    "coverage": {
+      "L-11": "Первый раздел, проспект Воке, третий этаж и изменение платы за пансион."
+    }
+  },
+  {
+    "id": "L11-REV-REF-04",
+    "title": "Л. Н. Толстой. Анна Каренина, часть I, главы I–II, часть III, глава VIII",
+    "kind": "Первичный текст",
+    "url": "https://feb-web.ru/feb/tolstoy/texts/selectpr/a70/a70-005-.htm?cmd=p",
+    "coverage": {
+      "L-11": "Общий обзор дома, кабинет Стивы и его оценка случившегося, приготовления Долли к поездке."
+    }
+  },
+  {
+    "id": "L11-REV-REF-06",
+    "title": "Morgan Library. Hard Times: For These Times, 1854",
+    "kind": "Библиографический каталог",
+    "url": "https://www.themorgan.org/printed-books/168640",
+    "coverage": {
+      "L-11": "Первое книжное издание и публикация в Household Words."
+    }
+  },
+  {
+    "id": "L11-REV-REF-07",
+    "title": "История писания и печатания «Анны Карениной»",
+    "kind": "Текстологический комментарий",
+    "url": "https://slovotolstogo.ru/work/v20_577_643_Istorija_pisanija_i_pechatanija_Anny_Kar",
+    "coverage": {
+      "L-11": "Публикации 1875–1877 годов, отдельная восьмая часть и полный трёхтомник 1878 года."
     }
   }
 ]
