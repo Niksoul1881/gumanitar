@@ -47,5 +47,17 @@ class Retention(unittest.TestCase):
             with self.assertRaises(ValueError):
                 remove_old_indexes(site, "../" + ids[4], apply=True)
 
+            # A build before the active pointer is committed, and the same
+            # build again after the commit, retain the same older revisions.
+            before_commit = remove_old_indexes(site, ids[4], keep_recent=2)
+            self.assertEqual(before_commit, [base / ids[3]])
+            git("add", "site/pagefind-current.txt")
+            git("commit", "-m", ids[4])
+            after_commit = remove_old_indexes(site, ids[4], keep_recent=2, apply=True)
+            self.assertEqual(after_commit, before_commit)
+            self.assertTrue((base / ids[1] / "pagefind.js").is_file())
+            self.assertTrue((base / ids[2] / "pagefind.js").is_file())
+            self.assertTrue((base / ids[4] / "pagefind.js").is_file())
+
 if __name__ == "__main__":
     unittest.main()

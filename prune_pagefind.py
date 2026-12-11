@@ -57,7 +57,9 @@ def remove_old_indexes(site, active, previous="", keep_recent=RECENT, apply=Fals
                 text=True,
                 encoding="ascii",
             ).strip()
-            if REVISION.fullmatch(ref) and eligible(index_root / ref, index_root):
+            # The active index is already protected. Counting it here would
+            # retire one additional older bundle as soon as the release is committed.
+            if ref != active and REVISION.fullmatch(ref) and eligible(index_root / ref, index_root):
                 recent.add(ref)
     except (OSError, ValueError, subprocess.CalledProcessError):
         print("Pagefind history unavailable; leaving existing indexes unchanged.")
