@@ -4154,5 +4154,19 @@
     "url": "https://www.loc.gov/pictures/item/2017762891/",
     "license": "Библиотека Конгресса не указывает известных ограничений на использование снимков этой серии.",
     "rightsUrl": "https://guides.loc.gov/migrant-mother"
+  },
+  "X-13-fig3-monthly.svg": {
+    "kind": "data-figure",
+    "credit": "Источник — статистика ЕЦБ. График проекта показывает месячные ставки. Годовые средние вынесены на рисунок 2.",
+    "url": "https://data.ecb.europa.eu/data/data-categories/financial-markets-and-interest-rates/interest-rate-statistics-convergence-purposes/long-term-interest-rates?layerType=AL",
+    "license": "ЕЦБ разрешает повторное использование публичной статистики с указанием источника. Преобразования нужно обозначать. Лицензия на оформление графика не указана.",
+    "rightsUrl": "https://www.ecb.europa.eu/services/using-our-site/disclaimer/html/index.en.html#copyright",
+    "rightsScope": "source-only",
+    "references": [
+      {
+        "label": "Условия повторного использования статистики ЕСЦБ",
+        "url": "https://www.ecb.europa.eu/stats/ecb_statistics/governance_and_quality_framework/html/usage_policy.en.html"
+      }
+    ]
   }
 }
