@@ -527,6 +527,48 @@ def initial_prerequisite(record, seen):
             return earlier or dep
     return None
 
+
+def area_topic_link(chapter_id, label=None):
+    record = records[chapter_id]
+    ready = chapter_id in chapters
+    label = label or f"{chapter_id} · {record['title']}" + ("" if ready else " · в плане")
+    if ready:
+        return f'<a class="topic-link" href="../read/{chapter_id}.html">{escape(label)}</a>'
+    return f'<a class="topic-link planned" href="../#{chapter_id}">{escape(label)}</a>'
+
+
+def area_prerequisites(prefix, record):
+    return '<p>' + escape(prefix) + ", ".join(area_topic_link(dep) for dep in record["needs"]) + '</p>'
+
+
+def area_ladder(rows, checks):
+    groups = {}
+    for record in rows:
+        groups.setdefault(record["step"], []).append(record)
+    labels = {"draft": "Черновик", "checked": "Проверен", "compared": "Сверен с текстом"}
+    sections = []
+    for index, (step, members) in enumerate(groups.items(), 1):
+        items = []
+        for record in members:
+            chapter_id = record["id"]
+            state = "Не начато" if chapter_id in chapters else "В плане"
+            if record.get("editorial"):
+                state += " · " + labels[record["editorial"]]
+            if record.get("extra"):
+                state += " · Личная глава"
+            link = area_topic_link(chapter_id, f"{chapter_id} · {record['title']}")
+            needs = area_prerequisites("Сначала: ", record) if record["needs"] else ""
+            items.append(f'<li>{link}<div class="area-topic-meta"><small>{escape(state)}</small>{needs}</div></li>')
+        check = checks.get(step)
+        criterion = f'<p class="area-check">Этап освоен, если {escape(check)}.</p>' if check else ""
+        sections.append(
+            f'<section class="area-step"><span class="step-index" aria-hidden="true">{index:02d}</span>'
+            f'<h2>{escape(step or "Темы")}</h2><p>0 / {len(members)} прочитано</p>{criterion}'
+            + '<ol>' + "".join(items) + '</ol></section>'
+        )
+    return "".join(sections)
+
+
 for code, title in areas.items():
     link = f"{public_base}area/{code}.html"
     urls.append(link)
@@ -541,17 +583,29 @@ for code, title in areas.items():
     html = html.replace(f'<link rel="canonical" href="{public_base}">', f'<link rel="canonical" href="{link}">', 1)
     html = html.replace('<section class="hero" id="home-hero">', '<section class="hero" id="home-hero" hidden>', 1)
     html = html.replace('<section id="catalogue">', '<section id="catalogue" hidden>', 1)
-    html = html.replace('<section id="area-detail" hidden', '<section id="area-detail" data-static-area', 1)
+    html = html.replace('<section id="area-detail" hidden', f'<section id="area-detail" data-static-area style="--subject:{palette[code]}"', 1)
     html = html.replace('id="area-back" href="#"', 'id="area-back" href="../"', 1)
     html = html.replace('id="area-code"></p>', f'id="area-code">ОБЛАСТЬ · {code}</p>', 1)
     html = html.replace('id="area-title" tabindex="-1"></h1>', f'id="area-title" tabindex="-1">{escape(title)}</h1>', 1)
     html = html.replace('id="area-why"></p>', f'id="area-why">{escape(guide)}</p>', 1)
-    html = html.replace('id="area-progress-label"></p>', f'id="area-progress-label">Тем в области: {len(rows)} · доступно глав: {len(ready)}</p>', 1)
+    html = html.replace('id="area-progress-label"></p>', f'id="area-progress-label">Прочитано 0 из {len(rows)} тем · доступно {len(ready)} глав</p>', 1)
     html = html.replace('id="area-progress" aria-labelledby=', f'id="area-progress" max="{len(rows)}" value="0" aria-labelledby=', 1)
-    html = html.replace('id="area-start" class="primary" href="#"', f'id="area-start" class="primary" href="{start}"', 1)
+    start_label = (f"Сначала база · {required}" if required else
+                   f"Открыть первую главу · {first['id']}" if ready else f"Открыть первую тему · {first['id']}")
+    html = html.replace('id="area-start" class="primary" href="#">К первой главе</a>',
+                        f'id="area-start" class="primary" href="{start}">{start_label}</a>', 1)
     if required:
-        html = html.replace('>К первой главе</a><a id="area-start-skip"', '>Сначала база</a><a id="area-start-skip"')
         html = html.replace('id="area-start-skip" href="#" hidden></a>', f'id="area-start-skip" href="../read/{first["id"]}.html">Сразу к главе · {first["id"]}</a>', 1)
+    first_link = area_topic_link(first["id"], f"{first['id']} · {first['title']}")
+    explanation = (area_prerequisites("У этой темы есть ещё не прочитанные пререквизиты: ", first) if first["needs"] else
+                   "<p>По текущим отметкам дополнительные темы перед ней не нужны.</p>" if ready else
+                   "<p>В этой области пока нет опубликованных глав.</p>")
+    html = html.replace('id="area-start-info" class="area-start-info"></div>',
+                        f'id="area-start-info" class="area-start-info"><strong>С чего начать</strong>{first_link}{explanation}</div>', 1)
+    html = html.replace('id="area-permalink" href="#" hidden', f'id="area-permalink" href="{code}.html"', 1)
+    html = html.replace('id="area-view-graph" href="#graph"', f'id="area-view-graph" href="../#graph-area-{code}"', 1)
+    ladder = area_ladder(rows, area_guides[code]["checks"])
+    html = html.replace('id="area-steps"></div>', f'id="area-steps">{ladder}</div>', 1)
     collection = {"@context": "https://schema.org", "@type": "CollectionPage", "@id": link,
                   "name": title, "description": guide, "inLanguage": "ru", "isPartOf": public_base}
     html = html.replace("</head>", json_ld(collection) + json_ld(breadcrumb([home_crumb, (title, link)])) + "</head>", 1)
@@ -665,5 +719,7 @@ offline = hashlib.sha256()
 for name in ("index.html", "app.js", "style.css", "catalogue.js", "review.tsv",
              "manifest.webmanifest", "icons/atlas.svg", "assets/atlas-land.svg", "assets/atlas-europe-1914.svg", "assets/atlas-europe-1924.svg", "assets/atlas-europe-1950.svg", "assets/atlas-europe-1993.svg", "fonts/inter-ru-en.woff2", "fonts/literata-ru-en.woff2", "sw.js"):
     offline.update((root / "site" / name).read_bytes().replace(b"\r\n", b"\n"))
+for area_page in sorted(area_dir.glob("*.html")):
+    offline.update(area_page.read_bytes().replace(b"\r\n", b"\n"))
 (root / "site/offline-version.js").write_text(
     f'self.EG_OFFLINE_REV = "{offline.hexdigest()[:16]}";\n', encoding="utf-8")
