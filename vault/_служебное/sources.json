@@ -25588,5 +25588,14 @@
     "coverage": {
       "X-12": "22 голоса при пороге 19, пересмотр и сохранение предложения о командированных работниках."
     }
+  },
+  {
+    "id": "O08-MEADOWS-BALANCING-LOOPS",
+    "title": "Donella H. Meadows. Thinking in Systems, глава 6",
+    "kind": "Учебная монография",
+    "url": "https://www.gc.soton.ac.uk/files/2015/01/Thinking-in-Systems-145-165.pdf#page=9",
+    "coverage": {
+      "O-08": "Балансирующая обратная связь, цель, наблюдение, ответ и роль задержек, с. 152–153."
+    }
   }
 ]
