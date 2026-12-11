@@ -2460,7 +2460,9 @@ function chapter(initial=false){
     notice=el('div','');notice.className='reader-load-notice';
     message=el('p','');message.setAttribute('role','status');
     retry=el('button','Попробовать ещё раз');retry.type='button';retry.onclick=start;
-    notice.append(message,retry);
+    const reopen=el('a','Открыть страницу главы заново');
+    reopen.href=sitePath('read/'+r.id+'.html?reopen='+Date.now());
+    notice.append(message,retry,reopen);
     if(staticReader)reading.append(notice);else reading.replaceChildren(notice);
    }
    message.textContent='Полная глава не загрузилась. Попробуй снова, когда появится соединение.';

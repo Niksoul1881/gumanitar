@@ -173,6 +173,9 @@ async function main(){
   await send('Network.setBlockedURLs',{urls:['*/lessons/E-01.*.js']});
   await send('Page.navigate',{url:origin+'/read/E-01.html?retry=1'});
   await until('!!document.querySelector(".reader-load-notice button")');
+  const reopen=await evaluate('document.querySelector(".reader-load-notice a").href');
+  assert.equal(new URL(reopen).pathname,'/read/E-01.html');
+  assert(new URL(reopen).searchParams.has('reopen'));
   const previewSummary=await evaluate('document.querySelector("[data-static-summary] p").textContent');
   assert(previewSummary.trim().length>20);
   const previewOpening=await evaluate('document.querySelector("#reading > p").textContent');

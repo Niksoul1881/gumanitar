@@ -291,5 +291,26 @@ const mime={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=u
   assert.deepEqual(fallbackRequests,[retired,'/pagefind-current.txt']);
   console.log('WebKit search: an open tab with an expired index finds results from the current revision');
   await staleContext.close();
+  const oldReaderContext=await browser.newContext({...devices['iPhone 13']});
+  const oldReader=await oldReaderContext.newPage();
+  const staleLesson='lessons/E-01.000000000000.js';
+  const provideOldCatalogue=async route=>{
+   const response=await route.fetch();
+   const catalogue=await response.text();
+   const body=catalogue.replace(/lessons\/E-01\.[a-f0-9]{12}\.js/,staleLesson);
+   assert.notEqual(body,catalogue);
+   await route.fulfill({response,body});
+  };
+  await oldReader.route('**/catalogue.js',provideOldCatalogue);
+  await oldReader.goto(origin+'/#E-01');
+  const reload=oldReader.locator('.reader-load-notice a');
+  await reload.waitFor();
+  await oldReader.unroute('**/catalogue.js',provideOldCatalogue);
+  await reload.click();
+  await oldReader.waitForURL(/\/read\/E-01\.html\?reopen=\d+$/);
+  await oldReader.locator('#reading h2').first().waitFor();
+  assert.equal(await oldReader.locator('.reader-load-notice').count(),0);
+  console.log('WebKit reader: a retired versioned file links to the current chapter');
+  await oldReaderContext.close();
  }finally{if(browser)await browser.close();server.close();}
 })().catch(err=>{console.error(err);process.exitCode=1;});
