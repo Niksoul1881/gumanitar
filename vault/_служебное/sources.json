@@ -24742,5 +24742,41 @@
     "coverage": {
       "O-11": "Явка 64,13 % и отличие участия от поддержки поправки."
     }
+  },
+  {
+    "id": "S03-RECALL-01",
+    "title": "Paluck, Shepherd и Aronow. Поправка к статье об эксперименте в 56 школах",
+    "kind": "поправка авторов",
+    "url": "https://doi.org/10.1073/pnas.1804429115",
+    "coverage": {
+      "S-03": "Число 25% и определение исхода после поправки."
+    }
+  },
+  {
+    "id": "S03-RECALL-02",
+    "title": "Yale ISPS. Changing Climates of Conflict",
+    "kind": "описание исследования",
+    "url": "https://isps.yale.edu/resource/changing-climates-of-conflict-a-social-network-experiment-in-56-schools",
+    "coverage": {
+      "S-03": "Дизайн и предварительное измерение сети. Цифра исхода сверяется не здесь, а по авторской поправке."
+    }
+  },
+  {
+    "id": "S05-RECALL-01",
+    "title": "Census Bureau. Households and Families: 2020, с. 1–2",
+    "kind": "отчёт переписи",
+    "url": "https://www2.census.gov/library/publications/decennial/2020/census-briefs/c2020br-10.pdf#page=1",
+    "coverage": {
+      "S-05": "Определения, коллективное проживание, категории вопроса об отношениях."
+    }
+  },
+  {
+    "id": "S06-RECALL-01",
+    "title": "Deming и коллеги. The Value of Postsecondary Credentials in the Labor Market",
+    "kind": "исследование",
+    "url": "https://www.daviddeming.com/s/Demingetal_AER_2016.pdf",
+    "coverage": {
+      "S-06": "Дизайн эксперимента с фиктивными резюме и границы измеряемого исхода."
+    }
   }
 ]
