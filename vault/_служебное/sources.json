@@ -2496,7 +2496,8 @@
     "url": "https://classics.mit.edu/Aristotle/poetics.1.1.html",
     "kind": "первичный источник",
     "coverage": {
-      "L-05": "Историческое различение повествования и представления действия, сравнение эпоса и трагедии."
+      "L-05": "Историческое различение повествования и представления действия, сравнение эпоса и трагедии.",
+      "L-09": "Гл. XI. Перипетия, узнавание и пример утешения, направленного Эдипу."
     }
   },
   {
@@ -2559,18 +2560,14 @@
     "title": "Homer. Odyssey, Book 23",
     "url": "https://en.mouseia.org/texts/odyssey/book-23",
     "kind": "первичный источник",
-    "coverage": {
-      "L-09": "Сцена узнавания Одиссея Пенелопой."
-    }
+    "coverage": {}
   },
   {
     "id": "SOPHOCLES-OEDIPUS-CHS",
     "title": "Sophocles. Oedipus Tyrannus",
     "url": "https://chs.harvard.edu/primary-source/sophocles-oedipus-tyrannus-sb/",
     "kind": "первичный источник",
-    "coverage": {
-      "L-09": "Вестник, пастух и раскрытие происхождения Эдипа."
-    }
+    "coverage": {}
   },
   {
     "id": "ARISTOTLE-POETICS-II",
@@ -2578,7 +2575,7 @@
     "url": "https://classics.mit.edu/Aristotle/poetics.2.2.html",
     "kind": "первичный источник",
     "coverage": {
-      "L-09": "Различие узнавания и поворота действия, пример Эдипа."
+      "L-09": "Гл. XVI. Разные способы узнавания, включая возникновение из событий."
     }
   },
   {
@@ -24122,6 +24119,51 @@
     "url": "https://feb-web.ru/feb/chekhov/texts/sp0/sp2/sp2-250-.htm?cmd=p",
     "coverage": {
       "L-08": "Объявление чина, перемена обращения и возражение толстого против чинопочитания."
+    }
+  },
+  {
+    "id": "L09-REV-REF-01",
+    "title": "Софокл. Антигона, ст. 441–455, CHS",
+    "kind": "Первичный текст в переводе",
+    "url": "https://chs.harvard.edu/primary-source/sophocles-antigone/",
+    "coverage": {
+      "L-09": "Признание знания запрета и спор о неписаных установлениях."
+    }
+  },
+  {
+    "id": "L09-REV-REF-02",
+    "title": "Гомер. Одиссея, песнь XXIII, Perseus",
+    "kind": "Первичный текст в переводе",
+    "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0012.tlg002.butlernagy2020-eng2/book:23/",
+    "coverage": {
+      "L-09": "Ст. 166–230, распоряжение Пенелопы, ложе и объяснение знака."
+    }
+  },
+  {
+    "id": "L09-REV-REF-03",
+    "title": "Софокл. Царь Эдип, ст. 911–1085, Perseus",
+    "kind": "Первичный текст в переводе",
+    "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0011.tlg004.perseus-eng2:911-1085/",
+    "coverage": {
+      "L-09": "Новость о Полибе, неродство, свидетельство коринфского вестника."
+    }
+  },
+  {
+    "id": "L09-REV-REF-04",
+    "title": "Софокл. Царь Эдип, ст. 1110–1185, Perseus",
+    "kind": "Первичный текст в переводе",
+    "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0011.tlg004.perseus-eng2:1110-1185/",
+    "coverage": {
+      "L-09": "Хор признаёт пастуха, свидетельства соединяются, Эдип приходит к знанию."
+    }
+  },
+  {
+    "id": "L09-REV-REF-07",
+    "title": "Altschuler и соавторы. Linguistic evidence supports date for Homeric epics",
+    "kind": "Научная статья",
+    "url": "https://onlinelibrary.wiley.com/doi/10.1002/bies.201200165/full",
+    "coverage": {
+      "L-09": "Введение с ориентиром на VIII и VII века до н. э. и обсуждением разных датировок."
     }
   }
 ]

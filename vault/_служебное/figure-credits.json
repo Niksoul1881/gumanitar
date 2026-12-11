@@ -3589,5 +3589,17 @@
     "credit": "А. П. Чехов, «Толстый и тонкий», авторское сравнение редакций.",
     "url": "https://feb-web.ru/feb/chekhov/texts/sp0/sp2/sp2-250-.htm?cmd=p",
     "license": "CC BY 4.0"
+  },
+  "L-09.svg": {
+    "kind": "scheme",
+    "credit": "Авторская историческая схема Гомера, Софокла и Аристотеля.",
+    "url": "https://onlinelibrary.wiley.com/doi/10.1002/bies.201200165/full",
+    "license": "CC BY 4.0"
+  },
+  "L-09-fig4-evidence.svg": {
+    "kind": "scheme",
+    "credit": "Гомер и Софокл, авторское сравнение порядка узнавания.",
+    "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0011.tlg004.perseus-eng2:1110-1185/",
+    "license": "CC BY 4.0"
   }
 }
