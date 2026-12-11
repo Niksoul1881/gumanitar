@@ -128,9 +128,10 @@
     "license": "CC BY 4.0"
   },
   "E-19.svg": {
-    "kind": "illustrative",
-    "credit": "Учебный расчёт пенсионных взносов, не данные о пенсионной системе.",
-    "url": "https://github.com/Niksoul1881/gumanitar/commit/e0862ecd97b2456dc8ab9126cd494b55c3632a00"
+    "kind": "data-figure",
+    "credit": "Учебные суммы распределительной схемы. Авторская графика.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
   },
   "E-21.svg": {
     "kind": "illustrative",
@@ -3379,6 +3380,18 @@
     "kind": "data-figure",
     "credit": "ОЭСР, Government at a Glance 2025, размер закупок. Авторская графика.",
     "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/06/government-at-a-glance-2025_70e14c6c/0efd0bcd-en.pdf#page=148",
+    "license": "CC BY 4.0"
+  },
+  "E-19-fig2-funded-balance.svg": {
+    "kind": "scheme",
+    "credit": "Учебная цепочка накопления и взносов. Авторская графика.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
+  },
+  "E-19-fig5-oecd-age-ratio.svg": {
+    "kind": "data-figure",
+    "credit": "ОЭСР, Pensions at a Glance 2025, демографическое отношение. Авторская графика.",
+    "url": "https://www.oecd.org/en/publications/pensions-at-a-glance-2025_e40274c1-en/full-report/demographic-old-age-to-working-age-ratio_25476b96.html",
     "license": "CC BY 4.0"
   }
 }
