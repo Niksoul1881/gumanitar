@@ -25271,5 +25271,41 @@
     "coverage": {
       "H-11": "Коалиции при подъёме Абу Муслима и последующие конфликты вокруг назначений."
     }
+  },
+  {
+    "id": "D13-GHG-PRODUCT-STANDARD",
+    "title": "GHG Protocol. Product Life Cycle Accounting and Reporting Standard",
+    "kind": "методика учёта",
+    "url": "https://ghgprotocol.org/product-standard",
+    "coverage": {
+      "D-13": "Границы жизненного цикла продукта, единица сравнения и CO₂-эквивалент."
+    }
+  },
+  {
+    "id": "D13-OWID-TERRITORIAL-CO2",
+    "title": "Our World in Data. Annual CO₂ emissions",
+    "kind": "открытые данные",
+    "url": "https://ourworldindata.org/grapher/annual-co2-emissions-per-country",
+    "coverage": {
+      "D-13": "Территориальные выбросы CO₂ Великобритании и Китая в 2019 году."
+    }
+  },
+  {
+    "id": "D13-OWID-CONSUMPTION-CO2",
+    "title": "Our World in Data. Consumption-based CO₂ emissions",
+    "kind": "открытые данные",
+    "url": "https://ourworldindata.org/grapher/consumption-co2-emissions",
+    "coverage": {
+      "D-13": "Выбросы CO₂ по потреблению для тех же стран и года и принцип корректировки на торговлю."
+    }
+  },
+  {
+    "id": "D13-GCB-FOSSIL-2026V11",
+    "title": "Global Carbon Project. Fossil CO₂ emissions dataset, 2026v11",
+    "kind": "архив версии набора данных",
+    "url": "https://doi.org/10.5281/zenodo.23667912",
+    "coverage": {
+      "D-13": "Первичная версия Global Carbon Budget, на которой основаны ряды для таблицы."
+    }
   }
 ]
