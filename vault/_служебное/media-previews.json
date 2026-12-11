@@ -954,6 +954,51 @@
       }
     ]
   },
+  "L-19-caravaggio.png": {
+    "original": "5af17e5c066b10d5f491fee04d90c6a928d250e17fdc0688c3893c9bf3844284",
+    "variants": [
+      {
+        "file": "L-19-caravaggio-a92c0d4cc66f-480.webp",
+        "width": 480,
+        "sha256": "243151507de3b13c7d27067443f29e8ae81896f0b806ad468261d79dffda995e"
+      },
+      {
+        "file": "L-19-caravaggio-a92c0d4cc66f-960.webp",
+        "width": 960,
+        "sha256": "76dd3795673cea5b7a40d07fe2d14d1e359b1e2b8331679c9537889d7958f2fe"
+      }
+    ]
+  },
+  "L-19-monet.png": {
+    "original": "52ec17cec51014e0ab3dd2b86e7c0be86f04c3f25c2bd006866dbf2fa29a4e43",
+    "variants": [
+      {
+        "file": "L-19-monet-f1fd4d9630ce-480.webp",
+        "width": 480,
+        "sha256": "620c24ab333c251fe90a8e01096de36f5428d3d6089877033394368bc3ae00f1"
+      },
+      {
+        "file": "L-19-monet-f1fd4d9630ce-1051.webp",
+        "width": 1051,
+        "sha256": "72053351d4cf45cc03877d3cec68a3333bdf3cea08300b68e6581c0911091e75"
+      }
+    ]
+  },
+  "L-19-piero.png": {
+    "original": "26c9906d64e3726b7ab0b14ba761c3eb1cb8e2e73aecbb2670209948cf20ef8f",
+    "variants": [
+      {
+        "file": "L-19-piero-89e7f009c7e2-480.webp",
+        "width": 480,
+        "sha256": "133ff418af393b0ff51f992c66229d3d49ddd85fbf6a0638682f72846106a80b"
+      },
+      {
+        "file": "L-19-piero-89e7f009c7e2-960.webp",
+        "width": 960,
+        "sha256": "8b8056f4853459ac94464f5a106ede3af6541f462fe0025c2bfd317975645dbc"
+      }
+    ]
+  },
   "R-17-eatless.png": {
     "original": "e9c27bf64801137db1b08e0d66d309cd317e60d020e5d211b188a96e322082a6",
     "variants": [

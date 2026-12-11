@@ -3691,5 +3691,29 @@
     "credit": "В. Донахью, Библиотека Конгресса, LCCN 98509757.",
     "url": "https://www.loc.gov/pictures/item/98509757/",
     "license": "По карточке архива известных ограничений на публикацию нет"
+  },
+  "L-19.svg": {
+    "kind": "scheme",
+    "credit": "Авторская шкала по датировкам из National Gallery, Musée Marmottan Monet и MoMA.",
+    "url": "https://www.nationalgallery.org.uk/paintings/piero-della-francesca-the-baptism-of-christ",
+    "license": "CC BY 4.0"
+  },
+  "L-19-piero.png": {
+    "kind": "illustrative",
+    "credit": "Пьеро делла Франческа. «Крещение Христа», предположительно около 1437–1445. National Gallery, Лондон. Цифровая репродукция: Wikimedia Commons.",
+    "url": "https://commons.wikimedia.org/wiki/File%3APiero_della_Francesca_-_Battesimo_di_Cristo_%28National_Gallery%2C_London%29.jpg",
+    "license": "Public Domain Mark"
+  },
+  "L-19-caravaggio.png": {
+    "kind": "illustrative",
+    "credit": "Караваджо. «Ужин в Эммаусе», 1601. National Gallery, Лондон. Цифровая репродукция: Wikimedia Commons.",
+    "url": "https://commons.wikimedia.org/wiki/File%3ASupper_at_Emmaus-Caravaggio_%281601%29.jpg",
+    "license": "Public Domain Mark"
+  },
+  "L-19-monet.png": {
+    "kind": "illustrative",
+    "credit": "Клод Моне. «Впечатление. Восход солнца», около 1872. Musée Marmottan Monet, Париж. Цифровая репродукция: Wikimedia Commons.",
+    "url": "https://commons.wikimedia.org/wiki/File%3AClaude_Monet%2C_Impression%2C_soleil_levant%2C_1872.jpg",
+    "license": "Public Domain Mark"
   }
 }

@@ -2937,7 +2937,7 @@
     "kind": "музейная карточка или комментарий",
     "url": "https://www.nationalgallery.org.uk/paintings/piero-della-francesca-the-baptism-of-christ",
     "coverage": {
-      "L-19": "Композиция, музейная датировка и назначение произведения."
+      "L-19": "Атрибуция, примерная датировка 1437–1445, пейзаж и история происхождения."
     }
   },
   {
@@ -2946,7 +2946,7 @@
     "kind": "музейная карточка или комментарий",
     "url": "https://www.nationalgallery.org.uk/paintings/picture-of-the-month/picture-of-the-month-january-2020",
     "coverage": {
-      "L-19": "Вертикальная ось через Христа, чашу и голубя."
+      "L-19": "Вертикаль через голубя, сосуд и фигуру, перспектива и сочетание освещения."
     }
   },
   {
@@ -2955,7 +2955,7 @@
     "kind": "музейная карточка или комментарий",
     "url": "https://www.nationalgallery.org.uk/paintings/michelangelo-merisi-da-caravaggio-the-supper-at-emmaus",
     "coverage": {
-      "L-19": "Дата, заказ Маттеи, жесты и предметы на краю стола."
+      "L-19": "Лондонская версия 1601 года, заказ Чириако Маттеи, жесты и светотень."
     }
   },
   {
@@ -2964,7 +2964,7 @@
     "kind": "музейная карточка или комментарий",
     "url": "https://www.marmottan.fr/notice/4014/",
     "coverage": {
-      "L-19": "Гавр, дата картины и показ на выставке 1874 года."
+      "L-19": "Гавр, создание около 1872 года, выставка и разница рецензий 1874 года."
     }
   },
   {
@@ -2973,7 +2973,7 @@
     "kind": "музейная карточка или комментарий",
     "url": "https://www.moma.org/calendar/galleries/5696",
     "coverage": {
-      "L-19": "Дата и нарушенная пространственная организация, сложность культурных заимствований."
+      "L-19": "Сопоставление картины с исследованиями и зрительское впечатление от нарушенной перспективы."
     }
   },
   {
@@ -24517,6 +24517,69 @@
     "url": "https://www.adlabproject.eu/Docs/adlab%20book/",
     "coverage": {
       "L-18": "Функция кинематографических приёмов при выборе информации для аудиоописания."
+    }
+  },
+  {
+    "id": "L19-REV-REF-04",
+    "title": "Pinacoteca di Brera. Supper at Emmaus",
+    "kind": "Музейная карточка",
+    "url": "https://pinacotecabrera.org/en/collezioni/collezione-on-line/supper-at-emmaus/",
+    "coverage": {
+      "L-19": "Вариант 1605–1606 годов и общий мотив покрытого стола."
+    }
+  },
+  {
+    "id": "L19-REV-REF-06",
+    "title": "MoMA. Les Demoiselles d’Avignon",
+    "kind": "Музейная карточка",
+    "url": "https://www.moma.org/collection/works/79766",
+    "coverage": {
+      "L-19": "Создание, размеры, первый публичный показ в 1916 году и интерпретация источников."
+    }
+  },
+  {
+    "id": "L19-REV-REF-07",
+    "title": "MoMA. Study for Les Demoiselles d’Avignon",
+    "kind": "Подготовительный рисунок",
+    "url": "https://www.moma.org/collection/works/79551",
+    "coverage": {
+      "L-19": "Две фигуры, не вошедшие в окончательную композицию, и вопрос адресата."
+    }
+  },
+  {
+    "id": "L19-REV-REF-08",
+    "title": "MoMA. X-rays of Heads",
+    "kind": "Технический отчёт",
+    "url": "https://www.moma.org/research/conservation/demoiselles/analysis_1_la.html",
+    "coverage": {
+      "L-19": "Рентгеновские материалы и этапы переделки правых фигур."
+    }
+  },
+  {
+    "id": "L19-REV-REF-09",
+    "title": "Wikimedia Commons. Репродукция Пьеро",
+    "kind": "Цифровая репродукция",
+    "url": "https://commons.wikimedia.org/wiki/File%3APiero_della_Francesca_-_Battesimo_di_Cristo_%28National_Gallery%2C_London%29.jpg",
+    "coverage": {
+      "L-19": "Источник изображения «Крещения Христа», статус Public Domain Mark."
+    }
+  },
+  {
+    "id": "L19-REV-REF-10",
+    "title": "Wikimedia Commons. Репродукция Караваджо",
+    "kind": "Цифровая репродукция",
+    "url": "https://commons.wikimedia.org/wiki/File%3ASupper_at_Emmaus-Caravaggio_%281601%29.jpg",
+    "coverage": {
+      "L-19": "Источник изображения лондонского «Ужина», статус Public Domain Mark."
+    }
+  },
+  {
+    "id": "L19-REV-REF-11",
+    "title": "Wikimedia Commons. Репродукция Моне",
+    "kind": "Цифровая репродукция",
+    "url": "https://commons.wikimedia.org/wiki/File%3AClaude_Monet%2C_Impression%2C_soleil_levant%2C_1872.jpg",
+    "coverage": {
+      "L-19": "Источник изображения «Впечатления», статус Public Domain Mark."
     }
   }
 ]
