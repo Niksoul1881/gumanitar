@@ -1249,9 +1249,17 @@
   },
   "H-38-fig4-paper.svg": {
     "kind": "data-figure",
-    "credit": "Авторский график. Board of Governors / FRED FINCP.",
+    "credit": "График проекта по недельному ряду FINCP. Совет управляющих ФРС США, данные получены через FRED, Федеральный резервный банк Сент-Луиса.",
     "url": "https://fred.stlouisfed.org/series/FINCP",
-    "license": "Как у главы."
+    "license": "FRED помечает ряд FINCP как Public Domain: Citation Requested. Указывайте Совет управляющих ФРС США и FRED. Лицензия на оформление графика не указана.",
+    "rightsUrl": "https://fred.stlouisfed.org/series/FINCP",
+    "rightsScope": "source-only",
+    "references": [
+      {
+        "label": "Методика статистики коммерческих бумаг",
+        "url": "https://www.federalreserve.gov/releases/cp/about.htm"
+      }
+    ]
   },
   "H-38-mmd1.svg": {
     "kind": "scheme",
