@@ -711,27 +711,34 @@ function figureFor(filename, alt, number){
 
  if(mermaid){img.className='reader-diagram';evidence.append(el('span','Схема из Mermaid-блока Markdown этой главы.'));}
  const credit=meta?.credit||d.figureCredits?.[filename];
- if(credit?.kind==='capture'){
-  const origin=el('a',credit.credit);origin.href=credit.url;
-  evidence.append(el('span','Снимок интерфейса.'),origin,el('small','Лицензия не указана в материалах главы.'));
- }
- if(credit?.kind==='scheme'){
-  const license=el('a',credit.license);license.href=credit.url;
-  evidence.append(el('span',credit.credit),license);
- }
- if(credit?.kind==='data-figure'){
-  const source=el('a',credit.credit);source.href=credit.url;
-  evidence.append(el('span','Источник данных для рисунка'),source);
-  if(credit.license)evidence.append(el('small',credit.license));
- }
- if(credit?.kind==='illustrative'){
-  const origin=el('a',credit.license?'Источник иллюстрации':'История рисунка в репозитории');origin.href=credit.url;
-  evidence.append(el('span',credit.credit),origin,el('small',credit.license||'Лицензия не указана в материалах главы.'));
-  for(const reference of credit.references||[]){
-   const link=el('a',reference.label);link.href=reference.url;evidence.append(link);
+ if(credit){
+  const origin=(label,url)=>{
+   const link=el('a',label);link.href=url;evidence.append(link);
+  };
+  const sameLicense=/^https:\/\/creativecommons\.org\/(?:licenses|publicdomain)\//i.test(credit.url);
+  if(credit.kind==='capture'||credit.kind==='reproduction'){
+   evidence.append(el('span',credit.kind==='capture'?'Снимок интерфейса.':'Цифровая репродукция.'));
+   origin(credit.credit,credit.url);
+  }else if(credit.kind==='data-figure'){
+   evidence.append(el('span','Источник данных для рисунка'));
+   origin(credit.credit,credit.url);
+  }else{
+   evidence.append(el('span',credit.credit));
+   if(!sameLicense)origin(credit.kind==='illustrative'&&!credit.license?'Источник или история файла':'Источник иллюстрации',credit.url);
   }
- }
- if(!credit&&!chart&&!mermaid){
+  const rights=credit.license||'';
+  const inherited=/как у главы/iu.test(rights);
+  const componentRights=inherited&&/natural earth|public domain|общественное достояние|open government licence/iu.test(rights);
+  if(rights&&(!inherited||componentRights)){
+   const rightsUrl=credit.rightsUrl||(sameLicense?credit.url:'');
+   if(rightsUrl)origin(rights,rightsUrl);
+   else evidence.append(el('small',rights));
+  }
+  if(!rights||inherited)evidence.append(el('small','Лицензия не указана отдельно для рисунка.'));
+  for(const reference of credit.references||[])origin(reference.label,reference.url);
+ }else if(chart||mermaid){
+  evidence.append(el('small','Лицензия не указана отдельно для рисунка.'));
+ }else{
   const pending=el('small','Происхождение и лицензия рисунка пока не проверены.');pending.className='figure-credit-pending';evidence.append(pending);
  }
  const zoom=el('button','Увеличить рисунок');zoom.type='button';
