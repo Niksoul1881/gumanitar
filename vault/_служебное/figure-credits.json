@@ -3061,5 +3061,41 @@
     "credit": "DCMS, What works to engage library non-users, раздел 7. Авторская графика.",
     "url": "https://www.gov.uk/government/publications/what-works-to-engage-library-non-users/what-works-to-engage-library-non-users",
     "license": "CC BY 4.0"
+  },
+  "H-01-telegram.png": {
+    "kind": "illustrative",
+    "credit": "Орвилл Райт, телеграмма Милтону Райту, 17 декабря 1903. Библиотека Конгресса, cph.3b12982.",
+    "url": "https://loc.gov/pictures/resource/cph.3b12982/",
+    "license": "Общественное достояние (оригинал)"
+  },
+  "H-01.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема. Три операции проверки исторического свидетельства.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
+  },
+  "H-01-mmd1.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема. Образование и хранение исторического свидетельства.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
+  },
+  "H-01-mmd2.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема. Зависимость перепечаток от одного сообщения.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
+  },
+  "H-01-mmd3.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема. Разные вопросы к одному бланку телеграммы.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
+  },
+  "H-01-mmd4.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема. Четыре проверки источника до формулировки вывода.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
   }
 }

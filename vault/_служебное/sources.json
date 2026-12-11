@@ -21,7 +21,7 @@
     "kind": "первичный документ и каталог",
     "url": "https://www.loc.gov/item/mcc.061/",
     "coverage": {
-      "H-01": "Документ и объяснение расхождения в длительности полёта по версии каталога."
+      "H-01": "Бланк и архивное объяснение расхождения 57 и 59 секунд."
     }
   },
   {
@@ -30,7 +30,7 @@
     "kind": "публикация первичного документа",
     "url": "https://www.loc.gov/static/classroom-materials/inventive-wright-brothers/documents/telegram.pdf",
     "coverage": {
-      "H-01": "Позволяет сверить, какое число было в полученном сообщении."
+      "H-01": "Проверка чтения строки о самом долгом полёте."
     }
   },
   {
@@ -39,7 +39,7 @@
     "kind": "методическое руководство",
     "url": "https://www.loc.gov/programs/teachers/getting-started-with-primary-sources/guides/",
     "coverage": {
-      "H-01": "Методика отделения наблюдения от вывода.",
+      "H-01": "Различение наблюдений, предположений и вопросов для проверки.",
       "O-05": "Основа для различения наблюдения и интерпретации. Числа возвратов — вымышленные."
     }
   },
@@ -22636,6 +22636,33 @@
     "url": "https://sfpl.org/pdf/about/commission/Open-Hours-Patron-Use-Analysis020118.pdf",
     "coverage": {
       "R-22": "Ограничения счётчиков и наблюдений за существующими часами, мониторинг пилотов."
+    }
+  },
+  {
+    "id": "H01-REV-REF-04",
+    "title": "Библиотека Конгресса — архивная репродукция cph.3b12982",
+    "kind": "Архивное изображение",
+    "url": "https://loc.gov/pictures/resource/cph.3b12982/",
+    "coverage": {
+      "H-01": "Источник чёрно-белого факсимиле телеграммы."
+    }
+  },
+  {
+    "id": "H01-REV-REF-05",
+    "title": "Библиотека Конгресса — First Flight, коллекция бумаг Райтов",
+    "kind": "Архивный обзор",
+    "url": "https://www.loc.gov/collections/wilbur-and-orville-wright-papers/articles-and-essays/collection-highlights/first-flight/",
+    "coverage": {
+      "H-01": "Сопоставление жанров дневниковой записи и телеграммы, описание двух ошибок при передаче."
+    }
+  },
+  {
+    "id": "H01-REV-REF-06",
+    "title": "Wikimedia Commons — сведения о статусе телеграммы",
+    "kind": "Данные о правах",
+    "url": "https://commons.wikimedia.org/wiki/File:Telegram_Orville_Wright_17_dec_1903.jpg",
+    "coverage": {
+      "H-01": "Общественное достояние оригинального документа и сведения о цветной копии."
     }
   }
 ]
