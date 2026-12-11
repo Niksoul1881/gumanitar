@@ -7,11 +7,13 @@ from pathlib import Path
 import re
 from urllib.parse import quote, unquote
 
+from book_catalogue import book_catalogue
 from chapter_catalogue import TOPIC_ID, load_catalogue
 
 VAULT = Path(__file__).resolve().parent / "vault"
 START = Path("00_Старт/Старт.md")
 WEEKLY = Path("00_Старт/Маршрут на 12 недель.md")
+BOOKS = Path("05_Книги/Указатель книг.md")
 PEOPLE = Path("03_Люди/Люди.md")
 DEBATES = Path("04_Споры/Споры.md")
 TIMELINE = Path("00_Старт/Хронология.md")
@@ -22,7 +24,7 @@ def link(label, target):
     return f"[{label}](<{quote(target.as_posix(), safe='/')}>)"
 
 
-def reference_pages(vault, chapter_link):
+def reference_pages(vault, chapter_link, areas, records):
     def registry(name):
         return json.loads((vault / "_служебное" / f"{name}.json").read_text(encoding="utf-8"))
 
@@ -61,7 +63,18 @@ def reference_pages(vault, chapter_link):
     for event in sorted(registry("timeline"), key=lambda item: item["year"]):
         timeline.append(f"- **{event['date']}** · {event['event']}. "
                         f"{chapter_link(event['chapter'])} · {source_link(event['source'])}")
-    return {PEOPLE: people, DEBATES: disputes, TIMELINE: timeline}
+    books = ["# Указатель книг", "", back, "",
+             "Здесь перечислены произведения и документы, которые разбираются в главах. "
+             "Под каждым произведением указано, какой фрагмент материала использован.", ""]
+    for book in book_catalogue(sources, areas, records):
+        author = f"{book['author']}. " if book["author"] else ""
+        books += [f"## {author}{book['title']}", ""]
+        for id in book["sources"]:
+            books += [f"**Источник.** {source_link(id)}", ""]
+            for chapter, note in sorted(sources[id]["coverage"].items()):
+                books.append(f"- {chapter_link(chapter)} · {note}")
+            books.append("")
+    return {PEOPLE: people, DEBATES: disputes, TIMELINE: timeline, BOOKS: books}
 
 
 def render(vault):
@@ -104,6 +117,7 @@ def render(vault):
         f"- {link('Хронология', TIMELINE)}",
         f"- {link('Люди', PEOPLE)}",
         f"- {link('Споры', DEBATES)}",
+        f"- {link('Указатель книг', BOOKS)}",
         f"- {link('Словарь', Path('08_Словарь/Словарь.md'))}",
         f"- {link('Контрольная записка', Path('06_Практика/Неделя-12.md'))}",
         f"- {link('Полное утверждённое оглавление', Path('_служебное/01-OGLAVLENIE-v1.md'))}",
@@ -117,7 +131,7 @@ def render(vault):
     weekly += ["", f"На последней неделе выполни {link('контрольную записку', Path('06_Практика/Неделя-12.md'))}.",
                "Потом выбери следующую область на стартовой странице и начни с её первой ступени "
                "или с главы, для которой уже знаешь нужные понятия."]
-    files = {START: start, WEEKLY: weekly, **reference_pages(vault, chapter_link)}
+    files = {START: start, WEEKLY: weekly, **reference_pages(vault, chapter_link, areas, records)}
     for code, title in areas.items():
         guide = guides[code]
         if len(guide["checks"]) != len(routes[code]):
