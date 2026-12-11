@@ -24945,5 +24945,32 @@
     "coverage": {
       "O-07": "Пункты 1, 3, 8. Срок и охват отчётности за 2022 год, передача вопроса Комитету по выполнению."
     }
+  },
+  {
+    "id": "SIM-LIVERPOOL-MANCHESTER-RAILWAY",
+    "title": "Science and Industry Museum. First in the world: The making of the Liverpool and Manchester Railway",
+    "kind": "историческая музейная справка",
+    "url": "https://www.scienceandindustrymuseum.org.uk/objects-and-stories/making-the-liverpool-and-manchester-railway",
+    "coverage": {
+      "O-06": "Дата открытия линии и предшествовавшая ей торговля сырьём между Ливерпулем и Манчестером."
+    }
+  },
+  {
+    "id": "NDL-SHIMBASHI-YOKOHAMA-1872",
+    "title": "National Diet Library. Ukiyo-e depictions of railways",
+    "kind": "материалы библиотечной выставки",
+    "url": "https://www.ndl.go.jp/en/imagebank/theme/tetsudoukiyoe",
+    "coverage": {
+      "O-06": "Дата открытия железной дороги между Симбаси и Иокогамой."
+    }
+  },
+  {
+    "id": "NAJ-RAILWAY-BOYLE-1872",
+    "title": "National Archives of Japan. Материалы о найме инженера Ричарда Бойла",
+    "kind": "архивное описание",
+    "url": "https://www.archives.go.jp/learning/archive_collection_3/collection_3/",
+    "coverage": {
+      "O-06": "Участие Эдмунда Морела и документ о найме Ричарда Бойла для железнодорожных работ."
+    }
   }
 ]
