@@ -1,9 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 305" role="img" aria-labelledby="t d">
-<title id="t">Четыре события из истории публикаций</title><desc id="d">1957, итальянское издание Пастернака. 1962, Солженицын в «Новом мире». 1968, датировка первого номера «Хроники». 1988, Пастернак в «Новом мире».</desc>
-<rect width="760" height="305" rx="22" fill="#f3eddf"/>
-<g font-family="Georgia,serif" fill="#222922">
-<text x="34" y="46" font-size="26">Как текст доходит до читателя</text>
-<text x="34" y="75" font-size="15">Четыре события. Положение точек соответствует годам.</text>
-<path d="M56 133H704" stroke="#66786a" stroke-width="2"/>
-<path d="M56 133V150H38V189" fill="none" stroke="#66786a"/><circle cx="56" cy="133" r="6" fill="#8a3c2b"/><text x="34" y="214" font-size="18" fill="#783524">1957</text><text x="34" y="242" font-size="18">Доктор Живаго</text><text x="34" y="266" font-size="15">Издание в Италии</text><path d="M161 133V159H211V189" fill="none" stroke="#66786a"/><circle cx="161" cy="133" r="6" fill="#8a3c2b"/><text x="207" y="214" font-size="18" fill="#783524">1962</text><text x="207" y="242" font-size="18">Один день</text><text x="207" y="266" font-size="15">Новый мир</text><path d="M286 133V168H384V189" fill="none" stroke="#66786a"/><circle cx="286" cy="133" r="6" fill="#8a3c2b"/><text x="380" y="214" font-size="18" fill="#783524">1968</text><text x="380" y="242" font-size="18">Хроника, № 1</text><text x="380" y="266" font-size="15">Дата номера</text><path d="M704 133V177H556V189" fill="none" stroke="#66786a"/><circle cx="704" cy="133" r="6" fill="#8a3c2b"/><text x="552" y="214" font-size="18" fill="#783524">1988</text><text x="552" y="242" font-size="18">Доктор Живаго</text><text x="552" y="266" font-size="15">Новый мир</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="460" viewBox="0 0 720 460" role="img" aria-labelledby="t d">
+<title id="t">Четыре события, три издательских канала</title>
+<desc id="d">В 1957 году «Доктор Живаго» выходит по-итальянски. В 1962 году «Один день Ивана Денисовича» печатается в СССР. В 1968 году датирован первый выпуск «Хроники текущих событий». В 1988 году «Доктор Живаго» выходит в советском журнале. Интервалы на рисунке не пропорциональны.</desc>
+<rect width="720" height="460" rx="22" fill="#faf6eb"/>
+<g font-family="system-ui,sans-serif" fill="#302c23">
+<text x="34" y="52" font-size="30" font-weight="700">Как текст дошёл до читателя</text>
+<text x="34" y="86" font-size="20">Хронология без масштаба, 1957–1988</text>
+<path d="M75 132V370" stroke="#688079" stroke-width="4" fill="none"/>
+<g font-size="23" font-weight="700">
+<text x="103" y="147">1957 · Зарубежная печать</text>
+<text x="103" y="223">1962 · Советская печать</text>
+<text x="103" y="299">1968 · Самиздат</text>
+<text x="103" y="375">1988 · Советская печать</text>
+</g>
+<g font-size="20">
+<text x="103" y="176">«Доктор Живаго» в итальянском переводе</text>
+<text x="103" y="252">«Один день Ивана Денисовича», номер 11</text>
+<text x="103" y="328">«Хроника»: дата первого номера</text>
+<text x="103" y="404">«Доктор Живаго», журнал «Новый мир»</text>
+</g>
+<circle cx="75" cy="139" r="9" fill="#9a4f35"/><circle cx="75" cy="215" r="9" fill="#386357"/><circle cx="75" cy="291" r="9" fill="#7a5a35"/><circle cx="75" cy="367" r="9" fill="#386357"/>
+<text x="34" y="439" font-size="17">Даты относятся к указанным событиям · CC BY 4.0</text>
 </g></svg>
