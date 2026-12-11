@@ -25462,5 +25462,32 @@
     "coverage": {
       "A-06": "Различие предполагаемой формы и её конкретных проявлений. Collected Works, т. 9, ч. 1, §§ 87–90."
     }
+  },
+  {
+    "id": "L03-NABOKOV-PALE-FIRE",
+    "title": "Vladimir Nabokov. Pale Fire",
+    "kind": "Издательская карточка",
+    "url": "https://www.penguinrandomhouse.com/books/119451/pale-fire-by-vladimir-nabokov-introduction-by-richard-rorty/",
+    "coverage": {
+      "L-03": "Первая публикация, поэма Шейда и редакторский аппарат Кинбота."
+    }
+  },
+  {
+    "id": "L03-CHARNEY-PALE-FIRE",
+    "title": "Maurice Charney. Adopting Styles, Inserting Selves: Nabokov’s Pale Fire",
+    "kind": "Литературоведческая статья",
+    "url": "https://www.connotations.de/article/maurice-charney-adopting-styles-inserting-selves-nabokovs-pale-fire/",
+    "coverage": {
+      "L-03": "Примечание к строке 12, подмена поэтического контекста историей комментатора."
+    }
+  },
+  {
+    "id": "L03-SEP-POSTMODERNISM",
+    "title": "Stanford Encyclopedia of Philosophy. Postmodernism",
+    "kind": "Философский справочник",
+    "url": "https://plato.stanford.edu/entries/postmodernism/",
+    "coverage": {
+      "L-03": "Множественность подходов и метаповествования у Лиотара."
+    }
   }
 ]
