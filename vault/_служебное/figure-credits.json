@@ -3637,5 +3637,17 @@
     "credit": "Ф. М. Достоевский, «Преступление и наказание», авторская разметка действий.",
     "url": "https://ilibrary.ru/text/69/p.39/index.html",
     "license": "CC BY 4.0"
+  },
+  "L-13.svg": {
+    "kind": "scheme",
+    "credit": "Авторская шкала дат публикаций по Йорку и Morgan Library.",
+    "url": "https://www.themorgan.org/printed-books/413223",
+    "license": "CC BY 4.0"
+  },
+  "L-13-fig2-woolf.svg": {
+    "kind": "scheme",
+    "credit": "В. Вулф, «Миссис Дэллоуэй», авторская разметка первых абзацев.",
+    "url": "https://www.gutenberg.org/cache/epub/71865/pg71865-images.html",
+    "license": "CC BY 4.0"
   }
 }
