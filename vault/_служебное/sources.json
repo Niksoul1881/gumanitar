@@ -715,7 +715,7 @@
     "kind": "методическое руководство",
     "url": "https://www.imf.org/-/media/files/publications/tnm/2021/english/tnmea2021005.pdf",
     "coverage": {
-      "E-17": "Первичное и общее сальдо, переоценки и связь потока дефицита с запасом долга."
+      "E-17": "Первичное сальдо, проценты, рост, валюта и сверка запаса долга."
     }
   },
   {
@@ -23340,6 +23340,51 @@
     "url": "https://www.oecd.org/en/publications/taxing-wages-2026_3a5169ef-en/full-report/methodology-and-limitations_f25b8cbc.html",
     "coverage": {
       "E-16": "Стоимость труда, налоговый клин, денежные трансферты и пределы охвата."
+    }
+  },
+  {
+    "id": "E17-REV-REF-02",
+    "title": "МВФ. A Guide and Tool for Projecting Public Gross Financing Needs, 2025",
+    "kind": "Официальная методика",
+    "url": "https://www.imf.org/en/publications/tnm/issues/2025/01/24/a-guide-and-tool-for-projecting-public-gross-financing-needs-555913",
+    "coverage": {
+      "E-17": "Валовая потребность и календарь заимствований."
+    }
+  },
+  {
+    "id": "E17-REV-REF-03",
+    "title": "МВФ. Staff Guidance Note on the Sovereign Risk and Debt Sustainability Framework, 2022",
+    "kind": "Официальная методика",
+    "url": "https://www.elibrary.imf.org/abstract/journals/007/2022/039/article-A001-en.xml",
+    "coverage": {
+      "E-17": "Другие факторы динамики запаса и сценарии устойчивости."
+    }
+  },
+  {
+    "id": "E17-REV-REF-04",
+    "title": "Казначейство США. Statements of Changes in Cash Balance, FY 2024 и FY 2023",
+    "kind": "Первичные данные",
+    "url": "https://fiscal.treasury.gov/accounting/us-financial-report/2024/statements-of-change-cash-balance",
+    "coverage": {
+      "E-17": "Кассовая сверка, доходы, расходы, дефицит и валовые потоки финансирования."
+    }
+  },
+  {
+    "id": "E17-REV-REF-05",
+    "title": "Казначейство США. Executive Summary, FY 2024 Financial Report",
+    "kind": "Первичные данные",
+    "url": "https://fiscal.treasury.gov/accounting/us-financial-report/2024/where-we-are-now",
+    "coverage": {
+      "E-17": "Долг, удерживаемый публикой, и его округлённое изменение."
+    }
+  },
+  {
+    "id": "E17-REV-REF-06",
+    "title": "CBO. Monthly Budget Review: Summary for Fiscal Year 2024",
+    "kind": "Официальный обзор",
+    "url": "https://www.cbo.gov/publication/60843/html",
+    "coverage": {
+      "E-17": "Доля долга, удерживаемого публикой, по отчёту CBO."
     }
   }
 ]

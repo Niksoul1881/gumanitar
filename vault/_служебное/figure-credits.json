@@ -3349,5 +3349,23 @@
     "credit": "ОЭСР, Revenue Statistics 2026, финальные данные 2024. Авторская графика.",
     "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/12/revenue-statistics-2026_9232831c/a8a96038-en.pdf#page=21",
     "license": "CC BY 4.0"
+  },
+  "E-17.svg": {
+    "kind": "scheme",
+    "credit": "Учебные значения долга и номинального ВВП. Авторская схема.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
+  },
+  "E-17-fig2-gross-financing.svg": {
+    "kind": "data-figure",
+    "credit": "Учебная валовая потребность в средствах. Авторская графика.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
+  },
+  "E-17-fig5-us-treasury-budget.svg": {
+    "kind": "data-figure",
+    "credit": "Казначейство США, финансовый отчёт FY 2024. Авторская графика.",
+    "url": "https://fiscal.treasury.gov/accounting/us-financial-report/2024/statements-of-change-cash-balance",
+    "license": "CC BY 4.0"
   }
 }
