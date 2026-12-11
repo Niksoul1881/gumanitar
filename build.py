@@ -382,6 +382,18 @@ coverage_refs = {
     ("", "Устав ООН"): ["UN-CHARTER", "UN-CHARTER-CHAPTER-VII", "UN-CHARTER-1945"],
     ("Джордж Оруэлл", "1984"): ["ORWELL-1984-PGA"],
     ("Евгений Замятин", "Мы"): ["ZAMYATIN-WE-4"],
+    ("Фукидид", "История Пелопоннесской войны"): ["PERSEUS-THUCYDIDES-1-87"],
+    ("Конфуций", "Лунь юй (Беседы и суждения)"): ["COLUMBIA-ANALECTS-2-3", "CTEXT-ANALECTS-WEI-ZHENG"],
+    ("Мэн-цзы", "Мэн-цзы"): ["CTEXT-MENGZI-LIANG-II"],
+    ("Джон Ролз", "Теория справедливости"): ["RAWLS-THEORY-JUSTICE-1971"],
+    ("Эрвинг Гофман", "Представление себя другим в повседневной жизни"): ["S02-REV-03"],
+    ("Гёста Эспинг-Андерсен", "The Three Worlds of Welfare Capitalism"): ["ESPING-ANDERSEN-1990-WORLDS"],
+    ("Ваэль Халляк", "An Introduction to Islamic Law"): ["X18-HALLAQ-INTRO"],
+    ("Ваэль Халляк", "A History of Islamic Legal Theories"): ["X18-HALLAQ-LEGAL-THEORIES"],
+    ("Джон Айкенберри", "After Victory"): ["X21-DOCUMENT-03"],
+    ("Орнит Шани", "How India Became Democratic"): ["SHANI-INDIA-DEMOCRATIC-BOOK"],
+    ("Ганс Моргентау", "Politics Among Nations"): ["G16-REV-REF-01"],
+    ("Лев Толстой", "После бала"): ["TOLSTOY-AFTER-BALL"],
 }
 books = {}
 for (author, title), refs in coverage_refs.items():
@@ -392,6 +404,7 @@ for (author, title), refs in coverage_refs.items():
     books[key] = {"id": slug, "author": author, "title": title, "blocks": blocks, "notes": [],
                   "sources": refs, "chapters": lessons}
 assert all(b["chapters"] for b in books.values())
+payloads["books"] = write_payload("books", list(books.values()))
 referenced_sources = {id for record in records.values() for id in record.get("sources", [])}
 standalone_source_ids = [source["id"] for source in sources if source["id"] not in referenced_sources]
 debates = json.loads((vault / "_служебное/debates.json").read_text(encoding="utf-8"))
@@ -451,7 +464,7 @@ payloads["areaChecks"] = write_payload("areaChecks", [[code, guide["checks"]] fo
 
 palette = json.loads((root / "area-palette.json").read_text(encoding="utf-8"))
 assert set(palette) == set(areas) and all(re.fullmatch(r"#[0-9A-Fa-f]{6}", color) for color in palette.values())
-data = {"areaPalette": palette, "areaGuides": {code: {"why": guide["why"]} for code, guide in area_guides.items()}, "reviewCounts": Counter(c["chapter"] for c in cards), "reviewHashes": review_hash_deltas, "dailyCards": daily_cards, "fullText": search_entry, "people": people, "debates": debate_index, "books": list(books.values()), "payloads": payloads, "charts": {id: chart for id, chart in charts.items() if chart.get("scope") != "lesson"}, "terms": term_index, "timeline": timeline, "assessment": assessment, "areas": areas, "chapters": lesson_index, "records": [{key: value for key, value in record.items() if key != "visual"} for record in records.values()], "weeks": weeks, "standaloneSourceIds": standalone_source_ids}
+data = {"areaPalette": palette, "areaGuides": {code: {"why": guide["why"]} for code, guide in area_guides.items()}, "reviewCounts": Counter(c["chapter"] for c in cards), "reviewHashes": review_hash_deltas, "dailyCards": daily_cards, "fullText": search_entry, "people": people, "debates": debate_index, "payloads": payloads, "charts": {id: chart for id, chart in charts.items() if chart.get("scope") != "lesson"}, "terms": term_index, "timeline": timeline, "assessment": assessment, "areas": areas, "chapters": lesson_index, "records": [{key: value for key, value in record.items() if key != "visual"} for record in records.values()], "weeks": weeks, "standaloneSourceIds": standalone_source_ids}
 (root/"site/catalogue.js").write_text("window.CATALOGUE = " + json.dumps(data, ensure_ascii=False, separators=(",", ":")) + ";\n", encoding="utf-8")
 public_base = "https://niksoul1881.github.io/gumanitar/"
 site_dir = root / "site"

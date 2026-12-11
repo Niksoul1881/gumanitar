@@ -376,7 +376,9 @@ assert.equal(get('chapter').hidden,false);
 assert.equal(get('lesson-permalink').href,'read/A-02.html');
 console.log('Permalinks: direct path, metadata, sitemap and old hashes passed');
 
-const books=env.window.CATALOGUE.books;
+assert.match(env.window.CATALOGUE.payloads.books,/^data\/books\.[0-9a-f]{12}\.js$/);
+assert.equal(env.window.CATALOGUE.books,undefined);
+const books=env.window.ENCYCLOPEDIA_DATA.books;
 assert(books.length>0);
 assert.equal(new Set(books.map(b=>b.id)).size,books.length);
 assert(books.every(b=>b.chapters.length));

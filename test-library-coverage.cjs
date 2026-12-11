@@ -13,13 +13,21 @@ const mime={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=u
     const p=await b.newPage({viewport:{width:390,height:844},isMobile:true,hasTouch:true});
     const errors=[];p.on('pageerror',err=>errors.push(err.message));
     const base=process.env.GUMANITAR_PUBLIC||('http://127.0.0.1:'+server.address().port+'/');
+    await p.goto(base+'read/E-01.html?library-cold='+Date.now());
+    await p.locator('#mobile-search').waitFor();
+    assert.equal(await p.evaluate(()=>window.ENCYCLOPEDIA_DATA.books),undefined);
+    await p.locator('#mobile-search').click();
+    await p.locator('#command-query').fill('Лунь юй');
+    const bookResult=p.locator('#command-results').getByRole('link',{name:/Беседы и суждения/});
+    await bookResult.click();
+    await p.locator('#library-list a[href="#H-08"]').waitFor();
     await p.goto(base+'?library-check='+Date.now()+'#library');
     await p.locator('#library-query').fill('Psychology 2e');
     const card=p.locator('#library-list').getByRole('link',{name:'Psychology 2e',exact:true});
     await card.click();
     await p.locator('#library-list a[href="#K-03"]').waitFor();
     await p.locator('#library-list a[href="#source-OPENSTAX-MEM-FUNCTION"]').waitFor();
-    const {books,areas,chapters}=await p.evaluate(()=>window.CATALOGUE);
+    const {books,areas,chapters}=await p.evaluate(()=>({...window.CATALOGUE,books:window.ENCYCLOPEDIA_DATA.books}));
     assert.deepEqual(books.find(x=>x.title==='Psychology 2e').chapters.filter(x=>x.startsWith('K-')),['K-01','K-02','K-03','K-05','K-07','K-08','K-09','K-11','K-12']);
     assert.equal(new Set(books.map(b=>b.id)).size,books.length);
     await p.goto(base+'?library-check='+Date.now()+'#library');
@@ -31,6 +39,16 @@ const mime={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=u
     await p.locator('#library-list').getByRole('link',{name:'Risk, Uncertainty, and Profit',exact:true}).click();
     await p.locator('#library-list a[href="#K-13"]').waitFor();
     await p.locator('#library-list a[href="#source-KNIGHT-RISK-UNCERTAINTY"]').waitFor();
+    await p.goto(base+'?library-check='+Date.now()+'#library');
+    await p.locator('#library-query').fill('Лунь юй');
+    await p.locator('#library-list').getByRole('link',{name:'Лунь юй (Беседы и суждения)',exact:true}).click();
+    for(const id of ['H-08','X-07']) await p.locator('#library-list a[href="#'+id+'"]').waitFor();
+    for(const id of ['COLUMBIA-ANALECTS-2-3','CTEXT-ANALECTS-WEI-ZHENG']){
+      await p.locator('#library-list a[href="#source-'+id+'"]').waitFor();
+    }
+    const hallaq = books.filter(b=>b.author==='Ваэль Халляк');
+    assert.equal(hallaq.length,2);
+    assert.deepEqual(hallaq.map(x=>x.sources),[['X18-HALLAQ-INTRO'],['X18-HALLAQ-LEGAL-THEORIES']]);
     const atus='https://www.bls.gov/news.release/archives/atus_06262025.htm';
     for(const [chapter,expected,wrong] of [['E-01','таблица 4','Таблица 1'],['S-05','Таблица 1','таблица 4']]){
      await p.goto(base+'read/'+chapter+'.html?bibliography-check='+Date.now());
