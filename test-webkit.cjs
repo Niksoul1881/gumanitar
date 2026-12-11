@@ -95,6 +95,27 @@ const mime={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=u
   assert.equal(await screenshot.getByRole('link',{name:/Правила использования/}).getAttribute('href'),'https://fred.stlouisfed.org/legal/');
   console.log('WebKit reader: reproduction rights, distinct origin and conditions, zoom, and unlicensed interface capture');
   const readerLink=id=>new RegExp('(?:/read/'+id+'\\.html|#'+id+')$');
+  assert(await page.evaluate(()=>matchMedia('(pointer:coarse)').matches));
+  async function checkTouchTargets(selector){
+   const targets=page.locator(selector);
+   await targets.first().waitFor();
+   const small=await targets.evaluateAll(elements=>elements.flatMap(element=>{
+    const {width,height}=element.getBoundingClientRect();
+    return width>0&&height>0&&(width<44||height<44)?[element.textContent.trim()]:[];
+   }));
+   assert.deepEqual(small,[],selector);
+  }
+  await visit('/read/O-10.html','#reading .exercise-editor');
+  await checkTouchTargets('#reading details > summary');
+  await visit('/#route','#week-1');
+  await checkTouchTargets('#route-obsidian,#route details > summary');
+  const weekly=page.locator('#week-1').getByText('Открыть задание',{exact:true});
+  await weekly.tap();
+  await page.locator('#week-1').getByText('Возьми новость с графиком',{exact:false}).waitFor();
+  await checkTouchTargets('#week-1 details > summary');
+  await visit('/#practice','#review-export');
+  await checkTouchTargets('#review-export');
+  console.log('WebKit touch: native lesson, weekly practice and export controls meet the 44 CSS pixel target.');
   await visit('/area/E.html','#area-steps li');
   const start=page.locator('#area-start');
   assert.match(await start.getAttribute('href'),readerLink('O-09'));
