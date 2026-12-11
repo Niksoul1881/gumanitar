@@ -24805,5 +24805,14 @@
     "coverage": {
       "K-04": "Раздел Transparent Tests, задача о Линде, сравнение простой и составной формулировок."
     }
+  },
+  {
+    "id": "GOLLWITZER-BRANDSTATTER-INTENTIONS-1997",
+    "title": "Peter M. Gollwitzer, Veronika Brandstätter. Implementation Intentions and Effective Goal Pursuit, 1997",
+    "kind": "экспериментальная статья",
+    "url": "https://sparq.stanford.edu/sites/g/files/sbiybj19021/files/media/file/gollwitzer_brandstatter_1997_-_implementation_intentions_effective_goal_pursuit.pdf#page=6",
+    "coverage": {
+      "K-05": "Исследование 2. Сравнение инструкции о выборе времени и места старта с контролем. Знаменатели среди вернувших отчёт."
+    }
   }
 ]
