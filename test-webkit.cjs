@@ -340,5 +340,67 @@ const mime={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=u
   assert.equal(await oldReader.locator('.reader-load-notice').count(),0);
   console.log('WebKit reader: a retired versioned file links to the current chapter');
   await oldReaderContext.close();
+  const keyContext=await browser.newContext({...devices['iPhone 13']});
+  const keyPage=await keyContext.newPage();
+  const help=keyPage.locator('#shortcut-dialog');
+  const toggle=keyPage.getByRole('checkbox',{name:'Быстрые команды без Ctrl или ⌘'});
+  async function openHelp(){
+   await keyPage.locator('#site-menu-toggle').press('Enter');
+   await keyPage.locator('#open-shortcuts').press('Enter');
+   await help.waitFor();
+  }
+  async function closeHelp(){
+   await help.getByRole('button',{name:'Закрыть',exact:true}).press('Enter');
+   await help.waitFor({state:'hidden'});
+   assert(await keyPage.locator('#site-menu-toggle').evaluate(node=>node===document.activeElement));
+  }
+  await keyPage.goto(origin+'/read/E-01.html');
+  await keyPage.locator('#reading .exercise-editor').first().waitFor();
+  const heading=keyPage.locator('#chapter-title');
+  await heading.focus();
+  await keyPage.keyboard.press('j');
+  assert(await keyPage.evaluate(()=>document.activeElement.matches('#reading h2')));
+  await keyPage.keyboard.press('?');
+  await help.waitFor();
+  assert(await toggle.isChecked());
+  await toggle.press('Space');
+  assert(!await toggle.isChecked());
+  await keyPage.keyboard.press('Escape');
+  await heading.focus();
+  await keyPage.keyboard.press('j');
+  assert(await heading.evaluate(node=>node===document.activeElement));
+  await keyPage.keyboard.press('g');
+  await keyPage.keyboard.press('h');
+  await keyPage.keyboard.press('?');
+  assert(!await help.isVisible());
+  assert.equal(new URL(keyPage.url()).pathname.split('/').pop(),'E-01.html');
+  await keyPage.keyboard.press('Control+k');
+  await keyPage.locator('#command-search[open]').waitFor();
+  await keyPage.keyboard.press('Escape');
+
+  await keyPage.goto(origin+'/#practice-E-01');
+  const flip=keyPage.getByRole('button',{name:'Показать ответ',exact:true});
+  await flip.waitFor();
+  const reviewAnswer=keyPage.locator('#review-answer');
+  await keyPage.locator('.review-flashcard h2').focus();
+  await keyPage.keyboard.press('Space');
+  assert(!await reviewAnswer.isVisible());
+  await flip.press('Enter');
+  await reviewAnswer.waitFor();
+  await keyPage.keyboard.press('3');
+  const grades=()=>keyPage.evaluate(()=>Object.keys(JSON.parse(localStorage.getItem('eg-review-v1')||'{}')).length);
+  assert.equal(await grades(),0);
+  await openHelp();
+  assert(!await toggle.isChecked());
+  await toggle.press('Space');
+  assert(await toggle.isChecked());
+  await keyPage.keyboard.press('3');
+  assert.equal(await grades(),0);
+  await closeHelp();
+  await keyPage.locator('.review-actions button').first().focus();
+  await keyPage.keyboard.press('3');
+  assert.equal(await grades(),1);
+  console.log('Printable shortcuts can be disabled persistently across chapters and reviews; modal keys do not grade, search and normal buttons work.');
+  await keyContext.close();
  }finally{if(browser)await browser.close();server.close();}
 })().catch(err=>{console.error(err);process.exitCode=1;});

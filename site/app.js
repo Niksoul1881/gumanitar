@@ -3,7 +3,8 @@ const d=window.CATALOGUE, $=id=>document.getElementById(id);
 const siteRoot=document.currentScript?.src?new URL('.',document.currentScript.src):null;
 const sitePath=path=>siteRoot?new URL(path,siteRoot).href:path;
 const homePath=()=>siteRoot?.href||location.pathname;
-const personalKeys=['eg-read','eg-reader-v1','eg-position-v1','eg-exercises-v1','eg-review-v1','eg-theme','eg-latest','eg-activity-v1'];
+const characterShortcutKey='eg-character-shortcuts';
+const personalKeys=['eg-read','eg-reader-v1','eg-position-v1','eg-exercises-v1','eg-review-v1','eg-theme','eg-latest','eg-activity-v1',characterShortcutKey];
 
 const activityKey='eg-activity-v1';
 const activityKinds=[[1,'Чтение'],[2,'Повторение'],[4,'Практика']];
@@ -130,6 +131,7 @@ function hydratePersonal(values){
  read=obj('eg-read',read);reader=obj(readerKey,reader);positions=obj(positionKey,positions);
  exerciseAnswers=obj(exerciseKey,exerciseAnswers);reviews=obj(reviewKey,reviews);activity=obj(activityKey,activity);
  if(themeOptions.includes(values['eg-theme']))theme=values['eg-theme'];
+ if(['on','off'].includes(values[characterShortcutKey]))characterShortcuts.checked=values[characterShortcutKey]==='on';
  if(d.chapters[values['eg-latest']])latest=values['eg-latest'];
  applyTheme();updateContinue();renderSaved();updateRoute();
 }
@@ -252,18 +254,25 @@ function updateContinue(){
 updateContinue();
 $('hero-stats').textContent=d.records.length+' тем · '+Object.keys(d.areas).length+' областей · глав доступно: '+Object.keys(d.chapters).length;
 const siteMenu=$('site-menu');
-const shortcuts=$('shortcut-dialog');
+const shortcuts=$('shortcut-dialog'),characterShortcuts=$('character-shortcuts');
+try{characterShortcuts.checked=localStorage.getItem(characterShortcutKey)!=='off';}catch{}
+const revealAnswerLabel=()=>characterShortcuts.checked?'Показать ответ · пробел':'Показать ответ';
+characterShortcuts.onchange=()=>{
+ try{writePersonal({[characterShortcutKey]:characterShortcuts.checked?'on':'off'});}catch{}
+ const answerButton=$('cards').querySelector('[aria-controls="review-answer"]');
+ if(answerButton)answerButton.textContent=revealAnswerLabel();
+};
 let homePrefixAt=-Infinity;
 $('skip-to-main').onclick=e=>{
  e.preventDefault();
  const target=currentMode==='chapter'?$('chapter-title'):$('main');
  target.focus({preventScroll:true});target.scrollIntoView({block:'start'});
 };
-$('open-shortcuts').onclick=()=>{closeSiteMenu();shortcuts.showModal();};
+$('open-shortcuts').onclick=()=>{closeSiteMenu();$('site-menu-toggle').focus({preventScroll:true});shortcuts.showModal();};
 window.addEventListener('keydown',e=>{
  const target=e.target;
  const prefixAt=homePrefixAt;homePrefixAt=-Infinity;
- if(e.altKey||e.ctrlKey||e.metaKey||e.shiftKey&&e.key!=='?'||e.isComposing||e.repeat||document.querySelector('dialog[open]')||
+ if(!characterShortcuts.checked||e.altKey||e.ctrlKey||e.metaKey||e.shiftKey&&e.key!=='?'||e.isComposing||e.repeat||document.querySelector('dialog[open]')||
   target?.isContentEditable||['INPUT','TEXTAREA','SELECT','BUTTON','A','SUMMARY'].includes(target?.tagName))return;
  const key=e.key.toLowerCase(),now=performance.now();
  if((key==='h'||key==='\u0440')&&now-prefixAt<900){e.preventDefault();$('site-home').click();return;}
@@ -2759,7 +2768,7 @@ function renderPractice(advance=false){
  }
  const face=el('article','');face.className='review-flashcard';
  const question=el('h2',card.question);question.tabIndex=-1;
- const flip=el('button','Показать ответ · пробел');flip.type='button';
+ const flip=el('button',revealAnswerLabel());flip.type='button';
  flip.setAttribute('aria-controls','review-answer');flip.setAttribute('aria-expanded','false');
  const answer=el('div','');answer.id='review-answer';answer.hidden=true;activeAnswer=answer;
  const controls=el('div','');controls.className='review-actions';
@@ -2822,7 +2831,7 @@ function renderPractice(advance=false){
  out.append(face);if(advance)question.focus();
 }
 window.addEventListener('keydown',e=>{
- if(currentMode!=='practice'||searchDialog.open||e.altKey||e.ctrlKey||e.metaKey||e.repeat)return;
+ if(currentMode!=='practice'||!characterShortcuts.checked||document.querySelector('dialog[open]')||e.altKey||e.ctrlKey||e.metaKey||e.isComposing||e.repeat)return;
  const target=e.target;
  if(target?.isContentEditable||['INPUT','TEXTAREA','SELECT'].includes(target?.tagName))return;
  if(e.code==='Space'&&showAnswer&&!activeAnswer.hidden)return;
