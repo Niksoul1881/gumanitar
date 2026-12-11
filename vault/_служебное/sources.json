@@ -608,7 +608,7 @@
     "kind": "методическое разъяснение",
     "url": "https://www.ecb.europa.eu/mopo/intro/transmission/html/index.en.html",
     "coverage": {
-      "E-08": "Каналы передачи денежной политики, ожидания и переменные задержки."
+      "E-08": "Кредиты, условия рынков, ожидания и переменные задержки."
     }
   },
   {
@@ -22850,6 +22850,51 @@
     "url": "https://www.federalreserve.gov/econres/notes/feds-notes/an-update-to-measuring-the-u-s-monetary-aggregates-20241112.html",
     "coverage": {
       "E-07": "Причина переноса сберегательных депозитов и различия в составе агрегатов."
+    }
+  },
+  {
+    "id": "E08-REV-REF-02",
+    "title": "Банк Англии — About a rate of general interest",
+    "kind": "Официальное исследование",
+    "url": "https://www.bankofengland.co.uk/quarterly-bulletin/2024/2024/about-a-rate-of-general-interest-how-monetary-policy-transmits",
+    "coverage": {
+      "E-08": "Этапы передачи, финансовые условия и отличия каналов воздействия."
+    }
+  },
+  {
+    "id": "E08-REV-REF-03",
+    "title": "FRED — Effective Federal Funds Rate",
+    "kind": "Первичные данные",
+    "url": "https://fred.stlouisfed.org/data/EFFR",
+    "coverage": {
+      "E-08": "Ежедневные данные эффективной ставки на выбранные даты."
+    }
+  },
+  {
+    "id": "E08-REV-REF-04",
+    "title": "FRED — 10-Year Treasury Constant Maturity Rate",
+    "kind": "Первичные данные",
+    "url": "https://fred.stlouisfed.org/data/DGS10",
+    "coverage": {
+      "E-08": "Дневная доходность ориентира постоянного десятилетнего срока."
+    }
+  },
+  {
+    "id": "E08-REV-REF-05",
+    "title": "ФРС — заявление FOMC от 14 декабря 2022 года",
+    "kind": "Первичный документ",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20221214a.htm",
+    "coverage": {
+      "E-08": "Целевой диапазон 4,25–4,50%."
+    }
+  },
+  {
+    "id": "E08-REV-REF-06",
+    "title": "ФРС — заявление FOMC от 13 декабря 2023 года",
+    "kind": "Первичный документ",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20231213a.htm",
+    "coverage": {
+      "E-08": "Целевой диапазон 5,25–5,50%."
     }
   }
 ]

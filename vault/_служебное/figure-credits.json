@@ -3207,5 +3207,23 @@
     "credit": "Учебная модель. Авторская графика.",
     "url": "https://creativecommons.org/licenses/by/4.0/",
     "license": "CC BY 4.0"
+  },
+  "E-08.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема передачи денежной политики.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
+  },
+  "E-08-fig5-us-rates.svg": {
+    "kind": "data-figure",
+    "credit": "Federal Reserve Bank of St. Louis FRED, EFFR и DGS10. Авторская графика.",
+    "url": "https://fred.stlouisfed.org/data/DGS10",
+    "license": "CC BY 4.0"
+  },
+  "E-08-fig3-present-value.svg": {
+    "kind": "data-figure",
+    "credit": "Учебная модель. Авторская графика.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
   }
 }
