@@ -116,6 +116,29 @@ const mime={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=u
   await visit('/#practice','#review-export');
   await checkTouchTargets('#review-export');
   console.log('WebKit touch: native lesson, weekly practice and export controls meet the 44 CSS pixel target.');
+  for(const [id,shape] of [
+   ['O-10',/3,649.*3,775.*6,227/],
+   ['D-08',/1990.*12,159.*2023.*29,562/],
+   ['P-06',/от 0 до 48.*4 из 4/]
+  ]){
+   await visit('/read/'+id+'.html','#reading .chart-explorer');
+   const graph=page.locator('#reading .chart-explorer').first();
+   await graph.locator(':scope > summary').press('Enter');
+   const overview=graph.locator('.data-overview li').first();
+   await overview.waitFor();
+   assert.match(await overview.innerText(),shape);
+   if(id==='D-08'){
+    await graph.getByRole('checkbox',{name:'Италия'}).uncheck();
+    await graph.locator('.data-overview li').filter({hasText:'Италия'}).waitFor({state:'hidden'});
+    assert(await overview.isVisible());
+   }
+   await graph.getByText('Таблица всех значений',{exact:true}).press('Enter');
+   const headers=graph.getByRole('rowheader');
+   await headers.first().waitFor();
+   if(id==='P-06')assert.equal(await headers.filter({hasText:'Против'}).count(),1);
+   assert.equal(await headers.first().getAttribute('scope'),'row');
+  }
+  console.log('WebKit charts: CSV summaries, series filtering and table row headers verified.');
   await visit('/area/E.html','#area-steps li');
   const start=page.locator('#area-start');
   assert.match(await start.getAttribute('href'),readerLink('O-09'));

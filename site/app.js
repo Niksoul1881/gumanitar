@@ -1501,8 +1501,20 @@ function mountChart(group,id,title,chart){
  const [min,max]=chart.bounds||[Math.min(0,...all),Math.max(0,...all)], span=max-min||1;
  const x=key=>70+(categorical?(key+.5)/rows.length:(key-first)/(last-first))*510, y=v=>207-(v-min)/span*166;
  const fmt=new Intl.NumberFormat('ru-RU',{maximumFractionDigits:3});
+ const overview=el('ul','');overview.className='data-overview';
+ const overviewItems=labels.map((name,i)=>{
+  const observed=rows.filter(row=>Number.isFinite(row[i+1]));
+  const values=observed.map(row=>row[i+1]), low=Math.min(...values), high=Math.max(...values);
+  const describe=row=>dateText(row[0])+' — '+fmt.format(row[i+1]);
+  const endpoints=observed.length===1?[observed[0]]:[observed[0],observed.at(-1)];
+  const range='Диапазон от '+fmt.format(low)+' до '+fmt.format(high)+'.';
+  const span=categorical?'':endpoints.map(describe).join('. ')+'. ';
+  return el('li',name+'. '+span+range+' Наблюдений: '+observed.length+' из '+rows.length+'.');
+ });
+ overview.append(...overviewItems);
+ const overviewHeading=el('p','');overviewHeading.append(el('strong','Кратко о данных'));
  const chartSvg=svgNode('svg',{viewBox:'0 0 640 244',class:'data-plot','aria-hidden':'true'});
- group.append(el('h4',title),el('p',chart.unit+(categorical?' · номера под столбцами указывают порядок категорий в списке.':' · линии соединяют имеющиеся наблюдения.')),chartSvg);
+ group.append(el('h4',title),el('p',chart.unit+(categorical?' · номера под столбцами указывают порядок категорий в списке.':' · линии соединяют имеющиеся наблюдения.')),overviewHeading,overview,chartSvg);
  for(let i=0;i<=4;i++){
   const n=min+span*i/4, cy=y(n);
   chartSvg.append(svgNode('line',{x1:70,x2:580,y1:cy,y2:cy,class:'data-grid'}),svgNode('text',{x:63,y:cy+4,'text-anchor':'end'},fmt.format(n)));
@@ -1566,6 +1578,7 @@ function mountChart(group,id,title,chart){
   const selected=filters.filter(check=>check.checked).length;
   for(const [i,name] of labels.entries()){
    const shown=filters[i].checked;
+   overviewItems[i].hidden=!shown;
    filters[i].disabled=shown&&selected===1&&filters.length>1;
    const observed=Number.isFinite(row[i+1]);
    if(shown)lines[i].removeAttribute?.('hidden');else lines[i].setAttribute('hidden','');
@@ -1607,7 +1620,9 @@ function mountChart(group,id,title,chart){
  table.append(header);
  for(const values of rows){
   const row=el('tr','');
-  values.forEach((value,i)=>row.append(el('td',i?(Number.isFinite(value)?fmt.format(value):'нет данных'):dateText(value))));table.append(row);
+  const axis=el('th',dateText(values[0]));axis.setAttribute('scope','row');row.append(axis);
+  for(const value of values.slice(1))row.append(el('td',Number.isFinite(value)?fmt.format(value):'нет данных'));
+  table.append(row);
  }
  wrap.append(table);details.append(wrap);group.append(details);
 }
