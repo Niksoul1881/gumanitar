@@ -3733,5 +3733,11 @@
     "credit": "Цифровая репродукция первой страницы «Макбета» из Первого фолио, PastelKos, Wikimedia Commons. Размер уменьшен, формат PNG.",
     "url": "https://commons.wikimedia.org/wiki/File%3AFirst-page-first-folio-macbeth.jpg",
     "license": "CC BY-SA 4.0"
+  },
+  "L-22.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема практикума по фрагменту «Вишнёвого сада».",
+    "url": "https://ilibrary.ru/text/472/p.1/index.html",
+    "license": "CC BY 4.0"
   }
 }

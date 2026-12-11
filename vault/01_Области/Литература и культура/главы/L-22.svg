@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="486" viewBox="0 0 760 486" role="img" aria-labelledby="t d">
+<title id="t">Как построить исторический вывод о сцене</title>
+<desc id="d">На входе две независимые дорожки: фрагмент пьесы сообщает, что говорят и делают герои, внешний источник сообщает об историческом порядке. Их соединяет проверяемый аргумент. Вывод ограничивают альтернативной трактовкой и недостающими данными.</desc>
+<rect width="760" height="486" rx="22" fill="#faf6eb"/>
+<g font-family="system-ui,sans-serif" fill="#302c23">
+<text x="35" y="58" font-size="31" font-weight="700">Как проверить историческое чтение</text>
+<text x="36" y="93" font-size="20">Две дорожки свидетельств сходятся в аргументе</text>
+<rect x="35" y="130" width="329" height="99" rx="15" fill="#e1e9e3"/>
+<rect x="396" y="130" width="329" height="99" rx="15" fill="#f3e4ce"/>
+<text x="55" y="165" font-size="22" font-weight="700">1. Видимая деталь</text>
+<text x="55" y="198" font-size="18">Реплика, ремарка, действие</text>
+<text x="416" y="165" font-size="22" font-weight="700">2. Внешний источник</text>
+<text x="416" y="198" font-size="18">Документ и его точный вопрос</text>
+<path d="M200 229v27h180v24m180-51v27H380m-7 18 7 6 7-6" fill="none" stroke="#48665c" stroke-width="3"/>
+<rect x="131" y="282" width="498" height="67" rx="15" fill="#e1e9e3"/>
+<text x="151" y="310" font-size="22" font-weight="700">3. Объяснённая связь</text>
+<text x="151" y="334" font-size="17">Как именно исторический факт меняет чтение</text>
+<path d="M380 349v23m-7-6 7 6 7-6" fill="none" stroke="#48665c" stroke-width="3"/>
+<rect x="131" y="374" width="498" height="67" rx="15" fill="#f3e4ce"/>
+<text x="151" y="402" font-size="22" font-weight="700">4. Предел вывода</text>
+<text x="151" y="426" font-size="17">Альтернатива и недостающие данные</text>
+<text x="35" y="469" font-size="16">Авторская схема · CC BY 4.0</text>
+</g></svg>
