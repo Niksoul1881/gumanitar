@@ -2577,7 +2577,8 @@
     "url": "https://classics.mit.edu/Aristotle/poetics.2.2.html",
     "kind": "первичный источник",
     "coverage": {
-      "L-09": "Гл. XVI. Разные способы узнавания, включая возникновение из событий."
+      "L-09": "Гл. XVI. Разные способы узнавания, включая возникновение из событий.",
+      "L-04": "Гл. XV. Развязка из действия, пример Медеи и допустимая роль машины для событий вне действия."
     }
   },
   {
@@ -25196,6 +25197,15 @@
     "url": "https://dickinson.hykucommons.org/downloads/76aefe25-9385-4b1f-b842-69469b5c1ef2?locale=en#page=1",
     "coverage": {
       "G-09": "Панель 1 729 студентов, 28 университетов и шесть стран, два показателя европейской идентификации."
+    }
+  },
+  {
+    "id": "L04-EURIPIDES-MEDEA-CHS",
+    "title": "Euripides. Medea, Center for Hellenic Studies",
+    "kind": "первичный текст в переводе",
+    "url": "https://www-current.chs.harvard.edu/primary-source/euripides-medea/",
+    "coverage": {
+      "L-04": "Условия Эгея, строки 724–730, упоминание родства около 1255 и колесница около 1320."
     }
   }
 ]
