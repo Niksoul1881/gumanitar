@@ -25561,5 +25561,14 @@
     "coverage": {
       "M-06": "Проверка того, как назначалось воздействие и насколько убедительна случайность назначения."
     }
+  },
+  {
+    "id": "S19-UNDESA-SOCIAL-EXCLUSION",
+    "title": "UN DESA. Report on the World Social Situation 2016: Leaving no one behind",
+    "kind": "Обзор ООН",
+    "url": "https://desapublications.un.org/publications/report-world-social-situation-2016-leaving-no-one-behind-imperative-inclusive",
+    "coverage": {
+      "S-19": "Разные области социального исключения и ограничения доступа к возможностям и участию."
+    }
   }
 ]
