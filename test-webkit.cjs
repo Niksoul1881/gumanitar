@@ -142,6 +142,12 @@ const mime={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=u
     window.initialReaderParagraph===document.querySelector('#reading > p')),
     'The initial paragraph was replaced during reader setup: '+id);
    assert.equal(await page.locator('#reading .exercise-editor').count(),20);
+   assert.equal(await page.locator('#reading .exercise-editor textarea').count(),0);
+   const answer=page.locator('#reading .exercise-editor').first();
+   await answer.locator('summary').tap();
+   await answer.getByRole('textbox',{name:'Свой ответ'}).waitFor();
+   assert.equal(await page.locator('#reading .exercise-editor textarea').count(),1);
+   await answer.getByRole('textbox',{name:'Свой ответ'}).fill('Проверка раскрытого ответа');
   }
   console.log('WebKit direct reader: original first paragraph survives full lesson setup');
 
@@ -185,6 +191,17 @@ const mime={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=u
   assert.equal(new URL(page.url()).hash,'#area-E');
   await visit('/read/E-01.html?webkit-offline=1','.chapter-quiz');
   assert.equal(new URL(page.url()).hash,'#E-01');
+  assert.equal(await page.locator('#reading .exercise-editor textarea').count(),0);
+  const offlineExercise=page.locator('#reading .exercise-editor').first();
+  await offlineExercise.locator('summary').tap();
+  const field=offlineExercise.getByRole('textbox',{name:'Свой ответ'});
+  await field.fill('Ответ без сети');
+  await offlineExercise.getByRole('button',{name:'Сохранить ответ'}).tap();
+  assert.match(await offlineExercise.locator('summary').innerText(),/Ответ сохранён/);
+  await visit('/read/E-01.html?webkit-offline-answer=1','.exercise-editor');
+  assert.equal(await page.locator('#reading .exercise-editor textarea').count(),0);
+  await offlineExercise.locator('summary').tap();
+  assert.equal(await field.inputValue(),'Ответ без сети');
   await page.locator('#lesson-review-link').tap();
   await page.locator('.review-flashcard').waitFor();
   const graded=await page.locator('.review-flashcard h2').textContent();

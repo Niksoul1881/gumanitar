@@ -640,14 +640,23 @@ try{
  if(saved&&typeof saved==='object'&&!Array.isArray(saved))exerciseAnswers=saved;
 }catch{}
 function exerciseEditor(id,slot,question){
- const key=JSON.stringify([id,question]), editor=el('details',''), label=el('label','Свой ответ');
+ const key=JSON.stringify([id,question]), editor=el('details','');
+ const value=exerciseAnswers[key]?.text||'';
+ const summary=el('summary',value?'Ответ сохранён · изменить':'Записать свой ответ');
+ editor.className='exercise-editor';editor.append(summary);
+ editor.ontoggle=()=>{
+  if(!editor.open)return;
+  editor.ontoggle=null;
+  mountExerciseForm(editor,summary,key,id,slot,question);
+ };
+ return editor;
+}
+function mountExerciseForm(editor,summary,key,id,slot,question){
+ const label=el('label','Свой ответ');
  const field=el('textarea',''), save=el('button','Сохранить ответ'), status=el('p','');
- const summary=el('summary','Записать свой ответ');
- editor.className='exercise-editor';
  field.rows=3;field.maxLength=12000;field.id='exercise-'+id+'-'+slot;
  label.htmlFor=field.id;
  field.value=exerciseAnswers[key]?.text||'';
- summary.textContent=field.value?'Ответ сохранён · изменить':'Записать свой ответ';
  status.setAttribute('role','status');
  status.textContent='Ответ хранится только в этом браузере.';
  save.type='button';
@@ -661,8 +670,7 @@ function exerciseEditor(id,slot,question){
   status.textContent=text?'Ответ сохранён.':'Сохранённый ответ удалён.';
  };
  field.addEventListener('input',()=>{status.textContent='Есть несохранённые изменения.';});
- editor.append(summary,label,field,save,status);
- return editor;
+ editor.append(label,field,save,status);
 }
 function addOutlineStop(outline, heading, title){
  const jump=el('button',title);jump.type='button';

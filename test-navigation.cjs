@@ -431,13 +431,21 @@ console.log('Historical atlas: four dated CShapes layers and comparison mode pas
 location.hash='#A-02';handlers.hashchange();
 const exercise=()=>get('reading').children.find(e=>e.className==='exercise-editor');
 assert(get('reading').children.filter(e=>e.className==='exercise-editor').length>=20);
-exercise().children[2].value='observed behavior';
+const openExercise=()=>{
+ const editor=exercise();assert.equal(editor.children.length,1);
+ editor.ontoggle();assert.equal(editor.children.length,1);
+ editor.open=true;editor.ontoggle();assert.equal(editor.children.length,5);
+ assert.equal(editor.ontoggle,null);
+ return editor;
+};
+openExercise().children[2].value='observed behavior';
 exercise().children[3].onclick();
 assert.equal(Object.values(JSON.parse(saved.get('eg-exercises-v1')))[0].text,'observed behavior');
 location.hash='#progress';handlers.hashchange();
 assert(get('progress-journal').children.some(e=>e.className==='journal-exercises'));
 location.hash='#A-02';handlers.hashchange();
-assert.equal(exercise().children[2].value,'observed behavior');
+assert.equal(exercise().children[0].textContent,'Ответ сохранён · изменить');
+assert.equal(openExercise().children[2].value,'observed behavior');
 exercise().children[2].value='';exercise().children[3].onclick();
 assert.equal(Object.keys(JSON.parse(saved.get('eg-exercises-v1'))).length,0);
 console.log('Exercise answers: save, journal, restore and delete passed');
