@@ -5217,15 +5217,13 @@
     "title": "ООН. The journey of a Security Council resolution",
     "kind": "официальное разъяснение",
     "url": "https://www.un.org/en/delegate/explainer-journey-un-security-council-resolution",
-    "coverage": {
-      "O-11": "Порог голосов и действие вето постоянного члена."
-    }
+    "coverage": {}
   },
   {
     "id": "ZACC-NKANDLA-2016",
     "title": "Конституционный суд ЮАР. EFF v Speaker [2016] ZACC 11",
     "kind": "судебное решение",
-    "url": "https://www.saflii.org/za/cases/ZACC/2016/11.pdf",
+    "url": "https://www.pprotect.org/sites/default/files/Landmark%20judgment/ConCourt%20EFF%20vs%20%20Speaker%20and%20others.pdf#page=2",
     "coverage": {
       "O-11": "Обязательность мер Public Protector и необходимость их надлежащего судебного оспаривания."
     }
@@ -20540,7 +20538,8 @@
     "kind": "источниковая справка",
     "url": "https://main.un.org/securitycouncil/en/content/voting-system",
     "coverage": {
-      "G-10": "Необходимое число голосов и отличие отрицательного голоса и воздержания."
+      "G-10": "Необходимое число голосов и отличие отрицательного голоса и воздержания.",
+      "O-11": "Девять голосов «за», вето и эффект воздержания постоянного члена."
     }
   },
   {
@@ -24733,6 +24732,15 @@
     "url": "https://fred.stlouisfed.org/data/APU0000708111",
     "coverage": {
       "O-10": "Сверка восьми месячных значений с ноября 2024 по июнь 2025 для рисунка 5."
+    }
+  },
+  {
+    "id": "IRISH-REFERENDUM-36-COMMISSION-REPORT",
+    "title": "Ирландия · отчёт комиссии по референдуму 25 мая 2018 года",
+    "kind": "официальный отчёт",
+    "url": "https://cdn.electoralcommission.ie/app/uploads/2025/07/10153723/36th-RefCom-Report.pdf#page=4",
+    "coverage": {
+      "O-11": "Явка 64,13 % и отличие участия от поддержки поправки."
     }
   }
 ]
