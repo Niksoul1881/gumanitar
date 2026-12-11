@@ -824,7 +824,7 @@
     "kind": "обзор научных вкладов",
     "url": "https://www.nobelprize.org/uploads/2024/10/popular-economicsciencesprize2024.pdf",
     "coverage": {
-      "E-25": "Институциональное объяснение долгосрочных различий и пример Ногалеса."
+      "E-25": "Ногалес как иллюстрация на границе и описание исследований институтов."
     }
   },
   {
@@ -832,9 +832,7 @@
     "title": "GDP per capita, PPP (current international $)",
     "kind": "набор данных и карта",
     "url": "https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.CD",
-    "coverage": {
-      "E-25": "Сопоставление выпуска на душу в общем году и ограничения текущих международных долларов."
-    }
+    "coverage": {}
   },
   {
     "id": "IMF-DUTCH-DISEASE",
@@ -23757,6 +23755,69 @@
     "url": "https://databank.worldbank.org/metadataglossary/world-development-indicators/series/DT.DOD.DSTC.IR.ZS",
     "coverage": {
       "E-24": "Определения исходного краткосрочного долга и резервов с золотом."
+    }
+  },
+  {
+    "id": "E25-REV-REF-01",
+    "title": "Всемирный банк. GDP per capita, PPP (constant 2021 international $)",
+    "kind": "Первичные данные",
+    "url": "https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD?locations=GH-KR",
+    "coverage": {
+      "E-25": "Ряд 1990–2024 по Гане и Республике Корея, NY.GDP.PCAP.PP.KD."
+    }
+  },
+  {
+    "id": "E25-REV-REF-03",
+    "title": "Melissa Dell. The Persistent Effects of Peru’s Mining Mita",
+    "kind": "Эмпирическое исследование",
+    "url": "https://doi.org/10.3982/ECTA8121",
+    "coverage": {
+      "E-25": "Метод сравнения около исторической границы, потребление и показатели здоровья детей."
+    }
+  },
+  {
+    "id": "E25-REV-REF-04",
+    "title": "Acemoglu, Johnson, Robinson. The Colonial Origins of Comparative Development",
+    "kind": "Эмпирическое исследование",
+    "url": "https://doi.org/10.1257/aer.91.5.1369",
+    "coverage": {
+      "E-25": "Использование оценок смертности для аргумента об историческом устройстве институтов."
+    }
+  },
+  {
+    "id": "E25-REV-REF-05",
+    "title": "David Albouy. The Colonial Origins of Comparative Development: Comment",
+    "kind": "Научная дискуссия",
+    "url": "https://doi.org/10.1257/aer.102.6.3059",
+    "coverage": {
+      "E-25": "Проверка сопоставимости наблюдений и чувствительности результатов."
+    }
+  },
+  {
+    "id": "E25-REV-REF-06",
+    "title": "Acemoglu, Johnson, Robinson. The Colonial Origins of Comparative Development: Reply",
+    "kind": "Научная дискуссия",
+    "url": "https://doi.org/10.1257/aer.102.6.3077",
+    "coverage": {
+      "E-25": "Ответ на альтернативную кодировку данных и проверки устойчивости."
+    }
+  },
+  {
+    "id": "E25-REV-REF-07",
+    "title": "Nunn, Wantchekon. The Slave Trade and the Origins of Mistrust in Africa",
+    "kind": "Эмпирическое исследование",
+    "url": "https://doi.org/10.1257/aer.101.7.3221",
+    "coverage": {
+      "E-25": "Историческая экспозиция и измеряемое доверие, различение механизмов."
+    }
+  },
+  {
+    "id": "E25-REV-REF-08",
+    "title": "Gallup, Sachs, Mellinger. Geography and Economic Development",
+    "kind": "Эмпирическое исследование",
+    "url": "https://www.nber.org/papers/w6849",
+    "coverage": {
+      "E-25": "Транспортные издержки, бремя болезней и сельское хозяйство как разные каналы."
     }
   }
 ]

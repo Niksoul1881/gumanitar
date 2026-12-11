@@ -3461,5 +3461,17 @@
     "credit": "Всемирный банк, DT.DOD.DSTC.IR.ZS, авторская графика.",
     "url": "https://data.worldbank.org/indicator/DT.DOD.DSTC.IR.ZS?locations=MX",
     "license": "CC BY 4.0"
+  },
+  "E-25.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема измеряемых механизмов.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
+  },
+  "E-25-fig5-gdp-ppp.svg": {
+    "kind": "data-figure",
+    "credit": "Всемирный банк, NY.GDP.PCAP.PP.KD, авторская графика.",
+    "url": "https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD?locations=GH-KR",
+    "license": "CC BY 4.0"
   }
 }
