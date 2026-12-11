@@ -3739,5 +3739,123 @@
     "credit": "Авторская схема практикума по фрагменту «Вишнёвого сада».",
     "url": "https://ilibrary.ru/text/472/p.1/index.html",
     "license": "CC BY 4.0"
+  },
+  "M-01.svg": {
+    "kind": "illustrative",
+    "credit": "Авторская схема проекта. От наблюдения к гипотезам и различающей проверке.",
+    "url": "https://github.com/Niksoul1881/gumanitar/commit/bf0aeec352babb1c944e1d0c38f74a4700fda320"
+  },
+  "M-04.svg": {
+    "kind": "illustrative",
+    "credit": "Авторская схема проекта. Как меняется состав группы от совокупности до ответивших.",
+    "url": "https://github.com/Niksoul1881/gumanitar/commit/a8f637cfc5985a11aae8bff0a9cf0addcd20229e"
+  },
+  "M-05.svg": {
+    "kind": "illustrative",
+    "credit": "Авторская схема проекта. Три возможных объяснения наблюдаемой связи.",
+    "url": "https://github.com/Niksoul1881/gumanitar/commit/50152587312397605b8cfe95cf2893d99356d060"
+  },
+  "M-06.svg": {
+    "kind": "illustrative",
+    "credit": "Авторская схема проекта с условными числами. Разность разностей, не результат исследования.",
+    "url": "https://github.com/Niksoul1881/gumanitar/commit/04c1039785505ad2634149191e02fd0f011d22b1"
+  },
+  "M-08.svg": {
+    "kind": "illustrative",
+    "credit": "Авторская схема проекта. Как сопоставлять интервью, документы и следы механизма.",
+    "url": "https://github.com/Niksoul1881/gumanitar/commit/5bb1ae66035af715dddf6df761d36738e5da4b3c"
+  },
+  "M-09.svg": {
+    "kind": "illustrative",
+    "credit": "Авторский учебный тайминг проекта, не рекомендации автора первоисточника по минутам.",
+    "url": "https://github.com/Niksoul1881/gumanitar/commit/5ee73f445140230e6e66249046da31f2cc8e5d7a",
+    "references": [
+      {
+        "label": "С. Кешав · метод трёх проходов",
+        "url": "https://cs.uwaterloo.ca/~brecht/courses/Perf-Eval-Shared/readings/keshav-paper-reading.pdf"
+      }
+    ]
+  },
+  "M-14.svg": {
+    "kind": "illustrative",
+    "credit": "Авторская схема проекта. Порядок проверки числа от тезиса до пересчёта.",
+    "url": "https://github.com/Niksoul1881/gumanitar/commit/1b22293f174570b4063553090cdd12112630609d"
+  },
+  "M-15.svg": {
+    "kind": "illustrative",
+    "credit": "Авторский учебный пример проекта. Вероятности условные, не наблюдаемые данные.",
+    "url": "https://github.com/Niksoul1881/gumanitar/commit/10a4b34bfc71f81d2bcdfa074fe68903d96fb20b"
+  },
+  "M-18.svg": {
+    "kind": "illustrative",
+    "credit": "Авторская хронология проекта. Расстояния между датами условны.",
+    "url": "https://github.com/Niksoul1881/gumanitar/commit/6a303287424880e554806bd56fd9a2f51d0c9792",
+    "references": [
+      {
+        "label": "CDC · Таскиги, 1932–1972",
+        "url": "https://www.cdc.gov/tuskegee/about/timeline.html"
+      },
+      {
+        "label": "HHS · Белмонтский доклад, 1979",
+        "url": "https://www.hhs.gov/ohrp/regulations-and-policy/belmont-report/read-the-belmont-report/index.html"
+      },
+      {
+        "label": "Science · проект репликаций, 2015",
+        "url": "https://doi.org/10.1126/science.aac4716"
+      },
+      {
+        "label": "National Academies · доклад 2019 года",
+        "url": "https://www.nationalacademies.org/read/25303/chapter/3"
+      }
+    ]
+  },
+  "O-02.svg": {
+    "kind": "illustrative",
+    "credit": "Авторские вычисленные сетки проекта. Условные участки на сфере, без государственных границ.",
+    "url": "https://github.com/Niksoul1881/gumanitar/commit/0e29976a25278377e292fc02cc3a4cae4095f0c4"
+  },
+  "O-03.svg": {
+    "kind": "illustrative",
+    "credit": "Авторский график проекта. Один набор учебных чисел на двух вертикальных шкалах.",
+    "url": "https://github.com/Niksoul1881/gumanitar/commit/245ca2f628e41b986284f2f9641def6f589c3d21"
+  },
+  "O-06.svg": {
+    "kind": "illustrative",
+    "credit": "Авторский отбор исторических ориентиров проекта. Даты приблизительны, интервалы не пропорциональны времени.",
+    "url": "https://github.com/Niksoul1881/gumanitar/commit/345dc4fc3295315e9e271c08d226e15c54ca7f8f",
+    "references": [
+      {
+        "label": "OpenStax · история до 1500 года",
+        "url": "https://openstax.org/books/world-history-volume-1/pages/index"
+      },
+      {
+        "label": "OpenStax · история с 1400 года",
+        "url": "https://openstax.org/books/world-history-volume-2/pages/index"
+      },
+      {
+        "label": "Библиотека Конгресса · сети Индийского океана",
+        "url": "https://guides.loc.gov/africa-in-the-indian-ocean-world"
+      }
+    ]
+  },
+  "O-07.svg": {
+    "kind": "illustrative",
+    "credit": "Авторская схема проекта. Кто принимает, исполняет и пересматривает решения.",
+    "url": "https://github.com/Niksoul1881/gumanitar/commit/c266517597f7768d106c1b5463ad9fc23a8931e3"
+  },
+  "O-08.svg": {
+    "kind": "illustrative",
+    "credit": "Авторская схема проекта. Связи, нормы и правила в учебном примере двора.",
+    "url": "https://github.com/Niksoul1881/gumanitar/commit/9e56f3917ba1ff00402d01ec06e69aaa893b011e"
+  },
+  "O-09.svg": {
+    "kind": "illustrative",
+    "credit": "Авторская схема проекта. Три функции денег на бытовых примерах.",
+    "url": "https://github.com/Niksoul1881/gumanitar/commit/6e94d1de29608b3833d840c03ced6d9de528ef9a"
+  },
+  "O-15.svg": {
+    "kind": "illustrative",
+    "credit": "Авторская карта областей по оглавлению энциклопедии, не классификация научных дисциплин.",
+    "url": "https://github.com/Niksoul1881/gumanitar/commit/4fbbf629b008af15578dc59952f6fd092ae4731e"
   }
 }

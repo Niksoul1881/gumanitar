@@ -228,6 +228,13 @@ for name, credit in figure_credits.items():
             or not credit["credit"] or not credit["url"].startswith("https://")
             or credit["kind"] == "scheme" and not credit.get("license")):
         raise ValueError(f"Unverified or unused figure credit: {name}")
+    references = credit.get("references", [])
+    if not isinstance(references, list) or any(
+        not isinstance(ref, dict) or not isinstance(ref.get("label"), str) or not ref["label"].strip()
+        or not isinstance(ref.get("url"), str) or not ref["url"].startswith("https://")
+        for ref in references
+    ):
+        raise ValueError(f"Invalid source references for figure: {name}")
 with (root / "figure-inventory.csv").open("w", encoding="utf-8", newline="") as stream:
     writer = csv.writer(stream, lineterminator="\n")
     writer.writerow(["asset", "chapters", "provenance", "credit", "source", "license"])
