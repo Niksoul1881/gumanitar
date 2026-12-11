@@ -25624,5 +25624,23 @@
     "coverage": {
       "H-24": "С. 599, 609–611. Механизация прядения и ткачества, оценки численности ручных ткачей и их реальных заработков."
     }
+  },
+  {
+    "id": "E24-BIS-EURODOLLAR-LONDON",
+    "title": "BIS. A shift in London’s eurodollar market",
+    "kind": "Банковская статистика и обзор",
+    "url": "https://www.bis.org/publications/shift-london-s-eurodollar-market_1.pdf#page=2",
+    "coverage": {
+      "E-24": "Долларовые депозиты вне США и историческая роль Лондона."
+    }
+  },
+  {
+    "id": "E24-BIS-GLOBAL-REACH-CURRENCIES",
+    "title": "BIS. International finance through the lens of BIS statistics: the global reach of currencies",
+    "kind": "Банковская статистика и обзор",
+    "url": "https://www.bis.org/publications/qr-202406/international-finance-through-lens-bis-statistics-global-reach-currencies",
+    "coverage": {
+      "E-24": "Различие валюты, места учёта и страны банка, краткосрочное финансирование и риск продления."
+    }
   }
 ]
