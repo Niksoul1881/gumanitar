@@ -275,5 +275,93 @@
     "sources": [
       "O10-V3-02"
     ]
+  },
+  "D-04-fig4-chicago": {
+    "chapter": "D-04",
+    "file": "D-04-chicago-census.csv",
+    "unit": "чел.",
+    "labels": [
+      "Население в границах каждой переписи"
+    ],
+    "sources": [
+      "D04-REV-REF-03"
+    ],
+    "scope": "lesson"
+  },
+  "E-20-fig5-world-trade": {
+    "chapter": "E-20",
+    "file": "E-20-world-trade-wdi.csv",
+    "unit": "% мирового ВВП",
+    "labels": [
+      "Мировая торговля товарами и услугами"
+    ],
+    "sources": [
+      "E20-REV-REF-03"
+    ],
+    "scope": "lesson"
+  },
+  "E-24-fig5-mexico-debt-reserves": {
+    "chapter": "E-24",
+    "file": "E-24-mexico-debt-reserves-wdi.csv",
+    "unit": "% международных резервов",
+    "labels": [
+      "Краткосрочный внешний долг Мексики"
+    ],
+    "sources": [
+      "E24-REV-REF-05"
+    ],
+    "scope": "lesson"
+  },
+  "E-26-fig5-norway-rents": {
+    "chapter": "E-26",
+    "file": "E-26-norway-oil-gas-rents-wdi.csv",
+    "unit": "% ВВП Норвегии",
+    "labels": [
+      "Нефтяная рента",
+      "Газовая рента"
+    ],
+    "sources": [
+      "E26-REV-REF-05",
+      "E26-REV-REF-06"
+    ],
+    "scope": "lesson"
+  },
+  "E-31-fig3-macro": {
+    "chapter": "E-31",
+    "file": "E-31-us-macro.csv",
+    "unit": "%",
+    "labels": [
+      "Годовая потребительская инфляция",
+      "Среднегодовая безработица"
+    ],
+    "sources": [
+      "E31-REV-09",
+      "E31-REV-10"
+    ],
+    "scope": "lesson"
+  },
+  "H-37-fig2-rollout": {
+    "chapter": "H-37",
+    "file": "H-37-rollout.csv",
+    "unit": "% производственных бригад",
+    "labels": [
+      "Доля бригад на семейном подряде"
+    ],
+    "sources": [
+      "H37-REV-01"
+    ],
+    "scope": "lesson"
+  },
+  "S-11": {
+    "chapter": "S-11",
+    "file": "S-11-bls.csv",
+    "unit": "% медианы недельного заработка мужчин",
+    "labels": [
+      "Медиана недельного заработка женщин"
+    ],
+    "sources": [
+      "BLS-WOMENS-EARNINGS-2023"
+    ],
+    "scope": "lesson"
   }
 }

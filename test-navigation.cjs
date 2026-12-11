@@ -36,10 +36,14 @@ assert.equal(env.window.CATALOGUE.sourceIds,undefined);
 for(const name of [...Object.values(env.window.CATALOGUE.chapters),...Object.values(env.window.CATALOGUE.payloads)])vm.runInContext(fs.readFileSync('site/'+name,'utf8'),env);
 vm.runInContext(fs.readFileSync('site/app.js','utf8'),env);
 assert.match(env.window.CATALOGUE.payloads.chartData,/^data\/chartData\.[0-9a-f]{12}\.js$/);
-for(const [id,chart] of Object.entries(env.window.CATALOGUE.charts)){
+const chapterCharts=Object.values(env.window.LESSON_FIGURES).flatMap(figures=>
+ Object.entries(figures).filter(([,figure])=>figure.chart).map(([name,figure])=>[name.replace(/\.svg$/,''),figure.chart]));
+assert(chapterCharts.length>=7);
+assert(chapterCharts.every(([id])=>!env.window.CATALOGUE.charts[id]),'New chart metadata must not enlarge the shared catalogue');
+for(const [id,chart] of [...Object.entries(env.window.CATALOGUE.charts),...chapterCharts]){
  assert.equal(chart.rows,undefined,'Catalogue must not carry a second copy of chart observations');
  assert.equal(chart.raw,undefined,'Catalogue must defer the CSV');
- const rows=JSON.parse(vm.runInContext('JSON.stringify(chartRows(fullChart('+JSON.stringify(id)+')))',env));
+ const rows=JSON.parse(vm.runInContext('JSON.stringify(chartRows(fullChart('+JSON.stringify(id)+','+JSON.stringify(chart)+')))',env));
  const csv=new Map(env.window.ENCYCLOPEDIA_DATA.chartData).get(id).trim().split(/\r?\n/).slice(1).map(row=>row.split(','));
  if(chart.series){
   const years=Array.from(new Set(csv.map(row=>Number(row[1])))).sort((a,b)=>a-b);

@@ -170,6 +170,9 @@ for id, chart in charts.items():
     chapter = chart.get("chapter", id)
     assert f"]({id}.svg)" in chapters[chapter]
     period = chart.get("period", "year")
+    if chart.get("scope") is not None:
+        assert chart["scope"] == "lesson" and chart.get("chapter") in chapters
+
     assert period in {"year", "month"}
     dataset, = (vault / "01_Области").rglob(chart["file"])
     raw = dataset.read_text(encoding="utf-8")
@@ -252,6 +255,9 @@ for name, lesson_ids in figure_chapters.items():
         info["variants"] = media_previews[name]
     if name in figure_credits:
         info["credit"] = figure_credits[name]
+    if name.endswith(".svg") and (plot := charts.get(name.removesuffix(".svg"))) and plot.get("scope") == "lesson":
+        assert set(lesson_ids) == {plot["chapter"]}
+        info["chart"] = {key: value for key, value in plot.items() if key not in {"raw", "scope"}}
     if name in generated_figures:
         info["mermaid"] = True
     for lesson_id in sorted(lesson_ids):
@@ -376,7 +382,7 @@ payloads["areaChecks"] = write_payload("areaChecks", [[code, guide["checks"]] fo
 
 palette = json.loads((root / "area-palette.json").read_text(encoding="utf-8"))
 assert set(palette) == set(areas) and all(re.fullmatch(r"#[0-9A-Fa-f]{6}", color) for color in palette.values())
-data = {"areaPalette": palette, "areaGuides": {code: {"why": guide["why"]} for code, guide in area_guides.items()}, "reviewCounts": Counter(c["chapter"] for c in cards), "reviewHashes": review_hash_deltas, "dailyCards": daily_cards, "fullText": search_entry, "people": people, "debates": debate_index, "books": list(books.values()), "payloads": payloads, "charts": charts, "terms": term_index, "timeline": timeline, "assessment": assessment, "areas": areas, "chapters": lesson_index, "records": [{key: value for key, value in record.items() if key != "visual"} for record in records.values()], "weeks": weeks, "standaloneSourceIds": standalone_source_ids}
+data = {"areaPalette": palette, "areaGuides": {code: {"why": guide["why"]} for code, guide in area_guides.items()}, "reviewCounts": Counter(c["chapter"] for c in cards), "reviewHashes": review_hash_deltas, "dailyCards": daily_cards, "fullText": search_entry, "people": people, "debates": debate_index, "books": list(books.values()), "payloads": payloads, "charts": {id: chart for id, chart in charts.items() if chart.get("scope") != "lesson"}, "terms": term_index, "timeline": timeline, "assessment": assessment, "areas": areas, "chapters": lesson_index, "records": [{key: value for key, value in record.items() if key != "visual"} for record in records.values()], "weeks": weeks, "standaloneSourceIds": standalone_source_ids}
 (root/"site/catalogue.js").write_text("window.CATALOGUE = " + json.dumps(data, ensure_ascii=False, separators=(",", ":")) + ";\n", encoding="utf-8")
 public_base = "https://niksoul1881.github.io/gumanitar/"
 site_dir = root / "site"
