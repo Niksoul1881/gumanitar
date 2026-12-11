@@ -126,8 +126,9 @@ def render(vault):
     weekly = ["# Маршрут на 12 недель", "", link("К стартовой странице", START), "",
               "| Неделя | Основной трек | Параллельно | Практика |", "|---|---|---|---|"]
     for row in weeks:
+        practice = Path("06_Практика") / f"Неделя-{row['week']:02d}.md"
         weekly.append(f"| {row['week']} | {chapter_links(row['main'])} | "
-                      f"{chapter_links(row['parallel'])} | {row['practice']} |")
+                      f"{chapter_links(row['parallel'])} | {link(row['practice'], practice)} |")
     weekly += ["", f"На последней неделе выполни {link('контрольную записку', Path('06_Практика/Неделя-12.md'))}.",
                "Потом выбери следующую область на стартовой странице и начни с её первой ступени "
                "или с главы, для которой уже знаешь нужные понятия."]
