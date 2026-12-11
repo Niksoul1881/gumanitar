@@ -131,17 +131,17 @@ E-26.svg,E-26,data-figure,"Учебный расчёт остатка по эк�
 E-27-fig5-gini.svg,E-27,data-figure,"Всемирный банк, SI.POV.GINI, авторская графика.",https://data.worldbank.org/indicator/SI.POV.GINI?locations=FR-US,CC BY 4.0,,specified
 E-27.svg,E-27,data-figure,"Учебные кривые Лоренца, авторская графика.",https://creativecommons.org/licenses/by/4.0/,CC BY 4.0,,specified
 E-28-fig2-asia.svg,E-28,data-figure,"Авторский график по исторической таблице 3.1 МВФ, 2003.",https://www.elibrary.imf.org/display/book/9781589062085/C3.xml,,,not-recorded
-E-28-fig3-covid.svg,E-28,data-figure,"Авторский график квартального индекса BEA / FRED, GDPC1.",https://fred.stlouisfed.org/data/GDPC1,,,not-recorded
+E-28-fig3-covid.svg,E-28,data-figure,"Авторский график квартального индекса BEA / FRED, GDPC1.",https://fred.stlouisfed.org/data/GDPC1,Данные ряда FRED — Public Domain: Citation Requested.,https://fred.stlouisfed.org/legal/#iii-use-of-data-with-copyright-restrictions,partial
 E-28-mmd1.svg,E-28,scheme,Авторская хронология по источникам четырёх случаев.,https://www.federalreservehistory.org/essays/great-depression,,,not-recorded
 E-28-mmd2.svg,E-28,scheme,Авторская схема двух каналов кассового разрыва.,https://www.federalreservehistory.org/essays/great-recession-and-its-aftermath,,,not-recorded
 E-28-mmd3.svg,E-28,scheme,Авторская схема критериев восстановления.,https://www.nber.org/news/business-cycle-dating-committee-announcement-july-19-2021,,,not-recorded
-E-28.svg,E-28,data-figure,"Авторский график реального ВВП США по BEA / FRED, GDPCA.",https://fred.stlouisfed.org/data/GDPCA,,,not-recorded
-E-29-fig2-cpi.svg,E-29,data-figure,"Авторский график годовой инфляции по WDI, логарифмическая шкала.",https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=RU,,,not-recorded
-E-29-fig4-level.svg,E-29,data-figure,Авторский график индекса уровня реального выпуска по WDI.,https://data.worldbank.org/indicator/NY.GDP.MKTP.KD?locations=RU,,,not-recorded
+E-28.svg,E-28,data-figure,"Авторский график реального ВВП США по BEA / FRED, GDPCA.",https://fred.stlouisfed.org/data/GDPCA,Данные ряда FRED — Public Domain: Citation Requested.,https://fred.stlouisfed.org/legal/#iii-use-of-data-with-copyright-restrictions,partial
+E-29-fig2-cpi.svg,E-29,data-figure,"Авторский график годовой инфляции по WDI, логарифмическая шкала.",https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=RU,Данные ряда WDI — CC BY 4.0 с условиями Всемирного банка.,https://data.worldbank.org/summary-terms-of-use,partial
+E-29-fig4-level.svg,E-29,data-figure,Авторский график индекса уровня реального выпуска по WDI.,https://data.worldbank.org/indicator/NY.GDP.MKTP.KD?locations=RU,Данные ряда WDI — CC BY 4.0 с условиями Всемирного банка.,https://data.worldbank.org/summary-terms-of-use,partial
 E-29-mmd1.svg,E-29,scheme,Авторская схема предметов изменения правил.,https://yeltsin.ru/uploads/upload/2019/11/28/rs12_25_91.pdf#page=3,,,not-recorded
 E-29-mmd2.svg,E-29,scheme,Авторская схема трёх мер августа 1998 года.,https://www.consultant.ru/document/cons_doc_LAW_19840/,,,not-recorded
 E-29-voucher.png,E-29,reproduction,"Официальный указ № 914, фрагмент страницы 1, скан архива Президентского центра Б. Н. Ельцина.",https://yeltsin.ru/uploads/upload/2015/06/12/up-1992_0914.pdf#page=1,П. 6 ст. 1259 ГК РФ касается официального документа. Отдельные условия для цифровой копии не указаны.,https://www.consultant.ru/document/cons_doc_LAW_64629/be05678dc42ddc67aae5be9ba9beebd367fb9a3f/,partial
-E-29.svg,E-29,data-figure,Авторский график годового темпа реального ВВП по WDI.,https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=RU,,,not-recorded
+E-29.svg,E-29,data-figure,Авторский график годового темпа реального ВВП по WDI.,https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=RU,Данные ряда WDI — CC BY 4.0 с условиями Всемирного банка.,https://data.worldbank.org/summary-terms-of-use,partial
 E-30-fig2-oil.svg,E-30,data-figure,Авторский график трёх ориентиров нефти по Pink Sheet.,https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/world-bank-commodities-price-data-the-pink-sheet,,,not-recorded
 E-30-fig3-wti.svg,E-30,data-figure,Авторский график закрытия ближайшего фьючерса WTI из ежедневной таблицы EIA.,https://www.eia.gov/dnav/pet/hist/rclc1D.htm,,,not-recorded
 E-30-fig4-gas.svg,E-30,data-figure,Авторский график трёх газовых ориентиров по Pink Sheet.,https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/world-bank-commodities-price-data-the-pink-sheet,,,not-recorded
@@ -432,7 +432,7 @@ H-31-goldact.png,H-31,illustrative,"Факсимиле закона Велико
 H-31-mmd1.svg,H-31,scheme,Авторская схема двух баз сравнения выпуска.,https://fred.stlouisfed.org/data/GDPCA,,,not-recorded
 H-31-mmd2.svg,H-31,scheme,Авторская схема проверки заголовка о восстановлении.,https://www.nber.org/research/data/us-business-cycle-expansions-and-contractions,,,not-recorded
 H-31-mmd3.svg,H-31,scheme,Авторская схема трёх объяснений углубления спада.,https://www.federalreservehistory.org/essays/great-depression/,,,not-recorded
-H-31.svg,H-31,data-figure,"График автора по уровням реального ВВП, BEA / FRED, GDPCA.",https://fred.stlouisfed.org/data/GDPCA,,,not-recorded
+H-31.svg,H-31,data-figure,"График автора по уровням реального ВВП, BEA / FRED, GDPCA.",https://fred.stlouisfed.org/data/GDPCA,Данные ряда FRED — Public Domain: Citation Requested.,https://fred.stlouisfed.org/legal/#iii-use-of-data-with-copyright-restrictions,partial
 H-32-enabling.png,H-32,illustrative,"Erzer / Wikimedia Commons. Публикация Reichsgesetzblatt I № 25, с. 141.",https://commons.wikimedia.org/wiki/File:Gesetz_zur_Behebung_der_Not_von_Volk_und_Staat_1933.jpg,Общественное достояние. Официальный текст 1933 года.,,specified
 H-32-mmd1.svg,H-32,scheme,Авторская схема трёх раздельных исторических линий.,https://encyclopedia.ushmm.org/content/en/article/introduction-to-the-holocaust,,,not-recorded
 H-32-mmd2.svg,H-32,scheme,Авторская схема военных и институциональных рубежей 1945 года.,https://www.un.org/en/about-us/un-charter/,,,not-recorded
@@ -475,12 +475,12 @@ H-38-mmd1.svg,H-38,scheme,Авторская последовательност�
 H-38-mmd2.svg,H-38,scheme,"Авторская схема различия мандата, действий и результатов.",https://digitallibrary.un.org/record/405039?ln=ru,,,not-recorded
 H-38-mmd3.svg,H-38,scheme,Авторская учебная схема четырёх независимых измерений.,https://www.wto.org/English/thewto_e/acc_e/a1_chine_e.htm,,,not-recorded
 H-38.svg,H-38,scheme,"Авторская картосхема четырёх ориентиров, без картографических измерений.",https://european-union.europa.eu/principles-countries-history/history-eu/2000-09_en,,,not-recorded
-H-39-fig2-payroll.svg,H-39,data-figure,"Авторский график. Число рабочих мест BLS / FRED, PAYEMS.",https://fred.stlouisfed.org/series/PAYEMS,,,not-recorded
-H-39-fig3-gdp.svg,H-39,data-figure,"Авторский график. Индекс квартального реального ВВП BEA / FRED, GDPC1.",https://fred.stlouisfed.org/series/GDPC1,,,not-recorded
+H-39-fig2-payroll.svg,H-39,data-figure,"Авторский график. Число рабочих мест BLS / FRED, PAYEMS.",https://fred.stlouisfed.org/series/PAYEMS,Данные ряда FRED — Public Domain: Citation Requested.,https://fred.stlouisfed.org/legal/#iii-use-of-data-with-copyright-restrictions,partial
+H-39-fig3-gdp.svg,H-39,data-figure,"Авторский график. Индекс квартального реального ВВП BEA / FRED, GDPC1.",https://fred.stlouisfed.org/series/GDPC1,Данные ряда FRED — Public Domain: Citation Requested.,https://fred.stlouisfed.org/legal/#iii-use-of-data-with-copyright-restrictions,partial
 H-39-mmd1.svg,H-39,scheme,Авторская схема обратной связи между продажей активов и кредитом.,https://www.federalreservehistory.org/essays/great-recession-and-its-aftermath,,,not-recorded
 H-39-mmd2.svg,H-39,scheme,Авторская схема распространения кризиса через кредит и заказы.,https://www.imf.org/en/publications/weo/issues/2016/12/31/a-policy-driven-multispeed-recovery,,,not-recorded
 H-39-mmd3.svg,H-39,scheme,Авторская схема раздельной проверки экстренной поддержки и надзора.,https://www.govinfo.gov/content/pkg/PLAW-111publ203/pdf/PLAW-111publ203.pdf#page=2,,,not-recorded
-H-39.svg,H-39,data-figure,"Авторский график. Данные доли безработных BLS / FRED, UNRATE.",https://fred.stlouisfed.org/series/UNRATE,,,not-recorded
+H-39.svg,H-39,data-figure,"Авторский график. Данные доли безработных BLS / FRED, UNRATE.",https://fred.stlouisfed.org/series/UNRATE,Данные ряда FRED — Public Domain: Citation Requested.,https://fred.stlouisfed.org/legal/#iii-use-of-data-with-copyright-restrictions,partial
 K-01-mmd1.svg,K-01,mermaid,,,,,not-recorded
 K-01-mmd2.svg,K-01,mermaid,,,,,not-recorded
 K-01-mmd3.svg,K-01,mermaid,,,,,not-recorded
@@ -855,7 +855,7 @@ S-04-mmd2.svg,S-04,scheme,Авторская схема различия дос�
 S-04-mmd3.svg,S-04,scheme,Авторская схема резервного маршрута для учебного примера.,https://cpi.stanford.edu/_media/pdf/Reference%20Media/Granovetter_1973_Social%20Networks.pdf,,,not-recorded
 S-04-mmd4.svg,S-04,scheme,Авторская схема экспериментального назначения рекомендаций.,https://ide.mit.edu/wp-content/uploads/2022/09/abl4476.pdf,,,not-recorded
 S-05-fig2-age.svg,S-05,data-figure,Авторский график возрастных вкладов из рисунка 4 переписей США.,https://www2.census.gov/library/publications/decennial/2020/census-briefs/c2020br-10.pdf#page=12,,,not-recorded
-S-05-fig3-time.svg,S-05,data-figure,"Авторский график по таблице 1 ATUS 2024, BLS.",https://www.bls.gov/news.release/archives/atus_06262025.htm,,,not-recorded
+S-05-fig3-time.svg,S-05,data-figure,"Авторский график по таблице 1 ATUS 2024, BLS.",https://www.bls.gov/news.release/archives/atus_06262025.htm,Данные BLS относятся к общественному достоянию. BLS просит указать источник.,https://www.bls.gov/bls/linksite.htm,partial
 S-05-mmd1.svg,S-05,scheme,Авторская схема трёх единиц наблюдения.,https://openstax.org/books/introduction-sociology-3e/pages/14-1-what-is-marriage-what-is-a-family,,,not-recorded
 S-05-mmd2.svg,S-05,scheme,Авторская схема эффектов состава и внутригрупповых изменений.,https://www.un.org/development/desa/pd/data/household-size-and-composition,,,not-recorded
 S-05.svg,S-05,data-figure,"Авторский график деценниальных переписей США, рисунок 4.",https://www2.census.gov/library/publications/decennial/2020/census-briefs/c2020br-10.pdf#page=12,,,not-recorded
@@ -888,7 +888,7 @@ S-11-fig2-denmark.svg,S-11,data-figure,"Авторский график датс
 S-11-mmd1.svg,S-11,scheme,Авторская схема трёх вопросов к разрыву.,https://www.bls.gov/opub/reports/womens-earnings/2023/home.htm,,,not-recorded
 S-11-mmd2.svg,S-11,scheme,Авторская схема событийного времени.,https://jenni.uchicago.edu/Fertility/Kleven_Landais_Sogaaard_2019_AEJAE_v11_n4.pdf#page=10,,,not-recorded
 S-11-mmd3.svg,S-11,scheme,Авторская учебная схема воронки продвижения.,https://niksoul1881.github.io/gumanitar/read/S-11.html,,,not-recorded
-S-11.svg,S-11,data-figure,"Авторский график американского ряда BLS, Chart 1.",https://www.bls.gov/opub/reports/womens-earnings/2023/home.htm,,,not-recorded
+S-11.svg,S-11,data-figure,"Авторский график американского ряда BLS, Chart 1.",https://www.bls.gov/opub/reports/womens-earnings/2023/home.htm,Данные BLS относятся к общественному достоянию. BLS просит указать источник.,https://www.bls.gov/bls/linksite.htm,partial
 S-12-mmd1.svg,S-12,scheme,Авторская схема трёх уровней наблюдения.,https://openstax.org/books/introduction-sociology-3e/pages/11-1-racial-ethnic-and-minority-groups,,,not-recorded
 S-12-mmd2.svg,S-12,scheme,Авторская схема измеряемого этапа найма.,https://jenni.uchicago.edu/econ341/readings/Bertrand_Mullainathan_2004_AER_v94_n4.pdf,,,not-recorded
 S-12.svg,S-12,data-figure,"Авторский график по Бертран и Муллайнатану, таблица 1.",https://jenni.uchicago.edu/econ341/readings/Bertrand_Mullainathan_2004_AER_v94_n4.pdf,,,not-recorded
