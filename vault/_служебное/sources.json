@@ -839,18 +839,14 @@
     "title": "Dutch Disease: Wealth Managed Unwisely",
     "kind": "методическое разъяснение",
     "url": "https://www.imf.org/en/publications/fandd/issues/series/back-to-basics/dutch-disease",
-    "coverage": {
-      "E-26": "Эффект расходов, перемещение ресурсов и границы термина «болезнь»."
-    }
+    "coverage": {}
   },
   {
     "id": "WB-COMMODITY-FISCAL-POLICY",
     "title": "Fiscal Policy in Commodity Exporters: A Balancing Act",
     "kind": "исследовательский обзор",
     "url": "https://www.worldbank.org/en/research/publication/fiscal-policy-in-commodity-exporters",
-    "coverage": {
-      "E-26": "Волатильность сырьевых поступлений, бюджетная политика и институциональные условия."
-    }
+    "coverage": {}
   },
   {
     "id": "PIKETTY-DISTRIBUTION-2015",
@@ -9599,7 +9595,8 @@
     "url": "https://databank.worldbank.org/metadataglossary/world-development-indicators/series/NY.GDP.PETR.RT.ZS",
     "coverage": {
       "X-03": "Издержки добычи и определение числителя для доли ренты.",
-      "X-17": "Определение оценки, расчётная цена и затраты."
+      "X-17": "Определение оценки, расчётная цена и затраты.",
+      "E-26": "Стоимость нефтяной добычи за вычетом затрат, выражение в процентах ВВП."
     }
   },
   {
@@ -10954,7 +10951,8 @@
     "kind": "методология",
     "url": "https://databank.worldbank.org/metadataglossary/adjusted-net-savings/series/NY.GDP.NGAS.RT.ZS",
     "coverage": {
-      "X-17": "Определение газовой ренты."
+      "X-17": "Определение газовой ренты.",
+      "E-26": "Определение газовой ренты и разница с выручкой."
     }
   },
   {
@@ -20410,7 +20408,8 @@
     "kind": "первоисточник",
     "url": "https://www.regjeringen.no/no/tema/okonomi-og-budsjett/norsk_okonomi/economic-policy/id418083/",
     "coverage": {
-      "G-05": "Маршрут чистого государственного денежного потока, полномочия парламента и правила переводов."
+      "G-05": "Маршрут чистого государственного денежного потока, полномочия парламента и правила переводов.",
+      "E-26": "Правила бюджетного перечисления и долгосрочный ориентир реальной доходности."
     }
   },
   {
@@ -23818,6 +23817,60 @@
     "url": "https://www.nber.org/papers/w6849",
     "coverage": {
       "E-25": "Транспортные издержки, бремя болезней и сельское хозяйство как разные каналы."
+    }
+  },
+  {
+    "id": "E26-REV-REF-01",
+    "title": "Corden, Neary. Booming Sector and De-Industrialisation in a Small Open Economy",
+    "kind": "Теоретическая модель",
+    "url": "https://doi.org/10.2307/2232670",
+    "coverage": {
+      "E-26": "Три сектора, эффект расходов и перемещение ресурсов."
+    }
+  },
+  {
+    "id": "E26-REV-REF-02",
+    "title": "МВФ. Исторический обзор экономики Нидерландов",
+    "kind": "Исторический обзор",
+    "url": "https://www.elibrary.imf.org/view/journals/023/0026/001/article-A013-en.xml",
+    "coverage": {
+      "E-26": "Сочетание газовых поступлений, динамики зарплат и бюджетной политики."
+    }
+  },
+  {
+    "id": "E26-REV-REF-03",
+    "title": "Sachs, Warner. Natural Resource Abundance and Economic Growth",
+    "kind": "Эмпирическое исследование",
+    "url": "https://www.nber.org/papers/w5398",
+    "coverage": {
+      "E-26": "Связь начальной сырьевой экспортной доли с последующим ростом в исследуемых данных."
+    }
+  },
+  {
+    "id": "E26-REV-REF-04",
+    "title": "Brunnschweiler, Bulte. The Resource Curse Revisited and Revised",
+    "kind": "Эмпирическое исследование",
+    "url": "https://research-portal.uea.ac.uk/en/publications/the-resource-curse-revisited-and-revised-a-tale-of-paradoxes-and-/",
+    "coverage": {
+      "E-26": "Альтернативное различение богатства и зависимости, чувствительность выводов."
+    }
+  },
+  {
+    "id": "E26-REV-REF-05",
+    "title": "Всемирный банк. Oil rents (% of GDP), Norway",
+    "kind": "Первичные оценки",
+    "url": "https://data.worldbank.org/indicator/NY.GDP.PETR.RT.ZS?locations=NO",
+    "coverage": {
+      "E-26": "Годовой ряд нефтяной ренты, NY.GDP.PETR.RT.ZS."
+    }
+  },
+  {
+    "id": "E26-REV-REF-06",
+    "title": "Всемирный банк. Natural gas rents (% of GDP), Norway",
+    "kind": "Первичные оценки",
+    "url": "https://data.worldbank.org/indicator/NY.GDP.NGAS.RT.ZS?locations=NO",
+    "coverage": {
+      "E-26": "Годовой ряд газовой ренты, NY.GDP.NGAS.RT.ZS."
     }
   }
 ]

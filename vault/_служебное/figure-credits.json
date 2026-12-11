@@ -146,9 +146,10 @@
     "license": "CC BY 4.0"
   },
   "E-26.svg": {
-    "kind": "illustrative",
-    "credit": "Учебный пример экспортного контракта, не статистика отрасли.",
-    "url": "https://github.com/Niksoul1881/gumanitar/commit/ebf46d63e918332f54d5182b40fd40bc539bfef4"
+    "kind": "data-figure",
+    "credit": "Учебный расчёт остатка по экспортной партии, авторская графика.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
   },
   "E-27.svg": {
     "kind": "illustrative",
@@ -3472,6 +3473,18 @@
     "kind": "data-figure",
     "credit": "Всемирный банк, NY.GDP.PCAP.PP.KD, авторская графика.",
     "url": "https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD?locations=GH-KR",
+    "license": "CC BY 4.0"
+  },
+  "E-26-fig3-budget.svg": {
+    "kind": "scheme",
+    "credit": "Учебный бюджет при двух уровнях сырьевых доходов, авторская графика.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
+  },
+  "E-26-fig5-norway-rents.svg": {
+    "kind": "data-figure",
+    "credit": "Всемирный банк, рента по нефти и газу, авторская графика.",
+    "url": "https://data.worldbank.org/indicator/NY.GDP.PETR.RT.ZS?locations=NO",
     "license": "CC BY 4.0"
   }
 }

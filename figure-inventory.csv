@@ -125,7 +125,9 @@ E-24-fig5-mexico-debt-reserves.svg,E-24,data-figure,"Всемирный банк
 E-24.svg,E-24,data-figure,"Учебный пересчёт долларового платежа, авторская графика.",https://creativecommons.org/licenses/by/4.0/,CC BY 4.0
 E-25-fig5-gdp-ppp.svg,E-25,data-figure,"Всемирный банк, NY.GDP.PCAP.PP.KD, авторская графика.",https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD?locations=GH-KR,CC BY 4.0
 E-25.svg,E-25,scheme,Авторская схема измеряемых механизмов.,https://creativecommons.org/licenses/by/4.0/,CC BY 4.0
-E-26.svg,E-26,illustrative,"Учебный пример экспортного контракта, не статистика отрасли.",https://github.com/Niksoul1881/gumanitar/commit/ebf46d63e918332f54d5182b40fd40bc539bfef4,
+E-26-fig3-budget.svg,E-26,scheme,"Учебный бюджет при двух уровнях сырьевых доходов, авторская графика.",https://creativecommons.org/licenses/by/4.0/,CC BY 4.0
+E-26-fig5-norway-rents.svg,E-26,data-figure,"Всемирный банк, рента по нефти и газу, авторская графика.",https://data.worldbank.org/indicator/NY.GDP.PETR.RT.ZS?locations=NO,CC BY 4.0
+E-26.svg,E-26,data-figure,"Учебный расчёт остатка по экспортной партии, авторская графика.",https://creativecommons.org/licenses/by/4.0/,CC BY 4.0
 E-27.svg,E-27,illustrative,Учебные распределения доходов с одинаковым средним.,https://github.com/Niksoul1881/gumanitar/commit/803e92b12a1c3efb4e10ac6f9ffbc4aa18b056e4,
 E-28-fig2-asia.svg,E-28,data-figure,"Авторский график по исторической таблице 3.1 МВФ, 2003.",https://www.elibrary.imf.org/display/book/9781589062085/C3.xml,Как у главы.
 E-28-fig3-covid.svg,E-28,data-figure,"Авторский график квартального индекса BEA / FRED, GDPC1.",https://fred.stlouisfed.org/data/GDPC1,Как у главы.
