@@ -25507,5 +25507,41 @@
     "coverage": {
       "R-18": "Уточнение отдельного показателя модерации в дополнительной таблице 36."
     }
+  },
+  {
+    "id": "G03-THUCYDIDES-123",
+    "title": "Фукидид. История Пелопоннесской войны, I.23.6",
+    "kind": "Первичный текст",
+    "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0003.tlg001.1st1K-eng1/chapter:1.23/",
+    "coverage": {
+      "G-03": "Различие авторского объяснения и публично заявленных причин."
+    }
+  },
+  {
+    "id": "G03-BELFER-COMPARATIVE-CASES",
+    "title": "Belfer Center. Thucydides’s Trap Case File",
+    "kind": "Реестр исторических случаев",
+    "url": "https://www.belfercenter.org/programs/thucydidess-trap/thucydidess-trap-case-file",
+    "coverage": {
+      "G-03": "16 отобранных случаев, классификация исходов и случай № 11."
+    }
+  },
+  {
+    "id": "G03-BELFER-CASE-METHODS",
+    "title": "Belfer Center. Thucydides’s Trap: Resources and Methodology",
+    "kind": "Методика исследования",
+    "url": "https://www.belfercenter.org/programs/thucydidess-trap/thucydidess-trap-resources-and-methodology",
+    "coverage": {
+      "G-03": "Отбор, определение переменных и ограничения сравнений."
+    }
+  },
+  {
+    "id": "G03-VENEZUELA-BOUNDARY",
+    "title": "Office of the Historian. Venezuela Boundary Dispute, 1895–1899",
+    "kind": "Исторический обзор",
+    "url": "https://history.state.gov/milestones/1866-1898/venezuela",
+    "coverage": {
+      "G-03": "Спор, участие США и переход к арбитражу."
+    }
   }
 ]
