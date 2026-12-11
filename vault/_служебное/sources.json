@@ -16399,7 +16399,8 @@
     "kind": "источник главы S-07",
     "url": "https://fr.wikisource.org/wiki/De_la_division_du_travail_social/Livre_III/Chapitre_I",
     "coverage": {
-      "S-07": "Ссылка в S-07: Дюркгейм об аномическом разделении труда"
+      "S-07": "Ссылка в S-07: Дюркгейм об аномическом разделении труда",
+      "S-02": "Книга III, глава I. Недостаточная регуляция отношений между взаимозависимыми функциями."
     }
   },
   {
@@ -25233,6 +25234,15 @@
     "url": "https://www.oecd.org/en/publications/2018/11/beyond-gdp_g1g98ae6.html",
     "coverage": {
       "G-19": "Публичный спор о пределах ВВП и дополнительных показателях благосостояния и устойчивости."
+    }
+  },
+  {
+    "id": "S02-MERTON-ANOMIE-1938",
+    "title": "Robert K. Merton. Social Structure and Anomie, 1938",
+    "kind": "первичная статья",
+    "url": "https://faculty.washington.edu/matsueda/courses/517/Readings/Merton%201938.pdf#page=3",
+    "coverage": {
+      "S-02": "Культурно признанные цели, институционально допустимые средства и разные способы адаптации."
     }
   }
 ]
