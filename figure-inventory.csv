@@ -128,7 +128,8 @@ E-25.svg,E-25,scheme,Авторская схема измеряемых меха
 E-26-fig3-budget.svg,E-26,scheme,"Учебный бюджет при двух уровнях сырьевых доходов, авторская графика.",https://creativecommons.org/licenses/by/4.0/,CC BY 4.0
 E-26-fig5-norway-rents.svg,E-26,data-figure,"Всемирный банк, рента по нефти и газу, авторская графика.",https://data.worldbank.org/indicator/NY.GDP.PETR.RT.ZS?locations=NO,CC BY 4.0
 E-26.svg,E-26,data-figure,"Учебный расчёт остатка по экспортной партии, авторская графика.",https://creativecommons.org/licenses/by/4.0/,CC BY 4.0
-E-27.svg,E-27,illustrative,Учебные распределения доходов с одинаковым средним.,https://github.com/Niksoul1881/gumanitar/commit/803e92b12a1c3efb4e10ac6f9ffbc4aa18b056e4,
+E-27-fig5-gini.svg,E-27,data-figure,"Всемирный банк, SI.POV.GINI, авторская графика.",https://data.worldbank.org/indicator/SI.POV.GINI?locations=FR-US,CC BY 4.0
+E-27.svg,E-27,data-figure,"Учебные кривые Лоренца, авторская графика.",https://creativecommons.org/licenses/by/4.0/,CC BY 4.0
 E-28-fig2-asia.svg,E-28,data-figure,"Авторский график по исторической таблице 3.1 МВФ, 2003.",https://www.elibrary.imf.org/display/book/9781589062085/C3.xml,Как у главы.
 E-28-fig3-covid.svg,E-28,data-figure,"Авторский график квартального индекса BEA / FRED, GDPC1.",https://fred.stlouisfed.org/data/GDPC1,Как у главы.
 E-28-mmd1.svg,E-28,scheme,Авторская хронология по источникам четырёх случаев.,https://www.federalreservehistory.org/essays/great-depression,Как у главы.

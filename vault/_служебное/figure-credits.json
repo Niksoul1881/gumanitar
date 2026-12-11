@@ -152,9 +152,10 @@
     "license": "CC BY 4.0"
   },
   "E-27.svg": {
-    "kind": "illustrative",
-    "credit": "Учебные распределения доходов с одинаковым средним.",
-    "url": "https://github.com/Niksoul1881/gumanitar/commit/803e92b12a1c3efb4e10ac6f9ffbc4aa18b056e4"
+    "kind": "data-figure",
+    "credit": "Учебные кривые Лоренца, авторская графика.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
   },
   "G-04.svg": {
     "kind": "scheme",
@@ -3485,6 +3486,12 @@
     "kind": "data-figure",
     "credit": "Всемирный банк, рента по нефти и газу, авторская графика.",
     "url": "https://data.worldbank.org/indicator/NY.GDP.PETR.RT.ZS?locations=NO",
+    "license": "CC BY 4.0"
+  },
+  "E-27-fig5-gini.svg": {
+    "kind": "data-figure",
+    "credit": "Всемирный банк, SI.POV.GINI, авторская графика.",
+    "url": "https://data.worldbank.org/indicator/SI.POV.GINI?locations=FR-US",
     "license": "CC BY 4.0"
   }
 }
