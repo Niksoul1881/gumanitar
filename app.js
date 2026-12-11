@@ -606,7 +606,7 @@ function render(){
  $('count').textContent='Показано '+Math.min(rows.length,topicLimit)+' из '+rows.length+' тем';
  $('topics-more').hidden=topicLimit>=rows.length;
  for(const r of rows.slice(0,topicLimit)){
-  const card=el('article',''); const title=el('h3',r.title);title.tabIndex=-1; const meta=el('small',r.id+' · '+d.areas[r.area]+' · '+editorialLabel(r.id)+(read[r.id]?' · Прочитано':''));
+  const card=el('article',''); const title=el('h3',r.title);title.tabIndex=-1; const meta=el('small',r.id+' · '+d.areas[r.area]+' · '+editorialLabel(r.id)+(read[r.id]?' · Прочитано':'')+(r.extra?' · Личная глава':''));
   card.append(meta,title,linkedText(r.needs.length?'Нужно до: '+r.needs.join(', '):'Можно начать сразу'));
   {const link=el('a','Открыть главу →');link.textContent=d.chapters[r.id]?link.textContent:'О теме →';link.href='#'+r.id;card.append(link);}
   $('topics').append(card);
@@ -1184,7 +1184,7 @@ function renderArea(code,navigation=true){
   for(const r of items){
    const item=el('li',''), meta=el('div',''), state=nodeState(r.id);
    meta.className='area-topic-meta';
-   meta.append(el('small',state+(r.editorial?' · '+editorialLabel(r.id):'')));
+   meta.append(el('small',state+(r.editorial?' · '+editorialLabel(r.id):'')+(r.extra?' · Личная глава':'')));
    const needed=r.needs.filter(id=>!read[id]);
    if(needed.length)meta.append(linkedText('Сначала: '+needed.join(', ')));
    item.append(topicLink(r.id,r.id+' · '+r.title),meta);
@@ -2229,7 +2229,7 @@ function chapter(initial=false){
  if(!staticReader)$('reader-outline-toggle').hidden=true;
  active=r.id; mode('chapter');applyFocus();
  if(ready){latest=r.id;try{writePersonal({'eg-latest':latest});}catch{}updateContinue();}
- $('status').textContent=[r.id,d.areas[r.area],r.step].filter(Boolean).join(' · ');
+ $('status').textContent=[r.id,d.areas[r.area],r.step,r.extra?'Личная глава':''].filter(Boolean).join(' · ');
  setupEvidence(r);
  $('chapter').setAttribute('style','--subject:'+accent[r.area]);
  const context=$('chapter-context');
