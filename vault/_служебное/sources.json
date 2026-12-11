@@ -25062,5 +25062,23 @@
     "coverage": {
       "F-02": "Условия истинности логических связок, тавтология, эквивалентность формул и вывод через противоречие."
     }
+  },
+  {
+    "id": "X13-ECB-YIELD-TERM-STRUCTURE",
+    "title": "ЕЦБ. Методика кривых доходности",
+    "kind": "официальная методика",
+    "url": "https://www.ecb.europa.eu/stats/financial_markets_and_interest_rates/euro_area_yield_curves/html/index.en.html",
+    "coverage": {
+      "X-13": "Датированный срез по срокам, оценка бескупонных ставок и отдельная выборка государственных бумаг AAA."
+    }
+  },
+  {
+    "id": "X13-ECB-YIELD-TERM-STRUCTURE-20230831",
+    "title": "ЕЦБ. Спот-ставки AAA на 1, 5 и 10 лет, 31 августа 2023 года",
+    "kind": "статистическая выгрузка",
+    "url": "https://data-api.ecb.europa.eu/service/data/YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_1Y+SR_5Y+SR_10Y?startPeriod=2023-08-31&endPeriod=2023-08-31&format=csvdata",
+    "coverage": {
+      "X-13": "Три исходных значения для таблицы, по которым рассчитаны спреды между сроками."
+    }
   }
 ]
