@@ -260,5 +260,20 @@
     "sources": [
       "FRED-GINIALLRH-TABLE"
     ]
+  },
+  "O-10-fig5-yaytsa-bls": {
+    "chapter": "O-10",
+    "file": "O-10-eggs-bls.csv",
+    "period": "month",
+    "columns": [
+      "usd_per_dozen"
+    ],
+    "unit": "долл. США за дюжину",
+    "labels": [
+      "Средняя розничная цена"
+    ],
+    "sources": [
+      "O10-V3-02"
+    ]
   }
 }

@@ -44,6 +44,12 @@ for(const [id,chart] of Object.entries(env.window.CATALOGUE.charts)){
  if(chart.series){
   const years=Array.from(new Set(csv.map(row=>Number(row[1])))).sort((a,b)=>a-b);
   assert.deepEqual(rows,years.map(year=>[year,...chart.series.map(country=>Number(csv.find(row=>row[0]===country&&Number(row[1])===year)[2]))]),chart.file);
+ }else if(chart.period==='month'){
+  assert.equal(chart.chapter,'O-10');
+  assert.deepEqual(rows,csv.map(row=>{
+   const [year,month]=row[0].split('-').map(Number);
+   return [year*12+month-1,...chart.columnIndices.map(i=>row[i].trim()===''?null:Number(row[i]))];
+  }),chart.file);
  }else assert.deepEqual(rows,csv.map(row=>row.map(cell=>cell.trim()===''?null:Number(cell))),chart.file);
 }
 assert.equal(vm.runInContext("chartRows({rows:[[2000,1],[2001,2]]})[1][1]",env),2);
@@ -331,7 +337,15 @@ explorer.open=true;explorer.ontoggle();
 assert.equal(explorer.children.find(e=>e.tag==='output').textContent,'2023');
 assert(links(explorer).includes('#source-WB-AGE-65-JPN-ITA'));
 assert(explorer.children.find(e=>e.tag==='svg'));
-console.log('Charts: lazy explorer, year selection and registered source passed');
+location.hash='#O-10';handlers.hashchange();
+const monthlyExplorer=get('reading').children.find(e=>e.className==='chart-explorer');
+assert(monthlyExplorer);
+assert.equal(monthlyExplorer.children.length,1);
+monthlyExplorer.open=true;monthlyExplorer.ontoggle();
+assert.match(monthlyExplorer.children.find(e=>e.tag==='output').textContent,/июн/i);
+assert(links(monthlyExplorer).includes('#source-O10-V3-02'));
+assert.match(monthlyExplorer.children.find(e=>e.className==='data-values').children[0].textContent,/3,775/);
+console.log('Charts: lazy explorers, annual and monthly observations and registered sources passed');
 
 const direct=fs.readFileSync('site/read/A-02.html','utf8');
 assert(direct.includes('/read/A-02.html'));

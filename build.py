@@ -167,11 +167,26 @@ for id, content in chapters.items():
         term_ids[key]["chapters"].append(id)
 charts = json.loads((vault / "_служебное/charts.json").read_text(encoding="utf-8"))
 for id, chart in charts.items():
-    assert f"]({id}.svg)" in chapters[id]
+    chapter = chart.get("chapter", id)
+    assert f"]({id}.svg)" in chapters[chapter]
+    period = chart.get("period", "year")
+    assert period in {"year", "month"}
     dataset, = (vault / "01_Области").rglob(chart["file"])
     raw = dataset.read_text(encoding="utf-8")
     fields, *values = list(csv.reader(raw.splitlines()))
-    if series := chart.get("series"):
+    if period == "month":
+        assert fields[0] == "month" and len(fields) == len(set(fields))
+        assert not chart.get("series") and not chart.get("breaks")
+        cols = [fields.index(name) for name in chart.pop("columns")]
+        assert cols and len(cols) == len(set(cols)) == len(chart["labels"]) and 0 not in cols
+        assert len(values) >= 2 and all(len(row) == len(fields) for row in values)
+        assert all(re.fullmatch(r"[1-9][0-9]{3}-(?:0[1-9]|1[0-2])", row[0]) for row in values)
+        chart["columnIndices"] = cols
+        chart["rows"] = [[int(row[0][:4])*12 + int(row[0][-2:])-1,
+                          *(float(row[i]) if row[i].strip() else None for i in cols)] for row in values]
+        assert all(any(value is not None for value in row[1:]) for row in chart["rows"])
+        assert all(any(row[i] is not None for row in chart["rows"]) for i in range(1,len(cols)+1))
+    elif series := chart.get("series"):
         assert fields[:2] == ["country", "year"] and len(fields) == 3
         assert len(series) == len(chart["labels"]) and len(set(series)) == len(series)
         grid = {}
@@ -200,7 +215,7 @@ for id, chart in charts.items():
         assert isinstance(breaks, list) and all(type(year) is int for year in breaks)
         assert breaks == sorted(set(breaks)) and all(year in years[1:] for year in breaks)
     for src in chart["sources"]:
-        assert id in source_by_id[src]["coverage"]
+        assert chapter in source_by_id[src]["coverage"]
     # Keep the original downloadable CSV as the only copy of each dataset.
     chart["raw"] = raw
     del chart["rows"]
