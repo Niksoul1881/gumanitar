@@ -4,12 +4,11 @@ import collections
 import csv
 import re
 import sys
+from chapter_catalogue import load_catalogue, STAGE
 
 ROOT = Path(__file__).resolve().parent
 VAULT = ROOT / "vault"
 WORD = re.compile(r"[^\W\d_]+(?:[-–][^\W\d_]+)*")
-TOPIC = re.compile(r"^\| ([A-Z]+-\d+) \| ([^|]+)")
-STAGE = re.compile(r"^### Ступень (\d+)\b")
 
 # O-10 is the approved lesson benchmark: the five original graphs and three
 # supplemental diagrams all carry distinct teaching information. Do not waive
@@ -31,17 +30,15 @@ def visual_exception(id, body, count):
     return O10_VISUAL_REASON if images == O10_GRAPHS and len(diagrams) == 3 and captions == ["1", "2", "3"] else ""
 
 
+def _topics(records):
+    return {id: (r["title"], int(m[1]) if (m := STAGE.match(r["step"])) else None)
+            for id, r in records.items()}
+
+
 def catalogue():
-    topics, stage = {}, None
-    toc = next(VAULT.rglob("01-OGLAVLENIE-v1.md"))
-    for line in toc.read_text(encoding="utf-8-sig").splitlines():
-        if line.startswith("## "):
-            stage = None
-        if match := STAGE.match(line):
-            stage = int(match[1])
-        if match := TOPIC.match(line):
-            topics[match[1]] = (match[2].strip(), stage)
-    return topics
+    records, _, _, _ = load_catalogue(VAULT)
+    return _topics(records)
+
 
 def inspect(id, title, stage, path, topics, published):
     row = dict(id=id, title=title, words=0, theory_words=0, tasks=0, solutions=0,
@@ -124,8 +121,8 @@ def main():
     parser.add_argument("--csv",type=Path)
     parser.add_argument("--strict",action="store_true",help="fail on flagged chapters; use for candidate releases")
     args=parser.parse_args()
-    topics=catalogue()
-    files={p.stem:p for p in (VAULT/"01_Области").rglob("*.md") if p.stem in topics}
+    records, _, _, files = load_catalogue(VAULT)
+    topics = _topics(records)
     unknown=set(args.ids)-topics.keys()
     if unknown:
         parser.error("unknown ID: "+", ".join(sorted(unknown)))

@@ -492,7 +492,8 @@ console.log('SM-2: 1/6/15-day sequence, same-session retry and old state compati
 location.hash='#graph-A-02';handlers.hashchange();
 get('graph-overview').onclick();
 const graph=get('graph-panel').children.find(e=>e.tag==='svg');
-assert.equal(graph.children.filter(e=>e.tag==='a').length,324);
+assert.equal(env.window.CATALOGUE.records.filter(r=>!r.extra).length,324,'The approved programme is unchanged');
+assert.equal(graph.children.filter(e=>e.tag==='a').length,env.window.CATALOGUE.records.length);
 const edgePaths=graph.children.filter(e=>e.tag==='path');
 assert(edgePaths.length>0&&edgePaths.length<=3);
 assert.equal(edgePaths.reduce((sum,e)=>sum+Number(e.attrs['data-edges']),0),env.window.CATALOGUE.records.reduce((sum,r)=>sum+r.needs.length,0));
@@ -502,7 +503,7 @@ assert(get('graph-panel').children.some(e=>e.className==='graph-route-path'));
 assert(links(get('graph-panel')).includes('#A-01'));
 get('graph-step').value='1';get('graph-step').onchange();
 assert.equal(get('graph-topic').children.length,env.window.CATALOGUE.records.filter(r=>r.step.startsWith('Ступень 1.')).length);
-console.log('Knowledge graph: 324-node overview, shortest branch and level filter passed');
+console.log('Knowledge graph: full overview, shortest branch and level filter passed');
 
 const storedCardHashes=vm.runInContext('[...currentCardHashes]',env);
 assert.equal(storedCardHashes.length,reviewRows.length);
