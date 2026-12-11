@@ -48,6 +48,9 @@ for(const [id,chart] of [...Object.entries(env.window.CATALOGUE.charts),...chapt
  if(chart.series){
   const years=Array.from(new Set(csv.map(row=>Number(row[1])))).sort((a,b)=>a-b);
   assert.deepEqual(rows,years.map(year=>[year,...chart.series.map(country=>Number(csv.find(row=>row[0]===country&&Number(row[1])===year)[2]))]),chart.file);
+ }else if(chart.period==='category'){
+  assert.equal(chart.categories.length,csv.length);
+  assert.deepEqual(rows,csv.map((row,i)=>[i,...chart.columnIndices.map(n=>row[n]===''?null:Number(row[n]))]),chart.file);
  }else if(chart.period==='month'||chart.period==='day'){
   assert(chart.chapter);
   assert.deepEqual(rows,csv.map(row=>{

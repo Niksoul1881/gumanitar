@@ -174,21 +174,34 @@ for id, chart in charts.items():
     if chart.get("scope") is not None:
         assert chart["scope"] == "lesson" and chart.get("chapter") in chapters
 
-    assert period in {"year", "month", "day"}
+    assert period in {"year", "month", "day", "category"}
     dataset, = (vault / "01_Области").rglob(chart["file"])
     raw = dataset.read_text(encoding="utf-8")
     fields, *values = list(csv.reader(raw.splitlines()))
-    if period in {"month", "day"}:
+    if period in {"month", "day", "category"}:
         assert fields[0] == chart.pop("axis",period) and len(fields) == len(set(fields))
         assert not chart.get("series") and not chart.get("breaks")
         cols = [fields.index(name) for name in chart.pop("columns")]
         assert cols and len(cols) == len(set(cols)) == len(chart["labels"]) and 0 not in cols
         assert len(values) >= 2 and all(len(row) == len(fields) for row in values)
-        axis_format = (r"[1-9][0-9]{3}-(?:0[1-9]|1[0-2])(?:-01)?" if period == "month"
-                       else r"[1-9][0-9]{3}-(?:0[1-9]|1[0-2])-[0-9]{2}")
-        assert all(re.fullmatch(axis_format, row[0]) for row in values), chart["file"]
-        axis_days = (date.fromisoformat(row[0] if len(row[0])==10 else row[0]+"-01") for row in values)
-        axis = [day.year*12+day.month-1 if period=="month" else (day-date(1970,1,1)).days for day in axis_days]
+        if period == "category":
+            assert chart["scope"] == "lesson" and chart.get("axisLabel")
+            codes = [row[0].strip() for row in values]
+            assert all(codes) and len(codes) == len(set(codes)), chart["file"]
+            names = chart.pop("categoryNames", {})
+            if names:
+                assert set(names) == set(codes) and len(set(names.values())) == len(codes)
+                assert all(isinstance(value, str) and value.strip() for value in names.values())
+            chart["categories"] = [names.get(code, code) for code in codes]
+            axis = range(len(codes))
+            if chart.get("bounds"):
+                assert chart["bounds"][0] <= 0 <= chart["bounds"][1]
+        else:
+            axis_format = (r"[1-9][0-9]{3}-(?:0[1-9]|1[0-2])(?:-01)?" if period == "month"
+                           else r"[1-9][0-9]{3}-(?:0[1-9]|1[0-2])-[0-9]{2}")
+            assert all(re.fullmatch(axis_format, row[0]) for row in values), chart["file"]
+            axis_days = (date.fromisoformat(row[0] if len(row[0])==10 else row[0]+"-01") for row in values)
+            axis = [day.year*12+day.month-1 if period=="month" else (day-date(1970,1,1)).days for day in axis_days]
         chart["columnIndices"] = cols
         chart["rows"] = [[key, *(float(row[i]) if row[i].strip() else None for i in cols)]
                          for key,row in zip(axis,values)]

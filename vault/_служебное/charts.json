@@ -484,5 +484,90 @@
       "FRED-UNRATE"
     ],
     "scope": "lesson"
+  },
+  "D-16-fig5-wb-transport-obstacle": {
+    "chapter": "D-16",
+    "file": "D-16-wb-transport-obstacle-2012.csv",
+    "axis": "region_ru",
+    "axisLabel": "Регион",
+    "columns": [
+      "major_constraint_percent"
+    ],
+    "unit": "% опрошенных предприятий",
+    "labels": [
+      "Назвали транспорт серьёзным препятствием"
+    ],
+    "sources": [
+      "D16-REV-REF-02"
+    ],
+    "scope": "lesson",
+    "period": "category"
+  },
+  "G-12-fig3-gas-imports": {
+    "chapter": "G-12",
+    "file": "G-12-eu-gas-imports-2024.csv",
+    "axis": "supplier",
+    "axisLabel": "Поставщик или регион",
+    "columns": [
+      "share_pct"
+    ],
+    "unit": "% импорта газа ЕС",
+    "labels": [
+      "Доля в импорте"
+    ],
+    "sources": [
+      "G12-REV-REF-03"
+    ],
+    "scope": "lesson",
+    "period": "category"
+  },
+  "P-06-fig3-udhr-vote": {
+    "chapter": "P-06",
+    "file": "P-06-udhr-vote.csv",
+    "axis": "category",
+    "axisLabel": "Вариант при голосовании",
+    "categoryNames": {
+      "yes": "За",
+      "no": "Против",
+      "abstained": "Воздержались",
+      "not_voting": "Не голосовали"
+    },
+    "columns": [
+      "members"
+    ],
+    "unit": "членов Генеральной Ассамблеи",
+    "labels": [
+      "Число членов"
+    ],
+    "sources": [
+      "P06-REV-REF-06"
+    ],
+    "scope": "lesson",
+    "period": "category"
+  },
+  "R-02-fig5-orr-measures": {
+    "chapter": "R-02",
+    "file": "R-02-orr-punctuality.csv",
+    "axis": "metric",
+    "axisLabel": "Показатель ORR",
+    "categoryNames": {
+      "On Time": "On Time",
+      "Time to 3": "Time to 3",
+      "Passenger cancellations": "Отмены пассажирских рейсов"
+    },
+    "columns": [
+      "period_2024_25_percent",
+      "period_2025_26_percent"
+    ],
+    "unit": "%",
+    "labels": [
+      "2024–2025",
+      "2025–2026"
+    ],
+    "sources": [
+      "R02-REV-REF-03"
+    ],
+    "scope": "lesson",
+    "period": "category"
   }
 }

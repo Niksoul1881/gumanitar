@@ -1389,8 +1389,9 @@ function chartRows(chart){
    grid.get(y).set(country,Number(value));
   }
   rows=[...grid].sort(([a],[b])=>a-b).map(([y,points])=>[y,...chart.series.map(country=>points.get(country))]);
- }else if(chart.period==='month'||chart.period==='day'){
-  rows=values.map(row=>{
+ }else if(chart.period==='month'||chart.period==='day'||chart.period==='category'){
+  rows=values.map((row,index)=>{
+   if(chart.period==='category')return [index,...chart.columnIndices.map(i=>row[i].trim()===''?null:Number(row[i]))];
    const [y,m]=row[0].split('-').map(Number);
    const period=chart.period==='month'?y*12+m-1:Date.parse(row[0]+'T00:00:00Z')/864e5;
    return [period,...chart.columnIndices.map(i=>row[i].trim()===''?null:Number(row[i]))];
@@ -1418,21 +1419,21 @@ function chartExplorer(id,title,chart){
 }
 function mountChart(group,id,title,chart){
  const {labels}=chart, rows=chartRows(chart), first=rows[0][0], last=rows.at(-1)[0], all=rows.flatMap(row=>row.slice(1)).filter(Number.isFinite);
- const monthly=chart.period==='month', daily=chart.period==='day';
+ const monthly=chart.period==='month', daily=chart.period==='day', categorical=chart.period==='category';
  const dateFmt=monthly||daily?new Intl.DateTimeFormat('ru-RU',{year:'numeric',month:'short',...(daily?{day:'numeric'}:{}),timeZone:'UTC'}):null;
- const dateText=n=>dateFmt?dateFmt.format(new Date(daily?n*864e5:Date.UTC(Math.floor(n/12),n%12,1))):String(n);
- const periodLabel=daily?'Дата':monthly?'Месяц':'Год';
+ const dateText=n=>categorical?chart.categories[n]:dateFmt?dateFmt.format(new Date(daily?n*864e5:Date.UTC(Math.floor(n/12),n%12,1))):String(n);
+ const periodLabel=categorical?chart.axisLabel:daily?'Дата':monthly?'Месяц':'Год';
  const [min,max]=chart.bounds||[Math.min(0,...all),Math.max(0,...all)], span=max-min||1;
- const x=year=>70+(year-first)/(last-first)*510, y=v=>207-(v-min)/span*166;
+ const x=key=>70+(categorical?(key+.5)/rows.length:(key-first)/(last-first))*510, y=v=>207-(v-min)/span*166;
  const fmt=new Intl.NumberFormat('ru-RU',{maximumFractionDigits:3});
  const chartSvg=svgNode('svg',{viewBox:'0 0 640 244',class:'data-plot','aria-hidden':'true'});
- group.append(el('h4',title),el('p',chart.unit+' · линии соединяют имеющиеся наблюдения.'),chartSvg);
+ group.append(el('h4',title),el('p',chart.unit+(categorical?' · номера под столбцами указывают порядок категорий в списке.':' · линии соединяют имеющиеся наблюдения.')),chartSvg);
  for(let i=0;i<=4;i++){
   const n=min+span*i/4, cy=y(n);
   chartSvg.append(svgNode('line',{x1:70,x2:580,y1:cy,y2:cy,class:'data-grid'}),svgNode('text',{x:63,y:cy+4,'text-anchor':'end'},fmt.format(n)));
  }
- for(const i of [0,Math.floor((rows.length-1)/2),rows.length-1].filter((n,i,a)=>a.indexOf(n)===i)){
-  chartSvg.append(svgNode('text',{x:x(rows[i][0]),y:228,'text-anchor':'middle'},dateText(rows[i][0])));
+ for(const i of (categorical&&rows.length<=12?rows.map((_,i)=>i):[0,Math.floor((rows.length-1)/2),rows.length-1].filter((n,i,a)=>a.indexOf(n)===i))){
+  chartSvg.append(svgNode('text',{x:x(rows[i][0]),y:228,'text-anchor':'middle'},categorical?String(i+1):dateText(rows[i][0])));
  }
  const breaks=new Set(chart.breaks||[]);
  if(breaks.size){
@@ -1449,14 +1450,26 @@ function mountChart(group,id,title,chart){
  legends.append(el('legend','Ряды на графике'));
  for(const [i,name] of labels.entries()){
   let connected=false;
-  const path=rows.map(r=>{
+  const path=categorical?'':rows.map(r=>{
    if(!Number.isFinite(r[i+1])){connected=false;return '';}
    if(breaks.has(r[0]))connected=false;
    const point=(connected?'L':'M')+x(r[0])+','+y(r[i+1]);connected=true;return point;
   }).join(' ');
-  const line=svgNode('path',{d:path,class:'data-series series-'+i});
+  let line;
+  if(categorical){
+   line=svgNode('g',{class:'data-bars series-'+i});
+   const width=Math.min(34,510/rows.length*.72/labels.length);
+   for(const [key,...values] of rows){
+    if(!Number.isFinite(values[i]))continue;
+    const value=y(values[i]), zero=y(0);
+    line.append(svgNode('rect',{x:x(key)+(i-labels.length/2)*width+1,y:Math.min(value,zero),
+     width:Math.max(1,width-2),height:Math.abs(value-zero),class:'data-bar data-dot series-'+i,'data-category':key}));
+   }
+  }else{
+   line=svgNode('path',{d:path,class:'data-series series-'+i});
+   dots.push(svgNode('circle',{r:5,class:'data-dot series-'+i}));
+  }
   lines.push(line);chartSvg.append(line);
-  dots.push(svgNode('circle',{r:5,class:'data-dot series-'+i}));
   const legend=el('label',''), check=el('input',''), swatch=el('span','');
   check.type='checkbox';check.checked=true;
   swatch.className='data-swatch series-'+i;swatch.setAttribute('aria-hidden','true');
@@ -1464,28 +1477,33 @@ function mountChart(group,id,title,chart){
  }
  chartSvg.append(...dots);
  if(labels.length>1)group.append(legends);
- const label=el('label',(daily?'Дата':periodLabel)+' наблюдения'), range=el('input',''), year=el('output',''), values=el('ul','');
- range.type='range';range.min='0';range.max=String(rows.length-1);range.step='1';range.value=range.max;
+ const label=el('label',categorical?periodLabel:periodLabel+' наблюдения'), range=el(categorical?'select':'input',''), year=el('output',''), values=el('ul','');
+ if(categorical){
+  chart.categories.forEach((name,i)=>{const option=el('option',(i+1)+'. '+name);option.value=String(i);range.append(option);});
+  range.value='0';
+ }else{range.type='range';range.min='0';range.max=String(rows.length-1);range.step='1';range.value=range.max;}
  label.append(range); values.className='data-values';
  values.setAttribute('aria-live','polite');
  const update=()=>{
   const row=rows[Number(range.value)]; if(!row)return;
   const px=x(row[0]);guide.setAttribute('x1',px);guide.setAttribute('x2',px);
-  year.textContent=dateText(row[0]);range.setAttribute('aria-valuetext',year.textContent);values.replaceChildren();
+  year.textContent=dateText(row[0]);if(!categorical)range.setAttribute('aria-valuetext',year.textContent);values.replaceChildren();
   const selected=filters.filter(check=>check.checked).length;
   for(const [i,name] of labels.entries()){
    const shown=filters[i].checked;
    filters[i].disabled=shown&&selected===1&&filters.length>1;
    const observed=Number.isFinite(row[i+1]);
    if(shown)lines[i].removeAttribute?.('hidden');else lines[i].setAttribute('hidden','');
-   if(shown&&observed){
-    dots[i].removeAttribute?.('hidden');dots[i].setAttribute('cx',px);dots[i].setAttribute('cy',y(row[i+1]));
-   }else dots[i].setAttribute('hidden','');
+   if(!categorical){
+    if(shown&&observed){
+     dots[i].removeAttribute?.('hidden');dots[i].setAttribute('cx',px);dots[i].setAttribute('cy',y(row[i+1]));
+    }else dots[i].setAttribute('hidden','');
+   }
    if(shown)values.append(el('li',name+' · '+(observed?fmt.format(row[i+1])+' '+chart.unit:'нет данных')));
   }
  };
  for(const filter of filters)filter.addEventListener('change',update);
- range.addEventListener('input',update);update();group.append(label,year,values);
+ range.addEventListener(categorical?'change':'input',update);update();group.append(label,year,values);
  const links=el('div','');links.className='data-links';
  for(const [i,src] of chart.sources.entries()){
   const link=el('a',chart.sources.length===1?'Источник':'Источник '+(i+1));link.href='#source-'+src;links.append(link);
