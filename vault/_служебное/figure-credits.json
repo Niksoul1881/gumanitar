@@ -1596,13 +1596,17 @@
     "kind": "data-figure",
     "credit": "Авторский график деценниальных переписей США, рисунок 4.",
     "url": "https://www2.census.gov/library/publications/decennial/2020/census-briefs/c2020br-10.pdf#page=12",
-    "license": "Как у главы."
+    "license": "Условия для показателей переписи. При повторном использовании Бюро переписи США указывают как источник исходных чисел. Лицензия на оформление графика не указана.",
+    "rightsUrl": "https://www.census.gov/about/policies/citation.html",
+    "rightsScope": "source-only"
   },
   "S-05-fig2-age.svg": {
     "kind": "data-figure",
     "credit": "Авторский график возрастных вкладов из рисунка 4 переписей США.",
     "url": "https://www2.census.gov/library/publications/decennial/2020/census-briefs/c2020br-10.pdf#page=12",
-    "license": "Как у главы."
+    "license": "Условия для показателей переписи. При повторном использовании Бюро переписи США указывают как источник исходных чисел. Лицензия на оформление графика не указана.",
+    "rightsUrl": "https://www.census.gov/about/policies/citation.html",
+    "rightsScope": "source-only"
   },
   "S-05-fig3-time.svg": {
     "kind": "data-figure",
