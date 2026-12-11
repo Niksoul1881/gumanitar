@@ -24778,5 +24778,14 @@
     "coverage": {
       "S-06": "Дизайн эксперимента с фиктивными резюме и границы измеряемого исхода."
     }
+  },
+  {
+    "id": "BRADY-MEASURE-RECOGNITION",
+    "title": "Timothy F. Brady и соавторы. Measuring memory is harder than you think",
+    "kind": "методический обзор",
+    "url": "https://bradylab.ucsd.edu/pdfs/BradyEtAl2022.pdf#page=3",
+    "coverage": {
+      "K-03": "Счётчики правильных и ложных узнаваний, влияние критерия и состава теста."
+    }
   }
 ]
