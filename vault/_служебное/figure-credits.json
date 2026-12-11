@@ -86,9 +86,10 @@
     "license": "CC BY 4.0"
   },
   "E-03.svg": {
-    "kind": "illustrative",
-    "credit": "Учебные кривые спроса и предложения. Числа условные.",
-    "url": "https://github.com/Niksoul1881/gumanitar/commit/9f773819732b7e0d4e36e800a5da7e7092ed4ca3"
+    "kind": "scheme",
+    "credit": "Авторская схема четырёх шагов проверки рыночного сдвига.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
   },
   "E-05.svg": {
     "kind": "illustrative",
@@ -3123,6 +3124,18 @@
     "license": "CC BY 4.0"
   },
   "E-02-fig3-delivery-model.svg": {
+    "kind": "data-figure",
+    "credit": "Учебная модель. Авторская графика.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
+  },
+  "E-03-fig5-henry-hub.svg": {
+    "kind": "data-figure",
+    "credit": "U.S. Energy Information Administration, дневной ряд Henry Hub. Авторская графика.",
+    "url": "https://www.eia.gov/dnav/ng/hist/rngwhhdD.htm",
+    "license": "CC BY 4.0"
+  },
+  "E-03-fig3-coffee-shifts.svg": {
     "kind": "data-figure",
     "credit": "Учебная модель. Авторская графика.",
     "url": "https://creativecommons.org/licenses/by/4.0/",
