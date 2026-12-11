@@ -24877,5 +24877,14 @@
     "coverage": {
       "K-11": "Оценка решений при исходах, наблюдаемых только после допуска прежней процедурой."
     }
+  },
+  {
+    "id": "SHIFFMAN-STONE-HUFFORD-EMA-2008",
+    "title": "Saul Shiffman, Arthur A. Stone, Michael R. Hufford. Ecological Momentary Assessment, 2008",
+    "kind": "методологический обзор",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/18509902/",
+    "coverage": {
+      "K-12": "Повторные оценки в обычных условиях, время между наблюдением и ответом и связь с контекстом."
+    }
   }
 ]
