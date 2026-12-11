@@ -3418,5 +3418,23 @@
     "credit": "BEA, 2026 Annual Update, Table A. Авторская графика.",
     "url": "https://apps.bea.gov/scb/issues/2026/07-july/0726-annual-international-economic-accounts.htm",
     "license": "CC BY 4.0"
+  },
+  "E-22.svg": {
+    "kind": "scheme",
+    "credit": "Источники: Банк Англии и Federal Reserve History. Авторская хронология.",
+    "url": "https://www.federalreservehistory.org/essays/smithsonian-agreement",
+    "license": "CC BY 4.0"
+  },
+  "E-22-fig2-peg-balance.svg": {
+    "kind": "scheme",
+    "credit": "Авторский учебный пример валютной интервенции.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
+  },
+  "E-22-fig5-fred-sterling.svg": {
+    "kind": "data-figure",
+    "credit": "ФРС США, EXUSUK через FRED. Авторская графика.",
+    "url": "https://fred.stlouisfed.org/series/EXUSUK",
+    "license": "CC BY 4.0"
   }
 }

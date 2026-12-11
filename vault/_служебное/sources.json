@@ -776,9 +776,7 @@
     "title": "Strengthening the International Monetary System: A Stocktaking",
     "kind": "историко-методический обзор",
     "url": "https://www.elibrary.imf.org/view/journals/007/2016/015/article-A001-en.xml",
-    "coverage": {
-      "E-22": "Сравнение золотого стандарта, Бреттон-Вудса и системы с множеством валютных режимов."
-    }
+    "coverage": {}
   },
   {
     "id": "FED-HISTORY-BRETTON-WOODS",
@@ -786,7 +784,7 @@
     "kind": "историческое разъяснение",
     "url": "https://www.federalreservehistory.org/essays/bretton-woods-created",
     "coverage": {
-      "E-22": "Конференция 1944 года, паритет к золоту и прекращение конвертации.",
+      "E-22": "Устройство соглашения 1944 года, паритеты и цена 35 долларов за унцию.",
       "X-21": "Система паритетов, её устройство и пределы."
     }
   },
@@ -20851,7 +20849,8 @@
     "kind": "исследовательский и архивный обзор",
     "url": "https://www.federalreservehistory.org/essays/gold-convertibility-ends",
     "coverage": {
-      "G-15": "Решение августа 1971 года как этап завершения Бреттон-Вудской системы."
+      "G-15": "Решение августа 1971 года как этап завершения Бреттон-Вудской системы.",
+      "E-22": "Остановка обмена в августе 1971 года и круг официальных требований."
     }
   },
   {
@@ -23583,6 +23582,96 @@
     "url": "https://apps.bea.gov/scb/issues/2026/07-july/0726-annual-international-economic-accounts.htm",
     "coverage": {
       "E-21": "Таблица A, пересмотренные строки 109 и 110, компоненты доходов и версия предыдущей публикации."
+    }
+  },
+  {
+    "id": "E22-REV-REF-01",
+    "title": "Arthur I. Bloomfield. Monetary Policy Under the International Gold Standard, 1880–1914",
+    "kind": "Историческое исследование",
+    "url": "https://fraser.stlouisfed.org/title/monetary-policy-international-gold-standard-1880-1914-6025/fulltext",
+    "coverage": {
+      "E-22": "Золотые точки, отклонения котировок и конкретные практики центральных банков."
+    }
+  },
+  {
+    "id": "E22-REV-REF-02",
+    "title": "Банк Англии. History",
+    "kind": "Официальный исторический обзор",
+    "url": "https://www.bankofengland.co.uk/about/history?level=1",
+    "coverage": {
+      "E-22": "Переход Великобритании от золотого стандарта в сентябре 1931 года."
+    }
+  },
+  {
+    "id": "E22-REV-REF-04",
+    "title": "Federal Reserve History. Launch of the Bretton Woods System",
+    "kind": "Официальный исторический обзор",
+    "url": "https://www.federalreservehistory.org/essays/bretton-woods-launched",
+    "coverage": {
+      "E-22": "Более позднее начало полноценной работы, международная конвертация и давление на резервы."
+    }
+  },
+  {
+    "id": "E22-REV-REF-06",
+    "title": "Federal Reserve History. The Smithsonian Agreement",
+    "kind": "Официальный исторический обзор",
+    "url": "https://www.federalreservehistory.org/essays/smithsonian-agreement",
+    "coverage": {
+      "E-22": "Декабрь 1971 года, следующая девальвация и распад основных паритетов."
+    }
+  },
+  {
+    "id": "E22-REV-REF-07",
+    "title": "МВФ. Monetary Issues in the Middle East and North Africa Region",
+    "kind": "Официальная методика",
+    "url": "https://www.imf.org/external/pubs/ft/dp/2013/dp1301.pdf#page=27",
+    "coverage": {
+      "E-22": "Трилемма и различие между предельной моделью и промежуточными режимами."
+    }
+  },
+  {
+    "id": "E22-REV-REF-08",
+    "title": "Палата общин Великобритании. Sterling, 23 июня 1972 года",
+    "kind": "Первичный документ",
+    "url": "https://api.parliament.uk/historic-hansard/commons/1972/jun/23/lb-sterling",
+    "coverage": {
+      "E-22": "Объявление временного плавания и объяснение британского правительства."
+    }
+  },
+  {
+    "id": "E22-REV-REF-09",
+    "title": "ФРС США. Месячный курс доллара к фунту, EXUSUK",
+    "kind": "Первичные данные",
+    "url": "https://fred.stlouisfed.org/series/EXUSUK",
+    "coverage": {
+      "E-22": "Доллары США за фунт, G.5; наблюдения с января 1971 по декабрь 1976."
+    }
+  },
+  {
+    "id": "E22-REV-REF-10",
+    "title": "HKMA. How Does the LERS Work?",
+    "kind": "Официальная методика",
+    "url": "https://www.hkma.gov.hk/eng/key-functions/money/linked-exchange-rate-system/how-does-the-lers-work",
+    "coverage": {
+      "E-22": "Границы обмена 7,75 и 7,85 и направление операций с денежной базой."
+    }
+  },
+  {
+    "id": "E22-REV-REF-31",
+    "title": "Банк Англии. The Exchange Equalisation Account: Its Origins and Development",
+    "kind": "Официальный исторический обзор",
+    "url": "https://www.bankofengland.co.uk/-/media/boe/files/quarterly-bulletin/1968/the-exchange-equalisation-account-its-origins-and-development.pdf#page=1",
+    "coverage": {
+      "E-22": "Условия обмена на слитки в 1925–1931 годах и приостановка стандарта."
+    }
+  },
+  {
+    "id": "E22-REV-REF-32",
+    "title": "МВФ. Annual Report 1968",
+    "kind": "Первичный документ",
+    "url": "https://www.imf.org/external/pubs/ft/ar/archive/pdf/ar1968.pdf#page=98",
+    "coverage": {
+      "E-22": "Прекращение операций пула и различие между официальной и свободной ценой."
     }
   }
 ]
