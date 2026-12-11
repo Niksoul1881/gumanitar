@@ -1160,7 +1160,8 @@ function renderArea(code,navigation=true){
  $('area-detail').setAttribute('style','--subject:'+accent[code]);
  $('area-code').textContent='ОБЛАСТЬ · '+code;
  $('area-title').textContent=d.areas[code];
- $('area-why').textContent=d.areaGuides[code].why;
+ const areaWhy=$('area-why'), areaWhyText=d.areaGuides[code].why;
+ if(areaWhy.textContent!==areaWhyText)areaWhy.textContent=areaWhyText;
  $('area-view-graph').href='#graph-area-'+code;
  $('area-view-ladder').setAttribute('aria-pressed',String(areaLayout==='ladder'));
  $('area-view-list').setAttribute('aria-pressed',String(areaLayout==='list'));
@@ -2293,7 +2294,20 @@ function chapter(initial=false){
  const show=text=>{
   if(!current())return;
   const retryFocused=retry&&document.activeElement===retry;
-  renderReading(text,reading,outline);renderedLesson=r.id;
+  // The direct page already painted its opening paragraph. Keep that node
+  // when its rendered content is identical, and hydrate the rest around it.
+  const openingNode=staticReader?reading.firstElementChild:null;
+  if(openingNode?.tagName==='P'){
+   const content=document.createDocumentFragment();
+   renderReading(text,content,outline);
+   const fullOpening=content.firstElementChild;
+   if(fullOpening?.tagName==='P'&&openingNode.isEqualNode(fullOpening)){
+    fullOpening.remove();
+    while(openingNode.nextSibling)openingNode.nextSibling.remove();
+    reading.append(content);
+   }else reading.replaceChildren(content);
+  }else renderReading(text,reading,outline);
+  renderedLesson=r.id;
   if(retryFocused)$('chapter-title').focus({preventScroll:true});
   focusBlocks=reading.querySelectorAll?[...reading.querySelectorAll(':scope > p,:scope > .sidenote-row > p')]:[];
   outline.hidden=outline.children.length<2;
