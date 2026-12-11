@@ -1269,7 +1269,8 @@
     "url": "https://www.gov.uk/government/publications/the-green-book--2/the-green-book-2026",
     "kind": "методическое руководство",
     "coverage": {
-      "P-18": "Определение целей, сравнение вариантов, базовый сценарий, затраты и выгоды."
+      "P-18": "Определение целей, сравнение вариантов, базовый сценарий, затраты и выгоды.",
+      "R-21": "Генерация и сравнение альтернатив, чувствительность к ключевым допущениям."
     }
   },
   {
@@ -2438,9 +2439,7 @@
     "title": "Duke University Libraries. Memos and Media Tips",
     "url": "https://guides.library.duke.edu/c.php?g=289484&p=1933488",
     "kind": "учебный источник",
-    "coverage": {
-      "R-21": "Структура записки, варианты и рекомендация."
-    }
+    "coverage": {}
   },
   {
     "id": "CHICAGO-HARRIS-POLICY-MEMO",
@@ -2448,7 +2447,7 @@
     "url": "https://writingworkshop.harris.uchicago.edu/2024/01/24/how-to-write-a-policy-memo-that-matters/",
     "kind": "учебный источник",
     "coverage": {
-      "R-21": "Адресат, доказательства, ограничения и ответственность."
+      "R-21": "Рекомендация в начале и адаптация текста к принимающему решение."
     }
   },
   {
@@ -22610,6 +22609,15 @@
     "url": "https://www.nature.com/articles/s41586-021-03344-2",
     "coverage": {
       "R-20": "Опросные и полевой эксперименты о точности и выборе новостей для пересылки."
+    }
+  },
+  {
+    "id": "R21-REV-REF-01",
+    "title": "Harvard Kennedy School — Option and Decision Memos",
+    "kind": "Учебный источник",
+    "url": "https://shorensteincenter.org/wp-content/uploads/2013/07/MEMO-WRITING-HO-ALL-Danziger.pdf",
+    "coverage": {
+      "R-21": "Проблема, критерии, сравнение вариантов, допущения и реализация."
     }
   }
 ]

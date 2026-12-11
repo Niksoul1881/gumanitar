@@ -3037,5 +3037,17 @@
     "credit": "Vosoughi, Roy & Aral, Science (2018), рис. 2F. Авторская графика.",
     "url": "https://politics.media.mit.edu/papers/Vosoughi_Science.pdf",
     "license": "CC BY 4.0"
+  },
+  "R-21.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема перехода от вопроса к решению и условию пересмотра.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
+  },
+  "R-21-fig5-training-returns.svg": {
+    "kind": "data-figure",
+    "credit": "Учебные данные. Авторская графика.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
   }
 }
