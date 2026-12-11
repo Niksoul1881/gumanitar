@@ -2516,6 +2516,17 @@ function buildRoute(){
   card.append(linkedText(w.main));
   const assessment=el('div','');assessment.className='reading-content';
   renderReading(d.assessment,assessment);card.append(assessment);
+ }else if(d.payloads.weeklyPractice){
+  const task=el('details',''),body=el('div','');
+  task.className='callout';body.className='reading-content';
+  task.append(el('summary','Открыть задание'),body);card.append(task);
+  const show=()=>{
+   const page=window.ENCYCLOPEDIA_DATA.weeklyPractice?.[w.week-1];
+   if(typeof page==='string'){
+    renderReading(page,body);task.ontoggle=null;
+   }else awaitPayload('weeklyPractice',body,show,()=>task.open);
+  };
+  task.ontoggle=()=>{if(task.open)show();};
  }
  $('weeks').append(card);weekRows.set(w.week,{card,number,badge,main,links});
 }
