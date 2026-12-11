@@ -25543,5 +25543,23 @@
     "coverage": {
       "G-03": "Спор, участие США и переход к арбитражу."
     }
+  },
+  {
+    "id": "M06-FINKELSTEIN-OREGON-LOTTERY",
+    "title": "Finkelstein et al. The Oregon Health Insurance Experiment: Evidence from the First Year",
+    "kind": "Научная статья",
+    "url": "https://dspace.mit.edu/entities/publication/bd67b403-f52c-43ff-813a-79c1211b63db",
+    "coverage": {
+      "M-06": "Правила жеребьёвки, число записавшихся от домохозяйства и изменение страхового покрытия."
+    }
+  },
+  {
+    "id": "M06-DUNNING-AS-IF-RANDOM",
+    "title": "Thad Dunning. How plausible is as-if random?",
+    "kind": "Глава научной монографии",
+    "url": "https://www.cambridge.org/core/books/abs/natural-experiments-in-the-social-sciences/how-plausible-is-asif-random/EC11C157B8FCC2F4F757FCF22D6F853D",
+    "coverage": {
+      "M-06": "Проверка того, как назначалось воздействие и насколько убедительна случайность назначения."
+    }
   }
 ]
