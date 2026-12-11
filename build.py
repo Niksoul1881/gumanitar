@@ -383,6 +383,8 @@ for person in people:
     assert set(person["chapters"]) <= evidence, (person["id"], set(person["chapters"]) - evidence)
     if person["debate"]:
         assert any(d["id"] == person["debate"] and d["chapter"] in person["chapters"] for d in debates)
+people_index = [{k: person[k] for k in ("id", "name", "area", "chapters")} for person in people]
+payloads["people"] = write_payload("people", people)
 search_pointer = root / "site/pagefind-current.txt"
 search_version = search_pointer.read_text(encoding="ascii").strip() if search_pointer.is_file() else ""
 search_entry = f"pagefind/{search_version}/pagefind.js"
@@ -427,7 +429,7 @@ payloads["areaChecks"] = write_payload("areaChecks", [[code, guide["checks"]] fo
 
 palette = json.loads((root / "area-palette.json").read_text(encoding="utf-8"))
 assert set(palette) == set(areas) and all(re.fullmatch(r"#[0-9A-Fa-f]{6}", color) for color in palette.values())
-data = {"areaPalette": palette, "areaGuides": {code: {"why": guide["why"]} for code, guide in area_guides.items()}, "reviewCounts": Counter(c["chapter"] for c in cards), "reviewHashes": review_hash_deltas, "dailyCards": daily_cards, "fullText": search_entry, "people": people, "debates": debate_index, "payloads": payloads, "charts": {id: chart for id, chart in charts.items() if chart.get("scope") != "lesson"}, "terms": term_index, "timeline": timeline, "assessment": assessment, "areas": areas, "chapters": lesson_index, "records": [{key: value for key, value in record.items() if key != "visual"} for record in records.values()], "weeks": weeks, "standaloneSourceIds": standalone_source_ids}
+data = {"areaPalette": palette, "areaGuides": {code: {"why": guide["why"]} for code, guide in area_guides.items()}, "reviewCounts": Counter(c["chapter"] for c in cards), "reviewHashes": review_hash_deltas, "dailyCards": daily_cards, "fullText": search_entry, "people": people_index, "debates": debate_index, "payloads": payloads, "charts": {id: chart for id, chart in charts.items() if chart.get("scope") != "lesson"}, "terms": term_index, "timeline": timeline, "assessment": assessment, "areas": areas, "chapters": lesson_index, "records": [{key: value for key, value in record.items() if key != "visual"} for record in records.values()], "weeks": weeks, "standaloneSourceIds": standalone_source_ids}
 (root/"site/catalogue.js").write_text("window.CATALOGUE = " + json.dumps(data, ensure_ascii=False, separators=(",", ":")) + ";\n", encoding="utf-8")
 public_base = "https://niksoul1881.github.io/gumanitar/"
 site_dir = root / "site"

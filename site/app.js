@@ -2246,12 +2246,19 @@ const peopleById=new Map(d.people.map(p=>[p.id,p]));
 const peopleLink=p=>{const a=el('a',p.name);a.href='#person-'+p.id;return a;};
 let selectedPerson='';
 function renderPeople(id){
- const host=$('people-list'), p=peopleById.get(id);
- selectedPerson=p?.id||'';
+ const host=$('people-list'), requested=peopleById.get(id)?.id||'';
+ selectedPerson=requested;
+ const details=window.ENCYCLOPEDIA_DATA.people;
+ if(d.payloads.people&&!details){
+  awaitPayload('people',host,()=>renderPeople(id),()=>currentMode==='people'&&selectedPerson===requested);
+  return;
+ }
+ const people=details||d.people;
+ const p=people.find(person=>person.id===requested);
  host.replaceChildren();
  if(!p){
   const grid=el('div','');grid.className='people-grid';
-  for(const person of d.people){
+  for(const person of people){
    const card=el('article',''), heading=el('h2','');heading.append(peopleLink(person));
    card.append(el('small',person.area),heading,el('p',person.idea));grid.append(card);
   }
