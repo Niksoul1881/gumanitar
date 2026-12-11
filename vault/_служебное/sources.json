@@ -2880,7 +2880,7 @@
     "kind": "первичный текст или учебный источник",
     "url": "https://ilibrary.ru/text/684/p.1/index.html",
     "coverage": {
-      "L-17": "Текст стихотворения для чтения, разметки и сопоставления строф."
+      "L-17": "Первый стих, поворот второй строфы, первое предложение третьей и приглашение в финале."
     }
   },
   {
@@ -2889,7 +2889,7 @@
     "kind": "первичный текст или учебный источник",
     "url": "https://www.poetryfoundation.org/articles/70144/learning-the-poetic-line",
     "coverage": {
-      "L-17": "Сопоставление синтаксической паузы и границы строки, приём переразбивки."
+      "L-17": "Границы строки, синтаксис и опыт с перестановкой переносов."
     }
   },
   {
@@ -2897,9 +2897,7 @@
     "title": "Academy of American Poets. Glossary of Poetic Terms",
     "kind": "первичный текст или учебный источник",
     "url": "https://poets.org/glossary",
-    "coverage": {
-      "L-17": "Рабочие определения переноса, метрической организации и звуковых повторов."
-    }
+    "coverage": {}
   },
   {
     "id": "LOC-TRAIN-1903",
@@ -24270,6 +24268,33 @@
     "url": "https://www.themorgan.org/printed-books/417525",
     "coverage": {
       "L-13": "Отметка издателя о первой публикации в 1925 году."
+    }
+  },
+  {
+    "id": "L17-REV-REF-02",
+    "title": "А. А. Блок. Ночь, улица, фонарь, аптека",
+    "kind": "Первичный текст",
+    "url": "https://www.culture.ru/poems/2160/noch-ulica-fonar-apteka-otryvok-iz-cikla-plyaski-smerti",
+    "coverage": {
+      "L-17": "Начальное перечисление, возвращение городских деталей и изменение их порядка."
+    }
+  },
+  {
+    "id": "L17-REV-REF-04",
+    "title": "Poetry at Harvard. Guide to Prosody",
+    "kind": "Учебное руководство",
+    "url": "https://poetry.harvard.edu/guide-prosody",
+    "coverage": {
+      "L-17": "Схема размера и взаимодействие с фактическим звучанием."
+    }
+  },
+  {
+    "id": "L17-REV-REF-05",
+    "title": "Academy of American Poets. Enjambment",
+    "kind": "Справочная статья",
+    "url": "https://poets.org/glossary/enjambment",
+    "coverage": {
+      "L-17": "Продолжение предложения или его части после границы стиховой строки."
     }
   }
 ]

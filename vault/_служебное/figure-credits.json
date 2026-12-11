@@ -3649,5 +3649,17 @@
     "credit": "В. Вулф, «Миссис Дэллоуэй», авторская разметка первых абзацев.",
     "url": "https://www.gutenberg.org/cache/epub/71865/pg71865-images.html",
     "license": "CC BY 4.0"
+  },
+  "L-17.svg": {
+    "kind": "scheme",
+    "credit": "А. С. Пушкин, «Зимнее утро», авторская разметка слогов.",
+    "url": "https://ilibrary.ru/text/684/p.1/index.html",
+    "license": "CC BY 4.0"
+  },
+  "L-17-fig3-lines.svg": {
+    "kind": "scheme",
+    "credit": "А. С. Пушкин, «Зимнее утро», авторская разметка границ строки.",
+    "url": "https://ilibrary.ru/text/684/p.1/index.html",
+    "license": "CC BY 4.0"
   }
 }
