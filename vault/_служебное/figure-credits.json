@@ -134,9 +134,10 @@
     "license": "CC BY 4.0"
   },
   "E-21.svg": {
-    "kind": "illustrative",
-    "credit": "Учебный расчёт стоимости платежа при двух заданных курсах.",
-    "url": "https://github.com/Niksoul1881/gumanitar/commit/90e0040785b56b5e10c6c1452525b28aa92a022b"
+    "kind": "data-figure",
+    "credit": "Учебный пересчёт валютного счёта. Авторская графика.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
   },
   "E-24.svg": {
     "kind": "illustrative",
@@ -3410,6 +3411,12 @@
     "kind": "data-figure",
     "credit": "Всемирный банк, World Development Indicators, NE.TRD.GNFS.ZS. Авторская графика.",
     "url": "https://data.worldbank.org/indicator/NE.TRD.GNFS.ZS?locations=1W",
+    "license": "CC BY 4.0"
+  },
+  "E-21-fig5-bea-current-account.svg": {
+    "kind": "data-figure",
+    "credit": "BEA, 2026 Annual Update, Table A. Авторская графика.",
+    "url": "https://apps.bea.gov/scb/issues/2026/07-july/0726-annual-international-economic-accounts.htm",
     "license": "CC BY 4.0"
   }
 }

@@ -761,7 +761,7 @@
     "kind": "методическое разъяснение",
     "url": "https://www.rba.gov.au/education/resources/explainers/exchange-rates-and-the-australian-economy.html",
     "coverage": {
-      "E-21": "Котировка, изменение цен торговли и отложенная реакция объёмов."
+      "E-21": "Разделы о котировках, движении цены и воздействии на импорт и экспорт."
     }
   },
   {
@@ -769,9 +769,7 @@
     "title": "Understanding Global Imbalances",
     "kind": "исследовательский доклад",
     "url": "https://www.imf.org/-/media/files/publications/pp/2026/english/ppea2026006.pdf",
-    "coverage": {
-      "E-21": "Тождество текущего, капитального и финансового счетов, конвенция знака."
-    }
+    "coverage": {}
   },
   {
     "id": "IMF-MONETARY-SYSTEM-STOCKTAKING",
@@ -23558,6 +23556,33 @@
     "url": "https://www.wto.org/english/res_e/publications_e/wtr24_e.htm",
     "coverage": {
       "E-20": "Возможность общего выигрыша и условия включения людей и территорий."
+    }
+  },
+  {
+    "id": "E21-REV-REF-02",
+    "title": "МВФ. BPM7, предварительная редакция, главы 2 и 8",
+    "kind": "Официальная методика",
+    "url": "https://www.imf.org/-/media/files/data/statistics/bpm6/draft-bpm7-wcv.pdf#page=345",
+    "coverage": {
+      "E-21": "Пункты 2.15–2.25 и 8.1–8.7: структура и знак сальдо, операции и переоценка, расхождение."
+    }
+  },
+  {
+    "id": "E21-REV-REF-03",
+    "title": "Банк международных расчётов. Effective exchange rates",
+    "kind": "Официальная методика",
+    "url": "https://data.bis.org/topics/EER?lang=en",
+    "coverage": {
+      "E-21": "Веса, поправка на относительные цены и интерпретация направления индекса."
+    }
+  },
+  {
+    "id": "E21-REV-REF-04",
+    "title": "BEA. 2026 Annual Update of the U.S. International Economic Accounts",
+    "kind": "Первичные данные",
+    "url": "https://apps.bea.gov/scb/issues/2026/07-july/0726-annual-international-economic-accounts.htm",
+    "coverage": {
+      "E-21": "Таблица A, пересмотренные строки 109 и 110, компоненты доходов и версия предыдущей публикации."
     }
   }
 ]
