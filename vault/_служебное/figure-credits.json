@@ -233,7 +233,10 @@
   "O-03-mmd3.svg": {
     "kind": "data-figure",
     "credit": "Всемирный банк, World Development Indicators через FRED, SPPOPGROWWLD; выбранные годы 1970–2020, округлено",
-    "url": "https://fred.stlouisfed.org/data/SPPOPGROWWLD"
+    "url": "https://fred.stlouisfed.org/data/SPPOPGROWWLD",
+    "license": "Ряд SP.POP.GROW в World Development Indicators — CC BY 4.0. Лицензия на оформление графика не указана.",
+    "rightsUrl": "https://data.worldbank.org/indicator/SP.POP.GROW",
+    "rightsScope": "source-only"
   },
   "O-10-fig1-ravnovesie.svg": {
     "kind": "illustrative",
@@ -346,7 +349,16 @@
   "X-05-fig2-natural-change.svg": {
     "kind": "data-figure",
     "credit": "Всемирный банк, World Development Indicators · общие коэффициенты рождения и смерти",
-    "url": "https://data.worldbank.org/indicator/SP.DYN.CBRT.IN?locations=RU"
+    "url": "https://data.worldbank.org/indicator/SP.DYN.CBRT.IN?locations=RU",
+    "license": "Ряды SP.DYN.CBRT.IN и SP.DYN.CDRT.IN в World Development Indicators — CC BY 4.0. Лицензия на оформление графика не указана.",
+    "rightsUrl": "https://data.worldbank.org/indicator/SP.DYN.CBRT.IN",
+    "rightsScope": "source-only",
+    "references": [
+      {
+        "label": "Всемирный банк · смертность на 1 000 человек и условия архива",
+        "url": "https://data.worldbank.org/indicator/SP.DYN.CDRT.IN"
+      }
+    ]
   },
   "X-06-flood.png": {
     "kind": "illustrative",
@@ -1475,8 +1487,20 @@
   "E-31-fig3-macro.svg": {
     "kind": "data-figure",
     "credit": "Авторский график инфляции Всемирного банка через FRED и безработицы BLS.",
-    "license": "Как у главы.",
-    "url": "https://fred.stlouisfed.org/data/FPCPITOTLZGUSA"
+    "license": "Условия для рядов. Инфляция World Development Indicators — CC BY 4.0. Статистика безработицы BLS — общественное достояние с указанием источника. Лицензия на оформление графика не указана.",
+    "url": "https://fred.stlouisfed.org/data/FPCPITOTLZGUSA",
+    "rightsUrl": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG",
+    "rightsScope": "source-only",
+    "references": [
+      {
+        "label": "BLS · таблица среднегодовой безработицы",
+        "url": "https://www.bls.gov/cps/cpsaat01.htm"
+      },
+      {
+        "label": "BLS · условия использования статистики",
+        "url": "https://www.bls.gov/bls/linksite.htm"
+      }
+    ]
   },
   "E-31-mmd1.svg": {
     "kind": "scheme",

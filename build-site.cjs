@@ -3,6 +3,7 @@ const {spawnSync}=require('node:child_process');
 
 const python=process.env.GUMANITAR_PYTHON||'python';
 for (const [command,args] of [
+ [python,['-B','build-vault-routes.py']],
  [python,['-B','build-diagrams.py']],
  [python,['-B','build.py']],
  [process.execPath,['build-covers.cjs']],

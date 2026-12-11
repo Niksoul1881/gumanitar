@@ -149,7 +149,7 @@ E-30-mmd1.svg,E-30,scheme,Авторская схема последовател
 E-30-mmd2.svg,E-30,scheme,Авторская схема проверки цены и причин её изменения.,https://www.iea.org/reports/gas-market-lessons-from-the-2022-2023-energy-crisis/anatomy-of-a-natural-gas-crisis,,,not-recorded
 E-30.svg,E-30,data-figure,Авторский график годового Brent по EIA.,https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?f=a&n=pet&s=rbrte,,,not-recorded
 E-31-fig2-keynes.svg,E-31,scheme,Авторская диаграмма эффективного спроса с условной выручкой.,https://www.marxists.org/reference/subject/economics/keynes/general-theory/ch03.htm,,,not-recorded
-E-31-fig3-macro.svg,E-31,data-figure,Авторский график инфляции Всемирного банка через FRED и безработицы BLS.,https://fred.stlouisfed.org/data/FPCPITOTLZGUSA,,,not-recorded
+E-31-fig3-macro.svg,E-31,data-figure,Авторский график инфляции Всемирного банка через FRED и безработицы BLS.,https://fred.stlouisfed.org/data/FPCPITOTLZGUSA,Условия для рядов. Инфляция World Development Indicators — CC BY 4.0. Статистика безработицы BLS — общественное достояние с указанием источника. Лицензия на оформление графика не указана.,https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG,partial
 E-31-mmd1.svg,E-31,scheme,Авторская хронология пяти публикаций.,https://www.econlib.org/library/Smith/smWN.html?chapter_num=2,,,not-recorded
 E-31-mmd2.svg,E-31,scheme,Авторская схема состава стоимости в учебной задаче.,https://www.marxists.org/archive/marx/works/1867-c1/ch07.htm,,,not-recorded
 E-31-mmd3.svg,E-31,scheme,Авторская схема разных причин роста цены.,https://www.econlib.org/library/Essays/hykKnw.html,,,not-recorded
@@ -678,7 +678,7 @@ O-02.svg,O-02,illustrative,"Авторские вычисленные сетки
 O-03-fig6-anscombe.svg,O-03,data-figure,"Anscombe (1973), набор datasets в R · график проекта",https://search.r-project.org/R/refmans/datasets/html/anscombe.html,,,not-recorded
 O-03-mmd1.svg,O-03,mermaid,,,,,not-recorded
 O-03-mmd2.svg,O-03,mermaid,,,,,not-recorded
-O-03-mmd3.svg,O-03,data-figure,"Всемирный банк, World Development Indicators через FRED, SPPOPGROWWLD; выбранные годы 1970–2020, округлено",https://fred.stlouisfed.org/data/SPPOPGROWWLD,,,not-recorded
+O-03-mmd3.svg,O-03,data-figure,"Всемирный банк, World Development Indicators через FRED, SPPOPGROWWLD; выбранные годы 1970–2020, округлено",https://fred.stlouisfed.org/data/SPPOPGROWWLD,Ряд SP.POP.GROW в World Development Indicators — CC BY 4.0. Лицензия на оформление графика не указана.,https://data.worldbank.org/indicator/SP.POP.GROW,partial
 O-03-mmd4.svg,O-03,mermaid,,,,,not-recorded
 O-03.svg,O-03,illustrative,Авторский график проекта. Один набор учебных чисел на двух вертикальных шкалах.,https://github.com/Niksoul1881/gumanitar/commit/245ca2f628e41b986284f2f9641def6f589c3d21,,,not-recorded
 O-04-mmd1.svg,O-04,mermaid,,,,,not-recorded
@@ -923,7 +923,7 @@ X-03-mmd2.svg,X-03,mermaid,,,,,not-recorded
 X-03.svg,X-03,data-figure,GDP growth (annual %) — Russian Federation,https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=RU,Данные WDI — CC BY 4.0 с условиями Всемирного банка.,https://data.worldbank.org/summary-terms-of-use,partial
 X-04-mmd1.svg,X-04,mermaid,,,,,not-recorded
 X-04.svg,X-04,scheme,CShapes 2.0 (Schvitz и соавторы) · адаптация и компоновка проекта,https://creativecommons.org/licenses/by-nc-sa/4.0/,CC BY-NC-SA 4.0,,specified
-X-05-fig2-natural-change.svg,X-05,data-figure,"Всемирный банк, World Development Indicators · общие коэффициенты рождения и смерти",https://data.worldbank.org/indicator/SP.DYN.CBRT.IN?locations=RU,,,not-recorded
+X-05-fig2-natural-change.svg,X-05,data-figure,"Всемирный банк, World Development Indicators · общие коэффициенты рождения и смерти",https://data.worldbank.org/indicator/SP.DYN.CBRT.IN?locations=RU,Ряды SP.DYN.CBRT.IN и SP.DYN.CDRT.IN в World Development Indicators — CC BY 4.0. Лицензия на оформление графика не указана.,https://data.worldbank.org/indicator/SP.DYN.CBRT.IN,partial
 X-05-mmd1.svg,X-05,mermaid,,,,,not-recorded
 X-05.svg,X-05,data-figure,"World Development Indicators, Russia, population ages 0–14",https://data.worldbank.org/indicator/SP.POP.0014.TO.ZS?locations=RU,Данные WDI — CC BY 4.0 с условиями Всемирного банка.,https://data.worldbank.org/summary-terms-of-use,partial
 X-06-flood.png,X-06,illustrative,Фёдор Алексеев · Environment & Society Portal,https://www.environmentandsociety.org/mml/painting-st-petersburg-flood-1824,Общественное достояние (Public Domain Mark 1.0),,specified
