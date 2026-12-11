@@ -2825,7 +2825,7 @@
     "kind": "источник или справочный материал",
     "url": "https://www.penguinrandomhouse.com/books/565351/things-fall-apart-by-chinua-achebe/",
     "coverage": {
-      "L-16": "Умуофия, общество игбо и колониальное вмешательство в романе."
+      "L-16": "Роман, начало и издательский контекст."
     }
   },
   {
@@ -2834,7 +2834,7 @@
     "kind": "источник или справочный материал",
     "url": "https://msuweb.montclair.edu/~furrg/wl/achebeend.html",
     "coverage": {
-      "L-16": "Заключительный абзац романа и замысел книги комиссара."
+      "L-16": "Глава 10, разбирательство Узовулу, и вопросы к финалу."
     }
   },
   {
@@ -2843,7 +2843,7 @@
     "kind": "источник или справочный материал",
     "url": "https://wwnorton.co.uk/books/9780393960129-wide-sargasso-sea-f91be854-ca5e-4803-9804-0ba277579158",
     "coverage": {
-      "L-16": "Связь с «Джейн Эйр», Карибский контекст и выход в 1966 году."
+      "L-16": "Критическое издание и контекст романа."
     }
   },
   {
@@ -2852,7 +2852,7 @@
     "kind": "источник или справочный материал",
     "url": "https://search.worldcat.org/title/2150020?tab=details",
     "coverage": {
-      "L-16": "Антуанетта, переименование и перемещение из Карибского региона в Англию."
+      "L-16": "Переименование Антуанетты и контекст издания."
     }
   },
   {
@@ -2861,7 +2861,7 @@
     "kind": "источник или справочный материал",
     "url": "https://books.google.com/books/about/Decolonising_the_Mind.html?id=z60udlv1F_cC",
     "coverage": {
-      "L-16": "Театр, проза, аудитория и язык гикуйю в аргументации автора."
+      "L-16": "Издание, очерки о литературе и театре."
     }
   },
   {
@@ -2870,7 +2870,7 @@
     "kind": "источник или справочный материал",
     "url": "https://www.naturalearthdata.com/downloads/110m-physical-vectors/110m-land/",
     "coverage": {
-      "L-16": "Источник береговых линий обзорной карты.",
+      "L-16": "Слой суши для карты литературных ориентиров.",
       "A-08": "Общедоступные контуры суши на авторской карте."
     }
   },
@@ -9448,7 +9448,8 @@
       "X-26": "Общественное достояние для физической геометрии карты.",
       "H-06": "Условия повторного использования берегового контура.",
       "H-08": "Право использования основы авторской карты.",
-      "G-04": "Открытый статус картографических данных (public domain)."
+      "G-04": "Открытый статус картографических данных (public domain).",
+      "L-16": "Статус исходных геоданных — общественное достояние."
     }
   },
   {
@@ -24412,6 +24413,60 @@
     "url": "https://imwerden.de/pdf/doktor_zhivago_borisa_pasternaka_s_raznykh_tochek_zreniya_1990_text.pdf#page=15",
     "coverage": {
       "L-15": "Письмо сентября 1956 года и редакционное обрамление его публикации 25 октября 1958 года."
+    }
+  },
+  {
+    "id": "L16-REV-REF-02",
+    "title": "Ч. Ачебе. Things Fall Apart, фрагменты",
+    "kind": "Первичный текст",
+    "url": "https://ricorso.net/tx/Courses/UU_Ulster/ENG312/Classroom/Rsources/Authors/Extracts/Achebe_C1.htm",
+    "coverage": {
+      "L-16": "Финал, взгляд комиссара и предполагаемый объём главы или абзаца."
+    }
+  },
+  {
+    "id": "L16-REV-REF-05",
+    "title": "Ч. Сарван. Flight, Entrapment, and Madness",
+    "kind": "Литературоведческая статья",
+    "url": "https://journals.lib.unb.ca/IFR/en/article/download/7627/8684?inline=1",
+    "coverage": {
+      "L-16": "Имена, роли и распределение повествования между Антуанеттой и её мужем."
+    }
+  },
+  {
+    "id": "L16-REV-REF-07",
+    "title": "Ш. Бронте. Jane Eyre",
+    "kind": "Первичный текст",
+    "url": "https://www.gutenberg.org/cache/epub/1260/pg1260-images.html",
+    "coverage": {
+      "L-16": "Глава XXVI, оглашение брачного свидетельства."
+    }
+  },
+  {
+    "id": "L16-REV-REF-09",
+    "title": "Нгуги ва Тхионго. The Language of African Literature",
+    "kind": "Первичный текст",
+    "url": "https://law.unimelb.edu.au/__data/assets/pdf_file/0008/2038598/Ngugi-Decolonising-the-Mind-excerpts.pdf",
+    "coverage": {
+      "L-16": "Макерере, круг участников, аргументы Нгуги и Ачебе."
+    }
+  },
+  {
+    "id": "L16-REV-REF-12",
+    "title": "Local Contexts. Traditional Knowledge and Biocultural Labels",
+    "kind": "Руководство проекта",
+    "url": "https://localcontexts.org/wp-content/uploads/2023/04/Local-Contexts-Labels.pdf",
+    "coverage": {
+      "L-16": "Варианты подписей и участие сообществ в их настройке."
+    }
+  },
+  {
+    "id": "L16-REV-REF-13",
+    "title": "Ч. Ачебе. Things Fall Apart, глава I",
+    "kind": "Первичный текст",
+    "url": "https://catdir.loc.gov/catdir/enhancements/fy0826/97103913-s.html",
+    "coverage": {
+      "L-16": "Образец от издателя в каталоге Библиотеки Конгресса: визит Окойе, разговор о долге и роль пословиц."
     }
   }
 ]

@@ -3673,5 +3673,11 @@
     "credit": "Авторская хронология по Библиотеке Конгресса, ГАРФ, архиву «Хроники» и истории публикации на Arzamas.",
     "url": "https://guides.loc.gov/russian-collections/special-collections/european",
     "license": "CC BY 4.0"
+  },
+  "L-16.svg": {
+    "kind": "scheme",
+    "credit": "Авторская карта литературных ориентиров. Слой суши Natural Earth, общественное достояние.",
+    "url": "https://www.naturalearthdata.com/downloads/110m-physical-vectors/110m-land/",
+    "license": "CC BY 4.0"
   }
 }
