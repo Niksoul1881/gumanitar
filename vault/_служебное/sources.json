@@ -24832,5 +24832,23 @@
     "coverage": {
       "K-07": "Структура, равенство факторных нагрузок, точки отсчёта и сравнение средних."
     }
+  },
+  {
+    "id": "DURKIN-TENNESSEE-PREK-2022",
+    "title": "Kelley Durkin, Mark W. Lipsey, Dale C. Farran, Sarah E. Wiesen. Effects of a Statewide Prekindergarten Program, 2022",
+    "kind": "экспериментальная статья",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9716729/",
+    "coverage": {
+      "K-08": "Случайное предложение места в дошкольной программе, раннее измерение и наблюдение до шестого класса."
+    }
+  },
+  {
+    "id": "DURKIN-TENNESSEE-PREK-ERRATUM-2022",
+    "title": "Developmental Psychology. Correction to Durkin et al. (2022)",
+    "kind": "редакционное исправление",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35759004/",
+    "coverage": {
+      "K-08": "Исправлены знаки коэффициентов в дополнительных таблицах S1 и S3; величины и p-значения сохранены."
+    }
   }
 ]
