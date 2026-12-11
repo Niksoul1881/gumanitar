@@ -65,6 +65,12 @@ class BenchmarkVisualExceptionTests(unittest.TestCase):
         self.assertEqual(flagged["summary_points"], 0)
         self.assertIn("summary-outside-8-10-points", flagged["editorial_issues"])
 
+    def test_a_topic_link_must_not_claim_to_be_a_different_next_lesson(self):
+        changed = self.markdown + "\n- Дальше по маршруту — [[E-02]].\n"
+        self.assertIn("route-label-conflict:E-02", self.inspect_sample("O-10", changed)["issues"])
+        related = changed.replace("Дальше по маршруту", "По связанной теме")
+        self.assertNotIn("route-label-conflict:E-02", self.inspect_sample("O-10", related)["issues"])
+
     def test_exception_does_not_transfer_to_other_lessons(self):
         row = self.inspect_sample("O-09", self.markdown.replace("id: O-10", "id: O-09", 1))
         self.assertEqual(row["figures"], 8)

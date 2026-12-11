@@ -104,6 +104,11 @@ def inspect(id, title, stage, path, topics, published):
         issues.append("wrong-id")
     if "след_урок" in meta:
         issues.append("legacy-next-key")
+    next_id = meta.get("следующий_урок", "").split("#", 1)[0].strip().strip('"\'')
+    if re.fullmatch(r"[A-Z]+-\d+", next_id):
+        called_next = set(re.findall(r"(?m)^[ \t]*- Дальше по маршруту — \[\[([A-Z]+-\d+)\]\]\.[ \t]*$", body))
+        for ref in sorted(called_next - {next_id}):
+            issues.append("route-label-conflict:" + ref)
     if "длительность" in meta and not re.fullmatch(r"[1-9]\d*(?:\s+#.*)?",meta["длительность"]):
         issues.append("invalid-duration")
     if stage is not None and "ступень" in meta and meta["ступень"].split("#")[0].strip() != str(stage):
