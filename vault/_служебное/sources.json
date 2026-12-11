@@ -25170,5 +25170,32 @@
     "coverage": {
       "E-08": "Определение реальной нейтральной ставки и зависимость оценки от модели."
     }
+  },
+  {
+    "id": "G09-NYE-PUBLIC-DIPLOMACY",
+    "title": "Joseph Nye. Public Diplomacy and Soft Power",
+    "kind": "научная статья",
+    "url": "https://study.sagepub.com/sites/default/files/The%20ANNALS%20of%20the%20American%20Academy%20of%20Political%20and%20Social%20Science-2008-Nye-94-109.pdf#page=1",
+    "coverage": {
+      "G-09": "Различие влияния через привлекательность, принуждение и материальные стимулы."
+    }
+  },
+  {
+    "id": "G09-SIGALAS-ERASMUS",
+    "title": "Emmanuel Sigalas. Cross-border mobility and European identity",
+    "kind": "эмпирическая статья",
+    "url": "https://journals.sagepub.com/doi/10.1177/1465116510363656",
+    "coverage": {
+      "G-09": "Две волны опроса выборок Erasmus и границы результата об изменении идентичности."
+    }
+  },
+  {
+    "id": "G09-MITCHELL-ERASMUS",
+    "title": "Kristine Mitchell. Rethinking the Erasmus Effect on European Identity",
+    "kind": "эмпирическая статья",
+    "url": "https://dickinson.hykucommons.org/downloads/76aefe25-9385-4b1f-b842-69469b5c1ef2?locale=en#page=1",
+    "coverage": {
+      "G-09": "Панель 1 729 студентов, 28 университетов и шесть стран, два показателя европейской идентификации."
+    }
   }
 ]
