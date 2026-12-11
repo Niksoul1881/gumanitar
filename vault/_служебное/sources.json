@@ -24999,5 +24999,23 @@
     "coverage": {
       "O-05": "Содержание кадра, состав семьи в подписи, сведения о ретуши."
     }
+  },
+  {
+    "id": "US-CENSUS-STATE-AREA-2010",
+    "title": "U.S. Census Bureau. State Area Measurements and Internal Point Coordinates, 2010",
+    "kind": "официальная документация",
+    "url": "https://www.census.gov/geographies/reference-files/2010/geo/state-area.html",
+    "coverage": {
+      "O-02": "Общая площадь, суша и вода в статистических границах Мичигана и Канзаса, дата среза."
+    }
+  },
+  {
+    "id": "US-CENSUS-CB-README-2020",
+    "title": "U.S. Census Bureau. Cartographic Boundary Files, 2020. Описание набора",
+    "kind": "официальная документация",
+    "url": "https://www2.census.gov/geo/tiger/GENZ2020/description.pdf#page=1",
+    "coverage": {
+      "O-02": "Генерализация, неполное сохранение акватории, ограничения на вычисление точной площади и периметра."
+    }
   }
 ]
