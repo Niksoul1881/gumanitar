@@ -656,7 +656,7 @@
     "kind": "методическое разъяснение",
     "url": "https://www.imf.org/en/publications/fandd/issues/series/back-to-basics/inflation",
     "coverage": {
-      "E-12": "Индекс потребительских цен, причины инфляции и покупательная способность."
+      "E-12": "Понятие инфляции, спрос, предложение, деньги и реальные доходы."
     }
   },
   {
@@ -23071,6 +23071,51 @@
     "url": "https://www.bea.gov/help/faq/484",
     "coverage": {
       "E-11": "Независимые данные и статистическое расхождение."
+    }
+  },
+  {
+    "id": "E12-REV-REF-02",
+    "title": "BLS. Consumer Price Index Frequently Asked Questions",
+    "kind": "Официальная методика",
+    "url": "https://www.bls.gov/cpi/questions-and-answers.htm",
+    "coverage": {
+      "E-12": "Корзина, замена, периоды сравнения и различия индексов."
+    }
+  },
+  {
+    "id": "E12-REV-REF-03",
+    "title": "BLS. CPI, декабрь 2021",
+    "kind": "Первичные данные",
+    "url": "https://www.bls.gov/news.release/archives/cpi_01122022.htm",
+    "coverage": {
+      "E-12": "Индекс 278,802, годовой темп 7,0%, таблица 1."
+    }
+  },
+  {
+    "id": "E12-REV-REF-04",
+    "title": "BLS. CPI, декабрь 2022",
+    "kind": "Первичные данные",
+    "url": "https://www.bls.gov/news.release/archives/cpi_01122023.htm",
+    "coverage": {
+      "E-12": "Индекс 296,797, темпы с разной корректировкой и компоненты, таблицы A и 1."
+    }
+  },
+  {
+    "id": "E12-REV-REF-05",
+    "title": "BLS. CPI, декабрь 2023",
+    "kind": "Первичные данные",
+    "url": "https://www.bls.gov/news.release/archives/cpi_01112024.htm",
+    "coverage": {
+      "E-12": "Индекс 306,746, месячный и годовой темпы, таблица 1."
+    }
+  },
+  {
+    "id": "E12-REV-REF-06",
+    "title": "Адам Шапиро. Decomposing Supply and Demand Driven Inflation",
+    "kind": "Исследование",
+    "url": "https://www.frbsf.org/research-and-insights/publications/working-papers/2022/10/decomposing-supply-and-demand-driven-inflation/",
+    "coverage": {
+      "E-12": "Модельная классификация неожиданной динамики цены и количества для PCE."
     }
   }
 ]

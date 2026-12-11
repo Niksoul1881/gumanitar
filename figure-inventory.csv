@@ -86,7 +86,9 @@ E-10.svg,E-10,data-figure,Графики учебных выплат. Автор
 E-11-fig4-bea-gdp-rates.svg,E-11,data-figure,"BEA, исторический выпуск от 24 февраля 2022 года. Авторская графика.",https://www.bea.gov/news/2022/gross-domestic-product-fourth-quarter-and-year-2021-second-estimate,CC BY 4.0
 E-11-fig5-comparison-bases.svg,E-11,scheme,Авторская схема трёх баз сравнения по выпуску BEA от 24 февраля 2022 года.,https://www.bea.gov/news/2022/gross-domestic-product-fourth-quarter-and-year-2021-second-estimate,CC BY 4.0
 E-11.svg,E-11,data-figure,Учебные данные по хлебу. Авторская графика.,https://creativecommons.org/licenses/by/4.0/,CC BY 4.0
-E-12.svg,E-12,illustrative,Учебный пример роста индекса. Числа условные.,https://github.com/Niksoul1881/gumanitar/commit/efc8cc2a667daad66c143730c671512a6f558402,
+E-12-fig4-bls-level-and-rate.svg,E-12,data-figure,"BLS, публикации CPI за декабрь 2021, 2022 и 2023. Авторская графика.",https://www.bls.gov/news.release/archives/cpi_01112024.htm,CC BY 4.0
+E-12-fig5-bls-periods.svg,E-12,scheme,"BLS, публикация CPI за декабрь 2022. Авторская графика.",https://www.bls.gov/news.release/archives/cpi_01122023.htm,CC BY 4.0
+E-12.svg,E-12,data-figure,Учебные уровни индекса. Авторская графика.,https://creativecommons.org/licenses/by/4.0/,CC BY 4.0
 E-13.svg,E-13,needs-review,,,
 E-14.svg,E-14,illustrative,"Теоретические кривые модели Солоу, не наблюдения по странам.",https://github.com/Niksoul1881/gumanitar/commit/fe14823557b6d3e314092f60d49ff1d006e88f6f,
 E-15.svg,E-15,needs-review,,,

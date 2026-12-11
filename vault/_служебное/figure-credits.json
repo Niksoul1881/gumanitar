@@ -110,9 +110,10 @@
     "license": "CC BY 4.0"
   },
   "E-12.svg": {
-    "kind": "illustrative",
-    "credit": "Учебный пример роста индекса. Числа условные.",
-    "url": "https://github.com/Niksoul1881/gumanitar/commit/efc8cc2a667daad66c143730c671512a6f558402"
+    "kind": "data-figure",
+    "credit": "Учебные уровни индекса. Авторская графика.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
   },
   "E-14.svg": {
     "kind": "illustrative",
@@ -3268,6 +3269,18 @@
     "kind": "scheme",
     "credit": "Авторская схема трёх баз сравнения по выпуску BEA от 24 февраля 2022 года.",
     "url": "https://www.bea.gov/news/2022/gross-domestic-product-fourth-quarter-and-year-2021-second-estimate",
+    "license": "CC BY 4.0"
+  },
+  "E-12-fig4-bls-level-and-rate.svg": {
+    "kind": "data-figure",
+    "credit": "BLS, публикации CPI за декабрь 2021, 2022 и 2023. Авторская графика.",
+    "url": "https://www.bls.gov/news.release/archives/cpi_01112024.htm",
+    "license": "CC BY 4.0"
+  },
+  "E-12-fig5-bls-periods.svg": {
+    "kind": "scheme",
+    "credit": "BLS, публикация CPI за декабрь 2022. Авторская графика.",
+    "url": "https://www.bls.gov/news.release/archives/cpi_01122023.htm",
     "license": "CC BY 4.0"
   }
 }
