@@ -25116,5 +25116,23 @@
     "coverage": {
       "M-09": "Нулевая и альтернативная гипотезы, двусторонний тест, ошибки первого и второго рода."
     }
+  },
+  {
+    "id": "M12-NIST-NORMAL-DISTRIBUTION",
+    "title": "NIST. Normal Distribution",
+    "kind": "справочник",
+    "url": "https://www.itl.nist.gov/div898/handbook/eda/section3/eda3661.htm",
+    "coverage": {
+      "M-12": "Симметричная плотность, параметры центра и масштаба, стандартная нормальная форма."
+    }
+  },
+  {
+    "id": "M12-NPS-SAMPLING-DISTRIBUTIONS",
+    "title": "Introduction to Statistics and Data Science. Chapter 9",
+    "kind": "учебник",
+    "url": "https://faculty.nps.edu/rbassett/_book/introduction-to-sampling-distributions.html",
+    "coverage": {
+      "M-12": "Распределение выборочного среднего, условия центральной предельной теоремы и стандартная ошибка."
+    }
   }
 ]
