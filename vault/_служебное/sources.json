@@ -25444,5 +25444,14 @@
     "coverage": {
       "F-21": "Принцип простоты при прочих равных, синтаксическая простота и онтологическая экономия."
     }
+  },
+  {
+    "id": "D07-ILOSTAT-LFS-METADATA",
+    "title": "ILOSTAT. Labour Force Statistics",
+    "kind": "Официальная методика",
+    "url": "https://ilostat.ilo.org/databases/lfs/description/",
+    "coverage": {
+      "D-07": "Доля занятых, знаменатель и пределы межстранового сравнения возрастного охвата."
+    }
   }
 ]
