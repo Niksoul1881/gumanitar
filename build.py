@@ -11,12 +11,19 @@ import hashlib
 import json
 import re
 from diagram_pipeline import diagram_markdown
-from chapter_catalogue import load_catalogue, chapter_description
+from chapter_catalogue import load_catalogue, chapter_description, _scalar
 
 root = Path(__file__).resolve().parent
 vault = root / "vault"
 records, areas, weeks, chapter_paths = load_catalogue(vault)
 issues = [f"{i} → {dep}" for i, row in records.items() for dep in row["needs"] if dep not in records]
+next_in_area = {}
+last_in_area = {}
+for record in records.values():
+    area, chapter = record["area"], record["id"]
+    if area in last_in_area:
+        next_in_area[last_in_area[area]] = chapter
+    last_in_area[area] = chapter
 
 quiz_block = re.compile(r"(?ms)^<!-- quiz:json[ \t]*\n(.*?)^-->[ \t]*(?:\n|$)")
 quiz_types = {"Выбор", "Соответствие", "Последовательность"}
@@ -71,6 +78,16 @@ for path in chapter_paths.values():
     if text.startswith("---\n"):
         frontmatter, text = text[4:].split("\n---\n", 1)
     lesson_descriptions[path.stem] = chapter_description(frontmatter, path.stem)
+    authored_next = re.search(r"(?m)^следующий_урок:[ \t]*([^\n]*)$", frontmatter)
+    if authored_next:
+        following = _scalar(authored_next[1].strip())
+        if following in ("", "null", "~"):
+            following = None
+        elif following == path.stem or following not in records:
+            raise ValueError(f"{path.stem}: invalid next lesson {following!r}")
+        # Store only exceptions to the normal within-area order to keep first load small.
+        if following != next_in_area.get(path.stem):
+            records[path.stem]["readerNext"] = following
     text, quiz = extract_quiz(text, path.stem)
     text, rendered_diagrams = diagram_markdown(path, text)
     generated_figures.update(rendered_diagrams)

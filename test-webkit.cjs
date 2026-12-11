@@ -143,6 +143,19 @@ const mime={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=u
    'Тезис','https://example.com','Другой список'
   ]);
   console.log('WebKit reader: list, table and callout inline formatting');
+  for(const [id,next] of [['O-07','O-11'],['O-08','S-01'],['O-15','H-01'],['E-03','E-04'],['R-22',null]]){
+   await visit('/read/'+id+'.html','#reading .exercise-editor');
+   const control=page.locator('#lesson-next');
+   if(next){
+    assert.equal(await control.getAttribute('href'),'#'+next);
+    assert.match(await control.getAttribute('aria-label'),/^Следующий урок по маршруту/);
+   }else assert(await control.evaluate(el=>el.hidden));
+  }
+  await visit('/read/O-08.html','#reading .exercise-editor');
+  await page.locator('#lesson-next').click();
+  await page.waitForFunction(()=>location.hash==='#S-01'&&document.querySelector('#chapter-title')?.textContent===window.CATALOGUE.records.find(r=>r.id==='S-01').title);
+  console.log('WebKit reader: authored next chapter, cross-area navigation and final chapter');
+
 
   await page.addInitScript(()=>{
    if(!/\/read\/(E-01|A-02)\.html$/.test(location.pathname))return;

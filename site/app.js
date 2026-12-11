@@ -2321,8 +2321,9 @@ function chapter(initial=false){
  const graphLink=el('a','Связи на графе');graphLink.href='#graph-'+r.id;
  context.replaceChildren(el('strong','В маршруте'),linkedText(r.needs.length?'Нужно до: '+r.needs.join(', '):'Можно начать сразу'));
  const areaRows=d.records.filter(item=>item.area===r.area),i=areaRows.findIndex(item=>item.id===r.id);
- for(const [label,n,key] of [['Предыдущая тема',i-1,'lesson-prev'],['Следующая тема',i+1,'lesson-next']]){
-  const neighbor=areaRows[n], link=$(key);
+ const following=Object.hasOwn(r,'readerNext')?byId.get(r.readerNext):areaRows[i+1];
+ for(const [label,neighbor,key] of [['Предыдущая тема в области',areaRows[i-1],'lesson-prev'],['Следующий урок по маршруту',following,'lesson-next']]){
+  const link=$(key);
   link.hidden=!neighbor;
   if(neighbor){context.append(el('small',label),topicLink(neighbor.id));link.href='#'+neighbor.id;link.setAttribute('aria-label',label+' · '+neighbor.title);}
  }
