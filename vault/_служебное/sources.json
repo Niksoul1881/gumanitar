@@ -24859,5 +24859,14 @@
     "coverage": {
       "K-09": "Рисунок 1 и основной текст. Вероятность первого голоса, средний финальный рейтинг и различие между эффектами начального плюса и минуса."
     }
+  },
+  {
+    "id": "CAIB-COLUMBIA-2003-DECISIONS",
+    "title": "Columbia Accident Investigation Board Report, Volume I, § 6.3, 2003",
+    "kind": "официальный отчёт расследования",
+    "url": "https://www.nasa.gov/wp-content/uploads/static/history/columbia/reports/CAIBreportv1.pdf#page=152",
+    "coverage": {
+      "K-10": "Запросы снимков 22 января, запись совещания и протокол 24 января, маршруты передачи сомнений между группами."
+    }
   }
 ]
