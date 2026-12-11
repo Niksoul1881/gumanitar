@@ -920,22 +920,22 @@ X-02-mmd1.svg,X-02,mermaid,,,,,not-recorded
 X-02-mmd2.svg,X-02,mermaid,,,,,not-recorded
 X-03-mmd1.svg,X-03,mermaid,,,,,not-recorded
 X-03-mmd2.svg,X-03,mermaid,,,,,not-recorded
-X-03.svg,X-03,data-chart,,WB-RUS-REAL-GDP-GROWTH WB-OIL-RENTS-WDI,,,not-recorded
+X-03.svg,X-03,data-figure,GDP growth (annual %) — Russian Federation,https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=RU,Данные WDI — CC BY 4.0 с условиями Всемирного банка.,https://data.worldbank.org/summary-terms-of-use,partial
 X-04-mmd1.svg,X-04,mermaid,,,,,not-recorded
 X-04.svg,X-04,scheme,CShapes 2.0 (Schvitz и соавторы) · адаптация и компоновка проекта,https://creativecommons.org/licenses/by-nc-sa/4.0/,CC BY-NC-SA 4.0,,specified
 X-05-fig2-natural-change.svg,X-05,data-figure,"Всемирный банк, World Development Indicators · общие коэффициенты рождения и смерти",https://data.worldbank.org/indicator/SP.DYN.CBRT.IN?locations=RU,,,not-recorded
 X-05-mmd1.svg,X-05,mermaid,,,,,not-recorded
-X-05.svg,X-05,data-chart,,WDI-RUS-POP-AGE-0-14 WDI-RUS-POP-AGE-15-64 WDI-RUS-POP-AGE-65-UP,,,not-recorded
+X-05.svg,X-05,data-figure,"World Development Indicators, Russia, population ages 0–14",https://data.worldbank.org/indicator/SP.POP.0014.TO.ZS?locations=RU,Данные WDI — CC BY 4.0 с условиями Всемирного банка.,https://data.worldbank.org/summary-terms-of-use,partial
 X-06-flood.png,X-06,illustrative,Фёдор Алексеев · Environment & Society Portal,https://www.environmentandsociety.org/mml/painting-st-petersburg-flood-1824,Общественное достояние (Public Domain Mark 1.0),,specified
 X-06-mmd1.svg,X-06,mermaid,,,,,not-recorded
 X-06-mmd2.svg,X-06,mermaid,,,,,not-recorded
 X-07-mmd1.svg,X-07,mermaid,,,,,not-recorded
 X-07-mmd2.svg,X-07,mermaid,,,,,not-recorded
 X-08-mmd1.svg,X-08,mermaid,,,,,not-recorded
-X-08.svg,X-08,data-chart,,WDI-CHN-GDP-PC-KD,,,not-recorded
+X-08.svg,X-08,data-figure,"World Bank, WDI, China GDP per capita (constant 2015 US$)",https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=CN,Данные WDI — CC BY 4.0 с условиями Всемирного банка.,https://data.worldbank.org/summary-terms-of-use,partial
 X-09-mmd1.svg,X-09,mermaid,,,,,not-recorded
 X-10-mmd1.svg,X-10,mermaid,,,,,not-recorded
-X-10.svg,X-10,data-chart,,WDI-CHN-HOUSEHOLD-CONSUMPTION WDI-CHN-CAPITAL-FORMATION WDI-CHN-EXPORTS,,,not-recorded
+X-10.svg,X-10,data-figure,"World Development Indicators, China, household and NPISH consumption",https://data.worldbank.org/indicator/NE.CON.PRVT.ZS?locations=CN,Данные WDI — CC BY 4.0 с условиями Всемирного банка.,https://data.worldbank.org/summary-terms-of-use,partial
 X-11-mmd1.svg,X-11,mermaid,,,,,not-recorded
 X-11.svg,X-11,illustrative,"Карта автора проекта по геометрии Natural Earth, 1:50m",https://www.naturalearthdata.com/about/terms-of-use/,Подложка Natural Earth — общественное достояние. Лицензия на оформление проекта не указана.,https://www.naturalearthdata.com/about/terms-of-use/,partial
 X-12-mmd1.svg,X-12,mermaid,,,,,not-recorded
@@ -943,11 +943,11 @@ X-13-mmd1.svg,X-13,mermaid,,,,,not-recorded
 X-13.svg,X-13,data-chart,,ECB-IRS-CONVERGENCE,,,not-recorded
 X-14-mmd1.svg,X-14,mermaid,,,,,not-recorded
 X-15-mmd1.svg,X-15,mermaid,,,,,not-recorded
-X-15.svg,X-15,data-chart,,EUROSTAT-MIGR-ASYAPPCTZA,,,not-recorded
+X-15.svg,X-15,data-figure,"Eurostat, Asylum Applicants by Type, Citizenship, Age and Sex",https://ec.europa.eu/eurostat/databrowser/view/migr_asyappctza/default/line?category=migr.migr_asy.migr_asyapp&lang=en,Eurostat разрешает повторное использование статистических данных с указанием источника.,https://ec.europa.eu/eurostat/help/copyright-notice,partial
 X-16-mmd1.svg,X-16,mermaid,,,,,not-recorded
 X-16-mpk1426.png,X-16,illustrative,"The National Archives, MPK1/426 · Королевское географическое общество, пометы Сайкса и Пико",https://commons.wikimedia.org/wiki/File:MPK1-426_Sykes_Picot_Agreement_Map_signed_8_May_1916.jpg,Общественное достояние,,specified
 X-17-mmd1.svg,X-17,mermaid,,,,,not-recorded
-X-17.svg,X-17,data-chart,,WB-OIL-RENTS-WDI,,,not-recorded
+X-17.svg,X-17,data-figure,"World Development Indicators, Oil rents (% of GDP)",https://data.worldbank.org/indicator/NY.GDP.PETR.RT.ZS,Данные WDI — CC BY 4.0 с условиями Всемирного банка.,https://data.worldbank.org/summary-terms-of-use,partial
 X-18-mmd1.svg,X-18,mermaid,,,,,not-recorded
 X-18-mmd2.svg,X-18,mermaid,,,,,not-recorded
 X-19-mmd1.svg,X-19,mermaid,,,,,not-recorded
@@ -957,7 +957,7 @@ X-20-mmd2.svg,X-20,mermaid,,,,,not-recorded
 X-21-mmd1.svg,X-21,mermaid,,,,,not-recorded
 X-21-mmd2.svg,X-21,mermaid,,,,,not-recorded
 X-22-mmd1.svg,X-22,mermaid,,,,,not-recorded
-X-22.svg,X-22,data-chart,,FRED-GINIALLRH-TABLE,,,not-recorded
+X-22.svg,X-22,data-figure,"FRED, значения GINIALLRH",https://fred.stlouisfed.org/data/GINIALLRH,Данные ряда FRED — Public Domain: Citation Requested.,https://fred.stlouisfed.org/legal/#iii-use-of-data-with-copyright-restrictions,partial
 X-23-mmd1.svg,X-23,mermaid,,,,,not-recorded
 X-23.svg,X-23,scheme,Физическая геометрия Natural Earth · карта и подписи проекта,https://www.naturalearthdata.com/about/terms-of-use/,Подложка Natural Earth — общественное достояние. Лицензия на оформление проекта не указана.,https://www.naturalearthdata.com/about/terms-of-use/,partial
 X-24-mmd1.svg,X-24,mermaid,,,,,not-recorded

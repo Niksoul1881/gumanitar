@@ -3992,5 +3992,93 @@
     "kind": "illustrative",
     "credit": "Авторская карта областей по оглавлению энциклопедии, не классификация научных дисциплин.",
     "url": "https://github.com/Niksoul1881/gumanitar/commit/4fbbf629b008af15578dc59952f6fd092ae4731e"
+  },
+  "X-03.svg": {
+    "kind": "data-figure",
+    "credit": "GDP growth (annual %) — Russian Federation",
+    "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=RU",
+    "license": "Данные WDI — CC BY 4.0 с условиями Всемирного банка.",
+    "rightsUrl": "https://data.worldbank.org/summary-terms-of-use",
+    "rightsScope": "source-only",
+    "references": [
+      {
+        "label": "World Development Indicators, Oil rents (% of GDP)",
+        "url": "https://data.worldbank.org/indicator/NY.GDP.PETR.RT.ZS"
+      }
+    ]
+  },
+  "X-05.svg": {
+    "kind": "data-figure",
+    "credit": "World Development Indicators, Russia, population ages 0–14",
+    "url": "https://data.worldbank.org/indicator/SP.POP.0014.TO.ZS?locations=RU",
+    "license": "Данные WDI — CC BY 4.0 с условиями Всемирного банка.",
+    "rightsUrl": "https://data.worldbank.org/summary-terms-of-use",
+    "rightsScope": "source-only",
+    "references": [
+      {
+        "label": "World Development Indicators, Russia, population ages 15–64",
+        "url": "https://data.worldbank.org/indicator/SP.POP.1564.TO.ZS?locations=RU"
+      },
+      {
+        "label": "World Development Indicators, Russia, population ages 65+",
+        "url": "https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS?locations=RU"
+      }
+    ]
+  },
+  "X-08.svg": {
+    "kind": "data-figure",
+    "credit": "World Bank, WDI, China GDP per capita (constant 2015 US$)",
+    "url": "https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=CN",
+    "license": "Данные WDI — CC BY 4.0 с условиями Всемирного банка.",
+    "rightsUrl": "https://data.worldbank.org/summary-terms-of-use",
+    "rightsScope": "source-only"
+  },
+  "X-10.svg": {
+    "kind": "data-figure",
+    "credit": "World Development Indicators, China, household and NPISH consumption",
+    "url": "https://data.worldbank.org/indicator/NE.CON.PRVT.ZS?locations=CN",
+    "license": "Данные WDI — CC BY 4.0 с условиями Всемирного банка.",
+    "rightsUrl": "https://data.worldbank.org/summary-terms-of-use",
+    "rightsScope": "source-only",
+    "references": [
+      {
+        "label": "World Development Indicators, China, gross capital formation",
+        "url": "https://data.worldbank.org/indicator/NE.GDI.TOTL.ZS?locations=CN"
+      },
+      {
+        "label": "World Development Indicators, China, exports of goods and services",
+        "url": "https://data.worldbank.org/indicator/NE.EXP.GNFS.ZS?locations=CN"
+      }
+    ]
+  },
+  "X-15.svg": {
+    "kind": "data-figure",
+    "credit": "Eurostat, Asylum Applicants by Type, Citizenship, Age and Sex",
+    "url": "https://ec.europa.eu/eurostat/databrowser/view/migr_asyappctza/default/line?category=migr.migr_asy.migr_asyapp&lang=en",
+    "license": "Eurostat разрешает повторное использование статистических данных с указанием источника.",
+    "rightsUrl": "https://ec.europa.eu/eurostat/help/copyright-notice",
+    "rightsScope": "source-only"
+  },
+  "X-17.svg": {
+    "kind": "data-figure",
+    "credit": "World Development Indicators, Oil rents (% of GDP)",
+    "url": "https://data.worldbank.org/indicator/NY.GDP.PETR.RT.ZS",
+    "license": "Данные WDI — CC BY 4.0 с условиями Всемирного банка.",
+    "rightsUrl": "https://data.worldbank.org/summary-terms-of-use",
+    "rightsScope": "source-only"
+  },
+  "X-22.svg": {
+    "kind": "data-figure",
+    "credit": "FRED, значения GINIALLRH",
+    "url": "https://fred.stlouisfed.org/data/GINIALLRH",
+    "license": "Данные ряда FRED — Public Domain: Citation Requested.",
+    "rightsUrl": "https://fred.stlouisfed.org/legal/#iii-use-of-data-with-copyright-restrictions",
+    "rightsScope": "source-only",
+    "references": [
+      {
+        "label": "Карточка ряда и отметка об условиях использования",
+        "url": "https://fred.stlouisfed.org/series/GINIALLRH"
+      }
+    ]
   }
 }
