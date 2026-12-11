@@ -25207,5 +25207,32 @@
     "coverage": {
       "L-04": "Условия Эгея, строки 724–730, упоминание родства около 1255 и колесница около 1320."
     }
+  },
+  {
+    "id": "G19-SEP-GRAMSCI",
+    "title": "Stanford Encyclopedia of Philosophy. Antonio Gramsci",
+    "kind": "научный обзор",
+    "url": "https://plato.stanford.edu/entries/gramsci/",
+    "coverage": {
+      "G-19": "Параграф о гегемонии: гражданское общество, согласие, уступки и принуждение."
+    }
+  },
+  {
+    "id": "G19-COX-GRAMSCI-1983",
+    "title": "Robert Cox. Gramsci, hegemony, and international relations",
+    "kind": "первичная статья, переиздание",
+    "url": "https://www.cambridge.org/core/books/abs/approaches-to-world-order/gramsci-hegemony-and-international-relations-an-essay-in-method-1983/5976D5F750B77FA0E20828AA4D6ECF95",
+    "coverage": {
+      "G-19": "Применение понятия Грамши к международной организации и мировому порядку."
+    }
+  },
+  {
+    "id": "G19-OECD-BEYOND-GDP",
+    "title": "Stiglitz, Fitoussi, Durand. Beyond GDP",
+    "kind": "первичный экспертный доклад",
+    "url": "https://www.oecd.org/en/publications/2018/11/beyond-gdp_g1g98ae6.html",
+    "coverage": {
+      "G-19": "Публичный спор о пределах ВВП и дополнительных показателях благосостояния и устойчивости."
+    }
   }
 ]
