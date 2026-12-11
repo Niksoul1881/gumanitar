@@ -25307,5 +25307,32 @@
     "coverage": {
       "D-13": "Первичная версия Global Carbon Budget, на которой основаны ряды для таблицы."
     }
+  },
+  {
+    "id": "D13-IPCC-SYR-TIPPING-GLOSSARY",
+    "title": "IPCC AR6 Synthesis Report, Glossary",
+    "kind": "научная оценка",
+    "url": "https://www.ipcc.ch/report/ar6/syr/annexes-and-index/",
+    "coverage": {
+      "D-13": "Определение переломного порога и различие между изменением системы, резкостью и обратимостью."
+    }
+  },
+  {
+    "id": "D13-IPCC-SYR-TIPPING-SPM",
+    "title": "IPCC AR6 Synthesis Report, Summary for Policymakers B.3.2",
+    "kind": "научная оценка",
+    "url": "https://www.ipcc.ch/site/assets/uploads/2023/03/Doc4_Approved_AR6_SYR_SPM.pdf#page=20",
+    "coverage": {
+      "D-13": "Условие длительного потепления на 2–3 °C, потери двух ледниковых щитов на масштабе тысячелетий и уровень доказательности."
+    }
+  },
+  {
+    "id": "D13-NITZBON-PERMAFROST-2024",
+    "title": "Nitzbon et al. No respite from permafrost-thaw impacts in the absence of a global tipping point",
+    "kind": "научный обзор",
+    "url": "https://www.nature.com/articles/s41558-024-02011-4",
+    "coverage": {
+      "D-13": "Различие резких локальных переходов мерзлоты и суммарного отклика Арктики."
+    }
   }
 ]
