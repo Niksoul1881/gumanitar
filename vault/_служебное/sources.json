@@ -25390,5 +25390,23 @@
     "coverage": {
       "E-09": "Определение валютного форварда, заранее согласованный курс и исполнение в будущем."
     }
+  },
+  {
+    "id": "K11-MERTON-SELF-FULFILLING",
+    "title": "Robert K. Merton. The Self-Fulfilling Prophecy",
+    "kind": "Научная статья",
+    "url": "https://www.jstor.org/stable/4609267",
+    "coverage": {
+      "K-11": "Определение самоисполняющегося пророчества и роль действий в изменении ситуации."
+    }
+  },
+  {
+    "id": "K11-SNYDER-TANKE-BERSCHEID-1977",
+    "title": "Snyder, Tanke, Berscheid. Social Perception and Interpersonal Behavior",
+    "kind": "Научная статья",
+    "url": "https://www.uni-muenster.de/imperia/md/content/psyifp/aeechterhoff/vorlesungkommunikation/snydertankeberscheid_selffulfproph_jpsp1977.pdf",
+    "coverage": {
+      "K-11": "Исходное исследование: случайное назначение фотографий, запись голосов и результаты оценки разговора."
+    }
   }
 ]
