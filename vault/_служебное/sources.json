@@ -24787,5 +24787,14 @@
     "coverage": {
       "K-03": "Счётчики правильных и ложных узнаваний, влияние критерия и состава теста."
     }
+  },
+  {
+    "id": "POSNER-ORIENTING-1980",
+    "title": "Michael I. Posner. Orienting of Attention, 1980",
+    "kind": "экспериментальная статья",
+    "url": "https://www2.psychology.uiowa.edu/faculty/hollingworth/prosem/SCAN_Posner_1980.pdf#page=5",
+    "coverage": {
+      "K-02": "Раздел об ориентировании внимания, сравнение верной, неверной и нейтральной пространственных подсказок."
+    }
   }
 ]
