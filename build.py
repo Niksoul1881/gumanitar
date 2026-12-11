@@ -419,6 +419,10 @@ for code, guide in area_guides.items():
     steps = dict.fromkeys(r["step"] for r in records.values() if r["area"] == code)
     assert len(guide["checks"]) == len(steps), (code, len(steps))
     guide["checks"] = dict(zip(steps, guide["checks"]))
+payloads["weeklyPractice"] = write_payload("weeklyPractice", [
+    (vault / "06_Практика" / f"Неделя-{week:02d}.md").read_text(encoding="utf-8")
+    for week in range(1, 12)
+])
 payloads["areaChecks"] = write_payload("areaChecks", [[code, guide["checks"]] for code, guide in area_guides.items()])
 
 palette = json.loads((root / "area-palette.json").read_text(encoding="utf-8"))
