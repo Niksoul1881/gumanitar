@@ -24886,5 +24886,14 @@
     "coverage": {
       "K-12": "Повторные оценки в обычных условиях, время между наблюдением и ответом и связь с контекстом."
     }
+  },
+  {
+    "id": "ROTHERY-ISPOR-EVSI-2020",
+    "title": "Claire Rothery и соавторы. Value of Information Analytical Methods, 2020",
+    "kind": "методологический отчёт",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7373630/",
+    "coverage": {
+      "K-13": "Разделы Expected Value of Sample Information и Expected Net Benefit of Sampling. Числа логистического примера учебные."
+    }
   }
 ]
