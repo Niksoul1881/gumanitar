@@ -25143,5 +25143,32 @@
     "coverage": {
       "M-05": "Линейная регрессия с несколькими признаками и смысл коэффициента при фиксированных включённых признаках."
     }
+  },
+  {
+    "id": "E08-BOE-QUANTITATIVE-EASING",
+    "title": "Bank of England. Quantitative easing",
+    "kind": "официальное объяснение",
+    "url": "https://www.bankofengland.co.uk/monetary-policy/quantitative-easing",
+    "coverage": {
+      "E-08": "Покупки облигаций за резервы, связь цены с доходностью и канал смягчения финансовых условий."
+    }
+  },
+  {
+    "id": "E08-NYFED-LARGE-SCALE-PURCHASES",
+    "title": "New York Fed. Large-Scale Asset Purchases",
+    "kind": "официальный архив программы",
+    "url": "https://www.newyorkfed.org/markets/programs-archive/large-scale-asset-purchases",
+    "coverage": {
+      "E-08": "Второй раунд покупок длинных казначейских бумаг на 600 млрд долларов с ноября 2010 по июнь 2011 года."
+    }
+  },
+  {
+    "id": "E08-NYFED-RSTAR",
+    "title": "New York Fed. Measuring the Natural Rate of Interest",
+    "kind": "официальная методика",
+    "url": "https://www.newyorkfed.org/research/policy/rstar",
+    "coverage": {
+      "E-08": "Определение реальной нейтральной ставки и зависимость оценки от модели."
+    }
   }
 ]
