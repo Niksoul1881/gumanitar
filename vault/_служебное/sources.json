@@ -77,7 +77,7 @@
     "id": "DUNLOSKY-2013",
     "title": "Improving Students’ Learning With Effective Learning Techniques",
     "kind": "обзор исследований",
-    "url": "https://journals.sagepub.com/stoken/rbtfl/Z10jaVH/60XQM/full",
+    "url": "https://scholars.duke.edu/publication/954654",
     "coverage": {
       "O-01": "Эффективность самопроверки и распределённой практики, границы обобщения и сравнение с перечитыванием."
     }
@@ -5390,7 +5390,7 @@
     "id": "CEPEDA-SPACING-2008",
     "title": "Cepeda и коллеги. Spacing Effects in Learning, 2008",
     "kind": "экспериментальная статья",
-    "url": "https://laplab.ucsd.edu/articles/Cepeda%20et%20al%202008_psychsci.pdf",
+    "url": "https://www.evullab.org/pdf/CepedaVulRohrerWixtedPashler-PS-2008.pdf",
     "coverage": {
       "O-01": "Связь паузы между занятиями с горизонтом удержания материала."
     }
@@ -8329,7 +8329,7 @@
   },
   {
     "id": "O01-RECALL-FULL",
-    "url": "https://psychnet.wustl.edu/memory/wp-content/uploads/2018/04/Roediger-Karpicke-2006_PsychSci.pdf#page=3",
+    "url": "https://learninglab.psych.purdue.edu/downloads/2006/2006_Roediger_Karpicke_PsychSci.pdf#page=3",
     "title": "Roediger и Karpicke, Test-Enhanced Learning, эксперимент 1",
     "kind": "Исследование",
     "coverage": {
@@ -25043,6 +25043,15 @@
     "url": "https://content.tfl.gov.uk/elizabeth-line-post-opening-evaluation-full-report.pdf#page=97",
     "coverage": {
       "O-15": "Данные о рабочих местах по отраслям в изучаемой зоне Фаррингдона за 2015 и 2023 годы и сопоставление разных пространственных охватов на следующей странице."
+    }
+  },
+  {
+    "id": "O01-RECALL-CONFIDENCE",
+    "title": "Roediger и Karpicke. Test-Enhanced Learning, эксперимент 2",
+    "kind": "экспериментальная статья",
+    "url": "https://learninglab.psych.purdue.edu/downloads/2006/2006_Roediger_Karpicke_PsychSci.pdf#page=4",
+    "coverage": {
+      "O-01": "Три режима первоначальных занятий, оценка ожидаемого воспроизведения по шкале от 1 до 7 и средние результаты проверки через неделю."
     }
   }
 ]
