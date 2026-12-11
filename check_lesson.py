@@ -70,7 +70,7 @@ def catalogue():
 
 def inspect(id, title, stage, path, topics, published):
     row = dict(id=id, title=title, words=0, theory_words=0, tasks=0, solutions=0,
-               cards=0, figures=0, summary_points=0, visual_exception='', issues=[], editorial_issues=[])
+               cards=0, figures=0, summary_points=0, faq_questions=0, visual_exception='', issues=[], editorial_issues=[])
     issues = row["issues"]
     if path is None:
         issues.append("missing-lesson")
@@ -139,6 +139,10 @@ def inspect(id, title, stage, path, topics, published):
     row["summary_points"] = len(EDITORIAL_LIST.findall(section(body, "Главное запомнить")))
     if not 8 <= row["summary_points"] <= 10:
         row["editorial_issues"].append("summary-outside-8-10-points")
+    questions = re.findall(r"(?m)^[ \t]*(?:(?:\d+[.)]|-)[ \t]+)?\*\*[^*\n]+\?\*\*", section(body, "Частые вопросы"))
+    row["faq_questions"] = len(questions)
+    if not 4 <= row["faq_questions"] <= 6:
+        row["editorial_issues"].append("faq-outside-4-6-questions")
     if not 8 <= row["cards"] <= 12:
         issues.append("check-cards")
     row["visual_exception"] = visual_exception(id, body, row["figures"])

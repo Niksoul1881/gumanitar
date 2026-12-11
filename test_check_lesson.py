@@ -71,6 +71,16 @@ class BenchmarkVisualExceptionTests(unittest.TestCase):
         related = changed.replace("Дальше по маршруту", "По связанной теме")
         self.assertNotIn("route-label-conflict:E-02", self.inspect_sample("O-10", related)["issues"])
 
+    def test_faq_counts_questions_only_in_the_faq_section(self):
+        base = self.inspect_sample("O-10", self.markdown)
+        self.assertIn(base["faq_questions"], range(4, 7))
+        changed = re.sub(r"(?ms)(^## Частые вопросы[^\n]*\n\n).*?(?=^## )",
+                         r"\1**Почему так?** Учебный ответ.\n\n", self.markdown)
+        changed += "\n**Вопрос вне раздела?** Не считается.\n\n<!--\n**Скрытый вопрос?** Тоже не считается.\n-->\n"
+        report = self.inspect_sample("O-10", changed)
+        self.assertEqual(report["faq_questions"], 1)
+        self.assertIn("faq-outside-4-6-questions", report["editorial_issues"])
+
     def test_exception_does_not_transfer_to_other_lessons(self):
         row = self.inspect_sample("O-09", self.markdown.replace("id: O-10", "id: O-09", 1))
         self.assertEqual(row["figures"], 8)
