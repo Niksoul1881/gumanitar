@@ -24850,5 +24850,14 @@
     "coverage": {
       "K-08": "Исправлены знаки коэффициентов в дополнительных таблицах S1 и S3; величины и p-значения сохранены."
     }
+  },
+  {
+    "id": "MUCHNIK-ARAL-TAYLOR-SOCIAL-INFLUENCE-2013",
+    "title": "Lev Muchnik, Sinan Aral, Sean J. Taylor. Social Influence Bias: A Randomized Experiment, 2013",
+    "kind": "экспериментальная статья",
+    "url": "https://snap.stanford.edu/class/cs224w-readings/muchnik13bias.pdf#page=2",
+    "coverage": {
+      "K-09": "Рисунок 1 и основной текст. Вероятность первого голоса, средний финальный рейтинг и различие между эффектами начального плюса и минуса."
+    }
   }
 ]
