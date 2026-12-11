@@ -3493,5 +3493,17 @@
     "credit": "Всемирный банк, SI.POV.GINI, авторская графика.",
     "url": "https://data.worldbank.org/indicator/SI.POV.GINI?locations=FR-US",
     "license": "CC BY 4.0"
+  },
+  "L-01.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема трёх слоёв чтения.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
+  },
+  "L-01-fig3-chekhov-episodes.svg": {
+    "kind": "scheme",
+    "credit": "А. П. Чехов, «Смерть чиновника». Авторская разметка эпизодов.",
+    "url": "https://ilibrary.ru/text/987/p.1/index.html",
+    "license": "CC BY 4.0"
   }
 }

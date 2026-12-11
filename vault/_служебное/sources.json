@@ -2435,7 +2435,7 @@
     "url": "https://ilibrary.ru/text/987/p.1/index.html",
     "kind": "первичный источник",
     "coverage": {
-      "L-01": "Оригинальный текст для разбора повторов, точки зрения и интонации."
+      "L-01": "Первое извинение, повтор обращений, поворот к предполагаемой насмешке и финал."
     }
   },
   {
@@ -23924,6 +23924,33 @@
     "url": "https://wir2022.wid.world/category/chapter-1/",
     "coverage": {
       "E-27": "Доли групп по доходу и богатству и единица измерения."
+    }
+  },
+  {
+    "id": "L01-REV-REF-02",
+    "title": "Jane Austen. Pride and Prejudice, Chapter 1",
+    "kind": "Первичный текст",
+    "url": "https://www.gutenberg.org/cache/epub/1342/pg1342.html",
+    "coverage": {
+      "L-01": "Первые абзацы и начало беседы мистера и миссис Беннет."
+    }
+  },
+  {
+    "id": "L01-REV-REF-03",
+    "title": "UW–Madison Writing Center. A Short Guide to Close Reading for Literary Analysis",
+    "kind": "Учебная методика",
+    "url": "https://writing.wisc.edu/handbook/academicwriting/closereading/",
+    "coverage": {
+      "L-01": "Переход от деталей языка к интерпретации и сопоставление мест текста."
+    }
+  },
+  {
+    "id": "L01-REV-REF-04",
+    "title": "А. П. Чудаков. Поэтика Чехова",
+    "kind": "Научное исследование",
+    "url": "https://biblio.imli.ru/images/abook/russliteratura/Chudakov_A_P_Poetika_Chekhova_1971.pdf#page=25",
+    "coverage": {
+      "L-01": "Ранний Чехов и вмешательства рассказчика, в том числе в «Смерти чиновника»."
     }
   }
 ]
