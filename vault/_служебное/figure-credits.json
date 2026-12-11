@@ -4132,5 +4132,19 @@
         "url": "https://fred.stlouisfed.org/series/GINIALLRH"
       }
     ]
+  },
+  "O-05-migrantmotherprint.png": {
+    "kind": "reproduction",
+    "credit": "Доротея Ланж, март 1936 года. Отпечаток до ретуши, LC-DIG-ppmsca-12883. Библиотека Конгресса.",
+    "url": "https://www.loc.gov/resource/ppmsca.12883/",
+    "license": "Библиотека Конгресса не указывает известных ограничений на использование снимков этой серии.",
+    "rightsUrl": "https://guides.loc.gov/migrant-mother"
+  },
+  "O-05-migrantmothernegative.png": {
+    "kind": "reproduction",
+    "credit": "Доротея Ланж, март 1936 года. Цифровая копия ретушированного негатива LC-USF34-009058-C. Библиотека Конгресса.",
+    "url": "https://www.loc.gov/pictures/item/2017762891/",
+    "license": "Библиотека Конгресса не указывает известных ограничений на использование снимков этой серии.",
+    "rightsUrl": "https://guides.loc.gov/migrant-mother"
   }
 }

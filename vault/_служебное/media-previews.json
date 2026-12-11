@@ -1014,6 +1014,31 @@
       }
     ]
   },
+  "O-05-migrantmothernegative.png": {
+    "original": "fd4fc82eac1491a673403049abcd77e8024f09ee905d4c9553af3dcdae3ef84b",
+    "variants": [
+      {
+        "file": "O-05-migrantmothernegative-8de0bf32b733-480.webp",
+        "width": 480,
+        "sha256": "60d321a3ec3bda8a0003ffc0c7523b94a7b4b0987ca8130a9abd2203127ef01c"
+      },
+      {
+        "file": "O-05-migrantmothernegative-8de0bf32b733-513.webp",
+        "width": 513,
+        "sha256": "92c7c08703b1f246c798bed0a7afc52e71eae958fa7f52a029eaeb5ef8346141"
+      }
+    ]
+  },
+  "O-05-migrantmotherprint.png": {
+    "original": "4433483bbd987ad7843fbf5b659dadcc37586a31c96da27cd9c6243c0e214b54",
+    "variants": [
+      {
+        "file": "O-05-migrantmotherprint-2188ab3a68b4-528.webp",
+        "width": 528,
+        "sha256": "2188ab3a68b4ed4ddc8e41b0265b8687166eb39c0ad6a31f4db93defc7c176a8"
+      }
+    ]
+  },
   "R-17-eatless.png": {
     "original": "e9c27bf64801137db1b08e0d66d309cd317e60d020e5d211b188a96e322082a6",
     "variants": [
