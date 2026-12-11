@@ -5374,7 +5374,7 @@
     "kind": "оценочный отчёт",
     "url": "https://content.tfl.gov.uk/elizabeth-line-post-opening-evaluation-full-report.pdf",
     "coverage": {
-      "O-15": "Оценка связности, транспортной работы, спроса на поездки и изменений на параллельных линиях."
+      "O-15": "Связность, оценка дополнительных поездок по сети (таблица 3‑1), состав пассажиро-километров линии (рисунок 4‑2), занятость в районе Фаррингдона (рисунок 7‑4)."
     }
   },
   {
@@ -25016,6 +25016,33 @@
     "url": "https://www2.census.gov/geo/tiger/GENZ2020/description.pdf#page=1",
     "coverage": {
       "O-02": "Генерализация, неполное сохранение акватории, ограничения на вычисление точной площади и периметра."
+    }
+  },
+  {
+    "id": "TFL-ELIZABETH-LINE-EVALUATION-FIGURE-4-2",
+    "title": "TfL и Department for Transport. Elizabeth line post-opening evaluation, рисунок 4‑2",
+    "kind": "оценочный отчёт",
+    "url": "https://content.tfl.gov.uk/elizabeth-line-post-opening-evaluation-full-report.pdf#page=48",
+    "coverage": {
+      "O-15": "Оценка состава пассажиро-километров Elizabeth line в сентябре 2023 года, включая объединённую категорию."
+    }
+  },
+  {
+    "id": "TFL-ELIZABETH-LINE-EVALUATION-TABLE-3-1",
+    "title": "TfL и Department for Transport. Elizabeth line post-opening evaluation, таблица 3‑1",
+    "kind": "оценочный отчёт",
+    "url": "https://content.tfl.gov.uk/elizabeth-line-post-opening-evaluation-full-report.pdf#page=42",
+    "coverage": {
+      "O-15": "Модельная оценка дополнительных поездок по лондонской сети в средний будний день октября 2023 года."
+    }
+  },
+  {
+    "id": "TFL-ELIZABETH-LINE-EVALUATION-FIGURE-7-4",
+    "title": "TfL и Department for Transport. Elizabeth line post-opening evaluation, рисунок 7‑4",
+    "kind": "оценочный отчёт",
+    "url": "https://content.tfl.gov.uk/elizabeth-line-post-opening-evaluation-full-report.pdf#page=97",
+    "coverage": {
+      "O-15": "Данные о рабочих местах по отраслям в изучаемой зоне Фаррингдона за 2015 и 2023 годы и сопоставление разных пространственных охватов на следующей странице."
     }
   }
 ]
