@@ -35,11 +35,24 @@ const mime={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=u
    assert(!overflow,'Horizontal overflow: '+route);
   }
   await visit('/','#topics article');
-  await page.locator('#mobile-search').tap();
-  await page.locator('#command-query').fill('E-01');
-  await page.locator('#command-results a[href="#E-01"]').waitFor();
-  await page.locator('#command-query').fill('\u0434\u0430\u0442\u0430\u0441\u0435\u0442');
+  const trigger=page.locator('#mobile-search');
+  await trigger.focus();
+  await trigger.press('Enter');
+  const search=page.locator('#command-search'), query=page.locator('#command-query');
+  assert(await query.evaluate(input=>document.activeElement===input));
+  assert.equal(await search.evaluate(dialog=>getComputedStyle(dialog).contain),'layout style');
+  await query.fill('E-01');
+  const exact=page.locator('#command-results a[href="#E-01"]');
+  await exact.waitFor();
+  await query.press('ArrowDown');
+  assert(await exact.evaluate(link=>document.activeElement===link));
+  await page.keyboard.press('Escape');
+  await search.waitFor({state:'hidden'});
+  assert(await trigger.evaluate(button=>document.activeElement===button));
+  await trigger.tap();
+  await query.fill('\u0434\u0430\u0442\u0430\u0441\u0435\u0442');
   await page.locator('#command-text-results a[href="#E-01"]').waitFor();
+  assert(await search.evaluate(dialog=>{const box=dialog.getBoundingClientRect();return box.left>=0&&box.right<=innerWidth&&box.height<=innerHeight;}));
   await page.locator('#command-close').tap();
   console.log('WebKit mobile: title and Russian full-text search');
   await visit('/area/E.html','#area-steps li');
