@@ -3140,5 +3140,23 @@
     "credit": "Учебная модель. Авторская графика.",
     "url": "https://creativecommons.org/licenses/by/4.0/",
     "license": "CC BY 4.0"
+  },
+  "E-04.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема трёх форм координации.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
+  },
+  "E-04-fig5-fisher-body.svg": {
+    "kind": "data-figure",
+    "credit": "Coase; Casadesus-Masanell и Spulber, Journal of Law and Economics, 2000. Авторская графика.",
+    "url": "https://www.journals.uchicago.edu/doi/10.1086/467446",
+    "license": "CC BY 4.0"
+  },
+  "E-04-fig3-make-or-buy.svg": {
+    "kind": "data-figure",
+    "credit": "Учебная модель. Авторская графика.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
   }
 }
