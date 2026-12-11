@@ -416,6 +416,7 @@ async function main(){
   await send('Page.navigate',{url:origin+'/area/E.html?prerequisite-static=1'});
   await until('!!document.querySelector("[data-static-area]")');
   assert(await evaluate('document.querySelector("#area-start").href.endsWith("/read/O-09.html") && document.querySelector("#area-start-skip").href.endsWith("/read/E-01.html")'));
+  assert(await evaluate('!!document.querySelector("#area-steps .area-check") && document.querySelector("#area-steps li a").href.endsWith("/read/E-01.html")'));
   await send('Network.setBlockedURLs',{urls:[]});
   for(const [done,next] of [[null,'O-09'],['O-09','O-10'],['O-10','E-01']]){
    if(done){
@@ -425,7 +426,7 @@ async function main(){
     assert(await evaluate('JSON.parse(localStorage.getItem("eg-read"))['+JSON.stringify(done)+']===true'));
    }
    await send('Page.navigate',{url:origin+'/area/E.html?prerequisite='+next});
-   await until('!!document.querySelector("#area-steps li")');
+   await until('!!document.querySelector("#area-steps li") && !document.querySelector("[data-static-area]")');
    assert.equal(await evaluate('document.querySelector("#area-start").hash'),'#'+next);
    assert.equal(await evaluate('document.querySelector("#area-start-skip").hidden'),next==='E-01');
   }
