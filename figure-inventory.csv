@@ -83,7 +83,9 @@ E-09.svg,E-09,scheme,"Авторская схема получателей пр�
 E-10-fig3-collateral-loop.svg,E-10,scheme,"Авторская схема обратных связей цены, кредита и сделок.",https://creativecommons.org/licenses/by/4.0/,CC BY 4.0
 E-10-fig5-bls-unemployment.svg,E-10,data-figure,"BLS, месячный ряд UNRATE через FRED. Авторская графика.",https://fred.stlouisfed.org/data/UNRATE,CC BY 4.0
 E-10.svg,E-10,data-figure,Графики учебных выплат. Авторская графика.,https://creativecommons.org/licenses/by/4.0/,CC BY 4.0
-E-11.svg,E-11,illustrative,Учебный пример расчёта номинального и реального выпуска.,https://github.com/Niksoul1881/gumanitar/commit/804f6b020421e922b88c0bbcf89d58c440ac74e5,
+E-11-fig4-bea-gdp-rates.svg,E-11,data-figure,"BEA, исторический выпуск от 24 февраля 2022 года. Авторская графика.",https://www.bea.gov/news/2022/gross-domestic-product-fourth-quarter-and-year-2021-second-estimate,CC BY 4.0
+E-11-fig5-comparison-bases.svg,E-11,scheme,Авторская схема трёх баз сравнения по выпуску BEA от 24 февраля 2022 года.,https://www.bea.gov/news/2022/gross-domestic-product-fourth-quarter-and-year-2021-second-estimate,CC BY 4.0
+E-11.svg,E-11,data-figure,Учебные данные по хлебу. Авторская графика.,https://creativecommons.org/licenses/by/4.0/,CC BY 4.0
 E-12.svg,E-12,illustrative,Учебный пример роста индекса. Числа условные.,https://github.com/Niksoul1881/gumanitar/commit/efc8cc2a667daad66c143730c671512a6f558402,
 E-13.svg,E-13,needs-review,,,
 E-14.svg,E-14,illustrative,"Теоретические кривые модели Солоу, не наблюдения по странам.",https://github.com/Niksoul1881/gumanitar/commit/fe14823557b6d3e314092f60d49ff1d006e88f6f,

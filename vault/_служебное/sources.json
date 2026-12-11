@@ -648,9 +648,7 @@
     "title": "Gross Domestic Product: An Economy’s All",
     "kind": "методическое разъяснение",
     "url": "https://www.imf.org/en/Publications/fandd/issues/Series/Back-to-Basics/gross-domestic-product-gdp",
-    "coverage": {
-      "E-11": "Конечный выпуск, номинальный и реальный ВВП и ограничения при оценке благополучия."
-    }
+    "coverage": {}
   },
   {
     "id": "IMF-INFLATION-BASICS",
@@ -22974,6 +22972,105 @@
     "url": "https://fred.stlouisfed.org/data/CSUSHPISA",
     "coverage": {
       "E-10": "Округлённые точки национального индекса жилья в феврале и декабре 2007 и феврале 2012."
+    }
+  },
+  {
+    "id": "E11-REV-REF-01",
+    "title": "BEA. The NIPA Handbook, глава 2",
+    "kind": "Официальная методика",
+    "url": "https://www.bea.gov/resources/methodologies/nipa-handbook/pdf/chapter-02.pdf",
+    "coverage": {
+      "E-11": "Подходы к ВВП, граница расходов и смысл вычитания импорта."
+    }
+  },
+  {
+    "id": "E11-REV-REF-02",
+    "title": "BEA. Guide to the Interactive GDP-by-Industry Accounts Tables",
+    "kind": "Официальная методика",
+    "url": "https://www.bea.gov/resources/guide-interactive-gdp-industry-accounts-tables",
+    "coverage": {
+      "E-11": "Добавленная стоимость, текущие доли, цепные оценки и вклады."
+    }
+  },
+  {
+    "id": "E11-REV-REF-03",
+    "title": "BEA. The Expenditures Approach to Measuring GDP, июнь 2025",
+    "kind": "Официальное объяснение",
+    "url": "https://www.bea.gov/news/blog/2025-06-03/expenditures-approach-measuring-gdp",
+    "coverage": {
+      "E-11": "Почему импорт входит в некоторые статьи расходов и вычитается."
+    }
+  },
+  {
+    "id": "E11-REV-REF-04",
+    "title": "BEA. The Evolution of U.S. National Income Accounting",
+    "kind": "История статистики",
+    "url": "https://apps.bea.gov/scb/issues/2020/09-september/0920-reprints-1930s.htm",
+    "coverage": {
+      "E-11": "Команда Кузнеца и отчёт о национальном доходе за 1929–1932 годы."
+    }
+  },
+  {
+    "id": "E11-REV-REF-05",
+    "title": "BEA. Some Inflection Points in BEA’s Pursuit of Its Mission",
+    "kind": "История статистики",
+    "url": "https://apps.bea.gov/scb/issues/2020/07-july/0720-inflection-points.htm",
+    "coverage": {
+      "E-11": "Ограничения ранних оценок в сопоставимых ценах."
+    }
+  },
+  {
+    "id": "E11-REV-REF-06",
+    "title": "BEA. Gross Domestic Product, Fourth Quarter and Year 2021, Second Estimate",
+    "kind": "Первичные данные",
+    "url": "https://www.bea.gov/news/2022/gross-domestic-product-fourth-quarter-and-year-2021-second-estimate",
+    "coverage": {
+      "E-11": "Темпы из выпуска 24.02.2022. Таблицы 1 и 3, запасы и пересмотр."
+    }
+  },
+  {
+    "id": "E11-REV-REF-07",
+    "title": "МВФ. Bert Kroese, GDP in the Future",
+    "kind": "Аналитическое объяснение",
+    "url": "https://www.imf.org/en/publications/fandd/issues/2024/12/gdp-in-the-future-bert-kroese",
+    "coverage": {
+      "E-11": "Граница благополучия и различие между потоком производства и запасом богатства."
+    }
+  },
+  {
+    "id": "E11-REV-REF-08",
+    "title": "ОЭСР. Growth and economic well-being: Fourth quarter 2024",
+    "kind": "Первичные данные",
+    "url": "https://www.oecd.org/en/data/insights/statistical-releases/2025/05/growth-and-economic-well-being-fourth-quarter-2024-oecd.html",
+    "coverage": {
+      "E-11": "Рост реального дохода домохозяйств и реального ВВП на человека."
+    }
+  },
+  {
+    "id": "E11-REV-REF-09",
+    "title": "ОЭСР. How’s Life? 2024, глава The state of well-being",
+    "kind": "Официальный обзор",
+    "url": "https://www.oecd.org/en/publications/2024/11/how-s-life-2024_bdcf2f9f/full-report/component-5.html",
+    "coverage": {
+      "E-11": "Условия жизни, работа и показатели использования времени."
+    }
+  },
+  {
+    "id": "E11-REV-REF-21",
+    "title": "Всемирный банк. International Comparison Program FAQ",
+    "kind": "Официальная методика",
+    "url": "https://www.worldbank.org/en/programs/icp/faq",
+    "coverage": {
+      "E-11": "Паритет покупательной способности и граница его применения."
+    }
+  },
+  {
+    "id": "E11-REV-REF-22",
+    "title": "BEA. Why do GDP and GDI differ?",
+    "kind": "Официальное объяснение",
+    "url": "https://www.bea.gov/help/faq/484",
+    "coverage": {
+      "E-11": "Независимые данные и статистическое расхождение."
     }
   }
 ]
