@@ -3541,5 +3541,17 @@
     "credit": "Ч. Диккенс, «Рождественская песнь в прозе», авторская разметка сцены.",
     "url": "https://www.gutenberg.org/files/46/46-h/46-h.htm",
     "license": "CC BY 4.0"
+  },
+  "L-05.svg": {
+    "kind": "scheme",
+    "credit": "Авторская схема трёх уровней классификации.",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0"
+  },
+  "L-05-fig3-onegin.svg": {
+    "kind": "scheme",
+    "credit": "А. С. Пушкин, «Евгений Онегин», авторская разметка строф I–III.",
+    "url": "https://rvb.ru/pushkin/01text/04onegin/01onegin/0836-01.htm",
+    "license": "CC BY 4.0"
   }
 }
