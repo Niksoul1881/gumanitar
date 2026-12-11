@@ -2589,8 +2589,9 @@ $('review-export').onclick=e=>{
  if(!cards)return;
  e.preventDefault();
  const cell=text=>/[\t\n\r"]/.test(text)?'"'+text.replaceAll('"','""')+'"':text;
- const output=[...cards].sort((a,b)=>a.chapter.localeCompare(b.chapter)||a.question.localeCompare(b.question))
-  .map(c=>[c.question,c.answer,c.chapter].map(cell).join('\t')).join('\n')+'\n';
+ const headers='#separator:Tab\n#html:false\n#columns:Front\tBack\tTags\n#tags column:3\n';
+ const output=headers+[...cards].sort((a,b)=>a.chapter.localeCompare(b.chapter)||a.question.localeCompare(b.question))
+  .map(c=>['['+c.chapter+'] '+c.question,c.answer,'Элитный-гуманитарий::'+c.chapter].map(cell).join('\t')).join('\n')+'\n';
  const url=URL.createObjectURL(new Blob([output],{type:'text/tab-separated-values;charset=utf-8'}));
  const link=el('a','');link.href=url;link.download='review.tsv';link.click();setTimeout(()=>URL.revokeObjectURL(url),1000);
 };
