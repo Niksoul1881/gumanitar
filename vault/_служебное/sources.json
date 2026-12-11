@@ -25098,5 +25098,23 @@
     "coverage": {
       "E-10": "Условия резервного кредитования, залог и различия между программами, обсуждение морального риска."
     }
+  },
+  {
+    "id": "M09-ASA-PVALUES",
+    "title": "American Statistical Association. Principles for interpreting p-values",
+    "kind": "заявление научной ассоциации",
+    "url": "https://www.amstat.org/asa/files/pdfs/p-valuestatement.pdf",
+    "coverage": {
+      "M-09": "Границы интерпретации p-значения, связь с моделью и различие между статистической значимостью и размером эффекта."
+    }
+  },
+  {
+    "id": "M09-NIST-TEST-ERRORS",
+    "title": "NIST. What are statistical tests?",
+    "kind": "справочник",
+    "url": "https://www.itl.nist.gov/div898/handbook/prc/section1/prc13.htm",
+    "coverage": {
+      "M-09": "Нулевая и альтернативная гипотезы, двусторонний тест, ошибки первого и второго рода."
+    }
   }
 ]
