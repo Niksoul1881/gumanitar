@@ -94,8 +94,13 @@ const mime={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=u
   assert.match(await screenshot.innerText(),/Лицензия не указана/);
   assert.equal(await screenshot.getByRole('link',{name:/Правила использования/}).getAttribute('href'),'https://fred.stlouisfed.org/legal/');
   console.log('WebKit reader: reproduction rights, distinct origin and conditions, zoom, and unlicensed interface capture');
+  const readerLink=id=>new RegExp('(?:/read/'+id+'\\.html|#'+id+')$');
   await visit('/area/E.html','#area-steps li');
-  assert.equal(await page.locator('#area-start').getAttribute('href'),'#O-09');
+  const start=page.locator('#area-start');
+  assert.match(await start.getAttribute('href'),readerLink('O-09'));
+  await start.click();
+  await page.waitForURL(readerLink('O-09'));
+  await page.locator('#reading .exercise-editor').first().waitFor();
   await visit('/read/D-14.html','#reading h2');
   const sourceItem=page.locator('#reading li').filter({hasText:'Три механизма агломерации: совместное использование, подбор и обучение.'});
   await sourceItem.getByRole('link',{name:/Duranton и Puga/}).waitFor();
@@ -147,13 +152,15 @@ const mime={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=u
    await visit('/read/'+id+'.html','#reading .exercise-editor');
    const control=page.locator('#lesson-next');
    if(next){
-    assert.equal(await control.getAttribute('href'),'#'+next);
+    assert.match(await control.getAttribute('href'),readerLink(next));
     assert.match(await control.getAttribute('aria-label'),/^Следующий урок по маршруту/);
    }else assert(await control.evaluate(el=>el.hidden));
   }
   await visit('/read/O-08.html','#reading .exercise-editor');
   await page.locator('#lesson-next').click();
-  await page.waitForFunction(()=>location.hash==='#S-01'&&document.querySelector('#chapter-title')?.textContent===window.CATALOGUE.records.find(r=>r.id==='S-01').title);
+  await page.waitForURL(readerLink('S-01'));
+  await page.waitForFunction(()=>document.querySelector('#chapter-title')?.textContent===window.CATALOGUE?.records.find(r=>r.id==='S-01')?.title);
+  await page.locator('#reading .exercise-editor').first().waitFor();
   console.log('WebKit reader: authored next chapter, cross-area navigation and final chapter');
 
 
