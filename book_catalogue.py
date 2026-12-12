@@ -3,6 +3,7 @@ import hashlib
 import unicodedata
 
 COVERAGE_REFS = {
+    ("Бранко Миланович", "Капитализм без соперников"): ["E27-MILANOVIC-CAPITALISM-ALONE"],
     ("Мишель Фуко", "Надзирать и наказывать"): ["P17-FOUCAULT-DISCIPLINE-PANOPTICISM"],
     ("Мишель Фуко", "Воля к знанию"): ["P17-FOUCAULT-WILL-TO-KNOWLEDGE"],
     ("", "Библия"): ["A08-BIBLE-DEUTERONOMY-26-TITHES", "A08-BIBLE-ACTS-6-DISTRIBUTION"],
