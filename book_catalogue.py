@@ -138,6 +138,7 @@ COVERAGE_REFS = {
     ("Тома Пикетти", "Капитал в XXI веке"): ["E27-PIKETTY-CAPITAL-TECHNICAL-FRANCE"],
     ("Уолтер Липпман", "Общественное мнение"): ["R18-LIPPMANN-PUBLIC-OPINION-XXIV"],
     ("Джордж Оруэлл", "Политика и английский язык"): ["R17-ORWELL-POLITICS-ENGLISH-LANGUAGE"],
+    ("Джордж Оруэлл", "Скотный двор"): ["R17-ORWELL-ANIMAL-FARM", "R17-ORWELL-ANIMAL-FARM-II", "R17-ORWELL-ANIMAL-FARM-VI"],
     ("Квинтилиан", "Наставления оратору"): ["R12-REV-REF-01"],
     ("Джон Стюарт Милль", "О подчинённости женщины"): ["S11-MILL-SUBJECTION-OF-WOMEN-I"],
     ("Джон Стюарт Милль", "О свободе"): ["F17-MILL-ON-LIBERTY-I-V"],

@@ -29097,5 +29097,32 @@
     "coverage": {
       "L-03": "Изменение отношения Цейтблома к собственному уходу из преподавания и общественной жизни."
     }
+  },
+  {
+    "id": "R17-ORWELL-ANIMAL-FARM",
+    "title": "Джордж Оруэлл. Скотный двор",
+    "kind": "Карточка книги, The Orwell Foundation",
+    "url": "https://www.orwellfoundation.com/the-orwell-foundation/orwell/books-by-orwell/animal-farm/",
+    "coverage": {
+      "R-17": "Книга, впервые опубликованная в 1945 году, и справка о сатире."
+    }
+  },
+  {
+    "id": "R17-ORWELL-ANIMAL-FARM-II",
+    "title": "Джордж Оруэлл. Скотный двор, глава II",
+    "kind": "Английский текст, Marxists Internet Archive",
+    "url": "https://www.marxists.org/subject/art/literature/children/texts/orwell/animal-farm/ch02.htm",
+    "coverage": {
+      "R-17": "Первоначальная формулировка четвёртой заповеди на стене."
+    }
+  },
+  {
+    "id": "R17-ORWELL-ANIMAL-FARM-VI",
+    "title": "Джордж Оруэлл. Скотный двор, глава VI",
+    "kind": "Английский текст, Marxists Internet Archive",
+    "url": "https://www.marxists.org/subject/art/literature/children/texts/orwell/animal-farm/ch06.htm",
+    "coverage": {
+      "R-17": "Кловер слышит уточнённую формулировку от Мюриэл, а Сквилер объясняет её как исходное правило."
+    }
   }
 ]
