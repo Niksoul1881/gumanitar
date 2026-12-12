@@ -1039,6 +1039,21 @@
       }
     ]
   },
+  "O-09-tablet.png": {
+    "original": "e5dd7a5d7862d6dc934a913027055d4678f04cf1d9314b7e6f6c02b230900d2c",
+    "variants": [
+      {
+        "file": "O-09-tablet-891f4a977962-480.webp",
+        "width": 480,
+        "sha256": "62f63727d2ce38356d6ff7c38840128d16ef3b61cd3c10f83fc52df606298822"
+      },
+      {
+        "file": "O-09-tablet-891f4a977962-800.webp",
+        "width": 800,
+        "sha256": "be5e069937ea6169e53262e4a5df020887d433bdcd737073ce45065c80f7d034"
+      }
+    ]
+  },
   "R-17-eatless.png": {
     "original": "e9c27bf64801137db1b08e0d66d309cd317e60d020e5d211b188a96e322082a6",
     "variants": [

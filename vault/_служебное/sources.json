@@ -26661,5 +26661,32 @@
     "coverage": {
       "H-21": "Торговые зоны, движение товаров и отдельный контур платежей и кредита в примере Симона Руиса."
     }
+  },
+  {
+    "id": "O09-GRAEBER-DEBT-II",
+    "title": "Дэвид Грэбер. Долг: первые 5000 лет истории, глава 2",
+    "kind": "Фрагмент научной монографии",
+    "url": "https://robscholtemuseum.nl/wp-content/uploads/2022/05/David-Graeber-Debt-The-First-5000-Years.pdf#page=46",
+    "coverage": {
+      "O-09": "Долговой учёт до чеканных монет и пределы линейной истории от бартера к кредиту."
+    }
+  },
+  {
+    "id": "O09-MET-BARLEY-LOAN",
+    "title": "The Met. Табличка с займом ячменя, 86.11.245",
+    "kind": "Музейная карточка",
+    "url": "https://www.metmuseum.org/art/collection/search/321821",
+    "coverage": {
+      "O-09": "Датировка, материал, атрибуция и фотография таблички."
+    }
+  },
+  {
+    "id": "O09-SIGRIST-BARLEY-LOAN",
+    "title": "Марсель Сигрист. Клинописные тексты из собрания The Met, № 48",
+    "kind": "Научное издание первоисточника",
+    "url": "https://resources.metmuseum.org/resources/metpublications/pdf/Cuneiform_Texts_in_The_Metropolitan_Museum_of_Art_Volume_I_Tablets_Cones_and_Bricks_of_the_Third_.pdf#page=119",
+    "coverage": {
+      "O-09": "Перевод записи об объёме займа ячменя и сроке возврата."
+    }
   }
 ]
