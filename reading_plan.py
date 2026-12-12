@@ -59,7 +59,7 @@ def referenced_books(entry, books):
         exact_title = normalize(title)
         if not author and subject == exact_title:
             yield book
-        elif author and subject in (author, author.split()[-1]):
+        elif author and subject in (author, author.split()[-1], *re.split(r", | и ", author)):
             if exact_title in titles or normalize(TITLE_ALIASES.get(title, title)) in titles:
                 yield book
 

@@ -3,6 +3,8 @@ import hashlib
 import unicodedata
 
 COVERAGE_REFS = {
+    ("Иван Крастев", "После Европы"): ["X15-KRASTEV-AFTER-EUROPE", "X15-KRASTEV-AFTER-EUROPE-CH1"],
+    ("Иван Крастев и Стивен Холмс", "Свет, обманувший надежды"): ["X15-KRASTEV-HOLMES-LIGHT-FAILED"],
     ("Тони Джадт", "После войны. История Европы с 1945 года"): ["X14-JUDT-POSTWAR", "X14-JUDT-POSTWAR-WELFARE"],
     ("Рэй Брэдбери", "451 градус по Фаренгейту"): ["L15-BRADBURY-FAHRENHEIT-451-I"],
     ("Михаил Булгаков", "Мастер и Маргарита"): ["L15-BULGAKOV-MASTER-24", "L15-BULGAKOV-MOSKVA-TYPED-INSERTS"],
