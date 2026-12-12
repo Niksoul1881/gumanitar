@@ -28683,5 +28683,32 @@
     "coverage": {
       "L-05": "Стихи 1692–1707. Предложенное Фаустом пари и ответ собеседника."
     }
+  },
+  {
+    "id": "L02-STENDHAL-ROUGE",
+    "title": "Стендаль. Красное и чёрное",
+    "kind": "Первичный текст романа на французском",
+    "url": "https://fr.wikisource.org/wiki/Le_Rouge_et_le_Noir",
+    "coverage": {
+      "L-02": "Вход в роман. Сопоставление перспективы приезжего с голосом рассказчика в главах I–II."
+    }
+  },
+  {
+    "id": "L02-STENDHAL-VERRIERES",
+    "title": "Стендаль. Une petite Ville",
+    "kind": "Глава I романа, издание Michel Lévy Frères, 1854",
+    "url": "https://fr.wikisource.org/wiki/Le_Rouge_et_le_Noir/Chapitre_I",
+    "coverage": {
+      "L-02": "Приезд в Веррьер, сведения о фабрике, доме и семье мэра."
+    }
+  },
+  {
+    "id": "L02-STENDHAL-MAIRE",
+    "title": "Стендаль. Un Maire",
+    "kind": "Глава II романа, издание Le Divan, 1927",
+    "url": "https://fr.wikisource.org/wiki/Le_Rouge_et_le_Noir_%28%C3%A9dition_Martineau%2C_1927%29/01/02",
+    "coverage": {
+      "L-02": "Прогулка, реплика мэра о деревьях и оценка рассказчика."
+    }
   }
 ]
