@@ -3,6 +3,7 @@ import hashlib
 import unicodedata
 
 COVERAGE_REFS = {
+    ("Фёдор Достоевский", "Братья Карамазовы"): ["L12-DOSTOEVSKY-KARAMAZOV-V-IV"],
     ("Пьер Бурдьё", "Различение"): ["S10-BOURDIEU-DISTINCTION-INTRO"],
     ("Бенедикт Андерсон", "Воображаемые сообщества"): ["P04-ANDERSON-IMAGINED-COMMUNITIES-INTRO", "P04-ANDERSON-PRINT-LANGUAGES-III"],
     ("Г.Л.А. Харт", "Понятие права"): ["P05-HART-CONCEPT-OF-LAW-V"],
