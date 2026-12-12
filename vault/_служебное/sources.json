@@ -26760,5 +26760,32 @@
     "coverage": {
       "L-20": "Отношения между людьми, опосредованные изображением. Условия, при которых видимая реакция влияет на распределение приза."
     }
+  },
+  {
+    "id": "D09-LEE-THIRD-WORLD-CH7",
+    "title": "Ли Куан Ю. Из третьего мира в первый, глава 7",
+    "kind": "Мемуары участника, первоисточник",
+    "url": "https://visiobyte.com/wp-content/uploads/2025/01/Lee-Kuan-Yew-From-Third-World-to-First.pdf#page=102",
+    "coverage": {
+      "D-09": "Цели покупки жилья, первоначальный взнос и использование обязательных накоплений."
+    }
+  },
+  {
+    "id": "D09-HDB-OUR-HISTORY",
+    "title": "Housing & Development Board. Our History",
+    "kind": "Официальная история учреждения",
+    "url": "https://www.hdb.gov.sg/about-us/our-story/our-history",
+    "coverage": {
+      "D-09": "Создание HDB, запуск программы продажи квартир и использование средств CPF."
+    }
+  },
+  {
+    "id": "D09-SINGSTAT-2020-A23",
+    "title": "Singapore Department of Statistics. Population Trends 2020, таблица A2.3",
+    "kind": "Официальная статистика",
+    "url": "https://www.singstat.gov.sg/-/media/files/publications/population/population2020.pdf#page=126",
+    "coverage": {
+      "D-09": "Доля домохозяйств-резидентов, живущих в собственном жилье, в 1990 и 2000 годах."
+    }
   }
 ]
