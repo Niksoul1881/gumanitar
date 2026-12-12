@@ -19,6 +19,7 @@ COVERAGE_REFS = {
     ("Генри Киссинджер", "Годы в Белом доме"): ["X11-KISSINGER-WHITE-HOUSE"],
     ("Генри Киссинджер", "Дипломатия"): ["G03-KISSINGER-DIPLOMACY"],
     ("Генри Киссинджер", "Мировой порядок"): ["G01-KISSINGER-WORLD-ORDER"],
+    ("Генри Киссинджер", "О Китае"): ["X11-KISSINGER-ON-CHINA"],
     ("Уинстон Черчилль", "Вторая мировая война"): ["H32-CHURCHILL-SECOND-WORLD-WAR"],
     ("Шарль де Голль", "Военные мемуары"): ["H32-DE-GAULLE-MEMOIRES"],
     ("Альберт Хурани", "История арабских народов"): ["X16-HOURANI-ARAB-PEOPLES"],
