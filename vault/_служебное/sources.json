@@ -28908,5 +28908,32 @@
     "coverage": {
       "G-04": "Дата первого вывоза нефти по маршруту и подтверждение эксплуатации."
     }
+  },
+  {
+    "id": "M02-AGE-OF-AI",
+    "title": "Генри Киссинджер, Эрик Шмидт и Дэниел Хаттенлохер. Эпоха ИИ",
+    "kind": "Карточка издания Little, Brown, 2021",
+    "url": "https://www.hachettebookgroup.com/titles/henry-a-kissinger/the-age-of-ai-2/9780316274104/",
+    "coverage": {
+      "M-02": "Вопрос о том, как ИИ меняет отношения человека со знанием."
+    }
+  },
+  {
+    "id": "M02-AGE-OF-AI-EXCERPT",
+    "title": "Киссинджер, Шмидт, Хаттенлохер. The Age of AI, отрывок",
+    "kind": "Отрывок книги в библиотечной карточке Google Books",
+    "url": "https://books.google.com/books/about/The_Age_of_AI.html?id=PrEhzgEACAAJ",
+    "coverage": {
+      "M-02": "Пример связного ответа GPT‑3 о собственных свойствах."
+    }
+  },
+  {
+    "id": "M02-NIST-CONFABULATION",
+    "title": "NIST AI 600-1. Generative Artificial Intelligence Profile",
+    "kind": "Профиль рисков генеративного ИИ, июль 2024 года",
+    "url": "https://nvlpubs.nist.gov/nistpubs/AI/NIST.AI.600-1.pdf#page=10",
+    "coverage": {
+      "M-02": "§ 2.2 Confabulation. Ошибочные утверждения и ссылки, представленные как обоснование."
+    }
   }
 ]
