@@ -25678,5 +25678,23 @@
     "coverage": {
       "G-10": "Предмет межгосударственного спора, участники и дата решения."
     }
+  },
+  {
+    "id": "K09-JONES-HARRIS-1967",
+    "title": "Jones, Harris (1967). The attribution of attitudes",
+    "kind": "Научная статья",
+    "url": "https://psychbehav.sjtu.edu.cn/static/app/ai-experiments/references/jones-harris-1967.pdf#page=6",
+    "coverage": {
+      "K-09": "Эксперимент I, с. 4–6, табл. 1. Выбор направления эссе и приписанные установки."
+    }
+  },
+  {
+    "id": "K09-GILBERT-MALONE-1995",
+    "title": "Gilbert, Malone (1995). The correspondence bias",
+    "kind": "Научный обзор",
+    "url": "https://dtg.sites.fas.harvard.edu/Gilbert%20%26%20Malone%20%28CORRESPONDENCE%20BIAS%29.pdf#page=1",
+    "coverage": {
+      "K-09": "С. 21–24. Выводы о личных свойствах по поведению в ограничивающей ситуации."
+    }
   }
 ]
