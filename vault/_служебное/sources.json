@@ -29484,5 +29484,23 @@
     "coverage": {
       "H-26": "Книга о преобразованиях 1848–1875 годов и её место в цикле Хобсбаума."
     }
+  },
+  {
+    "id": "H38-HOBSBAWM-AGE-EXTREMES",
+    "title": "Эрик Хобсбаум. Эпоха крайностей, введение",
+    "kind": "Английский текст, цифровая копия издания",
+    "url": "https://files.libcom.org/files/Eric%20Hobsbawm%20-%20Age%20Of%20Extremes%20-%201914-1991.pdf#page=8",
+    "coverage": {
+      "H-38": "Короткий XX век между Первой мировой войной и распадом СССР, его этапы и открытый вопрос о последующем периоде."
+    }
+  },
+  {
+    "id": "H38-HOBSBAWM-AGE-EXTREMES-EDITION",
+    "title": "Эрик Хобсбаум. Эпоха крайностей, издание",
+    "kind": "Карточка Penguin Random House",
+    "url": "https://www.penguinrandomhouse.com/books/80963/the-age-of-extremes-by-eric-hobsbawm/9780679730057/",
+    "coverage": {
+      "H-38": "Книжное издание и деление XX века на три периода."
+    }
   }
 ]

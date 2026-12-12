@@ -104,6 +104,7 @@ COVERAGE_REFS = {
     ("Эрик Хобсбаум", "Век империи"): ["H28-HOBSBAWM-AGE-OF-EMPIRE-3"],
     ("Эрик Хобсбаум", "Век революции"): ["H23-HOBSBAWM-AGE-REVOLUTION"],
     ("Эрик Хобсбаум", "Век капитала"): ["H26-HOBSBAWM-AGE-CAPITAL", "H26-HOBSBAWM-AGE-CAPITAL-EDITION"],
+    ("Эрик Хобсбаум", "Эпоха крайностей"): ["H38-HOBSBAWM-AGE-EXTREMES", "H38-HOBSBAWM-AGE-EXTREMES-EDITION"],
     ("Карл Поппер", "Открытое общество и его враги"): ["P08-POPPER-OPEN-SOCIETY-I-7"],
     ("Ксенофонт", "Киропедия"): ["F14-XENOPHON-CYROPAEDIA-I-3"],
     ("Ксенофонт", "Анабасис"): ["H01-XENOPHON-ANABASIS", "H01-XENOPHON-ANABASIS-DAKYNS"],
