@@ -26002,5 +26002,41 @@
     "coverage": {
       "P-10": "Статьи 5, 10–11. Применение конкретных положений к другой процедуре учёта mutatis mutandis."
     }
+  },
+  {
+    "id": "R20-OXFORD-POST-TRUTH",
+    "title": "Oxford University Press. Oxford Word of the Year: defining the past 20 years",
+    "kind": "Ретроспектива издателя",
+    "url": "https://corp.oup.com/feature/oxford-word-of-the-year-defining-the-past-20-years/",
+    "coverage": {
+      "R-20": "Раздел Politics and global events. Выбор слова post-truth для 2016 года и контекст его употребления."
+    }
+  },
+  {
+    "id": "R18-BAUM-SOFT-NEWS",
+    "title": "Matthew A. Baum. Sex, Lies, and War: How Soft News Brings Foreign Policy to the Inattentive Public (2002)",
+    "kind": "Научная статья",
+    "url": "https://doi.org/10.1017/S0003055402004252",
+    "coverage": {
+      "R-18": "Аннотация. Связи развлекательных новостей и внимания к отдельным общественным событиям."
+    }
+  },
+  {
+    "id": "R18-PRIOR-SOFT-NEWS",
+    "title": "Markus Prior. Any Good News in Soft News? (2003)",
+    "kind": "Научная статья",
+    "url": "https://mprior.scholar.princeton.edu/sites/g/files/toruqf4141/files/mprior/files/prior2003.soft_news.pdf#page=1",
+    "coverage": {
+      "R-18": "Аннотация и заключение. Различие внимания к теме и фактического знания, ограниченные результаты сравнения форматов."
+    }
+  },
+  {
+    "id": "R17-FORGING-THE-WORLD",
+    "title": "Alister Miskimmon, Ben O’Loughlin, Laura Roselle. Forging the World",
+    "kind": "Сборник, описание издателя",
+    "url": "https://press.umich.edu/Books/F/Forging-the-World3",
+    "coverage": {
+      "R-17": "Описание исследовательской рамки стратегических нарративов. Пример с памятником в главе учебный."
+    }
   }
 ]
