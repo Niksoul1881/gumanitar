@@ -26634,5 +26634,23 @@
     "coverage": {
       "G-02": "Три типа отношений и проверка взаимных ожиданий по практикам сторон."
     }
+  },
+  {
+    "id": "A14-SAID-ORIENTALISM-INTRO",
+    "title": "Эдвард Саид. Ориентализм, введение, фрагмент о Лейне и Нервале",
+    "kind": "Фрагмент научной монографии",
+    "url": "https://sites.evergreen.edu/politicalshakespeares/wp-content/uploads/sites/33/2014/12/Said_full.pdf#page=31",
+    "coverage": {
+      "A-14": "Цепочка цитирования и перенос описания из одного географического контекста в другой."
+    }
+  },
+  {
+    "id": "A14-LANE-EGYPT-WELLCOME",
+    "title": "Wellcome Collection. Каталожная запись книги Эдварда Уильяма Лейна о Египте",
+    "kind": "Библиотечная запись",
+    "url": "https://wellcomecollection.org/works/txbm7v29",
+    "coverage": {
+      "A-14": "Географический охват, указанный в названии книги Лейна."
+    }
   }
 ]
