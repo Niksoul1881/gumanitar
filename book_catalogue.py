@@ -3,6 +3,7 @@ import hashlib
 import unicodedata
 
 COVERAGE_REFS = {
+    ("Андрей Зубов", "История России. XX век"): ["H16-ZUBOV-RUSSIA-TWENTIETH"],
     ("Юрий Лотман", "Беседы о русской культуре"): ["X06-LOTMAN-RUSSIAN-CULTURE"],
     ("Доминик Ливен", "Империя"): ["H28-LIEVEN-EMPIRE"],
     ("Доминик Ливен", "Россия и Наполеон"): ["H28-LIEVEN-NAPOLEON"],
