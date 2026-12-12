@@ -3,6 +3,9 @@ import hashlib
 import unicodedata
 
 COVERAGE_REFS = {
+    ("Тимоти Снайдер", "О тирании"): ["P16-SNYDER-ON-TYRANNY-INSTITUTIONS"],
+    ("Тимоти Снайдер", "Дорога к несвободе"): ["P16-SNYDER-ROAD-TO-UNFREEDOM"],
+    ("Энн Эпплбаум", "Закат демократии"): ["P16-APPLEBAUM-TWILIGHT-OF-DEMOCRACY"],
     ("Иван Крастев", "После Европы"): ["X15-KRASTEV-AFTER-EUROPE", "X15-KRASTEV-AFTER-EUROPE-CH1"],
     ("Иван Крастев и Стивен Холмс", "Свет, обманувший надежды"): ["X15-KRASTEV-HOLMES-LIGHT-FAILED"],
     ("Тони Джадт", "После войны. История Европы с 1945 года"): ["X14-JUDT-POSTWAR", "X14-JUDT-POSTWAR-WELFARE"],
