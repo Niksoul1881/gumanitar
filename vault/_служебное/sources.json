@@ -28258,5 +28258,41 @@
     "coverage": {
       "R-20": "Оценка влияния опровергнутой информации на последующие выводы и роль замены причинного объяснения."
     }
+  },
+  {
+    "id": "P06-STRAUSS-NATURAL-RIGHT",
+    "title": "Лео Штраус. Естественное право и история",
+    "kind": "Книга, University of Chicago Press",
+    "url": "https://press.uchicago.edu/ucp/books/book/chicago/N/bo49994271.html",
+    "coverage": {
+      "P-06": "Введение к вопросу о естественном праве и историческом подходе. Использован аргумент главы I, сверенный по авторской статье и лекциям."
+    }
+  },
+  {
+    "id": "P06-STRAUSS-HISTORICAL-APPROACH",
+    "title": "Лео Штраус. Natural Right and the Historical Approach",
+    "kind": "Авторская статья, The Review of Politics",
+    "url": "https://www.cambridge.org/core/journals/review-of-politics/article/abs/natural-right-and-the-historical-approach/8338689C3D651424422D029251F04562",
+    "coverage": {
+      "P-06": "Открытый фрагмент статьи 1950 года о переходе от многообразия представлений к отрицанию естественного права."
+    }
+  },
+  {
+    "id": "P06-STRAUSS-WALGREEN-LECTURES",
+    "title": "Лео Штраус. Walgreen Lectures",
+    "kind": "Стенограмма лекций, University of Chicago Press",
+    "url": "https://press.uchicago.edu/sites/strauss/natural_right/transcript_Strauss_six_lectures_1949.pdf#page=12",
+    "coverage": {
+      "P-06": "Лекция 1949 года и определение историзма на страницах 11–12 стенограммы."
+    }
+  },
+  {
+    "id": "P06-SEP-STRAUSS",
+    "title": "Stanford Encyclopedia of Philosophy. Leo Strauss",
+    "kind": "Философская энциклопедия",
+    "url": "https://plato.stanford.edu/entries/strauss-leo/",
+    "coverage": {
+      "P-06": "Публикация Natural Right and History и границы вопроса о всеобщем моральном критерии."
+    }
   }
 ]
