@@ -390,18 +390,26 @@ function fullTextResults(query, filterOptions, eligible, headline, token){
  const current=()=>token===fullSearchToken&&searchDialog.open;
  if(!current())return;
  status.textContent='Ищу по тексту глав…';
- loadTextSearch().then(index=>index.search(query,filterOptions)).then(async matches=>{
-  if(!current())return;
+ loadTextSearch().then(async index=>{
   const rows=[];
+  const seen=new Set(headline);
   const idFrom=r=>r.url?.match(/\/read\/([A-Z]-\d+)(?:\.html|\/)?(?:$|#)/)?.[1];
-  for(let i=0;i<Math.min(matches.results.length,36)&&rows.length<6;i+=6){
-   const batch=await Promise.all(matches.results.slice(i,i+6).map(r=>r.data().catch(()=>null)));
-   if(!current())return;
-   for(const hit of batch){
-    const id=hit&&idFrom(hit), r=id&&byId.get(id);
-    if(!r||!eligible.has(id)||headline.has(id)||rows.some(row=>row.url==='#'+id))continue;
-    rows.push({name:r.title,tag:r.id+' · '+d.areas[r.area],url:'#'+r.id,excerpt:hit.excerpt||''});
-    if(rows.length===6)break;
+  // Pagefind uses double quotes for exact phrases. Keep inflected matches after exact ones.
+  const searches=query.includes(' ')&&!query.includes('"')?['"'+query+'"',query]:[query];
+  for(const phrase of searches){
+   if(!current()||rows.length===6)break;
+   const {results}=await index.search(phrase,filterOptions);
+   for(let i=0;i<Math.min(results.length,36)&&rows.length<6;i+=6){
+    if(!current())return;
+    const batch=await Promise.all(results.slice(i,i+6).map(result=>result.data().catch(()=>null)));
+    if(!current())return;
+    for(const hit of batch){
+     const id=hit&&idFrom(hit), r=id&&byId.get(id);
+     if(!r||!eligible.has(id)||seen.has(id))continue;
+     seen.add(id);
+     rows.push({name:r.title,tag:r.id+' · '+d.areas[r.area],url:'#'+r.id,excerpt:hit.excerpt||''});
+     if(rows.length===6)break;
+    }
    }
   }
   if(!current())return;
