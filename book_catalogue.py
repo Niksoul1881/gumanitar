@@ -3,6 +3,7 @@ import hashlib
 import unicodedata
 
 COVERAGE_REFS = {
+    ("Ханна Арендт", "Истоки тоталитаризма"): ["P15-ARENDT-ORIGINS-XI-II"],
     ("Исайя Берлин", "Две концепции свободы"): ["F17-REV-REF-01"],
     ("Вальтер Беньямин", "Произведение искусства в эпоху его технической воспроизводимости"): ["L18-BENJAMIN-WORK-OF-ART-II"],
     ("Эдвард Бернейс", "Пропаганда"): ["R18-BERNAYS-PROPAGANDA-III"],
