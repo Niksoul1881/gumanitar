@@ -3,6 +3,7 @@ import hashlib
 import unicodedata
 
 COVERAGE_REFS = {
+    ("Генри Киссинджер", "Годы в Белом доме"): ["X11-KISSINGER-WHITE-HOUSE"],
     ("Уинстон Черчилль", "Вторая мировая война"): ["H32-CHURCHILL-SECOND-WORLD-WAR"],
     ("Шарль де Голль", "Военные мемуары"): ["H32-DE-GAULLE-MEMOIRES"],
     ("Альберт Хурани", "История арабских народов"): ["X16-HOURANI-ARAB-PEOPLES"],
