@@ -26381,5 +26381,23 @@
     "coverage": {
       "P-01": "Различие между тем, у кого верховная власть, и тем, на чью пользу направлено правление."
     }
+  },
+  {
+    "id": "A01-TACITUS-GERMANIA-XI",
+    "title": "Тацит. Германия, глава XI",
+    "kind": "Первичный текст и перевод",
+    "url": "https://www.gutenberg.org/cache/epub/9090/pg9090.html",
+    "coverage": {
+      "A-01": "Предварительное обсуждение у вождей, собрание и пределы выводов о допуске к решению."
+    }
+  },
+  {
+    "id": "A01-THOMAS-GERMANIA-LITERARY-TEXT",
+    "title": "Ричард Томас. The Germania as literary text",
+    "kind": "Исследование",
+    "url": "https://www.cambridge.org/core/books/abs/cambridge-companion-to-tacitus/germania-as-literary-text/08C1640EBEDE651A849437EAD9674ACD",
+    "coverage": {
+      "A-01": "Роль античных этнографических схем в описании Тацита и ограничения его обобщений."
+    }
   }
 ]
