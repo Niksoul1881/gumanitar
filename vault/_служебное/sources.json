@@ -29917,5 +29917,14 @@
     "coverage": {
       "E-31": "Зависимость равновесной безработицы от истории занятости и механизм переговоров действующих работников."
     }
+  },
+  {
+    "id": "E28-CHODOROW-REICH-CREDIT-2014",
+    "title": "The Employment Effects of Credit Market Disruptions: Firm-level Evidence from the 2008–9 Financial Crisis",
+    "kind": "первичная эмпирическая работа",
+    "url": "https://chodorowreich.scholars.harvard.edu/publications/employment-effects-credit-market-disruptions-firm-level-evidence-2008-09",
+    "coverage": {
+      "E-28": "Сравнение занятости и доступа к займу у фирм с разными докризисными связями с кредиторами, различия результатов по размерам фирм."
+    }
   }
 ]

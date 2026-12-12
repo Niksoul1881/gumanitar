@@ -1436,12 +1436,6 @@
     "url": "https://www.federalreservehistory.org/essays/great-recession-and-its-aftermath",
     "license": "Как у главы."
   },
-  "E-28-mmd3.svg": {
-    "kind": "scheme",
-    "credit": "Авторская схема критериев восстановления.",
-    "url": "https://www.nber.org/news/business-cycle-dating-committee-announcement-july-19-2021",
-    "license": "Как у главы."
-  },
   "E-29.svg": {
     "kind": "data-figure",
     "credit": "Авторский график годового темпа реального ВВП по WDI.",
