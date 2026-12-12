@@ -136,11 +136,12 @@ function hydratePersonal(values){
  applyTheme();updateContinue();renderSaved();updateRoute();
 }
 function setupEvidence(r){
- const label=editorialLabel(r.id), key=editorialKey(r.id), ids=r.sources||[];
+ const label=editorialLabel(r.id), key=editorialKey(r.id);
+ const count=r.sourceCount??r.sources?.length??0;
  const badge=$('editorial-badge'), details=$('lesson-evidence'), list=$('lesson-evidence-list');
  badge.textContent=label;badge.setAttribute('data-status',key);
  details.hidden=key==='planned';details.open=false;details.ontoggle=null;list.replaceChildren();
- $('lesson-evidence-summary').textContent='Проверка и источники · '+ids.length;
+ $('lesson-evidence-summary').textContent='Проверка и источники · '+count;
  const explanation={
   draft:'Глава опубликована как черновик. Ссылки показывают, на какие материалы она опирается, но глава ещё не получила редакционную отметку о проверке.',
   checked:'Глава отмечена редактором как проверенная. Это не означает, что она целиком сверена с первоисточником.',
@@ -150,13 +151,13 @@ function setupEvidence(r){
  const populate=()=>{
   list.replaceChildren();
   const refs=el('ul','');refs.className='lesson-source-entries';
-  for(const id of ids){
-   const source=sourcesById().get(id), item=el('li','');
-   if(!source)continue;
-   const link=el('a',source.title), coverage=el('a','Карточка источника →');
-   link.href=source.url;coverage.href='#source-'+id;
+  for(const source of window.ENCYCLOPEDIA_DATA.sources||[]){
+   const use=source.coverage[r.id];
+   if(!use)continue;
+   const item=el('li',''), link=el('a',source.title), coverage=el('a','Карточка источника →');
+   link.href=source.url;coverage.href='#source-'+source.id;
    item.append(link,el('small',source.kind));
-   const note=source.coverage[r.id]?.trim().replace('Ссылка в '+r.id+': ','');
+   const note=use.trim().replace('Ссылка в '+r.id+': ','');
    if(note&&note!==source.title){
     const used=el('small',note);used.className='lesson-source-use';item.append(used);
    }
@@ -164,7 +165,7 @@ function setupEvidence(r){
   }
   if(refs.children.length)list.append(refs);else list.append(el('p','Источники пока не связаны с указателем.'));
  };
- if(!ids.length||window.ENCYCLOPEDIA_DATA.sources){populate();return;}
+ if(!count||window.ENCYCLOPEDIA_DATA.sources){populate();return;}
  const requestSources=()=>{
   if(!details.open||active!==r.id)return;
   if(window.ENCYCLOPEDIA_DATA.sources){populate();return;}
@@ -192,7 +193,6 @@ let read={};
 try {read=JSON.parse(localStorage.getItem('eg-read')||'{}')||{};} catch {}
 const el=(tag,text)=>Object.assign(document.createElement(tag),{textContent:text});
 const byId=new Map(d.records.map(r=>[r.id,r]));
-const sourceIds=new Set([...d.records.flatMap(record=>record.sources||[]),...d.standaloneSourceIds]);
 let sourceMap;
 function sourcesById(){return sourceMap||=new Map(window.ENCYCLOPEDIA_DATA.sources.map(s=>[s.id,s]));}
 const editorialLabels={draft:'Черновик',checked:'Проверен',compared:'Сверен с текстом',planned:'В плане'};
@@ -2129,9 +2129,7 @@ function bookCard(b, full){
     if(notes.length){
      const passages=el('ul','');
      for(const [chapter,note] of notes){
-      const passage=el('li','');
-      passage.append(topicLink(chapter,chapter),document.createTextNode(' · '+note));
-      passages.append(passage);
+      passages.append(el('li',chapter+' · '+note));
      }
      item.append(passages);
     }
@@ -2379,8 +2377,7 @@ function chapter(initial=false){
  if(location.hash==='#sources'){sourceLimit=24;$('source-query').value='';mode('sources');renderSources();$('sources-title').focus();return;}
  if(location.hash.startsWith('#source-')){
   const id=location.hash.slice('#source-'.length);
-  if(sourceIds.has(id)){mode('sources');renderSources(id);}
-  return;
+  mode('sources');renderSources(id);return;
  }
  const code=location.hash.match(/^#area-([A-Z])$/)?.[1]||(!location.hash&&directArea());
  if(code&&Object.hasOwn(d.areas,code)){renderArea(code,initial!==true);return;}
@@ -2607,7 +2604,7 @@ function renderSources(selected){
  }
  const words=norm((query.value||'').trim()).split(/\s+/).filter(Boolean);
  const exactChapter=words.length===1&&/^[a-z]-\d+$/.test(words[0])?words[0].toUpperCase():'';
- const matching=selected?sources.filter(source=>source.id===selected):sources.filter(source=>exactChapter
+ const matching=selected?[sourcesById().get(selected)].filter(Boolean):sources.filter(source=>exactChapter
   ?Object.hasOwn(source.coverage,exactChapter)
   :!words.length||searchRank([source.title,source.id,source.kind,...Object.keys(source.coverage)].join(' '),words)>=0);
  const visible=matching.slice(0,sourceLimit);
@@ -2623,7 +2620,7 @@ function renderSources(selected){
   host.append(row);
   if(selected){row.focus({preventScroll:true});row.scrollIntoView();}
  }
- count.textContent=matching.length?'Показано '+visible.length+' из '+matching.length:'Совпадений нет.';
+ count.textContent=matching.length?'Показано '+visible.length+' из '+matching.length:selected?'Источник не найден.':'Совпадений нет.';
  more.hidden=visible.length>=matching.length;
 }
 $('source-query').oninput=()=>{
