@@ -3,6 +3,7 @@ import hashlib
 import unicodedata
 
 COVERAGE_REFS = {
+    ("Ханна Арендт", "Банальность зла: Эйхман в Иерусалиме"): ["P15-ARENDT-EICHMANN-REPORT-I"],
     ("Ханна Арендт", "О революции"): ["S17-ARENDT-ON-REVOLUTION-FREEDOM"],
     ("Ханна Арендт", "Vita activa"): ["S17-ARENDT-HUMAN-CONDITION-ACTION"],
     ("Бранко Миланович", "Капитализм без соперников"): ["E27-MILANOVIC-CAPITALISM-ALONE"],
