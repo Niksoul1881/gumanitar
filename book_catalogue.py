@@ -3,6 +3,7 @@ import hashlib
 import unicodedata
 
 COVERAGE_REFS = {
+    ("Нельсон Мандела", "Долгий путь к свободе"): ["P12-MANDELA-LONG-WALK-FIRST-VOTE"],
     ("Шошана Зубофф", "Эпоха надзорного капитализма"): ["R20-ZUBOFF-SURVEILLANCE-CAPITALISM-I"],
     ("Кеннет Уолц", "Теория международной политики"): ["G02-WALTZ-THEORY-STRUCTURE-V"],
     ("Егор Гайдар", "Гибель империи"): ["H36-GAIDAR-COLLAPSE-IMPORT-COMPOSITION"],
