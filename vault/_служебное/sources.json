@@ -26959,5 +26959,23 @@
     "coverage": {
       "G-02": "Три свойства структуры. Различие между принципом устройства и распределением возможностей."
     }
+  },
+  {
+    "id": "R20-ZUBOFF-SURVEILLANCE-CAPITALISM-I",
+    "title": "Шошана Зубофф. Эпоха надзорного капитализма, глава 1",
+    "kind": "Первоисточник, фрагмент книги",
+    "url": "https://www.eecis.udel.edu/~mlm/teaching/Computing-For-Social-Good-s23/docs/The-Age-Of-Surveillance-Capitalism-Zuboff.pdf#page=5",
+    "coverage": {
+      "R-20": "Поведенческий излишек и продукты прогнозирования. Например, как отличить журнал действий, профиль и влияние показа."
+    }
+  },
+  {
+    "id": "R20-FTC-LOOK-BEHIND-SCREENS-2024",
+    "title": "Federal Trade Commission. A Look Behind the Screens, 2024",
+    "kind": "Официальный исследовательский отчёт",
+    "url": "https://www.ftc.gov/reports/look-behind-screens-examining-data-practices-social-media-video-streaming-services",
+    "coverage": {
+      "R-20": "Практики сбора и применения данных в обследовании девяти компаний."
+    }
   }
 ]
