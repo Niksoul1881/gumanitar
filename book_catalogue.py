@@ -3,6 +3,7 @@ import hashlib
 import unicodedata
 
 COVERAGE_REFS = {
+    ("Эрик Хобсбаум", "Век империи"): ["H28-HOBSBAWM-AGE-OF-EMPIRE-3"],
     ("Карл Поппер", "Открытое общество и его враги"): ["P08-POPPER-OPEN-SOCIETY-I-7"],
     ("Ксенофонт", "Киропедия"): ["F14-XENOPHON-CYROPAEDIA-I-3"],
     ("Александр Герцен", "Былое и думы"): ["H27-HERZEN-MY-PAST-I-III"],
