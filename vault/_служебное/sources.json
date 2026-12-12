@@ -25822,5 +25822,32 @@
     "coverage": {
       "O-08": "Пункты 12, 6, 5 и 3. Изменение параметров, информации, правил и целей, границы перечня."
     }
+  },
+  {
+    "id": "E28-EPSTEIN-FINANCIALIZATION",
+    "title": "Gerald A. Epstein. Introduction: Financialization and the World Economy",
+    "kind": "Глава сборника",
+    "url": "https://www.peri.umass.edu/wp-content/uploads/joomla/images/publication/chapter1.pdf#page=1",
+    "coverage": {
+      "E-28": "С. 3. Широкое определение финансиализации и альтернативные употребления."
+    }
+  },
+  {
+    "id": "E28-FRBSF-MORTGAGING-THE-FUTURE",
+    "title": "Jordà, Schularick, Taylor. Mortgaging the Future?",
+    "kind": "Аналитический обзор ФРБ",
+    "url": "https://www.frbsf.org/research-and-insights/publications/economic-letter/2015/03/great-mortgaging-business-cycle-recovery/",
+    "coverage": {
+      "E-28": "Рис. 1 и пояснения. Доля ипотеки в портфелях банков, среднее по 17 развитым экономикам."
+    }
+  },
+  {
+    "id": "E28-NBER-GREAT-MORTGAGING",
+    "title": "Jordà, Schularick, Taylor. The Great Mortgaging: Housing Finance, Crises, and Business Cycles",
+    "kind": "Рабочая статья",
+    "url": "https://www.nber.org/system/files/working_papers/w20501/w20501.pdf",
+    "coverage": {
+      "E-28": "Введение и анализ кредитных циклов. Отличие ипотечных бумов от других форм роста кредита."
+    }
   }
 ]

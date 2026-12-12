@@ -22,13 +22,24 @@ class Retention(unittest.TestCase):
 
             git("init")
             pointer = site / "pagefind-current.txt"
+            catalogue = site / "catalogue.js"
+
+            def write_catalogue(rev):
+                catalogue.write_text(
+                    f'window.CATALOGUE = {{"fullText":"pagefind/{rev}/pagefind.js"}};\n',
+                    encoding="utf-8",
+                )
+
             ids = [f"{i:012x}" for i in range(1,6)]
             for rev in ids:
                 (base / rev).mkdir()
                 (base / rev / "pagefind.js").write_text("export {};\n", encoding="ascii")
             for rev in ids[:3]:
-                pointer.write_text(rev + "\n", encoding="ascii")
-                git("add", "site/pagefind-current.txt")
+                # A published catalogue may move ahead of the build pointer.
+                if rev != ids[1]:
+                    pointer.write_text(rev + "\n", encoding="ascii")
+                write_catalogue(rev)
+                git("add", "site/catalogue.js", "site/pagefind-current.txt")
                 git("commit", "-m", rev)
             for name in ("notes", "abcdeffedcba"):
                 (base / name).mkdir()
@@ -47,11 +58,12 @@ class Retention(unittest.TestCase):
             with self.assertRaises(ValueError):
                 remove_old_indexes(site, "../" + ids[4], apply=True)
 
-            # A build before the active pointer is committed, and the same
+            # A build before the active catalogue is committed, and the same
             # build again after the commit, retain the same older revisions.
             before_commit = remove_old_indexes(site, ids[4], keep_recent=2)
             self.assertEqual(before_commit, [base / ids[3]])
-            git("add", "site/pagefind-current.txt")
+            write_catalogue(ids[4])
+            git("add", "site/catalogue.js", "site/pagefind-current.txt")
             git("commit", "-m", ids[4])
             after_commit = remove_old_indexes(site, ids[4], keep_recent=2, apply=True)
             self.assertEqual(after_commit, before_commit)
