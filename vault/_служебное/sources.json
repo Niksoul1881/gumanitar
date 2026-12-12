@@ -28501,5 +28501,41 @@
     "coverage": {
       "P-05": "Концепция исключения, дискуссия о Веймарской конституции и политическая биография Шмитта."
     }
+  },
+  {
+    "id": "P08-SCHMITT-CONSTITUTIONAL-THEORY",
+    "title": "Карл Шмитт. Учение о конституции",
+    "kind": "Книга, Duke University Press",
+    "url": "https://www.dukeupress.edu/constitutional-theory",
+    "coverage": {
+      "P-08": "Различие конституции и конституционных норм, §§ 3 и 11."
+    }
+  },
+  {
+    "id": "P08-YALE-SCHMITT-CONSTITUTION-EXCERPT",
+    "title": "Карл Шмитт. Фрагменты «Учения о конституции»",
+    "kind": "Перевод Джеффри Зайцера в сборнике Yale Global Constitutionalism",
+    "url": "https://documents.law.yale.edu/sites/default/files/global-constitutionalism-2013.pdf#page=22",
+    "coverage": {
+      "P-08": "Страницы 75–80 и 150–151 издания Duke University Press. Основное решение и предел поправки."
+    }
+  },
+  {
+    "id": "P08-KESAVANANDA-JUDGMENT",
+    "title": "Верховный суд Индии. Кешавананда Бхарати против штата Керала",
+    "kind": "Первичное решение и сводка в Supreme Court Reports",
+    "url": "https://judgments.ecourts.gov.in/KBJ/pdfs/SCRjudgment.pdf#page=4",
+    "coverage": {
+      "P-08": "С. 4–5 сводки. Основная структура, Двадцать четвёртая поправка и судьба частей статьи 31C."
+    }
+  },
+  {
+    "id": "P08-KESAVANANDA-COURT-SUMMARY",
+    "title": "Верховный суд Индии. Резюме дела Кешавананды Бхарати",
+    "kind": "Официальное резюме",
+    "url": "https://judgments.ecourts.gov.in/KBJ/?p=home/conclusion",
+    "coverage": {
+      "P-08": "Большинство 7–6 и предел полномочий парламента по статье 368."
+    }
   }
 ]
