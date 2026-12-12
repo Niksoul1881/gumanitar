@@ -29043,5 +29043,23 @@
     "coverage": {
       "L-15": "Тома 1 и 2 YMCA-Press за 1978 год, главы 1–52 и 53–96."
     }
+  },
+  {
+    "id": "L14-NABOKOV-INVITATION",
+    "title": "Владимир Набоков. Приглашение на казнь",
+    "kind": "Страница издания «Азбуки»",
+    "url": "https://azbooka.ru/books/priglashenie-na-kazn-ttdz",
+    "coverage": {
+      "L-14": "Роман и его исходная ситуация. Разбор правил и обращения с заключённым в первых сценах."
+    }
+  },
+  {
+    "id": "L14-NABOKOV-INVITATION-EXCERPT",
+    "title": "Владимир Набоков. Приглашение на казнь, первая глава",
+    "kind": "Первичный текст, издательский фрагмент Corpus",
+    "url": "https://www.corpus.ru/files/products/Nabokov-Kazn-fragment.pdf",
+    "coverage": {
+      "L-14": "Шёпот судьи, отступление о толщине книги, вопрос о дате и обращение директора."
+    }
   }
 ]

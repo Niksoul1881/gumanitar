@@ -248,6 +248,7 @@ COVERAGE_REFS = {
     ("Александр Солженицын", "В круге первом"): ["L15-SOLZHENITSYN-CIRCLE", "L15-SOLZHENITSYN-CIRCLE-PREFACE", "L15-SOLZHENITSYN-CIRCLE-PARIS"],
     ("Андрей Платонов", "Котлован"): ["L06-PLATONOV-KOTLOVAN"],
     ("Владимир Набоков", "Дар"): ["L08-NABOKOV-GIFT"],
+    ("Владимир Набоков", "Приглашение на казнь"): ["L14-NABOKOV-INVITATION", "L14-NABOKOV-INVITATION-EXCERPT"],
     ("Томас Манн", "Волшебная гора"): ["L04-MANN-ZAUBERBERG", "L04-MANN-ZAUBERBERG-BEACH"],
     ("Габриэль Гарсиа Маркес", "Сто лет одиночества"): ["L21-MARQUEZ-SOLITUDE", "L21-MARQUEZ-SOLITUDE-EXCERPT"],
     ("Роберт Каган", "О рае и силе"): ["G20-KAGAN-PARADISE", "G20-KAGAN-WEAKNESS"],
