@@ -3,6 +3,7 @@ import hashlib
 import unicodedata
 
 COVERAGE_REFS = {
+    ("Пол Кеннеди", "Взлёт и падение великих держав"): ["G03-KENNEDY-GREAT-POWERS"],
     ("Фрэнсис Фукуяма", "Истоки политического порядка"): ["P03-FUKUYAMA-ORIGINS-POLITICAL-ORDER-I"],
     ("Гюстав Флобер", "Госпожа Бовари"): ["L11-FLAUBERT-BOVARY-I-VII"],
     ("Гюстав Флобер", "Воспитание чувств"): ["L11-FLAUBERT-EDUCATION-I-I"],
