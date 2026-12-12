@@ -262,7 +262,7 @@ H-05-mmd2.svg,H-05,mermaid,,,,,not-recorded
 H-05-mmd3.svg,H-05,mermaid,,,,,not-recorded
 H-05-mmd4.svg,H-05,mermaid,,,,,not-recorded
 H-05-nile.png,H-05,illustrative,"Rice University / OpenStax · The Upper and Lower Kingdoms of Egypt, рис. 3.17",https://openstax.org/books/world-history-volume-1/pages/3-3-ancient-egypt,CC BY-NC-SA 4.0,,specified
-H-05-tablet.png,H-05,illustrative,"The Metropolitan Museum of Art · 1988.433.3, глиняная табличка",https://www.metmuseum.org/art/collection/search/327385,Общественное достояние,,specified
+H-05-tablet.png,H-05,reproduction,"The Metropolitan Museum of Art · 1988.433.3, глиняная табличка",https://www.metmuseum.org/art/collection/search/327385,Изображение из The Met Open Access опубликовано на условиях CC0 1.0.,https://creativecommons.org/publicdomain/zero/1.0/,specified
 H-06-kleroterion.png,H-06,illustrative,Marsyas / Wikimedia Commons · клеротерион из Музея афинской Агоры,https://commons.wikimedia.org/wiki/File:AGMA_Kleroterion.jpg,CC BY-SA 2.5,,specified
 H-06-mmd1.svg,H-06,mermaid,,,,,not-recorded
 H-06-mmd2.svg,H-06,mermaid,,,,,not-recorded
@@ -273,8 +273,8 @@ H-07-mmd1.svg,H-07,mermaid,,,,,not-recorded
 H-07-mmd2.svg,H-07,mermaid,,,,,not-recorded
 H-07-mmd3.svg,H-07,mermaid,,,,,not-recorded
 H-07-mmd4.svg,H-07,mermaid,,,,,not-recorded
-H-07-portrait.png,H-07,illustrative,"The Metropolitan Museum of Art · 99.35.6, лицевая сторона ауреуса",https://www.metmuseum.org/art/collection/search/246866,Общественное достояние,,specified
-H-07-shield.png,H-07,illustrative,"The Metropolitan Museum of Art · 99.35.6, оборот ауреуса",https://www.metmuseum.org/art/collection/search/246866,Общественное достояние,,specified
+H-07-portrait.png,H-07,reproduction,"The Metropolitan Museum of Art · 99.35.6, лицевая сторона ауреуса",https://www.metmuseum.org/art/collection/search/246866,Изображение из The Met Open Access опубликовано на условиях CC0 1.0.,https://creativecommons.org/publicdomain/zero/1.0/,specified
+H-07-shield.png,H-07,reproduction,"The Metropolitan Museum of Art · 99.35.6, оборот ауреуса",https://www.metmuseum.org/art/collection/search/246866,Изображение из The Met Open Access опубликовано на условиях CC0 1.0.,https://creativecommons.org/publicdomain/zero/1.0/,specified
 H-07.svg,H-07,data-figure,Метрополитен-музей · исторические даты для масштабной шкалы,https://resources.metmuseum.org/resources/metpublications/pdf/The_World_between_Empires_Art_and_Identity_in_the_Ancient_Middle_East.pdf#page=18,,,not-recorded
 H-08-fig2-dynasties.svg,H-08,data-figure,Smithsonian и Metropolitan Museum · исторические интервалы для авторской шкалы,https://asia.si.edu/education/educator-resources/teaching-china-with-the-smithsonian/interactives/timelines/timeline-of-chinese-history-art-and-culture/,,,not-recorded
 H-08-mmd1.svg,H-08,mermaid,,,,,not-recorded
@@ -296,7 +296,7 @@ H-10-mmd3.svg,H-10,mermaid,,,,,not-recorded
 H-10-mmd4.svg,H-10,mermaid,,,,,not-recorded
 H-10-sanvitale.png,H-10,illustrative,Шэрон Моллерус (Sharon Mollerus) · мозаика с Юстинианом и сопровождающими в Сан-Витале. Конвертация в PNG без кадрирования.,"https://commons.wikimedia.org/wiki/File:Mosaic_of_Emperor_Justinian,_Basilica_of_San_Vitale,_Ravenna_(6098678686).jpg",CC BY 2.0,,specified
 H-10.svg,H-10,scheme,Карта автора проекта по современной береговой основе Natural Earth. Исторические границы не показаны.,https://www.naturalearthdata.com/downloads/50m-physical-vectors/50m-land/,Подложка Natural Earth — общественное достояние. Лицензия на оформление проекта не указана.,https://www.naturalearthdata.com/about/terms-of-use/,partial
-H-11-abbasid.png,H-11,illustrative,The Metropolitan Museum of Art · объект 457626. Преобразование в PNG без кадрирования.,https://www.metmuseum.org/art/collection/search/457626,Public Domain,,specified
+H-11-abbasid.png,H-11,reproduction,The Metropolitan Museum of Art · монета 39.40.127.556. Преобразовано в PNG без кадрирования.,https://www.metmuseum.org/art/collection/search/457626,Изображение из The Met Open Access опубликовано на условиях CC0 1.0.,https://creativecommons.org/publicdomain/zero/1.0/,specified
 H-11-fig3-clocks.svg,H-11,data-figure,"График автора проекта по PERF 558, музейным обзорам The Met и двум каталогам монет. Ссылки есть в главе.",https://www.islamic-awareness.org/history/islam/papyri/perf558,,,not-recorded
 H-11-mmd1.svg,H-11,mermaid,,,,,not-recorded
 H-11-mmd2.svg,H-11,mermaid,,,,,not-recorded
@@ -314,15 +314,15 @@ H-13-fig3-karakorum-data.svg,H-13,data-figure,График автора по д�
 H-13-mmd1.svg,H-13,mermaid,,,,,not-recorded
 H-13-mmd2.svg,H-13,mermaid,,,,,not-recorded
 H-13-mmd3.svg,H-13,mermaid,,,,,not-recorded
-H-13-paiza.png,H-13,illustrative,"The Metropolitan Museum of Art · 1993.256, пайцза Юань. Перевод в PNG без кадрирования.",https://www.metmuseum.org/art/collection/search/39624,Public Domain,,specified
-H-13-shahnama.png,H-13,illustrative,"The Metropolitan Museum of Art · 33.70, лист «Похороны Исфандияра». Перевод в PNG без кадрирования.",https://www.metmuseum.org/art/collection/search/448938,Public Domain,,specified
+H-13-paiza.png,H-13,reproduction,"The Metropolitan Museum of Art · 1993.256, пайцза Юань. Перевод в PNG без кадрирования.",https://www.metmuseum.org/art/collection/search/39624,Изображение из The Met Open Access опубликовано на условиях CC0 1.0.,https://creativecommons.org/publicdomain/zero/1.0/,specified
+H-13-shahnama.png,H-13,reproduction,"The Metropolitan Museum of Art · 33.70, лист «Похороны Исфандияра». Перевод в PNG без кадрирования.",https://www.metmuseum.org/art/collection/search/448938,Изображение из The Met Open Access опубликовано на условиях CC0 1.0.,https://creativecommons.org/publicdomain/zero/1.0/,specified
 H-13.svg,H-13,scheme,"Карта автора проекта по Natural Earth. Показывает ориентиры, не маршруты или границы.",https://www.naturalearthdata.com/downloads/50m-physical-vectors/50m-land/,Подложка Natural Earth — общественное достояние. Лицензия на оформление проекта не указана.,https://www.naturalearthdata.com/about/terms-of-use/,partial
-H-14-changsha.png,H-14,illustrative,"The Metropolitan Museum of Art · 1986.97.3, чаша с птицей. Образец для сравнения, не Белитунг. Перевод в PNG без кадрирования.",https://www.metmuseum.org/art/collection/search/42399,Public Domain,,specified
+H-14-changsha.png,H-14,reproduction,"The Metropolitan Museum of Art · 1986.97.3, чаша с птицей. Образец для сравнения, не Белитунг. Перевод в PNG без кадрирования.",https://www.metmuseum.org/art/collection/search/42399,Изображение из The Met Open Access опубликовано на условиях CC0 1.0.,https://creativecommons.org/publicdomain/zero/1.0/,specified
 H-14-fig3-belitungsurvey.svg,H-14,data-figure,"График автора по двум опубликованным группам поднятого груза, каталог Smithsonian.",https://asia.si.edu/wp-content/uploads/2023/06/shipwrecked-01-intro.pdf#page=21,,,not-recorded
 H-14-mmd1.svg,H-14,mermaid,,,,,not-recorded
 H-14-mmd2.svg,H-14,mermaid,,,,,not-recorded
 H-14-mmd3.svg,H-14,mermaid,,,,,not-recorded
-H-14-nishapur.png,H-14,illustrative,"The Metropolitan Museum of Art · 40.170.455a, b, фрагмент китайского кувшина из Нишапура. Перевод в PNG без кадрирования.",https://www.metmuseum.org/art/collection/search/450127,Public Domain,,specified
+H-14-nishapur.png,H-14,reproduction,"The Metropolitan Museum of Art · 40.170.455a, b, фрагмент китайского кувшина из Нишапура. Перевод в PNG без кадрирования.",https://www.metmuseum.org/art/collection/search/450127,Изображение из The Met Open Access опубликовано на условиях CC0 1.0.,https://creativecommons.org/publicdomain/zero/1.0/,specified
 H-14.svg,H-14,scheme,"Карта автора проекта по Natural Earth. Места разных этапов, не маршруты одной партии.",https://www.naturalearthdata.com/downloads/50m-physical-vectors/50m-land/,Подложка Natural Earth — общественное достояние. Лицензия на оформление проекта не указана.,https://www.naturalearthdata.com/about/terms-of-use/,partial
 H-15-fig4-pollen-windows.svg,H-15,data-figure,График автора по интервалам сравнения из методики Издебского и соавторов. Не график смертности.,https://www.nature.com/articles/s41559-021-01652-4.pdf#page=7,,,not-recorded
 H-15-mmd1.svg,H-15,mermaid,,,,,not-recorded
@@ -358,9 +358,9 @@ H-19.svg,H-19,scheme,"Вводная схема автора проекта. П�
 H-20-mmd1.svg,H-20,mermaid,,,,,not-recorded
 H-20-mmd2.svg,H-20,mermaid,,,,,not-recorded
 H-20-mmd3.svg,H-20,mermaid,,,,,not-recorded
-H-20-shahcalligraphy.png,H-20,illustrative,"Мир Али Харави, каллиграфия, лицевая сторона, около 1530–1550. The Metropolitan Museum of Art, 55.121.10.21.",https://www.metmuseum.org/art/collection/search/451267,"Public domain, The Met Open Access",,specified
-H-20-shahportrait.png,H-20,illustrative,"Паяг, конный портрет, оборот листа, около 1630. The Metropolitan Museum of Art, 55.121.10.21.",https://www.metmuseum.org/art/collection/search/451267,"Public domain, The Met Open Access",,specified
-H-20-tughra.png,H-20,illustrative,"Стамбул, около 1555–1560. The Metropolitan Museum of Art, Rogers Fund, 1938, 38.149.1.",https://www.metmuseum.org/art/collection/search/449533,"Public domain, The Met Open Access",,specified
+H-20-shahcalligraphy.png,H-20,reproduction,"Мир Али Харави, каллиграфия, лицевая сторона, около 1530–1550. The Metropolitan Museum of Art, 55.121.10.21.",https://www.metmuseum.org/art/collection/search/451267,Изображение из The Met Open Access опубликовано на условиях CC0 1.0.,https://creativecommons.org/publicdomain/zero/1.0/,specified
+H-20-shahportrait.png,H-20,reproduction,"Паяг, конный портрет, оборот листа, около 1630. The Metropolitan Museum of Art, 55.121.10.21.",https://www.metmuseum.org/art/collection/search/451267,Изображение из The Met Open Access опубликовано на условиях CC0 1.0.,https://creativecommons.org/publicdomain/zero/1.0/,specified
+H-20-tughra.png,H-20,reproduction,"Стамбул, около 1555–1560. The Metropolitan Museum of Art, Rogers Fund, 1938, 38.149.1.",https://www.metmuseum.org/art/collection/search/449533,Изображение из The Met Open Access опубликовано на условиях CC0 1.0.,https://creativecommons.org/publicdomain/zero/1.0/,specified
 H-20.svg,H-20,scheme,"Картосхема автора проекта: географические ориентиры, не одновременные границы держав.",https://afe.easia.columbia.edu/qing/index.html,,,not-recorded
 H-21-equianotitle.png,H-21,illustrative,"Олауда Эквиано, Норидж, 1794. Титульная страница из скана Библиотеки Конгресса.",https://tile.loc.gov/storage-services/service/rbc/rbc0001/2019/2019gen15764/2019gen15764.pdf#page=3,Общественное достояние,,specified
 H-21-fig4-valongolayers.svg,H-21,scheme,Схема автора проекта по описанию слоёв памятника ЮНЕСКО. Без масштаба.,https://whc.unesco.org/en/decisions/6907/,,,not-recorded
@@ -445,11 +445,11 @@ H-33-mmd2.svg,H-33,scheme,Авторская схема проверки дат�
 H-33-mmd3.svg,H-33,scheme,Авторская схема проверки конкурирующих объяснений.,https://history.state.gov/milestones/1945-1952/asia-and-africa,,,not-recorded
 H-33-radcliffe.png,H-33,illustrative,"Gazette of India, чрезвычайный выпуск 17 августа 1947. Публикация отчётов комиссий.",https://egazette.gov.in/WriteReadData/1947/E-2372-1947-0000-110389.pdf#page=1,Общественное достояние. Срок для официальной публикации 1947 года истёк.,,specified
 H-33.svg,H-33,scheme,"Авторская картосхема городов, без исторических границ.",https://www.nationalarchives.gov.uk/education/teaching-resources/partition-of-british-india/,,,not-recorded
-H-34-armistice.png,H-34,illustrative,"Национальный архив США, Record Group 11, NAID 5730903. Преамбула перемирия.",https://docsteach.org/document/korean-war-armistice/,"Общественное достояние, по архивной карточке.",,specified
+H-34-armistice.png,H-34,reproduction,"Национальный архив США, Record Group 11, NAID 5730903. Преамбула перемирия.",https://docsteach.org/document/korean-war-armistice/,Карточка DocsTeach отмечает факсимиле как общественное достояние (Public Domain Mark 1.0).,https://creativecommons.org/publicdomain/mark/1.0/,specified
 H-34-mmd1.svg,H-34,scheme,Авторская схема разных вопросов о холодной войне.,https://history.state.gov/milestones/1989-1992/fall-of-communism,,,not-recorded
 H-34-mmd2.svg,H-34,scheme,Авторская схема проверки влияния международного обязательства.,https://resources.osce.org/helsinki-final-act,,,not-recorded
 H-34-mmd3.svg,H-34,scheme,Авторская схема конкурирующих объяснений завершения конфликта.,https://history.state.gov/milestones/1989-1992/fall-of-communism,,,not-recorded
-H-34-schabowski.png,H-34,illustrative,"Bundesarchiv, Bild 183-1989-1109-030 / Thomas Lehmann. Пресс-конференция 9 ноября 1989 года. Перекодировано без кадрирования.","https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1989-1109-030,_Berlin,_Schabowski_auf_Pressekonferenz.jpg",CC BY-SA 3.0 DE.,,specified
+H-34-schabowski.png,H-34,reproduction,"Bundesarchiv, Bild 183-1989-1109-030 / Thomas Lehmann. Пресс-конференция Гюнтера Шабовски 9 ноября 1989 года. Версия Wikimedia Commons от 9 апреля 2010 года, преобразована в PNG без дополнительного кадрирования.","https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1989-1109-030,_Berlin,_Schabowski_auf_Pressekonferenz.jpg",CC BY-SA 3.0 DE.,https://creativecommons.org/licenses/by-sa/3.0/de/,specified
 H-34.svg,H-34,scheme,"Авторская схема пяти хронологических рубежей, без временного масштаба.",https://history.state.gov/milestones/1953-1960/bandung-conf,,,not-recorded
 H-35-fig2-power.svg,H-35,data-figure,"Авторский график двух индексов. Государственный статистический ежегодник «Народное хозяйство СССР в 1960 году», с. 269.",https://www.istmat.org/node/391,,,not-recorded
 H-35-fig3-growth.svg,H-35,data-figure,"Авторский график, официальные данные ЧМП в совместном исследовании и оценка ВНП из Table 1 исторического отчёта. Обе ссылки в подписи.",https://www.elibrary.imf.org/display/book/9789264134683/ch002.xml,,,not-recorded
