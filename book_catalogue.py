@@ -22,6 +22,7 @@ COVERAGE_REFS = {
     ("Цицерон", "Об ораторе"): ["R01-CICERO-DE-ORATORE-I-30-38"],
     ("Аристотель", "Риторика"): ["ARISTOTLE-RHETORIC-I", "R01-REV-REF-01", "R09-REV-REF-02", "ARISTOTLE-RHETORIC-III"],
     ("Аристотель", "Поэтика"): ["ARISTOTLE-POETICS-I", "ARISTOTLE-POETICS-II"],
+    ("Адам Смит", "Теория нравственных чувств"): ["F10-SMITH-MORAL-SENTIMENTS-III-1-2"],
     ("Адам Смит", "Исследование о природе и причинах богатства народов"): ["SMITH-WEALTH", "SMITH-DIVISION-LABOUR", "SMITH-WEALTH-MARKET-PRICE"],
     ("Карл Маркс", "Капитал"): ["E31-REV-03", "MARX-CAPITAL-7", "F19-REV-REF-05", "MARX-CAPITAL-III-52"],
     ("Джон Мейнард Кейнс", "Общая теория занятости, процента и денег"): ["KEYNES-DEMAND", "E15-REV-REF-01"],
