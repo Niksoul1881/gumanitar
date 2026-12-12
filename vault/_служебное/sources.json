@@ -29799,5 +29799,14 @@
     "coverage": {
       "S-03": "Цикл привлечения, отбора и ухода как объяснение изменения состава организации. Применение к журналу дано как отдельный учебный пример."
     }
+  },
+  {
+    "id": "S04-PALLAIS-SANDS-REFERRALS-2016",
+    "title": "Amanda Pallais and Emily Glassberg Sands. Why the Referential Treatment? Evidence from Field Experiments on Referrals",
+    "kind": "исследовательская статья, аннотация издателя",
+    "url": "https://www.journals.uchicago.edu/doi/abs/10.1086/688850",
+    "coverage": {
+      "S-04": "Рекомендации передавали сведения о результатах и выполнении работы сверх наблюдаемых характеристик на изученном онлайн-рынке."
+    }
   }
 ]
