@@ -27274,5 +27274,23 @@
     "coverage": {
       "A-08": "Пояснение к упоминанию закята в аяте."
     }
+  },
+  {
+    "id": "P17-FOUCAULT-DISCIPLINE-PANOPTICISM",
+    "title": "Мишель Фуко. Надзирать и наказывать",
+    "kind": "Первоисточник, английский перевод",
+    "url": "https://web.colby.edu/pl422-spring22/files/2022/01/Foucault-Panopticism.pdf",
+    "coverage": {
+      "P-17": "Глава «Паноптизм». Несимметричная видимость и возможность наблюдения."
+    }
+  },
+  {
+    "id": "P17-FOUCAULT-WILL-TO-KNOWLEDGE",
+    "title": "Мишель Фуко. Воля к знанию",
+    "kind": "Первоисточник, английский перевод",
+    "url": "https://www.uib.no/sites/w3.uib.no/files/attachments/foucaulthistory_of_sexualityvol1.pdf#page=72",
+    "coverage": {
+      "P-17": "«Scientia sexualis». Предписанные высказывания и формирование корпуса экспертного знания."
+    }
   }
 ]
