@@ -28222,5 +28222,41 @@
     "coverage": {
       "H-02": "Современные эксперименты с древними узорами из Бломбоса и Дипклофа, возможности и пределы интерпретации их функции."
     }
+  },
+  {
+    "id": "R20-HARARI-21-LESSONS",
+    "title": "Юваль Ной Харари. 21 урок для XXI века",
+    "kind": "Книга, страница автора",
+    "url": "https://www.ynharari.com/book/21-lessons-book/",
+    "coverage": {
+      "R-20": "Глава 17 о постправде и проверке источников. Читается по открытому авторскому отрывку."
+    }
+  },
+  {
+    "id": "R20-HARARI-POST-TRUTH-EXCERPT",
+    "title": "Юваль Ной Харари. Отрывок главы о постправде",
+    "kind": "Авторский отрывок, The Guardian",
+    "url": "https://www.theguardian.com/culture/2018/aug/05/yuval-noah-harari-extract-fake-news-sapiens-homo-deus",
+    "coverage": {
+      "R-20": "Опубликован 5 августа 2018 года. Проверка источников, экономика производства информации и обращение к научной литературе."
+    }
+  },
+  {
+    "id": "R20-ECKER-CORRECTION-REVIEW",
+    "title": "Экер и соавторы. The psychological drivers of misinformation belief and its resistance to correction",
+    "kind": "Обзор в Nature Reviews Psychology",
+    "url": "https://www.nature.com/articles/s44159-021-00006-y",
+    "coverage": {
+      "R-20": "Факторы принятия дезинформации и сохранения её влияния после исправления."
+    }
+  },
+  {
+    "id": "R20-JOHNSON-SEIFERT-CONTINUED",
+    "title": "Холлин Джонсон и Коллин Сейферт. Sources of the continued influence effect",
+    "kind": "Экспериментальная статья, Journal of Experimental Psychology",
+    "url": "https://doi.org/10.1037/0278-7393.20.6.1420",
+    "coverage": {
+      "R-20": "Оценка влияния опровергнутой информации на последующие выводы и роль замены причинного объяснения."
+    }
   }
 ]

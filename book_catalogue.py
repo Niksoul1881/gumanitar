@@ -4,6 +4,7 @@ import unicodedata
 
 COVERAGE_REFS = {
     ("Юваль Ной Харари", "Sapiens"): ["H02-HARARI-SAPIENS"],
+    ("Юваль Ной Харари", "21 урок для XXI века"): ["R20-HARARI-21-LESSONS"],
     ("Герберт Маркузе", "Одномерный человек"): ["S14-MARCUSE-ONE-DIMENSIONAL"],
     ("Теодор Адорно и Макс Хоркхаймер", "Диалектика Просвещения"): ["R18-ADORNO-HORKHEIMER-DIALECTIC"],
     ("Фридрих Шеллинг", "Философские исследования о сущности человеческой свободы"): ["F07-SCHELLING-FREEDOM"],
