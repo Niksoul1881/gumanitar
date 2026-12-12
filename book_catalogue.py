@@ -3,6 +3,7 @@ import hashlib
 import unicodedata
 
 COVERAGE_REFS = {
+    ("Иоганн Готлиб Фихте", "Речи к немецкой нации"): ["H25-FICHTE-ADDRESSES"],
     ("Иммануил Валлерстайн", "Мир-система Модерна"): ["G12-WALLERSTEIN-WORLD-SYSTEM-I"],
     ("Раймон Арон", "Мир и война между народами"): ["G02-ARON-PEACE-WAR"],
     ("Раймон Арон", "Опиум интеллектуалов"): ["S08-ARON-OPIUM"],

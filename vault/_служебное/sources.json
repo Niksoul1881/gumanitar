@@ -4264,7 +4264,7 @@
     "kind": "первичный, библиотечный или исследовательский источник",
     "url": "https://germanhistorydocs.org/en/forging-an-empire-bismarckian-germany-1866-1890/constitution-of-the-german-empire-april-16-1871",
     "coverage": {
-      "H-25": "Преамбула, государства-участники и федеративное устройство империи."
+      "H-25": "Преамбула, государства-участники, федеративное устройство, условия общего гражданского статуса по статье 3 и голосование по статьям 5–7 и 78."
     }
   },
   {
@@ -28058,6 +28058,33 @@
     "url": "https://doi.org/10.1093/past/70.1.30",
     "coverage": {
       "G-12": "Сопоставление зерновой торговли при разных возможностях крестьян и землевладельцев распоряжаться продукцией."
+    }
+  },
+  {
+    "id": "H25-FICHTE-ADDRESSES",
+    "title": "Иоганн Готлиб Фихте. Речи к немецкой нации",
+    "kind": "Цифровое издание немецкого первоисточника",
+    "url": "https://www.tha.de/~harsch/germanica/Chronologie/19Jh/Fichte/fic_re00.html",
+    "coverage": {
+      "H-25": "Цикл 1807–1808 годов. Полный текст по берлинскому изданию 1808 года, в том числе речи IV и VIII."
+    }
+  },
+  {
+    "id": "H25-FICHTE-FOURTH-ADDRESS",
+    "title": "Иоганн Готлиб Фихте. Четвёртая речь к немецкой нации",
+    "kind": "Первичный текст, цифровая транскрипция",
+    "url": "https://www.tha.de/~harsch/germanica/Chronologie/19Jh/Fichte/fic_re04.html",
+    "coverage": {
+      "H-25": "Авторский довод о преемственности языка и его связи с жизнью и образованием."
+    }
+  },
+  {
+    "id": "H25-FICHTE-GHDI-EXCERPTS",
+    "title": "German History in Documents and Images. Избранные речи Фихте",
+    "kind": "Архивная публикация первоисточника в переводе",
+    "url": "https://germanhistorydocs.org/en/the-holy-roman-empire-1648-1815/johann-gottlieb-fichte-quot-addresses-to-the-german-nation-quot-1807-08",
+    "coverage": {
+      "H-25": "Восьмая речь. Две принадлежности, доступ к образованию и возможности переезда между германскими государствами в рассуждении автора."
     }
   }
 ]
