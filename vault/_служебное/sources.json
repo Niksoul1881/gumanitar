@@ -29628,5 +29628,23 @@
     "coverage": {
       "L-10": "Заявление об отречении, жест с короной и вопрос о добровольности."
     }
+  },
+  {
+    "id": "S07-GRAEBER-BULLSHIT-JOBS",
+    "title": "Дэвид Грэбер. Бредовая работа, глава 1",
+    "kind": "Отрывок из книги на сайте издателя Simon & Schuster",
+    "url": "https://www.simonandschuster.com/books/Bullshit-Jobs/David-Graeber/9781501143335",
+    "coverage": {
+      "S-07": "Определение работы, пользу которой исполнитель не может обосновать, хотя вынужден делать вид, что может."
+    }
+  },
+  {
+    "id": "S07-SOFFIA-MEANING-WORK",
+    "title": "Соффия, Вуд и Бёрчелл. Alienation Is Not ‘Bullshit’",
+    "kind": "Исследование, Work, Employment and Society",
+    "url": "https://journals.sagepub.com/doi/10.1177/09500170211015067",
+    "coverage": {
+      "S-07": "Формулировка вопроса и порог ответов в EWCS, 4,8 % по ЕС-28 в 2015 году, границы измерения."
+    }
   }
 ]
