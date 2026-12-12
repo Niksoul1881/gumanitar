@@ -29286,5 +29286,23 @@
     "coverage": {
       "L-04": "Возврат к образу репья в развязке и в последней фразе."
     }
+  },
+  {
+    "id": "H03-BERLIN-HEDGEHOG-FOX",
+    "title": "Исайя Берлин. Ёж и лиса, раздел I",
+    "kind": "Авторский текст, фрагмент издания Princeton University Press",
+    "url": "https://assets.press.princeton.edu/chapters/s9981.pdf",
+    "coverage": {
+      "H-03": "Вводное различие ежа и лисы и гипотеза о расхождении между даром Толстого и его идеалом объяснения."
+    }
+  },
+  {
+    "id": "H03-BERLIN-HEDGEHOG-FOX-EDITION",
+    "title": "Исайя Берлин. Ёж и лиса, второе издание",
+    "kind": "Карточка Princeton University Press",
+    "url": "https://press.princeton.edu/books/paperback/9780691156002/the-hedgehog-and-the-fox",
+    "coverage": {
+      "H-03": "Издание под редакцией Генри Харди и контекст философии истории в эпилоге «Войны и мира»."
+    }
   }
 ]
