@@ -29304,5 +29304,23 @@
     "coverage": {
       "H-03": "Издание под редакцией Генри Харди и контекст философии истории в эпилоге «Войны и мира»."
     }
+  },
+  {
+    "id": "F17-HAYEK-CONSTITUTION-LIBERTY",
+    "title": "Фридрих Хайек. Конституция свободы, глава 9",
+    "kind": "Английский текст, цифровая копия издания",
+    "url": "https://pdf.stafforini.com/hayek-1960-constitution-of-liberty.pdf#page=216",
+    "coverage": {
+      "F-17": "Принуждение как отношение между людьми, дорогой портрет и контроль доступа к воде."
+    }
+  },
+  {
+    "id": "F17-HAYEK-CONSTITUTION-EDITION",
+    "title": "Фридрих Хайек. Конституция свободы, академическое издание",
+    "kind": "Карточка University of Chicago Press",
+    "url": "https://ucp-press-web10.uchicago.edu/ucp/books/book/chicago/C/bo9253956.html",
+    "coverage": {
+      "F-17": "Издание под редакцией Рональда Хэмоуи, состав книги и главы о свободе и принуждении."
+    }
   }
 ]

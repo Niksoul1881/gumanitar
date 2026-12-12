@@ -127,6 +127,7 @@ COVERAGE_REFS = {
     ("Гуго Гроций", "О праве войны и мира"): ["G10-GROTIUS-RIGHTS-WAR-PEACE-II-XI"],
     ("Жан Боден", "Шесть книг о государстве"): ["P03-BODIN-SIX-BOOKS-I-8"],
     ("Фридрих Хайек", "Дорога к рабству"): ["X26-HAYEK-ROAD-TO-SERFDOM-COMPETITION"],
+    ("Фридрих Хайек", "Конституция свободы"): ["F17-HAYEK-CONSTITUTION-LIBERTY", "F17-HAYEK-CONSTITUTION-EDITION"],
     ("Милтон Фридман", "Капитализм и свобода"): ["E31-FRIEDMAN-CAPITALISM-FREEDOM-I"],
     ("Георг Зиммель", "Философия денег"): ["O09-SIMMEL-PHILOSOPHY-MONEY-III-3"],
     ("Леопольд фон Ранке", "Истории романских и германских народов"): ["H01-RANKE-PREFACE-1824"],
