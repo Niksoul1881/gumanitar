@@ -3,6 +3,7 @@ import hashlib
 import unicodedata
 
 COVERAGE_REFS = {
+    ("Василий Ключевский", "Курс русской истории"): ["H16-KLYUCHEVSKY-RUSSIAN-HISTORY-II"],
     ("Гуго Гроций", "О праве войны и мира"): ["G10-GROTIUS-RIGHTS-WAR-PEACE-II-XI"],
     ("Жан Боден", "Шесть книг о государстве"): ["P03-BODIN-SIX-BOOKS-I-8"],
     ("Фридрих Хайек", "Дорога к рабству"): ["X26-HAYEK-ROAD-TO-SERFDOM-COMPETITION"],
