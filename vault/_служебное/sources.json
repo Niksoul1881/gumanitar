@@ -29709,5 +29709,32 @@
     "coverage": {
       "H-33": "Февральское намерение передать власть не позднее июня 1948 года, июньское предложение о передаче в 1947 году и условное число органов-преемников."
     }
+  },
+  {
+    "id": "H34-BROOKS-WOHLFORTH-MATERIAL-CONSTRAINTS",
+    "title": "Stephen G. Brooks and William C. Wohlforth. Power, Globalization, and the End of the Cold War",
+    "kind": "исследовательская статья, авторская аннотация",
+    "url": "https://www.belfercenter.org/publication/power-globalization-and-end-cold-war-reevaluating-landmark-case-ideas",
+    "coverage": {
+      "H-34": "Материальные ограничения поздней советской внешней политики и полемика о роли идей."
+    }
+  },
+  {
+    "id": "H34-ENGLISH-IDEAS-REPLY",
+    "title": "Robert D. English. Power, Ideas, and New Evidence on the Cold War’s End",
+    "kind": "исследовательская статья, аннотация",
+    "url": "https://www.belfercenter.org/publication/power-ideas-and-new-evidence-cold-wars-end-reply-brooks-and-wohlforth",
+    "coverage": {
+      "H-34": "Ответ Бруксу и Уолфорту о самостоятельном объяснительном значении смены идей."
+    }
+  },
+  {
+    "id": "H34-UN-GORBACHEV-1988",
+    "title": "ООН. Генеральная Ассамблея, 72-е заседание 43-й сессии, 7 декабря 1988 года, A/43/PV.72",
+    "kind": "первичный источник, стенограмма",
+    "url": "https://digitallibrary.un.org/record/54974/files/A_43_PV.72-EN.pdf#page=9",
+    "coverage": {
+      "H-34": "Публичное высказывание о свободе выбора, без заключения о внутренних решениях по Польше."
+    }
   }
 ]
