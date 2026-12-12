@@ -3,6 +3,7 @@ import hashlib
 import unicodedata
 
 COVERAGE_REFS = {
+    ("Кеннет Уолц", "Теория международной политики"): ["G02-WALTZ-THEORY-STRUCTURE-V"],
     ("Егор Гайдар", "Гибель империи"): ["H36-GAIDAR-COLLAPSE-IMPORT-COMPOSITION"],
     ("Зигмунт Бауман", "Текучая современность"): ["S07-BAUMAN-LIQUID-MODERNITY-WORK"],
     ("Никлас Луман", "Социальные системы"): ["S21-LUHMANN-SOCIAL-SYSTEMS-IV"],
