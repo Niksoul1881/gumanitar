@@ -29673,5 +29673,23 @@
     "coverage": {
       "H-27": "Подтверждает наличие дела об учреждении комиссий. Для проверки мотивов и изменения проектов требуется содержание дела."
     }
+  },
+  {
+    "id": "H31-ZIEBARTH-BANK-FAILURES-2013",
+    "title": "Nicolas L. Ziebarth. Identifying the Effects of Bank Failures from a Natural Experiment in Mississippi during the Great Depression",
+    "kind": "исследовательская статья, аннотация издателя",
+    "url": "https://www.aeaweb.org/articles?id=10.1257%2Fmac.5.1.81",
+    "coverage": {
+      "H-31": "Проверка влияния банковских закрытий на физический выпуск и выручку. Отдельные оценки занятости на уровне предприятий и округов."
+    }
+  },
+  {
+    "id": "H31-EICHENGREEN-GOLDEN-FETTERS",
+    "title": "Barry Eichengreen. Golden Fetters: The Gold Standard and the Great Depression, 1919–1939",
+    "kind": "исследовательская монография, аннотация NBER",
+    "url": "https://www.nber.org/books-and-chapters/golden-fetters-gold-standard-and-great-depression-1919-1939",
+    "coverage": {
+      "H-31": "Золотой стандарт как механизм международной передачи спада и ограничение денежной политики."
+    }
   }
 ]
