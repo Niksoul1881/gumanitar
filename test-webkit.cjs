@@ -91,9 +91,11 @@ const mime={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=u
   await visit('/read/M-10.html','#reading h2');
   const screenshot=page.locator('figure').filter({has:page.locator('img[src$="/M-10-fred.png"]')}).locator('.figure-evidence');
   assert.match(await screenshot.innerText(),/Снимок интерфейса/);
-  assert.match(await screenshot.innerText(),/Лицензия не указана/);
+  assert.match(await screenshot.innerText(),/Public Domain: Citation Requested/);
+  assert.match(await screenshot.innerText(),/Условия для полного снимка интерфейса не подтверждены/);
+  assert.equal(await screenshot.getByRole('link',{name:/Public Domain: Citation Requested/}).getAttribute('href'),'https://fred.stlouisfed.org/series/UNRATE');
   assert.equal(await screenshot.getByRole('link',{name:/Правила использования/}).getAttribute('href'),'https://fred.stlouisfed.org/legal/');
-  console.log('WebKit reader: reproduction rights, distinct origin and conditions, zoom, and unlicensed interface capture');
+  console.log('WebKit reader: reproduction rights, distinct origin and conditions, zoom, and scoped rights for FRED data');
   const readerLink=id=>new RegExp('(?:/read/'+id+'\\.html|#'+id+')$');
   assert(await page.evaluate(()=>matchMedia('(pointer:coarse)').matches));
   async function checkTouchTargets(selector){
