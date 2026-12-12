@@ -3,6 +3,9 @@ import hashlib
 import unicodedata
 
 COVERAGE_REFS = {
+    ("Эдмунд Бёрк", "Размышления о революции во Франции"): ["H23-BURKE-CONSERVATION-CORRECTION"],
+    ("Алексис де Токвиль", "Старый порядок и революция"): ["H23-TOCQUEVILLE-OLD-REGIME-II-2"],
+    ("Ибн Халдун", "Мукаддима"): ["H11-IBN-KHALDUN-ASABIYYA"],
     ("Фрэнк Найт", "Risk, Uncertainty, and Profit"): ["KNIGHT-RISK-UNCERTAINTY"],
     ("OpenStax", "Psychology 2e"): ["OPENSTAX-PSY-HISTORY", "OPENSTAX-PERCEPTION", "OPENSTAX-MEM-FUNCTION", "OPENSTAX-MOTIVATION", "OPENSTAX-EMOTION", "OPENSTAX-TRAIT-THEORISTS", "OPENSTAX-LIFE-INTRO", "OPENSTAX-LIFE-WHAT", "OPENSTAX-LIFE-THEORIES", "OPENSTAX-STRESS-WHAT", "OPENSTAX-STRESS-REGULATION", "OPENSTAX-OBEDIENCE", "OPENSTAX-PREJUDICE"],
     ("Мигель Эрнан и Джеймс Робинс", "Causal Inference: What If"): ["WHATIF", "HERNAN-ROBINS-WHATIF"],
