@@ -28321,5 +28321,32 @@
     "coverage": {
       "P-14": "Обмен репликами Симонида и Гиерона о почестях, страхе, благодарности и добровольности, §§ 1–10."
     }
+  },
+  {
+    "id": "P12-VOEGELIN-NEW-SCIENCE",
+    "title": "Эрик Фёгелин. Новая наука политики",
+    "kind": "Книга, University of Chicago Press",
+    "url": "https://press.uchicago.edu/ucp/books/book/chicago/N/bo3622811.html",
+    "coverage": {
+      "P-12": "Глава I о политическом представительстве, организации сообщества и способности действовать."
+    }
+  },
+  {
+    "id": "P12-TORRES-VOEGELIN-REPRESENTATION",
+    "title": "Бернат Торрес. Logos and Political Order",
+    "kind": "Статья, ΠΗΓΗ/FONS, репозиторий UIC Barcelona",
+    "url": "https://repositori.uic.es/bitstream/handle/20.500.12328/5149/TORRES%2C%20Bernat_Logos%20Political%20Order_2022.pdf?isAllowed=y&sequence=1",
+    "coverage": {
+      "P-12": "Разделы 3.1–3.2 о различиях элементарного и экзистенциального представительства."
+    }
+  },
+  {
+    "id": "P12-KELSEN-FOUNDATIONS-DEMOCRACY",
+    "title": "Ганс Кельзен. Foundations of Democracy",
+    "kind": "Статья, Ethics",
+    "url": "https://www.journals.uchicago.edu/doi/10.1086/291036",
+    "coverage": {
+      "P-12": "Обсуждение представительства у Фёгелина и возражение об участии граждан, с. 7–15."
+    }
   }
 ]
