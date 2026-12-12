@@ -116,6 +116,7 @@ COVERAGE_REFS = {
     ("Фёдор Достоевский", "Записки из подполья"): ["L12-DOSTOEVSKY-UNDERGROUND-VII", "L12-DOSTOEVSKY-UNDERGROUND-LIZA"],
     ("Фёдор Достоевский", "Бесы"): ["L12-DOSTOEVSKY-DEMONS-SHIGALYOV"],
     ("Пьер Бурдьё", "Различение"): ["S10-BOURDIEU-DISTINCTION-INTRO"],
+    ("Пьер Бурдьё", "О телевидении"): ["R18-BOURDIEU-ON-TELEVISION", "R18-BOURDIEU-ON-TELEVISION-EDITION"],
     ("Бенедикт Андерсон", "Воображаемые сообщества"): ["P04-ANDERSON-IMAGINED-COMMUNITIES-INTRO", "P04-ANDERSON-PRINT-LANGUAGES-III"],
     ("Г.Л.А. Харт", "Понятие права"): ["P05-HART-CONCEPT-OF-LAW-V"],
     ("Кеннет Померанц", "Великое расхождение"): ["H24-POMERANZ-GREAT-DIVERGENCE-I"],

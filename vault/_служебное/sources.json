@@ -29439,5 +29439,23 @@
     "coverage": {
       "H-02": "Тезисы VII, IX и XIII, с. 391–395, для сопоставления с немецким текстом."
     }
+  },
+  {
+    "id": "R18-BOURDIEU-ON-TELEVISION",
+    "title": "Пьер Бурдьё. О телевидении, круговая циркуляция информации",
+    "kind": "Английский перевод, цифровая копия",
+    "url": "https://syllabus.pirate.care/library/Pierre%20Bourdieu/On%20Television%20%28449%29/On%20Television%20-%20Pierre%20Bourdieu.pdf#page=15",
+    "coverage": {
+      "R-18": "С. 22–25. Конкуренция редакций, наблюдение за публикациями друг друга и сходство выпусков."
+    }
+  },
+  {
+    "id": "R18-BOURDIEU-ON-TELEVISION-EDITION",
+    "title": "Пьер Бурдьё. О телевидении, французское издание",
+    "kind": "Карточка издательства Raisons d’Agir",
+    "url": "https://www.raisonsdagir-editions.org/catalogue/sur-la-television/",
+    "coverage": {
+      "R-18": "Книга Sur la télévision и контекст двух лекций."
+    }
   }
 ]
