@@ -26688,5 +26688,14 @@
     "coverage": {
       "O-09": "Перевод записи об объёме займа ячменя и сроке возврата."
     }
+  },
+  {
+    "id": "G17-KEOHANE-VALUE-OF-EXISTING-REGIMES",
+    "title": "Роберт Кеохейн. После гегемонии, глава 6, «The Value of Existing Regimes»",
+    "kind": "Фрагмент научной монографии",
+    "url": "https://slantchev.ucsd.edu/courses/ps240/05%20Cooperation%20with%20States%20as%20Unitary%20Actors/Keohane%20-%20After%20Hegemony%20%5BCh%204-6%5D.pdf#page=55",
+    "coverage": {
+      "G-17": "Различие между созданием и поддержанием режима, проверка продолжения сотрудничества по охвату, применению и поддержке."
+    }
   }
 ]
