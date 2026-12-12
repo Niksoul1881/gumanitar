@@ -28177,5 +28177,50 @@
     "coverage": {
       "S-14": "Подраздел об «Одномерном человеке», техническая организация общества и затруднение критического выбора."
     }
+  },
+  {
+    "id": "H02-HARARI-SAPIENS",
+    "title": "Юваль Ной Харари. Sapiens",
+    "kind": "Научно-популярная книга, страница автора",
+    "url": "https://www.ynharari.com/book/sapiens/",
+    "coverage": {
+      "H-02": "Часть I, глава 2. Периодизация когнитивных изменений и аргумент о месте условного рубежа."
+    }
+  },
+  {
+    "id": "H02-SAPIENS-PENGUIN-SAMPLE",
+    "title": "Penguin. Фрагмент главы The Tree of Knowledge",
+    "kind": "Фрагмент книги от издательства",
+    "url": "https://cdn.penguin.co.uk/dam-assets/books/9781529913934/9781529913934-sample.pdf#page=33",
+    "coverage": {
+      "H-02": "Глава 2, с. 21–23 издательского фрагмента. Интервал около 70–30 тыс. лет и гипотеза о мутациях."
+    }
+  },
+  {
+    "id": "H02-BLOMBOS-DRAWING",
+    "title": "Хеншилвуд и соавторы. An abstract drawing from the 73,000-year-old levels at Blombos Cave",
+    "kind": "Археологическое исследование, Nature",
+    "url": "https://www.nature.com/articles/s41586-018-0514-3",
+    "coverage": {
+      "H-02": "Датировка слоя, материал отщепа, микроскопическое изучение и воспроизведение нанесения охры."
+    }
+  },
+  {
+    "id": "H02-BLOMBOS-ENGRAVINGS",
+    "title": "Хеншилвуд и соавторы. Engraved ochres from the Middle Stone Age levels at Blombos Cave",
+    "kind": "Археологическое исследование, Journal of Human Evolution",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19487016/",
+    "coverage": {
+      "H-02": "Резные линии на охре из слоёв возрастом около 75–100 тыс. лет."
+    }
+  },
+  {
+    "id": "H02-SYMBOLIC-ENGRAVINGS",
+    "title": "Тиллен и соавторы. The evolution of early symbolic behavior in Homo sapiens",
+    "kind": "Экспериментальное исследование, PNAS",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7060673/",
+    "coverage": {
+      "H-02": "Современные эксперименты с древними узорами из Бломбоса и Дипклофа, возможности и пределы интерпретации их функции."
+    }
   }
 ]
