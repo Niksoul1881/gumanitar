@@ -3,6 +3,7 @@ import hashlib
 import unicodedata
 
 COVERAGE_REFS = {
+    ("Клод Леви-Стросс", "Печальные тропики"): ["A02-LEVI-STRAUSS-TRISTES-WRITING-LESSON"],
     ("Роберт Кеохейн", "После гегемонии"): ["G17-KEOHANE-VALUE-OF-EXISTING-REGIMES", "G17-REV-REF-02"],
     ("Дэвид Грэбер", "Долг: первые 5000 лет истории"): ["O09-GRAEBER-DEBT-II"],
     ("Фернан Бродель", "Материальная цивилизация, экономика и капитализм, XV–XVIII вв."): ["H21-BRAUDEL-WHEELS-CIRCUITS"],
