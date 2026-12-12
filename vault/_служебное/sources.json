@@ -26625,5 +26625,14 @@
     "coverage": {
       "L-12": "Метафора возвращённого билета, согласие в мысленном примере и разногласие о прощении."
     }
+  },
+  {
+    "id": "G02-WENDT-SOCIAL-THEORY-VII",
+    "title": "Александр Вендт. Социальная теория международной политики, открытый фрагмент главы 7",
+    "kind": "Фрагмент научной монографии",
+    "url": "https://www.cambridge.org/core/books/abs/social-theory-of-international-politics/process-and-structural-change/A6C52BFD0AEA6828D47C5E14F3A3C0B0",
+    "coverage": {
+      "G-02": "Три типа отношений и проверка взаимных ожиданий по практикам сторон."
+    }
   }
 ]
