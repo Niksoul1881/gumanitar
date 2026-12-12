@@ -273,6 +273,7 @@ COVERAGE_REFS = {
     ("Фёдор Достоевский", "Преступление и наказание"): ["DOST-CRIME-6-8"],
     ("Лев Толстой", "Анна Каренина"): ["L11-REV-REF-04"],
     ("Лев Толстой", "Война и мир"): ["H03-TOLSTOY-WAR-PEACE-EPILOGUE", "H03-TOLSTOY-WAR-PEACE-VOL12"],
+    ("Лев Толстой", "Хаджи-Мурат"): ["L04-TOLSTOY-HADJI-MURAT-OPENING", "L04-TOLSTOY-HADJI-MURAT-FINAL"],
     ("Антон Чехов", "Студент"): ["L07-REV-REF-01"],
     ("Антон Чехов", "Вишнёвый сад"): ["CHEKHOV-ORCHARD-1", "L22-REV-REF-08", "L22-REV-REF-02"],
     ("Антон Чехов", "Остров Сахалин"): ["FEB-CHEKHOV-SAKHALIN-III"],
