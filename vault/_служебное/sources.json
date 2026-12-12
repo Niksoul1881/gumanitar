@@ -1294,6 +1294,7 @@
     "url": "https://www.archives.gov/founding-docs/constitution-transcript",
     "kind": "официальный источник",
     "coverage": {
+      "P-20": "Статья I, раздел 10. Запрет выпуска кредитных билетов штатами и ограничения на средства уплаты долгов.",
       "P-22": "Статьи I и II. Вето, импичмент и отдельный порядок президентского мандата.",
       "X-20": "Статьи I–III и VI, полномочия, принятие закона и верховенство.",
       "X-21": "Статья II о процедуре согласия на договор.",
@@ -26804,6 +26805,33 @@
     "url": "https://history.state.gov/historicaldocuments/frus1912/ch12subch1",
     "coverage": {
       "X-08": "Переговоры, состав участков и заключение соглашения 20 мая 1911 года."
+    }
+  },
+  {
+    "id": "P20-WOOD-RADICALISM-BOOK",
+    "title": "Гордон Вуд. Радикализм Американской революции",
+    "kind": "Страница издателя с оглавлением и аннотацией",
+    "url": "https://www.penguinrandomhouseretail.com/book/?isbn=9780679736882",
+    "coverage": {
+      "P-20": "Аргумент об общественных переменах. Главы о покровительстве и торговле для дальнейшего чтения."
+    }
+  },
+  {
+    "id": "P20-WOOD-HARVARD-INTERVIEW",
+    "title": "Гордон Вуд. Об общественных последствиях Американской революции",
+    "kind": "Интервью автора о книге",
+    "url": "https://gsas.harvard.edu/news/colloquy-podcast-gordon-wood-radicalism-american-revolution",
+    "coverage": {
+      "P-20": "Род-Айленд как пример изменения отношений личного покровительства в кредитовании."
+    }
+  },
+  {
+    "id": "P20-RHODE-ISLAND-PAPER-MONEY-1786",
+    "title": "Акт Род-Айленда о бумажных деньгах 1786 года, приложение к Trevett against Weeden",
+    "kind": "Исторический правовой документ",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/The_Case_Trevett_against_Weeden_%28IA_casetrevettagain1787jame%29.pdf#page=74",
+    "coverage": {
+      "P-20": "Объём выпуска, местные доверенные лица и размер залога."
     }
   }
 ]
