@@ -3,6 +3,8 @@ import hashlib
 import unicodedata
 
 COVERAGE_REFS = {
+    ("Джон Стюарт Милль", "О свободе"): ["F17-MILL-ON-LIBERTY-I-V"],
+    ("Джон Стюарт Милль", "Утилитаризм"): ["F11-REF-03"],
     ("Томас Пейн", "Права человека"): ["P05-PAINE-RIGHTS-OF-MAN-I"],
     ("Александр Гамильтон, Джеймс Мэдисон и Джон Джей", "Записки федералиста"): ["P05-MADISON-FEDERALIST-43-8", "P07-REV-REF-01", "P07-REV-REF-02"],
     ("Эдмунд Бёрк", "Размышления о революции во Франции"): ["H23-BURKE-CONSERVATION-CORRECTION"],
