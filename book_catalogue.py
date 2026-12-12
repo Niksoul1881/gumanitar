@@ -69,6 +69,7 @@ COVERAGE_REFS = {
     ("Мигель де Сервантес", "Дон Кихот"): ["L08-CERVANTES-QUIXOTE-I-IX-MANUSCRIPT", "L08-CERVANTES-QUIXOTE-I-IX-HISTORY"],
     ("Хорхе Луис Борхес", "Пьер Менар, автор «Дон Кихота»"): ["L08-BORGES-PIERRE-MENARD-QUIXOTE"],
     ("Иосиф Бродский", "Нобелевская лекция"): ["L07-BRODSKY-NOBEL-LECTURE"],
+    ("Иосиф Бродский", "Не выходи из комнаты…"): ["L17-BRODSKY-ROOM-POEM"],
     ("Джаред Даймонд", "Ружья, микробы и сталь"): ["DIAMOND-GUNS-GERMS-STEEL"],
     ("Уильям Макнил", "Восхождение Запада"): ["D03-MCNEILL-RISE-OF-THE-WEST", "D03-MCNEILL-RISE-RETROSPECTIVE"],
     ("Антонио Грамши", "Тюремные тетради"): ["G19-GRAMSCI-NOTEBOOKS-Q12-1"],
