@@ -668,3 +668,4 @@ button[aria-pressed=true],button:hover{color:var(--paper)}
  summary{min-width:44px;min-height:44px;align-content:center}
  #route-obsidian,#review-export{display:inline-flex;align-items:center;min-width:44px;min-height:44px}
 }
+.reading-table-caption{font-style:italic}
