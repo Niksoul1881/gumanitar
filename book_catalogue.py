@@ -3,6 +3,8 @@ import hashlib
 import unicodedata
 
 COVERAGE_REFS = {
+    ("", "Библия"): ["A08-BIBLE-DEUTERONOMY-26-TITHES", "A08-BIBLE-ACTS-6-DISTRIBUTION"],
+    ("", "Коран"): ["A08-QURAN-BAQARAH-177", "A08-QURAN-TAWBAH-60", "A08-QURAN-TAFSIR-BAQARAH-177"],
     ("Макс Вебер", "Протестантская этика и дух капитализма"): ["S01-WEBER-PROTESTANT-ETHIC-V"],
     ("Макс Вебер", "Наука как призвание"): ["S01-WEBER-SCIENCE-AS-VOCATION"],
     ("Платон", "Федон"): ["F24-PLATO-PHAEDO-EQUALITY"],
