@@ -25876,5 +25876,41 @@
     "coverage": {
       "A-01": "Две оси культурной карты, способ объединения показателей и границы интерпретации."
     }
+  },
+  {
+    "id": "M16-MILNOR-ATTRACTOR",
+    "title": "John Milnor. Attractor",
+    "kind": "Научная энциклопедия",
+    "url": "https://doi.org/10.4249/scholarpedia.1815",
+    "coverage": {
+      "M-16": "Определение аттрактора. Глава применяет идею к устойчивому пределу учебной модели."
+    }
+  },
+  {
+    "id": "M16-GUCKENHEIMER-BIFURCATION",
+    "title": "John Guckenheimer. Bifurcation",
+    "kind": "Научная энциклопедия",
+    "url": "https://doi.org/10.4249/scholarpedia.1517",
+    "coverage": {
+      "M-16": "Качественное изменение динамики при изменении параметра. Числа и формула примера учебные."
+    }
+  },
+  {
+    "id": "M16-OPENSTAX-HOMEOSTASIS",
+    "title": "OpenStax. Anatomy and Physiology, 1.5 Homeostasis",
+    "kind": "Учебник",
+    "url": "https://openstax.org/books/anatomy-and-physiology/pages/1-5-homeostasis",
+    "coverage": {
+      "M-16": "Обратная связь и терморегуляция. Потоотделение в примере реакции на перегрев."
+    }
+  },
+  {
+    "id": "M16-TALEB-ANTIFRAGILE",
+    "title": "Nassim Nicholas Taleb. Antifragile: Things That Gain from Disorder",
+    "kind": "Книга, описание издателя",
+    "url": "https://www.penguinrandomhouse.com/books/176227/antifragile-by-nassim-nicholas-taleb/",
+    "coverage": {
+      "M-16": "Антихрупкость как польза от вариативности. Сравнение двух команд в главе условное."
+    }
   }
 ]
