@@ -28809,5 +28809,32 @@
     "coverage": {
       "L-04": "Начало главы, «Strandspaziergang». Длительность рассказа и время его содержания."
     }
+  },
+  {
+    "id": "L21-MARQUEZ-SOLITUDE",
+    "title": "Габриэль Гарсиа Маркес. Сто лет одиночества",
+    "kind": "Издание RAE и ASALE. Страница книги",
+    "url": "https://temporalweb.asale.org/obras-academicas/ediciones-conmemorativas/cien-anos-de-soledad",
+    "coverage": {
+      "L-21": "Издание романа для чтения. Разбор возвращения Хосе Аркадио Второго в Макондо."
+    }
+  },
+  {
+    "id": "L21-MARQUEZ-SOLITUDE-EXCERPT",
+    "title": "Габриэль Гарсиа Маркес. Сто лет одиночества, фрагмент",
+    "kind": "Испанский текст эпизода в учебных материалах UNAM",
+    "url": "https://www.ingenieria.unam.mx/dcsyhfi/material_didactico/Literatura_Hispanoamericana_Contemporanea/Autores_G/GARCIA/Cien.pdf#page=8",
+    "coverage": {
+      "L-21": "Возвращение героя, разговоры в домах и ссылка брата на официальное сообщение."
+    }
+  },
+  {
+    "id": "L21-POSADA-BANANERAS",
+    "title": "Eduardo Posada Carbó. La novela como historia. Cien años de soledad y las bananeras",
+    "kind": "Boletín Cultural y Bibliográfico, № 48, 1998",
+    "url": "https://publicaciones.banrepcultural.org/index.php/boletin_cultural/article/download/1569/1623/3219",
+    "coverage": {
+      "L-21": "Историческое исследование забастовки, разницы оценок числа погибших и публичной полемики."
+    }
   }
 ]
