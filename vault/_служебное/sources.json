@@ -5165,7 +5165,7 @@
     "kind": "первоисточник",
     "url": "https://www.gutenberg.org/files/38194/38194-h/38194-h.htm",
     "coverage": {
-      "O-10": "Спрос, предложение, ценовые ограничения и рыночные данные."
+      "O-10": "Книга I, глава VII. Естественная и рыночная цены, действенный спрос."
     }
   },
   {
@@ -16388,10 +16388,10 @@
   {
     "id": "S07-REV-05",
     "title": "Дюркгейм, «О разделении общественного труда», книга I, глава III",
-    "kind": "источник главы S-07",
+    "kind": "Первичный текст",
     "url": "https://fr.wikisource.org/wiki/De_la_division_du_travail_social/Livre_I/Chapitre_III",
     "coverage": {
-      "S-07": "Ссылка в S-07: Дюркгейм, «О разделении общественного труда», книга I, глава III"
+      "S-07": "Книга I, глава III. Органическая солидарность как связь между различающимися и взаимозависимыми функциями."
     }
   },
   {
@@ -18136,7 +18136,7 @@
     "id": "F16-REV-REF-05",
     "title": "Джон Ролз. Теория справедливости, глава III",
     "kind": "Первичный источник",
-    "url": "https://liberalarts.tamu.edu/pols/wp-content/uploads/sites/20/2020/09/Rawls-A-Theory-of-Justice-136-161.pdf",
+    "url": "https://liberalarts.tamu.edu/pols/wp-content/uploads/sites/20/2020/09/Rawls-A-Theory-of-Justice-136-161.pdf#page=2",
     "coverage": {
       "F-16": "§§24–26: завеса неведения, общие факты и роль максимина в аргументе."
     }
@@ -24216,7 +24216,7 @@
     "id": "L12-REV-REF-01",
     "title": "И. С. Тургенев. Отцы и дети, глава X",
     "kind": "Первичный текст",
-    "url": "https://www.turgenev.org.ru/e-book/oid/10.htm",
+    "url": "https://rvb.ru/turgenev/01text/vol_07/01text/0187-10.htm",
     "coverage": {
       "L-12": "Павел Петрович и Базаров, критерий пользы и вопрос Николая Петровича."
     }
