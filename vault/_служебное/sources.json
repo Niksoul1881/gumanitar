@@ -28998,5 +28998,50 @@
     "coverage": {
       "H-01": "Раздел о находке в Иньцюэшане, датировке погребений и двух группах текстов."
     }
+  },
+  {
+    "id": "L15-SOLZHENITSYN-CIRCLE",
+    "title": "Александр Солженицын. В круге первом",
+    "kind": "Полная редакция. Оглавление тома 2 собрания сочинений, РВБ",
+    "url": "https://rvb.ru/20vek/solzhenizyn/ss30/vol02/toc.html",
+    "coverage": {
+      "L-15": "Последовательность и число глав полной редакции."
+    }
+  },
+  {
+    "id": "L15-SOLZHENITSYN-CIRCLE-PREFACE",
+    "title": "Александр Солженицын. В круге первом, вступление",
+    "kind": "Авторское вступление, РВБ",
+    "url": "https://rvb.ru/20vek/solzhenizyn/ss30/vol02/text/050-00.html",
+    "coverage": {
+      "L-15": "Даты написания, переработки и восстановления. Пояснение авторского решения изменить роман."
+    }
+  },
+  {
+    "id": "L15-SOLZHENITSYN-CIRCLE-OPENING",
+    "title": "Александр Солженицын. В круге первом, «Торпеда»",
+    "kind": "Первая глава полной редакции, РВБ",
+    "url": "https://rvb.ru/20vek/solzhenizyn/ss30/vol02/text/050-01.html",
+    "coverage": {
+      "L-15": "Адресат звонка Иннокентия Володина."
+    }
+  },
+  {
+    "id": "L15-SOLZHENITSYN-CIRCLE-PARIS",
+    "title": "В круге первом. Париж, YMCA-Press, 1969",
+    "kind": "Описание экземпляра, Коллекция русского шанхайца",
+    "url": "https://russianemigrant.ru/collection/solzhenitsyn-a-v-kruge-pervom-parizh-1969",
+    "coverage": {
+      "L-15": "Печатный экземпляр редакции из 87 глав и справка об изменённой завязке."
+    }
+  },
+  {
+    "id": "L15-SOLZHENITSYN-CIRCLE-1978",
+    "title": "Рязанская областная библиотека. Каталог коллекции Солженицына",
+    "kind": "Библиографический каталог",
+    "url": "https://knp.rounb.ru/userfiles/upload/pdf/katalog1.pdf#page=3",
+    "coverage": {
+      "L-15": "Тома 1 и 2 YMCA-Press за 1978 год, главы 1–52 и 53–96."
+    }
   }
 ]

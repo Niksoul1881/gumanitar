@@ -245,6 +245,7 @@ COVERAGE_REFS = {
     ("Стендаль", "Красное и чёрное"): ["L02-STENDHAL-ROUGE"],
     ("Варлам Шаламов", "Колымские рассказы"): ["L04-SHALAMOV-KOLYMA"],
     ("Александр Солженицын", "Архипелаг ГУЛАГ"): ["L22-SOLZHENITSYN-ARCHIPELAGO"],
+    ("Александр Солженицын", "В круге первом"): ["L15-SOLZHENITSYN-CIRCLE", "L15-SOLZHENITSYN-CIRCLE-PREFACE", "L15-SOLZHENITSYN-CIRCLE-PARIS"],
     ("Андрей Платонов", "Котлован"): ["L06-PLATONOV-KOTLOVAN"],
     ("Владимир Набоков", "Дар"): ["L08-NABOKOV-GIFT"],
     ("Томас Манн", "Волшебная гора"): ["L04-MANN-ZAUBERBERG", "L04-MANN-ZAUBERBERG-BEACH"],
