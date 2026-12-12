@@ -26110,5 +26110,23 @@
     "coverage": {
       "F-25": "Бездействие как возможный предмет моральной оценки."
     }
+  },
+  {
+    "id": "P25-NORTH-INSTITUTIONAL-CHANGE-CH1",
+    "title": "Дуглас Норт. Institutions, Institutional Change and Economic Performance, глава 1",
+    "kind": "Авторское изложение главы",
+    "url": "https://www.cambridge.org/core/books/abs/institutions-institutional-change-and-economic-performance/an-introduction-to-institutions-and-institutional-change/9BE4410BDF9D2227071D753263A082E9",
+    "coverage": {
+      "P-25": "Определение институтов как созданных людьми ограничений, которые структурируют стимулы во взаимодействии."
+    }
+  },
+  {
+    "id": "P25-ACEMOGLU-ROBINSON-WNF-PREFACE",
+    "title": "Дарон Асемоглу и Джеймс Робинсон. Why Nations Fail, предисловие",
+    "kind": "Предисловие на сайте издателя",
+    "url": "https://www.penguinrandomhouseretail.com/book/?isbn=9780307719225",
+    "coverage": {
+      "P-25": "Свидетельства участников протестов в Каире и постановка гипотезы о связи политической власти с экономическими возможностями."
+    }
   }
 ]
