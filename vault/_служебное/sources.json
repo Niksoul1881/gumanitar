@@ -28499,7 +28499,8 @@
     "kind": "Философская энциклопедия",
     "url": "https://plato.stanford.edu/entries/schmitt/",
     "coverage": {
-      "P-05": "Концепция исключения, дискуссия о Веймарской конституции и политическая биография Шмитта."
+      "P-05": "Концепция исключения, дискуссия о Веймарской конституции и политическая биография Шмитта.",
+      "P-13": "Раздел о публичном характере различения друга и врага."
     }
   },
   {
@@ -28536,6 +28537,42 @@
     "url": "https://judgments.ecourts.gov.in/KBJ/?p=home/conclusion",
     "coverage": {
       "P-08": "Большинство 7–6 и предел полномочий парламента по статье 368."
+    }
+  },
+  {
+    "id": "P13-SCHMITT-CONCEPT-POLITICAL",
+    "title": "Карл Шмитт. Понятие политического",
+    "kind": "Книга, University of Chicago Press",
+    "url": "https://press.uchicago.edu/ucp/books/book/chicago/C/bo5458073.html",
+    "coverage": {
+      "P-13": "§§ 2–3 о критерии политического и различии публичного врага и личного противника."
+    }
+  },
+  {
+    "id": "P13-MOUFFE-AGONISTIC-SPHERE",
+    "title": "Шанталь Муфф. For an Agonistic Public Sphere",
+    "kind": "Авторское эссе, Documenta Platform 6",
+    "url": "https://www.documenta-platform6.de/wp-content/uploads/mouffe_for-an-agonistic-public-sphere.pdf#page=3",
+    "coverage": {
+      "P-13": "Демократическое противоборство законных соперников и право отстаивать позиции."
+    }
+  },
+  {
+    "id": "P13-UK-MINISTERS-CROWN-1937",
+    "title": "Великобритания. Ministers of the Crown Act 1937",
+    "kind": "Первичный документ, архив законодательства Великобритании",
+    "url": "https://www.legislation.gov.uk/ukpga/Edw8and1Geo6/1/38/pdfs/ukpga_19370038_en.pdf",
+    "coverage": {
+      "P-13": "Статьи 5 и 10. Жалованье и определение лидера оппозиции."
+    }
+  },
+  {
+    "id": "P13-ERSKINE-MAY-OFFICIAL-OPPOSITION",
+    "title": "Erskine May. The Official Opposition",
+    "kind": "Парламентский справочник",
+    "url": "https://erskinemay.parliament.uk/section/5986/the-official-opposition",
+    "coverage": {
+      "P-13": "Предшествующая практика, признание в 1937 году и роль теневого кабинета."
     }
   }
 ]

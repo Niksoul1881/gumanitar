@@ -10,6 +10,7 @@ COVERAGE_REFS = {
     ("Эрик Фёгелин", "Новая наука политики"): ["P12-VOEGELIN-NEW-SCIENCE"],
     ("Карл Шмитт", "Политическая теология"): ["P05-SCHMITT-POLITICAL-THEOLOGY"],
     ("Карл Шмитт", "Учение о конституции"): ["P08-SCHMITT-CONSTITUTIONAL-THEORY"],
+    ("Карл Шмитт", "Понятие политического"): ["P13-SCHMITT-CONCEPT-POLITICAL"],
     ("Герберт Маркузе", "Одномерный человек"): ["S14-MARCUSE-ONE-DIMENSIONAL"],
     ("Теодор Адорно и Макс Хоркхаймер", "Диалектика Просвещения"): ["R18-ADORNO-HORKHEIMER-DIALECTIC"],
     ("Фридрих Шеллинг", "Философские исследования о сущности человеческой свободы"): ["F07-SCHELLING-FREEDOM"],
