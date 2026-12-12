@@ -25966,5 +25966,41 @@
     "coverage": {
       "X-26": "Разделы 1 и 6. Употребления термина и позиции Хайека, Фридмана и Бьюкенена по социальной защите."
     }
+  },
+  {
+    "id": "P02-YALE-TRADITIONAL-AUTHORITY",
+    "title": "Iván Szelényi. Weber on Traditional Authority",
+    "kind": "Университетская лекция",
+    "url": "https://oyc.yale.edu/sociology/socy-151/lecture-18",
+    "coverage": {
+      "P-02": "Части 4–5. Роль административного аппарата и личной лояльности в патримониальном господстве."
+    }
+  },
+  {
+    "id": "H25-TRECCANI-IRREDENTISMO",
+    "title": "Treccani. Irredentismo",
+    "kind": "Историческая энциклопедия",
+    "url": "https://www.treccani.it/enciclopedia/irredentismo/",
+    "coverage": {
+      "H-25": "Итальянские территориальные требования после объединения, Триест и ассоциация 1877 года."
+    }
+  },
+  {
+    "id": "P10-USREPORTS-BURDINE",
+    "title": "Texas Department of Community Affairs v. Burdine, 450 U.S. 248 (1981)",
+    "kind": "Решение Верховного суда США",
+    "url": "https://www.govinfo.gov/content/pkg/USREPORTS-450/pdf/USREPORTS-450-248.pdf",
+    "coverage": {
+      "P-10": "С. 252–256. Разграничение начального доказывания, представления объяснения и окончательного бремени убеждения."
+    }
+  },
+  {
+    "id": "P10-UN-REGISTRATION-ART11",
+    "title": "UN Treaty Collection. Registration and Publication of Treaties and International Agreements",
+    "kind": "Правила ООН",
+    "url": "https://treaties.un.org/pages/Resource.aspx?path=Publication/Regulation/Page1_en.xml",
+    "coverage": {
+      "P-10": "Статьи 5, 10–11. Применение конкретных положений к другой процедуре учёта mutatis mutandis."
+    }
   }
 ]
