@@ -28438,5 +28438,32 @@
     "coverage": {
       "X-11": "Соглашения о научно-техническом, культурном и консульском сотрудничестве."
     }
+  },
+  {
+    "id": "H24-FERGUSON-CIVILIZATION",
+    "title": "Ниал Фергюсон. Цивилизация: Чем Запад отличается от остального мира",
+    "kind": "Книга, Penguin",
+    "url": "https://www.penguin.co.uk/books/175955/civilization-by-ferguson-niall/9781846142826",
+    "coverage": {
+      "H-24": "Глава 5. Потребительское общество и рынок текстиля как одно из условий британской промышленной революции."
+    }
+  },
+  {
+    "id": "H24-DE-VRIES-CONSUMER-DEMAND",
+    "title": "Ян де Врис. The Industrious Revolution: Consumer Demand",
+    "kind": "Глава книги, Cambridge University Press",
+    "url": "https://www.cambridge.org/core/books/abs/industrious-revolution/industrious-revolution-consumer-demand/FA023809D883D66523833A00AA59EB26",
+    "coverage": {
+      "H-24": "Изменения покупок и распределения труда в семьях. Возражение против прямого вывода ведущих промышленных отраслей из роста потребления."
+    }
+  },
+  {
+    "id": "H24-MET-INTERWOVEN-GLOBE",
+    "title": "Метрополитен-музей. Interwoven Globe",
+    "kind": "Хронология выставки по истории торговли тканями",
+    "url": "https://www.metmuseum.org/exhibitions/listings/2013/interwoven-globe",
+    "coverage": {
+      "H-24": "Индийские набивные ткани на британском рынке в конце XVII века и реэкспорт через Ост-Индскую компанию."
+    }
   }
 ]
