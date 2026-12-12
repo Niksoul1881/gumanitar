@@ -29926,5 +29926,23 @@
     "coverage": {
       "E-28": "Сравнение занятости и доступа к займу у фирм с разными докризисными связями с кредиторами, различия результатов по размерам фирм."
     }
+  },
+  {
+    "id": "E29-IMF-2000-CONSULTATION-PDF",
+    "title": "Russian Federation: Staff Report for the 2000 Article IV Consultation",
+    "kind": "страновой доклад",
+    "url": "https://www.imf.org/external/pubs/ft/scr/2000/cr00145.pdf",
+    "coverage": {
+      "E-29": "Хронология импортозамещения и восстановления спроса, различие между энергетической выручкой и физическим объёмом экспорта."
+    }
+  },
+  {
+    "id": "E29-KVINTRADZE-CAPITAL-UTILIZATION",
+    "title": "Russia's Output Collapse and Recovery: Evidence from the Post-Soviet Transition",
+    "kind": "первичная эмпирическая работа",
+    "url": "https://www.imf.org/external/pubs/ft/wp/2010/wp1089.pdf",
+    "coverage": {
+      "E-29": "Восстановление загрузки капитала в 1998–2004 годах, таблица 1."
+    }
   }
 ]
