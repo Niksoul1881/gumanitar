@@ -29772,5 +29772,23 @@
     "coverage": {
       "H-38": "Описание перехода от согласования к регистрации участников внешней торговли с июля 2004 года. Для проверки исполнения нужны отдельные данные."
     }
+  },
+  {
+    "id": "H39-GORTON-METRICK-REPO",
+    "title": "Gary Gorton and Andrew Metrick. Securitized Banking and the Run on Repo",
+    "kind": "исследовательская статья, рабочая версия NBER",
+    "url": "https://www.nber.org/system/files/working_papers/w15223/w15223.pdf#page=2",
+    "coverage": {
+      "H-39": "Наблюдения за ростом залоговых дисконтов в изученной части рынка репо в 2007–2008 годах."
+    }
+  },
+  {
+    "id": "H39-COPELAND-MARTIN-WALKER-TRIPARTY",
+    "title": "Adam Copeland, Antoine Martin and Michael Walker. Repo Runs: Evidence from the Tri-Party Repo Market",
+    "kind": "исследовательская статья, рабочая версия ФРБ Нью-Йорка",
+    "url": "https://www.newyorkfed.org/medialibrary/media/research/staff_reports/sr506.pdf#page=2",
+    "coverage": {
+      "H-39": "Стабильность у большинства заёмщиков трёхстороннего репо и сокращение финансирования Lehman Brothers в сентябре 2008 года."
+    }
   }
 ]
