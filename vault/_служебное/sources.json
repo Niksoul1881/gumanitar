@@ -25912,5 +25912,32 @@
     "coverage": {
       "M-16": "Антихрупкость как польза от вариативности. Сравнение двух команд в главе условное."
     }
+  },
+  {
+    "id": "K09-FESTINGER-CARLSMITH",
+    "title": "Leon Festinger, James M. Carlsmith. Cognitive Consequences of Forced Compliance (1959)",
+    "kind": "Научная статья",
+    "url": "https://psychclassics.yorku.ca/Festinger/index.htm",
+    "coverage": {
+      "K-09": "Описание условий, критерии исключения, таблица 1 и обсуждение альтернативного объяснения."
+    }
+  },
+  {
+    "id": "K05-STEEL-PROCRASTINATION",
+    "title": "Piers Steel. The nature of procrastination (2007)",
+    "kind": "Научная статья",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/17201571/",
+    "coverage": {
+      "K-05": "Метаанализ. Связи откладывания с неприятностью задачи, отсрочкой, самоэффективностью и импульсивностью."
+    }
+  },
+  {
+    "id": "K07-AMES-NPI16",
+    "title": "Daniel Ames, Paul Rose, Cameron Anderson. The NPI-16 as a Short Measure of Narcissism (2006)",
+    "kind": "Научная статья",
+    "url": "https://business.columbia.edu/faculty/research/npi-16-short-measure-narcissism",
+    "coverage": {
+      "K-07": "Назначение неклинической шкалы. Сокращение опросника и сопоставление его связей с другими мерами в пяти исследованиях."
+    }
   }
 ]
