@@ -3,6 +3,7 @@ import hashlib
 import unicodedata
 
 COVERAGE_REFS = {
+    ("Георг Зиммель", "Философия денег"): ["O09-SIMMEL-PHILOSOPHY-MONEY-III-3"],
     ("Леопольд фон Ранке", "Истории романских и германских народов"): ["H01-RANKE-PREFACE-1824"],
     ("Даниэль Канеман", "Думай медленно... решай быстро"): ["K04-KAHNEMAN-THINKING-FAST-SLOW-CH1"],
     ("Вергилий", "Энеида"): ["L02-VIRGIL-AENEID-II-1-56"],
