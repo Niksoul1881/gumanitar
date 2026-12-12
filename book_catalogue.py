@@ -3,6 +3,8 @@ import hashlib
 import unicodedata
 
 COVERAGE_REFS = {
+    ("Мишель Фуко", "Надзирать и наказывать"): ["P17-FOUCAULT-DISCIPLINE-PANOPTICISM"],
+    ("Мишель Фуко", "Воля к знанию"): ["P17-FOUCAULT-WILL-TO-KNOWLEDGE"],
     ("", "Библия"): ["A08-BIBLE-DEUTERONOMY-26-TITHES", "A08-BIBLE-ACTS-6-DISTRIBUTION"],
     ("", "Коран"): ["A08-QURAN-BAQARAH-177", "A08-QURAN-TAWBAH-60", "A08-QURAN-TAFSIR-BAQARAH-177"],
     ("Макс Вебер", "Протестантская этика и дух капитализма"): ["S01-WEBER-PROTESTANT-ETHIC-V"],
