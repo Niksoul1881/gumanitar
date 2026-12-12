@@ -622,7 +622,6 @@ M-09.svg,M-09,illustrative,"Авторский учебный тайминг п�
 M-10-fred.png,M-10,capture,FRED · карточка UNRATE,https://fred.stlouisfed.org/series/UNRATE,FRED помечает ряд UNRATE как Public Domain: Citation Requested. Источник данных — BLS через FRED. Условия для полного снимка интерфейса не подтверждены.,https://fred.stlouisfed.org/series/UNRATE,partial
 M-10-mmd1.svg,M-10,mermaid,,,,,not-recorded
 M-10-mmd2.svg,M-10,mermaid,,,,,not-recorded
-M-10-mmd3.svg,M-10,mermaid,,,,,not-recorded
 M-10-owid.png,M-10,capture,Our World in Data · Population,https://ourworldindata.org/grapher/population,"График Population помечен CC BY, при повторном использовании нужно указать Our World in Data. Для исходных данных действуют условия их поставщиков. Условия для полного снимка страницы не подтверждены.",https://ourworldindata.org/faqs#can-i-reuse-or-republish-your-charts,partial
 M-10-rosstat.png,M-10,capture,"Росстат · трудовые ресурсы, занятость и безработица",https://rosstat.gov.ru/labour_force,,,not-recorded
 M-10-wb.png,M-10,capture,World Bank DataBank · метаданные SP.POP.TOTL,https://databank.worldbank.org/metadataglossary/world-development-indicators/series/SP.POP.TOTL,Всемирный банк указывает CC BY 4.0 в карточке ряда SP.POP.TOTL. Условия для полного снимка интерфейса DataBank не подтверждены.,https://data.worldbank.org/indicator/SP.POP.TOTL,partial
