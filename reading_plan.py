@@ -9,6 +9,7 @@ PLAN_SOURCE = Path("05_Книги/Список чтения.md")
 # Alternate titles in the original list. The visible link uses the exact
 # title of the work or part actually used by the chapter.
 TITLE_ALIASES = {
+    "По направлению к Свану": "В поисках утраченного времени",
     "Банальность зла: Эйхман в Иерусалиме": "Банальность зла",
     "Две концепции свободы": "Два понимания свободы",
     "Исследование о природе и причинах богатства народов": "Богатство народов",
