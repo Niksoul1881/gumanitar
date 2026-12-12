@@ -27914,5 +27914,50 @@
     "coverage": {
       "X-11": "В §§ 11–12 отдельно изложены позиции по Тайваню. В §§ 8–9, 13–14 содержатся совместные заявления и формулировки о дальнейших контактах."
     }
+  },
+  {
+    "id": "E16-THATCHER-DOWNING-STREET",
+    "title": "Маргарет Тэтчер. Годы на Даунинг-стрит",
+    "kind": "Мемуары, библиографическая запись",
+    "url": "https://books.google.com/books/about/The_Downing_Street_years.html?id=Ar0Yvc3-ukAC",
+    "coverage": {
+      "E-16": "Издание HarperCollins 1993 года, с. 648–651. Становление идеи местного сбора и споры о переходном периоде. Выдержки сверены по статье Макграта."
+    }
+  },
+  {
+    "id": "E16-MCGRATH-POLL-TAX",
+    "title": "Конор Макграт. Policy making in political memoirs — the case of the poll tax",
+    "kind": "Научная статья с выдержками из мемуаров",
+    "url": "https://www.academia.edu/29309212/Policy_making_in_political_memoirs_the_case_of_the_poll_tax",
+    "coverage": {
+      "E-16": "Journal of Public Affairs, 2(2), 2002, DOI 10.1002/pa.95. Сопоставление свидетельств Тэтчер, Лоусона и других участников реформы."
+    }
+  },
+  {
+    "id": "E16-LGFA-1988",
+    "title": "Local Government Finance Act 1988",
+    "kind": "Исторический текст закона",
+    "url": "https://www.legislation.gov.uk/ukpga/1988/41/pdfs/ukpga_19880041_en.pdf#page=2",
+    "coverage": {
+      "E-16": "Часть I, статья 2. Возраст, основное место проживания, исключения и определение обязанности по дням."
+    }
+  },
+  {
+    "id": "E16-COMMONS-LOCAL-REVENUE",
+    "title": "Палата общин. Local Government Revenue",
+    "kind": "Доклад парламентского комитета",
+    "url": "https://publications.parliament.uk/pa/cm200304/cmselect/cmodpm/402/402.pdf#page=7",
+    "coverage": {
+      "E-16": "2004, пп. 5–6. Хронология введения сбора, трудности администрирования и замена в 1993 году."
+    }
+  },
+  {
+    "id": "E16-LGFA-1992",
+    "title": "Local Government Finance Act 1992",
+    "kind": "Исторический текст закона",
+    "url": "https://www.legislation.gov.uk/ukpga/1992/14/pdfs/ukpga_19920014_en.pdf#page=9",
+    "coverage": {
+      "E-16": "Часть I, статьи 1, 5 и 11. Налог на жильё, оценочные категории и скидки."
+    }
   }
 ]
