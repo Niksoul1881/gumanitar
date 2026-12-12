@@ -102,6 +102,7 @@ COVERAGE_REFS = {
     ("Ли Куан Ю", "Из третьего мира в первый"): ["D09-LEE-THIRD-WORLD-CH7"],
     ("Ги Дебор", "Общество спектакля"): ["L20-DEBORD-SPECTACLE-I-4"],
     ("Эрик Хобсбаум", "Век империи"): ["H28-HOBSBAWM-AGE-OF-EMPIRE-3"],
+    ("Эрик Хобсбаум", "Век революции"): ["H23-HOBSBAWM-AGE-REVOLUTION"],
     ("Карл Поппер", "Открытое общество и его враги"): ["P08-POPPER-OPEN-SOCIETY-I-7"],
     ("Ксенофонт", "Киропедия"): ["F14-XENOPHON-CYROPAEDIA-I-3"],
     ("Ксенофонт", "Анабасис"): ["H01-XENOPHON-ANABASIS", "H01-XENOPHON-ANABASIS-DAKYNS"],
