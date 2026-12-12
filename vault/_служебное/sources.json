@@ -29124,5 +29124,23 @@
     "coverage": {
       "R-17": "Кловер слышит уточнённую формулировку от Мюриэл, а Сквилер объясняет её как исходное правило."
     }
+  },
+  {
+    "id": "G17-KANT-PERPETUAL-PEACE",
+    "title": "Иммануил Кант. К вечному миру",
+    "kind": "Английский перевод Мэри Кэмпбелл Смит, Project Gutenberg",
+    "url": "https://www.gutenberg.org/files/50922/50922-h/50922-h.htm#Page_129",
+    "coverage": {
+      "G-17": "Вторая окончательная статья, с. 129–136. Мирный договор и союз мира, свобода участников и вопрос общего правопорядка."
+    }
+  },
+  {
+    "id": "G17-KANT-SEP-PEACE",
+    "title": "Stanford Encyclopedia of Philosophy. Kant’s Social and Political Philosophy",
+    "kind": "Академическая энциклопедия, весна 2026 года",
+    "url": "https://plato.stanford.edu/archives/spr2026/entries/kant-social-political/",
+    "coverage": {
+      "G-17": "Раздел 8. Союз с добровольным участием и более сильный международный порядок в политической философии Канта."
+    }
   }
 ]
