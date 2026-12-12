@@ -123,7 +123,9 @@ def reading_plan_html(vault, books, public_base):
 .plan-header a,.plan-jumps a,.plan-coverage a {{display:inline-flex;align-items:center;min-height:44px}}
 .plan-intro {{max-width:62ch}}
 .plan-body {{display:grid;grid-template-columns:minmax(0,1fr);gap:clamp(1.5rem,5vw,4rem);align-items:start}}
-.plan-jumps {{display:block}}
+.plan-jumps {{display:block;margin:0;padding:0}}
+.plan-jumps summary {{display:list-item;align-content:center;min-height:44px;font-weight:650}}
+.plan-jumps nav {{display:block}}
 .plan-jumps ol {{margin:0;padding:0;list-style:none}}
 .plan-jumps a {{line-height:1.35}}
 .plan-body h2 {{font:700 clamp(1.4rem,3.8vw,2.1rem)/1.18 Literata,Georgia,serif}}
@@ -149,10 +151,12 @@ def reading_plan_html(vault, books, public_base):
 <h1 class="screen-title">Исходный список чтения</h1>
 <p class="plan-intro">{row_count} позиций в {len(parts)} частях. У {linked_rows} позиций есть ссылки на использованные в главах фрагменты. Одна позиция может включать несколько произведений.</p>
 <div class="plan-body">
-<nav class="plan-jumps" aria-label="Части списка"><ol>{''.join(nav)}</ol></nav>
+<details class="plan-jumps"><summary>Части списка</summary>
+<nav aria-label="Части списка"><ol>{''.join(nav)}</ol></nav></details>
 <div>{chr(10).join(sections)}</div>
 </div>
 </main>
+<script>if (matchMedia('(min-width: 850px)').matches) document.querySelector('.plan-jumps').open = true;</script>
 </body>
 </html>
 """

@@ -7,6 +7,8 @@ COVERAGE_REFS = {
     ("OpenStax", "Psychology 2e"): ["OPENSTAX-PSY-HISTORY", "OPENSTAX-PERCEPTION", "OPENSTAX-MEM-FUNCTION", "OPENSTAX-MOTIVATION", "OPENSTAX-EMOTION", "OPENSTAX-TRAIT-THEORISTS", "OPENSTAX-LIFE-INTRO", "OPENSTAX-LIFE-WHAT", "OPENSTAX-LIFE-THEORIES", "OPENSTAX-STRESS-WHAT", "OPENSTAX-STRESS-REGULATION", "OPENSTAX-OBEDIENCE", "OPENSTAX-PREJUDICE"],
     ("Мигель Эрнан и Джеймс Робинс", "Causal Inference: What If"): ["WHATIF", "HERNAN-ROBINS-WHATIF"],
     ("Полибий", "Всеобщая история"): ["UCHICAGO-POLYBIUS-6"],
+    ("Плутарх", "Сравнительные жизнеописания"): ["H06-PLUTARCH-AGIS"],
+    ("Геродот", "История"): ["H06-HERODOTUS-III-80-82"],
     ("Аристотель", "Риторика"): ["ARISTOTLE-RHETORIC-I", "ARISTOTLE-RHETORIC-III"],
     ("Аристотель", "Поэтика"): ["ARISTOTLE-POETICS-I", "ARISTOTLE-POETICS-II"],
     ("Адам Смит", "Исследование о природе и причинах богатства народов"): ["SMITH-WEALTH", "SMITH-DIVISION-LABOUR"],

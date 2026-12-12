@@ -76,7 +76,11 @@ const mime={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=u
     const parts=p.locator('.plan-body section');
     assert.equal(await parts.count(),partCount);
     assert.equal(await parts.getByRole('listitem').count(),rowCount);
-    await p.locator('.plan-jumps a').last().click();
+    const jumpMenu=p.locator('.plan-jumps');
+    assert.equal(await jumpMenu.getAttribute('open'),null);
+    assert.ok((await parts.first().getByRole('listitem').first().boundingBox()).y<844);
+    await jumpMenu.locator('summary').click();
+    await jumpMenu.locator('a').last().click();
     assert.equal(new URL(p.url()).hash,'#part-xii');
     assert.equal(await p.evaluate(()=>document.documentElement.scrollWidth>document.documentElement.clientWidth+1),false);
     const sophocles=parts.getByRole('listitem').filter({hasText:'Софокл'});
