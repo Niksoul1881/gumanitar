@@ -408,8 +408,18 @@ location.hash='#A-02';handlers.hashchange();
 assert.equal(get('editorial-badge').attrs['data-status'],'draft');
 assert.equal(get('lesson-evidence').hidden,false);
 assert(links(get('lesson-evidence-list')).includes('#source-GEERTZ-THICK-DESCRIPTION'));
-const indexedSources=vm.runInContext('[...sourceIds].sort()',env);
-assert.deepEqual([...indexedSources],Array.from(env.window.ENCYCLOPEDIA_DATA.sources,source=>source.id).sort());
+const sources=env.window.ENCYCLOPEDIA_DATA.sources;
+assert.equal(new Set(sources.map(source=>source.id)).size,sources.length);
+const sourceCounts=new Map();
+for(const source of sources)for(const id of Object.keys(source.coverage))sourceCounts.set(id,(sourceCounts.get(id)||0)+1);
+assert.equal(env.window.CATALOGUE.standaloneSourceIds,undefined);
+for(const record of env.window.CATALOGUE.records){
+ assert.equal(record.sources,undefined);
+ assert.equal(record.sourceCount,sourceCounts.get(record.id)||0,record.id);
+}
+location.hash='#source-GEERTZ-THICK-DESCRIPTION';handlers.hashchange();
+assert.equal(get('sources').hidden,false);
+assert.equal(get('source-list').children[0].id,'source-GEERTZ-THICK-DESCRIPTION');
 
 if(plannedId){
  location.hash='#'+plannedId;handlers.hashchange();
