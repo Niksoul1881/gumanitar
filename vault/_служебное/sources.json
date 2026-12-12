@@ -20846,9 +20846,9 @@
     "id": "G16-REV-REF-04",
     "title": "Джон Миршаймер, The Tragedy of Great Power Politics",
     "kind": "первоисточник",
-    "url": "https://ir101.co.uk/wp-content/uploads/2018/11/Mearsheimer-2001-Ch.1-Ch.2.pdf#page=16",
+    "url": "https://ir101.co.uk/wp-content/uploads/2018/10/mearsheimer-2001-ch-21.pdf",
     "coverage": {
-      "G-16": "Глава 2, пять предпосылок, относительная мощь и пределы гегемонии."
+      "G-16": "Глава 2, пять предпосылок, относительная мощь, пределы гегемонии и препятствия сотрудничеству."
     }
   },
   {
@@ -28862,6 +28862,15 @@
     "url": "https://digitallibrary.un.org/record/487694/files/S_PV.4707-EN.pdf",
     "coverage": {
       "G-20": "Сопоставление выступлений де Вильпена, Стро и Пауэлла об инспекциях и сотрудничестве."
+    }
+  },
+  {
+    "id": "G16-NORTON-TRAGEDY",
+    "title": "Джон Миршаймер. Трагедия политики великих держав",
+    "kind": "Карточка пересмотренного издания W. W. Norton, 2014",
+    "url": "https://wwnorton.co.uk/books/9780393349276-the-tragedy-of-great-power-politics",
+    "coverage": {
+      "G-16": "Библиография книги и сопоставление её разделов о предпосылках и сотрудничестве."
     }
   }
 ]
