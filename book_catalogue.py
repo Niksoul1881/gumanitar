@@ -3,6 +3,7 @@ import hashlib
 import unicodedata
 
 COVERAGE_REFS = {
+    ("Жан Боден", "Шесть книг о государстве"): ["P03-BODIN-SIX-BOOKS-I-8"],
     ("Фридрих Хайек", "Дорога к рабству"): ["X26-HAYEK-ROAD-TO-SERFDOM-COMPETITION"],
     ("Милтон Фридман", "Капитализм и свобода"): ["E31-FRIEDMAN-CAPITALISM-FREEDOM-I"],
     ("Георг Зиммель", "Философия денег"): ["O09-SIMMEL-PHILOSOPHY-MONEY-III-3"],
