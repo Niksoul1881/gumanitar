@@ -29808,5 +29808,23 @@
     "coverage": {
       "S-04": "Рекомендации передавали сведения о результатах и выполнении работы сверх наблюдаемых характеристик на изученном онлайн-рынке."
     }
+  },
+  {
+    "id": "S05-COSTA-OLD-AGE-ASSISTANCE-1999",
+    "title": "Dora L. Costa. A House of Her Own: Old Age Assistance and the Living Arrangements of Older Nonmarried Women",
+    "kind": "исследовательская статья, аннотация издателя",
+    "url": "https://www.sciencedirect.com/science/article/abs/pii/S0047272798000942",
+    "coverage": {
+      "S-05": "Отдельное проживание пожилых женщин вне брака в США и зависимость эффекта денежной помощи от правил программы."
+    }
+  },
+  {
+    "id": "S05-LESTHAEGHE-SECOND-DEMOGRAPHIC-TRANSITION",
+    "title": "Ron Lesthaeghe. The Second Demographic Transition: A Concise Overview of Its Development",
+    "kind": "исследовательский обзор",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4280616/",
+    "coverage": {
+      "S-05": "Изменение жизненных траекторий и разнообразие форм совместного проживания при втором демографическом переходе."
+    }
   }
 ]
