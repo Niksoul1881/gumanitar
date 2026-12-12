@@ -25741,5 +25741,23 @@
     "coverage": {
       "X-26": "Сообщение о подписании и дате вступления присоединения Мексики в силу."
     }
+  },
+  {
+    "id": "O05-FRIEDMAN-POSITIVE-1953",
+    "title": "Milton Friedman. The methodology of positive economics (1953)",
+    "kind": "Эссе",
+    "url": "https://www.cambridge.org/core/books/abs/methodology-of-positive-economics/methodology-of-positive-economics-1953/CFF7143A05C9A667D3E54E9AD747A98A",
+    "coverage": {
+      "O-05": "Введение. Различие позитивного и нормативного в экономике, отсылка к Джону Невиллу Кейнсу."
+    }
+  },
+  {
+    "id": "O05-CBO-RAISE-WAGE-2021",
+    "title": "CBO. The Budgetary Effects of the Raise the Wage Act of 2021",
+    "kind": "Бюджетный доклад",
+    "url": "https://www.cbo.gov/publication/56975",
+    "coverage": {
+      "O-05": "Резюме. Сценарий законопроекта, относительные изменения занятости и числа людей за чертой бедности в 2025 году."
+    }
   }
 ]
