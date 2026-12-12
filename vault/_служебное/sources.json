@@ -28773,5 +28773,23 @@
     "coverage": {
       "L-06": "С. 21 и далее. Сверка формулировки увольнительного документа и описания дороги."
     }
+  },
+  {
+    "id": "L08-NABOKOV-GIFT",
+    "title": "Владимир Набоков. Дар",
+    "kind": "Фрагмент первой главы от издательства Corpus",
+    "url": "https://www.corpus.ru/files/products/Nabokov-Dar-fragment.pdf#page=1",
+    "coverage": {
+      "L-08": "С. 21–22. Смена грамматического лица, фургон, скобки и мысль о начале романа."
+    }
+  },
+  {
+    "id": "L08-BLACKWELL-GIFT",
+    "title": "Stephen Blackwell. Nabokov’s The Gift, Dostoevskii, and the Tradition of Narratorial Ambiguity",
+    "kind": "Статья в Slavic Review. Введение и примечания",
+    "url": "https://www.cambridge.org/core/journals/slavic-review/article/abs/nabokovs-the-gift-dostoevskii-and-the-tradition-of-narratorial-ambiguity/4786EB706F2E6ACA5798E3EF504AB930",
+    "coverage": {
+      "L-08": "Примечания 3 и 6. Сближение голосов и конкурирующие позиции о повествователе."
+    }
   }
 ]
