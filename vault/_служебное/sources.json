@@ -29863,5 +29863,23 @@
     "coverage": {
       "E-03": "Оценка оптового спроса на свежую рыбу по данным рынка Fulton и использование погоды в море для отделения сдвига предложения."
     }
+  },
+  {
+    "id": "E05-KROGER-ALBERTSONS-DIRECT-RIVALRY",
+    "title": "Окружной суд Орегона. FTC v. Kroger, решение от 10 декабря 2024 года. Прямое соперничество",
+    "kind": "первичный источник, судебное решение",
+    "url": "https://www.govinfo.gov/content/pkg/USCOURTS-ord-3_24-cv-00347/pdf/USCOURTS-ord-3_24-cv-00347-7.pdf#page=32",
+    "coverage": {
+      "E-05": "Свидетельства о мониторинге конкурентных цен и роли этих данных при оценке прямого соперничества."
+    }
+  },
+  {
+    "id": "E05-DOJ-FTC-MERGER-GUIDELINES-REBUTTAL",
+    "title": "DOJ and FTC. 2023 Merger Guidelines, § 3.2 Entry and Repositioning",
+    "kind": "официальное руководство по оценке слияний",
+    "url": "https://www.justice.gov/atr/merger-guidelines/rebuttal-evidence",
+    "coverage": {
+      "E-05": "Своевременность, вероятность и достаточность входа или расширения конкурентов."
+    }
   }
 ]
