@@ -83,6 +83,15 @@ const mime={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=u
     await jumpMenu.locator('a').last().click();
     assert.equal(new URL(p.url()).hash,'#part-xii');
     assert.equal(await p.evaluate(()=>document.documentElement.scrollWidth>document.documentElement.clientWidth+1),false);
+    const readingGroups=[
+      ['Достоевский — полное собрание романов', ['Братья Карамазовы','Преступление и наказание']],
+      ['Чехов — рассказы и пьесы', ['Студент','Вишнёвый сад']],
+      ['Ли Куан Ю — мемуары', ['Из третьего мира в первый']]
+    ];
+    for(const [label,titles] of readingGroups){
+      const entry=parts.getByRole('listitem').filter({hasText:label});
+      assert.deepEqual((await entry.getByRole('link').allTextContents()).sort(),titles.sort(),label);
+    }
     const sophocles=parts.getByRole('listitem').filter({hasText:'Софокл'});
     assert.deepEqual(await sophocles.getByRole('link').allTextContents(),['Антигона','Царь Эдип']);
     await sophocles.getByRole('link',{name:'Антигона',exact:true}).click();
