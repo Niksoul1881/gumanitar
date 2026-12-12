@@ -3,6 +3,7 @@ import hashlib
 import unicodedata
 
 COVERAGE_REFS = {
+    ("Никлас Луман", "Социальные системы"): ["S21-LUHMANN-SOCIAL-SYSTEMS-IV"],
     ("Франц Кафка", "Процесс"): ["L02-KAFKA-TRIAL-CH1"],
     ("Франц Кафка", "Замок"): ["L02-KAFKA-CASTLE-CH1"],
     ("Ноам Хомский и Эдвард Герман", "Производство согласия"): ["R18-HERMAN-CHOMSKY-MANUFACTURING-CONSENT-I"],
