@@ -25759,5 +25759,32 @@
     "coverage": {
       "O-05": "Резюме. Сценарий законопроекта, относительные изменения занятости и числа людей за чертой бедности в 2025 году."
     }
+  },
+  {
+    "id": "P25-NORTH-WALLIS-WEBB-WEINGAST-2007",
+    "title": "North, Wallis, Webb, Weingast. Limited Access Orders in the Developing World",
+    "kind": "Рабочая статья",
+    "url": "https://documents1.worldbank.org/curated/en/906591468315558892/pdf/WPS4359.pdf",
+    "coverage": {
+      "P-25": "Раздел II. Вход, ренты, стимулы коалиции к сотрудничеству и развитие модели."
+    }
+  },
+  {
+    "id": "P25-UK-JOINT-STOCK-COMPANIES-1844",
+    "title": "Joint Stock Companies Act 1844 (7 & 8 Vict. c. 110)",
+    "kind": "Историческое законодательство",
+    "url": "https://www.legislation.gov.uk/ukpga/Vict/7-8/110/pdfs/ukpga_18440110_en.pdf",
+    "coverage": {
+      "P-25": "Вводное положение и нормы I–II. Регистрация, статус корпорации и исключения."
+    }
+  },
+  {
+    "id": "P25-UK-NATIONAL-ARCHIVES-COMPANIES",
+    "title": "The National Archives. Companies and businesses",
+    "kind": "Архивный путеводитель",
+    "url": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/companies-and-businesses/",
+    "coverage": {
+      "P-25": "Регистрация компаний и прежние пути получения статуса корпорации."
+    }
   }
 ]
