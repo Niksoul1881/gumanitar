@@ -65,12 +65,32 @@ const mime={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=u
      assert((await references.innerText()).includes('таблица 4'));
      assert((await references.innerText()).includes('Таблица 1'));
     }
+    await p.goto(base+'#library');
+    await p.getByRole('link',{name:'Исходный список чтения',exact:true}).click();
+    await p.getByRole('heading',{name:'Исходный список чтения',exact:true}).waitFor();
+    assert.equal(new URL(p.url()).pathname,new URL('reading-plan.html',base).pathname);
+    const readingList=await fs.readFile('vault/05_Книги/Список чтения.md','utf8');
+    const originalParts=readingList.split('## МЕТОДОЛОГИЯ ЧТЕНИЯ')[0];
+    const partCount=[...originalParts.matchAll(/^## ЧАСТЬ /gm)].length;
+    const rowCount=[...originalParts.matchAll(/^- /gm)].length;
+    const parts=p.locator('.plan-body section');
+    assert.equal(await parts.count(),partCount);
+    assert.equal(await parts.getByRole('listitem').count(),rowCount);
+    await p.locator('.plan-jumps a').last().click();
+    assert.equal(new URL(p.url()).hash,'#part-xii');
+    assert.equal(await p.evaluate(()=>document.documentElement.scrollWidth>document.documentElement.clientWidth+1),false);
+    const sophocles=parts.getByRole('listitem').filter({hasText:'Софокл'});
+    assert.deepEqual(await sophocles.getByRole('link').allTextContents(),['Антигона','Царь Эдип']);
+    await sophocles.getByRole('link',{name:'Антигона',exact:true}).click();
+    await p.locator('#library-list a[href="#source-L09-REV-REF-01"]').waitFor();
+    await p.locator('#library-list a[href="#L-09"]').click();
+    await p.locator('#reading').getByText(/неписаные установления/).first().waitFor();
     const response=await p.request.get(base+'sitemap.xml?library-check='+Date.now());
     assert(response.ok());
     const publicRoot='https://niksoul1881.github.io/gumanitar/';
     const sitemap=Array.from((await response.text()).matchAll(/<loc>(.*?)<\/loc>/g), m=>m[1]).sort();
-    assert.deepEqual(sitemap,[publicRoot,...Object.keys(areas).map(code=>publicRoot+'area/'+code+'.html'),...Object.keys(chapters).map(id=>publicRoot+'read/'+id+'.html')].sort());
+    assert.deepEqual(sitemap,[publicRoot,publicRoot+'reading-plan.html',...Object.keys(areas).map(code=>publicRoot+'area/'+code+'.html'),...Object.keys(chapters).map(id=>publicRoot+'read/'+id+'.html')].sort());
     assert.deepEqual(errors,[]);
-    console.log('Library WebKit: OpenStax, causal-inference and Knight books, exact source and links, full sitemap coverage');
+    console.log('Library WebKit: OpenStax, causal-inference and Knight books, exact source links, reading plan and full sitemap coverage');
   } finally {if(b) await b.close();server.close();}
 })().catch(err=>{console.error(err);process.exitCode=1;});

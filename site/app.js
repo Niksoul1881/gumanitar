@@ -2167,6 +2167,9 @@ function renderLibrary(id){
  const matches=books.filter(b=>(!libraryBlock.value||b.blocks.includes(libraryBlock.value))&&searchRank(b.title+' '+b.author,words)>=0);
  for(const b of matches.slice(0,libraryLimit))list.append(bookCard(b,false).card);
  $('library-count').textContent='Показано '+Math.min(libraryLimit,matches.length)+' из '+matches.length;
+ const readingPlan=el('a','Исходный список чтения');
+ readingPlan.href=sitePath('reading-plan.html');
+ $('library-count').append(' · ',readingPlan);
  $('library-more').hidden=libraryLimit>=matches.length;
 }
 function resetLibrary(){
