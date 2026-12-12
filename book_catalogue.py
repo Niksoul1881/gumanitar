@@ -249,6 +249,7 @@ COVERAGE_REFS = {
     ("Владимир Набоков", "Дар"): ["L08-NABOKOV-GIFT"],
     ("Томас Манн", "Волшебная гора"): ["L04-MANN-ZAUBERBERG", "L04-MANN-ZAUBERBERG-BEACH"],
     ("Габриэль Гарсиа Маркес", "Сто лет одиночества"): ["L21-MARQUEZ-SOLITUDE", "L21-MARQUEZ-SOLITUDE-EXCERPT"],
+    ("Роберт Каган", "О рае и силе"): ["G20-KAGAN-PARADISE", "G20-KAGAN-WEAKNESS"],
     ("Фёдор Достоевский", "Преступление и наказание"): ["DOST-CRIME-6-8"],
     ("Лев Толстой", "Анна Каренина"): ["L11-REV-REF-04"],
     ("Антон Чехов", "Студент"): ["L07-REV-REF-01"],

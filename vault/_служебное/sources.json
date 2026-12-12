@@ -28836,5 +28836,32 @@
     "coverage": {
       "L-21": "Историческое исследование забастовки, разницы оценок числа погибших и публичной полемики."
     }
+  },
+  {
+    "id": "G20-KAGAN-PARADISE",
+    "title": "Роберт Каган. О рае и силе",
+    "kind": "Стенограмма выступления автора о книге, Carnegie Council, 4 февраля 2003",
+    "url": "https://www.carnegiecouncil.org/media/series/39/20030204-of-paradise-and-power-america-vs-europe-in-the-new-world-order",
+    "coverage": {
+      "G-20": "Разница возможностей, политический опыт и расхождения по оценке угроз."
+    }
+  },
+  {
+    "id": "G20-KAGAN-WEAKNESS",
+    "title": "Роберт Каган. Сила и слабость",
+    "kind": "Авторская статья, Policy Review, 2002. Перепечатка Carnegie Endowment",
+    "url": "https://carnegieendowment.org/russia-eurasia/posts/2002/06/power-and-weakness",
+    "coverage": {
+      "G-20": "Исходная формулировка тезиса о США и европейских союзниках."
+    }
+  },
+  {
+    "id": "G20-UNSC-4707",
+    "title": "Совет Безопасности ООН. Заседание 14 февраля 2003 года",
+    "kind": "Официальный протокол S/PV.4707",
+    "url": "https://digitallibrary.un.org/record/487694/files/S_PV.4707-EN.pdf",
+    "coverage": {
+      "G-20": "Сопоставление выступлений де Вильпена, Стро и Пауэлла об инспекциях и сотрудничестве."
+    }
   }
 ]
