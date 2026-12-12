@@ -3,6 +3,7 @@ import hashlib
 import unicodedata
 
 COVERAGE_REFS = {
+    ("Фридрих Шеллинг", "Философские исследования о сущности человеческой свободы"): ["F07-SCHELLING-FREEDOM"],
     ("Иоганн Готлиб Фихте", "Речи к немецкой нации"): ["H25-FICHTE-ADDRESSES"],
     ("Иммануил Валлерстайн", "Мир-система Модерна"): ["G12-WALLERSTEIN-WORLD-SYSTEM-I"],
     ("Раймон Арон", "Мир и война между народами"): ["G02-ARON-PEACE-WAR"],
