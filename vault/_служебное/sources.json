@@ -29061,5 +29061,23 @@
     "coverage": {
       "L-14": "Шёпот судьи, отступление о толщине книги, вопрос о дате и обращение директора."
     }
+  },
+  {
+    "id": "L14-PLATONOV-CHEVENGUR",
+    "title": "Андрей Платонов. Чевенгур",
+    "kind": "Том 3 научного издания ИМЛИ РАН, 2021",
+    "url": "https://www.ed-imli.ru/index.php/ru/514-andrej-platonov-sochineniya-nauchnoe-izdanie-tom-tretij-1927-1929-chevengur-roman",
+    "coverage": {
+      "L-14": "Издание романа. Объявленный уклад Чевенгура и повседневные действия жителей."
+    }
+  },
+  {
+    "id": "L14-PLATONOV-CHEVENGUR-READING",
+    "title": "Андрей Платонов. Чевенгур, эпизоды субботника",
+    "kind": "Цифровая копия научного издания ИМЛИ РАН",
+    "url": "https://imwerden.de/pdf/platonov_sochineniya_tom03_2021__ocr.pdf#page=174",
+    "coverage": {
+      "L-14": "С. 172–173, 180–181. Ответ Чепурного, передвижка домов и различение труда и субботника."
+    }
   }
 ]

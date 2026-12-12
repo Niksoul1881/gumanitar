@@ -247,6 +247,7 @@ COVERAGE_REFS = {
     ("Александр Солженицын", "Архипелаг ГУЛАГ"): ["L22-SOLZHENITSYN-ARCHIPELAGO"],
     ("Александр Солженицын", "В круге первом"): ["L15-SOLZHENITSYN-CIRCLE", "L15-SOLZHENITSYN-CIRCLE-PREFACE", "L15-SOLZHENITSYN-CIRCLE-PARIS"],
     ("Андрей Платонов", "Котлован"): ["L06-PLATONOV-KOTLOVAN"],
+    ("Андрей Платонов", "Чевенгур"): ["L14-PLATONOV-CHEVENGUR", "L14-PLATONOV-CHEVENGUR-READING"],
     ("Владимир Набоков", "Дар"): ["L08-NABOKOV-GIFT"],
     ("Владимир Набоков", "Приглашение на казнь"): ["L14-NABOKOV-INVITATION", "L14-NABOKOV-INVITATION-EXCERPT"],
     ("Томас Манн", "Волшебная гора"): ["L04-MANN-ZAUBERBERG", "L04-MANN-ZAUBERBERG-BEACH"],
