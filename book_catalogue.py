@@ -3,6 +3,7 @@ import hashlib
 import unicodedata
 
 COVERAGE_REFS = {
+    ("Антонио Грамши", "Тюремные тетради"): ["G19-GRAMSCI-NOTEBOOKS-Q12-1"],
     ("Томас Карлейль", "Герои и героическое в истории"): ["O13-CARLYLE-HEROES-I"],
     ("Эдвард Карр", "Двадцать лет кризиса"): ["G16-CARR-TWENTY-YEARS-CRISIS", "G16-CARR-HARMONY-CRITIQUE-TEXT"],
     ("Пол Кеннеди", "Взлёт и падение великих держав"): ["G03-KENNEDY-GREAT-POWERS"],
