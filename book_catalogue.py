@@ -3,6 +3,7 @@ import hashlib
 import unicodedata
 
 COVERAGE_REFS = {
+    ("Эдвард Саид", "Ориентализм"): ["A14-SAID-ORIENTALISM-INTRO"],
     ("Александр Вендт", "Социальная теория международной политики"): ["G02-WENDT-SOCIAL-THEORY-VII"],
     ("Фёдор Достоевский", "Братья Карамазовы"): ["L12-DOSTOEVSKY-KARAMAZOV-V-IV"],
     ("Пьер Бурдьё", "Различение"): ["S10-BOURDIEU-DISTINCTION-INTRO"],
