@@ -29547,5 +29547,14 @@
     "coverage": {
       "P-25": "Книга 1982 года, предмет исследования и контекст переиздания."
     }
+  },
+  {
+    "id": "S01-DURKHEIM-SOCIAL-RATE",
+    "title": "Эмиль Дюркгейм. Самоубийство, введение, раздел II",
+    "kind": "Первичный текст, Les Classiques des sciences sociales",
+    "url": "https://classiques.uqam.ca/classiques/Durkheim_emile/suicide/suicide_Introduction.html",
+    "coverage": {
+      "S-01": "Показатель в расчёте на население, сравнение групп и постановка вопроса об условиях изменения показателя."
+    }
   }
 ]

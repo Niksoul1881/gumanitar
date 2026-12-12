@@ -216,6 +216,7 @@ COVERAGE_REFS = {
     ("Мартин Хайдеггер", "Бытие и время"): ["F29-REV-REF-06"],
     ("Мартин Хайдеггер", "Вопрос о технике"): ["D11-HEIDEGGER-QUESTION-TECHNOLOGY", "D11-HEIDEGGER-TECHNOLOGY-SEP"],
     ("Эмиль Дюркгейм", "О разделении общественного труда"): ["S07-REV-05"],
+    ("Эмиль Дюркгейм", "Самоубийство"): ["S01-DURKHEIM-SOCIAL-RATE"],
     ("Манкур Олсон", "Логика коллективного действия"): ["OLSON-COLLECTIVE-ACTION"],
     ("Манкур Олсон", "Возвышение и упадок народов"): ["P25-OLSON-RISE-DECLINE", "P25-OLSON-INCENTIVES", "P25-OLSON-RISE-DECLINE-EDITION"],
     ("Альберт Хиршман", "Выход, голос и верность"): ["S16-HIRSCHMAN-EXIT-VOICE-LOYALTY"],
