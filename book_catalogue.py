@@ -3,6 +3,8 @@ import hashlib
 import unicodedata
 
 COVERAGE_REFS = {
+    ("Джаред Даймонд", "Ружья, микробы и сталь"): ["DIAMOND-GUNS-GERMS-STEEL"],
+    ("Уильям Макнил", "Восхождение Запада"): ["D03-MCNEILL-RISE-OF-THE-WEST", "D03-MCNEILL-RISE-RETROSPECTIVE"],
     ("Антонио Грамши", "Тюремные тетради"): ["G19-GRAMSCI-NOTEBOOKS-Q12-1"],
     ("Томас Карлейль", "Герои и героическое в истории"): ["O13-CARLYLE-HEROES-I"],
     ("Эдвард Карр", "Двадцать лет кризиса"): ["G16-CARR-TWENTY-YEARS-CRISIS", "G16-CARR-HARMONY-CRITIQUE-TEXT"],
