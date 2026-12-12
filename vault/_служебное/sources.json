@@ -28935,5 +28935,41 @@
     "coverage": {
       "M-02": "§ 2.2 Confabulation. Ошибочные утверждения и ссылки, представленные как обоснование."
     }
+  },
+  {
+    "id": "G24-CLAUSEWITZ-ONWAR",
+    "title": "Карл фон Клаузевиц. О войне",
+    "kind": "Немецкий первичный текст, Projekt Gutenberg",
+    "url": "https://projekt-gutenberg.org/authors/carl-von-clausewitz/books/vom-kriege-band-1/chapter/3/",
+    "coverage": {
+      "G-24": "Книга I, глава 1, §§ 23–24. Политическая цель и обратное влияние средства на неё."
+    }
+  },
+  {
+    "id": "G24-WILSON-POINTS",
+    "title": "Вудро Вильсон. Четырнадцать пунктов",
+    "kind": "Обращение к Конгрессу 8 января 1918 года, Национальный архив США",
+    "url": "https://www.archives.gov/milestone-documents/president-woodrow-wilsons-14-points",
+    "coverage": {
+      "G-24": "Первый пункт, открытые соглашения и публичность дипломатии."
+    }
+  },
+  {
+    "id": "G24-LEAGUE-ARTICLE-18",
+    "title": "Устав Лиги Наций",
+    "kind": "Текст Устава, Отделение ООН в Женеве",
+    "url": "https://www.ungeneva.org/en/about/league-of-nations/covenant",
+    "coverage": {
+      "G-24": "Статья 18. Регистрация и публикация соглашений членов Лиги."
+    }
+  },
+  {
+    "id": "G24-LEAGUE-TREATY-1",
+    "title": "Лига Наций. Сборник договоров, том 1",
+    "kind": "Оцифрованный сборник, архив договоров ООН",
+    "url": "https://treaties-prod.un.org/doc/Publication/UNTS/LON/Volume%201/v1.pdf#page=9",
+    "coverage": {
+      "G-24": "Документ № 1, дополнительная статья к монетной конвенции, регистрация 5 июля 1920 года."
+    }
   }
 ]
