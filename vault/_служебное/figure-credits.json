@@ -468,10 +468,17 @@
     "license": "CC BY-NC-SA 4.0"
   },
   "H-05-tablet.png": {
-    "kind": "illustrative",
+    "kind": "reproduction",
     "credit": "The Metropolitan Museum of Art · 1988.433.3, глиняная табличка",
     "url": "https://www.metmuseum.org/art/collection/search/327385",
-    "license": "Общественное достояние"
+    "license": "Изображение из The Met Open Access опубликовано на условиях CC0 1.0.",
+    "rightsUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "references": [
+      {
+        "label": "Программа The Met Open Access",
+        "url": "https://www.metmuseum.org/hubs/open-access"
+      }
+    ]
   },
   "H-06.svg": {
     "kind": "data-figure",
@@ -491,16 +498,30 @@
     "url": "https://resources.metmuseum.org/resources/metpublications/pdf/The_World_between_Empires_Art_and_Identity_in_the_Ancient_Middle_East.pdf#page=18"
   },
   "H-07-portrait.png": {
-    "kind": "illustrative",
+    "kind": "reproduction",
     "credit": "The Metropolitan Museum of Art · 99.35.6, лицевая сторона ауреуса",
     "url": "https://www.metmuseum.org/art/collection/search/246866",
-    "license": "Общественное достояние"
+    "license": "Изображение из The Met Open Access опубликовано на условиях CC0 1.0.",
+    "rightsUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "references": [
+      {
+        "label": "Программа The Met Open Access",
+        "url": "https://www.metmuseum.org/hubs/open-access"
+      }
+    ]
   },
   "H-07-shield.png": {
-    "kind": "illustrative",
+    "kind": "reproduction",
     "credit": "The Metropolitan Museum of Art · 99.35.6, оборот ауреуса",
     "url": "https://www.metmuseum.org/art/collection/search/246866",
-    "license": "Общественное достояние"
+    "license": "Изображение из The Met Open Access опубликовано на условиях CC0 1.0.",
+    "rightsUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "references": [
+      {
+        "label": "Программа The Met Open Access",
+        "url": "https://www.metmuseum.org/hubs/open-access"
+      }
+    ]
   },
   "H-08.svg": {
     "kind": "data-figure",
@@ -572,10 +593,17 @@
     "license": "Public Domain Mark 1.0"
   },
   "H-11-abbasid.png": {
-    "kind": "illustrative",
-    "credit": "The Metropolitan Museum of Art · объект 457626. Преобразование в PNG без кадрирования.",
+    "kind": "reproduction",
+    "credit": "The Metropolitan Museum of Art · монета 39.40.127.556. Преобразовано в PNG без кадрирования.",
     "url": "https://www.metmuseum.org/art/collection/search/457626",
-    "license": "Public Domain"
+    "license": "Изображение из The Met Open Access опубликовано на условиях CC0 1.0.",
+    "rightsUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "references": [
+      {
+        "label": "Программа The Met Open Access",
+        "url": "https://www.metmuseum.org/hubs/open-access"
+      }
+    ]
   },
   "H-12.svg": {
     "kind": "scheme",
@@ -610,16 +638,30 @@
     "license": "Как у главы"
   },
   "H-13-paiza.png": {
-    "kind": "illustrative",
+    "kind": "reproduction",
     "credit": "The Metropolitan Museum of Art · 1993.256, пайцза Юань. Перевод в PNG без кадрирования.",
     "url": "https://www.metmuseum.org/art/collection/search/39624",
-    "license": "Public Domain"
+    "license": "Изображение из The Met Open Access опубликовано на условиях CC0 1.0.",
+    "rightsUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "references": [
+      {
+        "label": "Программа The Met Open Access",
+        "url": "https://www.metmuseum.org/hubs/open-access"
+      }
+    ]
   },
   "H-13-shahnama.png": {
-    "kind": "illustrative",
+    "kind": "reproduction",
     "credit": "The Metropolitan Museum of Art · 33.70, лист «Похороны Исфандияра». Перевод в PNG без кадрирования.",
     "url": "https://www.metmuseum.org/art/collection/search/448938",
-    "license": "Public Domain"
+    "license": "Изображение из The Met Open Access опубликовано на условиях CC0 1.0.",
+    "rightsUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "references": [
+      {
+        "label": "Программа The Met Open Access",
+        "url": "https://www.metmuseum.org/hubs/open-access"
+      }
+    ]
   },
   "H-14.svg": {
     "kind": "scheme",
@@ -636,16 +678,30 @@
     "license": "Как у главы"
   },
   "H-14-changsha.png": {
-    "kind": "illustrative",
+    "kind": "reproduction",
     "credit": "The Metropolitan Museum of Art · 1986.97.3, чаша с птицей. Образец для сравнения, не Белитунг. Перевод в PNG без кадрирования.",
     "url": "https://www.metmuseum.org/art/collection/search/42399",
-    "license": "Public Domain"
+    "license": "Изображение из The Met Open Access опубликовано на условиях CC0 1.0.",
+    "rightsUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "references": [
+      {
+        "label": "Программа The Met Open Access",
+        "url": "https://www.metmuseum.org/hubs/open-access"
+      }
+    ]
   },
   "H-14-nishapur.png": {
-    "kind": "illustrative",
+    "kind": "reproduction",
     "credit": "The Metropolitan Museum of Art · 40.170.455a, b, фрагмент китайского кувшина из Нишапура. Перевод в PNG без кадрирования.",
     "url": "https://www.metmuseum.org/art/collection/search/450127",
-    "license": "Public Domain"
+    "license": "Изображение из The Met Open Access опубликовано на условиях CC0 1.0.",
+    "rightsUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "references": [
+      {
+        "label": "Программа The Met Open Access",
+        "url": "https://www.metmuseum.org/hubs/open-access"
+      }
+    ]
   },
   "H-15.svg": {
     "kind": "data-figure",
@@ -748,22 +804,43 @@
     "license": "Public domain"
   },
   "H-20-tughra.png": {
-    "kind": "illustrative",
+    "kind": "reproduction",
     "credit": "Стамбул, около 1555–1560. The Metropolitan Museum of Art, Rogers Fund, 1938, 38.149.1.",
     "url": "https://www.metmuseum.org/art/collection/search/449533",
-    "license": "Public domain, The Met Open Access"
+    "license": "Изображение из The Met Open Access опубликовано на условиях CC0 1.0.",
+    "rightsUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "references": [
+      {
+        "label": "Программа The Met Open Access",
+        "url": "https://www.metmuseum.org/hubs/open-access"
+      }
+    ]
   },
   "H-20-shahportrait.png": {
-    "kind": "illustrative",
+    "kind": "reproduction",
     "credit": "Паяг, конный портрет, оборот листа, около 1630. The Metropolitan Museum of Art, 55.121.10.21.",
     "url": "https://www.metmuseum.org/art/collection/search/451267",
-    "license": "Public domain, The Met Open Access"
+    "license": "Изображение из The Met Open Access опубликовано на условиях CC0 1.0.",
+    "rightsUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "references": [
+      {
+        "label": "Программа The Met Open Access",
+        "url": "https://www.metmuseum.org/hubs/open-access"
+      }
+    ]
   },
   "H-20-shahcalligraphy.png": {
-    "kind": "illustrative",
+    "kind": "reproduction",
     "credit": "Мир Али Харави, каллиграфия, лицевая сторона, около 1530–1550. The Metropolitan Museum of Art, 55.121.10.21.",
     "url": "https://www.metmuseum.org/art/collection/search/451267",
-    "license": "Public domain, The Met Open Access"
+    "license": "Изображение из The Met Open Access опубликовано на условиях CC0 1.0.",
+    "rightsUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "references": [
+      {
+        "label": "Программа The Met Open Access",
+        "url": "https://www.metmuseum.org/hubs/open-access"
+      }
+    ]
   },
   "H-20.svg": {
     "kind": "scheme",
@@ -1098,16 +1175,28 @@
     "license": "Как у главы."
   },
   "H-34-armistice.png": {
-    "kind": "illustrative",
+    "kind": "reproduction",
     "credit": "Национальный архив США, Record Group 11, NAID 5730903. Преамбула перемирия.",
     "url": "https://docsteach.org/document/korean-war-armistice/",
-    "license": "Общественное достояние, по архивной карточке."
+    "license": "Карточка DocsTeach отмечает факсимиле как общественное достояние (Public Domain Mark 1.0).",
+    "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "references": [
+      {
+        "label": "Запись Национального архива США · NAID 5730903",
+        "url": "https://catalog.archives.gov/id/5730903"
+      },
+      {
+        "label": "Факсимиле и транскрипция Национального архива США",
+        "url": "https://www.archives.gov/milestone-documents/armistice-agreement-restoration-south-korean-state"
+      }
+    ]
   },
   "H-34-schabowski.png": {
-    "kind": "illustrative",
-    "credit": "Bundesarchiv, Bild 183-1989-1109-030 / Thomas Lehmann. Пресс-конференция 9 ноября 1989 года. Перекодировано без кадрирования.",
+    "kind": "reproduction",
+    "credit": "Bundesarchiv, Bild 183-1989-1109-030 / Thomas Lehmann. Пресс-конференция Гюнтера Шабовски 9 ноября 1989 года. Версия Wikimedia Commons от 9 апреля 2010 года, преобразована в PNG без дополнительного кадрирования.",
     "url": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1989-1109-030,_Berlin,_Schabowski_auf_Pressekonferenz.jpg",
-    "license": "CC BY-SA 3.0 DE."
+    "license": "CC BY-SA 3.0 DE.",
+    "rightsUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/"
   },
   "H-34-mmd1.svg": {
     "kind": "scheme",
