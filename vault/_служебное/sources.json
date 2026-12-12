@@ -29826,5 +29826,23 @@
     "coverage": {
       "S-05": "Изменение жизненных траекторий и разнообразие форм совместного проживания при втором демографическом переходе."
     }
+  },
+  {
+    "id": "S06-CARRANZA-2022-SKILL-INFORMATION",
+    "title": "Eliana Carranza et al. Job Search and Hiring with Limited Information about Workseekers’ Skills",
+    "kind": "исследовательская статья, аннотация издателя",
+    "url": "https://www.aeaweb.org/articles?id=10.1257/aer.20200961",
+    "coverage": {
+      "S-06": "Экспериментальное предъявление результатов оценки работодателям и изменение решений о приглашении."
+    }
+  },
+  {
+    "id": "S06-JPAL-SOUTH-AFRICA-SKILL-CERTIFICATION",
+    "title": "J-PAL. Providing Information about Job Seekers’ Skills to Increase Employment Outcomes in South Africa",
+    "kind": "описание дизайна и результатов эксперимента",
+    "url": "https://www.povertyactionlab.org/evaluation/providing-information-about-job-seekers-skills-increase-employment-outcomes-south-africa",
+    "coverage": {
+      "S-06": "Рандомизация прикреплённого отчёта о навыках, оценка изменения доли приглашений примерно на один процентный пункт."
+    }
   }
 ]
