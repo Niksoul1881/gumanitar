@@ -28113,5 +28113,41 @@
     "coverage": {
       "F-07": "Раздел о трактате 1809 года, связь основания и существования и трактовка зла."
     }
+  },
+  {
+    "id": "R18-ADORNO-HORKHEIMER-DIALECTIC",
+    "title": "Теодор Адорно и Макс Хоркхаймер. Диалектика Просвещения",
+    "kind": "Монография, издание Stanford University Press",
+    "url": "https://www.degruyterbrill.com/document/doi/10.1515/9780804788090/html",
+    "coverage": {
+      "R-18": "Издание 2002 года, глава о культурной индустрии. Сопоставление кино, радио и журналов и критика объяснения стандартных форм вкусовым запросом аудитории."
+    }
+  },
+  {
+    "id": "R18-CULTURE-INDUSTRY-CHAPTER",
+    "title": "Адорно и Хоркхаймер. The Culture Industry: Enlightenment as Mass Deception",
+    "kind": "Первичный текст в английском переводе, университетский сайт",
+    "url": "https://bpb-us-e1.wpmucdn.com/blogs.cornell.edu/dist/1/6206/files/2015/09/AdornoHork-CultureIndustry-2j3acxq.pdf#page=5",
+    "coverage": {
+      "R-18": "Начало главы. Повторяемость форм и отношение авторов к объяснению этой повторяемости спросом публики."
+    }
+  },
+  {
+    "id": "R18-SEP-ADORNO-CULTURE",
+    "title": "Stanford Encyclopedia of Philosophy. Theodor W. Adorno",
+    "kind": "Справочный научный обзор",
+    "url": "https://plato.stanford.edu/entries/adorno/",
+    "coverage": {
+      "R-18": "Подраздел о культурной индустрии. Стандартизация производства и распространения, взаимное влияние предложения и спроса."
+    }
+  },
+  {
+    "id": "R18-MARTIN-MCCRAIN-LOCAL",
+    "title": "Грегори Мартин и Джошуа Маккрэйн. Local News and National Politics",
+    "kind": "Статья в American Political Science Review",
+    "url": "https://doi.org/10.1017/S0003055418000965",
+    "coverage": {
+      "R-18": "Дизайн сравнения станций, результаты о национальной повестке и неопределённость краткосрочной оценки зрительской аудитории."
+    }
   }
 ]
