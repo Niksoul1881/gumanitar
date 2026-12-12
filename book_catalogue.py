@@ -3,6 +3,7 @@ import hashlib
 import unicodedata
 
 COVERAGE_REFS = {
+    ("Рональд Дворкин", "Империя права"): ["P10-DWORKIN-LAWS-EMPIRE-ELMER", "P10-DWORKIN-LAWS-EMPIRE-INTEGRITY"],
     ("Шейла Фицпатрик", "Повседневный сталинизм"): ["H35-FITZPATRICK-HARD-TIMES-PRICES", "H35-FITZPATRICK-HARD-TIMES-QUEUES"],
     ("Гордон Вуд", "Радикализм Американской революции"): ["P20-WOOD-RADICALISM-BOOK", "P20-WOOD-HARVARD-INTERVIEW"],
     ("Джонатан Спенс", "В поисках современного Китая"): ["X08-SPENCE-SEARCH-END-DYNASTY"],

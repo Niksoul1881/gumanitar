@@ -26860,5 +26860,32 @@
     "coverage": {
       "H-35": "Происхождение и условия сбора ретроспективных интервью."
     }
+  },
+  {
+    "id": "P10-DWORKIN-LAWS-EMPIRE-ELMER",
+    "title": "Рональд Дворкин. Империя права, глава 1, Elmer’s Case",
+    "kind": "Философия права, фрагмент первоисточника",
+    "url": "https://www.filosoficas.unam.mx/~cruzparc/empire.pdf#page=29",
+    "coverage": {
+      "P-10": "Разногласие о том, какие правовые основания действуют, при согласии о тексте статута."
+    }
+  },
+  {
+    "id": "P10-DWORKIN-LAWS-EMPIRE-INTEGRITY",
+    "title": "Рональд Дворкин. Империя права, глава 7, The Chain Novel",
+    "kind": "Философия права, фрагмент первоисточника",
+    "url": "https://www.filosoficas.unam.mx/~cruzparc/empire.pdf#page=243",
+    "coverage": {
+      "P-10": "Модель коллективного романа, согласованность толкования с предыдущей практикой и обоснование."
+    }
+  },
+  {
+    "id": "P10-NY-RIGGS-PALMER",
+    "title": "New York Court of Appeals. Riggs v Palmer, 115 NY 506 (1889)",
+    "kind": "Судебное решение, первоисточник",
+    "url": "https://www.nycourts.gov/Reporter/archives/riggs_palmer.htm",
+    "coverage": {
+      "P-10": "Толкование статута, мотивы большинства и особое мнение судьи Грея."
+    }
   }
 ]
