@@ -29745,5 +29745,23 @@
     "coverage": {
       "H-35": "Модельное объяснение замедления через низкую взаимозаменяемость труда и капитала. Отличие накопления капитала от его предельной отдачи."
     }
+  },
+  {
+    "id": "H37-MCMILLAN-WHALLEY-ZHU-1989",
+    "title": "John McMillan, John Whalley and Lijing Zhu. The Impact of China's Economic Reforms on Agricultural Productivity Growth",
+    "kind": "исследовательская статья, аннотация издателя",
+    "url": "https://www.journals.uchicago.edu/doi/pdf/10.1086/261628",
+    "coverage": {
+      "H-37": "Различие между эффектами изменения цен и индивидуальных стимулов в росте сельскохозяйственной производительности после 1978 года."
+    }
+  },
+  {
+    "id": "H37-LIN-AER-1992-TABLE6-DISCUSSION",
+    "title": "Justin Yifu Lin. Rural Reforms and Agricultural Growth in China. Пояснение к таблице 6",
+    "kind": "исследовательская статья, авторский разбор разложения",
+    "url": "https://file.lianxh.cn/Refs/TE/Gong/Lin-1992-AER.pdf#page=15",
+    "coverage": {
+      "H-37": "Модельная оценка доли применения химических удобрений в приросте выпуска культур за 1978–1984 годы."
+    }
   }
 ]
