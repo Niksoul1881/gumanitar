@@ -26787,5 +26787,23 @@
     "coverage": {
       "D-09": "Доля домохозяйств-резидентов, живущих в собственном жилье, в 1990 и 2000 годах."
     }
+  },
+  {
+    "id": "X08-SPENCE-SEARCH-END-DYNASTY",
+    "title": "Джонатан Спенс. В поисках современного Китая, The End of the Dynasty, с. 253",
+    "kind": "Историческое исследование",
+    "url": "https://s3.amazonaws.com/arena-attachments/730720/178b495888f00f22effc0be03eae0936.pdf#page=349",
+    "coverage": {
+      "X-08": "Национализация железных дорог в 1911 году, спор о местных вложениях и реакция в Сычуани."
+    }
+  },
+  {
+    "id": "X08-FRUS-HUKUANG-LOAN",
+    "title": "Foreign Relations of the United States. Hukuang Railway Loan",
+    "kind": "Дипломатические документы и редакционная хронология",
+    "url": "https://history.state.gov/historicaldocuments/frus1912/ch12subch1",
+    "coverage": {
+      "X-08": "Переговоры, состав участков и заключение соглашения 20 мая 1911 года."
+    }
   }
 ]
