@@ -45,6 +45,7 @@ COVERAGE_REFS = {
     ("Джеймс Джойс", "Улисс"): ["JOYCE-ULYSSES"],
     ("Марсель Пруст", "По направлению к Свану"): ["L13-PROUST-SWANN-COMBRAY", "L13-PROUST-SWANN-MONCRIEFF"],
     ("Тимоти Снайдер", "О тирании"): ["P16-SNYDER-ON-TYRANNY-INSTITUTIONS"],
+    ("Тимоти Снайдер", "Кровавые земли"): ["H32-SNYDER-BLOODLANDS-PREFACE", "H32-SNYDER-BLOODLANDS-RESPONSE"],
     ("Тимоти Снайдер", "Дорога к несвободе"): ["P16-SNYDER-ROAD-TO-UNFREEDOM"],
     ("Энн Эпплбаум", "Закат демократии"): ["P16-APPLEBAUM-TWILIGHT-OF-DEMOCRACY"],
     ("Иван Крастев", "После Европы"): ["X15-KRASTEV-AFTER-EUROPE", "X15-KRASTEV-AFTER-EUROPE-CH1"],

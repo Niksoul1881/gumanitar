@@ -29502,5 +29502,23 @@
     "coverage": {
       "H-38": "Книжное издание и деление XX века на три периода."
     }
+  },
+  {
+    "id": "H32-SNYDER-BLOODLANDS-PREFACE",
+    "title": "Тимоти Снайдер. Кровавые земли, авторское предисловие",
+    "kind": "Авторская страница с выдержками из книги",
+    "url": "https://timothysnyder.wordpress.com/books-2/bloodlands/",
+    "coverage": {
+      "H-32": "Временной и территориальный охват, категории жертв и исключение погибших в бою."
+    }
+  },
+  {
+    "id": "H32-SNYDER-BLOODLANDS-RESPONSE",
+    "title": "Тимоти Снайдер. The Causes of the Holocaust",
+    "kind": "Contemporary European History, Cambridge University Press",
+    "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/CEC96708F2F6404BD409E32839B4FD21/S0960777312000094a.pdf/the-causes-of-the-holocaust.pdf",
+    "coverage": {
+      "H-32": "Авторское пояснение территориальной рамки книги и различения отдельных политик массовых убийств."
+    }
   }
 ]
