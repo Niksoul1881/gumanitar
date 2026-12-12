@@ -28294,5 +28294,32 @@
     "coverage": {
       "P-06": "Публикация Natural Right and History и границы вопроса о всеобщем моральном критерии."
     }
+  },
+  {
+    "id": "P14-STRAUSS-ON-TYRANNY",
+    "title": "Лео Штраус. О тирании",
+    "kind": "Книга, University of Chicago Press",
+    "url": "https://press.uchicago.edu/ucp/books/book/chicago/O/bo15288917.html",
+    "coverage": {
+      "P-14": "Издание комментария к «Гиерону» с возражениями Александра Кожева. Использован открытый фрагмент исследования Штрауса."
+    }
+  },
+  {
+    "id": "P14-STRAUSS-ON-TYRANNY-EXCERPT",
+    "title": "Лео Штраус. Отрывок из «О тирании»",
+    "kind": "Авторский фрагмент, Contemporary Thinkers",
+    "url": "https://contemporarythinkers.org/leo-strauss/book/on-tyranny/",
+    "coverage": {
+      "P-14": "Интерпретация частного разговора и реплик Симонида в связи с вопросом о законе и легитимности."
+    }
+  },
+  {
+    "id": "P14-XENOPHON-HIERO-7",
+    "title": "Ксенофонт. Гиерон, глава VII",
+    "kind": "Первичный текст в переводе Э. К. Марчанта, Perseus Digital Library",
+    "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0032.tlg008.perseus-eng2:7/",
+    "coverage": {
+      "P-14": "Обмен репликами Симонида и Гиерона о почестях, страхе, благодарности и добровольности, §§ 1–10."
+    }
   }
 ]
