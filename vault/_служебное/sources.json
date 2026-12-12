@@ -3424,11 +3424,11 @@
   },
   {
     "id": "COS-PREREG-PLAN",
-    "title": "Center for Open Science. Preregistration",
+    "title": "OSF Support. Registrations & Preregistrations",
     "kind": "методическое руководство",
-    "url": "https://www.cos.io/rpcb-v1",
+    "url": "https://help.osf.io/article/330-welcome-to-registrations",
     "coverage": {
-      "M-17": "Предварительная запись гипотез и анализа, отличие проверки от разведки."
+      "M-17": "Разделы Effective Practices и Templates and examples. Предварительная запись гипотез, измерений и анализа, ссылка на стандартную форму OSF."
     }
   },
   {
@@ -26055,6 +26055,15 @@
     "url": "https://www.ox.ac.uk/students/graduation/ceremonies/on-the-day",
     "coverage": {
       "A-16": "Официальный указатель брошюры и трансляций, если трансляция доступна."
+    }
+  },
+  {
+    "id": "M17-MICROSOFT-SRM-CAROUSEL",
+    "title": "Microsoft Research. Diagnosing Sample Ratio Mismatch in A/B Testing",
+    "kind": "Разбор эксперимента",
+    "url": "https://www.microsoft.com/en-us/research/articles/diagnosing-sample-ratio-mismatch-in-a-b-testing/",
+    "coverage": {
+      "M-17": "Раздел How Do SRMs Impact A/B Tests? Карусель MSN, исключение активных пользователей фильтром и смена направления оценки после исправления."
     }
   }
 ]
