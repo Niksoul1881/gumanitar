@@ -272,6 +272,7 @@ COVERAGE_REFS = {
     ("Сунь-цзы", "Искусство войны"): ["H01-SUNZI-CTEXT", "H01-SUNZI-DENMA"],
     ("Фёдор Достоевский", "Преступление и наказание"): ["DOST-CRIME-6-8"],
     ("Лев Толстой", "Анна Каренина"): ["L11-REV-REF-04"],
+    ("Лев Толстой", "Война и мир"): ["H03-TOLSTOY-WAR-PEACE-EPILOGUE", "H03-TOLSTOY-WAR-PEACE-VOL12"],
     ("Антон Чехов", "Студент"): ["L07-REV-REF-01"],
     ("Антон Чехов", "Вишнёвый сад"): ["CHEKHOV-ORCHARD-1", "L22-REV-REF-08", "L22-REV-REF-02"],
     ("Антон Чехов", "Остров Сахалин"): ["FEB-CHEKHOV-SAKHALIN-III"],
