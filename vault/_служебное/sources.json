@@ -29178,5 +29178,23 @@
     "coverage": {
       "H-01": "Книга III. Второй перевод того же рассказа о приглашении Проксена и совете Сократа."
     }
+  },
+  {
+    "id": "F15-DANTE-MONARCHIA",
+    "title": "Данте. Монархия, III.4",
+    "kind": "Латинский текст и английский перевод, Princeton Dante Project",
+    "url": "https://dante.princeton.edu/cgi-bin/dante/DispMinorWork.pl?REF=III+iv+1-22&TITLE=Mon",
+    "coverage": {
+      "F-15": "Книга III, глава 4. Образ двух светил, различение помощи и источника императорских полномочий."
+    }
+  },
+  {
+    "id": "F15-DANTE-MONARCHIA-END",
+    "title": "Данте. Монархия, III.16",
+    "kind": "Латинский текст и английский перевод, Princeton Dante Project",
+    "url": "https://dante.princeton.edu/cgi-bin/dante/DispMinorWork.pl?REF=III+xvi+1-18&TITLE=Mon",
+    "coverage": {
+      "F-15": "Книга III, глава 16. Две цели, разные задачи императора и Папы и основание светской власти."
+    }
   }
 ]
