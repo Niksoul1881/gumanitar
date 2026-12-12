@@ -29,9 +29,13 @@ AUTHOR_ALIASES = {
 }
 
 
-# Explicit choices for original entries that name a topic but omit a title.
+# Works used in chapters for original entries that name a topic or group
+# without listing individual titles.
 UNTITLED_READING = {
-    "**Леопольд фон Ранке** — методология (общее представление)": "Истории романских и германских народов",
+    "**Леопольд фон Ранке** — методология (общее представление)": ("Истории романских и германских народов",),
+    "Достоевский — полное собрание романов (если не прочитано ранее)": ("Братья Карамазовы", "Преступление и наказание"),
+    "Чехов — рассказы и пьесы": ("Студент", "Вишнёвый сад"),
+    "**Ли Куан Ю** — мемуары (если не прочитано)": ("Из третьего мира в первый",),
 }
 
 
@@ -44,8 +48,7 @@ def referenced_books(entry, books):
     label = between_bold[1] if between_bold else entry.partition(" — ")[0]
     subject = normalize(AUTHOR_ALIASES.get(label, label))
     titles = {normalize(value) for value in re.findall(r"«([^»]+)»", entry)}
-    if entry in UNTITLED_READING:
-        titles.add(normalize(UNTITLED_READING[entry]))
+    titles.update(normalize(work) for work in UNTITLED_READING.get(entry, ()))
     for book in books:
         author = normalize(book["author"])
         title = book["title"]
