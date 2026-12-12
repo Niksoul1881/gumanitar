@@ -30025,5 +30025,14 @@
     "coverage": {
       "P-09": "Статья 9, п. 4: различие прекращения нарушения, санкций и обязательств предложить меры возмещения в сфере регламента."
     }
+  },
+  {
+    "id": "P11-OECD-JRC-COMPOSITE-INDICATORS",
+    "title": "Handbook on Constructing Composite Indicators: Methodology and User Guide",
+    "kind": "методическое руководство",
+    "url": "https://www.oecd.org/en/publications/handbook-on-constructing-composite-indicators-methodology-and-user-guide_9789264043466-en.html",
+    "coverage": {
+      "P-11": "Выбор способа агрегации, допустимость компенсации и чувствительность к методическим решениям; порог в главе учебный."
+    }
   }
 ]
