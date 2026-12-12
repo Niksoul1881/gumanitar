@@ -26833,5 +26833,32 @@
     "coverage": {
       "P-20": "Объём выпуска, местные доверенные лица и размер залога."
     }
+  },
+  {
+    "id": "H35-FITZPATRICK-HARD-TIMES-PRICES",
+    "title": "Шейла Фицпатрик. Повседневный сталинизм, глава 2, Shopping as a Survival Skill",
+    "kind": "Историческое исследование, фрагмент",
+    "url": "https://openeclass.uom.gr/modules/document/file.php/UNI360/Sheila%20Fitzpatrick%20-%20Everyday%20Stalinism_%20Ordinary%20Life%20in%20Extraordinary%20Times_%20Soviet%20Russia%20in%20the%201930s%20-Oxford%20University%20Press%2C%20USA%20%282000%29.pdf#page=73",
+    "coverage": {
+      "H-35": "Обычные и коммерческие государственные магазины. Пример цен на брюки в 1931 году."
+    }
+  },
+  {
+    "id": "H35-FITZPATRICK-HARD-TIMES-QUEUES",
+    "title": "Шейла Фицпатрик. Повседневный сталинизм, начало главы 2",
+    "kind": "Историческое исследование, фрагмент",
+    "url": "https://openeclass.uom.gr/modules/document/file.php/UNI360/Sheila%20Fitzpatrick%20-%20Everyday%20Stalinism_%20Ordinary%20Life%20in%20Extraordinary%20Times_%20Soviet%20Russia%20in%20the%201930s%20-Oxford%20University%20Press%2C%20USA%20%282000%29.pdf#page=56",
+    "coverage": {
+      "H-35": "Очереди, непредсказуемость поставок и помощь через знакомства."
+    }
+  },
+  {
+    "id": "H35-HARVARD-SOVIET-INTERVIEWS",
+    "title": "Harvard University Library. Harvard Project on the Soviet Social System",
+    "kind": "Путеводитель по архивным интервью",
+    "url": "https://guides.library.harvard.edu/soviethistoryarchives/hpsss",
+    "coverage": {
+      "H-35": "Происхождение и условия сбора ретроспективных интервью."
+    }
   }
 ]
