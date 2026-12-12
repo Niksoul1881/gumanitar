@@ -3,6 +3,7 @@ import hashlib
 import unicodedata
 
 COVERAGE_REFS = {
+    ("Даниэль Канеман", "Думай медленно... решай быстро"): ["K04-KAHNEMAN-THINKING-FAST-SLOW-CH1"],
     ("Вергилий", "Энеида"): ["L02-VIRGIL-AENEID-II-1-56"],
     ("Эсхил", "Орестея"): ["L09-AESCHYLUS-EUMENIDES-VOTE"],
     ("Мишель де Монтень", "Опыты"): ["A02-MONTAIGNE-ESSAYS-OF-CANNIBALS"],
