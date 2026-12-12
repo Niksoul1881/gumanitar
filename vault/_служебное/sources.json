@@ -28971,5 +28971,32 @@
     "coverage": {
       "G-24": "Документ № 1, дополнительная статья к монетной конвенции, регистрация 5 июля 1920 года."
     }
+  },
+  {
+    "id": "H01-SUNZI-CTEXT",
+    "title": "Сунь-цзы. Искусство войны",
+    "kind": "Китайский текст. Цифровое издание Chinese Text Project",
+    "url": "https://ctext.org/art-of-war",
+    "coverage": {
+      "H-01": "Оглавление и переданная версия текста для сравнения с описанием находки."
+    }
+  },
+  {
+    "id": "H01-SUNZI-DENMA",
+    "title": "Denma Translation Group. The Art of War, описание научного аппарата",
+    "kind": "Научный аппарат издания, Bowdoin College",
+    "url": "https://learn.bowdoin.edu/suntzu/overview.html",
+    "coverage": {
+      "H-01": "Три версии текста, варианты чтения и оценка покрытия бамбуковой рукописи."
+    }
+  },
+  {
+    "id": "H01-SUNZI-YINQUESHAN",
+    "title": "Victor H. Mair. Soldierly Methods",
+    "kind": "Sino-Platonic Papers, № 178, 2008",
+    "url": "https://sino-platonic.org/complete/spp178_art_of_war.pdf#page=23",
+    "coverage": {
+      "H-01": "Раздел о находке в Иньцюэшане, датировке погребений и двух группах текстов."
+    }
   }
 ]
