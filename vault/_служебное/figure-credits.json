@@ -383,6 +383,13 @@
     "rightsUrl": "https://www.naturalearthdata.com/about/terms-of-use/",
     "rightsScope": "source-only"
   },
+  "X-16-cantino.png": {
+    "kind": "reproduction",
+    "credit": "Неизвестный португальский картограф, 1502 · Biblioteca Estense Universitaria, Модена",
+    "url": "https://commons.wikimedia.org/wiki/File:Cantino_planisphere_%281502%29.jpg",
+    "license": "Общественное достояние",
+    "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
   "X-16-mpk1426.png": {
     "kind": "illustrative",
     "credit": "The National Archives, MPK1/426 · Королевское географическое общество, пометы Сайкса и Пико",

@@ -89,6 +89,21 @@
       }
     ]
   },
+  "X-16-cantino.png": {
+    "original": "3c4e640dc8707c59a30b1becc5ab7da9e7aeecbb083ed931adc22419919efe13",
+    "variants": [
+      {
+        "file": "X-16-cantino-6efc2e406a4b-480.webp",
+        "width": 480,
+        "sha256": "ab1d82e5747c16ff90688c760bda47febf8dd553bbc2fa445788054a998491d4"
+      },
+      {
+        "file": "X-16-cantino-6efc2e406a4b-1920.webp",
+        "width": 1920,
+        "sha256": "c244af683faf08ec77c44d28d40f712041cb2f065a27bd2f32dce6232989d1be"
+      }
+    ]
+  },
   "X-16-mpk1426.png": {
     "original": "5260c7b2f29513c05fadd6352f583afde0d5512b8805126a5986f08dc85668e2",
     "variants": [

@@ -28500,6 +28500,7 @@
     "url": "https://plato.stanford.edu/entries/schmitt/",
     "coverage": {
       "P-05": "Концепция исключения, дискуссия о Веймарской конституции и политическая биография Шмитта.",
+      "X-16": "Раздел о пространственном порядке, присвоении земли и тезисах «Номоса Земли».",
       "P-13": "Раздел о публичном характере различения друга и врага."
     }
   },
@@ -28573,6 +28574,42 @@
     "url": "https://erskinemay.parliament.uk/section/5986/the-official-opposition",
     "coverage": {
       "P-13": "Предшествующая практика, признание в 1937 году и роль теневого кабинета."
+    }
+  },
+  {
+    "id": "X16-SCHMITT-NOMOS-EARTH",
+    "title": "Карл Шмитт. Номос Земли",
+    "kind": "Книга, Telos Press",
+    "url": "https://www.telospress.com/store/-p17898060",
+    "coverage": {
+      "X-16": "Часть II, раздел о первых глобальных линиях. Разграничение притязаний между европейскими коронами."
+    }
+  },
+  {
+    "id": "X16-TORDESILLAS-TREATY-1494",
+    "title": "Тордесильясский договор от 7 июня 1494 года",
+    "kind": "Первичный документ, английский перевод Avalon Project",
+    "url": "https://avalon.law.yale.edu/15th_century/mod001.asp",
+    "coverage": {
+      "X-16": "Измерение линии от островов Зелёного Мыса, соглашение корон и процедура установления линии."
+    }
+  },
+  {
+    "id": "X16-CANTINO-SMARTHISTORY",
+    "title": "Smarthistory. The Cantino Planisphere",
+    "kind": "Искусствоведческий разбор карты",
+    "url": "https://smarthistory.org/cantino-planisphere/",
+    "coverage": {
+      "X-16": "Дата 1502, изображение линии Тордесильяса и описание отдельных частей карты."
+    }
+  },
+  {
+    "id": "X16-CANTINO-COMMONS",
+    "title": "Планисфера Кантино 1502 года",
+    "kind": "Репродукция карты, Wikimedia Commons, общественное достояние",
+    "url": "https://commons.wikimedia.org/wiki/File:Cantino_planisphere_%281502%29.jpg",
+    "coverage": {
+      "X-16": "Неизвестный португальский картограф. Хранение оригинала в Biblioteca Estense Universitaria, Модена."
     }
   }
 ]
