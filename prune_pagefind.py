@@ -8,6 +8,7 @@ import subprocess
 
 ROOT = Path(__file__).resolve().parent
 REVISION = re.compile(r"[0-9a-f]{12}\Z")
+CATALOGUE_INDEX = re.compile(r'"fullText"\s*:\s*"pagefind/([0-9a-f]{12})/pagefind\.js"')
 RECENT = 12
 
 def eligible(path, index_root):
@@ -36,12 +37,12 @@ def remove_old_indexes(site, active, previous="", keep_recent=RECENT, apply=Fals
     keep = {active}
     if REVISION.fullmatch(previous) and eligible(index_root / previous, index_root):
         keep.add(previous)
-    # The current pointer and committed pointers define recency. Directory mtimes
-    # are not meaningful after a clone, checkout, or restore.
+    # The published catalogue points readers to their index revision. The build
+    # pointer can lag a catalogue, and directory mtimes can change on checkout.
     recent = set()
     try:
         log = subprocess.check_output(
-            ["git", "log", "-n", str(keep_recent * 3), "--format=%H", "--", "site/pagefind-current.txt"],
+            ["git", "log", "-n", str(keep_recent * 3), "--format=%H", "--", "site/catalogue.js"],
             cwd=site.parent,
             stderr=subprocess.DEVNULL,
             text=True,
@@ -50,13 +51,17 @@ def remove_old_indexes(site, active, previous="", keep_recent=RECENT, apply=Fals
         for commit in log:
             if len(recent) >= keep_recent:
                 break
-            ref = subprocess.check_output(
-                ["git", "show", f"{commit}:site/pagefind-current.txt"],
+            catalogue = subprocess.check_output(
+                ["git", "show", f"{commit}:site/catalogue.js"],
                 cwd=site.parent,
                 stderr=subprocess.DEVNULL,
                 text=True,
-                encoding="ascii",
-            ).strip()
+                encoding="utf-8",
+            )
+            match = CATALOGUE_INDEX.search(catalogue)
+            if not match:
+                continue
+            ref = match[1]
             # The active index is already protected. Counting it here would
             # retire one additional older bundle as soon as the release is committed.
             if ref != active and REVISION.fullmatch(ref) and eligible(index_root / ref, index_root):
@@ -65,7 +70,7 @@ def remove_old_indexes(site, active, previous="", keep_recent=RECENT, apply=Fals
         print("Pagefind history unavailable; leaving existing indexes unchanged.")
         return []
     if not recent:
-        print("No committed Pagefind pointers found; leaving existing indexes unchanged.")
+        print("No committed catalogue indexes found; leaving existing indexes unchanged.")
         return []
     keep.update(recent)
     stale = sorted(
