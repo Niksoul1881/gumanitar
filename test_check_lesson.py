@@ -49,6 +49,15 @@ class BenchmarkVisualExceptionTests(unittest.TestCase):
         self.assertNotIn("invalid-field:теги", flags)
         self.assertNotIn("invalid-field:статус_источников", flags)
 
+    def test_review_card_count_matches_master_prompt(self):
+        chapter = self.inspect_sample("O-10", self.markdown)
+        self.assertEqual(chapter["cards"], 10)
+        self.assertNotIn("check-cards", chapter["issues"])
+        add_card = "\n- Как проверить учебный случай? :: Повторно собрать исходные данные.\n"
+        expanded = self.inspect_sample("O-10", self.markdown + add_card)
+        self.assertEqual(expanded["cards"], 11)
+        self.assertIn("check-cards", expanded["issues"])
+
     def test_hidden_comment_does_not_change_metrics(self):
         base = self.inspect_sample("O-10", self.markdown)
         modified = self.markdown + "\n<!-- " + "добавленное слово " * 120 + "\n**Задание 21.**\n-->\n"
