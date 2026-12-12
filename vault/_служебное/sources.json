@@ -25705,5 +25705,14 @@
     "coverage": {
       "L-20": "С. 854–856, рис. 1–3. Выбор без счётчиков, параллельные группы, концентрация скачиваний и разброс долей."
     }
+  },
+  {
+    "id": "O01-CHANDLER-SWELLER-1991",
+    "title": "Chandler, Sweller (1991). Cognitive Load Theory and the Format of Instruction",
+    "kind": "Научная статья",
+    "url": "https://mrbartonmaths.com/resourcesnew/8.%20Research/Explicit%20Instruction/Cognitive%20Load%20Theory%20and%20the%20Format%20of%20Instruction.pdf",
+    "coverage": {
+      "O-01": "Эксперимент 1, с. 298–304, табл. 2. Разнесённые и объединённые инструкции, средние баллы первого письменного теста, ограничения измерения нагрузки."
+    }
   }
 ]
