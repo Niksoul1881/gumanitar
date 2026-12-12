@@ -17484,11 +17484,11 @@
   },
   {
     "id": "A16-OBS-01",
-    "title": "Оксфордский университет. Описание и трансляция церемоний присуждения степени",
+    "title": "Оксфордский университет. Degree Ceremony Brochure",
     "kind": "Первичный источник",
-    "url": "https://podcasts.ox.ac.uk/odc-livestream",
+    "url": "https://assets-oxweb.admin.ox.ac.uk/2026-04/Degree_ceremony_online_brochure%20low-res.pdf#page=5",
     "coverage": {
-      "A-16": "Опубликованный сценарий, роли, очередность и перемена языка."
+      "A-16": "Раздел The ceremony. Рассадка, вступление на английском, переход на латынь и порядок представления степеней."
     }
   },
   {
@@ -17497,7 +17497,7 @@
     "kind": "Регламент",
     "url": "https://www.ox.ac.uk/about/how-we-are-run/governance-finance/legislation/congregation-regulations-3-of-2002",
     "coverage": {
-      "A-16": "Институциональные условия присуждения степени, включая отсутствие кандидата."
+      "A-16": "Часть 3, пункты 3.11, 3.16, 3.17 и 3.20. Оглашение имён, допуск лично, присуждение в отсутствие и особые дни."
     }
   },
   {
@@ -26046,6 +26046,15 @@
     "url": "https://openstax.org/books/introduction-philosophy/pages/5-5-informal-fallacies",
     "coverage": {
       "O-04": "Подраздел False Dichotomy. Проверка полноты и взаимного исключения вариантов."
+    }
+  },
+  {
+    "id": "A16-OXFORD-CEREMONY-DAY",
+    "title": "Оксфордский университет. On the day",
+    "kind": "Справка",
+    "url": "https://www.ox.ac.uk/students/graduation/ceremonies/on-the-day",
+    "coverage": {
+      "A-16": "Официальный указатель брошюры и трансляций, если трансляция доступна."
     }
   }
 ]
