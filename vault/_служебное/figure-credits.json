@@ -4270,5 +4270,18 @@
         "url": "https://www.ecb.europa.eu/stats/ecb_statistics/governance_and_quality_framework/html/usage_policy.en.html"
       }
     ]
+  },
+  "O-09-tablet.png": {
+    "kind": "reproduction",
+    "credit": "The Metropolitan Museum of Art · табличка 86.11.245. Преобразовано в PNG без кадрирования.",
+    "url": "https://www.metmuseum.org/art/collection/search/321821",
+    "license": "Изображение из The Met Open Access опубликовано на условиях CC0 1.0.",
+    "rightsUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "references": [
+      {
+        "label": "Программа The Met Open Access",
+        "url": "https://www.metmuseum.org/hubs/open-access"
+      }
+    ]
   }
 }

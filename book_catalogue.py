@@ -3,6 +3,7 @@ import hashlib
 import unicodedata
 
 COVERAGE_REFS = {
+    ("Дэвид Грэбер", "Долг: первые 5000 лет истории"): ["O09-GRAEBER-DEBT-II"],
     ("Фернан Бродель", "Материальная цивилизация, экономика и капитализм, XV–XVIII вв."): ["H21-BRAUDEL-WHEELS-CIRCUITS"],
     ("Эдвард Саид", "Ориентализм"): ["A14-SAID-ORIENTALISM-INTRO"],
     ("Александр Вендт", "Социальная теория международной политики"): ["G02-WENDT-SOCIAL-THEORY-VII"],
