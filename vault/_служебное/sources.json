@@ -29845,5 +29845,14 @@
     "coverage": {
       "S-06": "Рандомизация прикреплённого отчёта о навыках, оценка изменения доли приглашений примерно на один процентный пункт."
     }
+  },
+  {
+    "id": "E02-NYC-DOT-OFF-HOUR-DELIVERIES-2024",
+    "title": "NYC DOT. New Incentives to Reduce Truck Deliveries During Busiest Hours and Fight Congestion, 2024",
+    "kind": "официальное объявление программы",
+    "url": "https://www.nyc.gov/html/dot/html/pr2024/reduce-truck-deliveries.shtml",
+    "coverage": {
+      "E-02": "Перенос поставок из часов пик и поддержка малошумных средств разгрузки. Объявление даёт устройство меры, для оценки результата нужны наблюдения."
+    }
   }
 ]
