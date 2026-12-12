@@ -29854,5 +29854,14 @@
     "coverage": {
       "E-02": "Перенос поставок из часов пик и поддержка малошумных средств разгрузки. Объявление даёт устройство меры, для оценки результата нужны наблюдения."
     }
+  },
+  {
+    "id": "E03-ANGRIST-GRADDY-IMBENS-FULTON-2000",
+    "title": "Joshua Angrist, Kathryn Graddy and Guido Imbens. The Interpretation of Instrumental Variables Estimators in Simultaneous Equations Models with an Application to the Demand for Fish",
+    "kind": "исследовательская статья, аннотация издателя",
+    "url": "https://academic.oup.com/restud/article-abstract/67/3/499/1547484",
+    "coverage": {
+      "E-03": "Оценка оптового спроса на свежую рыбу по данным рынка Fulton и использование погоды в море для отделения сдвига предложения."
+    }
   }
 ]
