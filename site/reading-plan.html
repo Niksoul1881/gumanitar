@@ -16,7 +16,9 @@
 .plan-header a,.plan-jumps a,.plan-coverage a {display:inline-flex;align-items:center;min-height:44px}
 .plan-intro {max-width:62ch}
 .plan-body {display:grid;grid-template-columns:minmax(0,1fr);gap:clamp(1.5rem,5vw,4rem);align-items:start}
-.plan-jumps {display:block}
+.plan-jumps {display:block;margin:0;padding:0}
+.plan-jumps summary {display:list-item;align-content:center;min-height:44px;font-weight:650}
+.plan-jumps nav {display:block}
 .plan-jumps ol {margin:0;padding:0;list-style:none}
 .plan-jumps a {line-height:1.35}
 .plan-body h2 {font:700 clamp(1.4rem,3.8vw,2.1rem)/1.18 Literata,Georgia,serif}
@@ -40,9 +42,10 @@
 </header>
 <main id="plan-main" tabindex="-1">
 <h1 class="screen-title">Исходный список чтения</h1>
-<p class="plan-intro">199 позиций в 12 частях. У 40 позиций есть ссылки на использованные в главах фрагменты. Одна позиция может включать несколько произведений.</p>
+<p class="plan-intro">199 позиций в 12 частях. У 42 позиций есть ссылки на использованные в главах фрагменты. Одна позиция может включать несколько произведений.</p>
 <div class="plan-body">
-<nav class="plan-jumps" aria-label="Части списка"><ol><li><a href="#part-i">I. Фундамент — античность и классика</a></li><li><a href="#part-ii">II. Средневековье и раннее новое время</a></li><li><a href="#part-iii">III. Эпоха просвещения и революций</a></li><li><a href="#part-iv">IV. XIX век — идеологии и великие проекты</a></li><li><a href="#part-v">V. XX век — катастрофа, переосмысление, новый порядок</a></li><li><a href="#part-vi">VI. История — ключевые работы</a></li><li><a href="#part-vii">VII. Экономика и политэкономия</a></li><li><a href="#part-viii">VIII. Право и конституционализм</a></li><li><a href="#part-ix">IX. Социология и антропология</a></li><li><a href="#part-x">X. Риторика, язык, коммуникация</a></li><li><a href="#part-xi">XI. Литература как инструмент мышления</a></li><li><a href="#part-xii">XII. Современность и актуальная повестка</a></li></ol></nav>
+<details class="plan-jumps"><summary>Части списка</summary>
+<nav aria-label="Части списка"><ol><li><a href="#part-i">I. Фундамент — античность и классика</a></li><li><a href="#part-ii">II. Средневековье и раннее новое время</a></li><li><a href="#part-iii">III. Эпоха просвещения и революций</a></li><li><a href="#part-iv">IV. XIX век — идеологии и великие проекты</a></li><li><a href="#part-v">V. XX век — катастрофа, переосмысление, новый порядок</a></li><li><a href="#part-vi">VI. История — ключевые работы</a></li><li><a href="#part-vii">VII. Экономика и политэкономия</a></li><li><a href="#part-viii">VIII. Право и конституционализм</a></li><li><a href="#part-ix">IX. Социология и антропология</a></li><li><a href="#part-x">X. Риторика, язык, коммуникация</a></li><li><a href="#part-xi">XI. Литература как инструмент мышления</a></li><li><a href="#part-xii">XII. Современность и актуальная повестка</a></li></ol></nav></details>
 <div><section id="part-i" aria-labelledby="part-i-title">
 <h2 id="part-i-title">I. Фундамент — античность и классика</h2>
 <h3>1.1. Древнегреческая мысль</h3>
@@ -57,8 +60,10 @@
 <div class="plan-coverage">Разборы в главах · <a href="./#book-4d4a98d74da7">История Пелопоннесской войны</a></div>
 </li>
 <li><strong>Геродот</strong> — «История»
+<div class="plan-coverage">Разборы в главах · <a href="./#book-57c01665c5a5">История</a></div>
 </li>
 <li><strong>Плутарх</strong> — «Сравнительные жизнеописания» (хотя бы Александр, Цезарь, Перикл, Алкивиад)
+<div class="plan-coverage">Разборы в главах · <a href="./#book-3cd955e289f0">Сравнительные жизнеописания</a></div>
 </li>
 <li><strong>Ксенофонт</strong> — «Анабасис», «Киропедия»
 </li>
@@ -598,5 +603,6 @@
 </section></div>
 </div>
 </main>
+<script>if (matchMedia('(min-width: 850px)').matches) document.querySelector('.plan-jumps').open = true;</script>
 </body>
 </html>

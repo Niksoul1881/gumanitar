@@ -26065,5 +26065,23 @@
     "coverage": {
       "M-17": "Раздел How Do SRMs Impact A/B Tests? Карусель MSN, исключение активных пользователей фильтром и смена направления оценки после исправления."
     }
+  },
+  {
+    "id": "H06-PLUTARCH-AGIS",
+    "title": "Плутарх. Агис, 8–11 и 13 (LacusCurtius)",
+    "kind": "Первичный текст в переводе",
+    "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Agis%2A.html#8",
+    "coverage": {
+      "H-06": "Внесение предложения через эфора, обсуждение в собрании, отклонение старейшинами и позднейшая судьба двух мер."
+    }
+  },
+  {
+    "id": "H06-HERODOTUS-III-80-82",
+    "title": "Геродот. История, III.80–82 (LacusCurtius)",
+    "kind": "Первичный текст в переводе",
+    "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Herodotus/3c%2A.html#80",
+    "coverage": {
+      "H-06": "Доводы Отана, Мегабиза и Дария о жребии, отчётности и формах верховной власти."
+    }
   }
 ]
