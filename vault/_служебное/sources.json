@@ -28023,5 +28023,41 @@
     "coverage": {
       "S-08": "Статьи 2–3. Учреждение организаций по выбору и свободное избрание представителей."
     }
+  },
+  {
+    "id": "G12-WALLERSTEIN-WORLD-SYSTEM-I",
+    "title": "Иммануил Валлерстайн. Мир-система Модерна, том I",
+    "kind": "Монография, университетское издательство",
+    "url": "https://www.ucpress.edu/ebook/9780520948570/the-modern-world-system-i",
+    "coverage": {
+      "G-12": "Первый том о происхождении европейской мир-экономики. Глава 2 о разделении труда в период около 1450–1640 годов."
+    }
+  },
+  {
+    "id": "G12-WALLERSTEIN-DIVISION-OF-LABOR",
+    "title": "Иммануил Валлерстайн. The New European Division of Labor: c. 1450–1640",
+    "kind": "Глава монографии, академическое издание",
+    "url": "https://www.jstor.org/stable/10.1525/j.ctt1pnrj9.9",
+    "coverage": {
+      "G-12": "С. 66–130 в издании University of California Press. Региональная специализация и разное устройство труда."
+    }
+  },
+  {
+    "id": "G12-GUZOWSKI-GRAIN",
+    "title": "Пётр Гузовский. The influence of exports on grain production on Polish royal demesnes in the second half of the sixteenth century",
+    "kind": "Исследование исторических обследований и торговых записей",
+    "url": "https://bahs.org.uk/AGHR/ARTICLES/59_212_Guzowski.pdf#page=10",
+    "coverage": {
+      "G-12": "С. 320–322 и 326. Состав вывоза 1565 года, доля обследованных хозяйств с отправками и оценка доли экспорта в общем выпуске хлебного зерна."
+    }
+  },
+  {
+    "id": "G12-BRENNER-AGRARIAN",
+    "title": "Роберт Бреннер. Agrarian Class Structure and Economic Development in Pre-Industrial Europe",
+    "kind": "Историческое исследование, Past & Present 70",
+    "url": "https://doi.org/10.1093/past/70.1.30",
+    "coverage": {
+      "G-12": "Сопоставление зерновой торговли при разных возможностях крестьян и землевладельцев распоряжаться продукцией."
+    }
   }
 ]
