@@ -2123,7 +2123,19 @@ function bookCard(b, full){
    const chapters=el('ul',''), sources=el('ul','');
    for(const id of b.chapters){const li=el('li','');li.append(topicLink(id,id+' · '+byId.get(id).title));chapters.append(li);}
    for(const id of b.sources){
-    const li=el('li','');li.append(sourceRef(id));sources.append(li);
+    const item=el('li','');
+    item.append(sourceRef(id));
+    const notes=Object.entries(b.coverage?.[id]||{});
+    if(notes.length){
+     const passages=el('ul','');
+     for(const [chapter,note] of notes){
+      const passage=el('li','');
+      passage.append(topicLink(chapter,chapter),document.createTextNode(' · '+note));
+      passages.append(passage);
+     }
+     item.append(passages);
+    }
+    sources.append(item);
    }
    card.append(el('h3','Где разобраны фрагменты'),chapters,el('h3','Какие издания и фрагменты использованы'),sources);
   }else card.append(el('p','Запись перенесена из программы чтения. Прямых связей с главами пока нет.'));
