@@ -10,6 +10,7 @@ import hashlib
 import json
 import re
 from book_catalogue import book_catalogue
+from reading_plan import PLAN_PATH, reading_plan_html
 from diagram_pipeline import diagram_markdown
 from chapter_catalogue import load_catalogue, chapter_description, _scalar
 
@@ -378,7 +379,8 @@ payloads = {"review": write_payload("review", cards), "sources": write_payload("
                                                     [source_by_id[src]["title"] for src in chart["sources"]]]
                                                    for id, chart in charts.items()])}
 term_index = [{k: t[k] for k in ("id", "title", "en", "area")} for t in terms]
-payloads["books"] = write_payload("books", book_catalogue(source_by_id, areas, records))
+books = book_catalogue(source_by_id, areas, records)
+payloads["books"] = write_payload("books", books)
 debates = json.loads((vault / "_служебное/debates.json").read_text(encoding="utf-8"))
 assert len({d["id"] for d in debates}) == len(debates)
 for debate in debates:
@@ -530,7 +532,8 @@ def breadcrumb(entries):
     }
 
 home_crumb = ("Элитный гуманитарий", public_base)
-urls = [public_base]
+urls = [public_base, public_base + PLAN_PATH]
+(site_dir / PLAN_PATH).write_text(reading_plan_html(vault, books, public_base), encoding="utf-8")
 area_dir = site_dir / "area"
 area_dir.mkdir(exist_ok=True)
 def initial_prerequisite(record, seen):
@@ -734,7 +737,7 @@ vault_review.write_bytes(review_export.read_bytes())
 
 # Fingerprint the offline core so updated chapters install as one new edition.
 offline = hashlib.sha256()
-for name in ("index.html", "app.js", "style.css", "catalogue.js", "review.tsv",
+for name in ("index.html", "app.js", "style.css", "catalogue.js", "review.tsv", PLAN_PATH,
              "manifest.webmanifest", "icons/atlas.svg", "assets/atlas-land.svg", "assets/atlas-europe-1914.svg", "assets/atlas-europe-1924.svg", "assets/atlas-europe-1950.svg", "assets/atlas-europe-1993.svg", "fonts/inter-ru-en.woff2", "fonts/literata-ru-en.woff2", "sw.js"):
     offline.update((root / "site" / name).read_bytes().replace(b"\r\n", b"\n"))
 for area_page in sorted(area_dir.glob("*.html")):

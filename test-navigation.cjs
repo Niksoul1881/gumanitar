@@ -378,7 +378,7 @@ assert(direct.includes('/read/A-02.html'));
 assert(direct.includes('src="../app.js"'));
 assert(direct.includes('"LearningResource"'));
 const sitemapEntries=[...fs.readFileSync('site/sitemap.xml','utf8').matchAll(/<loc>https:\/\/niksoul1881\.github\.io\/gumanitar\/([^<]*)<\/loc>/g)].map(m=>m[1]);
-assert.deepEqual(sitemapEntries.sort(),['',...Object.keys(env.window.CATALOGUE.chapters).map(id=>'read/'+id+'.html'),...Object.keys(env.window.CATALOGUE.areas).map(id=>'area/'+id+'.html')].sort());
+assert.deepEqual(sitemapEntries.sort(),['','reading-plan.html',...Object.keys(env.window.CATALOGUE.chapters).map(id=>'read/'+id+'.html'),...Object.keys(env.window.CATALOGUE.areas).map(id=>'area/'+id+'.html')].sort());
 location.pathname='/gumanitar/read/A-02.html';location.hash='';handlers.hashchange();
 assert.equal(get('chapter').hidden,false);
 assert.equal(get('lesson-permalink').href,'read/A-02.html');

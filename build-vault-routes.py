@@ -9,6 +9,7 @@ from urllib.parse import quote, unquote
 
 from book_catalogue import book_catalogue
 from chapter_catalogue import TOPIC_ID, load_catalogue
+from reading_plan import PLAN_SOURCE
 
 VAULT = Path(__file__).resolve().parent / "vault"
 START = Path("00_Старт/Старт.md")
@@ -65,7 +66,8 @@ def reference_pages(vault, chapter_link, areas, records):
                         f"{chapter_link(event['chapter'])} · {source_link(event['source'])}")
     books = ["# Указатель книг", "", back, "",
              "Здесь перечислены произведения и документы, которые разбираются в главах. "
-             "Под каждым произведением указано, какой фрагмент материала использован.", ""]
+             "Под каждым произведением указано, какой фрагмент материала использован.", "",
+             link("Исходный список чтения", PLAN_SOURCE), ""]
     for book in book_catalogue(sources, areas, records):
         author = f"{book['author']}. " if book["author"] else ""
         books += [f"## {author}{book['title']}", ""]
