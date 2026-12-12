@@ -30061,5 +30061,14 @@
     "coverage": {
       "P-15": "Неполные подтипы: явное указание отсутствующего признака и предупреждение против чрезмерного расширения понятий."
     }
+  },
+  {
+    "id": "P16-BOESE-DEMOCRATIC-RESILIENCE-2020",
+    "title": "Deterring Dictatorship: Explaining Democratic Resilience since 1900",
+    "kind": "первичная эмпирическая работа",
+    "url": "https://v-dem.net/media/publications/wp_101_final.pdf#page=5",
+    "coverage": {
+      "P-16": "Введение: свобода выражения, гражданское общество и независимый контроль как измерения постепенного отката."
+    }
   }
 ]
