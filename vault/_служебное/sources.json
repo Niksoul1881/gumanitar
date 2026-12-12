@@ -27752,5 +27752,32 @@
     "coverage": {
       "E-17": "Раздел 13, с. 142–143. Лимит федеральной подписки, допустимые бумаги и лимиты отдельных штатов."
     }
+  },
+  {
+    "id": "X20-CARO-MASTER-SENATE",
+    "title": "Роберт Каро. Master of the Senate",
+    "kind": "Политическая биография, страница автора",
+    "url": "https://www.robertcaro.org/master-of-the-senate",
+    "coverage": {
+      "X-20": "Том III биографии Линдона Джонсона. Работа лидера большинства и прохождение закона 1957 года."
+    }
+  },
+  {
+    "id": "X20-CARO-1957-EXCERPT",
+    "title": "Роберт Каро. LBJ Goes for Broke",
+    "kind": "Опубликованный отрывок биографии",
+    "url": "https://www.smithsonianmag.com/history/lbj-goes-for-broke-64104277/",
+    "coverage": {
+      "X-20": "Эпизод с предложением Фрэнка Чёрча, поправка о присяжных и два отдельных голосования."
+    }
+  },
+  {
+    "id": "X20-CIVIL-RIGHTS-ACT-1957",
+    "title": "Civil Rights Act of 1957. Public Law 85-315",
+    "kind": "Исторический документ, подписанный закон",
+    "url": "https://www.senate.gov/artandhistory/history/resources/pdf/Civil_Rights_Act_1957.pdf#page=5",
+    "coverage": {
+      "X-20": "Разделы 151–152. Участие присяжных и требования к федеральным присяжным. Подпись и дата на следующей странице."
+    }
   }
 ]

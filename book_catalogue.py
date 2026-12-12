@@ -3,6 +3,7 @@ import hashlib
 import unicodedata
 
 COVERAGE_REFS = {
+    ("Роберт Каро", "Master of the Senate"): ["X20-CARO-MASTER-SENATE"],
     ("Рон Черноу", "Александр Гамильтон"): ["E17-CHERNOW-ALEXANDER-HAMILTON"],
     ("Андрей Зубов", "История России. XX век"): ["H16-ZUBOV-RUSSIA-TWENTIETH"],
     ("Юрий Лотман", "Беседы о русской культуре"): ["X06-LOTMAN-RUSSIAN-CULTURE"],
