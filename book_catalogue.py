@@ -84,6 +84,7 @@ COVERAGE_REFS = {
     ("Джордж Кеннан", "Длинная телеграмма"): ["H34-KENNAN-LONG-TELEGRAM-1946"],
     ("Джордж Кеннан", "Мемуары, 1925–1950"): ["H34-KENNAN-MEMOIRS-PRINCETON-WORDCOUNT"],
     ("Альбер Камю", "Миф о Сизифе"): ["F29-CAMUS-MYTH-SISYPHUS-RETURN"],
+    ("Альбер Камю", "Бунтующий человек"): ["S17-CAMUS-REBEL", "S17-CAMUS-REBEL-EDITION"],
     ("Франц Фанон", "Проклятьем заклеймённые"): ["L16-FANON-WRETCHED-NATIONAL-CULTURE"],
     ("Нельсон Мандела", "Долгий путь к свободе"): ["P12-MANDELA-LONG-WALK-FIRST-VOTE"],
     ("Шошана Зубофф", "Эпоха надзорного капитализма"): ["R20-ZUBOFF-SURVEILLANCE-CAPITALISM-I"],

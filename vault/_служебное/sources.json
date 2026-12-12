@@ -29385,5 +29385,23 @@
     "coverage": {
       "F-08": "Различие между дорефлексивным самосознанием и рефлексией в феноменологии."
     }
+  },
+  {
+    "id": "S17-CAMUS-REBEL",
+    "title": "Альбер Камю. Бунтующий человек, глава I",
+    "kind": "Французский текст, цифровая копия",
+    "url": "https://letank.org/wp-content/uploads/2015/11/BOOK_CAMUS_HommeRevolte.pdf#page=21",
+    "coverage": {
+      "S-17": "Первый отказ, утверждение предела и переход от личного переживания к солидарности."
+    }
+  },
+  {
+    "id": "S17-CAMUS-REBEL-EDITION",
+    "title": "Альбер Камю. Бунтующий человек, английское издание",
+    "kind": "Карточка Penguin Random House",
+    "url": "https://www.penguinrandomhouse.com/books/23475/the-rebel-by-albert-camus/",
+    "coverage": {
+      "S-17": "Издание The Rebel и контекст различия между бунтом и революцией."
+    }
   }
 ]
