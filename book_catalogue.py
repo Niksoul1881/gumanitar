@@ -31,6 +31,7 @@ COVERAGE_REFS = {
     ("Адам Смит", "Теория нравственных чувств"): ["F10-SMITH-MORAL-SENTIMENTS-III-1-2"],
     ("Адам Смит", "Исследование о природе и причинах богатства народов"): ["SMITH-WEALTH", "SMITH-DIVISION-LABOUR", "SMITH-WEALTH-MARKET-PRICE"],
     ("Карл Маркс", "Капитал"): ["E31-REV-03", "MARX-CAPITAL-7", "F19-REV-REF-05", "MARX-CAPITAL-III-52"],
+    ("Джон Мейнард Кейнс", "Экономические последствия мира"): ["X21-KEYNES-ECONOMIC-CONSEQUENCES-VI"],
     ("Джон Мейнард Кейнс", "Общая теория занятости, процента и денег"): ["KEYNES-DEMAND", "E15-REV-REF-01"],
     ("Макс Вебер", "Политика как призвание"): ["WEBER-VOCATION"],
     ("Макс Вебер", "Хозяйство и общество"): ["WEBER-CLASS-STATUS-PARTY"],
