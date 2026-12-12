@@ -25714,5 +25714,32 @@
     "coverage": {
       "O-01": "Эксперимент 1, с. 298–304, табл. 2. Разнесённые и объединённые инструкции, средние баллы первого письменного теста, ограничения измерения нагрузки."
     }
+  },
+  {
+    "id": "X26-WILLIAMSON-REFORM",
+    "title": "John Williamson. What Washington Means by Policy Reform",
+    "kind": "Глава сборника",
+    "url": "https://www.piie.com/commentary/speeches-papers/what-washington-means-policy-reform",
+    "coverage": {
+      "X-26": "Исходное значение Вашингтонского консенсуса, десять направлений экономической политики."
+    }
+  },
+  {
+    "id": "X26-MEXICO-IMF-TRADE-REFORM",
+    "title": "IMF. International Trade and Investment Liberalization: Mexico’s Experience and Prospects",
+    "kind": "Глава исследования",
+    "url": "https://www.elibrary.imf.org/display/book/9781557753120/ch04.xml",
+    "coverage": {
+      "X-26": "Реформа импортных разрешений от 25 июля 1985 года, количество позиций и доля контролируемого импорта."
+    }
+  },
+  {
+    "id": "X26-MEXICO-GATT-1986",
+    "title": "GATT. Mexico Signs GATT Accession Protocol, 25 July 1986",
+    "kind": "Архивное сообщение",
+    "url": "https://www.wto.org/gatt_docs/English/SULPDF/91220033.pdf#page=1",
+    "coverage": {
+      "X-26": "Сообщение о подписании и дате вступления присоединения Мексики в силу."
+    }
   }
 ]
