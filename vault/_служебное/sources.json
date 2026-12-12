@@ -27049,5 +27049,23 @@
     "coverage": {
       "H-34": "Воспоминание Кеннана об объёме телеграммы и сопоставление с пересчётом опубликованной расшифровки."
     }
+  },
+  {
+    "id": "G10-BULL-ANARCHICAL-SOCIETY-ORDER-I",
+    "title": "Хедли Булл. Анархическое общество, глава 1, The Concept of Order in World Politics",
+    "kind": "Первоисточник, фрагмент книги",
+    "url": "https://studylib.net/doc/27974205/123.hedley-bull",
+    "coverage": {
+      "G-10": "Общие правила, институты и отличие общества государств от международной системы."
+    }
+  },
+  {
+    "id": "G10-UPU-REMUNERATION-HISTORY",
+    "title": "Всемирный почтовый союз. About UPU remuneration",
+    "kind": "Официальная история международной организации",
+    "url": "https://www.upu.int/en/postal-solutions/programmes-services/remuneration/about-upu-remuneration",
+    "coverage": {
+      "G-10": "Согласование возмещения в 1969 году и начало расчётов в 1971 году."
+    }
   }
 ]
