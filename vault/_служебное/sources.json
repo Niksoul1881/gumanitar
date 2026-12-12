@@ -28465,5 +28465,41 @@
     "coverage": {
       "H-24": "Индийские набивные ткани на британском рынке в конце XVII века и реэкспорт через Ост-Индскую компанию."
     }
+  },
+  {
+    "id": "P05-SCHMITT-POLITICAL-THEOLOGY",
+    "title": "Карл Шмитт. Политическая теология",
+    "kind": "Книга, University of Chicago Press",
+    "url": "https://press.uchicago.edu/ucp/books/book/chicago/P/bo3649910.html",
+    "coverage": {
+      "P-05": "Глава 1. Определение суверенитета через решение об исключительном случае."
+    }
+  },
+  {
+    "id": "P05-WEIMAR-CONSTITUTION",
+    "title": "Веймарская конституция от 11 августа 1919 года",
+    "kind": "Первичный документ, German History in Documents and Images",
+    "url": "https://germanhistorydocs.org/en/weimar-germany-1918-1933/the-weimar-constitution-august-11-1919",
+    "coverage": {
+      "P-05": "Статьи 48 и 50 о чрезвычайных мерах, парламентском контроле и встречной подписи."
+    }
+  },
+  {
+    "id": "P05-WEIMAR-JULY-1930",
+    "title": "Weimarer Republik e. V. Июль 1930 года",
+    "kind": "Историческая хронология со ссылками на исследования",
+    "url": "https://www.weimarer-republik.net/en/weimar-gateway/timeline-of-the-weimar-republic/1930/july-1930/",
+    "coverage": {
+      "P-05": "Голосования 16 и 18 июля, спор о чрезвычайном указе и последующее изменение мер."
+    }
+  },
+  {
+    "id": "P05-SEP-SCHMITT",
+    "title": "Stanford Encyclopedia of Philosophy. Carl Schmitt",
+    "kind": "Философская энциклопедия",
+    "url": "https://plato.stanford.edu/entries/schmitt/",
+    "coverage": {
+      "P-05": "Концепция исключения, дискуссия о Веймарской конституции и политическая биография Шмитта."
+    }
   }
 ]
