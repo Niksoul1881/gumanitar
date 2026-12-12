@@ -3,6 +3,7 @@ import hashlib
 import unicodedata
 
 COVERAGE_REFS = {
+    ("Альбер Камю", "Миф о Сизифе"): ["F29-CAMUS-MYTH-SISYPHUS-RETURN"],
     ("Франц Фанон", "Проклятьем заклеймённые"): ["L16-FANON-WRETCHED-NATIONAL-CULTURE"],
     ("Нельсон Мандела", "Долгий путь к свободе"): ["P12-MANDELA-LONG-WALK-FIRST-VOTE"],
     ("Шошана Зубофф", "Эпоха надзорного капитализма"): ["R20-ZUBOFF-SURVEILLANCE-CAPITALISM-I"],

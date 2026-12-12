@@ -27013,5 +27013,23 @@
     "coverage": {
       "L-16": "Литературные формы, обращение к культурной памяти и изменение предполагаемого читателя."
     }
+  },
+  {
+    "id": "F29-CAMUS-MYTH-SISYPHUS-RETURN",
+    "title": "Альбер Камю. Миф о Сизифе, финальный фрагмент",
+    "kind": "Философский первоисточник, фрагмент на французском",
+    "url": "https://is.muni.cz/el/1421/jaro2012/FJI3A025X/um/3229147/CAMUS_-_Le_Mythe_de_Sisyphe.pdf#page=1",
+    "coverage": {
+      "F-29": "Возвращение Сизифа к камню. Различие между неизменной участью и её осознанием."
+    }
+  },
+  {
+    "id": "F29-SEP-CAMUS",
+    "title": "Stanford Encyclopedia of Philosophy. Albert Camus",
+    "kind": "Академическая энциклопедия",
+    "url": "https://plato.stanford.edu/entries/camus/",
+    "coverage": {
+      "F-29": "Понятие абсурда и объяснение роли финального эпизода о Сизифе."
+    }
   }
 ]
