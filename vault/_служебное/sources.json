@@ -29367,5 +29367,23 @@
     "coverage": {
       "P-16": "Книжное издание и контекст исходного эссе 1989 года."
     }
+  },
+  {
+    "id": "F08-SARTRE-BEING-NOTHINGNESS",
+    "title": "Жан-Поль Сартр. Бытие и ничто, введение, раздел III",
+    "kind": "Английский перевод Сары Ричмонд, издательский фрагмент",
+    "url": "https://api.pageplace.de/preview/DT0400.9780429783722_A43331512/preview-9780429783722_A43331512.pdf#page=83",
+    "coverage": {
+      "F-08": "Введение, с. 11–12: пример подсчёта и аргумент о дорефлексивном сознании."
+    }
+  },
+  {
+    "id": "F08-SARTRE-PREREFLECTIVE-SEP",
+    "title": "Phenomenological Approaches to Self-Consciousness",
+    "kind": "Stanford Encyclopedia of Philosophy, архив весны 2023 года",
+    "url": "https://plato.stanford.edu/archives/spr2023/entries/self-consciousness-phenomenological/",
+    "coverage": {
+      "F-08": "Различие между дорефлексивным самосознанием и рефлексией в феноменологии."
+    }
   }
 ]
