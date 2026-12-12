@@ -5030,10 +5030,10 @@
   {
     "id": "OLSON-COLLECTIVE-ACTION",
     "title": "Mancur Olson. The Logic of Collective Action",
-    "kind": "учебный или исследовательский источник",
+    "kind": "Описание и оглавление издания",
     "url": "https://books.google.com/books/about/The_logic_of_collective_action.html?id=jzTeOLtf7_wC",
     "coverage": {
-      "S-16": "Коллективное действие, стимулы и управление общими ресурсами."
+      "S-16": "Общий интерес, выгода группы и личные расходы участника. Использовано открытое описание и оглавление, полный текст не проверялся."
     }
   },
   {
@@ -16680,7 +16680,7 @@
     "url": "https://www.lowimpact.org/wp-content/uploads/ostrom_1990.pdf#page=129",
     "kind": "источник главы S-16",
     "coverage": {
-      "S-16": "Остром, глава 4 книги Governing the Commons"
+      "S-16": "Глава 4, переговоры West Basin. Разная срочность угрозы засоления и разные стимулы участников общего водоносного бассейна."
     }
   },
   {
@@ -26127,6 +26127,24 @@
     "url": "https://www.penguinrandomhouseretail.com/book/?isbn=9780307719225",
     "coverage": {
       "P-25": "Свидетельства участников протестов в Каире и постановка гипотезы о связи политической власти с экономическими возможностями."
+    }
+  },
+  {
+    "id": "S16-HIRSCHMAN-EXIT-VOICE-LOYALTY",
+    "title": "Альберт Хиршман. Exit, Voice, and Loyalty, фрагменты введения и главы о лояльности",
+    "kind": "Фрагменты книги",
+    "url": "https://ius.uzh.ch/dam/jcr%3Ae3252425-6735-473a-93b2-a3b04dc96fe3/HirschmanExitVoiceLoyalty.pdf#page=10",
+    "coverage": {
+      "S-16": "Уход и жалоба как сигналы об ухудшении работы. Привязанность к организации и условия, от которых зависит реакция."
+    }
+  },
+  {
+    "id": "S16-OSTROM-CAMBRIDGE-CH4",
+    "title": "Элинор Остром. Governing the Commons, глава 4",
+    "kind": "Изложение главы на сайте издателя",
+    "url": "https://www.cambridge.org/core/books/abs/governing-the-commons/analyzing-institutional-change/14D580E41ACBFE34421501778BF31524",
+    "coverage": {
+      "S-16": "Методы исследования переговоров, судебных действий и изменения правил пользования калифорнийскими бассейнами."
     }
   }
 ]
