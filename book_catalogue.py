@@ -3,6 +3,7 @@ import hashlib
 import unicodedata
 
 COVERAGE_REFS = {
+    ("Эразм Роттердамский", "Похвала глупости"): ["R09-ERASMUS-PRAISE-OF-FOLLY-OPENING"],
     ("Томас Мор", "Утопия"): ["L14-MORE-UTOPIA-II-AMAUROT"],
     ("Тацит", "Германия"): ["A01-TACITUS-GERMANIA-XI"],
     ("Тацит", "Анналы"): ["H07-TACITUS-ANNALS-I-1-2-9-10"],
