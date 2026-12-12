@@ -3,6 +3,7 @@ import hashlib
 import unicodedata
 
 COVERAGE_REFS = {
+    ("Хедли Булл", "Анархическое общество"): ["G10-BULL-ANARCHICAL-SOCIETY-ORDER-I"],
     ("Джордж Кеннан", "Длинная телеграмма"): ["H34-KENNAN-LONG-TELEGRAM-1946"],
     ("Джордж Кеннан", "Мемуары, 1925–1950"): ["H34-KENNAN-MEMOIRS-PRINCETON-WORDCOUNT"],
     ("Альбер Камю", "Миф о Сизифе"): ["F29-CAMUS-MYTH-SISYPHUS-RETURN"],
