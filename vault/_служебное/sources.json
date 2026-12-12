@@ -25858,5 +25858,23 @@
     "coverage": {
       "M-13": "Гл. 6. Нарративная ошибка как переинтерпретация цепочки событий."
     }
+  },
+  {
+    "id": "A01-WVS-WAVE-7-QUESTIONNAIRE",
+    "title": "World Values Survey. Wave 7 Master Questionnaire",
+    "kind": "Анкета исследования",
+    "url": "https://lse-dsi.github.io/DS202/2024/autumn-term/download/data/F00010738-WVS-7_Master_Questionnaire_2017-2020_English.pdf#page=7",
+    "coverage": {
+      "A-01": "С. 7, вопросы Q57–Q63. Общее доверие и ответы о конкретных группах."
+    }
+  },
+  {
+    "id": "A01-WVS-CULTURAL-MAP",
+    "title": "World Values Survey. Findings and Insights, Inglehart–Welzel Cultural Map",
+    "kind": "Описание методики",
+    "url": "https://www.worldvaluessurvey.org/WVSContents.jsp?CMSID=Findings",
+    "coverage": {
+      "A-01": "Две оси культурной карты, способ объединения показателей и границы интерпретации."
+    }
   }
 ]
