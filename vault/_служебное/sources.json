@@ -29962,5 +29962,14 @@
     "coverage": {
       "P-02": "Аргументы о способности институтов решать общие задачи и о демократической подотчётности; случай моста — учебная аналогия."
     }
+  },
+  {
+    "id": "P04-OECD-DECENTRALISATION-ASSIGNMENT",
+    "title": "Making Decentralisation Work: A Handbook for Policy-Makers — Chapter 5",
+    "kind": "сравнительное руководство",
+    "url": "https://www.oecd.org/en/publications/2019/03/making-decentralisation-work_g1g9faa7/full-report/component-8.html",
+    "coverage": {
+      "P-04": "Распределение функций между уровнями власти, учёт местных условий, минимальных стандартов и межрегиональных последствий."
+    }
   }
 ]
