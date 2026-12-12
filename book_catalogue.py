@@ -3,6 +3,7 @@ import hashlib
 import unicodedata
 
 COVERAGE_REFS = {
+    ("Юрий Лотман", "Беседы о русской культуре"): ["X06-LOTMAN-RUSSIAN-CULTURE"],
     ("Доминик Ливен", "Империя"): ["H28-LIEVEN-EMPIRE"],
     ("Доминик Ливен", "Россия и Наполеон"): ["H28-LIEVEN-NAPOLEON"],
     ("Ричард Пайпс", "Россия при старом режиме"): ["H16-PIPES-OLD-REGIME"],
