@@ -25804,5 +25804,14 @@
     "coverage": {
       "F-20": "Доля угольной генерации Великобритании в 2012 и 2023 годах и контекст цены углерода."
     }
+  },
+  {
+    "id": "M16-SUGIYAMA-TRAFFIC-2008",
+    "title": "Sugiyama et al. Traffic jams without bottlenecks (2008)",
+    "kind": "Научная статья",
+    "url": "https://ir.library.osaka-u.ac.jp/repo/ouka/all/93262/NewJPhys_10_033001.pdf",
+    "coverage": {
+      "M-16": "Раздел 3, рис. 2–4. Кольцевой эксперимент, траектории и движение волны пробки."
+    }
   }
 ]
