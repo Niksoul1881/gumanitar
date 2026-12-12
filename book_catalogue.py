@@ -18,6 +18,7 @@ COVERAGE_REFS = {
     ("Маргарет Тэтчер", "Годы на Даунинг-стрит"): ["E16-THATCHER-DOWNING-STREET"],
     ("Генри Киссинджер", "Годы в Белом доме"): ["X11-KISSINGER-WHITE-HOUSE"],
     ("Генри Киссинджер", "Дипломатия"): ["G03-KISSINGER-DIPLOMACY"],
+    ("Генри Киссинджер", "Мировой порядок"): ["G01-KISSINGER-WORLD-ORDER"],
     ("Уинстон Черчилль", "Вторая мировая война"): ["H32-CHURCHILL-SECOND-WORLD-WAR"],
     ("Шарль де Голль", "Военные мемуары"): ["H32-DE-GAULLE-MEMOIRES"],
     ("Альберт Хурани", "История арабских народов"): ["X16-HOURANI-ARAB-PEOPLES"],

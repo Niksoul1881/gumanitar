@@ -28375,5 +28375,32 @@
     "coverage": {
       "G-03": "Британская позиция по Неаполю и пределы участия, листы 180–187."
     }
+  },
+  {
+    "id": "G01-KISSINGER-WORLD-ORDER",
+    "title": "Генри Киссинджер. Мировой порядок",
+    "kind": "Книга, Penguin Random House",
+    "url": "https://www.penguinrandomhouse.com/books/316669/world-order-by-henry-kissinger/9780143127710/",
+    "coverage": {
+      "G-01": "Введение и глава I. Вестфальское урегулирование в модели сосуществования политических порядков."
+    }
+  },
+  {
+    "id": "G01-KISSINGER-WORLD-ORDER-EXCERPT",
+    "title": "Генри Киссинджер. World Order, введение",
+    "kind": "Авторский фрагмент книги Penguin на Everand",
+    "url": "https://www.everand.com/book/769199258/World-Order",
+    "coverage": {
+      "G-01": "Раздел Varieties of World Order и формулировка тезиса о европейском происхождении модели."
+    }
+  },
+  {
+    "id": "G01-OSNABRUCK-PEACE-INSTRUMENT",
+    "title": "Оснабрюкский мирный договор, статья XVII",
+    "kind": "Текст договора и английские пояснения, Everything Peace of Westphalia",
+    "url": "https://peaceofwestphalia.org/everything-peace-of-westphalia/documents-and-sources/osnabruck-peace-instrument/",
+    "coverage": {
+      "G-01": "§§ 5–7 о предупреждении, мирной или судебной процедуре, условиях коллективной гарантии и пределах одностороннего принуждения."
+    }
   }
 ]
