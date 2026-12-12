@@ -16872,7 +16872,8 @@
     "url": "https://worklifelaw.org/projects/stable-scheduling-study/report/",
     "kind": "источник главы S-01",
     "coverage": {
-      "S-01": "Center for WorkLife Law, описание эксперимента"
+      "S-01": "Center for WorkLife Law, описание эксперимента",
+      "S-14": "Общие для обеих групп условия, пакет изменений и его отличие от эффекта одного инструмента обмена сменами."
     }
   },
   {
@@ -28148,6 +28149,33 @@
     "url": "https://doi.org/10.1017/S0003055418000965",
     "coverage": {
       "R-18": "Дизайн сравнения станций, результаты о национальной повестке и неопределённость краткосрочной оценки зрительской аудитории."
+    }
+  },
+  {
+    "id": "S14-MARCUSE-ONE-DIMENSIONAL",
+    "title": "Герберт Маркузе. Одномерный человек",
+    "kind": "Книга, цифровое оглавление издания Beacon 1964 года",
+    "url": "https://www.marcuse.org/herbert/pubs/64onedim/odmcontents.html",
+    "coverage": {
+      "S-14": "Введение и глава 1 о технологии, контроле и условиях, при которых выбор выражает свободу."
+    }
+  },
+  {
+    "id": "S14-MARCUSE-NEW-CONTROLS",
+    "title": "Герберт Маркузе. The New Forms of Control",
+    "kind": "Первичный текст первой главы",
+    "url": "https://www.marcuse.org/herbert/pubs/64onedim/odm1.html",
+    "coverage": {
+      "S-14": "Свободный выбор между вариантами, формирование потребностей и право самих людей судить о своих потребностях."
+    }
+  },
+  {
+    "id": "S14-SEP-MARCUSE",
+    "title": "Stanford Encyclopedia of Philosophy. Herbert Marcuse",
+    "kind": "Академический справочный обзор",
+    "url": "https://plato.stanford.edu/entries/marcuse/",
+    "coverage": {
+      "S-14": "Подраздел об «Одномерном человеке», техническая организация общества и затруднение критического выбора."
     }
   }
 ]
