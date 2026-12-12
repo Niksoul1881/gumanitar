@@ -64,6 +64,14 @@ const mime={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=u
   await page.locator('#command-text-results a[href="#E-01"]').waitFor();
   const filtered=await page.locator('#command-text-results a').evaluateAll(anchors=>anchors.map(a=>a.getAttribute('href').slice(1)));
   assert(filtered.length>0&&filtered.every(id=>id.startsWith('E-')));
+
+  const textLinks=page.locator('#command-text-results a');
+  await query.fill('24 поддержали перенос');
+  await textLinks.first().and(page.locator('a[href="#S-08"]')).waitFor();
+  assert.equal(await page.locator('#command-text-results a[href="#S-08"]').count(),1);
+  await query.fill('область:социология "24 поддержали перенос"');
+  await textLinks.first().and(page.locator('a[href="#S-08"]')).waitFor();
+  await page.waitForFunction(() => document.querySelectorAll('#command-text-results a').length===1);
   assert(await search.evaluate(dialog=>{const box=dialog.getBoundingClientRect();return box.left>=0&&box.right<=innerWidth&&box.height<=innerHeight;}));
   await page.locator('#command-close').tap();
   console.log('WebKit mobile: title, Russian inflection and combined full-text filters');
