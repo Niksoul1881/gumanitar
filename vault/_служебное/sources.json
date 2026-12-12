@@ -29971,5 +29971,14 @@
     "coverage": {
       "P-04": "Распределение функций между уровнями власти, учёт местных условий, минимальных стандартов и межрегиональных последствий."
     }
+  },
+  {
+    "id": "P05-RIKSDAG-AMENDMENT-2023",
+    "title": "The Constitution of Sweden: The Fundamental Laws and the Riksdag Act",
+    "kind": "первичный нормативный источник",
+    "url": "https://www.riksdagen.se/globalassets/03.-dokument-och-lagar/bestall-och-ladda-ner/other-languages/grundlagar-2023-engelsk-web.pdf#page=39",
+    "coverage": {
+      "P-05": "Форма правления, гл. 8, ст. 14: два одинаковых решения и общенациональные выборы между ними в издании Риксдага 2023 года."
+    }
   }
 ]
