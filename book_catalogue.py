@@ -3,6 +3,7 @@ import hashlib
 import unicodedata
 
 COVERAGE_REFS = {
+    ("Ги Дебор", "Общество спектакля"): ["L20-DEBORD-SPECTACLE-I-4"],
     ("Эрик Хобсбаум", "Век империи"): ["H28-HOBSBAWM-AGE-OF-EMPIRE-3"],
     ("Карл Поппер", "Открытое общество и его враги"): ["P08-POPPER-OPEN-SOCIETY-I-7"],
     ("Ксенофонт", "Киропедия"): ["F14-XENOPHON-CYROPAEDIA-I-3"],
