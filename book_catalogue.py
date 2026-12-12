@@ -3,6 +3,8 @@ import hashlib
 import unicodedata
 
 COVERAGE_REFS = {
+    ("Орландо Файджес", "Трагедия народа"): ["H30-FIGES-PEOPLES-TRAGEDY"],
+    ("Ричард Пайпс", "Русская революция"): ["H30-PIPES-RUSSIAN-REVOLUTION"],
     ("Пётр Чаадаев", "Философические письма"): ["X06-CHAADAEV-PHILOSOPHICAL-LETTER-I"],
     ("Николай Данилевский", "Россия и Европа"): ["X06-DANILEVSKY-RUSSIA-EUROPE-V"],
     ("Константин Леонтьев", "Византизм и славянство"): ["X06-LEONTIEV-BYZANTISM-VI"],

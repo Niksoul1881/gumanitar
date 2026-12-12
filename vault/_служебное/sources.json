@@ -27535,5 +27535,32 @@
     "coverage": {
       "X-06": "Глава VI. Трёхчастная схема развития и её перенос на историю культурных форм."
     }
+  },
+  {
+    "id": "H30-FIGES-PEOPLES-TRAGEDY",
+    "title": "Орландо Файджес. Трагедия народа",
+    "kind": "Историческое исследование, материалы издателя",
+    "url": "https://penguinrandomhousehighereducation.com/book/?isbn=9780140243642",
+    "coverage": {
+      "H-30": "Оглавление издателя и фрагмент о февральских очередях и демонстрации в материалах SQA."
+    }
+  },
+  {
+    "id": "H30-PIPES-RUSSIAN-REVOLUTION",
+    "title": "Ричард Пайпс. Русская революция",
+    "kind": "Историческое исследование, материалы издателя",
+    "url": "https://penguinrandomhousehighereducation.com/book/?isbn=9780679736608",
+    "coverage": {
+      "H-30": "Аннотация издателя и оглавление. Главы 11 и 12 отделяют захват власти от формирования однопартийного государства."
+    }
+  },
+  {
+    "id": "H30-FIGES-PETROGRAD-EXCERPT",
+    "title": "Scottish Qualifications Authority. Advanced Higher History, 2023",
+    "kind": "Фрагмент исследования в экзаменационных материалах",
+    "url": "https://www.sqa.org.uk/files_ccc/NAH_History_QP_2023-DQP.pdf#page=32",
+    "coverage": {
+      "H-30": "С. 32, источник A. Фрагмент книги Файджеса о хлебных очередях, оценке запасов муки и февральской демонстрации в Петрограде."
+    }
   }
 ]
