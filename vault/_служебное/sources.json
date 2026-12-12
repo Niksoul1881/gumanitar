@@ -27616,5 +27616,32 @@
     "coverage": {
       "H-01": "Запись The Whisperers. Описание семейных архивов и интервью с родственниками."
     }
+  },
+  {
+    "id": "H16-PIPES-OLD-REGIME",
+    "title": "Ричард Пайпс. Россия при старом режиме",
+    "kind": "Историческое исследование, материалы издателя",
+    "url": "https://penguinrandomhousehighereducation.com/book/?isbn=9780140247688",
+    "coverage": {
+      "H-16": "Глава 3. Возвышение Москвы и соединение прав собственника и правителя в трактовке Пайпса."
+    }
+  },
+  {
+    "id": "H16-KALITA-WILL",
+    "title": "Духовная грамота Ивана Калиты",
+    "kind": "Публикация исторического документа",
+    "url": "https://istmat.org/files/uploads/36857/dukhovnihye_i_dogovornihye_gramotih_knyazyey_xiv-xvi_vv.pdf#page=8",
+    "coverage": {
+      "H-16": "Документ № 1, вариант а. Раздел между наследниками, Коломна и Можайск в доле Семёна."
+    }
+  },
+  {
+    "id": "H16-SEMEN-BROTHERS-PACT",
+    "title": "Докончание Семёна Ивановича с князьями Иваном и Андреем",
+    "kind": "Публикация исторического документа",
+    "url": "https://istmat.org/files/uploads/36857/dukhovnihye_i_dogovornihye_gramotih_knyazyey_xiv-xvi_vv.pdf#page=12",
+    "coverage": {
+      "H-16": "Документ № 2. Старшинство, обязательства братьев, ссылка на отцовский раздел и редакторские восстановления."
+    }
   }
 ]

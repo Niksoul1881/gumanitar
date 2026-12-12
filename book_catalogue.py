@@ -3,6 +3,7 @@ import hashlib
 import unicodedata
 
 COVERAGE_REFS = {
+    ("Ричард Пайпс", "Россия при старом режиме"): ["H16-PIPES-OLD-REGIME"],
     ("Орландо Файджес", "Шёпот"): ["H01-FIGES-WHISPERERS"],
     ("Стивен Коткин", "Сталин"): ["H35-KOTKIN-STALIN-I"],
     ("Орландо Файджес", "Трагедия народа"): ["H30-FIGES-PEOPLES-TRAGEDY"],
