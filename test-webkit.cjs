@@ -201,7 +201,25 @@ const mime={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=u
    [null,[['Новый ряд',null],['Второй пункт',null]]],
    'Тезис','https://example.com','Другой список'
   ]);
-  console.log('WebKit reader: list, table and callout inline formatting');
+  await visit('/read/M-17.html','#reading .exercise-editor');
+  const namedTable=page.locator('#reading').getByRole('table',{name:/Как отличить эффект формулировки от скорости и ошибки учёта/});
+  await namedTable.waitFor();
+  assert.equal(await namedTable.locator('th[scope="col"]').count(),5);
+  const tableCaptions=await page.evaluate(()=>{
+   const fragment=document.createElement('div');
+   renderReading([
+    '| A |','|---|','| Первый |','','*Таблица 1. Первая подпись.*','',
+    '| B |','|---|','| Второй |','','Таблица 2. Вторая подпись.','',
+    '| C |','|---|','| Третий |','','Абзац между таблицей и подписью.','','Таблица 3. Отдельная строка.'
+   ].join('\n'),fragment);
+   return [...fragment.querySelectorAll('table')].map(table=>{
+    const ref=table.getAttribute('aria-labelledby');
+    return [ref,ref&&fragment.querySelector('#'+ref)?.textContent];
+   });
+  });
+  assert.equal(new Set(tableCaptions.slice(0,2).map(([id])=>id)).size,2);
+  assert.deepEqual(tableCaptions.map(([,text])=>text),['Таблица 1. Первая подпись.','Таблица 2. Вторая подпись.',null]);
+  console.log('WebKit reader: list, table names and callout formatting');
   for(const [id,next] of [['O-07','O-11'],['O-08','S-01'],['O-15','H-01'],['E-03','E-04'],['R-22',null]]){
    await visit('/read/'+id+'.html','#reading .exercise-editor');
    const control=page.locator('#lesson-next');

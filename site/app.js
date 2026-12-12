@@ -1005,6 +1005,7 @@ function appendBlockReadingText(parent,text,outline){
  }
 }
 
+let readingTableCaptionId=0;
 function renderReading(markdown, out=$('reading'), outline=null){
  if(outline)dismissTermHint();
  let termCount=0, openSidenote=null;
@@ -1025,7 +1026,7 @@ function renderReading(markdown, out=$('reading'), outline=null){
   definition='';lines.push(raw);
  }
  let quote=null, list=null, table=null, tableCount=0;
- let listKind='';
+ let listKind='', captionTable=null;
  let practice=false, question='', prose='', exerciseCount=0, figureCount=0, pendingFigure=null;
  for(const raw of lines){
   let line=raw.trim();
@@ -1045,8 +1046,12 @@ function renderReading(markdown, out=$('reading'), outline=null){
     if(head)item.setAttribute('scope','col');
     row.append(item);
    }
-   table.append(row);list=null;continue;
+   table.append(row);captionTable=table;list=null;continue;
   }
+  const labelledTable=captionTable&&/^\*?Таблица\s+\d+\.(?:\s|$)/i.test(line)?captionTable:null;
+  if(line)captionTable=null;
+  const italicTableCaption=labelledTable&&line.startsWith('*')&&line.endsWith('*');
+  if(italicTableCaption)line=line.slice(1,-1);
   table=null;
   if(line.startsWith('# ') || line.startsWith('- ') && line.includes(' :: ')) continue;
   const call=line.match(/^> \[!([a-z]+)\](-?) (.+)$/i);
@@ -1105,6 +1110,11 @@ function renderReading(markdown, out=$('reading'), outline=null){
   else if(practice&&!question&&!prose)prose=line;
   const para=isCaption?pendingFigure.caption:el('p',''), margin=[];
   if(isCaption)para.replaceChildren();
+  if(labelledTable){
+   para.id='reading-table-caption-'+(++readingTableCaptionId);
+   if(italicTableCaption)para.className='reading-table-caption';
+   labelledTable.setAttribute('aria-labelledby',para.id);
+  }
   for(const [i,part] of (task?question:line).split(/(\[[^\]]+\]\(https:\/\/[^)]+\)|\[\[[A-Z]-\d+\]\]|\[\[Словарь#T-\d+ · [^|\]]+\|[^\]]+\]\]|\[\^[\w-]+\]|\[ПРОВЕРИТЬ\])/).entries()){
    if(i%2===0){appendReadingText(para,part);continue;}
    if(part==='[ПРОВЕРИТЬ]'){const mark=el('mark','Требует проверки');mark.className='verify-mark';para.append(mark);continue;}
