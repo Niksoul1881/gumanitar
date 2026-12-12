@@ -3,6 +3,7 @@ import hashlib
 import unicodedata
 
 COVERAGE_REFS = {
+    ("Тацит", "Германия"): ["A01-TACITUS-GERMANIA-XI"],
     ("Тацит", "Анналы"): ["H07-TACITUS-ANNALS-I-1-2-9-10"],
     ("Карл Поланьи", "Великая трансформация"): ["E13-POLANYI-GREAT-TRANSFORMATION-6"],
     ("Тома Пикетти", "Капитал в XXI веке"): ["E27-PIKETTY-CAPITAL-TECHNICAL-FRANCE"],
