@@ -29322,5 +29322,32 @@
     "coverage": {
       "F-17": "Издание под редакцией Рональда Хэмоуи, состав книги и главы о свободе и принуждении."
     }
+  },
+  {
+    "id": "P03-HUNTINGTON-POLITICAL-ORDER",
+    "title": "Сэмюэл Хантингтон. Политический порядок в меняющихся обществах, глава 1",
+    "kind": "Английский текст, цифровая копия издания Yale University Press",
+    "url": "https://caspianet.eu/gov2126/files/huntington_political_order_changing_soc.pdf#page=9",
+    "coverage": {
+      "P-03": "Критерии институционализации: приспособляемость, сложность, автономия и согласованность."
+    }
+  },
+  {
+    "id": "P03-HUNTINGTON-PARTICIPATION",
+    "title": "Сэмюэл Хантингтон. Политическое участие и политическая нестабильность",
+    "kind": "Английский текст, глава 1",
+    "url": "https://caspianet.eu/gov2126/files/huntington_political_order_changing_soc.pdf#page=42",
+    "coverage": {
+      "P-03": "Соотношение роста политического участия и институционализации."
+    }
+  },
+  {
+    "id": "P03-HUNTINGTON-YALE",
+    "title": "Сэмюэл Хантингтон. Политический порядок в меняющихся обществах, издание",
+    "kind": "Yale University Press, карточка JSTOR",
+    "url": "https://www.jstor.org/stable/j.ctt1cc2m34",
+    "coverage": {
+      "P-03": "Книга, впервые опубликованная в 1968 году, и оглавление издания с предисловием Фукуямы."
+    }
   }
 ]
