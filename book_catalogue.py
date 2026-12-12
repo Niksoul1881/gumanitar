@@ -3,6 +3,7 @@ import hashlib
 import unicodedata
 
 COVERAGE_REFS = {
+    ("Пьер Бурдьё", "Различение"): ["S10-BOURDIEU-DISTINCTION-INTRO"],
     ("Бенедикт Андерсон", "Воображаемые сообщества"): ["P04-ANDERSON-IMAGINED-COMMUNITIES-INTRO", "P04-ANDERSON-PRINT-LANGUAGES-III"],
     ("Г.Л.А. Харт", "Понятие права"): ["P05-HART-CONCEPT-OF-LAW-V"],
     ("Кеннет Померанц", "Великое расхождение"): ["H24-POMERANZ-GREAT-DIVERGENCE-I"],
