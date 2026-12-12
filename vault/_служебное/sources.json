@@ -27400,5 +27400,41 @@
     "coverage": {
       "L-15": "Зарубежные журнальные публикации 1968 года и расхождения в комментариях к изданиям."
     }
+  },
+  {
+    "id": "X14-JUDT-POSTWAR",
+    "title": "Тони Джадт. После войны. История Европы с 1945 года",
+    "kind": "Книга, описание и оглавление издателя",
+    "url": "https://www.penguinrandomhouseretail.com/book/?isbn=9780143037750",
+    "coverage": {
+      "X-14": "Послевоенное восстановление и расширение социальной защиты."
+    }
+  },
+  {
+    "id": "X14-JUDT-POSTWAR-WELFARE",
+    "title": "Тони Джадт. После войны, раздел о социальном обеспечении",
+    "kind": "Текст книги, английское издание",
+    "url": "https://www.rulit.me/books/postwar-a-history-of-europe-since-1945-read-235916-29.html",
+    "coverage": {
+      "X-14": "Различие послевоенных схем по способам оплаты услуг и выплат."
+    }
+  },
+  {
+    "id": "X14-UK-PARLIAMENT-BEVERIDGE-1942",
+    "title": "Парламент Великобритании. Доклад Бевериджа 1942 года",
+    "kind": "Парламентская историческая справка",
+    "url": "https://www.parliament.uk/about/living-heritage/transformingsociety/livinglearning/coll-9-health1/coll-9-health/",
+    "coverage": {
+      "X-14": "Доклад и предложение о национальной службе здравоохранения."
+    }
+  },
+  {
+    "id": "X14-FRANCE-SECURITE-SOCIALE-1945",
+    "title": "Sécurité sociale. Французские ордонансы октября 1945 года",
+    "kind": "Институциональная историческая справка",
+    "url": "https://www.securite-sociale.fr/la-secu-cest-quoi/histoire/les-grandes-dates",
+    "coverage": {
+      "X-14": "Взносы работодателей и работников и сохранение особых режимов."
+    }
   }
 ]

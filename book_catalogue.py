@@ -3,6 +3,7 @@ import hashlib
 import unicodedata
 
 COVERAGE_REFS = {
+    ("Тони Джадт", "После войны. История Европы с 1945 года"): ["X14-JUDT-POSTWAR", "X14-JUDT-POSTWAR-WELFARE"],
     ("Рэй Брэдбери", "451 градус по Фаренгейту"): ["L15-BRADBURY-FAHRENHEIT-451-I"],
     ("Михаил Булгаков", "Мастер и Маргарита"): ["L15-BULGAKOV-MASTER-24", "L15-BULGAKOV-MOSKVA-TYPED-INSERTS"],
     ("Михаил Булгаков", "Собачье сердце"): ["L15-CHUDAKOVA-DOG-HEART-ZNAMYA", "L15-TYURINA-DOG-HEART-EDITIONS"],
