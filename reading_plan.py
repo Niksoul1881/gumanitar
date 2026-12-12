@@ -26,6 +26,12 @@ AUTHOR_ALIASES = {
 }
 
 
+# Explicit choices for original entries that name a topic but omit a title.
+UNTITLED_READING = {
+    "**Леопольд фон Ранке** — методология (общее представление)": "Истории романских и германских народов",
+}
+
+
 def normalize(text):
     return " ".join(text.casefold().replace("ё", "е").split())
 
@@ -35,6 +41,8 @@ def referenced_books(entry, books):
     label = between_bold[1] if between_bold else entry.partition(" — ")[0]
     subject = normalize(AUTHOR_ALIASES.get(label, label))
     titles = {normalize(value) for value in re.findall(r"«([^»]+)»", entry)}
+    if entry in UNTITLED_READING:
+        titles.add(normalize(UNTITLED_READING[entry]))
     for book in books:
         author = normalize(book["author"])
         title = book["title"]
