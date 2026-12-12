@@ -25813,5 +25813,14 @@
     "coverage": {
       "M-16": "Раздел 3, рис. 2–4. Кольцевой эксперимент, траектории и движение волны пробки."
     }
+  },
+  {
+    "id": "O08-MEADOWS-LEVERAGE-POINTS",
+    "title": "Donella Meadows. Leverage Points: Places to Intervene in a System",
+    "kind": "Авторское эссе",
+    "url": "https://donellameadows.org/archives/leverage-points-places-to-intervene-in-a-system/",
+    "coverage": {
+      "O-08": "Пункты 12, 6, 5 и 3. Изменение параметров, информации, правил и целей, границы перечня."
+    }
   }
 ]
