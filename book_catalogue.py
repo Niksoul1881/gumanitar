@@ -3,6 +3,7 @@ import hashlib
 import unicodedata
 
 COVERAGE_REFS = {
+    ("Раймон Арон", "Мир и война между народами"): ["G02-ARON-PEACE-WAR"],
     ("Маргарет Тэтчер", "Годы на Даунинг-стрит"): ["E16-THATCHER-DOWNING-STREET"],
     ("Генри Киссинджер", "Годы в Белом доме"): ["X11-KISSINGER-WHITE-HOUSE"],
     ("Уинстон Черчилль", "Вторая мировая война"): ["H32-CHURCHILL-SECOND-WORLD-WAR"],
