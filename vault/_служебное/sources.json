@@ -28791,5 +28791,23 @@
     "coverage": {
       "L-08": "Примечания 3 и 6. Сближение голосов и конкурирующие позиции о повествователе."
     }
+  },
+  {
+    "id": "L04-MANN-ZAUBERBERG",
+    "title": "Томас Манн. Волшебная гора, глава IV",
+    "kind": "Немецкий первичный текст, Projekt Gutenberg",
+    "url": "https://projekt-gutenberg.org/authors/thomas-mann/books/der-zauberberg-band-i/chapter/6/",
+    "coverage": {
+      "L-04": "Экскурс о чувстве времени и эпизод, где Ганс Касторп ждёт семь минут."
+    }
+  },
+  {
+    "id": "L04-MANN-ZAUBERBERG-BEACH",
+    "title": "Томас Манн. Волшебная гора, глава VII",
+    "kind": "Немецкий первичный текст, Projekt Gutenberg",
+    "url": "https://projekt-gutenberg.org/authors/thomas-mann/books/der-zauberberg-band-ii/chapter/3/",
+    "coverage": {
+      "L-04": "Начало главы, «Strandspaziergang». Длительность рассказа и время его содержания."
+    }
   }
 ]
