@@ -3,6 +3,9 @@ import hashlib
 import unicodedata
 
 COVERAGE_REFS = {
+    ("Платон", "Федон"): ["F24-PLATO-PHAEDO-EQUALITY"],
+    ("Платон", "Пир"): ["F24-PLATO-SYMPOSIUM-DIOTIMA"],
+    ("Платон", "Законы"): ["F24-PLATO-LAWS-IV-715"],
     ("Мигель де Сервантес", "Дон Кихот"): ["L08-CERVANTES-QUIXOTE-I-IX-MANUSCRIPT", "L08-CERVANTES-QUIXOTE-I-IX-HISTORY"],
     ("Хорхе Луис Борхес", "Пьер Менар, автор «Дон Кихота»"): ["L08-BORGES-PIERRE-MENARD-QUIXOTE"],
     ("Джаред Даймонд", "Ружья, микробы и сталь"): ["DIAMOND-GUNS-GERMS-STEEL"],
