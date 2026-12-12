@@ -143,7 +143,7 @@ def inspect(id, title, stage, path, topics, published):
     row["faq_questions"] = len(questions)
     if not 4 <= row["faq_questions"] <= 6:
         row["editorial_issues"].append("faq-outside-4-6-questions")
-    if not 8 <= row["cards"] <= 12:
+    if not 8 <= row["cards"] <= 10:
         issues.append("check-cards")
     row["visual_exception"] = visual_exception(id, body, row["figures"])
     if not 4 <= row["figures"] <= 7 and not row["visual_exception"]:
