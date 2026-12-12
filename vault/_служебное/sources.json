@@ -25786,5 +25786,23 @@
     "coverage": {
       "P-25": "Регистрация компаний и прежние пути получения статуса корпорации."
     }
+  },
+  {
+    "id": "F20-POPPER-POVERTY-HISTORICISM",
+    "title": "Karl Popper. The Poverty of Historicism",
+    "kind": "Философский первоисточник",
+    "url": "https://api.pageplace.de/preview/DT0400.9781135972141_A23812659/preview-9781135972141_A23812659.pdf#page=11",
+    "coverage": {
+      "F-20": "Предисловие и введение. Определение историцизма, аргумент о будущем знании и допустимость условных прогнозов."
+    }
+  },
+  {
+    "id": "F20-DESNZ-ENERGY-TRENDS-DECEMBER-2024",
+    "title": "DESNZ. Energy Trends, December 2024",
+    "kind": "Официальный статистический обзор",
+    "url": "https://assets.publishing.service.gov.uk/media/677bbddf99c93b7286a396cb/Energy_Trends_December_2024.pdf#page=36",
+    "coverage": {
+      "F-20": "Доля угольной генерации Великобритании в 2012 и 2023 годах и контекст цены углерода."
+    }
   }
 ]
