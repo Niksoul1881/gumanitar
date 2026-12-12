@@ -3,6 +3,7 @@ import hashlib
 import unicodedata
 
 COVERAGE_REFS = {
+    ("Г.Л.А. Харт", "Понятие права"): ["P05-HART-CONCEPT-OF-LAW-V"],
     ("Кеннет Померанц", "Великое расхождение"): ["H24-POMERANZ-GREAT-DIVERGENCE-I"],
     ("Ханна Арендт", "Истоки тоталитаризма"): ["P15-ARENDT-ORIGINS-XI-II"],
     ("Исайя Берлин", "Две концепции свободы"): ["F17-REV-REF-01"],
