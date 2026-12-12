@@ -29944,5 +29944,14 @@
     "coverage": {
       "E-29": "Восстановление загрузки капитала в 1998–2004 годах, таблица 1."
     }
+  },
+  {
+    "id": "E30-IEA-GAS-Q4-2022",
+    "title": "Gas Market Report Q4 2022 including Global Gas Security Review 2022",
+    "kind": "первичный отраслевой обзор",
+    "url": "https://www.iea.org/files/318af78e-37c8-425a-b09e-ff89816ffeca/GasMarketReportQ42022-CCBY4.0.pdf#page=71",
+    "coverage": {
+      "E-30": "Спотовые газовые цены III квартала 2022 года, одновременное изменение поставок, спроса электростанций и закачки, с. 69."
+    }
   }
 ]
