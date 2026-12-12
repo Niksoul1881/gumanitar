@@ -26173,5 +26173,41 @@
     "coverage": {
       "H-07": "Толкование римских раздоров как источника учреждений и законов, защищающих свободу."
     }
+  },
+  {
+    "id": "H08-DAODEJING-57-LEGGE",
+    "title": "Дао дэ цзин, глава 57, перевод Джеймса Легга",
+    "kind": "Первичный текст в переводе",
+    "url": "https://www.gutenberg.org/files/216/216-h/216-h.htm",
+    "coverage": {
+      "H-08": "Довод против умножения запретов и ожидание последствий ограниченного вмешательства."
+    }
+  },
+  {
+    "id": "H08-ARTHASHASTRA-II-35",
+    "title": "Артхашастра, II.35, перевод Р. Шамашастри",
+    "kind": "Первичный текст в переводе",
+    "url": "https://www.wisdomlib.org/hinduism/book/kautilya-arthashastra/d/doc366081.html",
+    "coverage": {
+      "H-08": "Начало главы. Обязанности сельского учётчика, земли, границы участков и налоговые льготы."
+    }
+  },
+  {
+    "id": "H08-SEP-LAOZI-AUTHORSHIP",
+    "title": "Stanford Encyclopedia of Philosophy. Laozi, Spring 2026",
+    "kind": "Исследовательский обзор",
+    "url": "https://plato.stanford.edu/archives/spr2026/entries/laozi/",
+    "coverage": {
+      "H-08": "Раздел 2, Date and Authorship. Традиционная атрибуция и вопросы формирования текста."
+    }
+  },
+  {
+    "id": "H08-OLIVELLE-ARTHASHASTRA-INTRO",
+    "title": "Патрик Оливелл. Введение к Kautilya’s Arthasastra",
+    "kind": "Введение исследователя",
+    "url": "https://api.pageplace.de/preview/DT0400.9780199891832_A23617325/preview-9780199891832_A23617325.pdf#page=39",
+    "coverage": {
+      "H-08": "Раздел о стадиях составления и редактирования дошедшего текста."
+    }
   }
 ]
