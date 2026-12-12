@@ -29403,5 +29403,23 @@
     "coverage": {
       "S-17": "Издание The Rebel и контекст различия между бунтом и революцией."
     }
+  },
+  {
+    "id": "D11-HEIDEGGER-QUESTION-TECHNOLOGY",
+    "title": "Мартин Хайдеггер. Вопрос о технике, пример Рейна",
+    "kind": "Английский перевод Уильяма Ловитта, University of California, Irvine",
+    "url": "https://sites.uci.edu/art12aw17/files/2017/01/Heidegger_TheQuestionConcerningTechnology.pdf#page=7",
+    "coverage": {
+      "D-11": "С. 16–17: деревянный мост, гидроэлектростанция и понятие Bestand."
+    }
+  },
+  {
+    "id": "D11-HEIDEGGER-TECHNOLOGY-SEP",
+    "title": "Stanford Encyclopedia of Philosophy. Martin Heidegger, Technology",
+    "kind": "Академическая энциклопедия",
+    "url": "https://plato.stanford.edu/entries/heidegger/#Tech",
+    "coverage": {
+      "D-11": "Техника как способ, которым становятся доступны для понимания объекты и практики."
+    }
   }
 ]

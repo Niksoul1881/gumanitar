@@ -208,6 +208,7 @@ COVERAGE_REFS = {
     ("Жан-Поль Сартр", "Экзистенциализм — это гуманизм"): ["F29-REV-REF-07"],
     ("Жан-Поль Сартр", "Бытие и ничто"): ["F08-SARTRE-BEING-NOTHINGNESS", "F08-SARTRE-PREREFLECTIVE-SEP"],
     ("Мартин Хайдеггер", "Бытие и время"): ["F29-REV-REF-06"],
+    ("Мартин Хайдеггер", "Вопрос о технике"): ["D11-HEIDEGGER-QUESTION-TECHNOLOGY", "D11-HEIDEGGER-TECHNOLOGY-SEP"],
     ("Эмиль Дюркгейм", "О разделении общественного труда"): ["S07-REV-05"],
     ("Манкур Олсон", "Логика коллективного действия"): ["OLSON-COLLECTIVE-ACTION"],
     ("Альберт Хиршман", "Выход, голос и верность"): ["S16-HIRSCHMAN-EXIT-VOICE-LOYALTY"],
