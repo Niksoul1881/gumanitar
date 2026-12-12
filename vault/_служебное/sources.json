@@ -28611,5 +28611,23 @@
     "coverage": {
       "X-16": "Неизвестный португальский картограф. Хранение оригинала в Biblioteca Estense Universitaria, Модена."
     }
+  },
+  {
+    "id": "L07-BRODSKY-NOBEL-LECTURE",
+    "title": "Иосиф Бродский. Нобелевская лекция",
+    "kind": "Авторский текст 1987 года, Nobel Prize",
+    "url": "https://www.nobelprize.org/uploads/2025/04/brodsky-lecture-russian.pdf",
+    "coverage": {
+      "L-07": "Части I–II. Повтор слова о частном, отношение автора и читателя и оговорка о защите от демагогии."
+    }
+  },
+  {
+    "id": "L07-WILLIAMS-BRODSKY-ETHICS",
+    "title": "Дэвид-Антуан Уильямс. Joseph Brodsky: A ‘Peremptory Trust in Words’",
+    "kind": "Глава книги, Oxford University Press",
+    "url": "https://academic.oup.com/book/27644/chapter-abstract/197743975",
+    "coverage": {
+      "L-07": "Открытая аннотация о реконструкции связи эстетики и этики по нескольким текстам и свидетельствам."
+    }
   }
 ]
