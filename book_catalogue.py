@@ -3,6 +3,7 @@ import hashlib
 import unicodedata
 
 COVERAGE_REFS = {
+    ("Джонатан Спенс", "В поисках современного Китая"): ["X08-SPENCE-SEARCH-END-DYNASTY"],
     ("Ли Куан Ю", "Из третьего мира в первый"): ["D09-LEE-THIRD-WORLD-CH7"],
     ("Ги Дебор", "Общество спектакля"): ["L20-DEBORD-SPECTACLE-I-4"],
     ("Эрик Хобсбаум", "Век империи"): ["H28-HOBSBAWM-AGE-OF-EMPIRE-3"],
