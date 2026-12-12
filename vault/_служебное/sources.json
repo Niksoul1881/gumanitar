@@ -29421,5 +29421,23 @@
     "coverage": {
       "D-11": "Техника как способ, которым становятся доступны для понимания объекты и практики."
     }
+  },
+  {
+    "id": "H02-BENJAMIN-CONCEPT-HISTORY",
+    "title": "Вальтер Беньямин. О понятии истории",
+    "kind": "Немецкий текст, Textlog",
+    "url": "https://www.textlog.de/benjamin/abhandlungen/ueber-den-begriff-der-geschichte",
+    "coverage": {
+      "H-02": "Тезисы VII, IX и XIII: сохранение культурных свидетельств, образ ангела истории и критика неизбежного прогресса."
+    }
+  },
+  {
+    "id": "H02-BENJAMIN-CONCEPT-HISTORY-EN",
+    "title": "Вальтер Беньямин. О понятии истории, английский перевод",
+    "kind": "Selected Writings, том 4, копия Варшавского университета",
+    "url": "https://filozofia.uw.edu.pl/wp-content/uploads/2016/06/Benjamin_On-the-Concept-of-History-of-History.pdf",
+    "coverage": {
+      "H-02": "Тезисы VII, IX и XIII, с. 391–395, для сопоставления с немецким текстом."
+    }
   }
 ]

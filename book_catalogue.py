@@ -124,6 +124,7 @@ COVERAGE_REFS = {
     ("Исайя Берлин", "Две концепции свободы"): ["F17-REV-REF-01"],
     ("Исайя Берлин", "Ёж и лиса"): ["H03-BERLIN-HEDGEHOG-FOX", "H03-BERLIN-HEDGEHOG-FOX-EDITION"],
     ("Вальтер Беньямин", "Произведение искусства в эпоху его технической воспроизводимости"): ["L18-BENJAMIN-WORK-OF-ART-II"],
+    ("Вальтер Беньямин", "О понятии истории"): ["H02-BENJAMIN-CONCEPT-HISTORY", "H02-BENJAMIN-CONCEPT-HISTORY-EN"],
     ("Эдвард Бернейс", "Пропаганда"): ["R18-BERNAYS-PROPAGANDA-III"],
     ("Василий Ключевский", "Курс русской истории"): ["H16-KLYUCHEVSKY-RUSSIAN-HISTORY-II"],
     ("Гуго Гроций", "О праве войны и мира"): ["G10-GROTIUS-RIGHTS-WAR-PEACE-II-XI"],
