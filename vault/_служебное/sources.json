@@ -29592,5 +29592,41 @@
     "coverage": {
       "L-05": "Что Гринёв оставляет за пределами показаний, как рассказывает об этом и откуда знает историю поездки Маши."
     }
+  },
+  {
+    "id": "L10-SHAKESPEARE-MACBETH",
+    "title": "Уильям Шекспир. Макбет, I.7",
+    "kind": "Первичный текст, Folger Shakespeare Library",
+    "url": "https://www.folger.edu/explore/shakespeares-works/Macbeth/read/1/7/",
+    "coverage": {
+      "L-10": "Монолог Макбета об обязательствах и разговор, меняющий его решение."
+    }
+  },
+  {
+    "id": "L10-SHAKESPEARE-LEAR",
+    "title": "Уильям Шекспир. Король Лир, I.1",
+    "kind": "Первичный текст, Folger Shakespeare Library",
+    "url": "https://www.folger.edu/explore/shakespeares-works/king-lear/read/1/1/",
+    "coverage": {
+      "L-10": "Раздел владений, состязание речей и ответ Корделии."
+    }
+  },
+  {
+    "id": "L10-SHAKESPEARE-TEMPEST",
+    "title": "Уильям Шекспир. Буря, V.1",
+    "kind": "Первичный текст, Folger Shakespeare Library",
+    "url": "https://www.folger.edu/explore/shakespeares-works/the-tempest/read/5/1/",
+    "coverage": {
+      "L-10": "Реплика Ариэля, отказ Просперо от мести и распоряжение освободить пленников."
+    }
+  },
+  {
+    "id": "L10-SHAKESPEARE-RICHARD-II",
+    "title": "Уильям Шекспир. Ричард II, IV.1",
+    "kind": "Первичный текст, Folger Shakespeare Library",
+    "url": "https://www.folger.edu/explore/shakespeares-works/richard-ii/read/4/1/",
+    "coverage": {
+      "L-10": "Заявление об отречении, жест с короной и вопрос о добровольности."
+    }
   }
 ]
