@@ -3,6 +3,9 @@ import hashlib
 import unicodedata
 
 COVERAGE_REFS = {
+    ("Рэй Брэдбери", "451 градус по Фаренгейту"): ["L15-BRADBURY-FAHRENHEIT-451-I"],
+    ("Михаил Булгаков", "Мастер и Маргарита"): ["L15-BULGAKOV-MASTER-24", "L15-BULGAKOV-MOSKVA-TYPED-INSERTS"],
+    ("Михаил Булгаков", "Собачье сердце"): ["L15-CHUDAKOVA-DOG-HEART-ZNAMYA", "L15-TYURINA-DOG-HEART-EDITIONS"],
     ("Ханна Арендт", "Банальность зла: Эйхман в Иерусалиме"): ["P15-ARENDT-EICHMANN-REPORT-I"],
     ("Ханна Арендт", "О революции"): ["S17-ARENDT-ON-REVOLUTION-FREEDOM"],
     ("Ханна Арендт", "Vita activa"): ["S17-ARENDT-HUMAN-CONDITION-ACTION"],
