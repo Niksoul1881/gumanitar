@@ -26652,5 +26652,14 @@
     "coverage": {
       "A-14": "Географический охват, указанный в названии книги Лейна."
     }
+  },
+  {
+    "id": "H21-BRAUDEL-WHEELS-CIRCUITS",
+    "title": "Фернан Бродель. Материальная цивилизация, экономика и капитализм, том II, глава 2, «Circuits and bills of exchange»",
+    "kind": "Фрагмент научной монографии",
+    "url": "https://www.academia.edu/34363300/Braudel_Fernand_Civilization_and_Capitalism_Vol_2_pdf",
+    "coverage": {
+      "H-21": "Торговые зоны, движение товаров и отдельный контур платежей и кредита в примере Симона Руиса."
+    }
   }
 ]
