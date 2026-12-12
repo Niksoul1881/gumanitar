@@ -25649,7 +25649,7 @@
     "kind": "Международная конвенция",
     "url": "https://www.cbd.int/convention/articles/default.shtml?+a=cbd-02",
     "coverage": {
-      "D-10": "Разнообразие внутри видов, между видами и на уровне экосистем."
+      "D-10": "Текст статьи 2. Уровни биоразнообразия, определения экосистемы и местообитания."
     }
   },
   {
@@ -26037,6 +26037,15 @@
     "url": "https://press.umich.edu/Books/F/Forging-the-World3",
     "coverage": {
       "R-17": "Описание исследовательской рамки стратегических нарративов. Пример с памятником в главе учебный."
+    }
+  },
+  {
+    "id": "O04-OPENSTAX-FALSE-DICHOTOMY",
+    "title": "OpenStax. Introduction to Philosophy, § 5.5: Informal Fallacies",
+    "kind": "Учебник",
+    "url": "https://openstax.org/books/introduction-philosophy/pages/5-5-informal-fallacies",
+    "coverage": {
+      "O-04": "Подраздел False Dichotomy. Проверка полноты и взаимного исключения вариантов."
     }
   }
 ]
