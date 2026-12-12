@@ -3,6 +3,7 @@ import hashlib
 import unicodedata
 
 COVERAGE_REFS = {
+    ("Джон Стюарт Милль", "О подчинённости женщины"): ["S11-MILL-SUBJECTION-OF-WOMEN-I"],
     ("Джон Стюарт Милль", "О свободе"): ["F17-MILL-ON-LIBERTY-I-V"],
     ("Джон Стюарт Милль", "Утилитаризм"): ["F11-REF-03"],
     ("Томас Пейн", "Права человека"): ["P05-PAINE-RIGHTS-OF-MAN-I"],
