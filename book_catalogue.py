@@ -12,6 +12,8 @@ COVERAGE_REFS = {
     ("Никколо Макиавелли", "Государь"): ["P01-MACHIAVELLI-PRINCE-IX"],
     ("Никколо Макиавелли", "Рассуждения о первой декаде Тита Ливия"): ["H07-MACHIAVELLI-DISCOURSES-I-4"],
     ("Тит Ливий", "История Рима от основания города"): ["H07-LIVY-32-33-TRIBUNES"],
+    ("Цицерон", "Об обязанностях"): ["F10-CICERO-DE-OFFICIIS-III-50-57"],
+    ("Цицерон", "Об ораторе"): ["R01-CICERO-DE-ORATORE-I-30-38"],
     ("Аристотель", "Риторика"): ["ARISTOTLE-RHETORIC-I", "R01-REV-REF-01", "R09-REV-REF-02", "ARISTOTLE-RHETORIC-III"],
     ("Аристотель", "Поэтика"): ["ARISTOTLE-POETICS-I", "ARISTOTLE-POETICS-II"],
     ("Адам Смит", "Исследование о природе и причинах богатства народов"): ["SMITH-WEALTH", "SMITH-DIVISION-LABOUR", "SMITH-WEALTH-MARKET-PRICE"],
