@@ -29142,5 +29142,23 @@
     "coverage": {
       "G-17": "Раздел 8. Союз с добровольным участием и более сильный международный порядок в политической философии Канта."
     }
+  },
+  {
+    "id": "L09-EURIPIDES-TROJAN-WOMEN",
+    "title": "Еврипид. Троянки",
+    "kind": "Английский перевод с нумерацией строк, Center for Hellenic Studies",
+    "url": "https://www-current.chs.harvard.edu/primary-source/euripides-trojan-women/",
+    "coverage": {
+      "L-09": "Ст. 697–797 и 1123–1199. Известие Талфибия, ответ Андромахи, роль хора и щит Гектора."
+    }
+  },
+  {
+    "id": "L09-TROJAN-WOMEN-AFTERMATH",
+    "title": "Aftermath: Euripides’ Trojan Women and Andromache, and the Tecmessa of Sophocles’ Ajax",
+    "kind": "Академическая глава, Oxford University Press",
+    "url": "https://academic.oup.com/book/47079/chapter/415885074",
+    "coverage": {
+      "L-09": "Трагедия после падения Трои и положение Андромахи между сообщением о решении и просьбой о погребении."
+    }
   }
 ]
