@@ -28872,5 +28872,41 @@
     "coverage": {
       "G-16": "Библиография книги и сопоставление её разделов о предпосылках и сотрудничестве."
     }
+  },
+  {
+    "id": "G04-BRZEZINSKI-CHESSBOARD",
+    "title": "Збигнев Бжезинский. Великая шахматная доска",
+    "kind": "Карточка издания Basic Books, Hachette Book Group",
+    "url": "https://www.hachettebookgroup.com/titles/zbigniew-brzezinski/the-grand-chessboard/9780465093083/",
+    "coverage": {
+      "G-04": "Издание книги. Классификация геостратегических игроков и геополитических центров."
+    }
+  },
+  {
+    "id": "G04-BRZEZINSKI-PIVOTS",
+    "title": "Збигнев Бжезинский. The Grand Chessboard, глава 2",
+    "kind": "Английское издание 1997 года, цифровая копия",
+    "url": "https://swprs.org/wp-content/uploads/2022/02/Grand-Chessboard_Brzezinski_1997.pdf#page=49",
+    "coverage": {
+      "G-04": "С. 40–47. Различие двух ролей и пример доступа через Азербайджан."
+    }
+  },
+  {
+    "id": "G04-EBRD-BTC",
+    "title": "ЕБРР. Баку — Тбилиси — Джейхан",
+    "kind": "Карточка проекта на этапе рассмотрения финансирования",
+    "url": "https://www.ebrd.com/home/work-with-us/projects/psd/18806.html",
+    "coverage": {
+      "G-04": "Назначение, страны прохождения маршрута и участники."
+    }
+  },
+  {
+    "id": "G04-INPEX-BTC-FIRST",
+    "title": "INPEX. Первый груз нефти из Джейхана",
+    "kind": "Сообщение участника проекта, июнь 2006 года",
+    "url": "https://www.inpex.com/english/news/backnumber/inpex/2006/pdf/0606.pdf",
+    "coverage": {
+      "G-04": "Дата первого вывоза нефти по маршруту и подтверждение эксплуатации."
+    }
   }
 ]
