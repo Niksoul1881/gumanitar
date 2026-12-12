@@ -3,6 +3,9 @@ import hashlib
 import unicodedata
 
 COVERAGE_REFS = {
+    ("Пётр Чаадаев", "Философические письма"): ["X06-CHAADAEV-PHILOSOPHICAL-LETTER-I"],
+    ("Николай Данилевский", "Россия и Европа"): ["X06-DANILEVSKY-RUSSIA-EUROPE-V"],
+    ("Константин Леонтьев", "Византизм и славянство"): ["X06-LEONTIEV-BYZANTISM-VI"],
     ("Джеймс Джойс", "Улисс"): ["JOYCE-ULYSSES"],
     ("Марсель Пруст", "По направлению к Свану"): ["L13-PROUST-SWANN-COMBRAY", "L13-PROUST-SWANN-MONCRIEFF"],
     ("Тимоти Снайдер", "О тирании"): ["P16-SNYDER-ON-TYRANNY-INSTITUTIONS"],
