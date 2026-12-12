@@ -251,6 +251,7 @@ COVERAGE_REFS = {
     ("Владимир Набоков", "Дар"): ["L08-NABOKOV-GIFT"],
     ("Владимир Набоков", "Приглашение на казнь"): ["L14-NABOKOV-INVITATION", "L14-NABOKOV-INVITATION-EXCERPT"],
     ("Томас Манн", "Волшебная гора"): ["L04-MANN-ZAUBERBERG", "L04-MANN-ZAUBERBERG-BEACH"],
+    ("Томас Манн", "Доктор Фаустус"): ["L03-MANN-FAUSTUS", "L03-MANN-FAUSTUS-FINAL"],
     ("Габриэль Гарсиа Маркес", "Сто лет одиночества"): ["L21-MARQUEZ-SOLITUDE", "L21-MARQUEZ-SOLITUDE-EXCERPT"],
     ("Роберт Каган", "О рае и силе"): ["G20-KAGAN-PARADISE", "G20-KAGAN-WEAKNESS"],
     ("Джон Миршаймер", "Трагедия политики великих держав"): ["G16-REV-REF-04", "G16-NORTON-TRAGEDY"],

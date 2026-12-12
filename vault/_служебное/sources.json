@@ -29079,5 +29079,23 @@
     "coverage": {
       "L-14": "С. 172–173, 180–181. Ответ Чепурного, передвижка домов и различение труда и субботника."
     }
+  },
+  {
+    "id": "L03-MANN-FAUSTUS",
+    "title": "Томас Манн. Доктор Фаустус, глава I",
+    "kind": "Немецкий текст романа, Projekt Gutenberg-DE",
+    "url": "https://projekt-gutenberg.org/authors/thomas-mann/books/doktor-faustus/chapter/2/",
+    "coverage": {
+      "L-03": "Начало биографии Леверкюна, дата записи и самохарактеристика Цейтблома."
+    }
+  },
+  {
+    "id": "L03-MANN-FAUSTUS-FINAL",
+    "title": "Томас Манн. Доктор Фаустус, послесловие",
+    "kind": "Немецкий текст романа, Projekt Gutenberg-DE",
+    "url": "https://projekt-gutenberg.org/authors/thomas-mann/books/doktor-faustus/chapter/51/",
+    "coverage": {
+      "L-03": "Изменение отношения Цейтблома к собственному уходу из преподавания и общественной жизни."
+    }
   }
 ]
