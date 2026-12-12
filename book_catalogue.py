@@ -3,6 +3,7 @@ import hashlib
 import unicodedata
 
 COVERAGE_REFS = {
+    ("Вальтер Беньямин", "Произведение искусства в эпоху его технической воспроизводимости"): ["L18-BENJAMIN-WORK-OF-ART-II"],
     ("Эдвард Бернейс", "Пропаганда"): ["R18-BERNAYS-PROPAGANDA-III"],
     ("Василий Ключевский", "Курс русской истории"): ["H16-KLYUCHEVSKY-RUSSIAN-HISTORY-II"],
     ("Гуго Гроций", "О праве войны и мира"): ["G10-GROTIUS-RIGHTS-WAR-PEACE-II-XI"],
