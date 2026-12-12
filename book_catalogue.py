@@ -3,6 +3,7 @@ import hashlib
 import unicodedata
 
 COVERAGE_REFS = {
+    ("Ксенофонт", "Киропедия"): ["F14-XENOPHON-CYROPAEDIA-I-3"],
     ("Александр Герцен", "Былое и думы"): ["H27-HERZEN-MY-PAST-I-III"],
     ("Клод Леви-Стросс", "Печальные тропики"): ["A02-LEVI-STRAUSS-TRISTES-WRITING-LESSON"],
     ("Роберт Кеохейн", "После гегемонии"): ["G17-KEOHANE-VALUE-OF-EXISTING-REGIMES", "G17-REV-REF-02"],
