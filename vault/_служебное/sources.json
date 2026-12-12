@@ -27355,5 +27355,50 @@
     "coverage": {
       "P-15": "Аргентинские архивные записи и различие между аудиториями высказываний."
     }
+  },
+  {
+    "id": "L15-BRADBURY-FAHRENHEIT-451-I",
+    "title": "Рэй Брэдбери. 451 градус по Фаренгейту, часть I",
+    "kind": "Первоисточник, английский текст",
+    "url": "https://web-facstaff.sas.upenn.edu/~cavitch/pdf-library/Bradbury_Fahrenheit_451.pdf#page=52",
+    "coverage": {
+      "L-15": "Речь Битти об изменении читательских привычек и запрете книг."
+    }
+  },
+  {
+    "id": "L15-BULGAKOV-MASTER-24",
+    "title": "Михаил Булгаков. Мастер и Маргарита, глава 24",
+    "kind": "Первоисточник, русский текст",
+    "url": "https://m-bulgakov.ru/sochineniya/master-i-margarita-okonchatelnaya-redakciya/p24",
+    "coverage": {
+      "L-15": "Возвращение сожжённой рукописи в фантастической сцене."
+    }
+  },
+  {
+    "id": "L15-BULGAKOV-MOSKVA-TYPED-INSERTS",
+    "title": "Christie’s. Журнальный экземпляр «Мастера и Маргариты» с вставками",
+    "kind": "Описание конкретного экземпляра",
+    "url": "https://www.christies.com/lot/lot-6171216",
+    "coverage": {
+      "L-15": "Номера «Москвы» 1966–1967 годов и добавленные машинописные страницы."
+    }
+  },
+  {
+    "id": "L15-CHUDAKOVA-DOG-HEART-ZNAMYA",
+    "title": "Мариэтта Чудакова. «Собачье сердце» в журнале «Знамя»",
+    "kind": "Свидетельство исследовательницы",
+    "url": "https://static.bulgakovmuseum.ru/legacy-wp/wp-content/uploads/sborniki/sbornik-01/Mihail_Bulgakov_v_potoke_rossijskoj_istorii_vypusk_1_2011_Chudakova.pdf#page=4",
+    "coverage": {
+      "L-15": "Публикация 1987 года и написанное Чудаковой послесловие."
+    }
+  },
+  {
+    "id": "L15-TYURINA-DOG-HEART-EDITIONS",
+    "title": "Е. А. Тюрина. Собачье сердце, текстологические проблемы",
+    "kind": "Текстологическое исследование",
+    "url": "https://m-bulgakov.ru/publikacii/povest-bulgakova-sobache-serdce-tekstologicheskie-problemi/p5",
+    "coverage": {
+      "L-15": "Зарубежные журнальные публикации 1968 года и расхождения в комментариях к изданиям."
+    }
   }
 ]
