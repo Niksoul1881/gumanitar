@@ -29,6 +29,7 @@ COVERAGE_REFS = {
     ("Тит Ливий", "История Рима от основания города"): ["H07-LIVY-32-33-TRIBUNES"],
     ("Цицерон", "Об обязанностях"): ["F10-CICERO-DE-OFFICIIS-III-50-57"],
     ("Цицерон", "Об ораторе"): ["R01-CICERO-DE-ORATORE-I-30-38"],
+    ("Аристотель", "Политика"): ["P01-ARISTOTLE-POLITICS-III-6-7"],
     ("Аристотель", "Риторика"): ["ARISTOTLE-RHETORIC-I", "R01-REV-REF-01", "R09-REV-REF-02", "ARISTOTLE-RHETORIC-III"],
     ("Аристотель", "Поэтика"): ["ARISTOTLE-POETICS-I", "ARISTOTLE-POETICS-II"],
     ("Адам Смит", "Теория нравственных чувств"): ["F10-SMITH-MORAL-SENTIMENTS-III-1-2"],
