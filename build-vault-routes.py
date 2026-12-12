@@ -71,7 +71,7 @@ def reference_pages(vault, chapter_link, areas, records):
         books += [f"## {author}{book['title']}", ""]
         for id in book["sources"]:
             books += [f"**Источник.** {source_link(id)}", ""]
-            for chapter, note in sorted(sources[id]["coverage"].items()):
+            for chapter, note in book["coverage"][id].items():
                 books.append(f"- {chapter_link(chapter)} · {note}")
             books.append("")
     return {PEOPLE: people, DEBATES: disputes, TIMELINE: timeline, BOOKS: books}

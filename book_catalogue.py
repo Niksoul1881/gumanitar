@@ -32,6 +32,40 @@ COVERAGE_REFS = {
     ("Орнит Шани", "How India Became Democratic"): ["SHANI-INDIA-DEMOCRATIC-BOOK"],
     ("Ганс Моргентау", "Politics Among Nations"): ["G16-REV-REF-01"],
     ("Лев Толстой", "После бала"): ["TOLSTOY-AFTER-BALL"],
+    ("Аристотель", "Никомахова этика"): ["F13-REF-03", "F10-REF-04", "F10-REF-05"],
+    ("Платон", "Государство"): ["F24-REV-REF-05"],
+    ("Рене Декарт", "Размышления о первой философии"): ["F04-REF-05", "F27-REV-REF-06"],
+    ("Джон Локк", "Опыт о человеческом разумении"): ["F05-REF-10", "F09-REF-09"],
+    ("Дэвид Юм", "Трактат о человеческой природе"): ["F01-ARG-01"],
+    ("Дэвид Юм", "Исследование о человеческом познании"): ["F27-REV-REF-07"],
+    ("Иммануил Кант", "Критика чистого разума"): ["F05-REF-09"],
+    ("Иммануил Кант", "Основоположение к метафизике нравов"): ["F10-REF-07"],
+    ("Томас Гоббс", "Левиафан"): ["F15-REV-REF-01"],
+    ("Джон Локк", "Второй трактат о правлении"): ["F15-REV-REF-02"],
+    ("Жан-Жак Руссо", "Об общественном договоре"): ["F15-REV-REF-03"],
+    ("Шарль Монтескьё", "О духе законов"): ["P07-REV-REF-04"],
+    ("Георг Вильгельм Фридрих Гегель", "Феноменология духа"): ["F28-REV-REF-06"],
+    ("Георг Вильгельм Фридрих Гегель", "Философия права"): ["F28-REV-REF-07"],
+    ("Артур Шопенгауэр", "Мир как воля и представление"): ["F28-REV-REF-08"],
+    ("Фридрих Ницше", "К генеалогии морали"): ["F28-REV-REF-09"],
+    ("Карл Поппер", "Нищета историцизма"): ["F20-POPPER-POVERTY-HISTORICISM"],
+    ("Макс Вебер", "Три чистых типа легитимного господства"): ["P02-REV-REF-04"],
+    ("Донелла Медоуз", "Thinking in Systems: A Primer"): ["O08-MEADOWS-BALANCING-LOOPS"],
+    ("Нассим Николас Талеб", "Чёрный лебедь"): ["M13-TALEB-NARRATIVE-FALLACY"],
+    ("Нассим Николас Талеб", "Антихрупкость"): ["M16-TALEB-ANTIFRAGILE"],
+    ("Сэмюэл Хантингтон", "Столкновение цивилизаций и преобразование мирового порядка"): ["A13-HUNTINGTON-SCENARIOS"],
+    ("Гомер", "Илиада"): ["L05-REV-REF-02"],
+    ("Гомер", "Одиссея"): ["L09-REV-REF-02"],
+    ("Еврипид", "Медея"): ["L04-EURIPIDES-MEDEA-CHS"],
+    ("Уильям Шекспир", "Гамлет"): ["L10-REV-REF-06"],
+    ("Александр Пушкин", "Евгений Онегин"): ["L05-REV-REF-05"],
+    ("Фёдор Достоевский", "Преступление и наказание"): ["DOST-CRIME-6-8"],
+    ("Лев Толстой", "Анна Каренина"): ["L11-REV-REF-04"],
+    ("Антон Чехов", "Студент"): ["L07-REV-REF-01"],
+    ("Антон Чехов", "Вишнёвый сад"): ["CHEKHOV-ORCHARD-1", "L22-REV-REF-08", "L22-REV-REF-02"],
+    ("Антон Чехов", "Остров Сахалин"): ["FEB-CHEKHOV-SAKHALIN-III"],
+    ("", "Решение Верховного суда США по делу Burdine"): ["P10-USREPORTS-BURDINE"],
+    ("", "Правила ООН о регистрации и публикации международных договоров"): ["P10-UN-REGISTRATION-ART11"],
 }
 
 
@@ -40,9 +74,10 @@ def book_catalogue(source_by_id, areas, records):
     for (author, title), refs in COVERAGE_REFS.items():
         key = unicodedata.normalize("NFC", author).casefold().replace("ё", "е").strip(), unicodedata.normalize("NFC", title).casefold().replace("ё", "е").strip()
         slug = hashlib.sha256("\0".join(key).encode("utf-8")).hexdigest()[:12]
-        lessons = sorted({id for src in refs for id in source_by_id[src]["coverage"]})
+        coverage = {id: dict(sorted(source_by_id[id]["coverage"].items())) for id in refs}
+        lessons = sorted({chapter for notes in coverage.values() for chapter in notes})
         blocks = list(dict.fromkeys(areas[records[id]["area"]] for id in lessons))
         books[key] = {"id": slug, "author": author, "title": title, "blocks": blocks, "notes": [],
-                      "sources": refs, "chapters": lessons}
+                      "sources": refs, "chapters": lessons, "coverage": coverage}
     assert all(b["chapters"] for b in books.values())
     return list(books.values())
