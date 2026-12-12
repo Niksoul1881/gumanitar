@@ -26589,5 +26589,23 @@
     "coverage": {
       "P-05": "Правила признания, изменения и разрешения споров. Применение к проверке срока по документам."
     }
+  },
+  {
+    "id": "P04-ANDERSON-IMAGINED-COMMUNITIES-INTRO",
+    "title": "Бенедикт Андерсон. Воображаемые сообщества, введение",
+    "kind": "Фрагмент научной монографии",
+    "url": "https://www.versobooks.com/blogs/news/2394-in-memory-of-benedict-anderson-an-extract-from-imagined-communities",
+    "coverage": {
+      "P-04": "Определение нации и различие между общностью и институтами управления."
+    }
+  },
+  {
+    "id": "P04-ANDERSON-PRINT-LANGUAGES-III",
+    "title": "Бенедикт Андерсон. Воображаемые сообщества, глава 3, фрагмент",
+    "kind": "Фрагмент научной монографии",
+    "url": "https://meissinger.com/uploads/3/4/9/1/34919185/anderson_-_imagined_communities.pdf#page=3",
+    "coverage": {
+      "P-04": "Печатные языки и связь между незнакомыми читателями. Пределы вывода по распространению печати."
+    }
   }
 ]
