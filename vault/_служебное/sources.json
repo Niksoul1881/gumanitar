@@ -26977,5 +26977,32 @@
     "coverage": {
       "R-20": "Практики сбора и применения данных в обследовании девяти компаний."
     }
+  },
+  {
+    "id": "P12-MANDELA-LONG-WALK-FIRST-VOTE",
+    "title": "Нельсон Мандела. Долгий путь к свободе, фрагмент о первом голосовании",
+    "kind": "Автобиографический первоисточник, фрагмент",
+    "url": "https://resources.finalsite.net/images/v1658849720/hattemeracademycom/lsvmuxnrxbcylqku8mfl/extraitanglaisseconde.pdf#page=1",
+    "coverage": {
+      "P-12": "Опыт первого голосования 27 апреля 1994 года и смысл расширения круга участников для автора."
+    }
+  },
+  {
+    "id": "P12-IPU-SOUTH-AFRICA-NATIONAL-ASSEMBLY-1994",
+    "title": "Inter-Parliamentary Union. South Africa, parliamentary elections, 1994",
+    "kind": "Официальная международная выборная статистика",
+    "url": "https://data.ipu.org/election-summary/HTML/2291_94.htm",
+    "coverage": {
+      "P-12": "Голоса и места АНК. Различие между долей голосов и долей мест."
+    }
+  },
+  {
+    "id": "P12-MANDELA-FOUNDATION-CHRONOLOGY",
+    "title": "Nelson Mandela Foundation. Timeline",
+    "kind": "Институциональная биографическая хронология",
+    "url": "https://www.nelsonmandela.org/timeline-2",
+    "coverage": {
+      "P-12": "Разные даты голосования, избрания президентом и инаугурации."
+    }
   }
 ]
