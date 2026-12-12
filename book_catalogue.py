@@ -3,6 +3,7 @@ import hashlib
 import unicodedata
 
 COVERAGE_REFS = {
+    ("Бенедикт Андерсон", "Воображаемые сообщества"): ["P04-ANDERSON-IMAGINED-COMMUNITIES-INTRO", "P04-ANDERSON-PRINT-LANGUAGES-III"],
     ("Г.Л.А. Харт", "Понятие права"): ["P05-HART-CONCEPT-OF-LAW-V"],
     ("Кеннет Померанц", "Великое расхождение"): ["H24-POMERANZ-GREAT-DIVERGENCE-I"],
     ("Ханна Арендт", "Истоки тоталитаризма"): ["P15-ARENDT-ORIGINS-XI-II"],
