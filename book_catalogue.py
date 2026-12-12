@@ -3,6 +3,8 @@ import hashlib
 import unicodedata
 
 COVERAGE_REFS = {
+    ("Макс Вебер", "Протестантская этика и дух капитализма"): ["S01-WEBER-PROTESTANT-ETHIC-V"],
+    ("Макс Вебер", "Наука как призвание"): ["S01-WEBER-SCIENCE-AS-VOCATION"],
     ("Платон", "Федон"): ["F24-PLATO-PHAEDO-EQUALITY"],
     ("Платон", "Пир"): ["F24-PLATO-SYMPOSIUM-DIOTIMA"],
     ("Платон", "Законы"): ["F24-PLATO-LAWS-IV-715"],

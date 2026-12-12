@@ -27211,5 +27211,23 @@
     "coverage": {
       "F-24": "Общее благо и требование подчинения правителей закону."
     }
+  },
+  {
+    "id": "S01-WEBER-PROTESTANT-ETHIC-V",
+    "title": "Макс Вебер. Протестантская этика и дух капитализма",
+    "kind": "Первоисточник, английский перевод",
+    "url": "https://gpde.direito.ufmg.br/wp-content/uploads/2019/03/MAX-WEBER.pdf#page=159",
+    "coverage": {
+      "S-01": "Связь оценки труда и ограничения потребления с накоплением, оговорка о мере влияния."
+    }
+  },
+  {
+    "id": "S01-WEBER-SCIENCE-AS-VOCATION",
+    "title": "Макс Вебер. Наука как призвание",
+    "kind": "Первоисточник, английский перевод",
+    "url": "https://sociology.sas.upenn.edu/sites/default/files/Weber-Science-as-a-Vocation.pdf#page=14",
+    "coverage": {
+      "S-01": "Научное прояснение средств, последствий и предпосылок ценностного выбора."
+    }
   }
 ]
