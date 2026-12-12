@@ -27328,5 +27328,32 @@
     "coverage": {
       "S-17": "Глава II. Речь и действие в присутствии других."
     }
+  },
+  {
+    "id": "P15-ARENDT-EICHMANN-REPORT-I",
+    "title": "Ханна Арендт. Банальность зла: Эйхман в Иерусалиме, репортаж I",
+    "kind": "Первоисточник, журнальная версия",
+    "url": "https://www.newyorker.com/magazine/1963/02/16/eichmann-in-jerusalem-i",
+    "coverage": {
+      "P-15": "Интерпретация служебной речи обвиняемого и её связь с суждением."
+    }
+  },
+  {
+    "id": "P15-USHMM-EICHMANN-TRIAL",
+    "title": "Музей Холокоста США. Процесс Эйхмана",
+    "kind": "Исторический обзор",
+    "url": "https://encyclopedia.ushmm.org/content/en/article/eichmann-trial",
+    "coverage": {
+      "P-15": "Процесс 1961 года, роль Эйхмана в Холокосте и решение суда."
+    }
+  },
+  {
+    "id": "P15-STANGNETH-EICHMANN-BEFORE-JERUSALEM",
+    "title": "Беттина Штангнет. Эйхман до Иерусалима",
+    "kind": "Фрагмент книги на сайте издателя",
+    "url": "https://www.penguinrandomhouse.ca/books/218310/eichmann-before-jerusalem-by-bettina-stangneth/9780307950161/excerpt",
+    "coverage": {
+      "P-15": "Аргентинские архивные записи и различие между аудиториями высказываний."
+    }
   }
 ]
