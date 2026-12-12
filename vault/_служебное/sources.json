@@ -3161,7 +3161,7 @@
     "kind": "научная статья",
     "url": "https://www.cmu.edu/epp/people/faculty/faculty-images-and-files/jep-hpp-hindsight-foresight-1975.pdf",
     "coverage": {
-      "M-13": "Эксперименты о влиянии знания исхода на оценку его прежней предсказуемости."
+      "M-13": "Эксперимент 1, с. 289–292, табл. 1–2. Оценки вероятностей и значимости фактов при разных сообщённых исходах."
     }
   },
   {
@@ -25848,6 +25848,15 @@
     "url": "https://www.nber.org/system/files/working_papers/w20501/w20501.pdf",
     "coverage": {
       "E-28": "Введение и анализ кредитных циклов. Отличие ипотечных бумов от других форм роста кредита."
+    }
+  },
+  {
+    "id": "M13-TALEB-NARRATIVE-FALLACY",
+    "title": "Nassim Nicholas Taleb. The Black Swan, Chapter 6: The Narrative Fallacy",
+    "kind": "Глава книги, карточка издателя",
+    "url": "https://www.penguinrandomhouse.com/books/176226/the-black-swan-second-edition-by-nassim-nicholas-taleb/9780812973815/",
+    "coverage": {
+      "M-13": "Гл. 6. Нарративная ошибка как переинтерпретация цепочки событий."
     }
   }
 ]
