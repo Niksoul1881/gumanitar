@@ -29520,5 +29520,32 @@
     "coverage": {
       "H-32": "Авторское пояснение территориальной рамки книги и различения отдельных политик массовых убийств."
     }
+  },
+  {
+    "id": "P25-OLSON-RISE-DECLINE",
+    "title": "Манкур Олсон. Возвышение и упадок народов, глава 3 «Следствия»",
+    "kind": "Английское издание, Yale University Press, JSTOR",
+    "url": "https://www.jstor.org/stable/j.ctv2t5xgfp.7",
+    "coverage": {
+      "P-25": "Неравномерная организация интересов, распределительные коалиции и предполагаемый эффект для приспособления экономики."
+    }
+  },
+  {
+    "id": "P25-OLSON-INCENTIVES",
+    "title": "Манкур Олсон. A Theory of the Incentives Facing Political Organizations",
+    "kind": "International Political Science Review",
+    "url": "https://journals.sagepub.com/doi/10.1177/019251218600700205",
+    "coverage": {
+      "P-25": "Различие стимулов узких распределительных коалиций и более широких организаций."
+    }
+  },
+  {
+    "id": "P25-OLSON-RISE-DECLINE-EDITION",
+    "title": "Манкур Олсон. Возвышение и упадок народов, издание",
+    "kind": "Карточка Yale University Press",
+    "url": "https://yalebooks.yale.edu/book/9780300254068/the-rise-and-decline-of-nations/",
+    "coverage": {
+      "P-25": "Книга 1982 года, предмет исследования и контекст переиздания."
+    }
   }
 ]

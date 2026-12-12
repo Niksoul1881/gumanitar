@@ -217,6 +217,7 @@ COVERAGE_REFS = {
     ("Мартин Хайдеггер", "Вопрос о технике"): ["D11-HEIDEGGER-QUESTION-TECHNOLOGY", "D11-HEIDEGGER-TECHNOLOGY-SEP"],
     ("Эмиль Дюркгейм", "О разделении общественного труда"): ["S07-REV-05"],
     ("Манкур Олсон", "Логика коллективного действия"): ["OLSON-COLLECTIVE-ACTION"],
+    ("Манкур Олсон", "Возвышение и упадок народов"): ["P25-OLSON-RISE-DECLINE", "P25-OLSON-INCENTIVES", "P25-OLSON-RISE-DECLINE-EDITION"],
     ("Альберт Хиршман", "Выход, голос и верность"): ["S16-HIRSCHMAN-EXIT-VOICE-LOYALTY"],
     ("Элинор Остром", "Governing the Commons"): ["S16-REV-03", "S16-OSTROM-CAMBRIDGE-CH4"],
     ("Олдос Хаксли", "О дивный новый мир"): ["HUXLEY-BNW-2"],
