@@ -3,6 +3,7 @@ import hashlib
 import unicodedata
 
 COVERAGE_REFS = {
+    ("Эдвард Карр", "Двадцать лет кризиса"): ["G16-CARR-TWENTY-YEARS-CRISIS", "G16-CARR-HARMONY-CRITIQUE-TEXT"],
     ("Пол Кеннеди", "Взлёт и падение великих держав"): ["G03-KENNEDY-GREAT-POWERS"],
     ("Фрэнсис Фукуяма", "Истоки политического порядка"): ["P03-FUKUYAMA-ORIGINS-POLITICAL-ORDER-I"],
     ("Гюстав Флобер", "Госпожа Бовари"): ["L11-FLAUBERT-BOVARY-I-VII"],
