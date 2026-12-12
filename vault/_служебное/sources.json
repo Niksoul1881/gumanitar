@@ -27157,5 +27157,32 @@
     "coverage": {
       "D-03": "Различие между описанием отдельных контактов и объяснением формирования общей системы."
     }
+  },
+  {
+    "id": "L08-CERVANTES-QUIXOTE-I-IX-MANUSCRIPT",
+    "title": "Мигель де Сервантес. Дон Кихот, часть I, глава IX, начало",
+    "kind": "Первоисточник, академическое издание на испанском языке",
+    "url": "https://cvc.cervantes.es/Literatura/clasicos/quijote/edicion/parte1/cap09/default.htm",
+    "coverage": {
+      "L-08": "Находка рукописи в Толедо, Сид Ахмет и переводчик как уровни передачи рассказа."
+    }
+  },
+  {
+    "id": "L08-CERVANTES-QUIXOTE-I-IX-HISTORY",
+    "title": "Мигель де Сервантес. Дон Кихот, часть I, глава IX, продолжение",
+    "kind": "Первоисточник, академическое издание на испанском языке",
+    "url": "https://cvc.cervantes.es/Literatura/clasicos/quijote/edicion/parte1/cap09/cap09_02.htm",
+    "coverage": {
+      "L-08": "Формула об истории и истине в её повествовательном окружении."
+    }
+  },
+  {
+    "id": "L08-BORGES-PIERRE-MENARD-QUIXOTE",
+    "title": "Хорхе Луис Борхес. Пьер Менар, автор «Дон Кихота»",
+    "kind": "Первоисточник, английский перевод Эндрю Хёрли",
+    "url": "https://sites.evergreen.edu/wp-content/uploads/sites/226/2016/08/borges-pierre-menard.pdf#page=5",
+    "coverage": {
+      "L-08": "Разные прочтения совпадающего фрагмента при вымышленной смене авторства и эпохи."
+    }
   }
 ]
