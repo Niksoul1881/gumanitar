@@ -3,6 +3,7 @@ import hashlib
 import unicodedata
 
 COVERAGE_REFS = {
+    ("Уолтер Липпман", "Общественное мнение"): ["R18-LIPPMANN-PUBLIC-OPINION-XXIV"],
     ("Джордж Оруэлл", "Политика и английский язык"): ["R17-ORWELL-POLITICS-ENGLISH-LANGUAGE"],
     ("Квинтилиан", "Наставления оратору"): ["R12-REV-REF-01"],
     ("Джон Стюарт Милль", "О подчинённости женщины"): ["S11-MILL-SUBJECTION-OF-WOMEN-I"],
