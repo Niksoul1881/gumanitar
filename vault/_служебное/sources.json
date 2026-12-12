@@ -29890,5 +29890,23 @@
     "coverage": {
       "E-06": "Выбор рамки говорящим и вывод слушателя о точке отсчёта. Различие между эквивалентными числами и прагматической информацией."
     }
+  },
+  {
+    "id": "E09-SEC-CORPORATE-BONDS",
+    "title": "What Are Corporate Bonds?",
+    "kind": "методическое разъяснение",
+    "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/what-are",
+    "coverage": {
+      "E-09": "Процентный и кредитный риски, ликвидность на вторичном рынке и признаки торговой активности."
+    }
+  },
+  {
+    "id": "E09-FED-EXCESS-BOND-PREMIUM",
+    "title": "Recession Risk and the Excess Bond Premium",
+    "kind": "исследовательская записка",
+    "url": "https://www.federalreserve.gov/econresdata/notes/feds-notes/2016/recession-risk-and-the-excess-bond-premium-20160408.html",
+    "coverage": {
+      "E-09": "Разделение спреда на модельную оценку компонента дефолта и остаточную премию."
+    }
   }
 ]
