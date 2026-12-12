@@ -14,7 +14,10 @@
         "label": "Условия использования данных Всемирного банка",
         "url": "https://data.worldbank.org/summary-terms-of-use"
       }
-    ]
+    ],
+    "license": "Всемирный банк указывает CC BY 4.0 в карточке ряда SP.POP.TOTL. Условия для полного снимка интерфейса DataBank не подтверждены.",
+    "rightsUrl": "https://data.worldbank.org/indicator/SP.POP.TOTL",
+    "rightsScope": "source-only"
   },
   "M-10-owid.png": {
     "kind": "capture",
@@ -25,7 +28,10 @@
         "label": "Как Our World in Data разрешает использовать графики",
         "url": "https://ourworldindata.org/faqs#can-i-reuse-or-republish-your-charts"
       }
-    ]
+    ],
+    "license": "График Population помечен CC BY, при повторном использовании нужно указать Our World in Data. Для исходных данных действуют условия их поставщиков. Условия для полного снимка страницы не подтверждены.",
+    "rightsUrl": "https://ourworldindata.org/faqs#can-i-reuse-or-republish-your-charts",
+    "rightsScope": "source-only"
   },
   "M-10-fred.png": {
     "kind": "capture",
@@ -36,7 +42,10 @@
         "label": "Правила использования материалов FRED",
         "url": "https://fred.stlouisfed.org/legal/"
       }
-    ]
+    ],
+    "license": "FRED помечает ряд UNRATE как Public Domain: Citation Requested. Источник данных — BLS через FRED. Условия для полного снимка интерфейса не подтверждены.",
+    "rightsUrl": "https://fred.stlouisfed.org/series/UNRATE",
+    "rightsScope": "source-only"
   },
   "M-10-rosstat.png": {
     "kind": "capture",
@@ -1456,7 +1465,9 @@
     "kind": "data-figure",
     "credit": "Авторский график годового Brent по EIA.",
     "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?f=a&n=pet&s=rbrte",
-    "license": "Как у главы."
+    "license": "Для опубликованных таблиц EIA действуют условия повторного использования с указанием источника и даты публикации. Лицензия на оформление графика проекта не указана.",
+    "rightsUrl": "https://www.eia.gov/about/copyrights_reuse.php",
+    "rightsScope": "source-only"
   },
   "E-30-fig2-oil.svg": {
     "kind": "data-figure",
@@ -1476,7 +1487,9 @@
     "kind": "data-figure",
     "credit": "Авторский график закрытия ближайшего фьючерса WTI из ежедневной таблицы EIA.",
     "url": "https://www.eia.gov/dnav/pet/hist/rclc1D.htm",
-    "license": "Как у главы."
+    "license": "Для опубликованных таблиц EIA действуют условия повторного использования с указанием источника и даты публикации. Лицензия на оформление графика проекта не указана.",
+    "rightsUrl": "https://www.eia.gov/about/copyrights_reuse.php",
+    "rightsScope": "source-only"
   },
   "E-30-fig4-gas.svg": {
     "kind": "data-figure",
