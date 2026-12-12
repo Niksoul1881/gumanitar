@@ -8218,7 +8218,7 @@
     "kind": "Источник",
     "url": "https://plato.stanford.edu/entries/nietzsche/",
     "coverage": {
-      "F-28": "Оценки, генеалогический метод и спор о переоценке."
+      "F-28": "Оценки, генеалогический метод и спор о переоценке. Раздел об утверждении жизни и проблеме нигилизма."
     }
   },
   {
@@ -25938,6 +25938,33 @@
     "url": "https://business.columbia.edu/faculty/research/npi-16-short-measure-narcissism",
     "coverage": {
       "K-07": "Назначение неклинической шкалы. Сокращение опросника и сопоставление его связей с другими мерами в пяти исследованиях."
+    }
+  },
+  {
+    "id": "A13-HUNTINGTON-SCENARIOS",
+    "title": "Samuel P. Huntington. The Clash of Civilizations and the Remaking of World Order (1996)",
+    "kind": "Книга",
+    "url": "https://msuweb.montclair.edu/~lebelp/1993SamuelPHuntingtonTheClashOfCivilizationsAndTheRemakingofWorldOrder.pdf#page=171",
+    "coverage": {
+      "A-13": "Глава 7, страницы 171–172 PDF. Культурная классификация и ранжирование сценариев для Украины."
+    }
+  },
+  {
+    "id": "F28-SEP-HEGEL-DIALECTICS",
+    "title": "Julie E. Maybee. Hegel’s Dialectics",
+    "kind": "Научная энциклопедия",
+    "url": "https://plato.stanford.edu/entries/hegel-dialectics/",
+    "coverage": {
+      "F-28": "Раздел 2. Переход от меры через безмерное к сущности и пределы шаблона «тезис, антитезис, синтез»."
+    }
+  },
+  {
+    "id": "X26-SEP-NEOLIBERALISM",
+    "title": "Neoliberalism. Stanford Encyclopedia of Philosophy",
+    "kind": "Научная энциклопедия",
+    "url": "https://plato.stanford.edu/entries/neoliberalism/",
+    "coverage": {
+      "X-26": "Разделы 1 и 6. Употребления термина и позиции Хайека, Фридмана и Бьюкенена по социальной защите."
     }
   }
 ]
