@@ -30007,5 +30007,23 @@
     "coverage": {
       "P-08": "Мнение большинства, §§ 109–114: объём средства защиты, отделимость дефектной части и проверка того, как работает оставшаяся норма."
     }
+  },
+  {
+    "id": "P09-EU-REPRESENTATIVE-ACTIONS",
+    "title": "Directive (EU) 2020/1828 on representative actions for the protection of the collective interests of consumers",
+    "kind": "первичный нормативный источник",
+    "url": "https://eur-lex.europa.eu/eli/dir/2020/1828/oj?uri=CELEX%3A32020L1828",
+    "coverage": {
+      "P-09": "Статьи 7–9: представительские иски, меры прекращения и возмещения, правила участия потребителей."
+    }
+  },
+  {
+    "id": "P09-EU-CONSUMER-COOPERATION",
+    "title": "Regulation (EU) 2017/2394 on cooperation between national authorities responsible for the enforcement of consumer protection laws",
+    "kind": "первичный нормативный источник",
+    "url": "https://eur-lex.europa.eu/eli/reg/2017/2394/oj/eng",
+    "coverage": {
+      "P-09": "Статья 9, п. 4: различие прекращения нарушения, санкций и обязательств предложить меры возмещения в сфере регламента."
+    }
   }
 ]
