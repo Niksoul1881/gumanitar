@@ -8000,8 +8000,8 @@
   },
   {
     "id": "F19-REF-02",
-    "title": "www.marxists.org ch01.htm",
-    "kind": "Источник",
+    "title": "Карл Маркс. 18-е брюмера Луи Бонапарта, глава I",
+    "kind": "Английский текст, Marxists Internet Archive",
     "url": "https://www.marxists.org/archive/marx/works/1852/18th-brumaire/ch01.htm",
     "coverage": {
       "F-19": "Унаследованные обстоятельства, политический язык и действие людей."
@@ -29204,6 +29204,24 @@
     "url": "https://www.columbia.edu/cu/tat/core/hegel.htm",
     "coverage": {
       "F-28": "Вводный отрывок о сознании свободы, периодизации и различии признания принципа и его осуществления."
+    }
+  },
+  {
+    "id": "F19-MARX-ENGELS-MANIFESTO",
+    "title": "Карл Маркс и Фридрих Энгельс. Манифест коммунистической партии, глава I",
+    "kind": "Английский текст, Marxists Internet Archive",
+    "url": "https://www.marxists.org/archive/marx/works/1848/communist-manifesto/ch01.htm",
+    "coverage": {
+      "F-19": "Координация рабочих объединений, конфликт интересов и пример английского десятичасового закона."
+    }
+  },
+  {
+    "id": "F19-MARX-ENGELS-GERMAN-IDEOLOGY",
+    "title": "Карл Маркс и Фридрих Энгельс. Немецкая идеология, глава I",
+    "kind": "Английский текст, Marxists Internet Archive",
+    "url": "https://www.marxists.org/archive/marx/works/1845/german-ideology/ch01b.htm",
+    "coverage": {
+      "F-19": "Раздел о господствующих идеях, материальных средствах их производства и распространения."
     }
   }
 ]
