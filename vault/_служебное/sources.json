@@ -26923,5 +26923,23 @@
     "coverage": {
       "S-21": "Три отбора в коммуникации. Понимание, согласие и ответное сообщение — на учебном сценарии с рабочей панелью."
     }
+  },
+  {
+    "id": "S07-BAUMAN-LIQUID-MODERNITY-WORK",
+    "title": "Зигмунт Бауман. Текучая современность, глава «Труд», с. 159",
+    "kind": "Социологический первоисточник, фрагмент перевода",
+    "url": "https://www.prostranstvo.media/wp-content/uploads/2018/10/bauman_liquid_modernity_2008.pdf#page=160",
+    "coverage": {
+      "S-07": "Гибкость рынка труда, краткосрочные обязательства и планирование работы."
+    }
+  },
+  {
+    "id": "S07-EUROSTAT-TEMPORARY-EMPLOYMENT-2024",
+    "title": "Eurostat. Temporary and permanent employment, данные за 2024 год",
+    "kind": "Официальная статистика",
+    "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Temporary_and_permanent_employment_-_statistics",
+    "coverage": {
+      "S-07": "Возрастные доли временной занятости в ЕС, разница между группами и причины временной работы."
+    }
   }
 ]
