@@ -3,6 +3,8 @@ import hashlib
 import unicodedata
 
 COVERAGE_REFS = {
+    ("Джеймс Джойс", "Улисс"): ["JOYCE-ULYSSES"],
+    ("Марсель Пруст", "По направлению к Свану"): ["L13-PROUST-SWANN-COMBRAY", "L13-PROUST-SWANN-MONCRIEFF"],
     ("Тимоти Снайдер", "О тирании"): ["P16-SNYDER-ON-TYRANNY-INSTITUTIONS"],
     ("Тимоти Снайдер", "Дорога к несвободе"): ["P16-SNYDER-ROAD-TO-UNFREEDOM"],
     ("Энн Эпплбаум", "Закат демократии"): ["P16-APPLEBAUM-TWILIGHT-OF-DEMOCRACY"],
