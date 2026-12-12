@@ -29881,5 +29881,14 @@
     "coverage": {
       "E-05": "Своевременность, вероятность и достаточность входа или расширения конкурентов."
     }
+  },
+  {
+    "id": "E06-MCKENZIE-NELSON-FRAME-2003",
+    "title": "Craig R. M. McKenzie and Jonathan D. Nelson. What a Speaker’s Choice of Frame Reveals",
+    "kind": "исследовательская статья, аннотация PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/14620352/",
+    "coverage": {
+      "E-06": "Выбор рамки говорящим и вывод слушателя о точке отсчёта. Различие между эквивалентными числами и прагматической информацией."
+    }
   }
 ]
