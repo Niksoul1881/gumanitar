@@ -27824,5 +27824,59 @@
     "coverage": {
       "X-16": "FRUS за 1879 год, документы II и XIV. Начальное предложение и итоговые нормы о наследовании, назначении и налогах сверены по английским переводам."
     }
+  },
+  {
+    "id": "H32-CHURCHILL-SECOND-WORLD-WAR",
+    "title": "Уинстон Черчилль. Вторая мировая война",
+    "kind": "Мемуары, электронное издание второго тома",
+    "url": "https://www.fadedpage.com/books/20191054/html.php",
+    "coverage": {
+      "H-32": "Том II, книга I, глава 10 The Bordeaux Armistice. Рассказ об обсуждении и направлении проекта союза 16 июня 1940 года."
+    }
+  },
+  {
+    "id": "H32-DE-GAULLE-MEMOIRES",
+    "title": "Шарль де Голль. Военные мемуары",
+    "kind": "Мемуары, отрывки, опубликованные фондом автора",
+    "url": "https://www.charles-de-gaulle.org/projets-et-concours-pedagogiques/ecrivains-en-guerre/seconde-guerre-mondiale/",
+    "coverage": {
+      "H-32": "Том I L’Appel, издание Plon 1954 года, с. 70. Встреча с Черчиллем и рассказ о выступлении на BBC."
+    }
+  },
+  {
+    "id": "H32-CALDECOTE-JUNE-1940",
+    "title": "Телеграмма лорда Калдекота от 16 июня 1940 года",
+    "kind": "Дипломатический документ, архивная публикация",
+    "url": "https://www.dfat.gov.au/about-us/publications/historical-documents/Pages/volume-03/391-lord-caldecote-uk-secretary-of-state-for-dominion-affairs-to-sir-geoffrey-whiskard-uk-high-commissioner-in-australia",
+    "coverage": {
+      "H-32": "Документ № 391. Переданный британским правительством текст предложения о союзе, гражданстве и общем кабинете."
+    }
+  },
+  {
+    "id": "H32-HANSARD-UNION-1940",
+    "title": "Палата общин, ответ о проекте союза от 16 октября 1940 года",
+    "kind": "Парламентский отчёт",
+    "url": "https://hansard.parliament.uk/commons/1940-10-16/debates/9c548ea0-79c3-41f7-a1c0-bf4d9760c843/OralAnswersToQuestions",
+    "coverage": {
+      "H-32": "Внесение текста предложенной декларации в официальный отчёт и описание её статуса."
+    }
+  },
+  {
+    "id": "H32-ARCHIVES-APPEL",
+    "title": "Национальный архив Франции. Обращение 18 июня 1940 года",
+    "kind": "Архивная публикация рукописи",
+    "url": "https://www.archives-nationales.culture.gouv.fr/dossiers-thematiques/lappel-du-18-juin-1940",
+    "coverage": {
+      "H-32": "Рукопись AE/I/25/9, сведения о выступлении 18 июня и судьбе записи."
+    }
+  },
+  {
+    "id": "H32-UNESCO-APPEL",
+    "title": "ЮНЕСКО. Архивные документы об обращениях де Голля",
+    "kind": "Опись документов, программа «Память мира»",
+    "url": "https://media.unesco.org/sites/default/files/webform/mow001/france_and_uk_appeal_18_june_1940.pdf#page=2",
+    "coverage": {
+      "H-32": "Опись различает рукопись обращения 18 июня и сохранившуюся аудиозапись от 22 июня."
+    }
   }
 ]

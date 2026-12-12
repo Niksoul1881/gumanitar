@@ -3,6 +3,8 @@ import hashlib
 import unicodedata
 
 COVERAGE_REFS = {
+    ("Уинстон Черчилль", "Вторая мировая война"): ["H32-CHURCHILL-SECOND-WORLD-WAR"],
+    ("Шарль де Голль", "Военные мемуары"): ["H32-DE-GAULLE-MEMOIRES"],
     ("Альберт Хурани", "История арабских народов"): ["X16-HOURANI-ARAB-PEOPLES"],
     ("Бернард Льюис", "Что пошло не так?"): ["X16-LEWIS-WHAT-WENT-WRONG"],
     ("Роберт Каро", "Master of the Senate"): ["X20-CARO-MASTER-SENATE"],
