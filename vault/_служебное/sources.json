@@ -26083,5 +26083,32 @@
     "coverage": {
       "H-06": "Доводы Отана, Мегабиза и Дария о жребии, отчётности и формах верховной власти."
     }
+  },
+  {
+    "id": "F24-PLATO-APOLOGY-21-23",
+    "title": "Платон. Апология Сократа, 21b–23b",
+    "kind": "Первичный текст в переводе",
+    "url": "https://adfonteslibrary.org/work-plato-apology",
+    "coverage": {
+      "F-24": "Проверка притязаний на знание, компетентность ремесленников и толкование ответа оракула."
+    }
+  },
+  {
+    "id": "F25-MARCUS-MEDITATIONS-8",
+    "title": "Марк Аврелий. Размышления, VIII.47",
+    "kind": "Первичный текст в переводе",
+    "url": "https://moderntranslationproject.com/marcus-aurelius/meditations/long/book-8/",
+    "coverage": {
+      "F-25": "Пересмотр суждения о событии и выбор доступного поступка."
+    }
+  },
+  {
+    "id": "F25-MARCUS-MEDITATIONS-9",
+    "title": "Марк Аврелий. Размышления, IX.5",
+    "kind": "Первичный текст в переводе",
+    "url": "https://moderntranslationproject.com/marcus-aurelius/meditations/long/book-9/",
+    "coverage": {
+      "F-25": "Бездействие как возможный предмет моральной оценки."
+    }
   }
 ]
