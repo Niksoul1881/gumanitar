@@ -29646,5 +29646,14 @@
     "coverage": {
       "S-07": "Формулировка вопроса и порог ответов в EWCS, 4,8 % по ЕС-28 в 2015 году, границы измерения."
     }
+  },
+  {
+    "id": "O06-ATLANTIC-CROP-EVIDENCE",
+    "title": "Натан Нанн и Нэнси Цянь. The Potato’s Contribution to Population and Urbanization",
+    "kind": "Аннотация опубликованного исследования, Harvard DASH",
+    "url": "https://dash.harvard.edu/entities/publication/73120379-04f6-6bd4-e053-0100007fdf3b",
+    "coverage": {
+      "O-06": "Сравнение регионов по пригодности для картофеля и по времени после распространения культуры."
+    }
   }
 ]
