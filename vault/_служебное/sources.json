@@ -27589,5 +27589,32 @@
     "coverage": {
       "H-35": "Возражение против широкого применения 107-й статьи и прогноз сокращения предложения зерна на рынке."
     }
+  },
+  {
+    "id": "H01-FIGES-WHISPERERS",
+    "title": "Орландо Файджес. Шёпот (The Whisperers: Private Life in Stalin’s Russia)",
+    "kind": "Историческое исследование, описание издателя",
+    "url": "https://academic.macmillan.com/academictrade/9780312428037/thewhisperers/",
+    "coverage": {
+      "H-01": "Общий замысел исследования семей и сочетание интервью с архивными источниками."
+    }
+  },
+  {
+    "id": "H01-FREUND-WHISPERERS-REVIEW",
+    "title": "Alexander Freund. Soviet Families’ Inner Lives",
+    "kind": "Научная рецензия",
+    "url": "https://www.oralhistoryforum.ca/index.php/ohf/article/download/49/75/49-Article%20Text-196-1-10-20090902.pdf#page=8",
+    "coverage": {
+      "H-01": "Примечание 3. Архивный шифр и вопрос о жанре, авторе и времени создания источника."
+    }
+  },
+  {
+    "id": "H01-HARVARD-ORAL-HISTORY",
+    "title": "Digital Handbook for Research on Soviet History. Oral history interview",
+    "kind": "Академический справочник коллекций",
+    "url": "https://www.dccollection.share.library.harvard.edu/items/browse?advanced%5B0%5D%5Belement_id%5D=54&advanced%5B0%5D%5Bterms%5D=oral+history+interview&advanced%5B0%5D%5Btype%5D=is+exactly",
+    "coverage": {
+      "H-01": "Запись The Whisperers. Описание семейных архивов и интервью с родственниками."
+    }
   }
 ]
