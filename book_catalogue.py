@@ -3,6 +3,8 @@ import hashlib
 import unicodedata
 
 COVERAGE_REFS = {
+    ("Ханна Арендт", "О революции"): ["S17-ARENDT-ON-REVOLUTION-FREEDOM"],
+    ("Ханна Арендт", "Vita activa"): ["S17-ARENDT-HUMAN-CONDITION-ACTION"],
     ("Бранко Миланович", "Капитализм без соперников"): ["E27-MILANOVIC-CAPITALISM-ALONE"],
     ("Мишель Фуко", "Надзирать и наказывать"): ["P17-FOUCAULT-DISCIPLINE-PANOPTICISM"],
     ("Мишель Фуко", "Воля к знанию"): ["P17-FOUCAULT-WILL-TO-KNOWLEDGE"],

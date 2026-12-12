@@ -27310,5 +27310,23 @@
     "coverage": {
       "E-27": "Операционализация пересечения верхних децилей доходов от труда и капитала."
     }
+  },
+  {
+    "id": "S17-ARENDT-ON-REVOLUTION-FREEDOM",
+    "title": "Ханна Арендт. О революции",
+    "kind": "Первоисточник, английский текст",
+    "url": "https://platypus1917.org/wp-content/uploads/Hannah-Arendt-On-revolution-Penguin-Books-1990.pdf#page=32",
+    "coverage": {
+      "S-17": "Глава I. Освобождение, политическая свобода и участие в публичных делах."
+    }
+  },
+  {
+    "id": "S17-ARENDT-HUMAN-CONDITION-ACTION",
+    "title": "Ханна Арендт. Vita activa",
+    "kind": "Первоисточник, английский текст",
+    "url": "https://www.bard.edu/library/pdfs/Arendt-HumanCondition%28UChicago%29.pdf#page=17",
+    "coverage": {
+      "S-17": "Глава II. Речь и действие в присутствии других."
+    }
   }
 ]
