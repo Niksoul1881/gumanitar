@@ -6,6 +6,7 @@ COVERAGE_REFS = {
     ("Томас Пейн", "Права человека"): ["P05-PAINE-RIGHTS-OF-MAN-I"],
     ("Александр Гамильтон, Джеймс Мэдисон и Джон Джей", "Записки федералиста"): ["P05-MADISON-FEDERALIST-43-8", "P07-REV-REF-01", "P07-REV-REF-02"],
     ("Эдмунд Бёрк", "Размышления о революции во Франции"): ["H23-BURKE-CONSERVATION-CORRECTION"],
+    ("Алексис де Токвиль", "Демократия в Америке"): ["S18-TOCQUEVILLE-DEMOCRACY-II-2-5"],
     ("Алексис де Токвиль", "Старый порядок и революция"): ["H23-TOCQUEVILLE-OLD-REGIME-II-2"],
     ("Ибн Халдун", "Мукаддима"): ["H11-IBN-KHALDUN-ASABIYYA"],
     ("Фрэнк Найт", "Risk, Uncertainty, and Profit"): ["KNIGHT-RISK-UNCERTAINTY"],
