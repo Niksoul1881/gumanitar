@@ -30856,5 +30856,23 @@
     "coverage": {
       "E-15": "Полный текст на сайте MIT Sloan. Введение и разделы I–II поясняют расписание перечислений, выборку и сравнение получателей."
     }
+  },
+  {
+    "id": "E16-BENZARTI-CARLONI-FRENCH-VAT-2019",
+    "title": "Benzarti and Carloni. Who Really Benefits from Consumption Tax Cuts? (2019)",
+    "kind": "Исследование",
+    "url": "https://www.aeaweb.org/articles?id=10.1257/pol.20170504",
+    "coverage": {
+      "E-16": "Реформа французского ресторанного НДС, оценка распределения выгоды и задание 18."
+    }
+  },
+  {
+    "id": "E16-BENZARTI-CARLONI-FRENCH-VAT-FULL-TEXT",
+    "title": "Benzarti and Carloni. Who Really Benefits from Consumption Tax Cuts? (полный текст)",
+    "kind": "Исследование",
+    "url": "https://assets.aeaweb.org/asset-server/files/7311.pdf",
+    "coverage": {
+      "E-16": "Таблица 3 и раздел VI: доли выгоды через 18 и 30 месяцев, основа таблицы 6."
+    }
   }
 ]
