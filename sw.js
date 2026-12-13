@@ -95,7 +95,7 @@ self.addEventListener('fetch',event=>{
  }else if(request.mode==='navigate'&&/^area\/[A-Z]\.html$/.test(u.pathname.slice(scope.pathname.length))){
   const code=u.pathname.split('/').pop().slice(0,-5);
   event.respondWith(fetch(request).catch(()=>Response.redirect(url('#area-'+code),302)));
- }else if(shellUrls.has(u.origin+u.pathname)){
+ }else if(shellUrls.has(u.origin+u.pathname)&&u.href!==url('catalogue.js?current-data=1')){
   event.respondWith(caches.open(CACHE).then(async cache=>(await cache.match(u.origin+u.pathname))||fetch(request)));
  }else if(isImage(request.url)||isLesson(request.url)||isData(request.url)||isSearchAsset(request.url)){
   event.respondWith(saveFile(request.url).catch(error=>imageFallback(request.url,error)));
