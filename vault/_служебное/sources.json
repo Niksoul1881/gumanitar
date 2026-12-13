@@ -8575,9 +8575,9 @@
     "id": "STANISLAW-TODOROV",
     "title": "Stanislaw и Todorov, Calculation of Signal Detection Theory Measures",
     "kind": "методическая статья",
-    "url": "https://www.people.brandeis.edu/~sekuler/stanislawTodorov1999.pdf",
+    "url": "https://people.brandeis.edu/~sekuler/stanislawTodorov1999.pdf",
     "coverage": {
-      "K-02": "Различение чувствительности и критерия ответа по попаданиям и ложным тревогам."
+      "K-02": "Различение чувствительности и критерия ответа по попаданиям и ложным тревогам. Учебная задача отдельно показывает расчёт потерь при разных порогах и ценах ошибок."
     }
   },
   {
