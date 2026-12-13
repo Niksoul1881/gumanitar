@@ -22318,7 +22318,7 @@
     "id": "R11-REV-REF-04",
     "title": "Штеен, Рейнерсе и Бюргерс — When Do Natural Language Metaphors Influence Reasoning?, 2014",
     "kind": "Научная работа",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4260786/",
+    "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0113536",
     "coverage": {
       "R-11": "Четыре опыта с буквальной контрольной версией и ограничения переноса эффекта."
     }
@@ -30252,6 +30252,15 @@
     "url": "https://tile.loc.gov/storage-services/service/sgp/sgpbatches/batch_dlc_coneflower_ver01/data/sn84026366/0041755726A/1852070901/0003.pdf",
     "coverage": {
       "R-09": "Современный выступлению газетный отчёт. Аплодисменты, благодарность и запрос на публикацию."
+    }
+  },
+  {
+    "id": "R11-THIBODEAU-BORODITSKY-2015",
+    "title": "Thibodeau и Boroditsky — Measuring Effects of Metaphor in a Dynamic Opinion Landscape, 2015",
+    "kind": "Научная работа",
+    "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0133939",
+    "coverage": {
+      "R-11": "Классификация ответа о соседском наблюдении, сравнение необъединённых вариантов и отдельный эксперимент с двумя ответами."
     }
   }
 ]
