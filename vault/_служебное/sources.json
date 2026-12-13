@@ -21737,6 +21737,15 @@
     }
   },
   {
+    "id": "D06-KOR-VITALS-2024-2025",
+    "title": "Korea Ministry of Data and Statistics — Vital Statistics in August 2026",
+    "kind": "данные",
+    "url": "https://mods.go.kr/boardDownload.es?bid=11749&list_no=447827&seq=1#page=2",
+    "coverage": {
+      "D-06": "Разделы 1 и 2. Годовые итоги живорождений и смертей за 2024 и 2025 годы."
+    }
+  },
+  {
     "id": "D07-REV-REF-01",
     "title": "World Bank WDI — SP.POP.0014.MA.IN",
     "kind": "данные",
