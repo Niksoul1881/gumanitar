@@ -30964,5 +30964,14 @@
     "coverage": {
       "E-25": "Таблица 4 и раздел V: построенные и отменённые линии, проверка отбора, таблица 6 и задание 19."
     }
+  },
+  {
+    "id": "E26-NORWAY-FUND-BUDGET-ACCOUNTS-2024-2025",
+    "title": "Norwegian Ministry of Finance. Revised National Budget 2026, central government accounts",
+    "kind": "Официальные данные",
+    "url": "https://www.regjeringen.no/en/whats-new/Preserving-Norways-strong-foundation--in-a-turbulent-world/id3158932/",
+    "coverage": {
+      "E-26": "Таблица 3, исполнение за 2024–2025 годы. Нефтегазовый поток, перечисления, структурный дефицит, таблица 6 и задание 20."
+    }
   }
 ]
