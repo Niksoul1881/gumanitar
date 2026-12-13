@@ -33725,5 +33725,14 @@
     "coverage": {
       "O-06": "Дата акта, назначенный день и правовое изменение по разделам 1 и 5."
     }
+  },
+  {
+    "id": "OSTROM-GARDNER-IRRIGATION-1993",
+    "title": "Elinor Ostrom, Roy Gardner. Coping with Asymmetries in the Commons: Self-Governing Irrigation Systems Can Work, 1993",
+    "kind": "научная статья",
+    "url": "https://www.aeaweb.org/articles?id=10.1257/jep.7.4.93",
+    "coverage": {
+      "O-08": "Переговоры пользователей верхних и нижних участков оросительного канала и обязанности по его обслуживанию."
+    }
   }
 ]
