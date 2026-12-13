@@ -21936,6 +21936,15 @@
     }
   },
   {
+    "id": "D11-ARENA-HORNSDALE-EXPANSION",
+    "title": "Neoen и ARENA — Hornsdale Power Reserve Upgrade, Project Summary Report",
+    "kind": "первоисточник",
+    "url": "https://arena.gov.au/assets/2024/02/Neoen-Hornsdale-Power-Reserve-Upgrade-Project-Summary-Report.pdf#page=7",
+    "coverage": {
+      "D-11": "Раздел 2. Паспортная мощность и запас энергии до и после расширения 2020 года."
+    }
+  },
+  {
     "id": "D11-REV-REF-01",
     "title": "IEA — World Energy Balances",
     "kind": "справка",
