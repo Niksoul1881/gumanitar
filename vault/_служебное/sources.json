@@ -32168,5 +32168,41 @@
     "coverage": {
       "P-01": "Полномочие комитета разбирать рекомендации гражданской ассамблеи."
     }
+  },
+  {
+    "id": "EC-INTERGEN-FAIRNESS-2026",
+    "title": "European Commission. Intergenerational Fairness Strategy",
+    "kind": "первоисточник",
+    "url": "https://ec.europa.eu/newsroom/comm/items/928370/en",
+    "coverage": {
+      "P-02": "Вклад гражданской панели в выработку стратегии и сроки презентации."
+    }
+  },
+  {
+    "id": "NZ-EC-REPORT-202526",
+    "title": "New Zealand Electoral Commission. Annual Report 2025/26",
+    "kind": "первоисточник",
+    "url": "https://elections.nz/assets/pagecomponent-file-files/Annual-Report-202526.pdf#page=36",
+    "coverage": {
+      "P-02": "Вопрос, база, значения и цель показателя уверенности в организации выборов."
+    }
+  },
+  {
+    "id": "OECD-TRUST-POLITICAL-VOICE-2026",
+    "title": "OECD. Survey on Drivers of Trust in Public Institutions 2026 Results",
+    "kind": "данные",
+    "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/06/results-of-the-2025-oecd-survey-on-drivers-of-trust-in-public-institutions_96323a65/9eb63fec-en.pdf#page=12",
+    "coverage": {
+      "P-02": "Разрыв в доверии национальному правительству в группах с разным ощущением политического голоса."
+    }
+  },
+  {
+    "id": "FIFE-THORNTON-BRIDGE-2026",
+    "title": "Fife Council. Work on Thornton bridge to begin on 20 June",
+    "kind": "первоисточник",
+    "url": "https://www.fife.gov.uk/news/2026/work-on-thornton-bridge-to-begin-on-20-june",
+    "coverage": {
+      "P-02": "Пересмотр этапов и продолжительности закрытия в объявленном плане."
+    }
   }
 ]
