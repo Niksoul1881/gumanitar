@@ -31889,5 +31889,41 @@
     "coverage": {
       "L-15": "Описание чешской и словацкой самиздатской периодики 1948–1989 годов."
     }
+  },
+  {
+    "id": "L16-EXAMPLE-01",
+    "title": "Government.nl. Benin Bronzes returning home to Nigeria",
+    "kind": "Официальная публикация",
+    "url": "https://www.government.nl/latest/news/2025/06/18/benin-bronzes-from-the-netherlands-returning-home-to-nigeria",
+    "coverage": {
+      "L-16": "Сообщение июня 2025 года о 119 предметах и исследовании происхождения."
+    }
+  },
+  {
+    "id": "L16-EXAMPLE-02",
+    "title": "The Booker Prizes. International Booker Prize 2026",
+    "kind": "Материалы премии",
+    "url": "https://thebookerprizes.com/the-booker-library/prize-years/international/2026",
+    "coverage": {
+      "L-16": "Taiwan Travelogue, перевод Линь Кинг и вымышленный перевод внутри романа."
+    }
+  },
+  {
+    "id": "L16-EXAMPLE-03",
+    "title": "University of California, Irvine. Ngugi wa Thiong’o",
+    "kind": "Университетская публикация",
+    "url": "https://humanities.uci.edu/news/passing-ngugi-wa-thiongo",
+    "coverage": {
+      "L-16": "Воспоминания коллег о работе и выступлениях Нгуги, май 2025 года."
+    }
+  },
+  {
+    "id": "L16-EXAMPLE-04",
+    "title": "Local Contexts. Traditional Knowledge Labels",
+    "kind": "Документация проекта",
+    "url": "https://localcontexts.org/labels/traditional-knowledge-labels/",
+    "coverage": {
+      "L-16": "Метки, через которые сообщества могут добавлять собственный контекст материалов."
+    }
   }
 ]
