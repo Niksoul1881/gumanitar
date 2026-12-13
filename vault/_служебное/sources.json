@@ -22113,7 +22113,7 @@
     "kind": "Методика",
     "url": "https://dataportal.orr.gov.uk/media/lvqlsyh3/passenger-performance-quality-report.pdf#page=5",
     "coverage": {
-      "R-02": "Зарегистрированные остановки и различие между статистикой пунктуальности и показателем отмен."
+      "R-02": "С. 5 PDF. Зарегистрированные остановки, границы On Time и Time to 3, исключение непроизошедших остановок."
     }
   },
   {
@@ -30162,6 +30162,15 @@
     "url": "https://journals.lka.lt/journal/lasr/article/2285/file/pdf#page=13",
     "coverage": {
       "X-04": "Таблица 4 на с. 13 PDF. Сверка состава голосования, включая 12 не голосовавших из 193 членов ООН."
+    }
+  },
+  {
+    "id": "R02-ORR-CANCELLATIONS-METHOD",
+    "title": "Office of Rail and Road — Passenger rail performance quality report, с. 7 PDF",
+    "kind": "Методика",
+    "url": "https://dataportal.orr.gov.uk/media/lvqlsyh3/passenger-performance-quality-report.pdf#page=7",
+    "coverage": {
+      "R-02": "Определение планового расписания, контрольное время 22:00, взвешивание полной и частичной отмены."
     }
   }
 ]
