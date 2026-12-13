@@ -7220,16 +7220,16 @@
     "url": "https://www.pewresearch.org/religion/2025/06/09/global-religious-change-methodology/",
     "coverage": {
       "A-07": "Определения религии и измерение принадлежности.",
-      "A-08": "Институты мировых религий и карта религиозной принадлежности."
+      "A-08": "Как Pew измеряет самоидентификацию и сопоставляет переписи и опросы разных лет."
     }
   },
   {
     "id": "A08-REF-01",
     "title": "openstax.org 15-2-world-religions",
     "kind": "Источник",
-    "url": "https://openstax.org/books/introduction-to-sociology-2e/pages/15-2-world-religions",
+    "url": "https://openstax.org/books/introduction-sociology-2e/pages/15-2-world-religions",
     "coverage": {
-      "A-08": "Институты мировых религий и карта религиозной принадлежности."
+      "A-08": "Introduction to Sociology 2e, §15.2. Типы религиозных организаций и различия в их отношениях с государством."
     }
   },
   {
@@ -7238,7 +7238,7 @@
     "kind": "Источник",
     "url": "https://rpl.hds.harvard.edu/what-we-do/our-approach/core-principles",
     "coverage": {
-      "A-08": "Институты мировых религий и карта религиозной принадлежности."
+      "A-08": "Внутреннее разнообразие религий, изменения во времени и связь с другими сферами культуры."
     }
   },
   {
@@ -7247,7 +7247,7 @@
     "kind": "Источник",
     "url": "https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/",
     "coverage": {
-      "A-08": "Институты мировых религий и карта религиозной принадлежности.",
+      "A-08": "Оценки изменений религиозного состава мира и регионов с 2010 по 2020 год.",
       "A-15": "Секуляризация, демография и новые религиозные движения."
     }
   },
