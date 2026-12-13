@@ -1046,7 +1046,9 @@ function renderReading(markdown, out=$('reading'), outline=null){
   if(definition&&/^(?: {4}|\t)\S/.test(raw)){notes.set(definition,notes.get(definition)+' '+raw.trim());continue;}
   definition='';lines.push(raw);
  }
- let quote=null, list=null, table=null, tableCount=0;
+ let quote=null, quoteList=null, list=null, table=null, tableCount=0;
+ let quoteListKind='';
+ const orderedItem=/^(\d{1,9})([.)])\s+(.+)$/;
  let listKind='', captionTable=null;
  let practice=false, question='', prose='', exerciseCount=0, figureCount=0, pendingFigure=null;
  for(const raw of lines){
@@ -1080,7 +1082,7 @@ function renderReading(markdown, out=$('reading'), outline=null){
    if(practice&&outline&&call[2]&&((question&&call[1].toLowerCase()==='success')||(!question&&prose&&call[1].toLowerCase()==='tip'))){
     out.append(exerciseEditor(active,++exerciseCount,question||prose));question='';prose='';
    }
-   quote=el(call[2]?'details':'div','');
+   quote=el(call[2]?'details':'div','');quoteList=null;
    quote.className='callout';
    quote.append(el(call[2]?'summary':'strong',call[3]));
    out.append(quote);
@@ -1088,9 +1090,30 @@ function renderReading(markdown, out=$('reading'), outline=null){
    list=null; continue;
   }
   if(quote && /^>\s*$/.test(line))continue;
-  if(line.startsWith('> ') && quote){const p=el('p','');appendBlockReadingText(p,line.slice(2),outline);quote.append(p);continue;}
-  quote=null;
-  const ordered=line.match(/^(\d{1,9})([.)])\s+(.+)$/);
+  if(line.startsWith('> ')&&quote){
+   const quoted=line.slice(2);
+   const item=quoted.match(orderedItem);
+   if(quoted.startsWith('- ')||item){
+    const tag=item?'ol':'ul';
+    const marker=item?item[2]:tag;
+    if(!quoteList||quoteListKind!==marker){
+     quoteList=el(tag,'');quoteListKind=marker;
+     if(item&&Number(item[1])!==1)quoteList.setAttribute('start',String(Number(item[1])));
+     quote.append(quoteList);
+    }
+    const entry=el('li','');
+    appendBlockReadingText(entry,item?item[3]:quoted.slice(2),outline);
+    quoteList.append(entry);
+   }else{
+    quoteList=null;
+    const paragraph=el('p','');
+    appendBlockReadingText(paragraph,quoted,outline);
+    quote.append(paragraph);
+   }
+   continue;
+  }
+  quote=null;quoteList=null;
+  const ordered=line.match(orderedItem);
   if(line.startsWith('- ')||ordered){
    const kind=ordered?'ol':'ul';
    const marker=ordered?ordered[2]:kind;
