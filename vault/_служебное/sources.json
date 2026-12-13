@@ -31374,5 +31374,41 @@
     "coverage": {
       "G-24": "Поддержка 16 проектов с заявленной мощностью 7,65 ГВт в декабре 2026 года."
     }
+  },
+  {
+    "id": "L01-EXAMPLE-01",
+    "title": "Британская библиотека, выставка «Джейн Остин в 250 лет»",
+    "kind": "первоисточник",
+    "url": "https://www.bl.uk/stories/news/new-jane-austen-display-in-treasures-gallery",
+    "coverage": {
+      "L-01": "Рукопись «Доводов рассудка» и редкие издания на выставке 2025 года."
+    }
+  },
+  {
+    "id": "L01-EXAMPLE-02",
+    "title": "UKRI, Jane Austen at 250",
+    "kind": "первоисточник",
+    "url": "https://www.ukri.org/who-we-are/how-we-are-doing/research-outcomes-and-impact/ahrc/jane-austen-at-250/",
+    "coverage": {
+      "L-01": "Проект по исследованию адаптаций Остин и его публичные материалы."
+    }
+  },
+  {
+    "id": "L01-EXAMPLE-03",
+    "title": "PEN America, манифест о литературном переводе",
+    "kind": "первоисточник",
+    "url": "https://pen.org/report/translation-manifesto/",
+    "coverage": {
+      "L-01": "Роль переводчика в работе с голосами текста и литературной формой."
+    }
+  },
+  {
+    "id": "L01-EXAMPLE-04",
+    "title": "BBC, редакционные правила точности",
+    "kind": "первоисточник",
+    "url": "https://downloads.bbc.co.uk/guidelines/editorialguidelines/pdfs/bbc-editorial-guidelines-section-3-accuracy.pdf#page=9",
+    "coverage": {
+      "L-01": "Раздел о проверке сведений и записи интервью с серьёзными обвинениями."
+    }
   }
 ]
