@@ -927,7 +927,7 @@ X-11.svg,X-11,illustrative,"Карта автора проекта по геом
 X-12-mmd1.svg,X-12,mermaid,,,,,not-recorded
 X-13-fig3-monthly.svg,X-13,data-figure,Источник — статистика ЕЦБ. График проекта показывает месячные ставки. Годовые средние вынесены на рисунок 2.,https://data.ecb.europa.eu/data/data-categories/financial-markets-and-interest-rates/interest-rate-statistics-convergence-purposes/long-term-interest-rates?layerType=AL,ЕЦБ разрешает повторное использование публичной статистики с указанием источника. Преобразования нужно обозначать. Лицензия на оформление графика не указана.,https://www.ecb.europa.eu/services/using-our-site/disclaimer/html/index.en.html#copyright,partial
 X-13-mmd1.svg,X-13,mermaid,,,,,not-recorded
-X-13.svg,X-13,data-chart,,ECB-IRS-CONVERGENCE,,,not-recorded
+X-13.svg,X-13,data-chart,,https://data.ecb.europa.eu/data/data-categories/financial-markets-and-interest-rates/interest-rate-statistics-convergence-purposes/long-term-interest-rates?layerType=AL,,,not-recorded
 X-14-mmd1.svg,X-14,mermaid,,,,,not-recorded
 X-15-mmd1.svg,X-15,mermaid,,,,,not-recorded
 X-15.svg,X-15,data-figure,"Eurostat, Asylum Applicants by Type, Citizenship, Age and Sex",https://ec.europa.eu/eurostat/databrowser/view/migr_asyappctza/default/line?category=migr.migr_asy.migr_asyapp&lang=en,Eurostat разрешает повторное использование статистических данных с указанием источника.,https://ec.europa.eu/eurostat/help/copyright-notice,partial

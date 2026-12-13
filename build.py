@@ -318,7 +318,8 @@ with (root / "figure-inventory.csv").open("w", encoding="utf-8", newline="") as 
         credit = figure_credits.get(name, {})
         chart = charts.get(name.removesuffix(".svg"), {}) if name.endswith(".svg") else {}
         kind = credit.get("kind") or ("data-chart" if chart else "mermaid" if name in generated_figures else "needs-review")
-        source = credit.get("url") or " ".join(chart.get("sources", []))
+        source = credit.get("url") or " ".join(
+            source_by_id[source_id]["url"] for source_id in chart.get("sources", []))
         license_text = credit.get("license", "")
         inherited = "как у главы" in license_text.casefold()
         specific_part = bool(re.search(r"natural earth|public domain|общественное достояние|open government licence",
