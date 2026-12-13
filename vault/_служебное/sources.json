@@ -33679,5 +33679,23 @@
     "coverage": {
       "M-17": "Две независимые доли: предпосылки, приближённый доверительный интервал и оценка стандартной ошибки без объединения долей."
     }
+  },
+  {
+    "id": "CENSUS-FSRDC-DISCLOSURE-REVIEW",
+    "title": "U.S. Census Bureau. Restricted-Use Data Application Process",
+    "kind": "методическое руководство",
+    "url": "https://www.census.gov/topics/research/guidance/restricted-use-microdata/standard-application-process.html",
+    "coverage": {
+      "M-18": "Защищённая среда для работы с микроданными и проверка раскрытия до публикации результатов."
+    }
+  },
+  {
+    "id": "NIST-SP800-188-DATA-SHARING",
+    "title": "NIST SP 800-188. De-Identifying Government Datasets",
+    "kind": "методическое руководство",
+    "url": "https://csrc.nist.gov/pubs/sp/800/188/final",
+    "coverage": {
+      "M-18": "Модели доступа к данным: синтетические материалы, публикация обработанных данных и защищённая среда."
+    }
   }
 ]
