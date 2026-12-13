@@ -6126,9 +6126,18 @@
     "id": "H23-SRC-07",
     "title": "Assemblée nationale. Rétablissement de l’esclavage",
     "kind": "исторический, музейный или географический источник",
-    "url": "https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/consulat-et-premier-empire/retablissement-progressif-de-lesclavage",
+    "url": "https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/consulat-et-premier-empire/retablissement-progressif-de-l-esclavage",
     "coverage": {
       "H-23": "Восстановление рабства при консульстве и территориальные различия."
+    }
+  },
+  {
+    "id": "H23-LOI-1802",
+    "title": "Bulletin des lois. Закон от 30 флореаля X года, № 1609",
+    "kind": "первичный исторический документ",
+    "url": "https://www2.assemblee-nationale.fr/static/evenements/esclavage/loi1802.pdf#page=1",
+    "coverage": {
+      "H-23": "Печатные с. 329–330, статьи I–IV. Сохранение рабства в двух категориях владений и право правительства издавать правила о колониях."
     }
   },
   {
