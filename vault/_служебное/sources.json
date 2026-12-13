@@ -11405,7 +11405,7 @@
     "id": "CENSUS-INCOME-2025",
     "title": "Бюро переписи США, Income in the United States: 2025",
     "kind": "официальный отчёт",
-    "url": "https://www.alpha.cms.adsd.census.gov/library/publications/2026/demo/p60-289.html",
+    "url": "https://www.census.gov/library/publications/2026/demo/p60-289.html",
     "coverage": {
       "X-22": "Сравнение оценок за 2024 и 2025 годы с учётом статистической неопределённости."
     }
@@ -33439,6 +33439,15 @@
     "url": "https://www.senate.gov/about/resources/pdf/un-charter-roll-call-vote-1945.pdf#page=1",
     "coverage": {
       "X-21": "28 июля 1945 года. Предмет и результат голосования."
+    }
+  },
+  {
+    "id": "FED-DFA-NET-WORTH",
+    "title": "ФРС США. Distributional Financial Accounts",
+    "kind": "данные",
+    "url": "https://www.federalreserve.gov/releases/z1/dataviz/dfa/",
+    "coverage": {
+      "X-22": "Квартальная оценка, методика и файл dfa-networth-shares.csv, чистое богатство домохозяйств по группам, II квартал 2026 года."
     }
   }
 ]
