@@ -30992,5 +30992,14 @@
     "coverage": {
       "E-29": "Разделы 1–2, таблица 2.2, отличие промышленной панели от обследования 350 предприятий, задание 17."
     }
+  },
+  {
+    "id": "E30-EIA-STEO-DIESEL-BRENT-OCT-2022",
+    "title": "EIA. Short-Term Energy Outlook, October 2022",
+    "kind": "Официальная статистика и обзор",
+    "url": "https://www.eia.gov/outlooks/steo/archives/oct22.pdf#page=8",
+    "coverage": {
+      "E-30": "С. 8–9, рис. 7, ближайший фьючерс ULSD и спред с Brent с 1 сентября по 6 октября 2022 года; задание 18."
+    }
   }
 ]
