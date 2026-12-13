@@ -32655,5 +32655,41 @@
     "coverage": {
       "P-14": "Разные даты отставки и вступления временного кабинета в должность."
     }
+  },
+  {
+    "id": "COE-TURKIYE-LOCAL-ELECTIONS-2024",
+    "title": "Council of Europe Congress. Local elections in Türkiye, 31 March 2024",
+    "kind": "первоисточник",
+    "url": "https://rm.coe.int/local-elections-in-turkiye-31-march-2024-co-rapporteurs-david-eray-swi/1680b1c01c#page=33",
+    "coverage": {
+      "P-15": "Различие между местными выборами и дальнейшими изменениями должностей."
+    }
+  },
+  {
+    "id": "ODIHR-ROMANIA-REPEAT-2025",
+    "title": "ODIHR. Romania’s repeat presidential election 2025, final report",
+    "kind": "первоисточник",
+    "url": "https://odihr.osce.org/odihr/elections/romania/600313",
+    "coverage": {
+      "P-15": "Область наблюдения и отдельные оценки кампании и голосования."
+    }
+  },
+  {
+    "id": "FH-FIW-METHOD-2026",
+    "title": "Freedom House. Freedom in the World 2026 Methodology",
+    "kind": "первоисточник",
+    "url": "https://freedomhouse.org/sites/default/files/2026-03/FIW26%20Methodology.pdf#page=2",
+    "coverage": {
+      "P-15": "Три самостоятельных порога при обозначении электоральной демократии."
+    }
+  },
+  {
+    "id": "VDEM-V16-ROW-CODEBOOK",
+    "title": "V-Dem Codebook v16. Regimes of the World",
+    "kind": "данные",
+    "url": "https://www.v-dem.net/documents/70/codebook_v16.pdf#page=319",
+    "coverage": {
+      "P-15": "Переменные v2x_regime и v2x_regime_amb для обычной и пограничной классификации."
+    }
   }
 ]
