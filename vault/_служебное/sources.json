@@ -33161,5 +33161,23 @@
     "coverage": {
       "X-05": "Базовая дата и горизонт прогнозной публикации."
     }
+  },
+  {
+    "id": "PUSHKIN-DIGITAL-PORTAL",
+    "title": "Пушкин ⟨цифровой⟩. О проекте",
+    "kind": "первоисточник",
+    "url": "https://pushkin.digital/o-proekte",
+    "coverage": {
+      "X-06": "Разделение рукописей, прижизненных изданий и научных материалов."
+    }
+  },
+  {
+    "id": "RSL-CHEKHOV-OPTICAL-TEXTOLOGY",
+    "title": "РГБ. Оптико-электронная текстология",
+    "kind": "первоисточник",
+    "url": "https://www.rsl.ru/fondy-i-katalogi/fondy-spetsializirovannyh-otdelov/fond-rukopisey/otdel-rukopisey/optiko-elektronnaya-tekstologiya",
+    "coverage": {
+      "X-06": "Сверка рукописи и издания «Острова Сахалин»."
+    }
   }
 ]
