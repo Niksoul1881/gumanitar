@@ -32808,5 +32808,50 @@
     "coverage": {
       "P-18": "Оценка вклада меры, общий рост и сравнение индексов посадок с Лондоном."
     }
+  },
+  {
+    "id": "OECD-INTEGRITY-OUTLOOK-2026-COI",
+    "title": "ОЭСР. Anti-Corruption and Integrity Outlook 2026, конфликт интересов",
+    "kind": "данные",
+    "url": "https://www.oecd.org/en/publications/anti-corruption-and-integrity-outlook-2026_16708b78-en/full-report/component-7.html",
+    "coverage": {
+      "P-19": "Выполнение норм о конфликте интересов и выдача рекомендаций."
+    }
+  },
+  {
+    "id": "ECA-SR-2023-28-SINGLE-BIDDING",
+    "title": "Европейская счётная палата. Public procurement in the EU, § 35–36",
+    "kind": "данные",
+    "url": "https://www.eca.europa.eu/ECAPublications/SR-2023-28/SR-2023-28_EN.pdf#page=18",
+    "coverage": {
+      "P-19": "Доля процедур с единственной заявкой за 2011 и 2021 годы."
+    }
+  },
+  {
+    "id": "WB-WDI-BRIBERY-INCIDENCE",
+    "title": "Всемирный банк. Метаданные IC.FRM.BRIB.ZS",
+    "kind": "данные",
+    "url": "https://databank.worldbank.org/metadataglossary/world-development-indicators/series/IC.FRM.BRIB.ZS",
+    "coverage": {
+      "P-19": "Единица и охват серии опросов фирм."
+    }
+  },
+  {
+    "id": "UNODC-CORRUPTION-DATA-METADATA",
+    "title": "УНП ООН. Коррупция и экономическая преступность, метаданные",
+    "kind": "данные",
+    "url": "https://data.unodc.org/sites/dataportal.unodc.org/files/2025-11/metadata_corruption_and_economic_crime.pdf#page=1",
+    "coverage": {
+      "P-19": "Источники и определения административных рядов и обследований опыта."
+    }
+  },
+  {
+    "id": "UN-SDG-16-5-1-METADATA",
+    "title": "Статистический отдел ООН. Метаданные индикатора ЦУР 16.5.1",
+    "kind": "данные",
+    "url": "https://unstats.un.org/sdgs/metadata/files/Metadata-16-05-01.pdf",
+    "coverage": {
+      "P-19": "Определение показателя обследования, окно в 12 месяцев и знаменатель."
+    }
   }
 ]
