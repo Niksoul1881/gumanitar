@@ -33008,5 +33008,50 @@
     "coverage": {
       "P-23": "Доступ к выборным представителям и позиция о замещении мандатов."
     }
+  },
+  {
+    "id": "FID-SENEGAL-DAKAR-PROPERTY-TAX",
+    "title": "Фонд инноваций в развитии. Optimizing land resource management in Senegal",
+    "kind": "данные",
+    "url": "https://fundinnovation.dev/en/impact-results/optimizing-land-resource-management-1",
+    "coverage": {
+      "P-24": "Уведомления и оплата в заключительном опросе."
+    }
+  },
+  {
+    "id": "MASCAGNI-NELL-RWANDA-TAX-2016",
+    "title": "Масканьи и Нелл. Tax Compliance in Rwanda",
+    "kind": "первоисточник",
+    "url": "https://www.journals.uchicago.edu/doi/10.1086/713929",
+    "coverage": {
+      "P-24": "Сравнение сообщений среди зарегистрированных плательщиков."
+    }
+  },
+  {
+    "id": "IMF-TADAT-ARMENIA-2026",
+    "title": "МВФ. Republic of Armenia: TADAT Performance Assessment Report",
+    "kind": "первоисточник",
+    "url": "https://www.elibrary.imf.org/view/journals/019/2026/005/article-A001-en.xml",
+    "coverage": {
+      "P-24": "Реестр, платежи, споры и девять направлений оценки."
+    }
+  },
+  {
+    "id": "COE-CEPEJ-EVALUATION-2026",
+    "title": "Совет Европы. CEPEJ publishes its new Evaluation Report on European Judicial Systems",
+    "kind": "первоисточник",
+    "url": "https://www.coe.int/en/web/cepej/-/cepej-publishes-its-new-evaluation-report-on-european-judicial-systems-1",
+    "coverage": {
+      "P-24": "Дата выхода и данные 2025 года."
+    }
+  },
+  {
+    "id": "COE-CEPEJ-EFFICIENCY-2026",
+    "title": "CEPEJ. Efficiency, Evaluation Report",
+    "kind": "данные",
+    "url": "https://www.coe.int/en/web/cepej-report/efficiency",
+    "coverage": {
+      "P-24": "Показатели потока и остатка судебных дел."
+    }
   }
 ]
