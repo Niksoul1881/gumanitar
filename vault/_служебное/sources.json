@@ -33661,5 +33661,14 @@
     "coverage": {
       "M-08": "Свидетельство участника о том, когда и у кого он попросил сообщить о возражениях."
     }
+  },
+  {
+    "id": "LITTLE-LAW-2011-FINITE",
+    "title": "John D. C. Little. Little’s Law as Viewed on Its 50th Anniversary",
+    "kind": "научная статья",
+    "url": "https://people.cs.umass.edu/~emery/classes/cmpsci691st/readings/OS/Littles-Law-50-Years-Later.pdf#page=2",
+    "coverage": {
+      "M-16": "Конечный период наблюдения и связь суммы длительностей ожидания с площадью под графиком длины очереди."
+    }
   }
 ]
