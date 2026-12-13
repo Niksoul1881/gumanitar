@@ -915,7 +915,7 @@
     "id": "IMF-RUSSIA-1999-TRANSITION",
     "title": "Russia: Recent Economic Developments",
     "kind": "страновой доклад",
-    "url": "https://www.elibrary.imf.org/view/journals/002/1999/100/article-A001-en.xml",
+    "url": "https://www.imf.org/external/pubs/ft/scr/1999/cr99100.pdf",
     "coverage": {
       "E-29": "Смена институтов, динамика выпуска и кризис середины 1998 года."
     }
@@ -15972,11 +15972,11 @@
   },
   {
     "id": "E29-REV-13",
-    "title": "МВФ, исследование финансирования и кризиса",
+    "title": "МВФ. Russia: Recent Economic Developments, импорт в 1998 году",
     "kind": "источник главы E-29",
-    "url": "https://www.elibrary.imf.org/display/book/9781589060821/ch03.xml",
+    "url": "https://www.imf.org/external/pubs/ft/scr/1999/cr99100.pdf#page=24",
     "coverage": {
-      "E-29": "Ссылка в E-29: МВФ, исследование финансирования и кризиса"
+      "E-29": "Страница 24 PDF: около 2 млрд долларов импорта в месяц в сентябре–декабре 1998 года, примерно половина уровня годом ранее."
     }
   },
   {
@@ -15992,18 +15992,18 @@
     "id": "E29-REV-15",
     "title": "МВФ, консультация 2000 года",
     "kind": "источник главы E-29",
-    "url": "https://www.elibrary.imf.org/view/journals/002/2000/145/article-A001-en.xml",
+    "url": "https://www.imf.org/external/pubs/ft/scr/2000/cr00145.pdf#page=24",
     "coverage": {
-      "E-29": "Ссылка в E-29: МВФ, консультация 2000 года"
+      "E-29": "Страница 24 PDF: оценка условий продолжения восстановления, курс рубля и цены на нефть."
     }
   },
   {
     "id": "E29-REV-16",
     "title": "МВФ, нефтяные фонды и бюджетный механизм",
     "kind": "источник главы E-29",
-    "url": "https://www.elibrary.imf.org/view/journals/002/2011/295/article-A004-en.xml",
+    "url": "https://www.imf.org/external/pubs/ft/scr/2011/cr11295.pdf#page=56",
     "coverage": {
-      "E-29": "Ссылка в E-29: МВФ, нефтяные фонды и бюджетный механизм"
+      "E-29": "Врезка 6, страница 56 PDF: Стабилизационный фонд 2004 года и два фонда, созданных на его основе в 2008 году."
     }
   },
   {
