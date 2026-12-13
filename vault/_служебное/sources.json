@@ -30451,5 +30451,14 @@
     "coverage": {
       "H-32": "Запись от 10 ноября 1942 года, судьба автора и происхождение музейного материала."
     }
+  },
+  {
+    "id": "H33-UN-GHANA-ADMISSION-1957",
+    "title": "UN General Assembly. Admission of Ghana to membership in the United Nations",
+    "url": "https://digitallibrary.un.org/record/668572",
+    "kind": "официальное решение международной организации",
+    "coverage": {
+      "H-33": "Дата голосования о приёме Ганы в ООН 8 марта 1957 года, отдельно от даты независимости."
+    }
   }
 ]
