@@ -661,8 +661,9 @@ function closeNote(){
  setNoteExpanded(false);
  if(noteDialog.open)noteDialog.close();
 }
-function openNote(){
+function openNote(event){
  if(noteDialog.open){closeNote();return;}
+ event?.currentTarget?.focus({preventScroll:true});
  setNoteExpanded(true);noteDialog.showModal();$('note-text').focus();
 }
 $('note-toggle').onclick=$('dock-note').onclick=openNote;
@@ -830,6 +831,7 @@ function figureFor(filename, alt, number){
    $('figure-dialog-source').append(copy);
   }
   else $('figure-dialog-source').textContent='Сведения о происхождении и лицензии ещё не сверены.';
+  zoom.focus({preventScroll:true});
   modal.showModal();
  };
  figure.append(illustration,zoom,caption);if(evidence.children.length)figure.append(evidence);return {figure,caption};
@@ -1404,7 +1406,7 @@ function foldReaderOutline(open=false){
   if(jump===outlineCurrent){button.setAttribute('aria-current','location');current=button;}
   list.append(button);
  }
- if(!outlineSheet.open)outlineSheet.showModal();
+ if(!outlineSheet.open){toggle.focus({preventScroll:true});outlineSheet.showModal();}
  (current||list.children[0])?.focus();
 }
 outlineSheet.addEventListener('close',()=>$('reader-outline-toggle').setAttribute('aria-expanded','false'));
