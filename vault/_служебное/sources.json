@@ -32727,5 +32727,41 @@
     "coverage": {
       "P-16": "Президентские выборы после кризиса и наблюдаемые изменения правил."
     }
+  },
+  {
+    "id": "UK-HOME-OFFICE-WINDRUSH-2026",
+    "title": "Home Office. Greater and faster compensation for Windrush victims",
+    "kind": "первоисточник",
+    "url": "https://www.gov.uk/government/news/greater-and-fastercompensationfor-windrush-victims",
+    "coverage": {
+      "P-17": "Январские изменения 2026 года и предел промежуточной выплаты."
+    }
+  },
+  {
+    "id": "US-GAO-26-107645",
+    "title": "U.S. Government Accountability Office. GAO-26-107645",
+    "kind": "данные",
+    "url": "https://files.gao.gov/reports/GAO-26-107645/index.html",
+    "coverage": {
+      "P-17": "Данные комиссара SSA о длительности первоначального рассмотрения заявлений."
+    }
+  },
+  {
+    "id": "CA-ESDC-PASSPORT-AUDIT-2026",
+    "title": "Employment and Social Development Canada. Audit of Passport Service Delivery",
+    "kind": "первоисточник",
+    "url": "https://www.canada.ca/en/employment-social-development/corporate/reports/audits/2026-passport-service-delivery.html",
+    "coverage": {
+      "P-17": "Стандарты сроков, изменение проверки качества, ограничения оценки."
+    }
+  },
+  {
+    "id": "OECD-SERVING-CITIZENS-2026",
+    "title": "ОЭСР. Serving Citizens 2026",
+    "kind": "данные",
+    "url": "https://www.oecd.org/en/publications/serving-citizens-2026_ecaa9c7e-en.html",
+    "coverage": {
+      "P-17": "Сбор обратной связи и измерение результативности услуг."
+    }
   }
 ]
