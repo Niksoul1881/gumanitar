@@ -32105,5 +32105,41 @@
     "coverage": {
       "L-21": "Подтверждение постановки «Макбета» в 2008 году."
     }
+  },
+  {
+    "id": "RSC-ORCHARD-2026",
+    "title": "Royal Shakespeare Company. The Cherry Orchard",
+    "kind": "первоисточник",
+    "url": "https://www.rsc.org.uk/press/releases/rsc-announces-full-casting-for-the-cherry-orchard",
+    "coverage": {
+      "L-22": "Адаптация Лоры Уэйд и расписание в Swan Theatre."
+    }
+  },
+  {
+    "id": "PINTER-ORCHARD-2026",
+    "title": "Harold Pinter Theatre. The Cherry Orchard",
+    "kind": "первоисточник",
+    "url": "https://www.haroldpintertheatre.co.uk/shows/the-cherry-orchard",
+    "coverage": {
+      "L-22": "Кто адаптировал пьесу, режиссёр и период показов."
+    }
+  },
+  {
+    "id": "DONMAR-PAST-PRODUCTIONS",
+    "title": "Donmar Warehouse. Past Productions",
+    "kind": "первоисточник",
+    "url": "https://www.donmarwarehouse.com/past-productions-2/",
+    "coverage": {
+      "L-22": "Отдельные даты лондонских и нью-йоркских показов."
+    }
+  },
+  {
+    "id": "CHEKHOV-ORCHARD-FEB-NOTES",
+    "title": "ФЭБ. Примечания к «Вишнёвому саду»",
+    "kind": "научное издание",
+    "url": "https://feb-web.ru/feb/chekhov/texts/sp0/spd/spd-335-.htm?cmd=p",
+    "coverage": {
+      "L-22": "Академические сведения о показах в Москве и Харькове."
+    }
   }
 ]
