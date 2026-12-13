@@ -31610,5 +31610,50 @@
     "coverage": {
       "L-07": "Сравнение одного участка Washington Times от 1 июня 1903 года до и после улучшения распознавания."
     }
+  },
+  {
+    "id": "L08-EXAMPLE-01",
+    "title": "Sight and Sound, Wuthering Heights",
+    "kind": "Кинокритика",
+    "url": "https://www.bfi.org.uk/sight-and-sound/reviews/wuthering-heights-emerald-fennell-reimagines-brontes-classic-lurid-teenage-dream",
+    "coverage": {
+      "L-08": "Кинокритическое чтение экранизации Эмиральд Феннелл 2026 года."
+    }
+  },
+  {
+    "id": "L08-EXAMPLE-02",
+    "title": "Library of Congress, The Great Gatsby at 100",
+    "kind": "Запись события",
+    "url": "https://www.loc.gov/item/video-10650/",
+    "coverage": {
+      "L-08": "Юбилейное публичное чтение в 2025 году."
+    }
+  },
+  {
+    "id": "L08-EXAMPLE-03",
+    "title": "Library of Congress, The Great Gatsby and primary sources",
+    "kind": "Учебный проект",
+    "url": "https://www.loc.gov/classroom-materials/great-gatsby-primary-sources-from-the-roaring-twenties/",
+    "coverage": {
+      "L-08": "Материалы для чтения романа в историческом контексте эпохи."
+    }
+  },
+  {
+    "id": "L08-EXAMPLE-04",
+    "title": "National Theatre, Antigone Student Edition",
+    "kind": "Издательская карточка",
+    "url": "https://shop.nationaltheatre.org.uk/products/antigone-student-edition-playtext-1",
+    "coverage": {
+      "L-08": "Учебное издание пьесы и дата выпуска в августе 2026 года."
+    }
+  },
+  {
+    "id": "L08-EXAMPLE-05",
+    "title": "Tate. Turner and Constable",
+    "kind": "Каталог выставки",
+    "url": "https://shop.tate.org.uk/turner-and-constable-hardback-exhibition-book/30341.html",
+    "coverage": {
+      "L-08": "Сопоставление двух художественных подходов к пейзажу в каталоге выставки."
+    }
   }
 ]
