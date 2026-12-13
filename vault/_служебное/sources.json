@@ -31826,5 +31826,41 @@
     "coverage": {
       "L-13": "Публикация 2025 года о сборе средств и рукописном фонде."
     }
+  },
+  {
+    "id": "L14-EXAMPLE-01",
+    "title": "The Guardian. Corrections and clarifications, 22 June 2026",
+    "kind": "Публичные исправления",
+    "url": "https://www.theguardian.com/news/2026/jun/22/corrections-and-clarifications",
+    "coverage": {
+      "L-14": "Публичное уточнение данных и единицы сравнения."
+    }
+  },
+  {
+    "id": "L14-EXAMPLE-02",
+    "title": "BEA. GDP, 2nd Quarter 2025, Third Estimate",
+    "kind": "Официальная публикация",
+    "url": "https://www.bea.gov/news/2025/gross-domestic-product-2nd-quarter-2025-third-estimate-gdp-industry-corporate-profits",
+    "coverage": {
+      "L-14": "Третья оценка и пояснение её отличия от предыдущей."
+    }
+  },
+  {
+    "id": "L14-EXAMPLE-03",
+    "title": "The Orwell Foundation. Orwell and Truth",
+    "kind": "Материалы выставки",
+    "url": "https://www.orwellfoundation.com/the-orwell-foundation/news-events/news-events/news/orwell-and-truth-new-exhibition/",
+    "coverage": {
+      "L-14": "Выставка 2026 года в Нью-Йорке и репродукции архивных материалов."
+    }
+  },
+  {
+    "id": "L14-EXAMPLE-04",
+    "title": "Broadview Press. We",
+    "kind": "Издательская карточка",
+    "url": "https://broadviewpress.com/product/we/",
+    "coverage": {
+      "L-14": "Перевод Кирстен Лодж и дополнительные материалы издания."
+    }
   }
 ]
