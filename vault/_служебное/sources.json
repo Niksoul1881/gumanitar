@@ -8563,7 +8563,7 @@
     "id": "STANISLAW-TODOROV",
     "title": "Stanislaw и Todorov, Calculation of Signal Detection Theory Measures",
     "kind": "методическая статья",
-    "url": "https://people.brandeis.edu/~sekuler/stanislawTodorov1999.pdf",
+    "url": "https://www.people.brandeis.edu/~sekuler/stanislawTodorov1999.pdf",
     "coverage": {
       "K-02": "Различение чувствительности и критерия ответа по попаданиям и ложным тревогам."
     }
@@ -24806,11 +24806,11 @@
   },
   {
     "id": "POSNER-ORIENTING-1980",
-    "title": "Michael I. Posner. Orienting of Attention, 1980",
+    "title": "Michael I. Posner, Charles R. R. Snyder и Brian J. Davidson. Attention and the Detection of Signals, 1980",
     "kind": "экспериментальная статья",
-    "url": "https://www2.psychology.uiowa.edu/faculty/hollingworth/prosem/SCAN_Posner_1980.pdf#page=5",
+    "url": "https://psych.hanover.edu/classes/Cognition/Papers/posner%201980.pdf#page=4",
     "coverage": {
-      "K-02": "Раздел об ориентировании внимания, сравнение верной, неверной и нейтральной пространственных подсказок."
+      "K-02": "Эксперимент 1, с. 163 и рисунок 1: цифра указывала ожидаемое место, знак «+» предупреждал без пространственной информации."
     }
   },
   {
