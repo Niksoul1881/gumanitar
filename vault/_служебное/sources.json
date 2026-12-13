@@ -32763,5 +32763,50 @@
     "coverage": {
       "P-17": "Сбор обратной связи и измерение результативности услуг."
     }
+  },
+  {
+    "id": "BOSTON-FARE-FREE-EXTENSION-2026",
+    "title": "Город Бостон. Extension of Fare-Free Transit Program",
+    "kind": "первоисточник",
+    "url": "https://content.boston.gov/news/mayor-michelle-wu-secretary-phil-eng-announce-extension-fare-free-transit-program",
+    "coverage": {
+      "P-18": "Этапы расширения и объявленное продление на 2026 год."
+    }
+  },
+  {
+    "id": "UK-DFT-BUS-2-FARE-EVALUATION",
+    "title": "Department for Transport. Evaluation of the £2 bus fare cap",
+    "kind": "данные",
+    "url": "https://www.gov.uk/government/publications/evaluation-of-the-2-bus-fare-cap",
+    "coverage": {
+      "P-18": "Цели программы и окна оценки."
+    }
+  },
+  {
+    "id": "TFL-ELIZABETH-LINE-POSTOPENING",
+    "title": "TfL and DfT. Elizabeth line post-opening evaluation",
+    "kind": "данные",
+    "url": "https://tfl.gov.uk/cdn/static/cms/documents/elizabeth-line-post-opening-evaluation-interim-findings.pdf",
+    "coverage": {
+      "P-18": "Посадки, линии сравнения и эффект базы в момент открытия."
+    }
+  },
+  {
+    "id": "IES-REL-2022-119-OREGON-PROMISE",
+    "title": "REL Northwest. Reach and Impact of Oregon Promise",
+    "kind": "данные",
+    "url": "https://ies.ed.gov/sites/default/files/rel-northwest/document/2025/07/REL_2022119.pdf",
+    "coverage": {
+      "P-18": "Квазиэксперимент у порога 2,5 и границы переносимости."
+    }
+  },
+  {
+    "id": "UK-DFT-BUS-2-FARE-REPORT-P4",
+    "title": "Department for Transport. Evaluation of the first 10 months of the £2 bus fare cap, с. 4",
+    "kind": "данные",
+    "url": "https://assets.publishing.service.gov.uk/media/681b355b9ef97b58cce3e4e0/evaluation-of-the-first-10-months-of-the-2-bus-fare-cap.pdf#page=4",
+    "coverage": {
+      "P-18": "Оценка вклада меры, общий рост и сравнение индексов посадок с Лондоном."
+    }
   }
 ]
