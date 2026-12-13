@@ -32033,5 +32033,32 @@
     "coverage": {
       "L-19": "Ссылка на репродукцию, исторический контекст, датировка и публичный показ в 1904 году."
     }
+  },
+  {
+    "id": "L20-EXAMPLE-01",
+    "title": "YouTube. A Change to How We Count Views on Shorts",
+    "kind": "Публикация платформы",
+    "url": "https://support.google.com/youtube/thread/333869549?hl=en&msgid=356019189",
+    "coverage": {
+      "L-20": "Дата пересмотра счётчика Shorts и различие просмотров и engaged views."
+    }
+  },
+  {
+    "id": "L20-EXAMPLE-02",
+    "title": "Spotify. Wrapped Methodology Explained",
+    "kind": "Описание методики",
+    "url": "https://newsroom.spotify.com/2025-12-05/wrapped-methodology-explained/",
+    "coverage": {
+      "L-20": "Окно наблюдения и определение прослушивания для Wrapped 2025."
+    }
+  },
+  {
+    "id": "L20-EXAMPLE-03",
+    "title": "YouTube. Trending Now, August 2025",
+    "kind": "Публикация платформы",
+    "url": "https://blog.youtube/culture-and-trends/trending-now-august-2025/",
+    "coverage": {
+      "L-20": "Клипы Pacu Jalur в обзоре наблюдаемых форматов."
+    }
   }
 ]
