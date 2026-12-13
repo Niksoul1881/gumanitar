@@ -31347,5 +31347,32 @@
     "coverage": {
       "G-23": "Число проанализированных инцидентов и период сбора данных."
     }
+  },
+  {
+    "id": "G24-EXAMPLE-01",
+    "title": "ANRE, Japan’s Energy 2025",
+    "kind": "первоисточник",
+    "url": "https://www.enecho.meti.go.jp/en/category/brochures/pdf/japan_energy_2025.pdf#page=3",
+    "coverage": {
+      "G-24": "Предварительные доли нефти 34,8 % и всех ископаемых источников 80,0 % за 2024 финансовый год."
+    }
+  },
+  {
+    "id": "G24-EXAMPLE-02",
+    "title": "Еврокомиссия, COM(2025) 79 об энергетике",
+    "kind": "первоисточник",
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?qid=1741780110418&uri=CELEX%3A52025DC0079",
+    "coverage": {
+      "G-24": "Дата, цели и восемь направлений плана доступной энергии."
+    }
+  },
+  {
+    "id": "G24-EXAMPLE-03",
+    "title": "Ofgem, решение по первой группе проектов длительного хранения",
+    "kind": "первоисточник",
+    "url": "https://www.ofgem.gov.uk/press-release/ofgem-gives-green-light-first-wave-long-duration-electricity-storage-projects",
+    "coverage": {
+      "G-24": "Поддержка 16 проектов с заявленной мощностью 7,65 ГВт в декабре 2026 года."
+    }
   }
 ]
