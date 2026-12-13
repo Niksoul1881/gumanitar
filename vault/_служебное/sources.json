@@ -7155,7 +7155,7 @@
     "url": "https://openstax.org/books/introduction-anthropology/pages/13-4-rituals-of-transition-and-conformity",
     "coverage": {
       "A-05": "Ритуал, обряды перехода и признание статуса.",
-      "A-16": "Полевой разбор ритуала и этические принципы."
+      "A-16": "Различие между обрядами перехода и укрепления солидарности, стадии перехода и признание нового статуса."
     }
   },
   {
@@ -7565,16 +7565,7 @@
     "kind": "Источник",
     "url": "https://ethics.americananthro.org/ethics-statement-3-obtain-informed-consent-and-necessary-permissions/",
     "coverage": {
-      "A-16": "Полевой разбор ритуала и этические принципы."
-    }
-  },
-  {
-    "id": "A16-REF-04",
-    "title": "openstax.org 13-4-rituals-of-transition-and-conformity",
-    "kind": "Источник",
-    "url": "https://openstax.org/books/introduction-to-anthropology/pages/13-4-rituals-of-transition-and-conformity",
-    "coverage": {
-      "A-16": "Полевой разбор ритуала и этические принципы."
+      "A-16": "Добровольное информированное согласие и его пересмотр при изменениях исследования."
     }
   },
   {
