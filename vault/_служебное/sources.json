@@ -30388,5 +30388,14 @@
     "coverage": {
       "H-22": "Печатное объяснение сцены мастерской и деталей стола для сшивания книжных тетрадей на рис. 4."
     }
+  },
+  {
+    "id": "H23-MONTGOMERY-POLL-LIST",
+    "title": "Museum of the American Revolution. Montgomery Township Poll List, 1801",
+    "url": "https://www.amrevmuseum.org/virtualexhibits/when-women-lost-the-vote-a-revolutionary-story/pages/montgomery-township-poll-list-1801",
+    "kind": "архивный документ и музейная атрибуция",
+    "coverage": {
+      "H-23": "Местный список голосовавших в Нью-Джерси, дата, охват и подсчёт участниц."
+    }
   }
 ]
