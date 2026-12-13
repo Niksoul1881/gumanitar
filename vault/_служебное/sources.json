@@ -33206,5 +33206,23 @@
     "coverage": {
       "X-07": "Экзаменационные архивы и прекращение прежней системы в 1905 году."
     }
+  },
+  {
+    "id": "LIN-CHINA-EARLY-REFORMS",
+    "title": "Джастин Ифу Линь. Success in early reform",
+    "kind": "первоисточник",
+    "url": "https://www.cambridge.org/core/books/abs/third-revolution-in-the-chinese-countryside/success-in-early-reform-setting-the-stage/A67E3E786D5AC952F6347A1469D6C688",
+    "coverage": {
+      "X-08": "Разные темпы сельскохозяйственного и зернового выпуска за 1978–1984 годы."
+    }
+  },
+  {
+    "id": "WANG-CHINA-SEZ-MUNICIPALITIES",
+    "title": "Цзинь Ван. The economic impact of Special Economic Zones",
+    "kind": "первоисточник",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0304387812000934",
+    "coverage": {
+      "X-08": "Муниципальные панели и вариация по времени начала зон."
+    }
   }
 ]
