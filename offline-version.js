@@ -1,1 +1,1 @@
-self.EG_OFFLINE_REV = "77cc10c7c1a91854";
+self.EG_OFFLINE_REV = "3d9d7789fb53a127";
