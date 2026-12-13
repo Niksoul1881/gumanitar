@@ -21882,6 +21882,24 @@
     }
   },
   {
+    "id": "D10-BANGLADESH-RICE-TRADE-1998",
+    "title": "Tony Beck — Learning Lessons from Disaster Recovery: The Case of Bangladesh",
+    "kind": "исследование",
+    "url": "https://documents1.worldbank.org/curated/en/184451468007481834/pdf/321970HMU0110bangladesh.pdf#page=10",
+    "coverage": {
+      "D-10": "Поставки риса частным сектором и государством за июль 1998 года — апрель 1999 года."
+    }
+  },
+  {
+    "id": "D10-BANGLADESH-IFPRI-HOUSEHOLDS",
+    "title": "Del Ninno и др. — The 1998 Floods in Bangladesh, IFPRI Research Report 122, резюме",
+    "kind": "исследование",
+    "url": "https://cgspace.cgiar.org/server/api/core/bitstreams/e0ebdb02-ac49-4796-9752-1dce0efd39c3/content#page=2",
+    "coverage": {
+      "D-10": "Охват обследования, сравнение заработков подёнщиков и роль займов после наводнения."
+    }
+  },
+  {
     "id": "D10-REV-REF-02",
     "title": "FAO — SDG 6, indicator 6.4.2",
     "kind": "справка",
