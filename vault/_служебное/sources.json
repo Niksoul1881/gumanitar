@@ -32963,5 +32963,50 @@
     "coverage": {
       "P-22": "Голосование по соглашению 15 января 2019 года, 202 за и 432 против."
     }
+  },
+  {
+    "id": "CN-STATE-COUNCIL-ORGANIC-LAW-2024",
+    "title": "Госсовет КНР. China’s top legislature concludes annual session",
+    "kind": "первоисточник",
+    "url": "https://english.www.gov.cn/news/202403/12/content_WS65ef2debc6d0868f4e8e4fae.html",
+    "coverage": {
+      "P-23": "Принятие и обнародование пересмотренного органического закона."
+    }
+  },
+  {
+    "id": "CN-CPC-WORKING-BODIES-2025",
+    "title": "Госсовет КНР. CPC issues revised regulations on its working bodies",
+    "kind": "первоисточник",
+    "url": "https://english.www.gov.cn/policies/202512/07/content_WS693574dec6d00ca5f9a07f79.html",
+    "coverage": {
+      "P-23": "Правила рабочих органов партии."
+    }
+  },
+  {
+    "id": "OSCE-DUMA-OBSERVATION-2026",
+    "title": "БДИПЧ и ПА ОБСЕ. Сообщение от 6 августа 2026 года",
+    "kind": "первоисточник",
+    "url": "https://odihr.osce.org/odihr/667020",
+    "coverage": {
+      "P-23": "Отсутствие приглашения наблюдателям на выборы в Думу."
+    }
+  },
+  {
+    "id": "IFES-IRAN-ELECTIONS-PROFILE",
+    "title": "IFES ElectionGuide. Iran, профиль и исторические выборы",
+    "kind": "данные",
+    "url": "https://electionguide.org/countries/id/103/",
+    "coverage": {
+      "P-23": "Числа поданных бюллетеней за оба тура 2024 года."
+    }
+  },
+  {
+    "id": "COE-TURKIYE-VISIT-2026-11",
+    "title": "Конгресс Совета Европы. Joint statement on the visit to Türkiye",
+    "kind": "первоисточник",
+    "url": "https://www.coe.int/en/web/congress/-/joint-statement-on-the-visit-to-t%C3%BCrkiye",
+    "coverage": {
+      "P-23": "Доступ к выборным представителям и позиция о замещении мандатов."
+    }
   }
 ]
