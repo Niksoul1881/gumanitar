@@ -23091,6 +23091,15 @@
     }
   },
   {
+    "id": "E11-BEA-REVISION-CONTRIBUTIONS-2021Q4",
+    "title": "BEA — GDP and the Economy, апрель 2022 года, таблица 5",
+    "kind": "данные",
+    "url": "https://apps.bea.gov/scb/issues/2022/04-april/pdf/0422-gdp-economy.pdf#page=13",
+    "coverage": {
+      "E-11": "Вторая и третья оценки роста реального ВВП США за IV квартал 2021 года и пересмотр вкладов по пяти компонентам расходов."
+    }
+  },
+  {
     "id": "E11-REV-REF-01",
     "title": "BEA. The NIPA Handbook, глава 2",
     "kind": "Официальная методика",
