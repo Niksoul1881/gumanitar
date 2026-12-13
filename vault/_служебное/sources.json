@@ -33053,5 +33053,41 @@
     "coverage": {
       "P-24": "Показатели потока и остатка судебных дел."
     }
+  },
+  {
+    "id": "BRUHN-MEXICO-LICENSE-TO-SELL-2011",
+    "title": "Мириам Брун. License to Sell",
+    "kind": "первоисточник",
+    "url": "https://documents1.worldbank.org/curated/en/557541468271228264/pdf/946660JRN0Box30LIC00120rest0a000059.pdf#page=1",
+    "coverage": {
+      "P-25": "Регистрация предприятий по охваченным отраслям и состав новых участников."
+    }
+  },
+  {
+    "id": "ASHER-NOVOSAD-INDIA-ROADS-2020",
+    "title": "Ашер и Новосад. Rural Roads and Local Economic Development",
+    "kind": "первоисточник",
+    "url": "https://pubs.aeaweb.org/doi/abs/10.1257/aer.20180268",
+    "coverage": {
+      "P-25": "Сельские дороги и выход работников из сельского хозяйства."
+    }
+  },
+  {
+    "id": "ALI-DEININGER-GOLDSTEIN-RWANDA-LTR",
+    "title": "Али, Дайнингер и Голдстайн. Environmental and gender impacts of land tenure regularization",
+    "kind": "первоисточник",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0304387813001818",
+    "coverage": {
+      "P-25": "Пилот регистрации земли, инвестиции и различия между группами."
+    }
+  },
+  {
+    "id": "WB-BREADY-2026-METHODOLOGY",
+    "title": "Всемирный банк. B-READY Methodology Handbook 2026",
+    "kind": "первоисточник",
+    "url": "https://thedocs.worldbank.org/en/doc/6364c306d685203c859c60a075df5c3a-0540012026/original/B-READY-MH-2026.pdf#page=8",
+    "coverage": {
+      "P-25": "Три компонента методологии оценки деловой среды."
+    }
   }
 ]
