@@ -444,6 +444,8 @@ button[aria-pressed=true],button:hover{color:var(--paper)}
 .quiz-feedback[data-correct=true]{font-weight:650}
 
 #area-map a.area-tile{text-decoration:none}
+a#open-map{display:inline-flex;align-items:center;min-height:44px;border:1px solid var(--line);border-radius:12px;padding:.45rem .8rem;text-decoration:none}
+a#open-map:hover{background:var(--ink);color:var(--paper)}
 /* Fixed mobile chrome stays opaque to avoid recompositing its background on scroll. */
 @media(max-width:850px){
  #site-header,#mobile-nav,#reader-dock,#command-search{background:var(--surface);backdrop-filter:none}
