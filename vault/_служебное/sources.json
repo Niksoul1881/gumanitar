@@ -26868,6 +26868,24 @@
     }
   },
   {
+    "id": "D09-SINGSTAT-CENSUS-HOUSING",
+    "title": "Singapore Department of Statistics — Census of Population 2020, Statistical Release 2",
+    "kind": "данные",
+    "url": "https://www.singstat.gov.sg/-/media/files/news/press18062021.pdf#page=1",
+    "coverage": {
+      "D-09": "Абзацы 2–3, форма владения и тип жилья в переписи 2020 года."
+    }
+  },
+  {
+    "id": "D09-LEE-TANJONG-PAGAR-2011",
+    "title": "Lee Kuan Yew — речь на представлении плана Tanjong Pagar, 19 марта 2011 года",
+    "kind": "первоисточник",
+    "url": "https://www.pmo.gov.sg/newsroom/speech-minister-mentor-lee-kuan-yew-launch-tanjong-pagar-town-councils-five-year/",
+    "coverage": {
+      "D-09": "Зафиксированное самим автором объяснение замысла политики собственного жилья."
+    }
+  },
+  {
     "id": "D09-SINGSTAT-2020-A23",
     "title": "Singapore Department of Statistics. Population Trends 2020, таблица A2.3",
     "kind": "Официальная статистика",
