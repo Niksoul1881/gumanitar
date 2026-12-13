@@ -33413,5 +33413,32 @@
     "coverage": {
       "X-20": "Итоговый акт FAA Reauthorization Act of 2024, законопроект H.R. 3935, дата утверждения и законодательная история."
     }
+  },
+  {
+    "id": "IMF-16-QUOTA-REVIEW-2023",
+    "title": "МВФ. Одобрение шестнадцатого пересмотра квот",
+    "kind": "первоисточник",
+    "url": "https://www.imf.org/en/news/articles/2023/12/18/pr23459-imf-board-governors-approves-quota-increase-under-16th-general-review-quotas",
+    "coverage": {
+      "X-21": "18 декабря 2023 года. Доля голосов за и требуемый порог."
+    }
+  },
+  {
+    "id": "IMF-ANNUAL-REPORT-2026-RESOURCES",
+    "title": "МВФ. Годовой отчёт за 2026 год, ресурсы",
+    "kind": "первоисточник",
+    "url": "https://www.imf.org/annual-report/2026/who-we-are/resources/",
+    "coverage": {
+      "X-21": "Раздел о квотах: письменное согласие членов, сокращение NAB и отдельные сроки процедур."
+    }
+  },
+  {
+    "id": "US-SENATE-UN-CHARTER-1945",
+    "title": "Сенат США. Congressional Record, голосование по Уставу ООН",
+    "kind": "первоисточник",
+    "url": "https://www.senate.gov/about/resources/pdf/un-charter-roll-call-vote-1945.pdf#page=1",
+    "coverage": {
+      "X-21": "28 июля 1945 года. Предмет и результат голосования."
+    }
   }
 ]
