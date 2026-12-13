@@ -5257,7 +5257,7 @@
     "id": "ICJ-BURKINA-FASO-MALI-69",
     "title": "Международный суд ООН. Пограничный спор Буркина-Фасо и Мали",
     "kind": "судебный источник",
-    "url": "https://icj-web.leman.un-icc.cloud/case/69",
+    "url": "https://www.icj-cij.org/case/69",
     "coverage": {
       "O-12": "Специальное соглашение сторон, принцип uti possidetis juris и разграничение титула и контроля.",
       "X-25": "История дела о части общей границы и его предмет."
@@ -8426,9 +8426,9 @@
     "id": "ICJ-69-JUDGMENT",
     "title": "Международный суд ООН: решение по делу Буркина-Фасо и Мали, 1986",
     "kind": "первичный судебный документ",
-    "url": "https://icj-web.leman.un-icc.cloud/sites/default/files/case-related/69/069-19861222-JUD-01-00-EN.pdf#page=36",
+    "url": "https://legal.un.org/avl/studymaterials/rcil-africa/2016/book1_3.pdf#page=233",
     "coverage": {
-      "O-12": "Пункты 54–65: значение карт, материалы IGN и связь фактического администрирования с правовым титулом."
+      "O-12": "Раздел о доказательствах, с. 580–587 решения в сборнике ООН. Пункты 54–65 о картах, материалах IGN и правовом титуле."
     }
   },
   {
@@ -11674,7 +11674,7 @@
     "id": "X25-ICJ-69-MAPS",
     "title": "Решение Международного суда от 22 декабря 1986 года, пункт 54",
     "kind": "судебное решение",
-    "url": "https://icj-web.leman.un-icc.cloud/sites/default/files/case-related/69/069-19861222-JUD-01-00-EN.pdf#page=32",
+    "url": "https://legal.un.org/avl/studymaterials/rcil-africa/2016/book1_3.pdf#page=234",
     "coverage": {
       "X-25": "Различие между картой и юридическим титулом, пункт 54."
     }
@@ -11683,7 +11683,7 @@
     "id": "X25-ICJ-69-EFFECTIVITES",
     "title": "Решение Международного суда, пункт 63",
     "kind": "судебное решение",
-    "url": "https://icj-web.leman.un-icc.cloud/sites/default/files/case-related/69/069-19861222-JUD-01-00-EN.pdf#page=37",
+    "url": "https://legal.un.org/avl/studymaterials/rcil-africa/2016/book1_3.pdf#page=236",
     "coverage": {
       "X-25": "Правовой титул и фактическое управление, пункт 63."
     }
@@ -11728,7 +11728,7 @@
     "id": "X25-ICJ-69-DATE",
     "title": "Международный суд ООН, решение о наследовании рубежа",
     "kind": "судебное решение",
-    "url": "https://icj-web.leman.un-icc.cloud/sites/default/files/case-related/69/069-19861222-JUD-01-00-EN.pdf#page=17",
+    "url": "https://legal.un.org/avl/studymaterials/rcil-africa/2016/book1_3.pdf#page=226",
     "coverage": {
       "X-25": "Даты независимости, Каирской резолюции и применимость принципа."
     }
