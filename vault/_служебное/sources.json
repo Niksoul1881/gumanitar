@@ -30604,5 +30604,23 @@
     "coverage": {
       "D-03": "Страницы 7–8, выбор двух наборов соседей, порог 2 500 км и расчёт среднего для исходной точки."
     }
+  },
+  {
+    "id": "D04-CHICAGO-BOARD-1889",
+    "title": "Чикагская торговая биржа. Отчёт о торговле города за 1889 год",
+    "kind": "первичный исторический отчёт",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Annual_report_of_the_trade_and_commerce_of_Chicago_for_the_year_ended_December_31_..._%28IA_annualreportoftr3218chic%29.pdf#page=35",
+    "coverage": {
+      "D-04": "Оценка масштаба присоединения в июне 1889 года. Сопоставлена с переписями только для объяснения различия учётных границ."
+    }
+  },
+  {
+    "id": "D04-CHICAGO-ANNEXATION-HISTORY",
+    "title": "Encyclopedia of Chicago. История расширения городских границ",
+    "kind": "историческая энциклопедия",
+    "url": "https://www.encyclopedia.chicagohistory.org/pages/53.html",
+    "coverage": {
+      "D-04": "Оценка масштаба присоединения в июне 1889 года. Сопоставлена с переписями только для объяснения различия учётных границ."
+    }
   }
 ]
