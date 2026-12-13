@@ -32357,5 +32357,41 @@
     "coverage": {
       "P-06": "Начало применения требований Европейского акта о доступности по охватываемым услугам."
     }
+  },
+  {
+    "id": "SCOTUS-LEARNING-RESOURCES-2026",
+    "title": "US Supreme Court. Learning Resources, Inc. v. Trump",
+    "kind": "первоисточник",
+    "url": "https://www.supremecourt.gov/opinions/25pdf/24-1287_4gcj.pdf",
+    "coverage": {
+      "P-07": "Общий вывод об IEEPA и различие между совпадающими по результату мнениями."
+    }
+  },
+  {
+    "id": "CJEU-PRESS-45-26",
+    "title": "Court of Justice of the European Union. Press Release No 45/26",
+    "kind": "первоисточник",
+    "url": "https://curia.europa.eu/site/upload/docs/application/pdf/2026-03/cp260045en.pdf#page=1",
+    "coverage": {
+      "P-07": "Критерии рассмотрения возражений о независимости судьи."
+    }
+  },
+  {
+    "id": "ANAO-2025-APPROPRIATIONS-DHR",
+    "title": "Australian National Audit Office. Audits of the Financial Statements, 2024–25",
+    "kind": "первоисточник",
+    "url": "https://www.anao.gov.au/sites/default/files/2025-12/Auditor-General_Report_2025-26_17b.pdf#page=216",
+    "coverage": {
+      "P-07": "Недостаточность аудиторских доказательств о денежном остатке и пояснениях об ассигнованиях."
+    }
+  },
+  {
+    "id": "SCI-2024-INSC-195",
+    "title": "Supreme Court of India. 2024 INSC 195",
+    "kind": "первоисточник",
+    "url": "https://www.webapi.sci.gov.in/supremecourt/2024/10382/10382_2024_1_301_51365_Judgement_11-Mar-2024.pdf#page=2",
+    "coverage": {
+      "P-07": "Разделение обязанностей банка и избирательной комиссии по раскрытию сведений."
+    }
   }
 ]
