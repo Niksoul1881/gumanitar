@@ -1094,6 +1094,11 @@ function renderReading(markdown, out=$('reading'), outline=null){
     if(head)item.setAttribute('scope','col');
     row.append(item);
    }
+   if(head){
+    const headers=[...row.cells].map(cell=>cell.textContent.trim()).filter(Boolean);
+    const label='Таблица '+tableCount+(headers.length?'. '+headers.join(', '):'');
+    table.setAttribute('aria-label',label);
+   }
    table.append(row);captionTable=table;list=null;continue;
   }
   const labelledTable=captionTable&&/^\*?(?:Таблица|Рис\.|Рисунок|Схема)\s*\d+\.(?:\s|\*?$)/i.test(line)?captionTable:null;
@@ -1183,6 +1188,7 @@ function renderReading(markdown, out=$('reading'), outline=null){
   if(labelledTable){
    para.id='reading-table-caption-'+(++readingTableCaptionId);
    if(italicTableCaption)para.className='reading-table-caption';
+   labelledTable.removeAttribute('aria-label');
    labelledTable.setAttribute('aria-labelledby',para.id);
   }
   for(const [i,part] of (task?question:line).split(/(\[[^\]]+\]\(https:\/\/[^)]+\)|\[\[[A-Z]-\d+\]\]|\[\[Словарь#T-\d+ · [^|\]]+\|[^\]]+\]\]|\[\^[\w-]+\]|\[ПРОВЕРИТЬ\])/).entries()){
