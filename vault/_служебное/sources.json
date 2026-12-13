@@ -10251,7 +10251,8 @@
     "kind": "методология и база",
     "url": "https://www.oecd.org/en/topics/sub-issues/trade-in-value-added.html",
     "coverage": {
-      "X-10": "Различие между валовым экспортом и происхождением добавленной стоимости."
+      "X-10": "Различие между валовым экспортом и происхождением добавленной стоимости.",
+      "G-19": "Применение межстрановых таблиц затрат и выпуска для оценки вклада цепочки."
     }
   },
   {
@@ -31199,6 +31200,33 @@
     "url": "https://www.sportintegrity.gov.au/what-we-do/anti-doping/world-anti-doping-code",
     "coverage": {
       "G-18": "Утверждение пересмотренного кодекса в декабре 2025 года и применение с 1 января 2027 года."
+    }
+  },
+  {
+    "id": "G19-EXAMPLE-01",
+    "title": "ЮНКТАД, профиль Замбии, выпуск 2025 года",
+    "kind": "первоисточник",
+    "url": "https://unctad.org/system/files/official-document/ditccom2025d3_en.pdf#page=76",
+    "coverage": {
+      "G-19": "Окно 2021–2023 годов: доля меди 64,3 %, доля сырьевых товаров 89,7 %."
+    }
+  },
+  {
+    "id": "G19-EXAMPLE-02",
+    "title": "EITI, отчёт Замбии за 2023–2024 годы",
+    "kind": "первоисточник",
+    "url": "https://eiti.org/documents/zambia-2023-2024-eiti-report",
+    "coverage": {
+      "G-19": "Охват двух финансовых лет по добывающим отраслям."
+    }
+  },
+  {
+    "id": "G19-EXAMPLE-03",
+    "title": "USGS, профиль Замбии",
+    "kind": "первоисточник",
+    "url": "https://www.usgs.gov/centers/national-minerals-information-center/zambia",
+    "coverage": {
+      "G-19": "Оценка 3,6 % мирового физического выпуска меди в 2024 году."
     }
   }
 ]
