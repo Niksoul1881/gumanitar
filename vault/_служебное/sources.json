@@ -32204,5 +32204,41 @@
     "coverage": {
       "P-02": "Пересмотр этапов и продолжительности закрытия в объявленном плане."
     }
+  },
+  {
+    "id": "GAO-IMPROPER-PAYMENTS-FY2025",
+    "title": "GAO. Payment Integrity, fiscal year 2025",
+    "kind": "первоисточник",
+    "url": "https://www.gao.gov/products/gao-26-108694",
+    "coverage": {
+      "P-03": "Оценка неправильных платежей и число отчитавшихся программ."
+    }
+  },
+  {
+    "id": "NAO-DWP-ACCOUNTS-202425",
+    "title": "NAO. Department for Work and Pensions Accounts 2024–25",
+    "kind": "первоисточник",
+    "url": "https://www.nao.org.uk/reports/department-for-work-and-pensions-accounts-2024-25/",
+    "coverage": {
+      "P-03": "Пропуски National Insurance и исправление пенсионных недоплат."
+    }
+  },
+  {
+    "id": "WB-GTMI-UPDATE-2025",
+    "title": "World Bank. GovTech Maturity Index 2025 Update",
+    "kind": "данные",
+    "url": "https://www.worldbank.org/en/programs/govtech/gtmi-2025-update",
+    "coverage": {
+      "P-03": "Четыре компонента цифровой зрелости и 48 показателей индекса."
+    }
+  },
+  {
+    "id": "NZ-OAG-LOCAL-WATER-2024",
+    "title": "New Zealand Office of the Auditor-General. Insights into local government: 2024",
+    "kind": "первоисточник",
+    "url": "https://www.oag.parliament.nz/2025/local-govt/docs/local-govt.pdf#page=42",
+    "coverage": {
+      "P-03": "Водоснабжение: доли достигнутых целей по времени реакции и безопасности."
+    }
   }
 ]
