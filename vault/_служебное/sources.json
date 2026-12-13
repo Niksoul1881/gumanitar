@@ -30406,5 +30406,14 @@
     "coverage": {
       "H-25": "Первая полоса, публикация закона № 4671 от 17 марта в выпуске от 18 марта."
     }
+  },
+  {
+    "id": "H29-VIENNA-WAR-DECLARATION-DRAFT",
+    "title": "Österreichisches Staatsarchiv. Kriegserklärung Österreich-Ungarns an Serbien 1914",
+    "url": "https://wk1.staatsarchiv.at/diplomatie-zwischen-krieg-und-frieden/kriegserklaerung-oesterreich-ungarns-an-serbien-1914/index.html",
+    "kind": "архивные документы и комментарий",
+    "coverage": {
+      "H-29": "Доклад 27 июля и черновик объявления войны, HHStA, MdÄ PA I 1092. Упоминание Темеш-Кубина и его удаление перед отправкой."
+    }
   }
 ]
