@@ -31311,5 +31311,41 @@
     "coverage": {
       "G-22": "Вероятность 86 % хотя бы одного превышения порога 1,5 °C за пятилетие."
     }
+  },
+  {
+    "id": "G23-EXAMPLE-01",
+    "title": "Парламент Великобритании, ответ о восстановлении Британской библиотеки",
+    "kind": "первоисточник",
+    "url": "https://questions-statements.parliament.uk/written-questions/detail/2024-01-25/hl1928",
+    "coverage": {
+      "G-23": "Начало поэтапного возврата ключевых услуг 15 января 2024 года."
+    }
+  },
+  {
+    "id": "G23-EXAMPLE-02",
+    "title": "NHS London, сводка от 13 сентября 2024 года",
+    "kind": "первоисточник",
+    "url": "https://www.england.nhs.uk/london/2024/09/13/update-on-cyber-incident-clinical-impact-in-south-east-london-friday-13-september-2024/",
+    "coverage": {
+      "G-23": "Переносы в двух организациях за неделю 2–8 сентября 2024 года."
+    }
+  },
+  {
+    "id": "G23-EXAMPLE-03",
+    "title": "HHS, ответы об инциденте Change Healthcare",
+    "kind": "первоисточник",
+    "url": "https://www.hhs.gov/hipaa/for-professionals/special-topics/change-healthcare-cybersecurity-incident-frequently-asked-questions/index.html",
+    "coverage": {
+      "G-23": "Дата направления уведомления американскому регулятору."
+    }
+  },
+  {
+    "id": "G23-EXAMPLE-04",
+    "title": "ENISA, описание выборки Threat Landscape 2025",
+    "kind": "первоисточник",
+    "url": "https://www.enisa.europa.eu/publications/enisa-threat-landscape-2025",
+    "coverage": {
+      "G-23": "Число проанализированных инцидентов и период сбора данных."
+    }
   }
 ]
