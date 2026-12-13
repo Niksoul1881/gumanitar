@@ -31718,5 +31718,41 @@
     "coverage": {
       "L-10": "Книга Джозефа Луцци, выпуск 2026 года."
     }
+  },
+  {
+    "id": "L11-EXAMPLE-01",
+    "title": "Maison de Balzac. Le vin chez Balzac",
+    "kind": "Материалы выставки",
+    "url": "https://www.maisondebalzac.paris.fr/expositions/de-la-vigne-au-verre-le-vin-chez-balzac",
+    "coverage": {
+      "L-11": "Экспозиция 2026 года и работа с предметами быта."
+    }
+  },
+  {
+    "id": "L11-EXAMPLE-02",
+    "title": "Charles Dickens Museum. Dickensian London",
+    "kind": "Материалы выставки",
+    "url": "https://dickensmuseum.com/en-de/blogs/all-events/dickensian-london-the-magic-lantern-city",
+    "coverage": {
+      "L-11": "Даты выставки и исторические изображения Лондона."
+    }
+  },
+  {
+    "id": "L11-EXAMPLE-03",
+    "title": "Ясная Поляна. Выставка о семейной жизни",
+    "kind": "Материалы выставки",
+    "url": "https://ypmuseum.ru/event/1565",
+    "coverage": {
+      "L-11": "Экспозиция 2025 года, произведения Толстого и семейные вещи."
+    }
+  },
+  {
+    "id": "L11-EXAMPLE-04",
+    "title": "Университет Руана. Édition électronique de Madame Bovary",
+    "kind": "Описание научной редакции",
+    "url": "https://flaubert.univ-rouen.fr/media/documents/Site_Bovary_Edition_electronique.pdf#page=1",
+    "coverage": {
+      "L-11": "Редакционная работа между рукописью, черновиками и опубликованным текстом."
+    }
   }
 ]
