@@ -25598,11 +25598,20 @@
   },
   {
     "id": "O08-MEADOWS-BALANCING-LOOPS",
-    "title": "Donella H. Meadows. Thinking in Systems, глава 6",
+    "title": "Донелла Медоуз. Thinking in Systems: A Primer",
     "kind": "Учебная монография",
-    "url": "https://www.gc.soton.ac.uk/files/2015/01/Thinking-in-Systems-145-165.pdf#page=9",
+    "url": "https://www.chelseagreen.com/product/thinking-in-systems/",
     "coverage": {
-      "O-08": "Балансирующая обратная связь, цель, наблюдение, ответ и роль задержек, с. 152–153."
+      "O-08": "Глава 6 для дальнейшего чтения о задержках и балансирующих петлях. Ссылка ведёт к издателю."
+    }
+  },
+  {
+    "id": "O08-MEADOWS-LEV-LOOPS-PDF",
+    "title": "Донелла Медоуз. Leverage Points, пункты 9 и 8",
+    "kind": "Авторское эссе, Sustainability Institute, 1999",
+    "url": "https://donellameadows.org/wp-content/userfiles/Leverage_Points.pdf#page=11",
+    "coverage": {
+      "O-08": "Задержка реакции. Три части балансирующей петли: цель, измерение отклонения и корректирующий ответ."
     }
   },
   {
