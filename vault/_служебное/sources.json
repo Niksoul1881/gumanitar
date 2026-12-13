@@ -30217,5 +30217,23 @@
     "coverage": {
       "R-07": "Приём измерения понимания по семи вопросам и отличия от намерений и реального поведения."
     }
+  },
+  {
+    "id": "R08-IPCC-AR4-CH10-ORIGINAL",
+    "title": "IPCC AR4 — рабочая группа II, глава 10, §10.6.2",
+    "kind": "Документ",
+    "url": "https://www.ipcc.ch/site/assets/uploads/2018/02/ar4-wg2-chapter10-2.pdf#page=25",
+    "coverage": {
+      "R-08": "С. 493, с. 25 PDF. Исторический текст с недостаточно обоснованной оценкой, позже исправленной IPCC."
+    }
+  },
+  {
+    "id": "R08-IPCC-HIMALAYA-STATEMENT",
+    "title": "IPCC — Statement on the melting of Himalayan glaciers, 20 января 2010 года",
+    "kind": "Документ",
+    "url": "https://www.ipcc.ch/site/assets/uploads/2018/04/himalaya-statement-20january2010.pdf",
+    "coverage": {
+      "R-08": "Первичное заявление об ошибке, адреса двух мест в сноске 2 и оговорка о выводе сводного доклада."
+    }
   }
 ]
