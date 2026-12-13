@@ -31410,5 +31410,41 @@
     "coverage": {
       "L-01": "Раздел о проверке сведений и записи интервью с серьёзными обвинениями."
     }
+  },
+  {
+    "id": "L02-EXAMPLE-01",
+    "title": "Netflix, материалы о «Франкенштейне» Гильермо дель Торо",
+    "kind": "первоисточник",
+    "url": "https://www.netflix.com/tudum/articles/frankenstein-guillermo-del-toro-release-date-cast-photos?lv=true",
+    "coverage": {
+      "L-02": "Описание рамки капитана и перехода к историям Виктора и существа."
+    }
+  },
+  {
+    "id": "L02-EXAMPLE-02",
+    "title": "Международная Букеровская премия 2025 года",
+    "kind": "первоисточник",
+    "url": "https://thebookerprizes.com/the-booker-library/prize-years/international/2025",
+    "coverage": {
+      "L-02": "Сборник Heart Lamp, двенадцать рассказов, автор и переводчица."
+    }
+  },
+  {
+    "id": "L02-EXAMPLE-03",
+    "title": "Reuters, редакционные стандарты",
+    "kind": "первоисточник",
+    "url": "https://reutersagency.com/about/standards-values/",
+    "coverage": {
+      "L-02": "Точность, атрибуция чужих сведений и различие между сообщениями и мнением."
+    }
+  },
+  {
+    "id": "L02-EXAMPLE-04",
+    "title": "DCMP, практическое руководство по аудиоописанию",
+    "kind": "первоисточник",
+    "url": "https://dcmp.org/learn/617-description-key---how-to-describe",
+    "coverage": {
+      "L-02": "Описание действий, время вставки и различие наблюдения и интерпретации."
+    }
   }
 ]
