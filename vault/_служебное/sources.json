@@ -31691,5 +31691,32 @@
     "coverage": {
       "L-09": "Ацтекская рамка постановки 2026 года, песни на науатле и надписи с переводом."
     }
+  },
+  {
+    "id": "L10-EXAMPLE-01",
+    "title": "National Theatre, Hamlet 2025 Modern Playtext",
+    "kind": "Издательская карточка",
+    "url": "https://shop.nationaltheatre.org.uk/products/hamlet-national-theatre-2025-playtext",
+    "coverage": {
+      "L-10": "Сценический текст к постановке 2025 года с Хираном Абейсекерой."
+    }
+  },
+  {
+    "id": "L10-EXAMPLE-03",
+    "title": "Penguin Random House. Paradiso",
+    "kind": "Издательская карточка",
+    "url": "https://www.penguinrandomhouse.com/books/773504/paradiso-by-dante-alighieri-translated-from-the-italian-and-with-an-introduction-by-dm-black/",
+    "coverage": {
+      "L-10": "Перевод Д. М. Блэка, дата выпуска и принадлежность к третьей части поэмы."
+    }
+  },
+  {
+    "id": "L10-EXAMPLE-04",
+    "title": "Princeton University Press. Dante’s Divine Comedy",
+    "kind": "Издательская карточка",
+    "url": "https://press.princeton.edu/books/paperback/9780691284347/dantes-divine-comedy",
+    "coverage": {
+      "L-10": "Книга Джозефа Луцци, выпуск 2026 года."
+    }
   }
 ]
