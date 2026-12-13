@@ -25904,20 +25904,20 @@
   },
   {
     "id": "M16-MILNOR-ATTRACTOR",
-    "title": "John Milnor. Attractor",
-    "kind": "Научная энциклопедия",
-    "url": "https://doi.org/10.4249/scholarpedia.1815",
+    "title": "І. О. Парасюк. Динамічні системи, § 1.9",
+    "kind": "Учебник",
+    "url": "https://mechmat.knu.ua/wp-content/uploads/2022/11/parasyuk-dynamical_systems-textbook.pdf#page=44",
     "coverage": {
-      "M-16": "Определение аттрактора. Глава применяет идею к устойчивому пределу учебной модели."
+      "M-16": "Определение локального аттрактора и области притяжения. Глава применяет идею к устойчивой неподвижной точке."
     }
   },
   {
     "id": "M16-GUCKENHEIMER-BIFURCATION",
-    "title": "John Guckenheimer. Bifurcation",
-    "kind": "Научная энциклопедия",
-    "url": "https://doi.org/10.4249/scholarpedia.1517",
+    "title": "University of Bristol. Applied Dynamical Systems, § 3.4",
+    "kind": "Университетский конспект",
+    "url": "https://people.maths.bris.ac.uk/~macpd/ads/bnotes.pdf#page=27",
     "coverage": {
-      "M-16": "Качественное изменение динамики при изменении параметра. Числа и формула примера учебные."
+      "M-16": "Логистическое отображение, неподвижные точки и смена устойчивости при r = 1. Значения долей в уроке учебные."
     }
   },
   {
