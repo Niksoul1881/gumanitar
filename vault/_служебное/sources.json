@@ -30892,5 +30892,14 @@
     "coverage": {
       "E-17": "Глава 4: индексация, эффективные сроки публичных обязательств и чувствительность к ставкам."
     }
+  },
+  {
+    "id": "E20-COSTINOT-DONALDSON-RICARDO-2012",
+    "title": "Costinot and Donaldson. Ricardo’s Theory of Comparative Advantage (2012)",
+    "kind": "Исследование",
+    "url": "https://economics.mit.edu/sites/default/files/publications/PP-1-31-12.pdf#page=6",
+    "coverage": {
+      "E-20": "Агрономические альтернативы, выборка наблюдений «страна × культура», таблица 1 статьи и задание 19."
+    }
   }
 ]
