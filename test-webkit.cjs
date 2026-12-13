@@ -393,6 +393,32 @@ const mime={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=u
   assert.deepEqual(fallbackRequests,[retired,'/pagefind-current.txt']);
   console.log('WebKit search: an open tab with an expired index finds results from the current revision');
   await staleContext.close();
+  const staleDataContext=await browser.newContext({...devices['iPhone 13'],serviceWorkers:'block'});
+  const staleDataPage=await staleDataContext.newPage();
+  const expiredSources='/data/sources.000000000000.js';
+  const studyRequests=[];
+  staleDataPage.on('request',req=>{
+   const address=new URL(req.url());
+   if(address.pathname.startsWith('/data/sources.')||address.search==='?current-data=1')
+    studyRequests.push(address.pathname+address.search);
+  });
+  await staleDataPage.route('**/catalogue.js',async route=>{
+   const response=await route.fetch();
+   const current=await response.text();
+   const older=current.replace(/data\/sources\.[a-f0-9]{12}\.js/,expiredSources.slice(1));
+   assert.notEqual(older,current);
+   await route.fulfill({response,body:older});
+  });
+  await staleDataPage.goto(origin+'/read/E-01.html');
+  await staleDataPage.locator('#reading .exercise-editor').first().waitFor();
+  await staleDataPage.locator('#lesson-evidence-summary').press('Enter');
+  await staleDataPage.locator('#lesson-evidence-list li').first().waitFor();
+  assert.equal(studyRequests.length,3);
+  assert.deepEqual(studyRequests.slice(0,2),[expiredSources,'/catalogue.js?current-data=1']);
+  assert.match(studyRequests[2],/^\/data\/sources\.[a-f0-9]{12}\.js$/);
+  assert.notEqual(studyRequests[2],expiredSources);
+  await staleDataContext.close();
+  console.log('WebKit reader: an open tab recovers the current source registry after a retired file returns 404');
   const oldReaderContext=await browser.newContext({...devices['iPhone 13']});
   const oldReader=await oldReaderContext.newPage();
   const staleLesson='lessons/E-01.000000000000.js';

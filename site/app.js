@@ -206,19 +206,44 @@ function rememberUncontrolledPayload(src){
  workers.ready.then(reg=>reg.active?.postMessage({type:'CACHE_STUDY_PAYLOAD',url:src})).catch(()=>{});
 }
 
-function loadPayload(kind){
- if(payloadRequests.has(kind))return payloadRequests.get(kind);
- const promise=new Promise((resolve,reject)=>{
-  const script=el('script','');script.src=sitePath(d.payloads[kind]);
+const retainedPayloadKinds=new Set(['sources','review','glossary','chartData']);
+let currentPayloadCatalogue;
+function fetchCurrentPayloads(){
+ if(!currentPayloadCatalogue){
+  currentPayloadCatalogue=fetch(sitePath('catalogue.js?current-data=1'),{cache:'no-store'}).then(async response=>{
+   if(!response.ok)throw new Error('Current catalogue unavailable');
+   const body=(await response.text()).trim();
+   const prefix='window.CATALOGUE = ';
+   if(!body.startsWith(prefix)||!body.endsWith(';'))throw new Error('Invalid current catalogue');
+   return JSON.parse(body.slice(prefix.length,-1)).payloads;
+  }).finally(()=>{currentPayloadCatalogue=null;});
+ }
+ return currentPayloadCatalogue;
+}
+function requestPayload(kind,ref){
+ return new Promise((resolve,reject)=>{
+  const script=el('script','');
+  script.src=sitePath(ref);
   const uncontrolled=typeof navigator!=='undefined'&&navigator.serviceWorker&&!navigator.serviceWorker.controller;
   script.onload=()=>{
    const address=script.src;script.remove();
-   if(!Array.isArray(window.ENCYCLOPEDIA_DATA[kind])){reject();return;}
+   if(!Array.isArray(window.ENCYCLOPEDIA_DATA[kind])){reject(new Error('Missing study data'));return;}
    if(uncontrolled)rememberUncontrolledPayload(address);
    resolve();
   };
-  script.onerror=()=>{script.remove();reject();};
+  script.onerror=()=>{script.remove();reject(new Error('Study data unavailable'));};
   document.head.append(script);
+ });
+}
+function loadPayload(kind){
+ if(payloadRequests.has(kind))return payloadRequests.get(kind);
+ const ref=d.payloads[kind];
+ const promise=requestPayload(kind,ref).catch(async error=>{
+  if(!retainedPayloadKinds.has(kind))throw error;
+  const current=(await fetchCurrentPayloads())?.[kind];
+  if(typeof current!=='string'||current===ref||!new RegExp('^data/'+kind+'\\.[0-9a-f]{12}\\.js$').test(current))throw error;
+  await requestPayload(kind,current);
+  d.payloads[kind]=current;
  }).finally(()=>payloadRequests.delete(kind));
  payloadRequests.set(kind,promise);return promise;
 }
