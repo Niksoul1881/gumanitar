@@ -30235,5 +30235,23 @@
     "coverage": {
       "R-08": "Первичное заявление об ошибке, адреса двух мест в сноске 2 и оговорка о выводе сводного доклада."
     }
+  },
+  {
+    "id": "R09-ROCHESTER-DOUGLASS-1852",
+    "title": "Frederick Douglass — Oration Delivered in Corinthian Hall, 1852",
+    "kind": "Документ",
+    "url": "https://www.lib.rochester.edu/IN/RBSCP/Frederick_Douglass/ATTACHMENTS/Douglass_Fifth_of_July_Speech.pdf#page=20",
+    "coverage": {
+      "R-09": "Скан издания 1852 года. Контраст праздника и несвободы, аргумент об иронии, с. 20 PDF."
+    }
+  },
+  {
+    "id": "R09-LOC-DOUGLASS-PAPER-1852",
+    "title": "Frederick Douglass’ Paper, 9 июля 1852 года, с. 3",
+    "kind": "Документ",
+    "url": "https://tile.loc.gov/storage-services/service/sgp/sgpbatches/batch_dlc_coneflower_ver01/data/sn84026366/0041755726A/1852070901/0003.pdf",
+    "coverage": {
+      "R-09": "Современный выступлению газетный отчёт. Аплодисменты, благодарность и запрос на публикацию."
+    }
   }
 ]
