@@ -8361,11 +8361,11 @@
   },
   {
     "id": "O03-ANSCOMBE-PAPER",
-    "url": "https://doi.org/10.1080/00031305.1973.10478966",
+    "url": "https://www.sjsu.edu/faculty/gerstman/StatPrimer/anscombe1973.pdf#page=4",
     "title": "Anscombe, Graphs in Statistical Analysis",
-    "kind": "Источник",
+    "kind": "Научная статья",
     "coverage": {
-      "O-03": "Пример четырёх наборов с близкими линейными сводками и разной геометрией."
+      "O-03": "Раздел 3, с. 19. Таблица из 44 пар, близкие линейные сводки и графики. DOI 10.1080/00031305.1973.10478966."
     }
   },
   {
