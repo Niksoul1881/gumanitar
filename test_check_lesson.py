@@ -77,6 +77,15 @@ class BenchmarkVisualExceptionTests(unittest.TestCase):
         for key in ("words", "tasks", "summary_points", "issues"):
             self.assertEqual(checked[key], base[key])
 
+    def test_review_report_has_text_and_is_the_final_section(self):
+        benchmark = self.inspect_sample("O-10", self.markdown)
+        self.assertNotIn("review-report-not-final", benchmark["editorial_issues"])
+        self.assertNotIn("review-report-empty", benchmark["editorial_issues"])
+        after_report = self.markdown + "\n## Источники\n\nЕщё один раздел.\n"
+        self.assertIn("review-report-not-final", self.inspect_sample("O-10", after_report)["editorial_issues"])
+        empty_report = self.markdown.split("## Отчёт о проверке", 1)[0] + "## Отчёт о проверке\n"
+        self.assertIn("review-report-empty", self.inspect_sample("O-10", empty_report)["editorial_issues"])
+
     def test_summary_is_scoped_to_its_own_section(self):
         base = self.inspect_sample("O-10", self.markdown)
         self.assertEqual(base["summary_points"], 10)

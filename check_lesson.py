@@ -151,6 +151,12 @@ def inspect(id, title, stage, path, topics, published):
     cleaned = re.sub(r"(?ms)^ *(\x60{3}|~{3})[^\n]*\n.*?^ *\1[ \t]*$", "", body)
     cleaned = re.sub(r"(?m)^\s*!?\[[^\n]*\]\([^)\n]+\)\s*$|^\s*\|.*$", "", cleaned)
     cleaned = re.sub(r"https?://[^\s)]+", "", cleaned)
+    report_title = "Отчёт о проверке"
+    headings = re.findall(r"(?m)^##[ \t]+(.+?)[ \t]*$", cleaned)
+    if headings.count(report_title) != 1 or headings[-1:] != [report_title]:
+        row["editorial_issues"].append("review-report-not-final")
+    elif not WORD.search(section(cleaned, report_title)):
+        row["editorial_issues"].append("review-report-empty")
     row["words"]=len(WORD.findall(cleaned))
     # Theory excludes the hook/front matter and comparisons, exercises, and review.
     chunks = re.split(r"(?m)(?=^## )", cleaned)
