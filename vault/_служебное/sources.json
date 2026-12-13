@@ -33260,5 +33260,23 @@
     "coverage": {
       "X-10": "Номинальные и реальные темпы расходов на жителя за первые три квартала 2026 года."
     }
+  },
+  {
+    "id": "WB-UFT-LAOS-RAIL-2024",
+    "title": "Всемирный банк. Отчёт Umbrella Facility for Trade за 2024 год",
+    "kind": "исследование",
+    "url": "https://thedocs.worldbank.org/en/doc/b97f130903c3b38cddbdbabd47c63661-0060072025/original/UFT-Annual-Report-2024.pdf#page=29",
+    "coverage": {
+      "X-11": "С. 29. Предварительные свидетельства об использовании линии, распределении по фирмам и ограничениях первых двух лет."
+    }
+  },
+  {
+    "id": "XINHUA-LAOS-RAIL-FREIGHT-2025",
+    "title": "Синьхуа. Трансграничные грузы на железной дороге Китай — Лаос",
+    "kind": "данные",
+    "url": "https://english.www.gov.cn/archive/statistics/202603/11/content_WS69b181b3c6d00ca5f9a09cf8.html",
+    "coverage": {
+      "X-11": "Сообщение от 11 марта 2026 года со ссылкой на China Railway Kunming Group. Объём и изменение к предыдущему году."
+    }
   }
 ]
