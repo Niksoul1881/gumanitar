@@ -32610,5 +32610,50 @@
     "coverage": {
       "P-13": "Различие между местами партии и порогом специального процедурного статуса."
     }
+  },
+  {
+    "id": "ODIHR-GEORGIA-FINAL-2024",
+    "title": "ODIHR. Final Report on Georgia’s Parliamentary Elections",
+    "kind": "первоисточник",
+    "url": "https://odihr.osce.org/odihr/elections/584050",
+    "coverage": {
+      "P-14": "Разные наблюдения о ходе голосования, тайне и сообщениях о давлении."
+    }
+  },
+  {
+    "id": "SN-CC-1C2024",
+    "title": "Conseil Constitutionnel du Sénégal. Décision 1/C/2024",
+    "kind": "первоисточник",
+    "url": "https://conseilconstitutionnel.sn/wp-content/uploads/2024/07/1C2024.pdf#page=4",
+    "coverage": {
+      "P-14": "Решение о переносе и конституционное ограничение для даты выборов."
+    }
+  },
+  {
+    "id": "TH-CC-MOVE-FORWARD-2024",
+    "title": "Constitutional Court of Thailand. Press Release No. 31/2024",
+    "kind": "первоисточник",
+    "url": "https://www.constitutionalcourt.or.th/occ_web/download/article/article_20241009113658.pdf#page=1",
+    "coverage": {
+      "P-14": "Роспуск партии и ограничения для членов её руководства."
+    }
+  },
+  {
+    "id": "EEAS-BANGLADESH-EOM-2026",
+    "title": "EU Election Observation Mission. Bangladesh 2026 Final Report",
+    "kind": "первоисточник",
+    "url": "https://www.eeas.europa.eu/eom-bangladesh-2026/european-union-election-observation-mission-bangladesh-2026-final-report_en",
+    "coverage": {
+      "P-14": "Документальная опора для отдельного этапа парламентских выборов."
+    }
+  },
+  {
+    "id": "OHCHR-BGD-AUG2024",
+    "title": "OHCHR. Preliminary Analysis of Recent Protests and Unrest in Bangladesh",
+    "kind": "первоисточник",
+    "url": "https://www.ohchr.org/sites/default/files/2024-08/OHCHR-Preliminary-Analysis-of-Recent-Protests-and-Unrest-in-Bangladesh-16082024_2.pdf#page=3",
+    "coverage": {
+      "P-14": "Разные даты отставки и вступления временного кабинета в должность."
+    }
   }
 ]
