@@ -30172,5 +30172,14 @@
     "coverage": {
       "R-02": "Определение планового расписания, контрольное время 22:00, взвешивание полной и частичной отмены."
     }
+  },
+  {
+    "id": "R03-ONS-RETAIL-OCTOBER-FIRST",
+    "title": "ONS — Retail sales, Great Britain: October 2025, выпуск 21 ноября 2025 года",
+    "kind": "Данные",
+    "url": "https://www.ons.gov.uk/businessindustryandtrade/retailindustry/bulletins/retailsales/october2025",
+    "coverage": {
+      "R-03": "Первая оценка изменения объёма розничных продаж за октябрь к сентябрю 2025 года: −1,1 %."
+    }
   }
 ]
