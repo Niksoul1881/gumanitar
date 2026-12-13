@@ -33549,5 +33549,23 @@
     "coverage": {
       "M-03": "Раздел Pay, май 2025 года: годовая медиана и пороги 10-го и 90-го процентилей."
     }
+  },
+  {
+    "id": "PEW-ONLINE-SAMPLES-2023-METHOD",
+    "title": "Pew Research Center. Comparing Two Types of Online Survey Samples, methodology",
+    "kind": "методика",
+    "url": "https://www.pewresearch.org/methods/2023/09/07/benchmarking-methodology/",
+    "coverage": {
+      "M-04": "Даты опросов, исходный охват 29 937 интервью, способ первоначального отбора и калибровка весов."
+    }
+  },
+  {
+    "id": "PEW-ONLINE-SAMPLES-2023-ADULTS",
+    "title": "Pew Research Center. Assessing the accuracy of estimates for U.S. adults",
+    "kind": "исследовательский отчёт",
+    "url": "https://www.pewresearch.org/methods/2023/09/07/assessing-the-accuracy-of-estimates-for-u-s-adults/",
+    "coverage": {
+      "M-04": "Сравнение шести опросов по 28 показателям, средние абсолютные расхождения и пример оценки участия в выборах."
+    }
   }
 ]
