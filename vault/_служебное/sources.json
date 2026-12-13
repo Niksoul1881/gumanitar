@@ -30999,7 +30999,62 @@
     "kind": "Официальная статистика и обзор",
     "url": "https://www.eia.gov/outlooks/steo/archives/oct22.pdf#page=8",
     "coverage": {
-      "E-30": "С. 8–9, рис. 7, ближайший фьючерс ULSD и спред с Brent с 1 сентября по 6 октября 2022 года; задание 18."
+      "E-30": "С. 8–9, рис. 7, ближайший фьючерс ULSD и спред с Brent с 1 сентября по 6 октября 2022 года; задание 18.",
+      "E-31": "Закупочный пример в разделе применений: сигнал котировки и источники сведений о рынке топлива."
+    }
+  },
+  {
+    "id": "E31-PHILADELPHIA-FED-LIVINGSTON-CPI",
+    "title": "Federal Reserve Bank of Philadelphia. Livingston Survey, historical median forecasts",
+    "kind": "Официальный архив опроса",
+    "url": "https://www.philadelphiafed.org/surveys-and-data/real-time-data-research/livingston-historical-data",
+    "coverage": {
+      "E-31": "Лист CPI в Median Data, две оценки на июнь 1974 года, упражнение 18."
+    }
+  },
+  {
+    "id": "E31-PHILADELPHIA-FED-SPF-FAQ",
+    "title": "Federal Reserve Bank of Philadelphia. Survey of Professional Forecasters FAQ",
+    "kind": "Официальная методика",
+    "url": "https://www.philadelphiafed.org/surveys-and-data/real-time-data-research/spf-faqs",
+    "coverage": {
+      "E-31": "Начало серии прогнозов headline CPI в III квартале 1981 года."
+    }
+  },
+  {
+    "id": "E31-BLS-PRODUCTIVITY-METHOD",
+    "title": "BLS. Productivity and Technology, Handbook of Methods",
+    "kind": "Опубликованная методика или данные",
+    "url": "https://www.bls.gov/opub/hom/opt/calculation.htm",
+    "coverage": {
+      "E-31": "Отношение реального выпуска к отработанным часам."
+    }
+  },
+  {
+    "id": "E31-BLS-LABOR-COSTS",
+    "title": "BLS. Industry Productivity, Concepts",
+    "kind": "Опубликованная методика или данные",
+    "url": "https://www.bls.gov/opub/hom/inp/concepts.htm",
+    "coverage": {
+      "E-31": "Трудовые затраты на единицу и их связь с производительностью и часовой компенсацией."
+    }
+  },
+  {
+    "id": "E31-ISM-MANUFACTURING-PMI-2026-10",
+    "title": "ISM. Manufacturing PMI, October 2026",
+    "kind": "Опубликованная методика или данные",
+    "url": "https://www.ismworld.org/globalassets/pub/research-and-surveys/rob/pmi/r4in202610pmi.pdf#page=2",
+    "coverage": {
+      "E-31": "Отдельные индексы новых заказов и занятости."
+    }
+  },
+  {
+    "id": "E31-NYFED-CONSUMER-EXPECTATIONS-2024-06",
+    "title": "Federal Reserve Bank of New York. June 2024 Survey of Consumer Expectations",
+    "kind": "Опубликованная методика или данные",
+    "url": "https://www.newyorkfed.org/newsevents/news/research/2024/20240708",
+    "coverage": {
+      "E-31": "Разное направление годовых и трёхлетних ожиданий за июнь 2024 года."
     }
   }
 ]
