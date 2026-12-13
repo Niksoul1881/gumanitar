@@ -30460,5 +30460,23 @@
     "coverage": {
       "H-33": "Дата голосования о приёме Ганы в ООН 8 марта 1957 года, отдельно от даты независимости."
     }
+  },
+  {
+    "id": "H34-ADN-TRAVEL-PRESS-RELEASE",
+    "title": "Bundesarchiv. Pressemitteilung des ADN zur Übergangsregelung für Auslandsreisen",
+    "url": "https://www.stasi-mediathek.de/medien/pressemitteilung-des-adn-zur-uebergangsregelung-fuer-auslandsreisen/",
+    "kind": "архивная репродукция и транскрипция",
+    "coverage": {
+      "H-34": "Объявленный временный порядок выезда и различие между проектом решения и текстом пресс-релиза."
+    }
+  },
+  {
+    "id": "H34-BERLIN-BORDER-REPORT",
+    "title": "Bundesarchiv. Information über die Lage an der Grenze in Ost-Berlin, 10.11.1989, Blatt 96",
+    "url": "https://www.stasi-mediathek.de/medien/information-ueber-die-lage-an-der-grenze-in-ost-berlin-am-abend-des-mauerfalls/blatt/96/",
+    "kind": "архивный отчёт и транскрипция",
+    "coverage": {
+      "H-34": "Хронология вечернего пропуска в утренней сводке и раздельный учёт выезда и возвращения."
+    }
   }
 ]
