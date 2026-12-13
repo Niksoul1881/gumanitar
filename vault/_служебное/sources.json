@@ -33179,5 +33179,32 @@
     "coverage": {
       "X-06": "Сверка рукописи и издания «Острова Сахалин»."
     }
+  },
+  {
+    "id": "LOC-MING-EXAM-TIANSHUN",
+    "title": "Библиотека Конгресса. Tianshun qi nian hui shi lu",
+    "kind": "первоисточник",
+    "url": "https://www.loc.gov/item/2012402129/",
+    "coverage": {
+      "X-07": "Описание экзаменационного сборника и категорий записей."
+    }
+  },
+  {
+    "id": "NPM-QING-EXAM-1904",
+    "title": "National Palace Museum. 1904 Metropolitan Examination Candidate List",
+    "kind": "первоисточник",
+    "url": "https://theme.npm.edu.tw/selection/Article.aspx?lang=2&sNo=04009322",
+    "coverage": {
+      "X-07": "Каталог документа об отдельной сессии 1904 года."
+    }
+  },
+  {
+    "id": "SINICA-GRAND-SECRETARIAT-EXAMS",
+    "title": "Academia Sinica. Archives of the Grand Secretariat",
+    "kind": "первоисточник",
+    "url": "https://museum.sinica.edu.tw/en/exhibitions/32/",
+    "coverage": {
+      "X-07": "Экзаменационные архивы и прекращение прежней системы в 1905 году."
+    }
   }
 ]
