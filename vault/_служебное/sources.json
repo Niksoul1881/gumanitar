@@ -32321,5 +32321,41 @@
     "coverage": {
       "P-05": "Различие между помилованием, оценкой задержки и судебным средством защиты."
     }
+  },
+  {
+    "id": "ECTHR-SALAY-29359-22",
+    "title": "European Court of Human Rights. Salay v. Slovakia",
+    "kind": "первоисточник",
+    "url": "https://hudoc.echr.coe.int/rus?i=001-241985",
+    "coverage": {
+      "P-06": "Критерии дискриминации, доступ к образованию и проверяемые гарантии."
+    }
+  },
+  {
+    "id": "LGO-EDUCATION-25018345",
+    "title": "Local Government and Social Care Ombudsman. Decision 25 018 345",
+    "kind": "первоисточник",
+    "url": "https://www.lgo.org.uk/decisions/education/special-educational-needs/25-018-345",
+    "coverage": {
+      "P-06": "Различие между задержкой плана помощи и пропуском фактических услуг."
+    }
+  },
+  {
+    "id": "CRPD-C32-D82-2020",
+    "title": "UN Committee on the Rights of Persons with Disabilities. Communication No. 82/2020",
+    "kind": "первоисточник",
+    "url": "https://digitallibrary.un.org/record/4093391",
+    "coverage": {
+      "P-06": "Допустимость и итоговый вывод в споре об инклюзивном образовании."
+    }
+  },
+  {
+    "id": "EC-ACCESSIBILITY-2025",
+    "title": "European Commission. The EU becomes more accessible for all",
+    "kind": "первоисточник",
+    "url": "https://digital-strategy.ec.europa.eu/en/news/eu-becomes-more-accessible-all",
+    "coverage": {
+      "P-06": "Начало применения требований Европейского акта о доступности по охватываемым услугам."
+    }
   }
 ]
