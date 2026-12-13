@@ -31435,7 +31435,8 @@
     "kind": "первоисточник",
     "url": "https://reutersagency.com/about/standards-values/",
     "coverage": {
-      "L-02": "Точность, атрибуция чужих сведений и различие между сообщениями и мнением."
+      "L-02": "Точность, атрибуция чужих сведений и различие между сообщениями и мнением.",
+      "L-03": "Раздел Sourcing о перекрёстной проверке и обозначении пределов знания."
     }
   },
   {
@@ -31445,6 +31446,33 @@
     "url": "https://dcmp.org/learn/617-description-key---how-to-describe",
     "coverage": {
       "L-02": "Описание действий, время вставки и различие наблюдения и интерпретации."
+    }
+  },
+  {
+    "id": "L03-EXAMPLE-01",
+    "title": "Agatha Christie, столетие «Убийства Роджера Экройда»",
+    "kind": "Публикация организатора",
+    "url": "https://www.agathachristie.com/en/news/2026/100-years-of-the-murder-of-roger-ackroyd-a-puzzle",
+    "coverage": {
+      "L-03": "Юбилей романа в июне 2026 года, выпуск и цифровая головоломка."
+    }
+  },
+  {
+    "id": "L03-EXAMPLE-02",
+    "title": "Sight and Sound, обзор «Монстра» Корээды",
+    "kind": "Кинокритика",
+    "url": "https://www.bfi.org.uk/sight-and-sound/reviews/monster-koreeda-hirokazus-elegant-imaginative-expression-childhood",
+    "coverage": {
+      "L-03": "Три точки доступа и роль соседства сцен в оценке героев."
+    }
+  },
+  {
+    "id": "L03-EXAMPLE-03",
+    "title": "Sony Pictures Classics, «Отец»",
+    "kind": "Описание дистрибьютора",
+    "url": "https://www.sonyclassics.com/film/thefather",
+    "coverage": {
+      "L-03": "Описание фильма и линии Энтони и Энн."
     }
   }
 ]
