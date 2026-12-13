@@ -5386,9 +5386,9 @@
     "id": "ROEDIGER-KARPICKE-TEST-2006",
     "title": "Roediger и Karpicke. Test-Enhanced Learning, 2006",
     "kind": "экспериментальная статья",
-    "url": "https://doi.org/10.1111/j.1467-9280.2006.01693.x",
+    "url": "https://learninglab.psych.purdue.edu/downloads/2006/2006_Roediger_Karpicke_PsychSci.pdf",
     "coverage": {
-      "O-01": "Сравнение самопроверки и перечитывания при короткой и длинной задержке."
+      "O-01": "Сравнение самопроверки и перечитывания при короткой и длинной задержке. Полный текст в лаборатории Purdue, DOI 10.1111/j.1467-9280.2006.01693.x."
     }
   },
   {
@@ -5404,9 +5404,9 @@
     "id": "KARPICKE-BLUNT-RETRIEVAL-2011",
     "title": "Karpicke и Blunt. Retrieval Practice, 2011",
     "kind": "экспериментальная статья",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/21252317/",
+    "url": "https://learninglab.psych.purdue.edu/downloads/2011/2011_Karpicke_Blunt_Science.pdf#page=3",
     "coverage": {
-      "O-01": "Сравнение воспроизведения и составления карты понятий на учебных текстах."
+      "O-01": "Эксперимент 1, отложенная проверка через неделю. Сопоставление воспроизведения и составления карты понятий на заданиях по тексту и выводам."
     }
   },
   {
@@ -8343,11 +8343,11 @@
   },
   {
     "id": "O01-SPACING-PUBMED",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/19076480/",
+    "url": "https://www.evullab.org/pdf/CepedaVulRohrerWixtedPashler-PS-2008.pdf#page=5",
     "title": "Cepeda и коллеги, Spacing Effects in Learning",
     "kind": "Исследование",
     "coverage": {
-      "O-01": "Интервал повторения зависит от горизонта проверки."
+      "O-01": "Результаты распределённой практики. Авторы сопоставляют паузу до повторения со сроком до финального теста."
     }
   },
   {
