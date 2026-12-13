@@ -358,8 +358,10 @@ get('mobile-areas').onclick();
 assert.equal(get('site-menu').open,false);
 assert.equal(get('catalogue').hidden,false);
 assert.equal(location.hash,'');
-get('mobile-search').onclick();
+env.document.activeElement=get('site-home');
+get('mobile-search').onclick({currentTarget:get('mobile-search')});
 assert.equal(get('command-search').open,true);
+assert.equal(vm.runInContext('searchOrigin',env),get('mobile-search'));
 get('command-close').onclick();
 console.log('Navigation: mobile catalogue and search shortcuts passed');
 
