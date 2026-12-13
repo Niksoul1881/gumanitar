@@ -33735,5 +33735,14 @@
     "coverage": {
       "O-08": "Переговоры пользователей верхних и нижних участков оросительного канала и обязанности по его обслуживанию."
     }
+  },
+  {
+    "id": "K04-JMA-PROBABILITY-VERIFICATION",
+    "title": "Japan Meteorological Agency. Verification Indices for Probability Forecasts",
+    "kind": "официальное методическое руководство",
+    "url": "https://www.jma.go.jp/jma/jma-eng/jma-center/nwp/outline2023-nwp/pdf/outline2023_Appendix_A.pdf#page=7",
+    "coverage": {
+      "K-04": "Приложение A, разделы A.3.3–A.3.4: калибровка, разрешающая способность и их оценка по группам вероятностных прогнозов."
+    }
   }
 ]
