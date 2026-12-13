@@ -257,6 +257,18 @@ const readingTable=get('reading').children.find(e=>e.className==='reading-table'
 assert.equal(readingTable.tag,'table');
 assert.equal(readingTable.children.length,5);
 assert.equal(readingTable.children[0].children[0].attrs.scope,'col');
+location.hash='#F-02';handlers.hashchange();
+const logicBlocks=get('reading').children;
+const logicTables=logicBlocks.filter(block=>block.className==='reading-table');
+assert.equal(logicTables.length,6);
+for(const wrapper of logicTables){
+ const table=wrapper.children[0];
+ const caption=logicBlocks.find(block=>block.id===table.attrs['aria-labelledby']);
+ assert(caption,'A legacy table caption should give the table an accessible name');
+ assert.match(caption.children[0],/^Таблица \d+\./);
+ assert.equal(table.children[0].children[0].attrs.scope,'col');
+}
+console.log('Reader: legacy table captions label all six F-02 tables');
 location.hash='#week-1';handlers.hashchange();
 assert.equal(get('route').hidden,false);
 location.hash='#O-01';handlers.hashchange();

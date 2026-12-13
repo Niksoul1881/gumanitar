@@ -392,7 +392,7 @@ async function main(){
   await send('Emulation.setEmulatedMedia',{features:[{name:'prefers-reduced-motion',value:'reduce'},{name:'prefers-reduced-transparency',value:'reduce'}]});
   await send('Emulation.setDeviceMetricsOverride',{width:390,height:844,deviceScaleFactor:1,mobile:false});
   await send('Page.navigate',{url:origin+'/?reduced-design=1'});
-  await until('!!document.querySelector("#area-map a")');
+  await until('location.search==="?reduced-design=1" && typeof document.querySelector("#area-map a")?.onclick==="function"');
   assert(await evaluate('matchMedia("(prefers-reduced-motion: reduce)").matches && matchMedia("(prefers-reduced-transparency: reduce)").matches'));
   await evaluate('window.transitionsUnderReduce=0; document.startViewTransition=()=>{window.transitionsUnderReduce++;throw Error("unexpected transition")};document.querySelector("#area-map a").click()');
   await until('!document.querySelector("#area-detail").hidden');
