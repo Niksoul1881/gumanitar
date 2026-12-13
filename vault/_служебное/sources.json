@@ -22839,6 +22839,15 @@
     }
   },
   {
+    "id": "E05-DOJ-FTC-MARKET-DEFINITION",
+    "title": "DOJ и FTC — Merger Guidelines 2023, § 4.3, Market Definition",
+    "kind": "методическое руководство",
+    "url": "https://www.justice.gov/atr/merger-guidelines/tools/market-definition",
+    "coverage": {
+      "E-05": "Проверка гипотетического монополиста, критическая и ожидаемая потеря продаж, переключение на товары внутри и вне рассматриваемой группы."
+    }
+  },
+  {
     "id": "E05-REV-REF-04",
     "title": "Окружной суд Орегона — FTC v. Kroger, решение от 10 декабря 2024 года",
     "kind": "Первичный документ",
