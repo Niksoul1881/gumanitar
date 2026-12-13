@@ -23688,9 +23688,9 @@
     "id": "E24-REV-REF-01",
     "title": "МВФ и другие организации. External Debt Statistics: Guide for Compilers and Users, глава 2",
     "kind": "Официальная методика",
-    "url": "https://www.elibrary.imf.org/abstract/book/9781484366622/ch002.xml",
+    "url": "https://tffs.org/pdf/edsg/edsgcha2.pdf",
     "coverage": {
-      "E-24": "Определение обязательства, резидентство и сроки."
+      "E-24": "Глава 2, пп. 2.3, 2.9 и 2.15: существующие обязательства и резидентство держателя, независимо от валюты."
     }
   },
   {
