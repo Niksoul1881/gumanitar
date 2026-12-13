@@ -30397,5 +30397,14 @@
     "coverage": {
       "H-23": "Местный список голосовавших в Нью-Джерси, дата, охват и подсчёт участниц."
     }
+  },
+  {
+    "id": "H25-ITALY-GAZETTE-18610318",
+    "title": "Gazzetta Ufficiale del Regno d’Italia. Numero 68, 18 marzo 1861",
+    "url": "https://www.gazzettaufficiale.it/eli/gu/1861/03/18/68/sg/pdf#page=1",
+    "kind": "официальное историческое издание",
+    "coverage": {
+      "H-25": "Первая полоса, публикация закона № 4671 от 17 марта в выпуске от 18 марта."
+    }
   }
 ]
