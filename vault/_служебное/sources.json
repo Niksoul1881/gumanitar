@@ -31754,5 +31754,41 @@
     "coverage": {
       "L-11": "Редакционная работа между рукописью, черновиками и опубликованным текстом."
     }
+  },
+  {
+    "id": "L12-EXAMPLE-01",
+    "title": "Театр Наций. Отцы и дети",
+    "kind": "Материалы постановки",
+    "url": "https://theatreofnations.ru/performances/ottsyi-i-deti",
+    "coverage": {
+      "L-12": "Постановка 2024 года и перенос действия во времена перестройки."
+    }
+  },
+  {
+    "id": "L12-EXAMPLE-02",
+    "title": "Jerusalem Theatre. Crime and Punishment",
+    "kind": "Материалы постановки",
+    "url": "https://www.jerusalem-theatre.co.il/eng/Events/4013/Crime_and_Punishment",
+    "coverage": {
+      "L-12": "Постановка Александра Молочникова в сезоне 2025/26."
+    }
+  },
+  {
+    "id": "L12-EXAMPLE-03",
+    "title": "СТИ. Премьера «Чеховъ. Ивановъ. Слова. Слова. Слова»",
+    "kind": "Материалы постановки",
+    "url": "https://sti.ru/sti-i-sergey-zhenovach-predstavyat-prem/",
+    "coverage": {
+      "L-12": "Авторы сценического текста и премьера в феврале 2026 года."
+    }
+  },
+  {
+    "id": "L12-EXAMPLE-04",
+    "title": "Музей Достоевского. «Подросток»: от идеи к идеалу",
+    "kind": "Материалы выставки",
+    "url": "https://www.md.spb.ru/kalendar_sobytij/Vystavka__Podrostok_1546/",
+    "coverage": {
+      "L-12": "Выставка 2025–2026 годов к 150-летию первой публикации романа."
+    }
   }
 ]
