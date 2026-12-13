@@ -30910,5 +30910,23 @@
     "coverage": {
       "E-21": "Таблица 2, строки 1–3, переоценка и операции, таблица 6 урока и задание 18."
     }
+  },
+  {
+    "id": "E22-HKMA-STRONG-SIDE-2025",
+    "title": "HKMA. Report on Currency Board Operations, 17 April–20 June 2025",
+    "kind": "Официальный отчёт",
+    "url": "https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2025/20250813e4a1.pdf#page=1",
+    "coverage": {
+      "E-22": "Четыре срабатывания сильной границы, валютные сделки и остатки банков, таблица 6 урока."
+    }
+  },
+  {
+    "id": "E22-HKMA-WEAK-SIDE-2025",
+    "title": "HKMA. Report on Currency Board Operations, 21 June–8 October 2025",
+    "kind": "Официальный отчёт",
+    "url": "https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2025/20251128e7a1.pdf#page=1",
+    "coverage": {
+      "E-22": "Двенадцать срабатываний слабой границы, объём покупок, движение остатков и задание 18."
+    }
   }
 ]
