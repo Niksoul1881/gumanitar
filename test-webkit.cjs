@@ -23,6 +23,18 @@ const mime={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=u
  let browser;
  try{
   browser=await webkit.launch();
+  const staticContext=await browser.newContext({...devices['iPhone 13'],javaScriptEnabled:false});
+  try{
+   const staticPage=await staticContext.newPage();
+   await staticPage.goto(origin+'/');
+   await staticPage.locator('#open-map').tap();
+   await staticPage.waitForURL('**/#area-map-title');
+   const tiles=staticPage.locator('#area-map .area-tile');
+   assert.equal(await tiles.count(),14);
+   await tiles.filter({hasText:'Экономика'}).tap();
+   await staticPage.waitForURL('**/area/E.html');
+   assert.match(await staticPage.locator('#area-title').innerText(),/Экономика/);
+  }finally{await staticContext.close();}
   const context=await browser.newContext({...devices['iPhone 13'],colorScheme:'dark'});
   const page=await context.newPage();
   page.setDefaultTimeout(7500);
@@ -34,6 +46,17 @@ const mime={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=u
    const overflow=await page.evaluate(()=>document.documentElement.scrollWidth>document.documentElement.clientWidth+1);
    assert(!overflow,'Horizontal overflow: '+route);
   }
+  await visit('/','#topics article');
+  await page.locator('#open-map').tap();
+  assert(await page.locator('#area-map-title').evaluate(heading=>document.activeElement===heading));
+  const economics=page.locator('#area-map [data-area="E"]');
+  assert.equal(await economics.getAttribute('href'),origin+'/area/E.html');
+  await economics.tap();
+  await page.waitForURL('**/#area-E');
+  assert.match(await page.locator('#area-title').innerText(),/Экономика/);
+  await visit('/read/E-01.html','#reading h2');
+  await page.locator('#site-home').click();
+  assert.equal(await economics.getAttribute('href'),origin+'/area/E.html');
   await visit('/','#topics article');
   const trigger=page.locator('#mobile-search');
   await trigger.focus();

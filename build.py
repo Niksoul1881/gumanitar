@@ -478,6 +478,15 @@ def home_constellation():
         chunks.append(f'<text x="{x:.2f}" y="{y + 3.5:.2f}" text-anchor="middle">{code}</text></a>')
     return "".join(chunks) + '</svg>'
 
+def home_area_tiles():
+    totals = Counter(record["area"] for record in records.values())
+    ready = Counter(records[chapter]["area"] for chapter in chapters)
+    return "".join(
+        f'<a href="area/{code}.html" class="area-tile" data-area="{code}" style="--subject:{palette[code]}">'
+        f'<span>{code}</span><strong>{escape(title)}</strong><small>{ready[code]} / {totals[code]} глав</small></a>'
+        for code, title in areas.items())
+
+
 def og_cover(id, title, area):
     key = "\n".join(("paper-og-v1", id, title, area))
     version = hashlib.sha256(key.encode("utf-8")).hexdigest()[:12]
@@ -507,6 +516,8 @@ hero_marker = r"<!-- constellation:start -->.*?<!-- constellation:end -->"
 home_path = site_dir / "index.html"
 raw_home = home_path.read_text(encoding="utf-8")
 new_home = re.sub(hero_marker, lambda _: "<!-- constellation:start -->" + home_constellation() + "<!-- constellation:end -->", raw_home, count=1)
+area_map_pattern = r'(<div id="area-map" aria-label="Области знаний">).*?(</div>)'
+new_home = re.sub(area_map_pattern, lambda m: m[1]+home_area_tiles()+m[2], new_home, count=1)
 new_home = re.sub(r'(<p id="hero-stats" class="hero-stats">).*?(</p>)',
                   lambda m: m[1]+f"{len(records)} тем · {len(areas)} областей · глав доступно: {len(chapters)}"+m[2], new_home, count=1)
 new_home = re.sub(r'(<p id="continue-context" class="continue-context">).*?(</p>)',
@@ -515,6 +526,9 @@ if new_home != raw_home:
     home_path.write_text(new_home, encoding="utf-8")
 page_template = re.sub(cover_marker, "", new_home, count=1)
 page_template = re.sub(hero_marker, "", page_template, count=1)
+page_template = re.sub(area_map_pattern, r"\1\2", page_template, count=1)
+page_template = page_template.replace('<a id="open-map" href="#area-map-title">Открыть карту областей ↓</a>',
+                                      '<button id="open-map">Открыть карту областей ↓</button>', 1)
 page_template = re.sub(r'\b(src|href)="((?:fonts|icons|assets)/[^"]+|(?:manifest\.webmanifest|style\.css|catalogue\.js|app\.js|review\.tsv))"', r'\1="../\2"', page_template)
 
 def json_ld(value):

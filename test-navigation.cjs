@@ -21,6 +21,14 @@ const handlers={};
 let now=1000000;
 const saved=new Map();
 const env={window:{addEventListener:(name,fn)=>handlers[name]=fn},document:{getElementById:get,createElement:t=>new Element(t),createElementNS:(_,t)=>new Element(t),createTextNode:t=>t,querySelectorAll:()=>buttons},location,history:{replaceState(){location.hash=''}},Date:class extends Date{constructor(...a){super(...(a.length?a:[now]));}static now(){return now;}},localStorage:{getItem:k=>saved.get(k)||null,setItem:(k,v)=>saved.set(k,v)}};
+const homeMarkup=fs.readFileSync('site/index.html','utf8');
+const staticMap=homeMarkup.match(/<div id="area-map"[^>]*>(.*?)<\/div>/s)[1];
+for(const match of staticMap.matchAll(/<a href="(area\/([A-Z])\.html)" class="area-tile" data-area="([A-Z])"/g)){
+ const [,href,code,dataArea]=match;
+ assert.equal(code,dataArea);
+ assert(fs.existsSync('site/'+href));
+ get('area-map').append(Object.assign(new Element('a'),{href,dataset:{area:dataArea}}));
+}
 vm.createContext(env);
 const zlib=require('node:zlib');
 const catalogue=fs.readFileSync('site/catalogue.js','utf8');
@@ -116,7 +124,7 @@ assert.equal(get('graph').hidden,false);
 buttons[0].onclick();
 assert(links(get('weeks')).includes('#O-01'));
 assert(links(get('weeks')).includes('#O-04'));
-get('area-map').children[0].onclick();handlers.hashchange();
+get('area-map').children[0].onclick({preventDefault(){}});handlers.hashchange();
 assert.equal(get('area-detail').hidden,false);
 assert(get('area-steps').children.length>=2);
 const areaStart=get('area-start').href;
