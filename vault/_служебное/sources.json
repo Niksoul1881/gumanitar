@@ -30901,5 +30901,14 @@
     "coverage": {
       "E-20": "Агрономические альтернативы, выборка наблюдений «страна × культура», таблица 1 статьи и задание 19."
     }
+  },
+  {
+    "id": "E21-BEA-INVESTMENT-POSITION-Q1-2025",
+    "title": "BEA. U.S. International Investment Position, 1st Quarter 2025 and Annual Update",
+    "kind": "Официальная статистика",
+    "url": "https://www.bea.gov/sites/default/files/2025-06/intinv125.pdf#page=5",
+    "coverage": {
+      "E-21": "Таблица 2, строки 1–3, переоценка и операции, таблица 6 урока и задание 18."
+    }
   }
 ]
