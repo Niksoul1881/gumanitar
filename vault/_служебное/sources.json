@@ -30280,5 +30280,23 @@
     "coverage": {
       "R-12": "Указатель фрагмента примерно с 8:30, история черновиков и контекст реакции аудитории."
     }
+  },
+  {
+    "id": "R13-KAHNEMAN-KLEIN-FULL",
+    "title": "Даниэль Канеман и Гэри Кляйн — Conditions for Intuitive Expertise, полный текст",
+    "kind": "Научная работа",
+    "url": "https://www.pef.uni-lj.si/wp-content/uploads/2026/05/Kahneman_Klein_2009_Conditions-for-Intuitive-Expertise_A-Failure-to-disagree_Am_Psi.pdf#page=6",
+    "coverage": {
+      "R-13": "Раздел Skilled Intuition as Recognition. Условия обучения экспертной интуиции и различие между опытом и проверяемой обратной связью."
+    }
+  },
+  {
+    "id": "R13-MATIAS-MODERATION-TABLE",
+    "title": "Дж. Нейтан Матиас — эксперимент в r/science, таблица 2",
+    "kind": "Научная работа",
+    "url": "https://natematias.com/media/JNM-Preventing-Harassment-PNAS-2019.pdf#page=3",
+    "coverage": {
+      "R-13": "Оценки числа комментариев и удалений двумя методами. Результаты эксперимента на уровне обсуждений."
+    }
   }
 ]
