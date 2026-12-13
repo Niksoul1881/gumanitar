@@ -3233,6 +3233,15 @@
     }
   },
   {
+    "id": "M10-BRICS-2024-RUSSIA-LABOUR",
+    "title": "BRICS Joint Statistical Publication 2024. Россия, обследование рабочей силы",
+    "kind": "официальный статистический сборник",
+    "url": "https://infobrics.org/files/country/russia/documents/2024/statistical/BRICS24_JointStatisticalPublication_FINAL.pdf#page=55",
+    "coverage": {
+      "M-10": "Таблица 3.2.7 и примечание 1: изменение возрастного охвата обследования с 2017 года."
+    }
+  },
+  {
     "id": "VDEM-V15-CODEBOOK",
     "title": "V-Dem. Codebook, Electoral Democracy Index",
     "kind": "методическое описание индикатора",
