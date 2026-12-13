@@ -5,7 +5,7 @@ rows=list(csv.DictReader(Path(__file__).with_name("F-29-claim-channels.csv").ope
 assert [int(r["percent"]) for r in rows]==[54,21,20,3,2]
 svg=['''<svg xmlns="http://www.w3.org/2000/svg" width="650" height="563" viewBox="0 0 650 563" role="img" aria-labelledby="title description">
 <title id="title">Как заявители подали заявление на Universal Credit</title>
-<desc id="description">Онлайн самостоятельно 54%, онлайн с помощью 21%, онлайн в Jobcentre 20%, по телефону 3%, иначе 2%. Первая волна опроса 1 014 заявителей весной 2017 года.</desc>
+<desc id="description">Онлайн самостоятельно 54%, онлайн с помощью 21%, в Jobcentre Plus с сотрудником 20%, по телефону 3%, иначе 2%. Первая волна опроса 1 014 заявителей весной 2017 года.</desc>
 <rect width="650" height="563" fill="#faf7ed" rx="22"/>
 <g font-family="Arial, sans-serif">
 <text x="34" y="46" font-size="30" font-weight="700" fill="#231933">Как подавали заявления</text>
