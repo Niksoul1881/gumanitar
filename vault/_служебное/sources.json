@@ -32691,5 +32691,41 @@
     "coverage": {
       "P-15": "Переменные v2x_regime и v2x_regime_amb для обычной и пограничной классификации."
     }
+  },
+  {
+    "id": "EU-COUNCIL-ARTICLE7-TIMELINE",
+    "title": "Council of the EU. Timeline: Article 7",
+    "kind": "первоисточник",
+    "url": "https://www.consilium.europa.eu/en/policies/article-7-procedures/timeline-the-story-of-article-7/",
+    "coverage": {
+      "P-16": "Прекращение процедуры по Польше и значение отзыва мотивированного предложения."
+    }
+  },
+  {
+    "id": "EC-ROL-HUNGARY-2026",
+    "title": "European Commission. 2026 Rule of Law Report, Hungary",
+    "kind": "первоисточник",
+    "url": "https://commission.europa.eu/document/download/0e737e3a-55fd-424e-883d-72c2d3092be1_en?filename=Country+chapter+-+Hungary+-+EN.pdf&prefLang=it#page=2",
+    "coverage": {
+      "P-16": "Поправки к регулированию медиа и оценка распределения судебных дел."
+    }
+  },
+  {
+    "id": "KR-CC-2024HUN-NA8",
+    "title": "Constitutional Court of Korea. 2024Hun-Na8",
+    "kind": "первоисточник",
+    "url": "https://english.ccourt.go.kr/site/eng/ex/bbs/List.do?cbIdx=1143&searchBcIdx=4258448",
+    "coverage": {
+      "P-16": "Дата и итог рассмотрения импичмента президента."
+    }
+  },
+  {
+    "id": "EEAS-SRI-LANKA-EOM-2024",
+    "title": "EU Election Observation Mission. Sri Lanka 2024 Final Report",
+    "kind": "первоисточник",
+    "url": "https://www.eeas.europa.eu/sites/default/files/documents/2025/EU%20EOM%20LKA%202024%20FR%20%281%29.pdf#page=7",
+    "coverage": {
+      "P-16": "Президентские выборы после кризиса и наблюдаемые изменения правил."
+    }
   }
 ]
