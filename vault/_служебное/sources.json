@@ -17603,7 +17603,8 @@
     "kind": "Данные",
     "url": "https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/UCBAdmissions.html",
     "coverage": {
-      "F-03": "Частоты для шести подразделений, Беркли, 1973."
+      "F-03": "Частоты для шести подразделений, Беркли, 1973.",
+      "M-01": "Охват шести подразделений, число записей и общие доли приёма по двум категориям."
     }
   },
   {
@@ -33511,6 +33512,15 @@
     "url": "https://www.dipres.gob.cl/598/articles-413367_Informe_PDF.pdf#page=45",
     "coverage": {
       "X-26": "Таблица I.7.2, итоговые фактическое и структурное сальдо центрального правительства за 2025 год, циклическая корректировка."
+    }
+  },
+  {
+    "id": "CRAN-UCBA-STRATA",
+    "title": "Разбор UCBAdmissions по подразделениям",
+    "kind": "разбор",
+    "url": "https://cran.rstudio.com/web/packages/vcdinteractive/vignettes/ucb-admissions.html",
+    "coverage": {
+      "M-01": "Исходные частоты A–F для пересчёта результатов и распределения заявлений."
     }
   }
 ]
