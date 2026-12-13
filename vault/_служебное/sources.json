@@ -23037,6 +23037,15 @@
     }
   },
   {
+    "id": "E10-FED-SVB-MARCH-2023",
+    "title": "ФРС — Financial Stability Report, май 2023 года, Box 3.1",
+    "kind": "первоисточник",
+    "url": "https://www.federalreserve.gov/publications/2023-may-financial-stability-report-leverage.htm",
+    "coverage": {
+      "E-10": "Календарь событий Silicon Valley Bank 8–10 марта 2023 года. Продажа бумаг, заявленный убыток, фактическое снятие депозитов и ожидаемые требования."
+    }
+  },
+  {
     "id": "E10-REV-REF-01",
     "title": "Хайман Мински. The Financial Instability Hypothesis, Working Paper 74",
     "kind": "Первоисточник",
