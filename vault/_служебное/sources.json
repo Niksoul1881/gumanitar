@@ -32141,5 +32141,32 @@
     "coverage": {
       "L-22": "Академические сведения о показах в Москве и Харькове."
     }
+  },
+  {
+    "id": "NYC-PEOPLES-MONEY-2026",
+    "title": "NYC Civic Engagement Commission. The People’s Money 2026",
+    "kind": "первоисточник",
+    "url": "https://www.nyc.gov/site/civicengagement/news/nyc-cec-winning-projects-082726.page",
+    "coverage": {
+      "P-01": "Подбор вариантов для бюллетеня и объявление победителей четвёртого цикла."
+    }
+  },
+  {
+    "id": "EU-OMBUDSMAN-REPORT-2025",
+    "title": "European Ombudsman. Annual Report 2025",
+    "kind": "первоисточник",
+    "url": "https://www.ombudsman.europa.eu/publication/223854",
+    "coverage": {
+      "P-01": "Доступ к документам до и после вмешательства омбудсмена, дело 724/2024/AML."
+    }
+  },
+  {
+    "id": "OIREACHTAS-ASSEMBLY-RESPONSE",
+    "title": "Oireachtas. Final Report of the Joint Committee on Drugs Use",
+    "kind": "первоисточник",
+    "url": "https://data.oireachtas.ie/ie/oireachtas/committee/dail/34/joint_committee_on_drugs_use/reports/2026/2026-06-24_final-report_en.pdf#page=14",
+    "coverage": {
+      "P-01": "Полномочие комитета разбирать рекомендации гражданской ассамблеи."
+    }
   }
 ]
