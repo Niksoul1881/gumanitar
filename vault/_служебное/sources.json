@@ -31790,5 +31790,41 @@
     "coverage": {
       "L-12": "Выставка 2025–2026 годов к 150-летию первой публикации романа."
     }
+  },
+  {
+    "id": "L13-EXAMPLE-01",
+    "title": "British Library Shop. Mrs. Dalloway",
+    "kind": "Издательская карточка",
+    "url": "https://shop.bl.uk/products/mrs-dalloway-1",
+    "coverage": {
+      "L-13": "Юбилейное издание с авторскими поправками под редакцией Эдварда Мендельсона."
+    }
+  },
+  {
+    "id": "L13-EXAMPLE-02",
+    "title": "National Theatre Shop. The Waves Playtext",
+    "kind": "Издательская карточка",
+    "url": "https://shop.nationaltheatre.org.uk/products/the-waves-playtext",
+    "coverage": {
+      "L-13": "Сценическая адаптация Флоры Уилсон Браун и премьера в 2026 году."
+    }
+  },
+  {
+    "id": "L13-EXAMPLE-03",
+    "title": "Bloomsday Festival. Jim Norton Reading Ulysses",
+    "kind": "Программа фестиваля",
+    "url": "https://www.bloomsdayfestival.ie/event/jim-norton-reading-ulysses-2026/",
+    "coverage": {
+      "L-13": "Чтение 16 июня 2026 года у башни Джойса."
+    }
+  },
+  {
+    "id": "L13-EXAMPLE-04",
+    "title": "BnF. Appel aux dons pour les manuscrits de Proust",
+    "kind": "Официальная публикация",
+    "url": "https://www.bnf.fr/fr/communique-de-presse-la-bnf-lance-un-appel-aux-dons-pour-acquerir-un-fonds-inedit-de-manuscrits-de",
+    "coverage": {
+      "L-13": "Публикация 2025 года о сборе средств и рукописном фонде."
+    }
   }
 ]
