@@ -23200,6 +23200,24 @@
     }
   },
   {
+    "id": "E12-BLS-REVISED-SEASONAL-CPI-2023",
+    "title": "BLS — Consumer Price Index, январь 2023 года, выпуск от 14 февраля",
+    "kind": "данные",
+    "url": "https://www.bls.gov/news.release/archives/cpi_02142023.htm",
+    "coverage": {
+      "E-12": "Таблица A. Пересмотр месячных изменений общего CPI-U и выбранных компонентов за декабрь 2022 года."
+    }
+  },
+  {
+    "id": "E12-BLS-SEASONAL-FACTORS-NOTICE-2023",
+    "title": "BLS — обновление сезонных коэффициентов 10 февраля 2023 года",
+    "kind": "первоисточник",
+    "url": "https://www.bls.gov/cpi/notices/2023/seasonal-adjustment.htm",
+    "coverage": {
+      "E-12": "Дата и охват ежегодного пересчёта сезонных коэффициентов."
+    }
+  },
+  {
     "id": "E12-REV-REF-02",
     "title": "BLS. Consumer Price Index Frequently Asked Questions",
     "kind": "Официальная методика",
