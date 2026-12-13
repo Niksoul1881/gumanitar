@@ -32429,5 +32429,41 @@
     "coverage": {
       "P-08": "Различие между рассмотренными и не обжалованными выводами, §§ 76–77."
     }
+  },
+  {
+    "id": "ACCC-MOSAIC-BRANDS-2025",
+    "title": "ACCC. Mosaic Brands ordered to pay penalties",
+    "kind": "первоисточник",
+    "url": "https://www.accc.gov.au/media-release/owner-of-noni-b-rivers-katies-brands-ordered-to-pay-penalties-of-25m",
+    "coverage": {
+      "P-09": "Неисполненные заказы и гражданские санкции в деле регулятора."
+    }
+  },
+  {
+    "id": "FTC-PRIME-REDRESS-2026",
+    "title": "FTC. Additional Payments from Amazon Prime Settlement",
+    "kind": "первоисточник",
+    "url": "https://www.ftc.gov/news-events/news/press-releases/2026/09/ftc-announces-additional-payments-consumers-stemming-ftcs-amazon-prime-settlement",
+    "coverage": {
+      "P-09": "Различие между гражданской санкцией и средствами для выплат потребителям."
+    }
+  },
+  {
+    "id": "DOJ-ZADEH-SENTENCING-2026",
+    "title": "United States Attorney’s Office. Zadeh Kicks Owner Sentenced",
+    "kind": "первоисточник",
+    "url": "https://www.justice.gov/usao-or/pr/zadeh-kicks-owner-sentenced-federal-prison-80-million-wire-fraud-and-bank-fraud",
+    "coverage": {
+      "P-09": "Приговор и отдельное определение о возмещении пострадавшим."
+    }
+  },
+  {
+    "id": "CAT-MERRICKS-SETTLEMENT-2025",
+    "title": "Competition Appeal Tribunal. Merricks v Mastercard, 2025 CAT 28",
+    "kind": "первоисточник",
+    "url": "https://www.catribunal.org.uk/judgments/12667716-walter-hugh-merricks-cbe-v-mastercard-incorporated-and-others-judgment-csao",
+    "coverage": {
+      "P-09": "Согласование условий коллективного урегулирования и распределения."
+    }
   }
 ]
