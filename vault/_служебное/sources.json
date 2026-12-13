@@ -21746,6 +21746,15 @@
     }
   },
   {
+    "id": "D07-BLOOM-CANNING-CELTIC-TIGER",
+    "title": "Bloom, Canning (2003) — Contraception and the Celtic Tiger",
+    "kind": "исследование",
+    "url": "https://www.esr.ie/ESR_papers/vol34_3/Vol34_3Bloom.pdf#page=12",
+    "coverage": {
+      "D-07": "С. 240–243, рис. 2–5. Возрастное отношение, модельный вклад в рост ВВП на жителя, участие в рабочей силе и миграция в Ирландии."
+    }
+  },
+  {
     "id": "D07-REV-REF-01",
     "title": "World Bank WDI — SP.POP.0014.MA.IN",
     "kind": "данные",
