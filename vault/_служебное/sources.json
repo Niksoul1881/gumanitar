@@ -20812,7 +20812,7 @@
     "id": "G15-REV-REF-04",
     "title": "МВФ, выпуск COFER от 27 марта 2026 года",
     "kind": "данные",
-    "url": "https://data.imf.org/news/imf%20data%20brief%20march%2027",
+    "url": "https://data.imf.org/en/news/imf%20data%20brief%20march%2027",
     "coverage": {
       "G-15": "Общие объёмы и долларовые доли за 2025Q3 и 2025Q4 в одном выпуске, доля оценённого состава."
     }
@@ -20834,6 +20834,42 @@
     "coverage": {
       "G-15": "Решение августа 1971 года как этап завершения Бреттон-Вудской системы.",
       "E-22": "Остановка обмена в августе 1971 года и круг официальных требований."
+    }
+  },
+  {
+    "id": "G15-REV-REF-07",
+    "title": "МВФ, июльский выпуск COFER",
+    "kind": "данные",
+    "url": "https://data.imf.org/en/news/imf%20data%20brief%20july%20",
+    "coverage": {
+      "G-15": "Пересмотр долларовой доли за 2025Q4 до 56,42 %."
+    }
+  },
+  {
+    "id": "G15-REV-REF-08",
+    "title": "МВФ, Improving the Analytical Usefulness of the IMF’s COFER Data",
+    "kind": "исследовательский и архивный обзор",
+    "url": "https://www.elibrary.imf.org/view/journals/005/2025/014/article-A001-en.xml",
+    "coverage": {
+      "G-15": "Техническая записка о методике оценки валютного состава нераспределённых резервов."
+    }
+  },
+  {
+    "id": "G15-REV-REF-09",
+    "title": "ЕЦБ, Global trade invoicing patterns",
+    "kind": "исследовательский и архивный обзор",
+    "url": "https://www.ecb.europa.eu/press/other-publications/ire/article/html/ecb.ireart202506_02~a8e66f5ea3.en.html",
+    "coverage": {
+      "G-15": "Охват стран и годы, примечание к рисунку B.1 и особенность статистики валюты счетов."
+    }
+  },
+  {
+    "id": "G15-REV-REF-10",
+    "title": "ЕЦБ, Global safe assets and their convenience yields",
+    "kind": "исследовательский и архивный обзор",
+    "url": "https://www.ecb.europa.eu/press/other-publications/ire/focus/html/ecb.irebox202606_02~f8b0c60f89.en.html",
+    "coverage": {
+      "G-15": "Сравнение доходностей государственных бумаг с учётом валютного хеджирования, рисунок A."
     }
   },
   {
