@@ -22695,6 +22695,24 @@
     }
   },
   {
+    "id": "E02-EPA-ATMOSPHERIC-DEPOSITION",
+    "title": "US EPA — Progress Report: Atmospheric Deposition",
+    "kind": "данные",
+    "url": "https://www.epa.gov/power-sector/progress-report-atmospheric-deposition",
+    "coverage": {
+      "E-02": "Региональные изменения мокрого выпадения сульфатов между 2000–2002 и 2020–2022 годами."
+    }
+  },
+  {
+    "id": "E02-EPA-ECOSYSTEM-RESPONSE",
+    "title": "US EPA — Progress Report: Ecosystem Response",
+    "kind": "данные",
+    "url": "https://www.epa.gov/power-sector/progress-report-ecosystem-response",
+    "coverage": {
+      "E-02": "Таблица 1, доли обследованных водоёмов с ростом способности нейтрализовать кислоту."
+    }
+  },
+  {
     "id": "E02-REV-REF-01",
     "title": "Артур Пигу — The Economics of Welfare, часть II, гл. IX",
     "kind": "Первичное теоретическое издание",
