@@ -32581,7 +32581,8 @@
     "kind": "первоисточник",
     "url": "https://www.bundestag.de/dokumente/textarchiv/2025/kw19-de-kanzlerwahl-1062470",
     "coverage": {
-      "P-13": "Разница между числом мест, порогом и двумя результатами тайного голосования."
+      "P-13": "Разница между числом мест, порогом и двумя результатами тайного голосования.",
+      "P-22": "Первое и второе голосования и порог избрания."
     }
   },
   {
@@ -32925,6 +32926,42 @@
     "url": "https://www.gov.uk/government/publications/the-magenta-book/magenta-book-annex-a-analytical-methods-for-use-within-an-evaluation-html",
     "coverage": {
       "P-21": "Выбор метода оценки и его предпосылки."
+    }
+  },
+  {
+    "id": "US-HOUSE-2025-VOTE-285",
+    "title": "Палата представителей США. Roll Call 285, H.R. 5371",
+    "kind": "первоисточник",
+    "url": "https://clerk.house.gov/Votes/2025285",
+    "coverage": {
+      "P-22": "Голосование по сенатской поправке и результат Палаты."
+    }
+  },
+  {
+    "id": "UK-PARLIAMENT-2019-CONFIDENCE",
+    "title": "Парламент Великобритании. No confidence motion defeated",
+    "kind": "первоисточник",
+    "url": "https://www.parliament.uk/business/news/2019/parliamentary-news-2019/commons-debate-motion-of-no-confidence-in-hm-government/",
+    "coverage": {
+      "P-22": "Отдельное голосование 16 января 2019 года."
+    }
+  },
+  {
+    "id": "FR-AN-17-SCRUTIN-3054",
+    "title": "Национальное собрание Франции. Analyse du scrutin 3054",
+    "kind": "первоисточник",
+    "url": "https://questions.assemblee-nationale.fr/dyn/17/scrutins/3054",
+    "coverage": {
+      "P-22": "Голосование по декларации правительства Байру и правило порога."
+    }
+  },
+  {
+    "id": "UK-COMMONS-BREXIT-WA-2019-01-15",
+    "title": "Библиотека Палаты общин. Debate on a Motion relating to the UK’s withdrawal from the EU",
+    "kind": "первоисточник",
+    "url": "https://commonslibrary.parliament.uk/research-briefings/cdp-2019-0034/",
+    "coverage": {
+      "P-22": "Голосование по соглашению 15 января 2019 года, 202 за и 432 против."
     }
   }
 ]
