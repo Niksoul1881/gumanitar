@@ -22165,9 +22165,9 @@
     "id": "R04-REV-REF-04",
     "title": "Bloom, Han и Liang — Hybrid working from home improves retention without damaging performance",
     "kind": "Научная работа",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11208135/",
+    "url": "https://www.nature.com/articles/s41586-024-07500-2.pdf#page=1",
     "coverage": {
-      "R-04": "Рандомизированный эксперимент Trip.com: режим, охват, уход, удовлетворённость и проверки оценок работы."
+      "R-04": "С. 1 PDF. Формат эксперимента, выборка, доли ушедших и оценки удовлетворённости."
     }
   },
   {
@@ -30180,6 +30180,15 @@
     "url": "https://www.ons.gov.uk/businessindustryandtrade/retailindustry/bulletins/retailsales/october2025",
     "coverage": {
       "R-03": "Первая оценка изменения объёма розничных продаж за октябрь к сентябрю 2025 года: −1,1 %."
+    }
+  },
+  {
+    "id": "R04-NATURE-NULL-RESULTS",
+    "title": "Bloom, Han и Liang — Methods, Null results, с. 7 PDF",
+    "kind": "Научная работа",
+    "url": "https://www.nature.com/articles/s41586-024-07500-2.pdf#page=7",
+    "coverage": {
+      "R-04": "Границы эквивалентности для оценок работы и повышений, различие между результатами двух проверок."
     }
   }
 ]
