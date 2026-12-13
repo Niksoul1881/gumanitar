@@ -32853,5 +32853,32 @@
     "coverage": {
       "P-19": "Определение показателя обследования, окно в 12 месяцев и знаменатель."
     }
+  },
+  {
+    "id": "FIN-CANADA-MAJOR-TRANSFERS",
+    "title": "Министерство финансов Канады. Major Federal Transfers",
+    "kind": "данные",
+    "url": "https://www.canada.ca/en/department-finance/programs/federal-transfers/major-federal-transfers.html",
+    "coverage": {
+      "P-20": "Общая сумма основных программ и доля выравнивания за 2026–27."
+    }
+  },
+  {
+    "id": "AU-CGC-2026-GST-UPDATE",
+    "title": "Commonwealth Grants Commission. 2026 Update",
+    "kind": "данные",
+    "url": "https://www.cgc.gov.au/reports-for-government/2026-update",
+    "coverage": {
+      "P-20": "Рекомендации по распределению GST и расчёты на жителя."
+    }
+  },
+  {
+    "id": "DE-BMF-2025-FINANZAUSGLEICH",
+    "title": "Федеральное министерство финансов Германии. Monatsbericht, апрель 2026",
+    "kind": "данные",
+    "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/Broschueren_Bestellservice/Monatsberichte/2026/monatsbericht-2026-04.pdf?__blob=publicationFile&v=4#page=22",
+    "coverage": {
+      "P-20": "Распределение НДС и этапы финансового выравнивания."
+    }
   }
 ]
