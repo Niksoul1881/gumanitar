@@ -30433,5 +30433,23 @@
     "coverage": {
       "H-31": "Знаменатель реального выпуска на человека. Годовые оценки населения для сопоставления с выпуском в 1929–1939 годах."
     }
+  },
+  {
+    "id": "H32-WANNSEE-COPY-MEMORIAL",
+    "title": "House of the Wannsee Conference. Discovery of the Protocol",
+    "url": "https://www.ghwk.de/fileadmin/Redaktion/PDF/Ausstellung/exhibit_wannsee_conference.pdf#page=2",
+    "kind": "архивная репродукция и музейное пояснение",
+    "coverage": {
+      "H-32": "Происхождение сохранившегося 16-го экземпляра, отметка о числе копий и характер протокола."
+    }
+  },
+  {
+    "id": "H32-YIVO-RUDASHEVSKI-DIARY",
+    "title": "YIVO. Yitshkhok Rudashevski: A Teenager’s Account of Life and Death in the Vilna Ghetto",
+    "url": "https://www.archives.yivo.org/cimages/institutional_newsletter_17_-_fall_2024_web.pdf#page=7",
+    "kind": "публикация дневникового фрагмента и архивное пояснение",
+    "coverage": {
+      "H-32": "Запись от 10 ноября 1942 года, судьба автора и происхождение музейного материала."
+    }
   }
 ]
