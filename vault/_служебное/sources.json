@@ -32508,7 +32508,8 @@
     "kind": "первоисточник",
     "url": "https://elections.nz/media-and-news/2026/2026-general-election-official-results",
     "coverage": {
-      "P-11": "Явка и доля зарегистрированных в разных совокупностях."
+      "P-11": "Явка и доля зарегистрированных в разных совокупностях.",
+      "P-12": "Официальный размер состава и десять мест окружного превышения."
     }
   },
   {
@@ -32536,6 +32537,42 @@
     "url": "https://www.v-dem.net/data/the-v-dem-dataset/",
     "coverage": {
       "P-11": "Дата выхода и гранулярность таблиц страна–год и страна–дата."
+    }
+  },
+  {
+    "id": "DE-BUNDESTAG-FINAL-2025",
+    "title": "Federal Returning Officer. 2025 Bundestag election: final result",
+    "kind": "первоисточник",
+    "url": "https://www.bundeswahlleiterin.de/en/info/presse/mitteilungen/bundestagswahl-2025/29_25_endgueltiges-ergebnis.html",
+    "coverage": {
+      "P-12": "Общее число мест на федеральных выборах 2025 года."
+    }
+  },
+  {
+    "id": "DE-BUNDESTAG-SYSTEM-2025",
+    "title": "Federal Returning Officer. The Electoral System, 2025",
+    "kind": "первоисточник",
+    "url": "https://www.bundeswahlleiterin.de/en/bundestagswahlen/2025/informationen-waehler/wahlsystem.html",
+    "coverage": {
+      "P-12": "Условия получения окружного места и второй голос."
+    }
+  },
+  {
+    "id": "IE-DAIL-ELECTION-2024",
+    "title": "Oireachtas. Dáil General Election Results 2024",
+    "kind": "первоисточник",
+    "url": "https://data.oireachtas.ie/ie/oireachtas/electoralProcess/electionResults/dail/2025/2025-04-02_34th-dail-general-election-results_en.pdf#page=30",
+    "coverage": {
+      "P-12": "Число мандатов и раунды STV в Dublin Central."
+    }
+  },
+  {
+    "id": "ZA-IEC-SEAT-ALLOCATION-2024",
+    "title": "Electoral Commission of South Africa. Seat Allocation 2024",
+    "kind": "первоисточник",
+    "url": "https://www.elections.org.za/pw/Documents/Seat%20Allocation%20Final_2024.pdf#page=6",
+    "coverage": {
+      "P-12": "Раздельные итоги региональных и компенсационных мест."
     }
   }
 ]
