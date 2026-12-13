@@ -33615,5 +33615,23 @@
     "coverage": {
       "M-14": "Таблица A и примечание о сезонной корректировке: месячный и годовой темпы общего CPI-U и замедление годового роста."
     }
+  },
+  {
+    "id": "NBER-W5224-PAYROLL",
+    "title": "Neumark и Wascher. Re-evaluation using payroll records",
+    "kind": "научная статья",
+    "url": "https://www.nber.org/system/files/working_papers/w5224/w5224.pdf#page=2",
+    "coverage": {
+      "M-06": "Аннотация рабочей статьи, источник платёжных ведомостей, охват 230 ресторанов и сравнение двух штатов."
+    }
+  },
+  {
+    "id": "PRINCETON-DID-PAYROLL",
+    "title": "Card и Krueger. A Reanalysis with Representative Payroll Data",
+    "kind": "научная статья",
+    "url": "https://irs.princeton.edu/publications/working-papers/reanalysis-effect-new-jersey-minimum-wage-increase-fast-food-industry",
+    "coverage": {
+      "M-06": "Альтернативный источник платёжной отчётности и повторная оценка динамики занятости двух групп."
+    }
   }
 ]
