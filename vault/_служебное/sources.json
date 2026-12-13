@@ -30983,5 +30983,14 @@
     "coverage": {
       "E-28": "Число приостановок работы коммерческих банков в 1929–1933 годах и определение приостановки в сноске 15."
     }
+  },
+  {
+    "id": "E29-IMF-COMMANDER-NONCASH-TRANSACTIONS-2000",
+    "title": "Commander, Dolinskaya, Mumssen. Determinants of Barter in Russia (2000)",
+    "kind": "Эмпирическое исследование",
+    "url": "https://www.imf.org/external/pubs/ft/wp/2000/wp00155.pdf#page=6",
+    "coverage": {
+      "E-29": "Разделы 1–2, таблица 2.2, отличие промышленной панели от обследования 350 предприятий, задание 17."
+    }
   }
 ]
