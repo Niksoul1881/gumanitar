@@ -30298,5 +30298,14 @@
     "coverage": {
       "R-13": "Оценки числа комментариев и удалений двумя методами. Результаты эксперимента на уровне обсуждений."
     }
+  },
+  {
+    "id": "R16-FAZIO-EXPERIMENT-1",
+    "title": "Фацио и соавторы — Knowledge Does Not Protect Against Illusory Truth, эксперимент 1",
+    "kind": "Научная работа",
+    "url": "https://bear.warrington.ufl.edu/brenner/mar7588/Papers/fazio-jepgen2015.pdf#page=4",
+    "coverage": {
+      "R-16": "Рисунок 1B и результаты проверки индивидуального знания. Средние оценки истинности новых и повторённых ложных утверждений."
+    }
   }
 ]
