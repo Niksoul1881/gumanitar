@@ -30379,5 +30379,14 @@
     "coverage": {
       "H-21": "С. 2–3, дело Henriqueta в 1827 году. Журнал и письмо о задержании, решение смешанной комиссии и реестр освобождённых."
     }
+  },
+  {
+    "id": "H22-ENCYCLOPEDIE-RELIEUR-EXPLICATION",
+    "title": "Encyclopédie. Recueil de planches, VIII. Relieur — explication de la planche I",
+    "url": "https://diderotpedia.org/wiki/Planches%3ARELIEUR_%28volume_VIII%29",
+    "kind": "исторический первоисточник, цифровая транскрипция",
+    "coverage": {
+      "H-22": "Печатное объяснение сцены мастерской и деталей стола для сшивания книжных тетрадей на рис. 4."
+    }
   }
 ]
