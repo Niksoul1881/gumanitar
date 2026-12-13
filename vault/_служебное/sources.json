@@ -32276,5 +32276,50 @@
     "coverage": {
       "P-04": "Вступление в силу статьи 12 13 ноября 2026 года."
     }
+  },
+  {
+    "id": "CANADA-FCA-2026-6",
+    "title": "Federal Court of Appeal of Canada. 2026 FCA 6",
+    "kind": "первоисточник",
+    "url": "https://www.fca-caf.ca/en/pages/decisions/plain-language-decision-summaries/2026-fca-6",
+    "coverage": {
+      "P-05": "Краткое изложение решения о применении Закона о чрезвычайных ситуациях."
+    }
+  },
+  {
+    "id": "SCC-CASE-42261",
+    "title": "Supreme Court of Canada. Case 42261",
+    "kind": "первоисточник",
+    "url": "https://www.scc-csc.ca/cases-dossiers/search-recherche/42261/",
+    "coverage": {
+      "P-05": "Разрешение апелляции и встречных апелляций в октябре 2026 года."
+    }
+  },
+  {
+    "id": "IRELAND-FAMILY-CARE-2024",
+    "title": "Electoral Commission of Ireland. Referendums on Family and Care",
+    "kind": "первоисточник",
+    "url": "https://www.electoralcommission.ie/referendum/referendums-on-family-and-care/",
+    "coverage": {
+      "P-05": "Содержание двух предложенных изменений статьи 41."
+    }
+  },
+  {
+    "id": "FR-CONST-2024-200",
+    "title": "Légifrance. Loi constitutionnelle n° 2024-200",
+    "kind": "первоисточник",
+    "url": "https://www.legifrance.gouv.fr/jorf/article_jo/JORFARTI000049251464",
+    "coverage": {
+      "P-05": "Поправка к статье 34, гарантия и роль законодательного регулирования."
+    }
+  },
+  {
+    "id": "ZA-MOFOKENG-CCT246-25",
+    "title": "Constitutional Court of South Africa. Mofokeng, CCT246/25",
+    "kind": "первоисточник",
+    "url": "https://www.concourt.org.za/index.php/decisions-and-case-flow/recent-judgments/mofokeng-and-another-v-president-and-others-cct246-251",
+    "coverage": {
+      "P-05": "Различие между помилованием, оценкой задержки и судебным средством защиты."
+    }
   }
 ]
