@@ -526,9 +526,9 @@ function selectSearch(i){
  searchAt=i;
  searchItems.forEach((a,n)=>a.setAttribute('data-selected',String(n===i)));
 }
-function jumpSearch(){
+function jumpSearch(event){
  if(!searchDialog.open){
-  searchOrigin=document.activeElement;
+  searchOrigin=event?.currentTarget||document.activeElement;
   searchDialog.showModal();
   if(siteRoot&&d.fullText)loadTextSearch().catch(()=>{});
   if(siteRoot){
