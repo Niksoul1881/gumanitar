@@ -30622,5 +30622,14 @@
     "coverage": {
       "D-04": "Оценка масштаба присоединения в июне 1889 года. Сопоставлена с переписями только для объяснения различия учётных границ."
     }
+  },
+  {
+    "id": "D05-ONS-LTIM-JUNE-2026",
+    "title": "ONS. Долгосрочная международная миграция, выпуск от 26 ноября 2026 года",
+    "kind": "официальный статистический бюллетень",
+    "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/internationalmigration/bulletins/longterminternationalmigrationprovisional/yearendingjune2026",
+    "coverage": {
+      "D-05": "Пересмотр прибытий и выбытий за год к июню 2025-го, предварительная оценка за год к июню 2026-го и неопределённость административного ряда RAPID."
+    }
   }
 ]
