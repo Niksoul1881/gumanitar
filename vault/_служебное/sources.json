@@ -33449,5 +33449,14 @@
     "coverage": {
       "X-22": "Квартальная оценка, методика и файл dfa-networth-shares.csv, чистое богатство домохозяйств по группам, II квартал 2026 года."
     }
+  },
+  {
+    "id": "ECI-LOK-SABHA-TURNOUT-2024",
+    "title": "Избирательная комиссия Индии. Статистический отчёт № 12 о явке на выборах 2024 года",
+    "kind": "данные",
+    "url": "https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/12-State-Wise-Voters-Turn-Out.pdf#page=2",
+    "coverage": {
+      "X-23": "Итог по 542 округам, разделение голосов на участках и по почте, оговорка о Сурате."
+    }
   }
 ]
