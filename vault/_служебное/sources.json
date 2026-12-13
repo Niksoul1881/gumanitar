@@ -22938,6 +22938,24 @@
     }
   },
   {
+    "id": "E08-BOE-MORTGAGE-NEW-STOCK-2026",
+    "title": "Банк Англии — Money and Credit, апрель 2026 года",
+    "kind": "данные",
+    "url": "https://www.bankofengland.co.uk/statistics/money-and-credit/2026/april-2026",
+    "coverage": {
+      "E-08": "Эффективные процентные ставки по новым и действующим ипотечным кредитам за март и апрель 2026 года."
+    }
+  },
+  {
+    "id": "E08-BOE-BANK-RATE-APRIL-2026",
+    "title": "Банк Англии — Monetary Policy Summary and Minutes, апрель 2026 года",
+    "kind": "первоисточник",
+    "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/april-2026",
+    "coverage": {
+      "E-08": "Решение Комитета по денежной политике сохранить Bank Rate на уровне 3,75 %."
+    }
+  },
+  {
     "id": "E08-REV-REF-02",
     "title": "Банк Англии — About a rate of general interest",
     "kind": "Официальное исследование",
