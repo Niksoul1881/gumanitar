@@ -8989,9 +8989,9 @@
     "id": "GNEITING-RAFTERY-SCORING",
     "title": "Gneiting и Raftery, Strictly Proper Scoring Rules, 2007",
     "kind": "методологическая статья",
-    "url": "https://sites.stat.washington.edu/raftery/Research/PDF/Gneiting2007jasa.pdf",
+    "url": "https://sites.stat.washington.edu/raftery/Research/PDF/Gneiting2007jasa.pdf#page=5",
     "coverage": {
-      "K-13": "Квадратичная оценка вероятностных прогнозов."
+      "K-13": "Пример 1, квадратичная оценка вероятностных прогнозов. Выкладка для восьми поставок использует вымышленные условия."
     }
   },
   {
