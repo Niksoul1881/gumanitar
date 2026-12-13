@@ -367,30 +367,49 @@ function commandResult(item){
 async function startTextSearch(path){
  const index=await import(sitePath(path));
  await index.init();
- return index;
+ return {index,path};
 }
-async function recoverTextSearch(error){
+async function recoverTextSearch(error,failedPath){
  const response=await fetch(sitePath('pagefind-current.txt'),{cache:'no-store'});
  if(!response.ok)throw error;
  const revision=(await response.text()).trim();
  if(!/^[a-f0-9]{12}$/.test(revision))throw error;
  const path='pagefind/'+revision+'/pagefind.js';
- if(path===d.fullText)throw error;
+ if(path===failedPath)throw error;
  return startTextSearch(path);
 }
-function loadTextSearch(){
- pagefindPromise||=startTextSearch(d.fullText).catch(recoverTextSearch).catch(error=>{
-  pagefindPromise=null;
+function rememberTextSearch(pending){
+ const loading=pending.catch(error=>{
+  if(pagefindPromise===loading)pagefindPromise=null;
   throw error;
  });
- return pagefindPromise;
+ pagefindPromise=loading;
+ return loading;
+}
+function loadTextSearch(){
+ return pagefindPromise||rememberTextSearch(
+  startTextSearch(d.fullText).catch(error=>recoverTextSearch(error,d.fullText))
+ );
+}
+async function queryTextSearch(query,options){
+ const pending=loadTextSearch();
+ const {index,path}=await pending;
+ try{
+  return await index.search(query,options);
+ }catch(error){
+  // A cached module may initialize before requesting its retired index files.
+  const recovery=pagefindPromise===pending
+   ? rememberTextSearch(recoverTextSearch(error,path))
+   : loadTextSearch();
+  return (await recovery).index.search(query,options);
+ }
 }
 function fullTextResults(query, filterOptions, eligible, headline, token){
  const status=$('command-text-status'), out=$('command-text-results');
  const current=()=>token===fullSearchToken&&searchDialog.open;
  if(!current())return;
  status.textContent='Ищу по тексту глав…';
- loadTextSearch().then(async index=>{
+ loadTextSearch().then(async ()=>{
   const rows=[];
   const seen=new Set(headline);
   const idFrom=r=>r.url?.match(/\/read\/([A-Z]-\d+)(?:\.html|\/)?(?:$|#)/)?.[1];
@@ -398,7 +417,7 @@ function fullTextResults(query, filterOptions, eligible, headline, token){
   const searches=query.includes(' ')&&!query.includes('"')?['"'+query+'"',query]:[query];
   for(const phrase of searches){
    if(!current()||rows.length===6)break;
-   const {results}=await index.search(phrase,filterOptions);
+   const {results}=await queryTextSearch(phrase,filterOptions);
    for(let i=0;i<Math.min(results.length,36)&&rows.length<6;i+=6){
     if(!current())return;
     const batch=await Promise.all(results.slice(i,i+6).map(result=>result.data().catch(()=>null)));
