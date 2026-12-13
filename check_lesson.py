@@ -160,9 +160,15 @@ def inspect(id, title, stage, path, topics, published):
             break
         theory.append(chunk)
     row["theory_words"]=len(WORD.findall("".join(theory)))
-    floor=2500 if id.startswith("O-") or re.search(r"практикум",title,re.I) else 4500
-    if row["words"]<floor:
+    short_lesson = id.startswith("O-") or bool(re.search(r"практикум", title, re.I))
+    floor, ceiling = (2500, 4500) if short_lesson else (4500, 7500)
+    # The expanded O-10 is the approved benchmark and uses the main-lesson ceiling.
+    if id == "O-10":
+        ceiling = 7500
+    if row["words"] < floor:
         issues.append("below-prompt-length")
+    if row["words"] > ceiling:
+        issues.append("above-prompt-length")
     if row["theory_words"]<1000:
         issues.append("thin-theory-review")
     return row
@@ -195,6 +201,8 @@ def main():
     for row in rows:
         if row['visual_exception']:
             print('Documented visual exception:', row['visual_exception'])
+        if row["id"] == "O-10" and 4500 < row["words"] <= 7500:
+            print("Documented word-count exception: O-10 is the expanded approved benchmark")
     if args.ids:
         for row in rows:
             print(row)

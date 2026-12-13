@@ -28,6 +28,18 @@ class BenchmarkVisualExceptionTests(unittest.TestCase):
         self.assertIn("five benchmark graphs", row["visual_exception"])
         self.assertNotIn("check-visuals", row["issues"])
 
+    def test_prompt_word_ceiling_and_bounded_benchmark(self):
+        benchmark = self.inspect_sample("O-10", self.markdown)
+        self.assertNotIn("above-prompt-length", benchmark["issues"])
+        ordinary_short = self.markdown.replace("id: O-10", "id: O-09", 1)
+        self.assertIn("above-prompt-length", self.inspect_sample("O-09", ordinary_short)["issues"])
+        excessive = self.markdown + "\n" + "слово " * (7501 - benchmark["words"])
+        self.assertIn("above-prompt-length", self.inspect_sample("O-10", excessive)["issues"])
+        main_lesson = excessive.replace("id: O-10", "id: H-01", 1)
+        at_limit = main_lesson.removesuffix("слово ")
+        self.assertNotIn("above-prompt-length", self.inspect_sample("H-01", at_limit)["issues"])
+        self.assertIn("above-prompt-length", self.inspect_sample("H-01", main_lesson)["issues"])
+
     def test_extra_or_substituted_image_must_be_reviewed(self):
         for changed in (
             self.markdown + "\n![Another image](example.svg)\n",
