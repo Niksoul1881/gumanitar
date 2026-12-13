@@ -32393,5 +32393,41 @@
     "coverage": {
       "P-07": "Разделение обязанностей банка и избирательной комиссии по раскрытию сведений."
     }
+  },
+  {
+    "id": "BVERFG-ELECTIONS-2024-64",
+    "title": "Federal Constitutional Court. Federal Elections Act, Press Release No 64/2024",
+    "kind": "первоисточник",
+    "url": "https://www.bundesverfassungsgericht.de/SharedDocs/Pressemitteilungen/EN/2024/bvg24-064.html",
+    "coverage": {
+      "P-08": "Временное сохранение пятипроцентного порога и условие применения."
+    }
+  },
+  {
+    "id": "FR-CC-2025-1152-QPC",
+    "title": "Conseil constitutionnel. Décision 2025-1152 QPC",
+    "kind": "первоисточник",
+    "url": "https://www.legifrance.gouv.fr/juri/id/CONSTEXT000052086213",
+    "coverage": {
+      "P-08": "Различие между датой отмены и немедленным переходным правилом."
+    }
+  },
+  {
+    "id": "SCC-2025-33-SENNEVILLE",
+    "title": "Supreme Court of Canada. Attorney General of Quebec v. Senneville",
+    "kind": "первоисточник",
+    "url": "https://scc-csc.ca/judgments-jugements/cb/2025/40882/",
+    "coverage": {
+      "P-08": "Проверка двух обязательных минимумов наказания и итог апелляции."
+    }
+  },
+  {
+    "id": "UKSC-DILLON-2026-15",
+    "title": "UK Supreme Court. Dillon, 2026 UKSC 15",
+    "kind": "первоисточник",
+    "url": "https://supremecourt.uk/cases/judgments/uksc-2025-0013",
+    "coverage": {
+      "P-08": "Различие между рассмотренными и не обжалованными выводами, §§ 76–77."
+    }
   }
 ]
