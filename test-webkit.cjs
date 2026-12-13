@@ -76,7 +76,7 @@ const mime={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=u
   await query.fill('\u0434\u0430\u0442\u0430\u0441\u0435\u0442');
   await page.locator('#command-text-results a[href="#E-01"]').waitFor();
   const indexed=await page.evaluate(async()=>{
-   const pagefind=await loadTextSearch();
+   const {index:pagefind}=await loadTextSearch();
    const filters=await pagefind.filters();
    return {areas:filters.area,status:filters.status};
   });
