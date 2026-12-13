@@ -6461,7 +6461,8 @@
     "kind": "исторический справочный источник",
     "url": "https://www.federalreservehistory.org/essays/bank-holiday-of-1933",
     "coverage": {
-      "H-31": "Банковские каникулы и возобновление работы учреждений."
+      "H-31": "Банковские каникулы и возобновление работы учреждений.",
+      "E-28": "9–15 марта 1933 года, возобновление работы банков по доле ресурсов, обсуждение отбора в задании 19."
     }
   },
   {
@@ -30972,6 +30973,15 @@
     "url": "https://www.regjeringen.no/en/whats-new/Preserving-Norways-strong-foundation--in-a-turbulent-world/id3158932/",
     "coverage": {
       "E-26": "Таблица 3, исполнение за 2024–2025 годы. Нефтегазовый поток, перечисления, структурный дефицит, таблица 6 и задание 20."
+    }
+  },
+  {
+    "id": "E28-FDIC-COMMERCIAL-BANK-SUSPENSIONS",
+    "title": "FDIC. A Brief History of Deposit Insurance in the United States, Table 5",
+    "kind": "Первичные данные",
+    "url": "https://archive.fdic.gov/view/fdic/6799/fdic_6799_DS1.pdf#page=25",
+    "coverage": {
+      "E-28": "Число приостановок работы коммерческих банков в 1929–1933 годах и определение приостановки в сноске 15."
     }
   }
 ]
