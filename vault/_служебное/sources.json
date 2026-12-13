@@ -30838,5 +30838,23 @@
     "coverage": {
       "E-14": "Повторное наблюдение за практиками через девять лет. Обсуждение устойчивости внедрения после пилота."
     }
+  },
+  {
+    "id": "E15-PARKER-2008-STIMULUS-SPENDING-2013",
+    "title": "Parker et al. Consumer Spending and the Economic Stimulus Payments of 2008 (2013)",
+    "kind": "Исследование",
+    "url": "https://doi.org/10.1257/aer.103.6.2530",
+    "coverage": {
+      "E-15": "Расписание перечислений, оценки дополнительных трат семьи, пересчёт в таблице 6 и задание 19 об отличии расходов от выпуска."
+    }
+  },
+  {
+    "id": "E15-PARKER-2008-STIMULUS-FULL-TEXT",
+    "title": "Parker et al. Consumer Spending and the Economic Stimulus Payments of 2008 (полный текст)",
+    "kind": "Исследование",
+    "url": "https://mitsloan.mit.edu/shared/ods/documents?DocumentID=4167",
+    "coverage": {
+      "E-15": "Полный текст на сайте MIT Sloan. Введение и разделы I–II поясняют расписание перечислений, выборку и сравнение получателей."
+    }
   }
 ]
