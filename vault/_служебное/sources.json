@@ -32574,5 +32574,41 @@
     "coverage": {
       "P-12": "Раздельные итоги региональных и компенсационных мест."
     }
+  },
+  {
+    "id": "DE-MERZ-CHANCELLOR-VOTE-2025",
+    "title": "Deutscher Bundestag. Friedrich Merz mit 325 Stimmen zum Bundeskanzler gewählt",
+    "kind": "первоисточник",
+    "url": "https://www.bundestag.de/dokumente/textarchiv/2025/kw19-de-kanzlerwahl-1062470",
+    "coverage": {
+      "P-13": "Разница между числом мест, порогом и двумя результатами тайного голосования."
+    }
+  },
+  {
+    "id": "NL-JETTEN-GOVERNMENT-2026",
+    "title": "Government of the Netherlands. Jetten government sworn in",
+    "kind": "первоисточник",
+    "url": "https://www.government.nl/latest/news/2026/02/23/jetten-government-sworn-in",
+    "coverage": {
+      "P-13": "Коалиционные партии и распределение министерских должностей при вступлении в должность."
+    }
+  },
+  {
+    "id": "EU-EP-POLITICAL-GROUPS-RULES",
+    "title": "European Parliamentary Research Service. Rules on political groups in the EP",
+    "kind": "первоисточник",
+    "url": "https://www.europarl.europa.eu/RegData/etudes/BRIE/2024/762337/EPRS_BRI%282024%29762337_EN.pdf#page=1",
+    "coverage": {
+      "P-13": "Порог численности и представительства стран для политической группы."
+    }
+  },
+  {
+    "id": "CA-HOUSE-PARTY-STANDINGS",
+    "title": "House of Commons of Canada. Party Standings",
+    "kind": "первоисточник",
+    "url": "https://www.ourcommons.ca/Members/en/party-standings",
+    "coverage": {
+      "P-13": "Различие между местами партии и порогом специального процедурного статуса."
+    }
   }
 ]
