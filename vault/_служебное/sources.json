@@ -33596,5 +33596,14 @@
     "coverage": {
       "M-11": "Окно 2023–2025 и опубликованные оценки, места и доверительные диапазоны Дании и Исландии."
     }
+  },
+  {
+    "id": "NIST-WILSON-PROP-CI",
+    "title": "NIST/SEMATECH. Confidence intervals for a proportion",
+    "kind": "методическое руководство",
+    "url": "https://itl.nist.gov/div898/handbook/prc/section2/prc241.htm",
+    "coverage": {
+      "M-12": "Формула интервала Уилсона для доли и её применение к учебным примерам 9/10 и 90/100."
+    }
   }
 ]
