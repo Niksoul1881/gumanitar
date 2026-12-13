@@ -17419,9 +17419,9 @@
     "id": "A13-CENSUS-02",
     "title": "ONS. Local Authority District to Region (April 2021) Lookup in EN",
     "kind": "Данные",
-    "url": "https://www.data.gov.uk/dataset/d2f01e9c-a288-40d5-b614-ef96aa169eaa/local-authority-district-to-region-april-2021-lookup-in-en",
+    "url": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/LAD21_RGN21_EN_LU_e39114ca0d934551b012bba304cdd11f/FeatureServer/0/query?where=1%3D1&outFields=LAD21CD%2CRGN21CD%2CRGN21NM&returnGeometry=false&f=json",
     "coverage": {
-      "A-13": "Воспроизводимая агрегация из 309 местных единиц."
+      "A-13": "Таблица ONS на 1 апреля 2021 года. Коды LAD21CD и RGN21CD связывают 309 местных единиц с девятью регионами Англии."
     }
   },
   {
