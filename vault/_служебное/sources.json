@@ -25021,6 +25021,15 @@
     }
   },
   {
+    "id": "O02-CENSUS-AREA-ARCHIVE",
+    "title": "U.S. Census Bureau. State Area Measurements and Internal Point Coordinates, архивная копия",
+    "kind": "Копия официальной таблицы",
+    "url": "https://www.regie-energie.qc.ca/fr/participants/dossiers/R-4141-2020/doc/R-4141-2020-C-ADEQ-0012-Preuve-Autre-2021_07_09.pdf#page=2",
+    "coverage": {
+      "O-02": "Страница 2 PDF. Строки Kansas и Michigan, общая площадь, суша и вода в км². Копия таблицы в открытом архиве Régie de l’énergie du Québec."
+    }
+  },
+  {
     "id": "US-CENSUS-CB-README-2020",
     "title": "U.S. Census Bureau. Cartographic Boundary Files, 2020. Описание набора",
     "kind": "официальная документация",
