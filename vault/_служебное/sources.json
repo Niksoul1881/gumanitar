@@ -33458,5 +33458,32 @@
     "coverage": {
       "X-23": "Итог по 542 округам, разделение голосов на участках и по почте, оговорка о Сурате."
     }
+  },
+  {
+    "id": "WB-INDUS-PROCESSES-2022",
+    "title": "Всемирный банк. Возобновление процедур по Договору о водах Инда",
+    "kind": "первоисточник",
+    "url": "https://www.worldbank.org/en/news/press-release/2022/04/06/world-bank-resumes-processes-under-indus-waters-treaty",
+    "coverage": {
+      "X-24": "6 апреля 2022 года. Два обращения, пауза с 2016 года и решение о возобновлении."
+    }
+  },
+  {
+    "id": "WB-INDUS-APPOINTMENTS-2022",
+    "title": "Всемирный банк. Назначения по Договору о водах Инда",
+    "kind": "первоисточник",
+    "url": "https://www.worldbank.org/en/news/press-release/2022/10/17/world-bank-makes-appointments-under-indus-waters-treaty",
+    "coverage": {
+      "X-24": "17 октября 2022 года. Назначение нейтрального эксперта и председателя арбитража."
+    }
+  },
+  {
+    "id": "WB-INDUS-HANDOVER-2022",
+    "title": "Всемирный банк. Встречи по Договору о водах Инда",
+    "kind": "первоисточник",
+    "url": "https://www.worldbank.org/en/news/press-release/2022/11/21/world-bank-holds-handover-meetings-under-indus-waters-treaty",
+    "coverage": {
+      "X-24": "21 ноября 2022 года. Две отдельные встречи после назначений."
+    }
   }
 ]
