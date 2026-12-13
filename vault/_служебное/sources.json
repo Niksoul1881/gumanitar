@@ -9661,18 +9661,18 @@
     "id": "UN-ES11-1-RESOLUTION",
     "title": "United Nations General Assembly, A/RES/ES-11/1",
     "kind": "резолюция",
-    "url": "https://digitallibrary.un.org/record/3965290?ln=en&v=pdf",
+    "url": "https://digitallibrary.un.org/record/3965290/files/A_RES_ES-11_1-RU.pdf#page=3",
     "coverage": {
-      "X-04": "Полный текст резолюции от 2 марта 2022 года."
+      "X-04": "Русский текст на с. 3 PDF. Пункты о применении силы и требовании о выводе войск."
     }
   },
   {
     "id": "UN-ES11-1-VOTING",
-    "title": "United Nations Digital Library, A/RES/ES-11/1 voting record",
+    "title": "Генеральная Ассамблея ООН. Стенограмма заседания 2 марта 2022 года",
     "kind": "запись голосования",
-    "url": "https://digitallibrary.un.org/record/3959039?ln=en",
+    "url": "https://digitallibrary.un.org/record/3968824/files/A_ES-11_PV.5-RU.pdf#page=18",
     "coverage": {
-      "X-04": "Число голосов за, против, воздержавшихся и не голосовавших."
+      "X-04": "A/ES-11/PV.5, с. 18 PDF. Итог голосования по проекту A/ES-11/L.1: 141 за, 5 против, 35 воздержались."
     }
   },
   {
@@ -30153,6 +30153,15 @@
     "url": "https://digitallibrary.un.org/record/617878/files/A_PV.183-RU.pdf#page=11",
     "coverage": {
       "P-06": "Русский текст на с. 11 PDF. Поимённое голосование и итог принятия Всеобщей декларации в целом."
+    }
+  },
+  {
+    "id": "X04-ES11-1-VOTE-TABLE",
+    "title": "Krasiuk, Tverdokhlib и Tverdokhlib (2025). Таблица результатов голосования по ES-11/1",
+    "kind": "исследовательская сводка",
+    "url": "https://journals.lka.lt/journal/lasr/article/2285/file/pdf#page=13",
+    "coverage": {
+      "X-04": "Таблица 4 на с. 13 PDF. Сверка состава голосования, включая 12 не голосовавших из 193 членов ООН."
     }
   }
 ]
