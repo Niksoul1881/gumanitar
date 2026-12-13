@@ -22758,6 +22758,24 @@
     }
   },
   {
+    "id": "E03-EIA-STORAGE-WEEK-2021",
+    "title": "U.S. Energy Information Administration — Cold weather results in near-record withdrawals from underground natural gas storage",
+    "kind": "данные",
+    "url": "https://www.eia.gov/todayinenergy/detail.php?id=46916",
+    "coverage": {
+      "E-03": "Недельное изменение запасов по США и региону South Central, неделя до 19 февраля 2021 года."
+    }
+  },
+  {
+    "id": "E03-FULTON-FISH-FULL-TEXT",
+    "title": "Angrist, Graddy и Imbens (2000) — исследование рынка Fulton Fish Market",
+    "kind": "исследование",
+    "url": "https://www.its.caltech.edu/~mshum/gradio/papers/AngristGraddyImbens.pdf#page=19",
+    "coverage": {
+      "E-03": "Раздел 5. Данные оптового рынка и метод выделения сдвига предложения с помощью погоды в море."
+    }
+  },
+  {
     "id": "E03-REV-REF-02",
     "title": "U.S. Energy Information Administration — Henry Hub Natural Gas Spot Price",
     "kind": "Первичные данные",
