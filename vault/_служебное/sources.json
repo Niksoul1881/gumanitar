@@ -30937,5 +30937,23 @@
     "coverage": {
       "E-23": "Таблица 1, столбцы 2 и 6. Выбор контроля и оценки для розницы, таблица 6 и задание 20."
     }
+  },
+  {
+    "id": "E24-GAO-KOREA-USABLE-RESERVES-1997",
+    "title": "GAO. IMF Financial Assistance, Appendix V: South Korea",
+    "kind": "Официальный отчёт",
+    "url": "https://www.gao.gov/assets/ggd/nsiad-99-168.pdf#page=120",
+    "coverage": {
+      "E-24": "Разница 20,4 и 8,9 млрд долларов на конец 1997 года, сноска о структуре доступных резервов."
+    }
+  },
+  {
+    "id": "E24-IMF-KOREA-ROLLOVER-RESERVES-2000",
+    "title": "IMF. Republic of Korea: Economic and Policy Developments (2000)",
+    "kind": "Официальный отчёт",
+    "url": "https://www.imf.org/external/pubs/ft/scr/2000/cr0011.pdf#page=37",
+    "coverage": {
+      "E-24": "Пункты 29–30, сравнение исходного и оставшегося срока, таблица 6, задание 18."
+    }
   }
 ]
