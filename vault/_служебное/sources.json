@@ -30874,5 +30874,23 @@
     "coverage": {
       "E-16": "Таблица 3 и раздел VI: доли выгоды через 18 и 30 месяцев, основа таблицы 6."
     }
+  },
+  {
+    "id": "E17-ONS-JUNE-2022-GILT-INTEREST",
+    "title": "ONS. Public sector finances, UK, June 2022",
+    "kind": "Официальная статистика",
+    "url": "https://www.ons.gov.uk/economy/governmentpublicsectorandtaxes/publicsectorfinance/bulletins/publicsectorfinances/june2022",
+    "coverage": {
+      "E-17": "Начисленные 19,4 млрд и компонент RPI 16,7 млрд фунтов, таблица 6 и задание 18."
+    }
+  },
+  {
+    "id": "E17-OBR-2023-DEBT-SENSITIVITY",
+    "title": "OBR. Fiscal risks and sustainability, July 2023",
+    "kind": "Официальный отчёт",
+    "url": "https://obr.uk/docs/dlm_uploads/Fiscal_risks_and_sustainability_report_July_2023.pdf#page=111",
+    "coverage": {
+      "E-17": "Глава 4: индексация, эффективные сроки публичных обязательств и чувствительность к ставкам."
+    }
   }
 ]
