@@ -30361,5 +30361,14 @@
     "coverage": {
       "H-17": "Пояснение к двум копиям, отбор деталей, утраченные машинописные страницы и нормализация текста."
     }
+  },
+  {
+    "id": "H18-AUGSBURG-GHDI-DE",
+    "title": "German History in Documents and Images — Аугсбургский религиозный мир, немецкое издание",
+    "kind": "Первичный документ",
+    "url": "https://germanhistorydocs.org/de/von-den-reformationen-bis-zum-dreissigjaehrigen-krieg-1500-1648/ghdi%3Adocument-4386",
+    "coverage": {
+      "H-18": "Условия §§ 18, 23–24: духовная должность, запрет вмешательства и выплаты при переселении."
+    }
   }
 ]
