@@ -33531,5 +33531,23 @@
     "coverage": {
       "M-13": "Таблица 1: как меняется частота ложных находок в симуляциях при гибкости выбора показателя и остановки. Учебная биномиальная модель в главе рассчитана отдельно."
     }
+  },
+  {
+    "id": "BLS-OEWS-MAY-2025",
+    "title": "BLS. Occupational Employment and Wages, May 2025",
+    "kind": "данные",
+    "url": "https://www.bls.gov/news.release/archives/ocwage_05152026.htm",
+    "coverage": {
+      "M-03": "Таблица 1, строка Data Scientists: средняя и медианная почасовая зарплата; техническое примечание об охвате."
+    }
+  },
+  {
+    "id": "BLS-OOH-DATA-SCIENTISTS",
+    "title": "BLS. Occupational Outlook Handbook, Data Scientists",
+    "kind": "данные",
+    "url": "https://www.bls.gov/ooh/math/data-scientists.htm",
+    "coverage": {
+      "M-03": "Раздел Pay, май 2025 года: годовая медиана и пороги 10-го и 90-го процентилей."
+    }
   }
 ]
