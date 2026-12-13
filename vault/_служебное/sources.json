@@ -31546,5 +31546,41 @@
     "coverage": {
       "L-05": "Короткий список 2025 года и драматический материал внутри романа."
     }
+  },
+  {
+    "id": "L06-EXAMPLE-01",
+    "title": "Microsoft Style Guide, Brand voice",
+    "kind": "Редакционные рекомендации",
+    "url": "https://learn.microsoft.com/en-us/style-guide/brand-voice-above-all-simple-human",
+    "coverage": {
+      "L-06": "Соотношение устойчивого голоса и тона для конкретной ситуации."
+    }
+  },
+  {
+    "id": "L06-EXAMPLE-02",
+    "title": "Department for Education, Plain Language standard",
+    "kind": "Официальная публикация",
+    "url": "https://design.education.gov.uk/news/plain-language",
+    "coverage": {
+      "L-06": "Публикация стандарта ясного языка и рекомендаций 25 февраля 2025 года."
+    }
+  },
+  {
+    "id": "L06-EXAMPLE-03",
+    "title": "Library of Congress, Narration",
+    "kind": "Техническое руководство",
+    "url": "https://www.loc.gov/nls/who-we-are/guidelines-and-specifications/contract-specifications/narration/",
+    "coverage": {
+      "L-06": "Требования к озвучиванию материалов и точности воспроизведения."
+    }
+  },
+  {
+    "id": "L06-EXAMPLE-04",
+    "title": "Oxford University Press, Word of the Year 2025",
+    "kind": "Публикация издательства",
+    "url": "https://corp.oup.com/word-of-the-year/?os=vb_",
+    "coverage": {
+      "L-06": "Выражение rage bait и редакционное описание его употребления."
+    }
   }
 ]
