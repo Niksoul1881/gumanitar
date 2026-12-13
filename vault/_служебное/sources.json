@@ -31997,5 +31997,41 @@
     "coverage": {
       "L-18": "Подходы к передаче значимой визуальной информации в записи."
     }
+  },
+  {
+    "id": "L19-EXAMPLE-01",
+    "title": "Gallerie Nazionali Barberini Corsini. Caravaggio 2025",
+    "kind": "Музейная публикация",
+    "url": "https://barberinicorsini.org/en/press/caravaggio-2025/",
+    "coverage": {
+      "L-19": "Римская выставка и период показа."
+    }
+  },
+  {
+    "id": "L19-EXAMPLE-02",
+    "title": "Brooklyn Museum. Monet and Venice",
+    "kind": "Архив выставки",
+    "url": "https://opencollection.brooklynmuseum.org/exhibitions/3446/",
+    "coverage": {
+      "L-19": "Художник и выставка городских видов 2025–2026 годов."
+    }
+  },
+  {
+    "id": "L19-EXAMPLE-03",
+    "title": "National Gallery. Titian’s Bacchus and Ariadne",
+    "kind": "Описание музейного проекта",
+    "url": "https://www.nationalgallery.org.uk/research/projects/titian-s-bacchus-and-ariadne",
+    "coverage": {
+      "L-19": "Задачи консервации, анализ основы картины и история реставраций."
+    }
+  },
+  {
+    "id": "L19-EXAMPLE-04",
+    "title": "The Met. The Houses of Parliament (Effect of Fog)",
+    "kind": "Музейная карточка",
+    "url": "https://www.metmuseum.org/art/collection/search/437128",
+    "coverage": {
+      "L-19": "Ссылка на репродукцию, исторический контекст, датировка и публичный показ в 1904 году."
+    }
   }
 ]
