@@ -31655,5 +31655,41 @@
     "coverage": {
       "L-08": "Сопоставление двух художественных подходов к пейзажу в каталоге выставки."
     }
+  },
+  {
+    "id": "L09-EXAMPLE-01",
+    "title": "Bleecker Street, The Return",
+    "kind": "Материалы дистрибьютора",
+    "url": "https://watch.bleeckerstreetmedia.com/packages/the-return/videos/bleeckerstreet-thereturn-film-1080-2398-2ch-screener",
+    "coverage": {
+      "L-09": "Дата выхода и описание адаптации возвращения Одиссея."
+    }
+  },
+  {
+    "id": "L09-EXAMPLE-02",
+    "title": "Playbill, Oedipus on Broadway",
+    "kind": "Театральная публикация",
+    "url": "https://playbill.com/article/the-reviews-are-in-for-oedipus-on-broadway",
+    "coverage": {
+      "L-09": "Постановка Роберта Айка 2025 года и современная рамка выборов."
+    }
+  },
+  {
+    "id": "L09-EXAMPLE-03",
+    "title": "Getty, A Murder Mystery Comes to the Getty Villa",
+    "kind": "Материалы постановки",
+    "url": "https://www.getty.edu/news/whispers-translations-and-a-murder-mystery/",
+    "coverage": {
+      "L-09": "Постановка 2022 года с английским и американским жестовым языком."
+    }
+  },
+  {
+    "id": "L09-EXAMPLE-04",
+    "title": "Getty, Antigone Finds New Fierceness in the Aztec Empire",
+    "kind": "Интервью о постановке",
+    "url": "https://www.getty.edu/news/latino-theater-company-antigone/",
+    "coverage": {
+      "L-09": "Ацтекская рамка постановки 2026 года, песни на науатле и надписи с переводом."
+    }
   }
 ]
