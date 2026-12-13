@@ -24867,7 +24867,8 @@
     "kind": "Первичный материал",
     "url": "https://www.folger.edu/explore/shakespeare-in-print/first-folio/bookreader-68/",
     "coverage": {
-      "L-21": "Цифровой просмотр экземпляра № 68; различие читательского интерфейса и полного постраничного фонда."
+      "L-21": "Цифровой просмотр экземпляра № 68; различие читательского интерфейса и полного постраничного фонда.",
+      "L-07": "Оцифрованный первый фолио, сверка с конкретным экземпляром."
     }
   },
   {
@@ -31581,6 +31582,33 @@
     "url": "https://corp.oup.com/word-of-the-year/?os=vb_",
     "coverage": {
       "L-06": "Выражение rage bait и редакционное описание его употребления."
+    }
+  },
+  {
+    "id": "L07-EXAMPLE-01",
+    "title": "College Board, AP English Literature 2025 Scoring Guidelines",
+    "kind": "Критерии экзамена",
+    "url": "https://apcentral.collegeboard.org/media/pdf/ap25-sg-english-literature-set-1.pdf#page=8",
+    "coverage": {
+      "L-07": "Различение конкретной опоры и комментария, который связывает её с аргументом."
+    }
+  },
+  {
+    "id": "L07-EXAMPLE-02",
+    "title": "Academy of American Poets, What Comes",
+    "kind": "Материалы урока",
+    "url": "https://poets.org/index.php/lesson-plan/teach-poem-what-comes-carolyn-forche",
+    "coverage": {
+      "L-07": "Проект Dear Poet 2026, первый проход чтения и два прослушивания."
+    }
+  },
+  {
+    "id": "L07-EXAMPLE-04",
+    "title": "Library of Congress, обновление OCR Chronicling America",
+    "kind": "Публикация проекта",
+    "url": "https://blogs.loc.gov/thesignal/2026/08/yarasavage-new-ocr-reprocessing/",
+    "coverage": {
+      "L-07": "Сравнение одного участка Washington Times от 1 июня 1903 года до и после улучшения распознавания."
     }
   }
 ]
