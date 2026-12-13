@@ -31474,5 +31474,41 @@
     "coverage": {
       "L-03": "Описание фильма и линии Энтони и Энн."
     }
+  },
+  {
+    "id": "L04-EXAMPLE-01",
+    "title": "American Cinematographer, The Life of Chuck",
+    "kind": "Интервью и разбор",
+    "url": "https://theasc.com/article/the-life-of-chuck-crafting-a-coming-of-age-story-in-reverse/",
+    "coverage": {
+      "L-04": "Три акта и работа съёмочной команды с обратным порядком повествования."
+    }
+  },
+  {
+    "id": "L04-EXAMPLE-02",
+    "title": "Penguin Random House, The Names",
+    "kind": "Издательская карточка",
+    "url": "https://www.penguinrandomhouse.com/books/768706/the-names-a-read-with-jenna-pick-by-florence-knapp/",
+    "coverage": {
+      "L-04": "35 лет и три альтернативные линии жизни семьи."
+    }
+  },
+  {
+    "id": "L04-EXAMPLE-03",
+    "title": "Festival de Cannes, Sentimental Value",
+    "kind": "Каталог фестиваля",
+    "url": "https://www.festival-cannes.com/en/f/affeksjonsverdi/",
+    "coverage": {
+      "L-04": "Конкурс 2025 года и описание фильма внутри фильма."
+    }
+  },
+  {
+    "id": "L04-EXAMPLE-04",
+    "title": "ENTSO‑E, 28 April 2025 Blackout",
+    "kind": "Официальный отчёт",
+    "url": "https://www.entsoe.eu/publications/blackout/28-april-2025-iberian-blackout/",
+    "coverage": {
+      "L-04": "Раздельные даты события, первого фактологического и окончательного отчётов."
+    }
   }
 ]
