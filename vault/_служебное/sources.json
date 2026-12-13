@@ -15836,11 +15836,20 @@
   },
   {
     "id": "E28-REV-06",
-    "title": "МВФ, Managing Financial Crises, табл. 3.1",
+    "title": "Кочхар, Лейн и Савастано. Macroeconomic Consequences of a Financial Crisis, 2003, таблица 3.1",
     "kind": "источник главы E-28",
     "url": "https://www.elibrary.imf.org/display/book/9781589062085/C3.xml",
     "coverage": {
-      "E-28": "Ссылка в E-28: МВФ, Managing Financial Crises, табл. 3.1"
+      "E-28": "Таблица 3.1, с. 27. Темпы роста реального ВВП Индонезии, Таиланда и Республики Корея за 1997–1999 годы."
+    }
+  },
+  {
+    "id": "E28-IMF-VOLUME",
+    "title": "МВФ. Managing Financial Crises: Recent Experience and Lessons for Latin America, 2003",
+    "kind": "карточка издания",
+    "url": "https://www.imf.org/en/publications/occasional-papers/issues/2016/12/30/managing-financial-crises-recent-experience-and-lessons-for-latin-america-16324",
+    "coverage": {
+      "E-28": "Библиографическая карточка сборника и идентификатор издания. Таблица 3.1 находится на с. 27 в главе III."
     }
   },
   {
