@@ -22219,7 +22219,7 @@
     "id": "R07-REV-REF-03",
     "title": "Sayfi и соавторы — A multimethods randomized trial of plain language recommendations",
     "kind": "Научная работа",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/38008266/",
+    "url": "https://pure.amsterdamumc.nl/ws/portalfiles/portal/156412145/A-multimethods-randomized-trial-found-that-plain-language-versions-improved-adults-understanding-of-health-recommendatio.pdf#page=7",
     "coverage": {
       "R-07": "Тест понимания двух текстов, различия в процентных пунктах и интервалы неопределённости."
     }
@@ -30207,6 +30207,15 @@
     "url": "https://tile.loc.gov/storage-services/service/mss/mal/435/4356600/4356600.pdf#page=1",
     "coverage": {
       "R-06": "Транскрипция копии Хэя и примечание об отличии её финала от версии Блисса."
+    }
+  },
+  {
+    "id": "R07-SAYFI-OUTCOME-METHOD",
+    "title": "Sayfi и соавторы — процедура и исходы исследования, с. 4 PDF",
+    "kind": "Научная работа",
+    "url": "https://pure.amsterdamumc.nl/ws/portalfiles/portal/156412145/A-multimethods-randomized-trial-found-that-plain-language-versions-improved-adults-understanding-of-health-recommendatio.pdf#page=4",
+    "coverage": {
+      "R-07": "Приём измерения понимания по семи вопросам и отличия от намерений и реального поведения."
     }
   }
 ]
