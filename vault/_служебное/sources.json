@@ -32240,5 +32240,41 @@
     "coverage": {
       "P-03": "Водоснабжение: доли достигнутых целей по времени реакции и безопасности."
     }
+  },
+  {
+    "id": "STATCAN-2026-CENSUS-FORM-2A",
+    "title": "Statistics Canada. 2026 Census, Form 2A",
+    "kind": "первоисточник",
+    "url": "https://www.statcan.gc.ca/en/statistical-programs/instrument/3901_Q1_V9",
+    "coverage": {
+      "P-04": "Вопросы 8–10 об официальных языках, использовании языка дома и первом языке."
+    }
+  },
+  {
+    "id": "CA-EDUCATION-LANGUAGE-PROTOCOL-2024",
+    "title": "Canada. Protocol for Agreements for Minority-Language Education",
+    "kind": "первоисточник",
+    "url": "https://www.canada.ca/en/canadian-heritage/services/official-languages-bilingualism/agreements/protocol.html",
+    "coverage": {
+      "P-04": "Образовательная компетенция, гарантии и рамки федерально-провинциальных соглашений."
+    }
+  },
+  {
+    "id": "AU-BETTER-FAIRER-SCHOOLS-2025",
+    "title": "Australia. The Better and Fairer Schools Agreement 2025–2034",
+    "kind": "первоисточник",
+    "url": "https://www.education.gov.au/recurrent-funding-schools/better-and-fairer-schools-agreement-20252034",
+    "coverage": {
+      "P-04": "Национальные и двусторонние правила школьного финансирования."
+    }
+  },
+  {
+    "id": "EN-DEVOLUTION-2026-COMMENCEMENT-4",
+    "title": "UK. English Devolution and Community Empowerment Act, Commencement No. 4 Regulations 2026",
+    "kind": "первоисточник",
+    "url": "https://www.legislation.gov.uk/uksi/2026/1141/pdfs/uksi_20261141_en.pdf#page=1",
+    "coverage": {
+      "P-04": "Вступление в силу статьи 12 13 ноября 2026 года."
+    }
   }
 ]
