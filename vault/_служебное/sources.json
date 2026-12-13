@@ -31925,5 +31925,41 @@
     "coverage": {
       "L-16": "Метки, через которые сообщества могут добавлять собственный контекст материалов."
     }
+  },
+  {
+    "id": "L17-EXAMPLE-01",
+    "title": "Poetry by Heart. Competition Handbook 2026",
+    "kind": "Правила учебного конкурса",
+    "url": "https://umbraco.curator.poetrybyheart.org.uk/media/i3ydybnc/competition-handbook-2026-final.pdf#page=11",
+    "coverage": {
+      "L-17": "Чтение вслух и критерии оценки конкурсной читки."
+    }
+  },
+  {
+    "id": "L17-EXAMPLE-02",
+    "title": "Poetry Archive. WordView 2025",
+    "kind": "Материалы проекта",
+    "url": "https://poetryarchive.org/poetry-archive-now/",
+    "coverage": {
+      "L-17": "Проект авторских записей чтения 2025 года."
+    }
+  },
+  {
+    "id": "L17-EXAMPLE-03",
+    "title": "Poetry Foundation. Egress",
+    "kind": "Литературная публикация",
+    "url": "https://www.poetryfoundation.org/poetrymagazine/poems/1786582/egress-what-is-it-like",
+    "coverage": {
+      "L-17": "Поэтический текст и его аудиозапись в выпуске за май 2026 года."
+    }
+  },
+  {
+    "id": "L17-EXAMPLE-04",
+    "title": "Poetry Translation Centre. The Poem as an Instrument",
+    "kind": "Описание мастерской",
+    "url": "https://www.poetrytranslation.org/event/masterclass-the-poem-as-an-instrument-poetry-translation-with-christina-ng/",
+    "coverage": {
+      "L-17": "Мастер-класс Кристины Нг о звучании стихотворения в переводе."
+    }
   }
 ]
