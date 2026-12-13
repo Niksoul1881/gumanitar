@@ -1078,7 +1078,7 @@ function renderReading(markdown, out=$('reading'), outline=null){
  let practice=false, question='', prose='', exerciseCount=0, figureCount=0, pendingFigure=null;
  for(const raw of lines){
   let line=raw.trim();
-  const isCaption=!!pendingFigure&&/^\*?(?:Рис\.|Схема)\s*\d+/i.test(line);
+  const isCaption=!!pendingFigure&&/^\*?(?:Рис\.|Рисунок|Схема)\s*\d+/i.test(line);
   if(line&&!isCaption)pendingFigure=null;
   if(isCaption)line=line.replace(/^\*|\*$/g,'');
   if(line.startsWith('|') && line.endsWith('|')){
@@ -1096,10 +1096,11 @@ function renderReading(markdown, out=$('reading'), outline=null){
    }
    table.append(row);captionTable=table;list=null;continue;
   }
-  const labelledTable=captionTable&&/^\*?Таблица\s+\d+\.(?:\s|$)/i.test(line)?captionTable:null;
+  const labelledTable=captionTable&&/^\*?(?:Таблица|Рис\.|Рисунок|Схема)\s*\d+\.(?:\s|\*?$)/i.test(line)?captionTable:null;
   if(line)captionTable=null;
   const italicTableCaption=labelledTable&&line.startsWith('*')&&line.endsWith('*');
   if(italicTableCaption)line=line.slice(1,-1);
+  if(labelledTable)line=line.replace(/^(?:Рис\.|Рисунок|Схема)\s*(\d+)\./i,'Таблица $1.');
   table=null;
   if(line.startsWith('# ') || line.startsWith('- ') && line.includes(' :: ')) continue;
   const call=line.match(/^> \[!([a-z]+)\](-?) (.+)$/i);
