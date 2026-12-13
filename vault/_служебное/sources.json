@@ -32797,7 +32797,8 @@
     "kind": "данные",
     "url": "https://ies.ed.gov/sites/default/files/rel-northwest/document/2025/07/REL_2022119.pdf",
     "coverage": {
-      "P-18": "Квазиэксперимент у порога 2,5 и границы переносимости."
+      "P-18": "Квазиэксперимент у порога 2,5 и границы переносимости.",
+      "P-21": "Пример сопоставления наблюдений по обе стороны порога 2,5."
     }
   },
   {
@@ -32879,6 +32880,51 @@
     "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/Broschueren_Bestellservice/Monatsberichte/2026/monatsbericht-2026-04.pdf?__blob=publicationFile&v=4#page=22",
     "coverage": {
       "P-20": "Распределение НДС и этапы финансового выравнивания."
+    }
+  },
+  {
+    "id": "NBER-ABADIE-SYNTHETIC-CALIFORNIA",
+    "title": "Абади, Даймонд и Хайнмюллер. Synthetic Control Methods for Comparative Case Studies",
+    "kind": "первоисточник",
+    "url": "https://www.nber.org/papers/w12831",
+    "coverage": {
+      "P-21": "Синтетическое сравнение и оценка продаж в Калифорнии к 2000 году."
+    }
+  },
+  {
+    "id": "ELIASSON-STOCKHOLM-TRIAL-2006",
+    "title": "Элиассон и соавторы. The Stockholm congestion charging trial 2006",
+    "kind": "первоисточник",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0965856408001572",
+    "coverage": {
+      "P-21": "Дизайн пилота и измерение транспортных потоков."
+    }
+  },
+  {
+    "id": "KTH-STOCKHOLM-CHARGE-TRAFFIC",
+    "title": "KTH. Analysis of behavioral changes due to the Stockholm Congestion Charge Trial",
+    "kind": "данные",
+    "url": "https://www.diva-portal.org/smash/get/diva2%3A139767/FULLTEXT01.pdf#page=45",
+    "coverage": {
+      "P-21": "Поток через платную границу и на обходной дороге."
+    }
+  },
+  {
+    "id": "CALLAWAY-SANTANNA-DID-MULTIPLE-PERIODS",
+    "title": "Каллауэй и Сант’Анна. Difference-in-Differences with Multiple Time Periods",
+    "kind": "первоисточник",
+    "url": "https://arxiv.org/abs/1803.09015",
+    "coverage": {
+      "P-21": "Неодновременное вступление мер в силу и исходы по группам и периодам."
+    }
+  },
+  {
+    "id": "UK-HMT-MAGENTA-BOOK-ANNEX-A",
+    "title": "HM Treasury. Magenta Book Annex A",
+    "kind": "первоисточник",
+    "url": "https://www.gov.uk/government/publications/the-magenta-book/magenta-book-annex-a-analytical-methods-for-use-within-an-evaluation-html",
+    "coverage": {
+      "P-21": "Выбор метода оценки и его предпосылки."
     }
   }
 ]
