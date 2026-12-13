@@ -4061,20 +4061,20 @@
   },
   {
     "id": "BOE-1694-LOAN",
-    "title": "Bank of England. Details of the 1694 loan",
+    "title": "Bank of England Museum. Why was the Bank of England founded?",
     "kind": "библиотечный или исследовательский источник",
-    "url": "https://www.bankofengland.co.uk/freedom-of-information/2020/details-of-the-bank-of-england-loan-to-the-government-in-1694",
+    "url": "https://www.bankofengland.co.uk/museum/online-collections/blog/why-was-the-bank-of-england-founded",
     "coverage": {
       "H-19": "Сумма и процент первоначального займа."
     }
   },
   {
     "id": "BOE-1694-TAX",
-    "title": "Bank of England. Securities backing the 1694 loan",
+    "title": "Bank of England Act 1694. Первоначальный текст закона о сборах и фонде",
     "kind": "библиотечный или исследовательский источник",
-    "url": "https://www.bankofengland.co.uk/freedom-of-information/2015/28-august-2015-2",
+    "url": "https://www.legislation.gov.uk/aep/WillandMar/5-6/20/body/enacted?view=plain",
     "coverage": {
-      "H-19": "Налоговое обеспечение займа."
+      "H-19": "Раздел XVI — сборы и покрытие недостачи, раздел XVIII — доля подписчиков, раздел XXXIII — условия пожизненных аннуитетов."
     }
   },
   {
@@ -5845,11 +5845,11 @@
   },
   {
     "id": "H19-SRC-02",
-    "title": "Bank of England. Annual Report 1971",
+    "title": "Bank of England. Annual Accounts 1971, историческая таблица",
     "kind": "исторический, музейный или географический источник",
-    "url": "https://www.bankofengland.co.uk/-/media/boe/files/annual-report/1971/annual-report-1971.pdf#page=11",
+    "url": "https://www.bankofengland.co.uk/-/media/boe/files/annual-report/1971/boe-accounts-1971.pdf#page=11",
     "coverage": {
-      "H-19": "Историческая справка о процентах и плате за управление."
+      "H-19": "Таблица развития капитала и государственного долга, строка 1694 на 11-й странице PDF. Годовой платёж включает проценты и 4 тысячи фунтов за управление."
     }
   },
   {
