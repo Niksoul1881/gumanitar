@@ -32060,5 +32060,50 @@
     "coverage": {
       "L-20": "Клипы Pacu Jalur в обзоре наблюдаемых форматов."
     }
+  },
+  {
+    "id": "L21-EXAMPLE-01",
+    "title": "Library of Congress. 2026 National Film Registry selection",
+    "kind": "Официальная публикация",
+    "url": "https://newsroom.loc.gov/news/library-names-25-films-to-the-national-film-registry-for-preservation/s/8bc55b5d-25b3-484b-86a9-bdd27594aef2?loclr=ealn",
+    "coverage": {
+      "L-21": "Отбор 25 фильмов, объявленный 9 декабря 2026 года."
+    }
+  },
+  {
+    "id": "L21-EXAMPLE-02",
+    "title": "Folger Theatre. 2026–2027 season",
+    "kind": "Театральная программа",
+    "url": "https://www.folger.edu/about-us/press/folger-theatre-announces-final-play-of-upcoming-all-shakespeare-season-the-comedy-of-errors/",
+    "coverage": {
+      "L-21": "Состав объявленного сезона и постановочные проекты."
+    }
+  },
+  {
+    "id": "L21-EXAMPLE-03",
+    "title": "UNESCO. The Literary Estate of Friedrich Nietzsche",
+    "kind": "Запись реестра",
+    "url": "https://www.unesco.org/en/memory-world/literary-estate-friedrich-nietzsche",
+    "coverage": {
+      "L-21": "Описание фонда Ницше и внесение в реестр в 2025 году."
+    }
+  },
+  {
+    "id": "L21-EXAMPLE-04",
+    "title": "Columbia Arts Initiative. 100 Years of the Schomburg Center",
+    "kind": "Карточка выставки",
+    "url": "https://artsinitiative.columbia.edu/event/polonsky-special-installation-100-years-of-the-schomburg-center/",
+    "coverage": {
+      "L-21": "Даты юбилейной экспозиции 2025–2026 годов."
+    }
+  },
+  {
+    "id": "L21-EXAMPLE-05",
+    "title": "Folgerpedia. Folger Theatre",
+    "kind": "Институциональная история",
+    "url": "https://folgerpedia.folger.edu/Folger_Theatre",
+    "coverage": {
+      "L-21": "Подтверждение постановки «Макбета» в 2008 году."
+    }
   }
 ]
