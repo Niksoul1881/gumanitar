@@ -30352,5 +30352,14 @@
     "coverage": {
       "H-15": "Преамбула, прежние местные ставки, оговорка о пшенице и различие между нормой и исполнением."
     }
+  },
+  {
+    "id": "H17-KUBEN-TRANSCRIPTS",
+    "title": "KUBEN — публикация копий капитанского журнала и протокола Fredensborg",
+    "kind": "Архивное описание",
+    "url": "https://www.kubenarendal.no/publikasjoner/fredensborgs-siste-reise/avskrift-av-protokoll-og-skipsjournal-fra-slaveskipet-fredensborg/",
+    "coverage": {
+      "H-17": "Пояснение к двум копиям, отбор деталей, утраченные машинописные страницы и нормализация текста."
+    }
   }
 ]
