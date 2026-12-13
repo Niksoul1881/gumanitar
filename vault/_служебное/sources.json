@@ -30955,5 +30955,14 @@
     "coverage": {
       "E-24": "Пункты 29–30, сравнение исходного и оставшегося срока, таблица 6, задание 18."
     }
+  },
+  {
+    "id": "E25-DONALDSON-RAILROADS-RAJ-2018",
+    "title": "Donaldson. Railroads of the Raj: Estimating the Impact of Transportation Infrastructure (2018)",
+    "kind": "Эмпирическое исследование",
+    "url": "https://dave-donaldson.com/wp-content/uploads/2018/03/Donaldson_RRRaj_AER.pdf#page=26",
+    "coverage": {
+      "E-25": "Таблица 4 и раздел V: построенные и отменённые линии, проверка отбора, таблица 6 и задание 19."
+    }
   }
 ]
