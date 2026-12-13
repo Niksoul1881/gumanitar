@@ -18337,9 +18337,9 @@
   },
   {
     "id": "F21-REV-REF-06",
-    "title": "Blake, Nosko, Tadelis. Consumer Heterogeneity and Paid Search Effectiveness, рабочая статья",
+    "title": "Blake, Nosko, Tadelis. Consumer Heterogeneity and Paid Search Effectiveness, открытая рабочая версия",
     "kind": "Исследование",
-    "url": "https://www.nber.org/system/files/working_papers/w20171/w20171.pdf",
+    "url": "https://faculty.haas.berkeley.edu/stadelis/tadelis.pdf#page=10",
     "coverage": {
       "F-21": "Таблица 1: оценка кликов до и после и с поправкой на другие поисковые площадки.",
       "O-13": "Раздел 3, таблица 1 и рисунок 2a. Отключение брендовой рекламы, сравнение площадок и переходы из обычного поиска."
@@ -18347,9 +18347,9 @@
   },
   {
     "id": "F21-REV-REF-07",
-    "title": "Blake, Nosko, Tadelis. Consumer Heterogeneity and Paid Search Effectiveness, Econometrica",
+    "title": "Blake, Nosko, Tadelis. Consumer Heterogeneity and Paid Search Effectiveness, авторская версия статьи для Econometrica",
     "kind": "Исследование",
-    "url": "https://doi.org/10.3982/ECTA12423",
+    "url": "https://faculty.haas.berkeley.edu/stadelis/BNT_ECMA_rev.pdf",
     "coverage": {
       "F-21": "Опубликованное исследование брендового и небрендового поиска и неоднородности эффекта.",
       "O-13": "Различия между группами покупателей в опытах с рекламой по небрендовым запросам."
