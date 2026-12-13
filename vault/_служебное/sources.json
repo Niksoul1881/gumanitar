@@ -21827,6 +21827,15 @@
     }
   },
   {
+    "id": "D08-OECD-NET-REPLACEMENT",
+    "title": "OECD — Net pension replacement rates: Mandatory and voluntary schemes, Pensions at a Glance 2025",
+    "kind": "данные",
+    "url": "https://www.oecd.org/en/publications/pensions-at-a-glance-2025_e40274c1-en/full-report/net-pension-replacement-rates-mandatory-and-voluntary-schemes_199626d9.html",
+    "coverage": {
+      "D-08": "Таблица 4.5, столбцы 1 для обязательных систем. Валовые и чистые модельные коэффициенты для мужчины со средней зарплатой и полной карьерой."
+    }
+  },
+  {
     "id": "D08-REV-REF-03",
     "title": "OECD — Public expenditure on pensions, Pensions at a Glance 2025",
     "kind": "данные",
