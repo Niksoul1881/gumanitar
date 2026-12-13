@@ -31164,5 +31164,41 @@
     "coverage": {
       "G-17": "Общественное обсуждение в ходе подготовки трёхгодичной оценки 2026 года."
     }
+  },
+  {
+    "id": "G18-EXAMPLE-01",
+    "title": "МОК, итоговый отчёт о Париже-2024",
+    "kind": "первоисточник",
+    "url": "https://stillmed.olympics.com/media/Documents/Olympic-Games/Paris-2024/2024-12-IOC-final-report-on-Paris-2024.pdf#page=33",
+    "coverage": {
+      "G-18": "Равное распределение квотных мест и различия в программе соревнований."
+    }
+  },
+  {
+    "id": "G18-EXAMPLE-02",
+    "title": "МОК, утверждение руководства о выражении позиции на Париже-2024",
+    "kind": "первоисточник",
+    "url": "https://www.olympics.com/ioc/news/ioc-eb-approves-one-change-of-nationality-and-guidelines-on-athlete-expression-for-paris-2024",
+    "coverage": {
+      "G-18": "Решение исполкома о руководстве для Игр в Париже."
+    }
+  },
+  {
+    "id": "G18-EXAMPLE-03",
+    "title": "Генеральная Ассамблея ООН, резолюция 80/8",
+    "kind": "первоисточник",
+    "url": "https://digitallibrary.un.org/record/4093934/files/A_RES_80_8-EN.pdf#page=1",
+    "coverage": {
+      "G-18": "Призыв к олимпийскому перемирию и дата принятия резолюции 19 ноября 2025 года."
+    }
+  },
+  {
+    "id": "G18-EXAMPLE-04",
+    "title": "Sport Integrity Australia, обзор Всемирного антидопингового кодекса",
+    "kind": "первоисточник",
+    "url": "https://www.sportintegrity.gov.au/what-we-do/anti-doping/world-anti-doping-code",
+    "coverage": {
+      "G-18": "Утверждение пересмотренного кодекса в декабре 2025 года и применение с 1 января 2027 года."
+    }
   }
 ]
