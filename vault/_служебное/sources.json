@@ -31510,5 +31510,41 @@
     "coverage": {
       "L-04": "Раздельные даты события, первого фактологического и окончательного отчётов."
     }
+  },
+  {
+    "id": "L05-EXAMPLE-01",
+    "title": "Universal Pictures, The Odyssey",
+    "kind": "Материалы дистрибьютора",
+    "url": "https://awards.universalpictures.com/the-odyssey/for-your-consideration",
+    "coverage": {
+      "L-05": "Гомер как основа сценария и сопоставление литературной и экранной формы."
+    }
+  },
+  {
+    "id": "L05-EXAMPLE-02",
+    "title": "Metropolitan Opera, Eugene Onegin",
+    "kind": "Транскрипт трансляции",
+    "url": "https://www.metopera.org/season/in-cinemas/2025-26-season/eugene-onegin/transcript/",
+    "coverage": {
+      "L-05": "Опера Чайковского в сезоне 2025/26, оформление спектакля и сцены."
+    }
+  },
+  {
+    "id": "L05-EXAMPLE-03",
+    "title": "Pulitzer Prizes, Juliana Spahr, Ars Poeticas",
+    "kind": "Материалы премии",
+    "url": "https://www.pulitzer.org/winners/juliana-spahr",
+    "coverage": {
+      "L-05": "Премия за поэзию в 2026 году и описание сборника."
+    }
+  },
+  {
+    "id": "L05-EXAMPLE-04",
+    "title": "The Booker Prizes, Audition",
+    "kind": "Материалы премии",
+    "url": "https://thebookerprizes.com/the-booker-library/books/audition",
+    "coverage": {
+      "L-05": "Короткий список 2025 года и драматический материал внутри романа."
+    }
   }
 ]
