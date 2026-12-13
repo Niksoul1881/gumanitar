@@ -33633,5 +33633,23 @@
     "coverage": {
       "M-06": "Альтернативный источник платёжной отчётности и повторная оценка динамики занятости двух групп."
     }
+  },
+  {
+    "id": "TFL-LONDON-CHARGE-MONITOR-2004",
+    "title": "Transport for London. Congestion Charging, Second Annual Impacts Monitoring Report",
+    "kind": "исследовательский отчёт",
+    "url": "https://content.tfl.gov.uk/impacts-monitoring-report-2.pdf#page=6",
+    "coverage": {
+      "M-07": "Обзор наблюдаемых изменений въездов и движения внутри центральной зоны в часы работы схемы."
+    }
+  },
+  {
+    "id": "CTS-STOCKHOLM-CHARGE-2014",
+    "title": "Jonas Eliasson. The Stockholm congestion charges: an overview",
+    "kind": "исследовательский отчёт",
+    "url": "https://www.transportportal.se/swopec/cts2014-7.pdf#page=8",
+    "coverage": {
+      "M-07": "Динамика транспорта через границу зоны по сопоставимым месяцам испытания 2006 года."
+    }
   }
 ]
