@@ -32465,5 +32465,41 @@
     "coverage": {
       "P-09": "Согласование условий коллективного урегулирования и распределения."
     }
+  },
+  {
+    "id": "UK-ARBITRATION-ACT-2025-S1",
+    "title": "UK. Arbitration Act 2025, section 1",
+    "kind": "первоисточник",
+    "url": "https://www.legislation.gov.uk/ukpga/2025/4/crossheading/applicable-law/2025-08-01?timeline=false&view=plain",
+    "coverage": {
+      "P-10": "Введённая статья 6A о праве арбитражного соглашения и условиях её действия."
+    }
+  },
+  {
+    "id": "UAE-CIVIL-TRANSACTIONS-2025-25",
+    "title": "UAE. Federal Decree by Law No. 25 of 2025, Civil Transactions Law",
+    "kind": "первоисточник",
+    "url": "https://uaelegislation.gov.ae/en/legislations/4011/download#page=2",
+    "coverage": {
+      "P-10": "Начало действия нового закона и последовательность источников в статьях 1–2."
+    }
+  },
+  {
+    "id": "UNCITRAL-CISG-STATUS",
+    "title": "UNCITRAL. Status of the CISG",
+    "kind": "первоисточник",
+    "url": "https://uncitral.un.org/en/texts/salegoods/conventions/sale_of_goods/cisg/status",
+    "coverage": {
+      "P-10": "Запись о вступлении в силу для Саудовской Аравии и заявление по части III."
+    }
+  },
+  {
+    "id": "CJEU-C537-23-SIL",
+    "title": "Court of Justice of the European Union. Società Italiana Lastre, C-537/23",
+    "kind": "первоисточник",
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A62023CJ0537",
+    "coverage": {
+      "P-10": "Условия действия асимметричной оговорки о подсудности."
+    }
   }
 ]
