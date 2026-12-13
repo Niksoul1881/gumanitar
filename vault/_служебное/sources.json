@@ -30820,5 +30820,23 @@
     "coverage": {
       "D-05": "Пересмотр прибытий и выбытий за год к июню 2025-го, предварительная оценка за год к июню 2026-го и неопределённость административного ряда RAPID."
     }
+  },
+  {
+    "id": "E14-BLOOM-INDIA-PRODUCTIVITY-2013",
+    "title": "Bloom et al. Does Management Matter? Evidence from India (2013)",
+    "kind": "Исследование",
+    "url": "https://doi.org/10.1093/qje/qjs044",
+    "coverage": {
+      "E-14": "Разделы III и V: диагностика, случайное назначение фирм, оценка пакета внедрения, таблица 6 и задание 19."
+    }
+  },
+  {
+    "id": "E14-BLOOM-INDIA-FOLLOWUP-2020",
+    "title": "Bloom et al. Do Management Interventions Last? Evidence from India (2020)",
+    "kind": "Исследование",
+    "url": "https://www.aeaweb.org/articles?id=10.1257/app.20180369",
+    "coverage": {
+      "E-14": "Повторное наблюдение за практиками через девять лет. Обсуждение устойчивости внедрения после пилота."
+    }
   }
 ]
