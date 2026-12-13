@@ -32501,5 +32501,41 @@
     "coverage": {
       "P-10": "Условия действия асимметричной оговорки о подсудности."
     }
+  },
+  {
+    "id": "NZ-ELECTION-RESULTS-2026",
+    "title": "New Zealand Electoral Commission. 2026 General Election Official Results",
+    "kind": "первоисточник",
+    "url": "https://elections.nz/media-and-news/2026/2026-general-election-official-results",
+    "coverage": {
+      "P-11": "Явка и доля зарегистрированных в разных совокупностях."
+    }
+  },
+  {
+    "id": "ODIHR-MOLDOVA-FINAL-2026",
+    "title": "ODIHR. Moldova Parliamentary Elections 2025 Final Report",
+    "kind": "первоисточник",
+    "url": "https://odihr.osce.org/news/odihr/662254",
+    "coverage": {
+      "P-11": "Кампания, порядок допуска, обжалование и организация дня голосования."
+    }
+  },
+  {
+    "id": "IDEA-GSOD-REPORT-2026",
+    "title": "International IDEA. The Global State of Democracy 2026",
+    "kind": "первоисточник",
+    "url": "https://www.idea.int/publications/catalogue/html/global-state-democracy-2026-democracy-age-conflict",
+    "coverage": {
+      "P-11": "Профиль по четырём категориям и использование версии 10."
+    }
+  },
+  {
+    "id": "VDEM-DATASET-V16-DOWNLOAD",
+    "title": "V-Dem. The V-Dem Dataset v16",
+    "kind": "данные",
+    "url": "https://www.v-dem.net/data/the-v-dem-dataset/",
+    "coverage": {
+      "P-11": "Дата выхода и гранулярность таблиц страна–год и страна–дата."
+    }
   }
 ]
