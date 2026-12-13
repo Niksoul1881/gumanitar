@@ -33522,5 +33522,14 @@
     "coverage": {
       "M-01": "Исходные частоты A–F для пересчёта результатов и распределения заявлений."
     }
+  },
+  {
+    "id": "SIMMONS-FLEXIBILITY-AUTHOR-COPY",
+    "title": "Simmons, Nelson, Simonsohn. False-Positive Psychology, копия автора",
+    "kind": "научная статья",
+    "url": "https://urisohn.com/sohn_files/wp/wordpress/wp-content/uploads/2019/01/False-Positive-Published.pdf",
+    "coverage": {
+      "M-13": "Таблица 1: как меняется частота ложных находок в симуляциях при гибкости выбора показателя и остановки. Учебная биномиальная модель в главе рассчитана отдельно."
+    }
   }
 ]
