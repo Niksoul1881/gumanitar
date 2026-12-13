@@ -31961,5 +31961,41 @@
     "coverage": {
       "L-17": "Мастер-класс Кристины Нг о звучании стихотворения в переводе."
     }
+  },
+  {
+    "id": "L18-EXAMPLE-01",
+    "title": "Film Independent. Jomo Fray on Nickel Boys",
+    "kind": "Интервью оператора",
+    "url": "https://www.filmindependent.org/blog/interview-jomo-fray-nickel-boys-cinematographer-pt-2-creating-the-pov-style/",
+    "coverage": {
+      "L-18": "Описание работы над точкой зрения и визуальной формой Nickel Boys."
+    }
+  },
+  {
+    "id": "L18-EXAMPLE-02",
+    "title": "Dolby Creator Talks. Project Hail Mary",
+    "kind": "Интервью композитора",
+    "url": "https://www.dolby.com/creator-lab/podcast/music-project-hail-mary-composer-daniel-pemberton/",
+    "coverage": {
+      "L-18": "Интервью Дэниела Пембертона о музыкальном языке фильма."
+    }
+  },
+  {
+    "id": "L18-EXAMPLE-03",
+    "title": "BFI. 68mm films added to UNESCO register",
+    "kind": "Архивная публикация",
+    "url": "https://www.bfi.org.uk/news/bfi-68mm-films-added-unesco-international-memory-world-register",
+    "coverage": {
+      "L-18": "Архивная коллекция раннего кино и её включение в реестр в апреле 2025 года."
+    }
+  },
+  {
+    "id": "L18-EXAMPLE-04",
+    "title": "W3C WAI. Description of Visual Information",
+    "kind": "Методическое руководство",
+    "url": "https://www.w3.org/WAI/media/av/description/",
+    "coverage": {
+      "L-18": "Подходы к передаче значимой визуальной информации в записи."
+    }
   }
 ]
