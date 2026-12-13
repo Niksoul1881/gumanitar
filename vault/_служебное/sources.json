@@ -31862,5 +31862,32 @@
     "coverage": {
       "L-14": "Перевод Кирстен Лодж и дополнительные материалы издания."
     }
+  },
+  {
+    "id": "L15-EXAMPLE-01",
+    "title": "Hoover Institution. Doktor Zhivago manuscript",
+    "kind": "Архивная карточка",
+    "url": "https://digitalcollections.hoover.org/objects/8367/doktor-zhivago-ink-holograph-manuscript-blue-file",
+    "coverage": {
+      "L-15": "Каталожное описание рукописи и условия просмотра цифрового образа."
+    }
+  },
+  {
+    "id": "L15-EXAMPLE-02",
+    "title": "University of Toronto. Soviet Samizdat Periodicals",
+    "kind": "Научный каталог",
+    "url": "https://samizdat.library.utoronto.ca/",
+    "coverage": {
+      "L-15": "Каталог около 300 названий за 1956–1986 годы и пределы охвата."
+    }
+  },
+  {
+    "id": "L15-EXAMPLE-04",
+    "title": "Libri Prohibiti. About us",
+    "kind": "Архивный путеводитель",
+    "url": "https://www.libpro.cz/en/about-us/",
+    "coverage": {
+      "L-15": "Описание чешской и словацкой самиздатской периодики 1948–1989 годов."
+    }
   }
 ]
