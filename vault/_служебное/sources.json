@@ -7625,11 +7625,11 @@
   },
   {
     "id": "F04-REF-03",
-    "title": "www.earlymoderntexts.com descartes1641.pdf",
-    "kind": "Источник",
+    "title": "Рене Декарт. Meditations on First Philosophy, английская адаптация Джонатана Беннета",
+    "kind": "Адаптация первичного текста",
     "url": "https://www.earlymoderntexts.com/assets/pdfs/descartes1641.pdf",
     "coverage": {
-      "F-04": "Картезианское сомнение, когито и скептицизм."
+      "F-04": "Первые два «Размышления»: довод сна, момент Cogito на странице 5 PDF и пример воска; образцы к заданиям 15 и 20."
     }
   },
   {
@@ -31055,6 +31055,15 @@
     "url": "https://www.newyorkfed.org/newsevents/news/research/2024/20240708",
     "coverage": {
       "E-31": "Разное направление годовых и трёхлетних ожиданий за июнь 2024 года."
+    }
+  },
+  {
+    "id": "F04-DESCARTES-COGITO-BENNETT-P5",
+    "title": "Рене Декарт. Второе «Размышление», начало (адаптация Джонатана Беннета)",
+    "kind": "Адаптация первичного текста",
+    "url": "https://www.earlymoderntexts.com/assets/pdfs/descartes1641.pdf#page=5",
+    "coverage": {
+      "F-04": "Прямой переход к утверждению о существовании в момент мысли и к вопросу о природе мыслящего."
     }
   }
 ]
