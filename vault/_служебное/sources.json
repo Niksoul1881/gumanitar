@@ -15302,7 +15302,7 @@
     "kind": "карточка набора и таблицы цен",
     "url": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/world-bank-commodities-price-data-the-pink-sheet",
     "coverage": {
-      "H-36": "Исторический годовой файл CMO-Historical-Data-Annual.xlsx, ряд Crude oil, average. Он измеряет мировой нефтяной ориентир, а не экспортную выручку СССР.",
+      "H-36": "Исторический годовой файл CMO-Historical-Data-Annual.xlsx, ряд Crude oil, average. Он измеряет мировой нефтяной ориентир, а не экспортную выручку СССР. Десять значений за 1982–1991 годы сверены с CMO-Historical-Data-Annual: Annual Prices (Nominal), Crude oil, average.",
       "E-30": "Исторический годовой файл CMO-Historical-Data-Annual.xlsx. Сравнение Brent, WTI и Dubai и отдельных региональных ориентиров природного газа."
     }
   },
@@ -15375,7 +15375,7 @@
     "kind": "источник главы H-36",
     "url": "https://yeltsin.ru/uploads/upload/2019/11/28/izv_03_27_91_osr.pdf#page=3",
     "coverage": {
-      "H-36": "Ссылка в H-36: Официальное сообщение Центральной комиссии, «Известия», 27 марта, с. 3"
+      "H-36": "Официальная сводка, с. 3. Общесоюзные итоги и строка Украинской ССР сопоставляются с явными знаменателями. В том же источнике указана явка 80,0 % от списочного числа."
     }
   },
   {
