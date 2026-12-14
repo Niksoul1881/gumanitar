@@ -22116,11 +22116,11 @@
   },
   {
     "id": "D15-REV-REF-05",
-    "title": "NSIDC — Arctic sea ice extent levels off; 2024 minimum set",
+    "title": "NSIDC — 2025 Arctic sea ice minimum, Table 1 and revision note",
     "kind": "Данные",
-    "url": "https://nsidc.org/sea-ice-today/analyses/arctic-sea-ice-extent-levels-2024-minimum-set",
+    "url": "https://nsidc.org/sea-ice-today/analyses/2025-arctic-sea-ice-minimum-squeezes-ten-lowest-minimums",
     "coverage": {
-      "D-15": "Годовые минимумы протяжённости морского льда 2024 и 2012 годов."
+      "D-15": "Пересмотр минимума за 2024 год с 4,28 до 4,25 млн км² и сопоставление с минимумом 2012 года."
     }
   },
   {
