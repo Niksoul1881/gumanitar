@@ -13,13 +13,18 @@ def get(url):
 assert len(sys.argv) in (1,3)
 if len(sys.argv)==3:
     raw=Path(sys.argv[1]).read_bytes()
-    mapping=json.loads(Path(sys.argv[2]).read_bytes())
+    lookup=json.loads(Path(sys.argv[2]).read_bytes())
 else:
     raw=get(TS)
     lookup=json.loads(get(LOOKUP))
+
+if "features" in lookup:
     assert not lookup.get("exceededTransferLimit") and not lookup.get("error")
-    records=[x["attributes"] for x in lookup["features"]]
-    mapping={r["LAD21CD"]:(r["RGN21CD"],r["RGN21NM"]) for r in records}
+    records=[feature["attributes"] for feature in lookup["features"]]
+    mapping={record["LAD21CD"]:(record["RGN21CD"],record["RGN21NM"]) for record in records}
+else:
+    assert not lookup.get("error")
+    mapping=lookup
 assert len(mapping)==309
 groups=collections.defaultdict(collections.Counter)
 seen=set()
