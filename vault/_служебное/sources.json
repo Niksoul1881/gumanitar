@@ -30696,7 +30696,6 @@
     "url": "https://digitallibrary.un.org/record/668572",
     "kind": "официальное решение международной организации",
     "coverage": {
-      "H-33": "Дата голосования о приёме Ганы в ООН 8 марта 1957 года, отдельно от даты независимости.",
       "O-06": "Дата принятия Ганы в ООН и отличие членства от независимости."
     }
   },
@@ -34154,6 +34153,24 @@
     "url": "https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_50m_rivers_lake_centerlines.geojson",
     "coverage": {
       "X-01": "Исходный слой осевых линий для выбранных рек на рисунке 1."
+    }
+  },
+  {
+    "id": "H33-UN-GHANA-RESOLUTION-PDF",
+    "title": "Генеральная Ассамблея ООН · резолюция 1118 (XI) о приёме Ганы",
+    "kind": "первичный документ",
+    "url": "https://digitallibrary.un.org/nanna/record/208000/files/A_RES_1118%28XI%29-EN.pdf?registerDownload=1&version=1&withMetadata=0&withWatermark=0#page=2",
+    "coverage": {
+      "H-33": "Английский текст резолюции, печатная с. 60, вторая страница PDF. Решение Генеральной Ассамблеи о приёме Ганы от 8 марта 1957 года."
+    }
+  },
+  {
+    "id": "H33-UN-GHANA-APPLICATION-1957",
+    "title": "ООН. Телеграмма правительства Ганы о вступлении, 6 марта 1957 года",
+    "kind": "первичный документ",
+    "url": "https://digitallibrary.un.org/record/842742/files/A_3566-EN.pdf#page=1",
+    "coverage": {
+      "H-33": "Документ A/3566. Телеграмма Кваме Нкрумы с заявкой Ганы от 6 марта, до решения Генеральной Ассамблеи о приёме."
     }
   }
 ]
