@@ -2223,7 +2223,9 @@ function bookCard(b, full){
     if(notes.length){
      const passages=el('ul','');
      for(const [chapter,note] of notes){
-      passages.append(el('li',chapter+' · '+note));
+      const passage=el('li','');
+      passage.append(topicLink(chapter,chapter),document.createTextNode(' · '+note));
+      passages.append(passage);
      }
      item.append(passages);
     }
