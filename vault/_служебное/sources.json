@@ -22321,7 +22321,7 @@
     "id": "R07-REV-REF-03",
     "title": "Sayfi и соавторы — A multimethods randomized trial of plain language recommendations",
     "kind": "Научная работа",
-    "url": "https://pure.amsterdamumc.nl/ws/portalfiles/portal/156412145/A-multimethods-randomized-trial-found-that-plain-language-versions-improved-adults-understanding-of-health-recommendatio.pdf#page=7",
+    "url": "https://pure.amsterdamumc.nl/ws/portalfiles/portal/156412145/A-multimethods-randomized-trial-found-that-plain-language-versions-improved-adults-understanding-of-health-recommendatio.pdf#page=8",
     "coverage": {
       "R-07": "Тест понимания двух текстов, различия в процентных пунктах и интервалы неопределённости."
     }
@@ -30449,10 +30449,19 @@
     }
   },
   {
-    "id": "R07-SAYFI-OUTCOME-METHOD",
-    "title": "Sayfi и соавторы — процедура и исходы исследования, с. 4 PDF",
+    "id": "R07-SAYFI-KEY-FINDINGS",
+    "title": "Sayfi и соавторы — сводка ключевых результатов, с. 4 PDF",
     "kind": "Научная работа",
     "url": "https://pure.amsterdamumc.nl/ws/portalfiles/portal/156412145/A-multimethods-randomized-trial-found-that-plain-language-versions-improved-adults-understanding-of-health-recommendatio.pdf#page=4",
+    "coverage": {
+      "R-07": "Сводка приводит 18,9 для рекомендации ВОЗ. В разделе 3.2 приведено 19,8."
+    }
+  },
+  {
+    "id": "R07-SAYFI-OUTCOME-METHOD",
+    "title": "Sayfi и соавторы — процедура и исходы исследования, с. 5 PDF",
+    "kind": "Научная работа",
+    "url": "https://pure.amsterdamumc.nl/ws/portalfiles/portal/156412145/A-multimethods-randomized-trial-found-that-plain-language-versions-improved-adults-understanding-of-health-recommendatio.pdf#page=5",
     "coverage": {
       "R-07": "Приём измерения понимания по семи вопросам и отличия от намерений и реального поведения."
     }
