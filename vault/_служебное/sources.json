@@ -21678,7 +21678,7 @@
     "kind": "справка",
     "url": "https://data.un.org/legacy/en/more/technicalnotes.html",
     "coverage": {
-      "D-05": "Середина года, страна рождения и использование гражданства при отсутствии данных о рождении."
+      "D-05": "Раздел International migrant stock. Середина года, страна рождения, использование гражданства при отсутствии таких данных и знаменатель доли в населении."
     }
   },
   {
@@ -21696,7 +21696,7 @@
     "kind": "данные",
     "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/internationalmigration/bulletins/longterminternationalmigrationprovisional/yearendingjune2025",
     "coverage": {
-      "D-05": "Сводка и разделы 4, 9 и 10: два периода до июня, правило 12 месяцев и округление."
+      "D-05": "Разделы 3–5, 9 и 10. Периоды до июня, правило 12 месяцев, оценки прибытий, выбытий и сальдо по группам гражданств, независимое округление."
     }
   },
   {
