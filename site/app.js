@@ -1056,7 +1056,23 @@ function appendBlockReadingText(parent,text,outline){
 }
 
 let readingTableCaptionId=0;
-function renderReading(markdown, out=$('reading'), outline=null){
+function renderReading(markdown,out=$('reading'),outline=null){
+ const blocks=readingBlocks(markdown,out,outline);
+ while(!blocks.next().done){}
+}
+async function renderReadingInBatches(markdown,out,outline,current){
+ const blocks=readingBlocks(markdown,out,outline);
+ let started=performance.now();
+ while(!blocks.next().done){
+  if(performance.now()-started<7)continue;
+  if(window.scheduler?.yield)await window.scheduler.yield();
+  else await new Promise(resolve=>setTimeout(resolve,0));
+  if(!current())return false;
+  started=performance.now();
+ }
+ return current();
+}
+function* readingBlocks(markdown,out,outline){
  if(outline)dismissTermHint();
  let termCount=0, openSidenote=null;
  out.replaceChildren();
@@ -1081,6 +1097,7 @@ function renderReading(markdown, out=$('reading'), outline=null){
  let listKind='', captionTable=null;
  let practice=false, question='', prose='', exerciseCount=0, figureCount=0, pendingFigure=null;
  for(const raw of lines){
+  yield;
   let line=raw.trim();
   const isCaption=!!pendingFigure&&/^\*?(?:Рис\.|Рисунок|Схема)\s*\d+/i.test(line);
   if(line&&!isCaption)pendingFigure=null;
@@ -2587,7 +2604,7 @@ function chapter(initial=false){
   return;
  }
  const current=()=>view===lessonView&&currentMode==='chapter'&&active===r.id;
- const show=text=>{
+ const show=async text=>{
   if(!current())return;
   const retryFocused=retry&&document.activeElement===retry;
   // The direct page already painted its opening paragraph. Keep that node
@@ -2595,7 +2612,7 @@ function chapter(initial=false){
   const openingNode=staticReader?reading.firstElementChild:null;
   if(openingNode?.tagName==='P'){
    const content=document.createDocumentFragment();
-   renderReading(text,content,outline);
+   if(!await renderReadingInBatches(text,content,outline,current))return;
    const fullOpening=content.firstElementChild;
    if(fullOpening?.tagName==='P'&&openingNode.isEqualNode(fullOpening)){
     fullOpening.remove();
