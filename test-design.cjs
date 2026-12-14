@@ -9,12 +9,12 @@ const root=path.resolve(__dirname,'site');
 const mime={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.css':'text/css; charset=utf-8','.svg':'image/svg+xml','.woff2':'font/woff2','.png':'image/png','.jpg':'image/jpeg','.webmanifest':'application/manifest+json'};
 const screens=[
  ['home','/','!!document.querySelector("#topics article")'],
- ['area','/area/E.html','document.querySelector("#area-steps").children.length>0'],
+ ['area','/area/E.html','(document.querySelector("#area-steps")?.children.length||0)>0'],
  ['reader','/read/E-01.html','document.querySelectorAll(".chapter-quiz").length===3'],
  ['review','/#practice-E-01','!!document.querySelector(".review-flashcard")'],
  ['progress','/#progress','document.querySelectorAll(".area-progress-ring").length===14'],
  ['atlas','/#atlas','document.querySelectorAll("#atlas-indicator option").length===4'],
- ['graph','/#graph','!document.querySelector("#graph").hidden'],
+ ['graph','/#graph','document.querySelector("#graph")?.hidden===false'],
  ['route','/#week-12','document.querySelectorAll(".route-week").length===12'],
  ['weekly-practice','/#week-8','!!document.querySelector("#week-8 > details > summary")'],
  ['thinker','/#person-locke','!!document.querySelector("#people-list .person-card")'],
@@ -79,7 +79,7 @@ async function main(){
    return reply.result.value;
   };
   const until=async expr=>{
-   for(let i=0;i<100;i++){if(await evaluate(expr))return;await delay(60);}
+   for(let i=0;i<100;i++){if(await evaluate('document.readyState!=="loading"&&('+expr+')'))return;await delay(60);}
    throw Error(expr);
   };
   if(process.env.DESIGN_CAPTURE_DIR){
@@ -427,7 +427,7 @@ async function main(){
   for(const [done,next] of [[null,'O-09'],['O-09','O-10'],['O-10','E-01']]){
    if(done){
     await send('Page.navigate',{url:origin+'/read/'+done+'.html?mark-foundation=1'});
-    await until('!document.querySelector("#read").hidden && !!document.querySelector("#reading h2")');
+    await until('document.querySelector("#read")?.hidden===false && !!document.querySelector("#reading h2")');
     await evaluate('document.querySelector("#read").click()');
     assert(await evaluate('JSON.parse(localStorage.getItem("eg-read"))['+JSON.stringify(done)+']===true'));
    }

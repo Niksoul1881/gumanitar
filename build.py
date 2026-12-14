@@ -517,10 +517,25 @@ if home_cover:
     if new_home != raw_home:
         home_path.write_text(new_home, encoding="utf-8")
 
+entry_path = root / "reader-entry.js"
+entry_source = entry_path.read_text(encoding="utf-8").strip()
+entry_pattern = r'<script data-reader-boot data-scripts="[^"]+">.*?</script>'
+legacy_entry = '<script defer src="catalogue.js"></script><script defer src="app.js"></script>'
+
+def reader_entry(prefix=""):
+    scripts = f"{prefix}catalogue.js {prefix}app.js"
+    return f'<script data-reader-boot data-scripts="{scripts}">{entry_source}</script>'
+
 hero_marker = r"<!-- constellation:start -->.*?<!-- constellation:end -->"
 home_path = site_dir / "index.html"
 raw_home = home_path.read_text(encoding="utf-8")
-new_home = re.sub(hero_marker, lambda _: "<!-- constellation:start -->" + home_constellation() + "<!-- constellation:end -->", raw_home, count=1)
+if re.search(entry_pattern, raw_home, re.S):
+    home_with_entry = re.sub(entry_pattern, lambda _: reader_entry(), raw_home, count=1, flags=re.S)
+elif legacy_entry in raw_home:
+    home_with_entry = raw_home.replace(legacy_entry, reader_entry(), 1)
+else:
+    raise ValueError("Missing home reader entry")
+new_home = re.sub(hero_marker, lambda _: "<!-- constellation:start -->" + home_constellation() + "<!-- constellation:end -->", home_with_entry, count=1)
 area_map_pattern = r'(<div id="area-map" aria-label="Области знаний">).*?(</div>)'
 new_home = re.sub(area_map_pattern, lambda m: m[1]+home_area_tiles()+m[2], new_home, count=1)
 new_home = re.sub(r'(<p id="hero-stats" class="hero-stats">).*?(</p>)',
@@ -529,7 +544,8 @@ new_home = re.sub(r'(<p id="continue-context" class="continue-context">).*?(</p>
                   lambda m: m[1]+escape(records["O-01"]["title"])+m[2], new_home, count=1)
 if new_home != raw_home:
     home_path.write_text(new_home, encoding="utf-8")
-page_template = re.sub(cover_marker, "", new_home, count=1)
+page_template = re.sub(entry_pattern, lambda _: reader_entry("../"), new_home, count=1, flags=re.S)
+page_template = re.sub(cover_marker, "", page_template, count=1)
 page_template = re.sub(hero_marker, "", page_template, count=1)
 page_template = re.sub(area_map_pattern, r"\1\2", page_template, count=1)
 page_template = page_template.replace('<a id="open-map" href="#area-map-title">Открыть карту областей ↓</a>',
@@ -724,7 +740,7 @@ for id, text in sorted(chapters.items()):
     if len(re.findall(r"^## ", text, re.M)) >= 2:
         html = html.replace('aria-controls="reader-outline-sheet" aria-expanded="false" hidden>', 'aria-controls="reader-outline-sheet" aria-expanded="false" disabled>', 1)
     html = html.replace('<div id="reading">', f'<div id="reading"><p>{preview_inline(static_opening)}</p>{preview_summary(text)}<noscript><p>Для чтения полной главы включи JavaScript.</p></noscript>', 1)
-    entry_script = '<script defer src="../catalogue.js">'
+    entry_script = '<script data-reader-boot'
     preload = f'<link rel="preload" href="../{lesson_index[id]}" as="script" fetchpriority="low">'
     if entry_script not in html:
         raise ValueError(f"Missing reader entry script: {id}")

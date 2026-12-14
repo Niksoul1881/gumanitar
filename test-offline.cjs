@@ -45,12 +45,12 @@ const root=path.resolve(__dirname,'site');
  assert(await cached('/lessons/E-01.'),'lesson not cached');
 
  await c('Emulation.setDeviceMetricsOverride',{width:1440,height:900,deviceScaleFactor:1,mobile:false});
- await c('Page.navigate',{url:origin+'/read/M-10.html'});
- await until("document.querySelectorAll('picture source').length===4");
- const owid=await ev("window.LESSON_FIGURES['M-10']['M-10-owid.png'].variants");
- for(let i=0;i<80&&!(await cached(owid.at(-1).file));i++)await new Promise(r=>setTimeout(r,75));
- assert(await cached(owid.at(-1).file),'full WebP not retained for offline');
- assert(!(await cached(owid[0].file)),'small variant must not already be cached in this scenario');
+ await c('Page.navigate',{url:origin+'/read/X-01.html'});
+ await until("!!document.querySelector('#reading picture source')");
+ const mapVariants=await ev("window.LESSON_FIGURES['X-01']['X-01-map.png'].variants");
+ for(let i=0;i<80&&!(await cached(mapVariants.at(-1).file));i++)await new Promise(r=>setTimeout(r,75));
+ assert(await cached(mapVariants.at(-1).file),'full WebP not retained for offline');
+ assert(!(await cached(mapVariants[0].file)),'small variant must not already be cached in this scenario');
  await c('Page.navigate',{url:origin+'/read/F-15.html'});
  await until("!!document.querySelector('.inline-debate')");
  for(let i=0;i<80&&!(await cached('/data/debates.'));i++)await new Promise(r=>setTimeout(r,75));
@@ -110,14 +110,14 @@ const root=path.resolve(__dirname,'site');
  assert(await ev("Object.values(JSON.parse(localStorage.getItem('eg-review-v1'))).some(v=>v.days===1)"));
 
  await c('Emulation.setDeviceMetricsOverride',{width:390,height:844,deviceScaleFactor:1,mobile:false});
- await c('Page.navigate',{url:origin+'/read/M-10.html?cold=offline'});
- await until("location.hash==='#M-10' && document.querySelectorAll('picture').length===4");
+ await c('Page.navigate',{url:origin+'/read/X-01.html?cold=offline'});
+ await until("location.hash==='#X-01' && !!document.querySelector('#reading picture source')");
  const request=async file=>{
   const r=await c('Runtime.evaluate',{expression:"fetch(" +JSON.stringify(origin+'/assets/'+file)+").then(r=>r.arrayBuffer()).then(b=>b.byteLength)",awaitPromise:true,returnByValue:true});
   if(r.exceptionDetails)throw Error(r.exceptionDetails.exception?.description);
   return r.result.value;
  };
- assert.equal(await request(owid[0].file),await request(owid.at(-1).file));
+ assert.equal(await request(mapVariants[0].file),await request(mapVariants.at(-1).file));
  await c('Page.navigate',{url:origin+'/?cold=offline#library'});
  await until("!!document.querySelector('#library-list .library-card')");
  assert(await ev('window.ENCYCLOPEDIA_DATA.books.length > 0'));

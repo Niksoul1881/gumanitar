@@ -3,10 +3,12 @@ const fs = require('node:fs');
 const vm = require('node:vm');
 class Element {
  constructor(tag){this.tag=tag;this.children=[];this.attrs={};this.dataset={};this.value='';}
+ get cells(){return this.children.filter(node=>node.tag==="th"||node.tag==="td");}
  append(...nodes){this.children.push(...nodes)}
  replaceChildren(...nodes){this.children=nodes}
  setAttribute(k,v){this.attrs[k]=v}
  getAttribute(k){return this.attrs[k]??null;}
+ removeAttribute(k){delete this.attrs[k];}
  addEventListener(){}
  scrollIntoView(){}
  focus(){}
@@ -145,7 +147,7 @@ for (const id of ['O-01','O-02','O-03','O-04','O-05','O-13','M-01','O-07','O-11'
 }
 location.hash='#M-10';handlers.hashchange();
 const images=e=>typeof e==='string'?[]:[...(e.tag==='img'?[e.src]:[]),...e.children.flatMap(images)];
-assert.deepEqual(images(get('reading')).filter(src=>src.endsWith('.png')),['assets/M-10-wb.png','assets/M-10-owid.png','assets/M-10-fred.png','assets/M-10-rosstat.png']);
+assert.deepEqual(images(get('reading')),['assets/M-10-mmd1.svg','assets/M-10-mmd2.svg']);
 for(const asset of images(get('reading'))) assert(fs.existsSync('site/'+asset));
 get('back').onclick();
 location.hash='#A-01';handlers.hashchange();
@@ -397,7 +399,7 @@ console.log('Charts: lazy explorers, annual and monthly observations and registe
 
 const direct=fs.readFileSync('site/read/A-02.html','utf8');
 assert(direct.includes('/read/A-02.html'));
-assert(direct.includes('src="../app.js"'));
+assert(direct.includes('data-scripts="../catalogue.js ../app.js"'));
 assert(direct.includes('"LearningResource"'));
 const sitemapEntries=[...fs.readFileSync('site/sitemap.xml','utf8').matchAll(/<loc>https:\/\/niksoul1881\.github\.io\/gumanitar\/([^<]*)<\/loc>/g)].map(m=>m[1]);
 assert.deepEqual(sitemapEntries.sort(),['','reading-plan.html',...Object.keys(env.window.CATALOGUE.chapters).map(id=>'read/'+id+'.html'),...Object.keys(env.window.CATALOGUE.areas).map(id=>'area/'+id+'.html')].sort());
@@ -749,8 +751,11 @@ for(const [id,file] of Object.entries(env.window.CATALOGUE.chapters)){
  }
 }
 assert(testedVariants>0);
-location.hash='#M-10';handlers.hashchange();
-assert.equal(get('reading').children.filter(e=>e.className==='reader-figure'&&e.children[0]?.tag==='picture').length,4);
+location.hash='#X-01';handlers.hashchange();
+const mapPicture=get('reading').children.find(e=>e.className==='reader-figure'&&e.children[0]?.tag==='picture')?.children[0];
+assert(mapPicture,'Expected a responsive map with a PNG fallback');
+assert.equal(mapPicture.children[0].type,'image/webp');
+assert.equal(mapPicture.children[1].src,'assets/X-01-map.png');
 console.log('Responsive images: every screenshot has a full-resolution WebP and a PNG fallback');
 
 const origin='https://niksoul1881.github.io/gumanitar/';

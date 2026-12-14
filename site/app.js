@@ -3177,7 +3177,11 @@ function prepareHome(){
  else render();
 }
 const boot=()=>{
- const run=()=>{chapter(true);if(currentMode==='catalogue')prepareHome();};
+ const run=()=>{
+  chapter(true);
+  if(currentMode==='catalogue')prepareHome();
+  document.dispatchEvent?.(new Event('encyclopedia-ready'));
+ };
  if(directChapter()&&!location.hash&&$('chapter').dataset.staticReader!==undefined&&typeof requestAnimationFrame==='function'){
   requestAnimationFrame(()=>requestAnimationFrame(run));
  }else run();

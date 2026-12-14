@@ -31,11 +31,14 @@ function checkReaderBudget(root=path.join(__dirname,'site')){
    const attrs=tag.slice(0,tag.indexOf('>'));
    if(/\btype=["']application\/ld\+json["']/i.test(attrs))continue;
    const src=attrs.match(/\bsrc\s*=\s*["']([^"']+)["']/i)?.[1];
-   if(src){
-    assert(!/^(?:[a-z][a-z\d+.-]*:|\/)/i.test(src),'Unbudgeted external script: '+src);
-    files.add(path.resolve(path.dirname(htmlFile),src.split(/[?#]/,1)[0]));
+   const entries=attrs.match(/\bdata-scripts="([^"]+)"/)?.[1];
+   if(entries)assert.equal(entries,'../catalogue.js ../app.js');
+   for(const script of src?[src]:entries?.split(' ')||[]){
+    assert(!/^(?:[a-z][a-z\d+.-]*:|\/)/i.test(script),'Unbudgeted external script: '+script);
+    files.add(path.resolve(path.dirname(htmlFile),script.split(/[?#]/,1)[0]));
     external++;
-   }else if(body.trim())inline+=gzipSync(body).length;
+   }
+   if(!src&&body.trim())inline+=gzipSync(body).length;
   }
   assert(external>0,'Missing reader entry scripts: '+id);
   const bytes=[...files].reduce((n,f)=>n+size(f),inline);
