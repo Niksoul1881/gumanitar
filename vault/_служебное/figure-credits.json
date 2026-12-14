@@ -4171,5 +4171,19 @@
         "url": "https://www.metmuseum.org/hubs/open-access"
       }
     ]
+  },
+  "X-13.svg": {
+    "kind": "data-figure",
+    "credit": "ЕЦБ, длинные ставки для целей конвергенции. Годовые средние и оформление графика выполнены авторами проекта. Для Греции в 2015 году использовано 11 месячных наблюдений.",
+    "url": "https://data.ecb.europa.eu/data/data-categories/financial-markets-and-interest-rates/interest-rate-statistics-convergence-purposes/long-term-interest-rates?layerType=AL",
+    "license": "Исходные ряды предоставлены ЕЦБ. ЕЦБ требует указывать источник и явно отмечать перерасчёт. Условия источника относятся к данным.",
+    "rightsUrl": "https://www.ecb.europa.eu/services/using-our-site/disclaimer/html/index.en.html#copyright",
+    "rightsScope": "source-only",
+    "references": [
+      {
+        "label": "Условия повторного использования статистики ЕСЦБ",
+        "url": "https://www.ecb.europa.eu/stats/ecb_statistics/governance_and_quality_framework/html/usage_policy.en.html"
+      }
+    ]
   }
 }

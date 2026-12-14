@@ -10547,7 +10547,7 @@
     "kind": "набор данных",
     "url": "https://data.ecb.europa.eu/data/data-categories/financial-markets-and-interest-rates/interest-rate-statistics-convergence-purposes/long-term-interest-rates?layerType=AL",
     "coverage": {
-      "X-13": "Месячные ряды IRS.M.{GR,ES,DE}.L.L40.CI.0000.EUR.N.Z за 2007–2016 годы и простые годовые средние из доступных месяцев."
+      "X-13": "Месячные ряды IRS.M.{GR,ES,DE}.L.L40.CI.0000.EUR.N.Z за 2007–2016 годы. На рисунке 2 показаны средние по 12 месяцам, кроме Греции в 2015 году, где учтено 11 наблюдений."
     }
   },
   {
@@ -34080,6 +34080,15 @@
     "url": "https://www.econlib.org/library/Smith/smWN.html?chapter_num=6",
     "coverage": {
       "E-31": "Отдельный вопрос о пределах специализации: размер рынка определяет, насколько узкое ремесло может окупаться за счёт обмена."
+    }
+  },
+  {
+    "id": "ECB-COPYRIGHT-TERMS",
+    "title": "ЕЦБ. Условия использования материалов",
+    "kind": "условия использования",
+    "url": "https://www.ecb.europa.eu/services/using-our-site/disclaimer/html/index.en.html#copyright",
+    "coverage": {
+      "X-13": "Раздел Copyright. Указание источника и обозначение публикации изменённых данных."
     }
   }
 ]
