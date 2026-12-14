@@ -821,8 +821,12 @@ function figureFor(filename, alt, number){
    evidence.append(el('span',credit.kind==='capture'?'Снимок интерфейса.':'Цифровая репродукция.'));
    origin(credit.credit,credit.url);
   }else if(credit.kind==='data-figure'){
-   evidence.append(el('span','Источник данных для рисунка'));
-   origin(credit.credit,credit.url);
+   if(sameLicense){
+    evidence.append(el('span',credit.credit));
+   }else{
+    evidence.append(el('span','Источник данных для рисунка'));
+    origin(credit.credit,credit.url);
+   }
   }else{
    evidence.append(el('span',credit.credit));
    if(!sameLicense)origin(credit.kind==='illustrative'&&!credit.license?'Источник или история файла':'Источник иллюстрации',credit.url);
@@ -1518,9 +1522,25 @@ $('lesson-focus').onclick=()=>{
   const box=block.getBoundingClientRect();
   return box.height>0&&box.bottom>=line&&box.top<window.innerHeight;
  })||reading;
- const before=anchor.getBoundingClientRect().top;
+ const bounds=anchor.getBoundingClientRect();
+ const x=bounds.left+Math.min(bounds.width*.4,140);
+ let textAnchor;
+ if(anchor!==reading&&bounds.top<line&&bounds.bottom>line){
+  textAnchor=document.caretRangeFromPoint?.(x,line);
+  if(!textAnchor&&document.caretPositionFromPoint){
+   const caret=document.caretPositionFromPoint(x,line);
+   if(caret){
+    textAnchor=document.createRange();
+    textAnchor.setStart(caret.offsetNode,caret.offset);
+    textAnchor.collapse(true);
+   }
+  }
+  if(textAnchor&&(!anchor.contains(textAnchor.startContainer)||!textAnchor.getClientRects().length))textAnchor=null;
+ }
+ const target=textAnchor||anchor;
+ const before=target.getBoundingClientRect().top;
  focusMode=!focusMode;applyFocus();
- window.scrollBy({top:anchor.getBoundingClientRect().top-before,behavior:'instant'});
+ window.scrollBy({top:target.getBoundingClientRect().top-before,behavior:'instant'});
  markFocusBlock();scheduleMeasure();
 };
 const opens=new Map(d.records.map(r=>[r.id,[]]));

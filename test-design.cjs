@@ -330,9 +330,15 @@ async function main(){
    await send('Input.dispatchKeyEvent',{type:'keyUp',...data});
   };
   await evaluate("document.querySelectorAll('#reading > p')[4].scrollIntoView({block:'center',behavior:'instant'})");
-  const point=await evaluate("Array.from(document.querySelector('#reading').children).findIndex(e=>{const r=e.getBoundingClientRect();return r.height>0&&r.bottom>=innerHeight*.42&&r.top<innerHeight})");
-  assert(point>0);
-  const position="document.querySelector('#reading').children["+point+"].getBoundingClientRect().top";
+  assert(await evaluate(`(()=>{
+   const reader=document.querySelector('#reading');
+   const y=innerHeight*.42;
+   const rect=reader.getBoundingClientRect();
+   const x=rect.left+Math.min(rect.width*.4,140);
+   window.focusTestPosition=document.caretRangeFromPoint(x,y);
+   return !!window.focusTestPosition && reader.contains(window.focusTestPosition.startContainer);
+  })()`));
+  const position="window.focusTestPosition.getBoundingClientRect().top";
   const before=await evaluate(position);
   await evaluate("document.querySelector('#lesson-focus').click()");
   assert(await evaluate("document.querySelector('#lesson-focus').getAttribute('aria-pressed')==='true'"));

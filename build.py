@@ -320,6 +320,10 @@ with (root / "figure-inventory.csv").open("w", encoding="utf-8", newline="") as 
         kind = credit.get("kind") or ("data-chart" if chart else "mermaid" if name in generated_figures else "needs-review")
         source = credit.get("url") or " ".join(
             source_by_id[source_id]["url"] for source_id in chart.get("sources", []))
+        rights_url = credit.get("rightsUrl", "")
+        if kind == "data-figure" and re.match(r"^https://creativecommons\.org/(?:licenses|publicdomain)/", source, re.I):
+            rights_url = rights_url or source
+            source = " ".join(f"read/{chapter}.html" for chapter in sorted(figure_chapters[name]))
         license_text = credit.get("license", "")
         inherited = "как у главы" in license_text.casefold()
         specific_part = bool(re.search(r"natural earth|public domain|общественное достояние|open government licence",
@@ -328,7 +332,7 @@ with (root / "figure-inventory.csv").open("w", encoding="utf-8", newline="") as 
         partial = source_only or (inherited and specific_part) or "условия для цифровой копии не указаны" in license_text
         rights_status = "partial" if partial else "specified" if license_text and not inherited else "not-recorded"
         writer.writerow([name, " ".join(sorted(figure_chapters[name])), kind, credit.get("credit", ""), source,
-                         license_text if rights_status != "not-recorded" else "", credit.get("rightsUrl", ""), rights_status])
+                         license_text if rights_status != "not-recorded" else "", rights_url, rights_status])
 lesson_dir = root / "site/lessons"
 lesson_dir.mkdir(exist_ok=True)
 lesson_index = {}
