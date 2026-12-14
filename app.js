@@ -2660,6 +2660,15 @@ function buildRoute(){
   }
   card.append(el('h3',label),list);
  }
+ if(w.week===10){
+  card.append(linkedText('Порядок чтения: P-01 → F-15 → P-02.'));
+ }else if(w.week===11){
+  const preparation=el('details','');
+  preparation.className='callout';
+  preparation.append(el('summary','Историческая подготовка к G-01'));
+  preparation.append(linkedText('Перед G-01 проверь, можешь ли объяснить связь между военными расходами, налогами и устройством государства. Если нужно, пройди главы H-06 → H-07 → H-08 → H-09 → H-10 → H-12 → H-19 в своём темпе.'));
+  card.append(preparation);
+ }
  card.append(el('h3','Практика'),el('p',w.practice));
  if(w.week===12){
   card.append(linkedText(w.main));
