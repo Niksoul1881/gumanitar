@@ -218,7 +218,15 @@
     "kind": "data-figure",
     "credit": "BLS, серия APU0000708111, через FRED · график подготовлен для проекта",
     "url": "https://fred.stlouisfed.org/series/APU0000708111",
-    "license": "Данные — общественное достояние США, требуется указание источника. Лицензия графика отдельно не указана."
+    "license": "Опубликованные данные BLS находятся в общественном достоянии США. BLS просит указать источник. Условия повторного использования оформления графика не указаны.",
+    "rightsUrl": "https://www.bls.gov/bls/linksite.htm",
+    "rightsScope": "source-only",
+    "references": [
+      {
+        "label": "Таблица первоисточника BLS",
+        "url": "https://data.bls.gov/timeseries/APU0000708111"
+      }
+    ]
   },
   "O-01-fig6-recall.svg": {
     "kind": "data-figure",
@@ -2971,7 +2979,13 @@
     "kind": "data-figure",
     "credit": "Данные BLS OEWS, май 2024. Авторская графика.",
     "url": "https://www.bls.gov/regions/west/news-release/2025/occupationalemploymentandwages_sanjose_20250501.htm",
-    "license": "CC BY 4.0"
+    "license": "CC BY 4.0",
+    "references": [
+      {
+        "label": "Условия использования данных BLS",
+        "url": "https://www.bls.gov/bls/linksite.htm"
+      }
+    ]
   },
   "D-15.svg": {
     "kind": "scheme",
@@ -3313,7 +3327,13 @@
     "kind": "data-figure",
     "credit": "Bureau of Labor Statistics, ATUS за 2024 год, таблица 4. Авторская графика.",
     "url": "https://www.bls.gov/news.release/archives/atus_06262025.htm",
-    "license": "CC BY 4.0"
+    "license": "CC BY 4.0",
+    "references": [
+      {
+        "label": "Условия использования данных BLS",
+        "url": "https://www.bls.gov/bls/linksite.htm"
+      }
+    ]
   },
   "E-01-mmd1.svg": {
     "kind": "scheme",
@@ -3463,7 +3483,13 @@
     "kind": "data-figure",
     "credit": "BLS, месячный ряд UNRATE через FRED. Авторская графика.",
     "url": "https://fred.stlouisfed.org/data/UNRATE",
-    "license": "CC BY 4.0"
+    "license": "CC BY 4.0",
+    "references": [
+      {
+        "label": "Условия использования данных BLS",
+        "url": "https://www.bls.gov/bls/linksite.htm"
+      }
+    ]
   },
   "E-11-fig4-bea-gdp-rates.svg": {
     "kind": "data-figure",
@@ -3481,13 +3507,25 @@
     "kind": "data-figure",
     "credit": "BLS, публикации CPI за декабрь 2021, 2022 и 2023. Авторская графика.",
     "url": "https://www.bls.gov/news.release/archives/cpi_01112024.htm",
-    "license": "CC BY 4.0"
+    "license": "CC BY 4.0",
+    "references": [
+      {
+        "label": "Условия использования данных BLS",
+        "url": "https://www.bls.gov/bls/linksite.htm"
+      }
+    ]
   },
   "E-12-fig5-bls-periods.svg": {
     "kind": "scheme",
     "credit": "BLS, публикация CPI за декабрь 2022. Авторская графика.",
     "url": "https://www.bls.gov/news.release/archives/cpi_01122023.htm",
-    "license": "CC BY 4.0"
+    "license": "CC BY 4.0",
+    "references": [
+      {
+        "label": "Условия использования данных BLS",
+        "url": "https://www.bls.gov/bls/linksite.htm"
+      }
+    ]
   },
   "E-13.svg": {
     "kind": "data-figure",
@@ -3499,13 +3537,25 @@
     "kind": "data-figure",
     "credit": "BLS, архивный выпуск за апрель 2020, таблица A-15. Авторская графика.",
     "url": "https://www.bls.gov/news.release/archives/empsit_05082020.htm",
-    "license": "CC BY 4.0"
+    "license": "CC BY 4.0",
+    "references": [
+      {
+        "label": "Условия использования данных BLS",
+        "url": "https://www.bls.gov/bls/linksite.htm"
+      }
+    ]
   },
   "E-13-fig5-bls-participation.svg": {
     "kind": "data-figure",
     "credit": "BLS, архивный выпуск за апрель 2020, таблица A-1. Авторская графика.",
     "url": "https://www.bls.gov/news.release/archives/empsit_05082020.htm",
-    "license": "CC BY 4.0"
+    "license": "CC BY 4.0",
+    "references": [
+      {
+        "label": "Условия использования данных BLS",
+        "url": "https://www.bls.gov/bls/linksite.htm"
+      }
+    ]
   },
   "E-14-fig3-idea-deployment.svg": {
     "kind": "scheme",
@@ -3517,7 +3567,13 @@
     "kind": "data-figure",
     "credit": "BLS, выпуск от 21 марта 2025 года, таблица B. Авторская графика.",
     "url": "https://www.bls.gov/news.release/archives/prod3_03212025.htm",
-    "license": "CC BY 4.0"
+    "license": "CC BY 4.0",
+    "references": [
+      {
+        "label": "Условия использования данных BLS",
+        "url": "https://www.bls.gov/bls/linksite.htm"
+      }
+    ]
   },
   "E-15.svg": {
     "kind": "data-figure",
