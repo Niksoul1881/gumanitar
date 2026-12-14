@@ -290,11 +290,25 @@
   },
   "X-02-map.png": {
     "kind": "data-figure",
-    "credit": "Natural Earth, физическая подложка и координаты городов · карта проекта",
-    "url": "https://www.naturalearthdata.com/about/terms-of-use/",
+    "credit": "Natural Earth 5.1.2: слои суши и озёр 1:50 млн и населённых пунктов 1:10 млн. Оформление карты выполнено для энциклопедии.",
+    "url": "https://github.com/nvkelso/natural-earth-vector/tree/v5.1.2/geojson",
     "license": "Подложка Natural Earth — общественное достояние. Лицензия на оформление проекта не указана.",
     "rightsUrl": "https://www.naturalearthdata.com/about/terms-of-use/",
-    "rightsScope": "source-only"
+    "rightsScope": "source-only",
+    "references": [
+      {
+        "label": "Суша 1:50 млн",
+        "url": "https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_50m_land.geojson"
+      },
+      {
+        "label": "Озёра 1:50 млн",
+        "url": "https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_50m_lakes.geojson"
+      },
+      {
+        "label": "Населённые пункты 1:10 млн",
+        "url": "https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_10m_populated_places.geojson"
+      }
+    ]
   },
   "X-04.svg": {
     "kind": "scheme",

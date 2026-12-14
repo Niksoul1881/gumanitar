@@ -34117,5 +34117,32 @@
     "coverage": {
       "O-10": "CUUR0000SEFH: 359,058 за ноябрь 2024 года, 504,205 за март и 372,296 за июнь 2025 года. Сопоставление темпов с рядом средней розничной цены."
     }
+  },
+  {
+    "id": "X02-NATURAL-EARTH-1",
+    "title": "Natural Earth 5.1.2 · Суша 1:50 млн",
+    "kind": "данные",
+    "url": "https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_50m_land.geojson",
+    "coverage": {
+      "X-02": "Исходный слой обзорной карты на рисунке 1."
+    }
+  },
+  {
+    "id": "X02-NATURAL-EARTH-2",
+    "title": "Natural Earth 5.1.2 · Озёра 1:50 млн",
+    "kind": "данные",
+    "url": "https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_50m_lakes.geojson",
+    "coverage": {
+      "X-02": "Исходный слой обзорной карты на рисунке 1."
+    }
+  },
+  {
+    "id": "X02-NATURAL-EARTH-3",
+    "title": "Natural Earth 5.1.2 · Населённые пункты 1:10 млн",
+    "kind": "данные",
+    "url": "https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_10m_populated_places.geojson",
+    "coverage": {
+      "X-02": "Исходный слой обзорной карты на рисунке 1."
+    }
   }
 ]
