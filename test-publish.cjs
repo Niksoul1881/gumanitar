@@ -19,6 +19,16 @@ try{
  fs.mkdirSync(path.join(repo,'site'));
  const web=path.join(repo,'site','index.html');
  fs.writeFileSync(web,'first');
+ const books='data/books.123456789abc.js', search='pagefind/abcdef123456/pagefind.js';
+ const bookFile=path.join(repo,'site',books);
+ const searchFile=path.join(repo,'site',search);
+ fs.mkdirSync(path.dirname(bookFile),{recursive:true});
+ fs.mkdirSync(path.dirname(searchFile),{recursive:true});
+ fs.writeFileSync(path.join(repo,'site','catalogue.js'),'window.CATALOGUE = '+JSON.stringify({
+  payloads:{books},fullText:search
+ })+';');
+ fs.writeFileSync(bookFile,'[]');
+ fs.writeFileSync(searchFile,'');
  fs.writeFileSync(path.join(repo,'private-not-for-pages.txt'),'repository only');
  work(['add','.']);
  work(['commit','-m','Initial test site']);
@@ -53,7 +63,21 @@ try{
  assert.equal(next.status,0,next.stderr);
  assert.equal(work(['rev-parse','origin/gh-pages^']),ref);
  assert.equal(work(['rev-parse','origin/gh-pages^{tree}']),work(['rev-parse','HEAD:site']));
- console.log('Pages publication: no-op, dirty/unpushed refusal, dry run, two fast-forwards and exact public tree verified');
+ const healthy=work(['rev-parse','origin/gh-pages']);
+ for(const [file,message] of [[bookFile,/Catalogue data file is missing/],[searchFile,/Search entry point is missing/]]){
+  fs.unlinkSync(file);
+  work(['add','site']);
+  work(['commit','-m','Incomplete publication fixture']);
+  work(['push','origin','main']);
+  const missing=release('--publish');
+  assert.notEqual(missing.status,0);
+  assert.match(missing.stderr,message);
+  assert.equal(work(['rev-parse','origin/gh-pages']),healthy);
+  fs.writeFileSync(file, file===bookFile?'[]':'');
+  work(['add','site']);
+  work(['commit','-m','Restore publication fixture']);
+ }
+ console.log('Pages publication: no-op, dirty/unpushed refusal, dry run, two fast-forwards and exact public tree and missing data refusal verified');
 }finally{
  if(path.dirname(scratch)===path.resolve(os.tmpdir())&&path.basename(scratch).startsWith('gumanitar-publish-')){
   fs.rmSync(scratch,{recursive:true,force:true,maxRetries:3});

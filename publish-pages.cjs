@@ -17,6 +17,29 @@ function objectTree(commit){
 function siteTree(commit){
  return git(['rev-parse','--verify',commit+':site']);
 }
+function verifyCataloguePayloads(tree){
+ const script=git(['show',tree+':catalogue.js']);
+ const prefix='window.CATALOGUE = ';
+ if(!script.startsWith(prefix)||!script.endsWith(';'))throw Error('Invalid published catalogue.js.');
+ const {payloads,fullText}=JSON.parse(script.slice(prefix.length,-1));
+ if(!payloads||typeof payloads!=='object'||Array.isArray(payloads)||!Object.keys(payloads).length){
+  throw Error('Published catalogue has no data payloads.');
+ }
+ for(const [kind,file] of Object.entries(payloads)){
+  if(typeof file!=='string'||!/^data\/[A-Za-z]+\.[a-f0-9]{12}\.js$/.test(file)){
+   throw Error('Invalid data path in catalogue: '+kind);
+  }
+  if(git(['ls-tree','--name-only',tree,'--',file])!==file){
+   throw Error('Catalogue data file is missing from the site tree: '+file);
+  }
+ }
+ if(typeof fullText!=='string'||!/^pagefind\/[a-f0-9]{12}\/pagefind\.js$/.test(fullText)){
+  throw Error('Invalid search entry point in catalogue.');
+ }
+ if(git(['ls-tree','--name-only',tree,'--',fullText])!==fullText){
+  throw Error('Search entry point is missing from the site tree: '+fullText);
+ }
+}
 function deployedSource(pagesCommit,pagesTree,head){
  const message=git(['show','-s','--format=%B',pagesCommit]);
  const marker=message.match(/^Source-Main: ([a-f0-9]{40,64})$/m)?.[1];
@@ -48,6 +71,7 @@ function main(){
   if(tip('gh-pages')!==pagesTip)throw Error('The publication branch moved during fetch. Run again.');
  }
  const from=objectTree(pagesTip), to=siteTree(head);
+ verifyCataloguePayloads(to);
  if(from===to){
   console.log('Site tree is already on origin/gh-pages. Nothing to publish.');
   return;
