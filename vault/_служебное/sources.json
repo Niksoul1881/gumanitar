@@ -7524,7 +7524,7 @@
     "kind": "Источник",
     "url": "https://www.ons.gov.uk/census/census2021dictionary/variablesbytopic/ethnicgroupnationalidentitylanguageandreligionvariablescensus2021/nationalidentity",
     "coverage": {
-      "A-13": "Этничность, национальная идентичность и карта переписи."
+      "A-13": "Словарь Census 2021. Переменная национальной идентичности, сочетания ответов и сопоставимость с анкетой 2011 года."
     }
   },
   {
@@ -7551,7 +7551,7 @@
     "kind": "Источник",
     "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/culturalidentity/ethnicity/bulletins/nationalidentityenglandandwales/census2021",
     "coverage": {
-      "A-13": "Сопоставление переписей и ограничения эффекта порядка."
+      "A-13": "Разделы 2 и 3. Сравнение долей ответа «только британская» отдельно в Англии и Уэльсе, совместные ответы и оговорка ONS о порядке вариантов."
     }
   },
   {
