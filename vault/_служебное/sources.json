@@ -7475,7 +7475,7 @@
     "kind": "Источник",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1876524/",
     "coverage": {
-      "A-12": "Цветовая задача и условия дополнительной нагрузки используются при разборе различия между быстрым выбором, точностью и механизмом эффекта."
+      "A-12": "Индивидуальные границы оттенков, которые определяли после основных проб. Сопоставление времени и точности при пространственной и словесной помехе."
     }
   },
   {
@@ -33897,9 +33897,9 @@
     "id": "A12-WINAWER-NYU-PDF",
     "title": "Винавер и коллеги — Russian blues reveal effects of language on color discrimination, PDF на сайте NYU",
     "kind": "Научная работа",
-    "url": "https://bpb-us-e1.wpmucdn.com/wp.nyu.edu/dist/4/2136/files/2017/01/winawer_witthoft_et_al_PNAS_2007.pdf?bid=2136#page=3",
+    "url": "https://bpb-us-e1.wpmucdn.com/wp.nyu.edu/dist/4/2136/files/2017/01/winawer_witthoft_et_al_PNAS_2007.pdf?bid=2136#page=5",
     "coverage": {
-      "A-12": "Копия той же статьи PNAS. Разделы Analysis и Detailed Analyses, таблица 1 на с. 7783. Источник средних, правил группировки проб и проверки точности."
+      "A-12": "С. 7783, таблица 1, пятая страница PDF. Средние времена ответа и их стандартные ошибки. Индивидуальные границы определены после основных проб на с. 7781. Сравнение контрастов при двух видах помехи приведено на с. 7782."
     }
   },
   {
@@ -34218,6 +34218,33 @@
     "url": "https://population.un.org/wup/assets/Publications/undesa_pd_2025_wup2025_summary_of_results_final.pdf#page=114",
     "coverage": {
       "D-09": "Таблица приложения: 35,7 % в 2025 году по национальному определению городских территорий."
+    }
+  },
+  {
+    "id": "A12-WINAWER-ANALYSIS",
+    "title": "Винавер и коллеги. Раздел Analysis",
+    "kind": "научная статья",
+    "url": "https://bpb-us-e1.wpmucdn.com/wp.nyu.edu/dist/4/2136/files/2017/01/winawer_witthoft_et_al_PNAS_2007.pdf?bid=2136#page=3",
+    "coverage": {
+      "A-12": "Определение индивидуальной границы оттенков после основных проб и правила выбора сравнений."
+    }
+  },
+  {
+    "id": "A12-WINAWER-DETAILED-ANALYSES",
+    "title": "Винавер и коллеги. Detailed Analyses",
+    "kind": "научная статья",
+    "url": "https://bpb-us-e1.wpmucdn.com/wp.nyu.edu/dist/4/2136/files/2017/01/winawer_witthoft_et_al_PNAS_2007.pdf?bid=2136#page=4",
+    "coverage": {
+      "A-12": "Контрасты 109 и −64 мс по близким оттенкам и отдельный анализ точности."
+    }
+  },
+  {
+    "id": "A12-MARTINOVIC-CORRIGENDUM-2026",
+    "title": "Мартинович, Парамей и Макиннес. Поправка к статье, Cognition, 2026",
+    "kind": "библиографическая запись",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42270523/",
+    "coverage": {
+      "A-12": "Запись PubMed связывает поправку 2026 года со статьёй 2020 года. Содержание поправки по записи не установлено."
     }
   }
 ]
