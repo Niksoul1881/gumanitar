@@ -19692,7 +19692,7 @@
     "kind": "Первичный источник",
     "url": "https://www.gov.uk/government/publications/windrush-lessons-learned-review",
     "coverage": {
-      "P-17": "Официальная публикация независимого обзора 19 марта 2020 года."
+      "P-17": "Официальная публикация независимого обзора 19 марта 2020 года. Разбор ошибок использует дело Windrush для различения подтверждения статуса и получения компенсации."
     }
   },
   {
@@ -33924,6 +33924,15 @@
     "url": "https://www.loc.gov/static/classroom-materials/inventive-wright-brothers/documents/journal.pdf#page=3",
     "coverage": {
       "H-01": "Страница 56 оригинала, третья страница PDF. Запись об 852 футах и 59 секундах сопоставляется с телеграммой и письмом 1937 года."
+    }
+  },
+  {
+    "id": "P17-WINDRUSH-REVIEW-METHOD",
+    "title": "Венди Уильямс. Windrush Lessons Learned Review, методика изучения дел",
+    "kind": "Приложение к независимому обзору",
+    "url": "https://assets.publishing.service.gov.uk/media/5e7dd650e90e0706f7d69cc1/6.5577_HO_Windrush_Lessons_Learned_Review_LoResFinal.pdf#page=164",
+    "coverage": {
+      "P-17": "Приложение B, с. 164 PDF. Происхождение 164 дел, полный доступ к бумажным материалам в 102 случаях и доступ к электронной системе."
     }
   }
 ]
