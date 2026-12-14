@@ -7463,7 +7463,7 @@
     "kind": "Источник",
     "url": "https://langcog.stanford.edu/papers/FEFG-cognition.pdf",
     "coverage": {
-      "A-12": "Лингвистическая относительность и экспериментальные проверки."
+      "A-12": "Опыт 2, разделы 3.1–3.3. Попарное сопоставление при видимом образце и варианты с изменённой раскладкой или скрытым образцом."
     }
   },
   {
@@ -7472,7 +7472,7 @@
     "kind": "Источник",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1876524/",
     "coverage": {
-      "A-12": "Лингвистическая относительность и экспериментальные проверки."
+      "A-12": "Разделы Analysis и Detailed Analyses, таблица 1. Индивидуальные границы, разности средних при пространственной и словесной нагрузке, проверка обмена скорости на точность."
     }
   },
   {
@@ -33888,6 +33888,15 @@
     "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2021/04/applying-the-degree-of-urbanisation_3b2d3c8c/4bc1c502-en.pdf#page=57",
     "coverage": {
       "D-04": "С. 55, рисунок 7.5. Официальные карты города и функциональной зоны Генуи, добавленный окружённый участок и исключённый несвязный участок."
+    }
+  },
+  {
+    "id": "A12-WINAWER-NYU-PDF",
+    "title": "Винавер и коллеги — Russian blues reveal effects of language on color discrimination, PDF на сайте NYU",
+    "kind": "Научная работа",
+    "url": "https://bpb-us-e1.wpmucdn.com/wp.nyu.edu/dist/4/2136/files/2017/01/winawer_witthoft_et_al_PNAS_2007.pdf?bid=2136#page=3",
+    "coverage": {
+      "A-12": "Копия той же статьи PNAS. Разделы Analysis и Detailed Analyses, таблица 1 на с. 7783. Источник средних, правил группировки проб и проверки точности."
     }
   }
 ]
