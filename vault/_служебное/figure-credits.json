@@ -2570,8 +2570,8 @@
   },
   "P-19-fig3-brazil-audits.svg": {
     "kind": "data-figure",
-    "credit": "Ферраз и Финан, полный текст статьи, рисунок I: 168 муниципалитетов до и 205 после выборов.",
-    "url": "https://berkeley-econ.github.io/ffinan-site/papers/published/Finan_Audit.pdf",
+    "credit": "Ферраз и Финан, таблица I: 205 муниципалитетов до и 168 после выборов.",
+    "url": "https://berkeley-econ.github.io/ffinan-site/papers/published/Finan_Audit.pdf#page=12",
     "license": "CC BY 4.0"
   },
   "P-21-fig4-fte.svg": {
