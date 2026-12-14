@@ -1515,8 +1515,8 @@ function applyFocus(){
  $('lesson-focus').textContent='Фокус';
  $('lesson-focus').setAttribute('aria-pressed',String(focusMode));
 }
-$('lesson-focus').onclick=()=>{
- const reading=$('reading');
+let focusReturnAnchor;
+function focusAnchor(reading){
  const line=window.innerHeight*.42;
  const anchor=Array.from(reading.children).find(block=>{
   const box=block.getBoundingClientRect();
@@ -1537,10 +1537,19 @@ $('lesson-focus').onclick=()=>{
   }
   if(textAnchor&&(!anchor.contains(textAnchor.startContainer)||!textAnchor.getClientRects().length))textAnchor=null;
  }
- const target=textAnchor||anchor;
+ return textAnchor||anchor;
+}
+$('lesson-focus').onclick=()=>{
+ const reading=$('reading');
+ const retained=focusReturnAnchor;
+ const attached=retained&&reading.contains(retained.target.startContainer||retained.target);
+ const unchanged=attached&&Math.abs(retained.scrollY-window.scrollY)<=1&&
+  retained.width===window.innerWidth&&retained.height===window.innerHeight;
+ const target=focusMode&&unchanged?retained.target:focusAnchor(reading);
  const before=target.getBoundingClientRect().top;
  focusMode=!focusMode;applyFocus();
  window.scrollBy({top:target.getBoundingClientRect().top-before,behavior:'instant'});
+ focusReturnAnchor=focusMode?{target,scrollY:window.scrollY,width:window.innerWidth,height:window.innerHeight}:null;
  markFocusBlock();scheduleMeasure();
 };
 const opens=new Map(d.records.map(r=>[r.id,[]]));
