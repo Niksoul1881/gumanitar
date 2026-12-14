@@ -5,59 +5,6 @@
     "license": "CC BY 4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/"
   },
-  "M-10-wb.png": {
-    "kind": "capture",
-    "credit": "World Bank DataBank · метаданные SP.POP.TOTL",
-    "url": "https://databank.worldbank.org/metadataglossary/world-development-indicators/series/SP.POP.TOTL",
-    "references": [
-      {
-        "label": "Условия использования данных Всемирного банка",
-        "url": "https://data.worldbank.org/summary-terms-of-use"
-      }
-    ],
-    "license": "Всемирный банк указывает CC BY 4.0 в карточке ряда SP.POP.TOTL. Условия для полного снимка интерфейса DataBank не подтверждены.",
-    "rightsUrl": "https://data.worldbank.org/indicator/SP.POP.TOTL",
-    "rightsScope": "source-only"
-  },
-  "M-10-owid.png": {
-    "kind": "capture",
-    "credit": "Our World in Data · Population",
-    "url": "https://ourworldindata.org/grapher/population",
-    "references": [
-      {
-        "label": "Как Our World in Data разрешает использовать графики",
-        "url": "https://ourworldindata.org/faqs#can-i-reuse-or-republish-your-charts"
-      }
-    ],
-    "license": "График Population помечен CC BY, при повторном использовании нужно указать Our World in Data. Для исходных данных действуют условия их поставщиков. Условия для полного снимка страницы не подтверждены.",
-    "rightsUrl": "https://ourworldindata.org/faqs#can-i-reuse-or-republish-your-charts",
-    "rightsScope": "source-only"
-  },
-  "M-10-fred.png": {
-    "kind": "capture",
-    "credit": "FRED · карточка UNRATE",
-    "url": "https://fred.stlouisfed.org/series/UNRATE",
-    "references": [
-      {
-        "label": "Правила использования материалов FRED",
-        "url": "https://fred.stlouisfed.org/legal/"
-      }
-    ],
-    "license": "FRED помечает ряд UNRATE как Public Domain: Citation Requested. Источник данных — BLS через FRED. Условия для полного снимка интерфейса не подтверждены.",
-    "rightsUrl": "https://fred.stlouisfed.org/series/UNRATE",
-    "rightsScope": "source-only"
-  },
-  "M-10-rosstat.png": {
-    "kind": "capture",
-    "credit": "Росстат · трудовые ресурсы, занятость и безработица",
-    "url": "https://rosstat.gov.ru/labour_force",
-    "references": [
-      {
-        "label": "Условия использования открытых данных Росстата",
-        "url": "https://rosstat.gov.ru/opendata"
-      }
-    ]
-  },
   "D-01.svg": {
     "kind": "scheme",
     "credit": "Авторская схема сравнения числа и частоты.",
