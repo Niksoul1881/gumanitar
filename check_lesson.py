@@ -68,6 +68,21 @@ def catalogue():
     return _topics(records)
 
 
+def theory_word_count(body):
+    """Count explanatory prose before practice, including theory after a debate."""
+    headings = list(re.finditer(r"(?m)^##[ \t]+([^\n]+)\n", body))
+    total = 0
+    for index, match in enumerate(headings):
+        title = re.sub(r"^(?:\d+[.)]|\(\d+\))[ \t]+", "", match[1])
+        if re.match(r"^(?:Практика|Тренаж[её]р|Карточки|Самостоятельная работа)(?=[\s:.]|$)", title):
+            break
+        if re.match(r"^(?:Введение|Ты узнаешь|Спор|Где (?:это|в мире)|Образец записки)(?=[\s:.]|$)", title):
+            continue
+        end = headings[index + 1].start() if index + 1 < len(headings) else len(body)
+        total += len(WORD.findall(body[match.end():end]))
+    return total
+
+
 def inspect(id, title, stage, path, topics, published):
     row = dict(id=id, title=title, words=0, theory_words=0, tasks=0, solutions=0,
                cards=0, figures=0, summary_points=0, faq_questions=0, visual_exception='', issues=[], editorial_issues=[])
@@ -158,14 +173,7 @@ def inspect(id, title, stage, path, topics, published):
     elif not WORD.search(section(cleaned, report_title)):
         row["editorial_issues"].append("review-report-empty")
     row["words"]=len(WORD.findall(cleaned))
-    # Theory excludes the hook/front matter and comparisons, exercises, and review.
-    chunks = re.split(r"(?m)(?=^## )", cleaned)
-    theory = []
-    for chunk in chunks[1:]:
-        if re.match(r"^## (?:Спор|Где (?:это|в мире)|Практика|Тренаж[её]р|Карточки)",chunk):
-            break
-        theory.append(chunk)
-    row["theory_words"]=len(WORD.findall("".join(theory)))
+    row["theory_words"] = theory_word_count(cleaned)
     short_lesson = id.startswith("O-") or bool(re.search(r"практикум", title, re.I))
     floor, ceiling = (2500, 4500) if short_lesson else (4500, 7500)
     # The expanded O-10 is the approved benchmark and uses the main-lesson ceiling.

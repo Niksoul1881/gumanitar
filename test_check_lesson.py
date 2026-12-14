@@ -3,7 +3,7 @@ import re
 import tempfile
 import unittest
 
-from check_lesson import VAULT, O10_GRAPHS, catalogue, inspect, practice_errors
+from check_lesson import VAULT, O10_GRAPHS, catalogue, inspect, practice_errors, theory_word_count
 
 
 class BenchmarkVisualExceptionTests(unittest.TestCase):
@@ -116,6 +116,37 @@ class BenchmarkVisualExceptionTests(unittest.TestCase):
         self.assertEqual(row["figures"], 8)
         self.assertEqual(row["visual_exception"], "")
         self.assertIn("check-visuals", row["issues"])
+
+
+class TheoryWordCountTests(unittest.TestCase):
+    def test_only_explanation_before_practice_counts(self):
+        body = """Начальная зацепка.
+
+## Введение
+Вводные слова.
+
+## Ты узнаешь
+Цели обучения.
+
+## Откуда вопрос
+Три слова теории.
+
+## 3. Спор
+Раздел с версиями.
+
+## Где в мире сегодня
+Пример для профессии.
+
+## Разбор второго случая
+Позднее объяснение.
+
+## (4) Практика
+Условие и решение.
+
+## Дополнительное чтение
+Этот текст после практики.
+"""
+        self.assertEqual(theory_word_count(body), 5)
 
 
 class PracticePairTests(unittest.TestCase):
