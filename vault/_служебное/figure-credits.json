@@ -282,11 +282,25 @@
   },
   "X-01-map.png": {
     "kind": "data-figure",
-    "credit": "Natural Earth, физические векторы 1:50 млн · карта проекта",
-    "url": "https://www.naturalearthdata.com/downloads/50m-physical-vectors/",
+    "credit": "Natural Earth 5.1.2: слои суши, озёр и осевых линий рек 1:50 млн. Оформление карты выполнено для энциклопедии.",
+    "url": "https://github.com/nvkelso/natural-earth-vector/tree/v5.1.2/geojson",
     "license": "Подложка Natural Earth — общественное достояние. Лицензия на оформление проекта не указана.",
     "rightsUrl": "https://www.naturalearthdata.com/about/terms-of-use/",
-    "rightsScope": "source-only"
+    "rightsScope": "source-only",
+    "references": [
+      {
+        "label": "Суша 1:50 млн",
+        "url": "https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_50m_land.geojson"
+      },
+      {
+        "label": "Озёра 1:50 млн",
+        "url": "https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_50m_lakes.geojson"
+      },
+      {
+        "label": "Осевые линии рек и озёр 1:50 млн",
+        "url": "https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_50m_rivers_lake_centerlines.geojson"
+      }
+    ]
   },
   "X-02-map.png": {
     "kind": "data-figure",

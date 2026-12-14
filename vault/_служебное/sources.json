@@ -34124,7 +34124,8 @@
     "kind": "данные",
     "url": "https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_50m_land.geojson",
     "coverage": {
-      "X-02": "Исходный слой обзорной карты на рисунке 1."
+      "X-02": "Исходный слой обзорной карты на рисунке 1.",
+      "X-01": "Один из исходных слоёв обзорной карты рек на рисунке 1."
     }
   },
   {
@@ -34133,7 +34134,8 @@
     "kind": "данные",
     "url": "https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_50m_lakes.geojson",
     "coverage": {
-      "X-02": "Исходный слой обзорной карты на рисунке 1."
+      "X-02": "Исходный слой обзорной карты на рисунке 1.",
+      "X-01": "Один из исходных слоёв обзорной карты рек на рисунке 1."
     }
   },
   {
@@ -34143,6 +34145,15 @@
     "url": "https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_10m_populated_places.geojson",
     "coverage": {
       "X-02": "Исходный слой обзорной карты на рисунке 1."
+    }
+  },
+  {
+    "id": "X01-NATURAL-EARTH-RIVERS",
+    "title": "Natural Earth 5.1.2 · Осевые линии рек и озёр 1:50 млн",
+    "kind": "данные",
+    "url": "https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_50m_rivers_lake_centerlines.geojson",
+    "coverage": {
+      "X-01": "Исходный слой осевых линий для выбранных рек на рисунке 1."
     }
   }
 ]
