@@ -1242,7 +1242,7 @@
     "url": "https://www.gov.uk/government/publications/the-magenta-book/magenta-book-central-government-guidance-on-evaluation-html",
     "kind": "методическое руководство",
     "coverage": {
-      "P-18": "Оценка процесса, воздействия и соотношения результатов с ресурсами."
+      "P-18": "Оценка процесса, воздействия и соотношения результатов с ресурсами. Разбор ошибок применяет рамку оценки к различию между изменением после запуска и эффектом самой меры."
     }
   },
   {
@@ -32812,11 +32812,11 @@
   },
   {
     "id": "UK-DFT-BUS-2-FARE-REPORT-P4",
-    "title": "Department for Transport. Evaluation of the first 10 months of the £2 bus fare cap, с. 4",
+    "title": "Department for Transport. Evaluation of the first 10 months of the £2 bus fare cap, с. 9",
     "kind": "данные",
-    "url": "https://assets.publishing.service.gov.uk/media/681b355b9ef97b58cce3e4e0/evaluation-of-the-first-10-months-of-the-2-bus-fare-cap.pdf#page=4",
+    "url": "https://assets.publishing.service.gov.uk/media/681b355b9ef97b58cce3e4e0/evaluation-of-the-first-10-months-of-the-2-bus-fare-cap.pdf#page=9",
     "coverage": {
-      "P-18": "Оценка вклада меры, общий рост и сравнение индексов посадок с Лондоном."
+      "P-18": "С. 9 PDF, резюме. Рост на 13% и предварительная оценка эффекта меры около 5%."
     }
   },
   {
@@ -33933,6 +33933,24 @@
     "url": "https://assets.publishing.service.gov.uk/media/5e7dd650e90e0706f7d69cc1/6.5577_HO_Windrush_Lessons_Learned_Review_LoResFinal.pdf#page=164",
     "coverage": {
       "P-17": "Приложение B, с. 164 PDF. Происхождение 164 дел, полный доступ к бумажным материалам в 102 случаях и доступ к электронной системе."
+    }
+  },
+  {
+    "id": "P18-TFL-ELIZABETH-FIG16",
+    "title": "TfL. Elizabeth line post-opening interim evaluation, рисунок 16",
+    "kind": "оценка программы",
+    "url": "https://content.tfl.gov.uk/elizabeth-line-post-opening-evaluation-interim-findings.pdf#page=35",
+    "coverage": {
+      "P-18": "С. 35 PDF. Посадки в часы пик в средний будний день, индекс к июню 2022 года."
+    }
+  },
+  {
+    "id": "P18-OREGON-PROMISE-MAIN",
+    "title": "REL Northwest. Oregon Promise, основной анализ у порога GPA 2,5",
+    "kind": "оценка программы",
+    "url": "https://ies.ed.gov/sites/default/files/rel-northwest/document/2025/07/REL_2022119.pdf#page=14",
+    "coverage": {
+      "P-18": "С. 14 PDF. Эффект предложения гранта на продолжение учёбы, доверительные интервалы и результат по поступлению."
     }
   }
 ]
