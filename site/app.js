@@ -329,6 +329,8 @@ $('site-home').onclick=e=>{
 window.addEventListener('keydown',e=>{if(e.key==='Escape'&&siteMenu.open){closeSiteMenu();$('site-menu-toggle').focus();}});
 window.addEventListener('pointerdown',e=>{if(siteMenu.open&&!siteMenu.contains(e.target))closeSiteMenu();});
 const searchDialog=$('command-search'), searchInput=$('command-query');
+searchInput.autofocus=true;
+let searchOpenGeneration=0;
 const norm=s=>s.toLowerCase().replaceAll('ё','е').replace(/[‐‑–—]/g,'-');
 // Conservative normalization for Russian catalogue labels, not a lemmatizer.
 const ruEndings=/(?:ями|ами|ыми|ими|ого|его|ому|ему|ую|юю|ая|яя|ое|ее|ий|ый|ой|ые|ие|ых|их|ым|им|ей|ом|ем|ах|ях|ов|ев|ам|ям|[аяоыеиеую])$/u;
@@ -555,13 +557,20 @@ function jumpSearch(event){
  if(!searchDialog.open){
   searchOrigin=event?.currentTarget||document.activeElement;
   searchDialog.showModal();
-  if(siteRoot&&d.fullText)loadTextSearch().catch(()=>{});
   if(siteRoot){
-   if(searchPaintTimer)clearTimeout(searchPaintTimer);
-   searchPaintTimer=setTimeout(flushSearchInput,60);
+   if(d.fullText&&!pagefindPromise&&!document.getElementById('pagefind-preload')){
+    const preload=el('link','');preload.id='pagefind-preload';preload.rel='modulepreload';
+    preload.href=sitePath(d.fullText);document.head.append(preload);
+   }
+   const generation=++searchOpenGeneration,inputVersion=fullSearchToken;
+   requestAnimationFrame(()=>requestAnimationFrame(()=>{
+    if(!searchDialog.open||generation!==searchOpenGeneration)return;
+    if(d.fullText)loadTextSearch().catch(()=>{});
+    if(!searchPaintTimer&&inputVersion===fullSearchToken)paintSearch();
+   }));
   }else paintSearch();
  }
- searchInput.focus();
+ if(document.activeElement!==searchInput)searchInput.focus();
 }
 $('jump-search').onclick=jumpSearch;
 $('mobile-search').onclick=jumpSearch;
@@ -581,6 +590,7 @@ searchInput.addEventListener('input',()=>{
 });
 searchDialog.addEventListener('close',()=>{if(searchPaintTimer)clearTimeout(searchPaintTimer);searchPaintTimer=0;});
 searchDialog.addEventListener('keydown',e=>{
+ if(e.key==='Escape'){e.preventDefault();searchDialog.close();return;}
  if(e.target===searchInput&&['Enter','ArrowDown','ArrowUp'].includes(e.key))flushSearchInput();
  if(e.key==='ArrowDown'||e.key==='ArrowUp'){
   if(!searchItems.length)return;
