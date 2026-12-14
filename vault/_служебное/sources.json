@@ -22266,9 +22266,9 @@
     "id": "R04-REV-REF-04",
     "title": "Bloom, Han и Liang — Hybrid working from home improves retention without damaging performance",
     "kind": "Научная работа",
-    "url": "https://www.nature.com/articles/s41586-024-07500-2.pdf#page=1",
+    "url": "https://www.nature.com/articles/s41586-024-07500-2?facet=app&mode=light#Abs1",
     "coverage": {
-      "R-04": "С. 1 PDF. Формат эксперимента, выборка, доли ушедших и оценки удовлетворённости."
+      "R-04": "Аннотация публикации. Формат эксперимента, выборка, доли ушедших и оценки удовлетворённости."
     }
   },
   {
@@ -30422,9 +30422,9 @@
   },
   {
     "id": "R04-NATURE-NULL-RESULTS",
-    "title": "Bloom, Han и Liang — Methods, Null results, с. 7 PDF",
+    "title": "Bloom, Han и Liang — Methods, Null results",
     "kind": "Научная работа",
-    "url": "https://www.nature.com/articles/s41586-024-07500-2.pdf#page=7",
+    "url": "https://www.nature.com/articles/s41586-024-07500-2?facet=app&mode=light#Sec11",
     "coverage": {
       "R-04": "Границы эквивалентности для оценок работы и повышений, различие между результатами двух проверок."
     }
@@ -34171,6 +34171,24 @@
     "url": "https://digitallibrary.un.org/record/842742/files/A_3566-EN.pdf#page=1",
     "coverage": {
       "H-33": "Документ A/3566. Телеграмма Кваме Нкрумы с заявкой Ганы от 6 марта, до решения Генеральной Ассамблеи о приёме."
+    }
+  },
+  {
+    "id": "R04-NATURE-EXPERIMENT",
+    "title": "Bloom, Han, Liang. Описание эксперимента",
+    "kind": "научная статья",
+    "url": "https://www.nature.com/articles/s41586-024-07500-2?facet=app&mode=light#Sec2",
+    "coverage": {
+      "R-04": "Выборка 1 612 сотрудников. Группы распределялись по чётности дня рождения. Экспериментальной группе предложили два домашних дня в неделю."
+    }
+  },
+  {
+    "id": "R04-NATURE-RETENTION-RESULTS",
+    "title": "Bloom, Han, Liang. Уход и удовлетворённость",
+    "kind": "научная статья",
+    "url": "https://www.nature.com/articles/s41586-024-07500-2?facet=app&mode=light#Sec3",
+    "coverage": {
+      "R-04": "Раздел о результатах: 7,2 % ушедших в контрольной группе и 4,8 % в экспериментальной; отдельный показатель удовлетворённости."
     }
   }
 ]
