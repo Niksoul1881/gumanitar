@@ -7370,7 +7370,7 @@
     "kind": "Источник",
     "url": "https://www.pewresearch.org/2025/06/09/factors-driving-religious-change-2010-2020/",
     "coverage": {
-      "A-15": "Объяснения изменения состава населения помогают развести рост численности отдельного движения и изменение общей доли самоописания."
+      "A-15": "Различение демографических факторов и смены принадлежности используется в разборах долей, траекторий и причин изменений."
     }
   },
   {
@@ -17507,7 +17507,7 @@
     "kind": "Данные",
     "url": "https://www.pewresearch.org/religion/2025/06/09/christian-population-change/",
     "coverage": {
-      "A-15": "Таблица численности христиан и остальных жителей мира, доли и региональные различия."
+      "A-15": "Мировая численность и доли христиан, а также региональные различия."
     }
   },
   {
@@ -33897,6 +33897,15 @@
     "url": "https://bpb-us-e1.wpmucdn.com/wp.nyu.edu/dist/4/2136/files/2017/01/winawer_witthoft_et_al_PNAS_2007.pdf?bid=2136#page=3",
     "coverage": {
       "A-12": "Копия той же статьи PNAS. Разделы Analysis и Detailed Analyses, таблица 1 на с. 7783. Источник средних, правил группировки проб и проверки точности."
+    }
+  },
+  {
+    "id": "A15-PEW-WORLD-TOTALS-PDF",
+    "title": "Pew Research Center. Christian population change, 2010–2020, таблица мировых итогов",
+    "kind": "Данные",
+    "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2025/06/PR_2025.06.09_global-religious-change_report.pdf#page=47",
+    "coverage": {
+      "A-15": "Печатная с. 46, PDF с. 47. Численность христиан и остальных жителей мира, знаменатели за 2010 и 2020 годы, округление."
     }
   }
 ]
