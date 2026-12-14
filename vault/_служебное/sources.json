@@ -21726,7 +21726,7 @@
     "kind": "справка",
     "url": "https://population.un.org/wup/assets/Publications/undesa_pd_2025_wup2025_methodological_report.pdf#page=24",
     "coverage": {
-      "D-09": "Метод гармонизированного определения городских кластеров применяется для проверки изменений границ и сравнимости рядов."
+      "D-09": "Глава II. Ограничения сеточной классификации, включая различия входных данных."
     }
   },
   {
@@ -34191,6 +34191,33 @@
     "url": "https://www.nature.com/articles/s41586-024-07500-2?facet=app&mode=light#Sec3",
     "coverage": {
       "R-04": "Раздел о результатах: 7,2 % ушедших в контрольной группе и 4,8 % в экспериментальной; отдельный показатель удовлетворённости."
+    }
+  },
+  {
+    "id": "UN-WUP2025-METHOD-CITY-THRESHOLDS",
+    "title": "ООН. Методика WUP 2025, определения городских зон",
+    "kind": "доклад ООН",
+    "url": "https://population.un.org/wup/assets/Publications/undesa_pd_2025_wup2025_methodological_report.pdf#page=21",
+    "coverage": {
+      "D-09": "Определения городского центра и кластера, пороговые условия и сетка 1 км²."
+    }
+  },
+  {
+    "id": "UN-WUP2025-INDIA-THREE-CLASSES",
+    "title": "ООН. WUP 2025, три категории населения Индии",
+    "kind": "доклад ООН",
+    "url": "https://population.un.org/wup/assets/Publications/undesa_pd_2025_wup2025_summary_of_results_final.pdf#page=97",
+    "coverage": {
+      "D-09": "Таблица приложения: 40,3 %, 43,8 % и 15,9 % для трёх категорий гармонизированной классификации."
+    }
+  },
+  {
+    "id": "UN-WUP2025-INDIA-NATIONAL-SHARE",
+    "title": "ООН. WUP 2025, доля населения Индии по национальному определению",
+    "kind": "доклад ООН",
+    "url": "https://population.un.org/wup/assets/Publications/undesa_pd_2025_wup2025_summary_of_results_final.pdf#page=114",
+    "coverage": {
+      "D-09": "Таблица приложения: 35,7 % в 2025 году по национальному определению городских территорий."
     }
   }
 ]
