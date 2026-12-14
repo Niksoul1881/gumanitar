@@ -102,8 +102,8 @@ const mime={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=u
    ['A-11','A-11-tablet.png','www.metmuseum.org','www.metmuseum.org'],
    ['A-15','A-15-fundamentals.png','commons.wikimedia.org','creativecommons.org'],
    ['F-04','F-04-descartes.png','commons.wikimedia.org','creativecommons.org'],
-   ['E-29','E-29-voucher.png','yeltsin.ru','www.consultant.ru'],
-   ['H-36','H-36-march.png','yeltsin.ru','www.consultant.ru']
+   ['H-34','H-34-armistice.png','docsteach.org','creativecommons.org'],
+   ['H-34','H-34-schabowski.png','commons.wikimedia.org','creativecommons.org']
   ]){
    await visit('/read/'+chapter+'.html','#reading h2');
    const figure=page.locator('figure').filter({has:page.locator('img[src$="/'+image+'"]')});
@@ -111,7 +111,8 @@ const mime={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=u
    assert.match(await evidence.innerText(),/Цифровая репродукция/);
    assert.doesNotMatch(await evidence.innerText(),/Снимок интерфейса|Лицензия не указана отдельно/);
    assert.equal(new URL(await evidence.locator('a').first().getAttribute('href')).hostname,originHost);
-   assert.equal(new URL(await evidence.locator('a').last().getAttribute('href')).hostname,rightsHost);
+   const rightsLinks=await evidence.locator('a').evaluateAll(links=>links.slice(1).map(link=>new URL(link.href).hostname));
+   assert(rightsLinks.includes(rightsHost),image+' missing a rights link');
    await figure.getByRole('button',{name:/Увеличить рисунок/}).first().tap();
    const zoom=page.locator('#figure-dialog[open] #figure-dialog-source');
    assert.match(await zoom.innerText(),/Цифровая репродукция/);
@@ -119,14 +120,20 @@ const mime={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=u
    await page.keyboard.press('Escape');
    await page.locator('#figure-dialog').waitFor({state:'hidden'});
   }
-  await visit('/read/M-10.html','#reading h2');
-  const screenshot=page.locator('figure').filter({has:page.locator('img[src$="/M-10-fred.png"]')}).locator('.figure-evidence');
-  assert.match(await screenshot.innerText(),/Снимок интерфейса/);
-  assert.match(await screenshot.innerText(),/Public Domain: Citation Requested/);
-  assert.match(await screenshot.innerText(),/Условия для полного снимка интерфейса не подтверждены/);
-  assert.equal(await screenshot.getByRole('link',{name:/Public Domain: Citation Requested/}).getAttribute('href'),'https://fred.stlouisfed.org/series/UNRATE');
-  assert.equal(await screenshot.getByRole('link',{name:/Правила использования/}).getAttribute('href'),'https://fred.stlouisfed.org/legal/');
-  console.log('WebKit reader: reproduction rights, distinct origin and conditions, zoom, and scoped rights for FRED data');
+  await visit('/read/O-10.html','#reading .exercise-editor');
+  const dataFigure=page.locator('figure').filter({has:page.locator('img[src$="/O-10-fig5-yaytsa-bls.svg"]')}).locator('.figure-evidence');
+  assert.match(await dataFigure.innerText(),/данные BLS находятся в общественном достоянии США/);
+  assert.match(await dataFigure.innerText(),/Условия повторного использования оформления графика не указаны/);
+  assert.equal(await dataFigure.getByRole('link',{name:/Таблица первоисточника BLS/}).getAttribute('href'),'https://data.bls.gov/timeseries/APU0000708111');
+  assert.equal(await dataFigure.getByRole('link',{name:/общественном достоянии/}).getAttribute('href'),'https://www.bls.gov/bls/linksite.htm');
+  console.log('WebKit reader: reproduction credits, image zoom, and separate rights for BLS data.');
+  await page.setViewportSize({width:320,height:680});
+  await visit('/#graph','#graph-panel .graph-lists');
+  await page.locator('#graph-topic').selectOption({value:'E-01'});
+  assert.equal(await page.locator('#graph-topic').inputValue(),'E-01');
+  assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth),320);
+  await page.setViewportSize(devices['iPhone 13'].viewport);
+  console.log('WebKit graph: topic filter stays within a 320 px viewport.');
   const readerLink=id=>new RegExp('(?:/read/'+id+'\\.html|#'+id+')$');
   assert(await page.evaluate(()=>matchMedia('(pointer:coarse)').matches));
   async function checkTouchTargets(selector){
@@ -144,7 +151,7 @@ const mime={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=u
   await checkTouchTargets('#route-obsidian,#route details > summary');
   const weekly=page.locator('#week-1').getByText('Открыть задание',{exact:true});
   await weekly.tap();
-  await page.locator('#week-1').getByText('Возьми новость с графиком',{exact:false}).waitFor();
+  await page.locator('#week-1').getByText('Выбери новость с графиком',{exact:false}).waitFor();
   await checkTouchTargets('#week-1 details > summary');
   await visit('/#practice','#review-export');
   await checkTouchTargets('#review-export');
