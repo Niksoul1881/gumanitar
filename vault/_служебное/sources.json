@@ -33871,5 +33871,23 @@
     "coverage": {
       "F-25": "Главы II.2–4 различают непроизвольную реакцию, согласие с мыслью о возмездии и стремление к возмездию вопреки разуму."
     }
+  },
+  {
+    "id": "D04-EU-OECD-FUA",
+    "title": "Dijkstra, Poelman, Veneri — The EU-OECD definition of a functional urban area",
+    "kind": "Методика",
+    "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2019/12/the-eu-oecd-definition-of-a-functional-urban-area_cef4a128/d58cb34d-en.pdf#page=8",
+    "coverage": {
+      "D-04": "Раздел 2.3. Порог 15 % занятых жителей, единицы проживания и назначение, включение анклавов и исключение несвязных единиц."
+    }
+  },
+  {
+    "id": "D04-DEGREE-OF-URBANISATION",
+    "title": "Applying the Degree of Urbanisation — 2021 edition",
+    "kind": "Методика",
+    "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2021/04/applying-the-degree-of-urbanisation_3b2d3c8c/4bc1c502-en.pdf#page=57",
+    "coverage": {
+      "D-04": "С. 55, рисунок 7.5. Официальные карты города и функциональной зоны Генуи, добавленный окружённый участок и исключённый несвязный участок."
+    }
   }
 ]
