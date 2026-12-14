@@ -15912,7 +15912,7 @@
     "kind": "источник главы E-29",
     "url": "https://yeltsin.ru/uploads/upload/2015/06/12/up-1992_0914.pdf#page=1",
     "coverage": {
-      "E-29": "Ссылка в E-29: Указ о чеках"
+      "E-29": "Первая страница указа № 914. Пункт 1 задаёт дату начала системы. Операции с чеками описаны отдельно в Положении."
     }
   },
   {
@@ -34089,6 +34089,15 @@
     "url": "https://www.ecb.europa.eu/services/using-our-site/disclaimer/html/index.en.html#copyright",
     "coverage": {
       "X-13": "Раздел Copyright. Указание источника и обозначение публикации изменённых данных."
+    }
+  },
+  {
+    "id": "IMF-KOEN-PHILLIPS-1992-FULL-TEXT",
+    "title": "Коэн и Филлипс. Price Liberalization in Russia, раздел II",
+    "kind": "исследование МВФ",
+    "url": "https://www.elibrary.imf.org/abstract/journals/001/1992/092/article-A001-en.xml",
+    "coverage": {
+      "E-29": "Раздел II. В январе 1992 года оценки роста цен равны 296 % для городского ИПЦ с фиксированными весами, 221 % для индекса розничных цен с текущими весами и 245 % для гибридного ИПЦ."
     }
   }
 ]
